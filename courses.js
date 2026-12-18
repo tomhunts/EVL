@@ -43,21 +43,88 @@ async function fetchLesson(id) {
   return course;
 }
 
+const localCourses = new Map(), catalog = new Map();
+let libraryPage = 1, selection = 0;
+const pageSize = 9;
+const metadataFields = ['titleEn','titleZh','category','publisher','publishedAt','uploadedAt'];
+
 async function loadCatalog() {
-  const status = el('status');
   try {
-    const links = JSON.parse(await readSiteFile('videos.json'));
-    if (!Array.isArray(links)) throw Error('videos.json 应为链接数组');
-    const errors = [], seen = new Set();
-    for (const link of links.slice().reverse()) {
+    const items = JSON.parse(await readSiteFile('videos.json'));
+    const errors = [];
+    for (const [i,entry] of items.entries()) {
       try {
-        const id = catalogId(link);
-        if (seen.has(id)) continue;
-        seen.add(id);
-        addCourse(await fetchLesson(id));
-      } catch (error) { errors.push(link + ' · ' + error.message); }
+        const url = typeof entry === 'string' ? entry : entry.url;
+        const id = catalogId(url);
+        if (catalog.has(id)) continue;
+        // Complete index entries avoid an extra request per course.
+        const data = metadataFields.every(k=>entry[k]) ? entry :
+          JSON.parse(await readSiteFile('videos/'+id+'/metadata.json'));
+        if (catalogId(data.url)!==id || metadataFields.some(k=>typeof data[k]!=='string'||!data[k].trim())
+            || !Number.isFinite(Date.parse(data.publishedAt)) || !Number.isFinite(Date.parse(data.uploadedAt)))
+          throw Error('课程资料或日期不完整');
+        catalog.set(id,{...data,id});
+      } catch(error) { errors.push('第 '+(i+1)+' 项：'+error.message); }
     }
-    status.textContent = errors.length ? '部分课程加载失败：' + errors.join(' / ') :
-      '已加载 '+seen.size+' 门仓库课程，可另行导入本地课程包。';
-  } catch (error) { status.textContent = '课程清单加载失败：' + error.message; }
+    if (errors.length) el('notice').textContent=errors.join(' / ');
+    if (el('source').value==='site') refreshFilters();
+  } catch(error) { el('notice').textContent='清单加载失败：'+error.message; }
+}
+function libraryItems(){
+  return Array.from((el('source').value==='site'?catalog:localCourses).values());
+}
+function refreshFilters(){
+  const items=libraryItems();
+  function options(id,label,values){
+    el(id).replaceChildren(new Option(label,''),...Array.from(new Set(values.filter(Boolean)),v=>new Option(v,v)));
+  }
+  options('category','全部分类',items.map(v=>v.category).sort());
+  options('year','发布年份',items.map(v=>v.publishedAt.slice(0,4)).sort().reverse());
+  renderHomeGrid(1);
+}
+function setupLibrary(){
+  el('source').onchange=()=>{el('search').value='';refreshFilters()};
+  el('category').onchange=el('year').onchange=el('search').oninput=()=>renderHomeGrid(1);
+  el('prev').onclick=()=>renderHomeGrid(libraryPage-1);
+  el('next').onclick=()=>renderHomeGrid(libraryPage+1);
+  refreshFilters();
+}
+function renderHomeGrid(page){
+  selection++;
+  const category=el('category').value,year=el('year').value,q=el('search').value.trim().toLowerCase();
+  const matches=libraryItems().filter(v=>(!category||v.category===category) &&
+    v.publishedAt.startsWith(year) && [v.titleEn,v.titleZh,v.publisher].join(' ').toLowerCase().includes(q))
+    .sort((a,b)=>(Date.parse(b.uploadedAt)||0)-(Date.parse(a.uploadedAt)||0));
+  const pages=Math.max(1,Math.ceil(matches.length/pageSize));
+  libraryPage=Math.min(pages,Math.max(1,page));
+  const start=(libraryPage-1)*pageSize;
+  el('status').textContent=matches.length?'共 '+matches.length+' 个视频 · 最新上传优先':'暂无符合条件的视频';
+  el('pager').hidden=pages===1;
+  el('prev').disabled=libraryPage===1;
+  el('next').disabled=libraryPage===pages;
+  el('pageNum').textContent=libraryPage+' / '+pages;
+  el('homeView').scrollTop=0;
+  el('homeVideoGrid').replaceChildren(...matches.slice(start,start+pageSize).map(v=>{
+    const card=document.createElement('button');
+    card.className='video-card';
+    card.innerHTML=`<span class="card-thumb"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt=""><span class="card-play-btn">▶</span></span>
+      <span class="card-body">
+        <span class="card-top"><span class="lvl-badge">${esc(v.category)}</span>${v.publishedAt?esc(v.publishedAt.slice(0,10))+' 发布':''}</span>
+        <span class="card-title">${esc(v.titleZh||v.titleEn)}</span>
+        <span class="card-desc" lang="en">${v.titleZh?esc(v.titleEn):''}</span>
+        <span class="card-meta"><span>${esc(v.publisher)}</span><b>进入精学 →</b></span>
+      </span>`;
+    card.onclick=async()=>{
+      const token=++selection;
+      el('notice').textContent='正在加载字幕和精讲…';
+      try {
+        const rows=v.rows || prepareCourse(await fetchLesson(v.id));
+        if(token!==selection)return;
+        lessons.set(v.id,rows);
+        el('notice').textContent='';
+        openStudy(v.id,[v.titleZh,v.titleEn].filter(Boolean).join(' · '));
+      } catch(error) { if(token===selection)el('notice').textContent='课程加载失败：'+error.message; }
+    };
+    return card;
+  }));
 }

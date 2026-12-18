@@ -21,12 +21,10 @@ function prepareCourse(p){
  });
 }
 function addCourse(p){
- let rows=prepareCourse(p),id=p.videoId;
- lessons.set(id,rows);
- let old=homeVideos.findIndex(v=>v.id===id);
- if(old>=0)homeVideos.splice(old,1);
- homeVideos.unshift({id,title:p.title,cat:'逐句精讲',level:'双语',hasBuiltIn:true,desc:rows.length+' 条字幕 · '+rows.reduce((a,r)=>a+r.vocabs.length,0)+' 个重点表达'});
- renderHomeGrid();
+ const rows=prepareCourse(p);
+ localCourses.set(p.videoId,{id:p.videoId,titleEn:p.title,titleZh:p.titleZh||'',
+   publisher:p.publisher||'本地导入',category:p.category||'未分类',publishedAt:p.publishedAt||'',
+   uploadedAt:p.importedAt||'',rows});
 }
 function dbOpen(){
  return new Promise((resolve,reject)=>{
@@ -43,9 +41,10 @@ async function records(p){
  })
 }
 async function initCourses(){
- for(const p of window.VIDEOLAB_COURSES||[])addCourse(p);
- try{for(const p of await records())addCourse(p)}catch(e){el('status').textContent='本地课程库读取失败，请重新导入'}
+ setupLibrary();
  loadCatalog();
+ try{for(const p of await records())addCourse(p)}catch(e){el('notice').textContent='本地课程库读取失败，请重新导入'}
+ refreshFilters();
  el('package').onchange=async function(){
  try{
  for(const f of this.files){
@@ -56,10 +55,11 @@ async function initCourses(){
  p.videoId=extractYtId(link);if(!p.videoId)throw Error('视频地址无效');
  }
  prepareCourse(p);
- if(lessons.has(p.videoId)&&!confirm('该视频已有课程，是否更新？'))continue;
- addCourse(p);goHome();
- try{await records(p);el('status').textContent='已加入课程库 · '+p.title}
- catch{el('status').textContent='仅本次可用，浏览器未能保存课程'}
+ if(localCourses.has(p.videoId)&&!confirm('该视频已有课程，是否更新？'))continue;
+ p.importedAt=new Date().toISOString();
+ addCourse(p);goHome();el('source').value='local';el('search').value='';refreshFilters();
+ try{await records(p);el('notice').textContent='已加入课程库 · '+p.title}
+ catch{el('notice').textContent='仅本次可用，浏览器未能保存课程'}
  }
  }catch(e){alert('无法导入：'+e.message)}finally{this.value=''}
  }
