@@ -43,24 +43,6 @@ async function records(p){
 async function initCourses(){
  setupLibrary();
  loadCatalog();
- try{for(const p of await records())addCourse(p)}catch(e){el('notice').textContent='本地课程库读取失败，请重新导入'}
+ try{for(const p of await records())addCourse(p)}catch(e){el('notice').textContent='本地课程库读取失败'}
  refreshFilters();
- el('package').onchange=async function(){
- try{
- for(const f of this.files){
- let p=JSON.parse(await f.text());
- if(p.videoId===null){
- let link=prompt('请粘贴 '+p.title+' 对应的 YouTube 链接');
- if(!link)continue;
- p.videoId=extractYtId(link);if(!p.videoId)throw Error('视频地址无效');
- }
- prepareCourse(p);
- if(localCourses.has(p.videoId)&&!confirm('该视频已有课程，是否更新？'))continue;
- p.importedAt=new Date().toISOString();
- addCourse(p);goHome();el('source').value='local';el('search').value='';refreshFilters();
- try{await records(p);el('notice').textContent='已加入课程库 · '+p.title}
- catch{el('notice').textContent='仅本次可用，浏览器未能保存课程'}
- }
- }catch(e){alert('无法导入：'+e.message)}finally{this.value=''}
- }
 }

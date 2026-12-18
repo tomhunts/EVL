@@ -58,23 +58,6 @@
     }
     .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--primary); }
     .brand span.sub { font-size: 12px; color: var(--muted); font-weight: 500; }
-    .header-actions { display: flex; align-items: center; gap: 10px; }
-    .modal-backdrop {
-      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.45);
-      display: none; align-items: center; justify-content: center; z-index: 50;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal {
-      background: var(--surface); width: 460px; border-radius: 14px; padding: 20px;
-      box-shadow: 0 20px 40px rgba(0,0,0,0.18);
-    }
-    .modal h3 { font-size: 16px; margin-bottom: 12px; }
-    .form-group { margin-bottom: 12px; }
-    .form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
-    .form-group input {
-      width: 100%; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; font-size: 13px;
-    }
-
     button {
       cursor: pointer;
       border: 1px solid var(--border);
@@ -246,7 +229,7 @@
     .quiz-opt.wrong { background: #fef2f2; border-color: #ef4444; color: #991b1b; }
   .english .cue-zh,.english #overlayZh,[hidden]{display:none!important}
     @media(max-width:1150px){#videoPanel{width:40%!important}#teacherPanel{width:30%!important}}
-    @media(max-width:850px){.study-workspace{flex-direction:column;overflow:auto}#videoPanel,#teacherPanel,#transcriptPanel{width:100%!important;flex:none!important;height:390px}.resizer{display:none}header,.study-subbar{flex-wrap:wrap;height:auto}.header-actions{flex-wrap:wrap}}
+    @media(max-width:850px){.study-workspace{flex-direction:column;overflow:auto}#videoPanel,#teacherPanel,#transcriptPanel{width:100%!important;flex:none!important;height:390px}.resizer{display:none}header,.study-subbar{flex-wrap:wrap;height:auto}}
     #homeView { overflow-y:auto; }
     .filters,#pager {display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:22px 0 16px}
     .filters select,.filters input {font:inherit;font-size:14px;color:var(--text);background:white;border:1px solid var(--border);padding:10px 12px;border-radius:10px;min-width:0}
@@ -271,10 +254,6 @@
       <div class="brand-dot"></div>
       EVL
       <span class="sub">双语精学</span>
-    </div>
-    <div class="header-actions"><button onclick="document.getElementById('package').click()" style="color:var(--primary)">导入课程包</button><input hidden multiple type="file" id="package" accept=".json">
-      <button onclick="document.getElementById('loadModal').classList.add('open')" style="background:var(--primary);color:#fff;border-color:var(--primary);">+ 加载 YouTube + 本地字幕</button>
-      <button>生词本 (<span id="vocabCount">0</span>)</button>
     </div>
   </header>
 
@@ -315,7 +294,7 @@
     <div class="study-workspace">
       <section class="panel" id="videoPanel" style="width: 560px; flex-shrink: 0;">
         <div class="panel-header">
-          <span>视频播放</span>
+          <span>视频播放</span><small id="seekStatus" role="status" style="color:var(--primary)"></small>
           <span style="font-size:11px;color:var(--muted);font-weight:400;">可拖动右侧边框调宽</span>
         </div>
         <div class="panel-body">
@@ -367,35 +346,70 @@
     </div>
   </div>
 
-  <!-- 加载 YouTube + 本地字幕弹窗 -->
-  <div class="modal-backdrop" id="loadModal">
-    <div class="modal">
-      <h3>加载 YouTube 视频与本地字幕</h3>
-      <div class="form-group">
-        <label>YouTube 视频链接</label>
-        <input type="text" id="ytUrlInput" placeholder="https://www.youtube.com/watch?v=..." value="https://www.youtube.com/watch?v=fEjvSbI_PT4" />
-      </div>
-      <div class="form-group">
-        <label>上传本地字幕文件（支持 .srt / .vtt）</label>
-        <input type="file" id="subFileInput" accept=".srt,.vtt" />
-      </div>
-      <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:16px;">
-        <button onclick="document.getElementById('loadModal').classList.remove('open')">取消</button>
-        <button onclick="applyCustomVideoAndSub()" style="background:var(--primary);color:#fff;border-color:var(--primary);">立即加载播放</button>
-      </div>
-    </div>
-  </div>
-
-  
-  <script src="./courses.js?v=2"></script><script src="./import.js?v=2"></script>
+  <script src="./courses.js?v=2"></script><script src="./import.js?v=3"></script>
   <script>
     let ytPlayer = null;
     let currentVideoId = "fEjvSbI_PT4";
     let pendingVideoId = null;
 
-    function timeToSec(t) {
-      const p = t.split(':').map(Number);
-      return (p[0] || 0) * 3600 + (p[1] || 0) * 60 + (p[2] || 0);
+    let studying = false;
+    let pendingSeek = null;
+    let seekTimer;
+    function clearSeek() {
+      clearTimeout(seekTimer);
+      pendingSeek = null;
+      el('seekStatus').textContent = '';
+    }
+
+    function selectCue(id) {
+      const cue = cues.find(c => c.id === id);
+      if (!cue || !studying) return;
+      clearSeek();
+      activeId = id;
+      renderStudy(false);
+      pendingSeek = {start:cue.start, end:cue.end, sent:0, attempts:0};
+      el('seekStatus').textContent = '等待跳转 · ' + cue.time.slice(0,8);
+      // Coalesce rapid clicks without delaying the transcript or notes.
+      seekTimer = setTimeout(sendLatestSeek, 160);
+    }
+
+    function sendLatestSeek() {
+      clearTimeout(seekTimer);
+      if (!ready || !studying) return;
+      if (pendingVideoId) {
+        ytPlayer.loadVideoById({videoId:pendingVideoId, startSeconds:pendingSeek?.start ?? 0});
+        pendingVideoId = null;
+      } else if (pendingSeek) {
+        ytPlayer.seekTo(pendingSeek.start, true);
+        ytPlayer.playVideo();
+      }
+      if (pendingSeek) {
+        pendingSeek.sent = Date.now();
+        pendingSeek.attempts++;
+      }
+    }
+
+    function followPlayer() {
+      if (!studying || !ready) return;
+      const now = ytPlayer.getCurrentTime();
+      if (!Number.isFinite(now)) return;
+      const target = pendingSeek;
+      if (target) {
+        if (!target.sent) return;
+        const state = ytPlayer.getPlayerState();
+        const elapsed = Date.now() - target.sent;
+        // Buffering can report the old playback position for several seconds.
+        if (state !== 1 && state !== 2) return;
+        if (now < target.start || now >= Math.max(target.end,target.start+0.8)) {
+          if (elapsed < 1800) return;
+          if (target.attempts < 3) return sendLatestSeek();
+          clearSeek();
+          el('seekStatus').textContent = '未能定位，请重新点选';
+          return;
+        }
+        clearSeek();
+      }
+      syncAt(now);
     }
 
     window.onYouTubeIframeAPIReady = function() {
@@ -407,15 +421,9 @@
         },
         events: {
           onReady: () => {
-            ready=true; if (pendingVideoId) {
-              ytPlayer.loadVideoById(pendingVideoId);
-              pendingVideoId = null;
-            }
-            setInterval(() => {
-              if (!ytPlayer || typeof ytPlayer.getCurrentTime !== 'function') return;
-              const now = ytPlayer.getCurrentTime();
-              syncAt(now);
-            }, 80);
+            ready = true;
+            sendLatestSeek();
+            setInterval(followPlayer, 80);
           }
         }
       });
@@ -441,14 +449,22 @@
 
     function openStudy(vid = "fEjvSbI_PT4", title = "双语精学") {
       document.querySelector(".study-subbar strong").textContent = title;
-      document.getElementById("ytUrlInput").value = `https://www.youtube.com/watch?v=${vid}`;
+      clearSeek();
+      studying = true;
       loadVideoSafe(vid);
       cues=lessons.get(vid)||[];activeId=cues[0]?.id||0;transcriptRendered=false;
       renderStudy();document.getElementById('transcriptList').scrollTop=0;
       document.getElementById("homeView").classList.remove("active");
       document.getElementById("studyView").classList.add("active");
     }
-    function goHome() { ytPlayer?.pauseVideo?.();
+    function goHome() {
+      studying = false;
+      clearSeek();
+      if (pendingVideoId) {
+        currentVideoId = null;
+        pendingVideoId = null;
+      }
+      ytPlayer?.pauseVideo?.();
       document.getElementById("studyView").classList.remove("active");
       document.getElementById("homeView").classList.add("active");
     }
@@ -495,13 +511,6 @@
     initResizer('resizer2', 'transcriptPanel', 'teacherPanel');
 
     let cues = [];
-    function extractYtId(url) {
-      const m = url.match(/(?:v=|shorts\/|live\/|youtu\.be\/|embed\/)([a-zA-Z0-9_-]{11})/);
-      return m ? m[1] : null;
-    }
-
-
-const guide={"Our newest merch drop is here, and this time, it's all about improving your sleep.":"merch drop 周边新品发售。merch 是 merchandise 的口语缩写，drop 指一批新品集中上架。","Head over to the Kurzgesagt shop, and now, snuggle up. The video is starting.":"snuggle up 舒舒服服地依偎或窝好。这里邀请观众找个舒服的姿势看视频。","Your heart beats one last time, jerks a bit, and then… nothing.":"jerks 猛地抽动。这里是动词，后面的停顿让你听见心跳消失后的寂静。","Your blood goes from roughly five kilometers an hour to a full stop.":"a full stop 完全停止。go from A to B 把流动和静止放在一起对照。","For a split second, nothing changes.":"for a split second 仅仅一瞬间。split 强调时间短得几乎无法察觉。","Your body is still buzzing with activity. You're awake and alert.":"buzzing with activity 忙个不停。buzz 原指嗡嗡声，这里表现体内仍然一片繁忙。","Your lungs are still filling up, and your chest is rising.":"filling up 逐渐充满。两个进行时把吸气和胸口隆起慢放给你看。","But it will only take seconds for the cascade of death to begin.":"cascade 连锁反应。原指层叠的瀑布，这里指一个环节失效又带倒下一个。","What does this actually mean?":"actually 究竟。放在问句里，提示接下来要追究具体含义。","Death is not a switch, not a single moment, no sudden transition.":"transition 转变。连续三个否定强调死亡没有瞬间完成的分界点。","You're a complex, self-organizing society of 30 trillion individual cells.":"self-organizing 自组织的。细胞自行协调，合起来像一个社会。","Death is a complex sequence of irreversible events that slowly make you merge with the grander universe again.":"irreversible 不可逆的。前缀 ir- 表示否定，修饰整个事件序列中的变化。","Let's die together and witness what exactly happens to your body as you shut down.":"shut down 逐渐停止运转。通常用来描述机器，这里借指身体机能停摆。","What does it actually mean to die?":"what does it actually mean 究竟意味着什么。it 先占位，真正要讨论的是后面的 to die。","In a sense, death is all about a lack of oxygen,":"in a sense 从某种意义上说。给后面的概括限定角度，避免说得太绝对。","a chemical knife that animal cells use to split sugar molecules to gain the currency of life,":"currency 通货。把能量比作细胞可以用来支付各项活动开销的钱。","chemical energy, bound in ATP.":"bound in 储存在……之中。bound 是 bind 的过去分词，修饰前面的 chemical energy。","Your cells each combine millions of sugar and oxygen molecules each second,":"each 每一个。放在复数主语之后，强调说的是单个细胞的工作量。","so your body is built around constantly pulling oxygen from the air,":"built around 围绕……构建。around 后面的三个动名词分别讲摄取、装载和分配。","loading it into your blood, and distributing it to every cell of your body.":"distributing 分送。it 承接上一句的 oxygen，to 后面是氧气的去向。","This process is so crucial that over 80% of your cells are exclusively devoted to carrying oxygen in an iron cage, your red blood cells.":"exclusively 专门地。句末的 red blood cells 才揭晓这些运输者的身份。","And this is why the death cascade usually begins with your brain, heart, or lungs.":"begins with 从……开始。这里列出可能触发连锁反应的三个器官。","If your lungs fail, oxygen can't be harvested.":"harvested 获取。harvest 原指收割，在此形容肺从空气中取得氧气。","If your heart fails, it can't be distributed.":"distributed 输送到各处。it 仍指氧气，强调心脏承担输送环节。","And if your brain fails, neither can continue working.":"neither 两者都不。回指前面分别提到的肺和心脏。","Wherever death starts, your brain is usually the first part of your body that dies.":"wherever 无论在哪里。前半句先让步，后半句才讲通常最先死亡的部位。","It's your most oxygen and energy-hungry organ running quadrillions of operations each second.":"quadrillions of 数以千万亿计的。美式英语里 one quadrillion 等于 10 的 15 次方。","Less than 30 seconds after your heart stops, the electrical communication between the different parts of your brain begins to fade.":"fade 逐渐减弱。这里指脑区间电信号慢慢变弱，强调过程。","You think your last conscious thought and faint.":"faint 昏厥。这里与 think 并列作动词，作形容词时才有微弱的意思。","That's it. Silence.":"that's it 就这样结束了。接着只说一个词 Silence，刻意留出停顿。","Just you and a question.":"just 只剩下。省略完整谓语，营造独自面对问题的感觉。","Did I make the most of my life?":"make the most of 充分利用。回顾一生时，译成“这一生过得值得吗”更自然。","Did I make a difference?":"make a difference 产生影响。这里在问自己是否让世界变得好了一点。","In our story, you did.":"you did 你做到了。did 替代上一问的 make a difference，避免重复。","Your work made this world a tiny bit better.":"a tiny bit 一点点。放在比较级 better 前，说明改善的程度。","You loved it, and 80,000 hours can help you get there.":"get there 达成目标。there 指找到既热爱又有益于他人的工作。","They're a non-profit that helps people find fulfilling careers that also do a lot of good.":"fulfilling 让人有成就感的。形容一份工作能带来内心的满足。","Like us, they care a lot about making sure their work is based on the best available evidence and consultation with experts.":"consultation with 向……征询意见。与 evidence 并列，说明建议的两种依据。","And all their advice is completely free.":"free 免费的。advice 是不可数名词，所以用 is。","No hidden costs or fees down the line.":"down the line 将来，以后。这里承诺后续也没有额外收费。","AI is making headlines every day, and many people are worried about how new technologies might affect their careers.":"making headlines 成为新闻焦点。headline 是新闻标题，整个短语表示频繁受到报道。","80,000 hours has actually been researching and writing about these kinds of questions for over a decade.":"for over a decade 长达十多年。现在完成进行时强调研究一直持续到现在。","Their website is packed with in-depth articles exploring how real the risks of AI are,":"packed with 充满。how real 引出文章探讨的问题，即风险有多真实。","how seriously we should take them, and what you can do to help things turn out for the better.":"turn out 最终发展成。for the better 指结果向好的方向变化。","Your career might be your biggest opportunity to leave this world a better place than you found it.":"leave this world a better place 让世界变得更好。leave 后面接宾语和补语，描述留下的状态。","To make the most of it, sign up for their newsletter and get a free copy of their in-depth career guide sent straight to your inbox":"sent straight to 直接发送到。get something sent 表示让某物被寄送过来。","at 80,000hours.org slash in a nutshell.":"slash 斜杠。口述网址时读 slash，输入时写 /。","And now, back to your dying brain.":"back to 回到……话题。旁白用省略句结束赞助介绍，接回正片。","Neurons are biological electrical wires with almost no sugar storage and especially vulnerable to a lack of energy.":"vulnerable to 容易受到……伤害。to 后面接名词，说明神经元特别怕什么。","Like all cells, they're bags of molecules and water separated by a delicate membrane from their surroundings.":"membrane 膜。separated from 表示薄膜把细胞内部与外界隔开。","This membrane is an extremely active, high-tech molecular machine,":"molecular 分子层面的。把细胞膜比作机器，突出它主动工作的特点。","constantly monitoring and guiding millions of molecules inside and outside,":"monitoring 持续监控。和 guiding 并列，具体解释膜如何工作。","maintaining a fragile balance which needs loads of energy.":"fragile balance 脆弱的平衡。loads of 是口语中的“大量”。","As soon as a neuron gets low on energy, it starts shutting down non-essential processes.":"non-essential 非必需的。能量紧张时，神经元先关掉可以暂缓的活动。","But as its reserves run out, the membrane stops working and the outside invades.":"run out 耗尽。这里以储备作主语，若以人作主语则用 run out of something。","Water and salt ions begin to diffuse in, causing the cell to swell.":"diffuse 扩散。in 表明方向，后面的 causing 引出细胞膨胀这一结果。","This is bad.":"bad 情况不妙。短句突然打断科学讲解，为后面的危险做铺垫。","Neurons' membranes actively balance out different ions to maintain a potential of literal electricity":"potential 电势。这里结合细胞膜理解为膜内外的电位差。","that they use to send and receive orders.":"send and receive 收发。that 引导定语从句，说明前面提到的电信号有什么用。","When too many ions rush in, the electrical balance collapses, the neuron goes dark.":"goes dark 熄灭、断电。形容神经元失去正常电活动，延续电线的比喻。","As the membrane fails, the neuron spills ions onto its neighbors, causing their electricity to fail and they go dark too.":"spills 泄出。onto its neighbors 表示泄出的离子波及相邻细胞。","But it gets even worse.":"even worse 更糟。even 放在比较级前，加强递进语气。","The dysfunctional membrane starts absorbing massive amounts of the most dangerous ion of all, calcium.":"dysfunctional 功能失常的。句末 calcium 点明前面所说的危险离子是钙离子。","Useful in small doses, it now turns into a killer.":"in small doses 少量时。开头省去主语和系动词，突出少量有益与过量有害的反差。","Inside the neuron, it activates enzymes that break down vital cellular structures, damaging it beyond repair.":"beyond repair 无法修复。beyond 表示超出了能挽救的范围。","The failing cell goes into panic mode and vomits neurotransmitters onto its neighbors.":"neurotransmitters 神经递质。vomits 用夸张的动词描写突然大量释放。","They have a double effect.":"a double effect 双重作用。接下来两句分别解释这两种作用。","They scream at other neurons to get more excited, forcing them into electrical overdrive, speeding up their eventual collapse.":"overdrive 超负荷运转。force ... into ... 表示迫使神经元进入过度兴奋状态。","And they order them to take up even more calcium.":"take up 摄取、吸收。在细胞语境中指把钙离子吸收到细胞内。","Normally, this is part of their regular signaling, but now it only makes things worse.":"signaling 信号传递。normally 和 now 对照，说明同一机制在不同状态下的后果。","A deadly chain reaction is unleashed.":"unleashed 被释放、被引发。原意是解开牵绳，这里突出反应难以控制。","Dying neurons destabilize their neighbors, spreading electrical failure and death.":"destabilize 使失去稳定。前缀 de- 表示破坏原本的稳定状态。","A slow tsunami of death is spreading through your brain at the speed of a few millimeters per minute.":"tsunami 海啸。slow 与海啸的通常印象形成反差，突出波及范围和推进方式。","Are you experiencing anything in this phase?":"phase 阶段。this phase 指神经元相继失去电活动的时期。","Maybe.":"maybe 也许。一个词独立作答，保留了旁白的不确定语气。","There are reports of near-death experiences and your brain is certainly flooded with chemicals that create a final surge of desperate activity.":"a final surge 最后一阵激增。surge 指短时间内突然增强的活动。","But it's hard to tell because in this moment, your memories, dreams and identity are erased from the universe,":"hard to tell 难以判断。tell 在这里表示辨别或确定。","as the structure that made you you is starting to turn into a gooey liquid mush.":"made you you 让你成为你。第一个 you 是宾语，第二个 you 指独特的自我。","Will you go on to exist in some other way?":"go on to 继而、接下来。这里追问死亡之后是否还会有别的存在形式。","Well, maybe.":"well 嗯。放在回答开头表示斟酌，配合 maybe 保留迟疑。","The truth is, nobody knows anything for sure.":"for sure 确切地。know for sure 表示有把握地知道。","In less than 20 minutes, your brain is irreversibly lost.":"irreversibly 不可逆转地。修饰 lost，强调功能无法恢复。","No more signals and orders arrive anywhere else in the body.":"orders 指令。和 signals 并列，延续大脑作为指挥中心的比喻。","Now, each organ and tissue is left on its own without central coordination.":"left on its own 被留下独自应对。each 强调各个器官都得自行维持运转。","Many societies and legal systems treat this as your death.":"treat this as 将这种情况视为。as 后面给出认定结果。","At this point, you can still save a few lives if you're an organ donor, but the rest of your body is on a tight timer.":"on a tight timer 时间非常紧迫。借倒计时说明可用的时间窗口有限。","The death cascade continues on.":"continues on 继续下去。on 加强过程仍在向前推进的感觉。","The end of your heavy machinery.":"heavy machinery 重型机械。章节标题借工厂里的机器指代高负荷工作的器官。","The blackout spreads to your heavy industry.":"blackout 大停电。接续上一节的断电比喻，说明影响已扩展到其他器官。","Organs that perform continuous, demanding work like your liver, kidneys and your stopped heart go into survival mode.":"demanding 费力的、消耗大的。这里指器官日常运转需要大量能量。","They have one key advantage over the brain, large reserves of sugar and an emergency generator.":"advantage over 相对于……的优势。over 后面是比较对象大脑。","The chemistry is complicated, but in a nutshell, they can get energy from sugar without oxygen.":"in a nutshell 简而言之。提示接下来要把复杂反应讲得通俗易懂。","Though way less efficient, it buys them up to an hour of precious time.":"buys them 为它们争取到。buy time 是争取时间，up to 表示最多。","As your organs' cells switch from regular breathing to the emergency generator, some of their genes ramp up their activity,":"ramp up 逐步加大。这里说的是基因活性上升。","activating machinery to respond to stress and repair damage to survive as long as they can.":"respond to stress 应对压力。细胞语境里的 stress 指生理应激。","But for many of your cells, the stress becomes too great.":"too great 大到无法承受。great 在这里表示程度大。","They use the emergency system to destroy themselves in a quiet, orderly way.":"orderly 有条不紊的。虽然以 ly 结尾，这里却是形容词，修饰 way。","For the cells still trying to hold on, the emergency energy comes at a huge cost.":"hold on 苦苦支撑。come at a cost 表示取得某种好处需要付出代价。","Without oxygen, sugar is broken down incompletely and turns into lactic acid that degenerates their insides.":"lactic acid 乳酸。break down 在化学语境中表示分解。","Eventually, either their energy reserves run out or too much acid accumulates and their internal machinery breaks.":"accumulates 逐渐积累。either ... or ... 列出导致细胞内部损坏的两种情况。","Some are tiny sacks of digestive enzymes that dissolve anything organic.":"digestive enzymes 消化酶。anything organic 中形容词放在不定代词后面。","As these sacks break open, the cells dissolve in a corrosive mix of acids and rogue enzymes.":"corrosive 有腐蚀性的。rogue 形容酶失去正常约束，开始破坏细胞自身。","Their membranes break down, the cells swell up with water and burst,":"burst 破裂。三个连续动作描绘膜瓦解、吸水膨胀、最终破裂。","showering their neighbors with the same deadly mix of chemicals that killed them from the inside.":"showering 大量泼洒。shower A with B 表示让大量的 B 落在 A 身上。","At the same time, the severe energy depletion has reached your muscles.":"depletion 耗竭。energy depletion 强调能量储备已大量消耗。","Paradoxically, they can't relax anymore.":"paradoxically 看似矛盾的是。缺少能量反而不能放松，下一句解释原因。","The fibers within them need energy to let each other go and now they lock up.":"lock up 卡住、动弹不得。与前面的 let each other go 松开彼此形成对照。","Starting in your eyelids, jaw and neck, a wave of stiffening works its way through your body, turning meat to stone.":"works its way 逐渐推进。through 指明路径，描写僵硬从局部蔓延到全身。","Even the tiny muscles around your hair follicles lock up, giving you your final goosebumps.":"goosebumps 鸡皮疙瘩。give someone goosebumps 表示让人起鸡皮疙瘩。","Your most important muscle, your heart, is forced to slowly contract one final time.":"contract 收缩。这里是动词，重音在后一个音节。","A sad echo of your heartbeat as your blood turns deeply acidic.":"echo 回响。用声音的余韵比喻心脏最后一次缓慢收缩。","Which leads us to the third and creepiest act of this drama.":"act 幕。drama 和 act 把死亡过程写成一出分幕上演的戏。","Your necrobiome emerges.":"necrobiome 尸体微生物群。necro- 与死亡有关，后文用它呼应 microbiome。","Your body, mostly your gut, hosts roughly 30 trillion bacteria.":"hosts 容纳、为……提供栖息环境。这里用作动词，主语是身体。","Friendly symbionts that break down fibers, produce vitamins, or keep hostile bacteria in check.":"symbionts 共生生物。keep ... in check 指控制住有害细菌的数量。","But they're not actually your friends.":"not actually 其实并非如此。重读 actually 可以听出旁白在纠正前一句的拟人说法。","All these microbes are strictly confined behind the gut lining, held off by a physical wall and immune cells.":"confined 被限制在某一范围。held off 补充说明是什么挡住了这些微生物。","But an hour after your heart stopped, this border is crumbling.":"crumbling 逐渐崩塌。把肠道屏障比作正在瓦解的边境防线。","Your body is carbs, fats and proteins.":"carbs 碳水化合物。是 carbohydrates 的常用口语缩写。","Food.":"food 食物。独词成句，视角突然切换到细菌眼中的人体。","First millions, then billions break out of your intestines":"break out of 冲出、逃离。millions 和 billions 后省略了 bacteria。","through the apocalyptic highways of your lymphatic system and acid-filled blood vessels.":"apocalyptic 末日般的。highways 比喻细菌借以扩散的淋巴系统和血管。","Your microbiome turns into your necrobiome.":"microbiome 微生物群。turn into 表示转变，两个相似的词点明生前与死后的变化。","But hold on, there's still resistance within your body.":"hold on 等一下。这里用来打断叙述，和前面细胞苦苦支撑的意思不同。","The last remnants of your immune system are desperately fighting back.":"remnants 残余部分。此处指仍有战斗力的免疫细胞。","Built to thrive in the most extreme oxygen-starved regions of your body, your immune cells survive long after you've stopped breathing.":"oxygen-starved 极度缺氧的。starved 接在名词后表示严重缺乏某物。","They don't need a complicated organ structure or orders to work even when the body is dying around them.":"even when 即使在……的时候。强调周围组织濒死也不影响它们独立行动。","So, in a final attempt to save you, they fight.":"in a final attempt 做最后一次尝试。后接 to save you 说明行动的目的。","Without blood flowing, their communication with each other is lost.":"without blood flowing 在血液不再流动的情况下。without 后用名词加现在分词表示伴随状态。","Their once mighty army is scattered across your giant body.":"scattered 分散在各处。once 修饰 mighty，暗示这支军队昔日的强大。","Soldiers call for backup and for help, but their signals don't travel.":"call for backup 请求增援。战斗语境中的 backup 是援兵。","And so they fight a lonely last stand.":"last stand 最后的抵抗。常指在几乎没有胜算时仍坚守阵地。","Micro-battles, imperceptible even just a millimeter away.":"imperceptible 无法察觉的。even 强调仅隔一毫米也察觉不到。","Until their exhausted little bodies can't go on anymore.":"can't go on 撑不下去了。until 接续前文，交代这场战斗持续到何时。","After 24 hours, your last immune cell finally dies.":"finally 终于、最终。这里标志最后一场抵抗结束，没有喜悦的意味。","There's also no happy ending for most of your thriving necrobiome.":"thriving 繁盛的。与 no happy ending 对照，暗示目前的繁荣不会持久。","For most of these bacteria, the outside's oxygen is toxic.":"toxic 有毒的。for most of these bacteria 限定了氧气对哪些生物有毒。","By dissolving your body, they're working towards their own end without knowing it.":"their own end 自身的灭亡。work towards 常指朝目标努力，这里带有反讽意味。","But even in this barren landscape of your blood and organs, a few final holdouts remain.":"holdouts 坚守到最后的人。借指仍然活着的少数细胞。","Microscopic glimpses of life.":"glimpses 一瞥、零星可见的迹象。这里指显微镜下才能发现的生命迹象。","Your red blood cells have shriveled up like sickly purple raisins, but the most sturdy ones survive up to a day or two.":"shriveled up 干瘪皱缩。用葡萄干的外形帮助观众想象红细胞的变化。","And like puddles in a drying lake, pockets of cells here and there are still alive.":"pockets 零星的小片区域。pockets of cells 就像湖底孤立的小水洼。","In the outer suburbs, your skin and some connective tissues never needed much energy in the first place.":"in the first place 原本、一开始。指出这些组织本来的能量需求就很低。","Your genes were built over billions of years of evolution to keep you alive.":"evolution 演化。over billions of years 强调变化跨越数十亿年。","And the news of your death has not reached all of them yet.":"not reached all 还没有全部传到。否定词和 all 连用表示部分否定。","Many cells are still translating your DNA into the building blocks of your past life.":"building blocks 基本组成单位。把合成生命物质比作搭积木。","Long after your death, gene activity in your blood and organs rises and falls in coordinated patterns,":"coordinated patterns 协调一致的规律。rise and fall 描写基因活动有规律地起伏。","frantically trying to activate stress responses and repair you.":"frantically 拼命地、慌乱地。把细胞的应激反应拟人化为紧急抢救。","Some of those genes will remain active for days.":"remain active 保持活跃。remain 后接形容词，表示状态持续。","And finally, deep within your muscles and bone marrow, stem cells trigger a survival program,":"bone marrow 骨髓。stem cells 是干细胞，trigger 表示启动某个机制。","slowing down their metabolism and entering a sort of deep sleep,":"metabolism 新陈代谢。slowing 和 entering 并列，说明干细胞如何保存能量。","just for the tiniest chance that there'll be a time to rebuild your body.":"the tiniest chance 极其渺茫的机会。just for 强调哪怕只有一线希望也要坚持。","It will take weeks for the last of these survivors of a fallen planet to die.":"fallen planet 沦陷的星球。把身体想成一颗星球，细胞就是幸存者。","At this point, all of you is completely dead.":"at this point 到了这一步。all of you 指你的整个身体。","But when did you die?":"when did you die 你究竟何时死去。重读 you，把问题从细胞转回人本身。","When your heart stopped?":"when your heart stopped 是心脏停跳时吗。省略了主句 Did you die。","Your brain died?":"your brain died 大脑死亡时吗。沿用上一问的 when，用升调列出另一种可能。","Your final defenses collapsed?":"defenses 防线。这里回指免疫系统，collapse 表示彻底瓦解。","We can measure when organs fail, when neurons fall silent, when the body stops.":"fall silent 归于沉寂。fall 加形容词表示进入某种状态，这里指神经电活动停止。","But life is more than the sum of its parts.":"the sum of its parts 各组成部分之和。more than 表明整体还具有单个部分无法体现的特性。","And so the death of you, the exact moment you disappear, remains a mystery.":"remains a mystery 仍然是个谜。中间两个逗号之间的内容解释 the death of you。","We know a topic like this might cost you a good night's sleep.":"cost you 让你失去。这里付出的代价是一夜好眠，自然引出后面的睡眠产品。","But we want to make it up to you with our new sleep collection.":"make it up to 补偿、弥补。it 指前面让观众睡不着这件事。","It's not only science-inspired, but also extremely cozy.":"cozy 温暖舒适的。not only ... but also ... 把科学灵感和舒适体验并列。","Get comfy and relax while we guide you towards better sleep with our new sleep guide.":"get comfy 放松下来，找个舒服的姿势。comfy 是 comfortable 的口语形式。","It's packed with science hacks and facts of how to improve the time your body needs for rest.":"hacks 实用小窍门。这里指能帮助改善睡眠的办法。","The tracking and reflection pages help you to find a sleep routine that fits your personal needs best.":"reflection 回顾与反思。和 tracking 搭配，指先记录睡眠，再回顾规律。","Taking sleep seriously may be one of the most powerful ways you can improve your health and quality of life.":"taking sleep seriously 认真对待睡眠。整个动名词短语作主语，may 表示可能性。","To look the part, slip into your new Kurzgesagt jammies and put on a sleep mask, soft as a cloud.":"look the part 看上去像那么回事。这里打趣说，准备睡觉也要有一身行头。","Complete the set with fluffy slippers, and you're ready to go.":"ready to go 准备好出发。故意暂时不说去哪里，留给下一句揭晓。","To bed.":"to bed 去睡觉。接上句的 go，合起来就是 go to bed，笑点在停顿。","Every purchase supports our channel and lets us make videos for free for everyone.":"for free 免费地。和后面的 for everyone 分别说明费用与受众。","Thank you, and shh, have a very good night.":"shh 嘘。拟声词让旁白从推介商品切回睡前低语。","You want to listen to the beautiful soundtrack without my annoying voice?":"soundtrack 配乐、原声。without 后接名词，表示去掉旁白只听配乐。","Well, it's up to you.":"up to you 由你决定。这里表示可以自己选择音轨。","Just select the audio track interlingua down here and watch the video again as a music video.":"audio track 音轨。Interlingua 是菜单中要找的名称，保留原文方便选择。"};
 const lessons=new Map();
 let ready=false;
 const el=id=>document.getElementById(id);
@@ -532,7 +541,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !document.fullscreenElement) setExpanded(false);
 });
 function syncAt(now){
- const m=cues.findLast(c=>(c.start??timeToSec(c.time))<=now);
+ const m=cues.findLast(c=>(c.start)<=now);
  if(m&&m.id!==activeId){activeId=m.id;renderStudy(true)}
  el('videoSubOverlay').hidden=!m||now>=m.end;
 }
@@ -552,37 +561,11 @@ function parseSubtitleText(text){
  }
  let enPlain=en.join(' '),zh=cn.join('');
  if(!enPlain&&!zh)continue;
- let line=Object.hasOwn(guide,enPlain)?guide[enPlain]:'';
- let word=line.match(/^[^\u4e00-\u9fff]+/)?.[0].trim(),html=esc(enPlain),vocabs=[],note='这句暂无配套精讲。';
- if(word){
- let [meaning,...rest]=line.slice(word.length).trim().split('。');
- note=rest.join('。')||word+' 在这里表示“'+meaning+'”。';
- vocabs=[{word,meaning,phonetic:'',example:enPlain}];
- let p=enPlain.toLowerCase().indexOf(word);
- html=esc(enPlain.slice(0,p))+'<span class="inline-word">'+esc(enPlain.slice(p,p+word.length))+'</span>'+esc(enPlain.slice(p+word.length))
- }
- out.push({start,end,time:new Date(start*1000).toISOString().slice(11,23),enPlain,en:html,zh,note,vocabs})
+ out.push({start,end,enPlain,zh})
  }
  return out.sort((a,b)=>a.start-b.start).map((c,i)=>({...c,id:i+1}))
 }
-async function applyCustomVideoAndSub(){
- let vid=extractYtId(el('ytUrlInput').value.trim()),file=el('subFileInput').files[0];
- if(!vid)return alert('请填写有效的 YouTube 视频链接');
- if(file){
- let parsed=parseSubtitleText(await file.text());
- if(!parsed.length)return alert('未识别到有效的 SRT 或 VTT 字幕');
- if(lessons.has(vid)){
- let old=lessons.get(vid);
- parsed.forEach((c,i)=>{let b=old[i];if(b?.enPlain===c.enPlain&&b.vocabs?.length)Object.assign(c,{vocabs:b.vocabs,note:b.note,en:b.en,zh:c.zh||b.zh})})
- }
- lessons.set(vid,parsed);el('subFileInput').value='';
- }
- let data=lessons.get(vid)||[];
- openStudy(vid,data.filter(c=>Object.hasOwn(guide,c.enPlain)).length>15?'Dying Is Complicated · 死亡的过程':file?.name||vid);
- el('loadModal').classList.remove('open');
- if(ready)ytPlayer.seekTo(0,true);
-}
-let activeId = 1, showZh = true, rightTab = 'explain', vocabCount = 0;
+let activeId = 1, showZh = true, rightTab = 'explain';
 
     function switchRightTab(tab) {
       rightTab = tab;
@@ -594,7 +577,7 @@ let activeId = 1, showZh = true, rightTab = 'explain', vocabCount = 0;
     let transcriptRendered = false;
     function renderTranscriptOnce() {
       document.getElementById("transcriptList").innerHTML = cues.map(c => `
-        <div id="cue-${c.id}" class="cue-item ${c.id === activeId ? 'active' : ''}" onclick="activeId=${c.id};if(ytPlayer&&ytPlayer.seekTo)ytPlayer.seekTo(${c.start??timeToSec(c.time)},true);renderStudy(false);">
+        <div id="cue-${c.id}" class="cue-item ${c.id === activeId ? 'active' : ''}" onclick="selectCue(${c.id})">
           <div class="cue-time">${c.time}</div>
           <div class="cue-en">${c.en}</div>
           <div class="cue-zh">${esc(c.zh)}</div>
@@ -639,7 +622,6 @@ let activeId = 1, showZh = true, rightTab = 'explain', vocabCount = 0;
                   <span style="font-size:12px;color:var(--muted);margin-left:6px;">${v.phonetic}</span>
                   <button class="speak-btn" style="margin-left:4px;" onclick="speakText(this.parentElement.querySelector('strong').textContent)">🔊 发音</button>
                 </div>
-                <button onclick="this.disabled=true;this.textContent='✓ 已收藏';document.getElementById('vocabCount').textContent=++vocabCount;">+ 生词本</button>
               </div>
               <div style="font-size:13.5px;margin-bottom:6px;">${v.meaning}</div>
               <div style="font-size:12.5px;color:var(--muted);background:var(--bg);padding:6px 10px;border-radius:6px;display:flex;justify-content:space-between;align-items:center;">
