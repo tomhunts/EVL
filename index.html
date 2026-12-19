@@ -13,6 +13,7 @@
     #stage.expanded .video-iframe-wrap { flex:1; min-height:0; margin:0; border-radius:0; aspect-ratio:auto; }
     #stage.expanded .video-sub-overlay { bottom:8%; }
     #stage.expanded .sub-tools { flex:none; }
+    .display-controls { display:flex; gap:inherit; white-space:nowrap; }
     .video-iframe-wrap {
       width: 100%;
       aspect-ratio: 16 / 9;
@@ -97,7 +98,10 @@
           <div class="sub-tools">
             <label>字幕大小 <input id="subSize" type="range" min="70" max="200" step="5" value="100"></label>
             <output id="subValue" for="subSize"></output>
-            <button id="expandVideo">全屏</button>
+            <div class="display-controls">
+              <button id="toggleZhBtn">仅显示英文</button>
+              <button id="expandVideo">全屏</button>
+            </div>
           </div>
           </div>
           <div class="transport">
@@ -114,7 +118,6 @@
         <div class="panel-header">
           <span>双语逐字稿</span>
           <div style="display:flex;gap:6px;">
-            <button id="toggleZhBtn" style="padding:3px 9px;font-size:12px;">仅显示英文</button>
             <button class="icon-btn" aria-label="关闭逐字稿" onclick="togglePanel('transcript', false)">✕</button>
           </div>
         </div>
@@ -403,7 +406,7 @@ let activeId = 1, showZh = true, rightTab = 'explain';
       if(!c){el('teacherBody').textContent='请加载本视频对应的字幕。';el('overlayEn').textContent=el('overlayZh').textContent='';return}
       if (c) {
         document.getElementById("overlayEn").textContent = c.enPlain || "";
-        document.getElementById("overlayZh").textContent = (showZh && c.zh) ? c.zh : "";
+        document.getElementById("overlayZh").textContent = c.zh || "";
       }
       if (rightTab === 'explain') {
         document.getElementById("teacherBody").innerHTML = `
@@ -439,7 +442,6 @@ let activeId = 1, showZh = true, rightTab = 'explain';
       showZh = !showZh;
       document.body.classList.toggle('english',!showZh);
       this.textContent = showZh ? "仅显示英文" : "显示双字幕";
-      renderStudy();
     };
 
     renderStudy();initCourses();
