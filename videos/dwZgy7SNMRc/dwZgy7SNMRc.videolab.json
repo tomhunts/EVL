@@ -1,0 +1,343 @@
+{
+  "format": "videolab/1",
+  "videoId": "dwZgy7SNMRc",
+  "title": "The Virus We Almost Beat",
+  "url": "https://www.youtube.com/watch?v=dwZgy7SNMRc",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 3000,
+      "en": "No one is safe if polio returns.",
+      "zh": "如果脊髓灰质炎卷土重来，谁都不该掉以轻心。",
+      "note": "polio 是 poliomyelitis 的日常简称。开场用警示语气指出公共卫生风险，不是说人人的风险都相同。",
+      "vocabs": [
+        {
+          "word": "if polio returns",
+          "meaning": "如果脊髓灰质炎回来",
+          "example": "The documentary asks what might happen if polio returns."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 3000,
+      "endMs": 8000,
+      "en": "This highly contagious virus spreads through human feces or contaminated food and water.",
+      "zh": "这种传染性很强的病毒可经粪口途径传播，也可能通过受污染的食物和水传播。",
+      "note": "highly 是程度副词。contagious 强调可在人群间传播，不等于所有感染都会出现重症。",
+      "vocabs": [
+        {
+          "word": "highly contagious",
+          "meaning": "传染性很强",
+          "example": "The textbook describes measles as highly contagious."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 8000,
+      "endMs": 11000,
+      "en": "It enters through your mouth, infecting your throat and intestines,",
+      "zh": "它从口腔进入，感染咽喉和肠道，",
+      "note": "infecting 引出进入之后发生的事，说明前半句，并非另一个独立句子。",
+      "vocabs": [
+        {
+          "word": "infecting your throat and intestines",
+          "meaning": "感染咽喉和肠道",
+          "example": "The lesson explains how viruses can affect the throat and intestines."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 11000,
+      "endMs": 14000,
+      "en": "where it multiplies silently before slipping into your bloodstream.",
+      "zh": "在那里悄悄增殖，然后进入血液。",
+      "note": "multiply 在生物语境指数量增多；silently 强调早期可能没有明显表现。",
+      "vocabs": [
+        {
+          "word": "multiplies silently",
+          "meaning": "悄悄增殖",
+          "example": "In the illustration, the infection multiplies silently before symptoms appear."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 14000,
+      "endMs": 18000,
+      "en": "Polio usually causes no symptoms, but in about 1% of cases,",
+      "zh": "多数感染者通常没有症状，但按影片的说法，约 1% 的感染中，",
+      "note": "about 表近似。影片讲的是侵袭神经系统的比例；WHO 另给出约每 200 例感染有一例造成不可逆瘫痪，二者终点不同。",
+      "vocabs": [
+        {
+          "word": "in about 1% of cases",
+          "meaning": "在大约百分之一的病例中",
+          "example": "In about 1% of cases, the instrument requires a second reading."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 18000,
+      "endMs": 21000,
+      "en": "it invades the nervous system and destroys motor neurons,",
+      "zh": "病毒会侵入神经系统，破坏运动神经元，",
+      "note": "motor 在这里表示与肌肉运动相关，不是发动机。neurons 指神经元。",
+      "vocabs": [
+        {
+          "word": "motor neurons",
+          "meaning": "运动神经元",
+          "example": "Motor neurons carry signals that help muscles move."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 21000,
+      "endMs": 25000,
+      "en": "causing paralysis or even death when breathing muscles fail.",
+      "zh": "导致瘫痪；如果呼吸肌失去功能，甚至可能死亡。",
+      "note": "fail 在身体机能的语境表示不能正常工作，不是失败于考试。",
+      "vocabs": [
+        {
+          "word": "breathing muscles fail",
+          "meaning": "呼吸肌失去功能",
+          "example": "The article describes why it is serious when breathing muscles fail."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 25000,
+      "endMs": 28000,
+      "en": "What makes polio so dangerous is that it hides.",
+      "zh": "脊髓灰质炎危险的一点在于，它不容易被察觉。",
+      "note": "What makes ... 引导主语从句；is that ... 介绍真正要强调的原因。",
+      "vocabs": [
+        {
+          "word": "what makes polio so dangerous",
+          "meaning": "使脊髓灰质炎如此危险的因素",
+          "example": "What makes winter driving so dangerous is the ice you cannot see."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 28000,
+      "endMs": 30000,
+      "en": "Most people show zero or flu-like symptoms,",
+      "zh": "多数人没有症状，或只有类似流感的症状。",
+      "note": "-like 表与某物相似，描述表现，不说明病因就是流感病毒。",
+      "vocabs": [
+        {
+          "word": "flu-like symptoms",
+          "meaning": "类似流感的症状",
+          "example": "The clinic asked patients with flu-like symptoms to call ahead."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 30000,
+      "endMs": 35000,
+      "en": "and its long incubation period of up to 35 days can make you infectious for weeks",
+      "zh": "它的潜伏期最长可到 35 天，感染者也可能在数周内具有传染性，",
+      "note": "潜伏期是从感染到出现症状的时间，和有传染性的时段是不同指标。影片的最长时间不是典型时间。",
+      "vocabs": [
+        {
+          "word": "incubation period",
+          "meaning": "潜伏期",
+          "example": "The researchers estimated the incubation period separately from symptom duration."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 35000,
+      "endMs": 37000,
+      "en": "while unknowingly infecting others.",
+      "zh": "在不知情的情况下传给别人。",
+      "note": "unknowingly 强调本人不知情；while 把无明显症状与仍可能传播接在一起。",
+      "vocabs": [
+        {
+          "word": "unknowingly infecting others",
+          "meaning": "不知情地传给别人",
+          "example": "People sometimes pass on common infections unknowingly."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 37000,
+      "endMs": 44000,
+      "en": "In the 1980s, it paralyzed over 350,000 children each year across 125 countries.",
+      "zh": "按影片的说法，20 世纪 80 年代，125 个国家每年有 35 万多儿童因此瘫痪。",
+      "note": "across 强调范围。WHO 的历史基准是 1988 年、超过 125 个流行国家估计约 35 万例，口径比旁白写法更具体。",
+      "vocabs": [
+        {
+          "word": "across 125 countries",
+          "meaning": "遍及 125 个国家",
+          "example": "The survey compared households across 125 countries."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 44000,
+      "endMs": 46000,
+      "en": "But we fought back.",
+      "zh": "但我们开始反击。",
+      "note": "fought 是 fight 的过去式；这里是描述公共卫生行动的比喻。",
+      "vocabs": [
+        {
+          "word": "fought back",
+          "meaning": "反击；开始反制",
+          "example": "The community fought back by restoring the damaged wetlands."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 46000,
+      "endMs": 52000,
+      "en": "Crowdfunded vaccines and a global campaign eliminated two out of three wild polio strains.",
+      "zh": "募资支持的疫苗接种和全球行动，消灭了三种野生脊灰病毒中的两种。",
+      "note": "out of 把分子放回全部样本中。此处专指野生病毒类型，不是所有脊灰相关病毒都已消失。",
+      "vocabs": [
+        {
+          "word": "two out of three",
+          "meaning": "三个之中的两个",
+          "example": "Two out of three reviewers chose the simpler design."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 52000,
+      "endMs": 55000,
+      "en": "Paralysis cases dropped by 99.9%,",
+      "zh": "瘫痪病例数下降了 99.9%，",
+      "note": "drop by 后跟变化幅度，drop to 才跟变化后的水平。具体基于哪一年与何种统计口径需区分。",
+      "vocabs": [
+        {
+          "word": "dropped by 99.9%",
+          "meaning": "下降了百分之九十九点九",
+          "example": "The error rate dropped by 50 percent after the change."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 55000,
+      "endMs": 58000,
+      "en": "and the last wild strain is cornered in just two countries.",
+      "zh": "最后一种野生病毒的持续地方性传播，已经被压缩到两个国家。",
+      "note": "corner 在这里用作动词；两国指野生病毒的地方性持续传播，并不排除别处偶尔检出或发生输入病例。",
+      "vocabs": [
+        {
+          "word": "is cornered",
+          "meaning": "被逼到很有限的范围",
+          "example": "In the story, the detective is cornered in a narrow hallway."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 58000,
+      "endMs": 61000,
+      "en": "But it doesn't take much for polio to make a comeback.",
+      "zh": "但脊髓灰质炎要卷土重来，并不需要太多条件。",
+      "note": "comeback 可用于人或事物再次出现；这里体现先接近消除、后有反弹的风险。",
+      "vocabs": [
+        {
+          "word": "make a comeback",
+          "meaning": "卷土重来；再度出现",
+          "example": "Vinyl records made a comeback among younger listeners."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 61000,
+      "endMs": 66000,
+      "en": "When vaccination rates drop, weakened vaccine strains can circulate, mutate,",
+      "zh": "如果疫苗覆盖率下降，口服减毒疫苗来源的毒株可能在低免疫人群中持续流行并发生变异，",
+      "note": "WHO 把这类罕见现象与覆盖不足的人群联系起来；不是说接种率高会增加这种风险。",
+      "vocabs": [
+        {
+          "word": "vaccination rates drop",
+          "meaning": "疫苗接种率下降",
+          "example": "Public health teams monitor where vaccination rates drop."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 66000,
+      "endMs": 69000,
+      "en": "and in rare cases cause paralysis again.",
+      "zh": "并在极少数情况下再次造成瘫痪。",
+      "note": "rare 限定发生频率；此处强调不应把少数情况当成接种的一般结果。",
+      "vocabs": [
+        {
+          "word": "in rare cases",
+          "meaning": "在少数罕见情况下",
+          "example": "In rare cases, the software may ask for a second restart."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 69000,
+      "endMs": 73000,
+      "en": "Polio has already been found in sewage samples in countries previously free of it,",
+      "zh": "一些曾消除脊灰的国家，已在污水监测中检出相关病毒；",
+      "note": "free of 表没有某物，it 指脊灰；环境监测阳性不等于同时出现临床瘫痪病例。",
+      "vocabs": [
+        {
+          "word": "previously free of it",
+          "meaning": "此前没有这种病的",
+          "example": "The report describes an area previously free of it."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 73000,
+      "endMs": 76000,
+      "en": "and some have even seen fresh paralysis cases.",
+      "zh": "有些国家甚至出现了新的瘫痪病例。",
+      "note": "fresh 在这里是新的、近期的，不是食品意义上的新鲜。",
+      "vocabs": [
+        {
+          "word": "fresh paralysis cases",
+          "meaning": "新出现的瘫痪病例",
+          "example": "The bulletin records fresh cases separately from older reports."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 76000,
+      "endMs": 79000,
+      "en": "That's why this fight isn't over.",
+      "zh": "所以，抗击脊灰还没有结束。",
+      "note": "fight 延续前文的比喻，具体指维持免疫接种、公共卫生监测与防控。",
+      "vocabs": [
+        {
+          "word": "this fight isn't over",
+          "meaning": "这场斗争还没结束",
+          "example": "The cleanup has begun, but this fight isn't over."
+        }
+      ]
+    }
+  ],
+  "titleZh": "我们差一点就消灭了脊灰病毒",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "生命科学",
+  "publishedAt": "2026-02-11",
+  "importedAt": "2026-12-20T03:53:16+08:00"
+}
