@@ -3,171 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VideoLab — 双语精学</title>
+  <title>EVL — 双语精学</title>
+  <link rel="stylesheet" href="./journal.css?v=1">
   <style>
-    :root {
-      --bg: #fafafa;
-      --surface: #ffffff;
-      --surface-soft: #f4f4f5;
-      --border: #e4e4e7;
-      --text: #18181b;
-      --text-2: #3f3f46;
-      --muted: #71717a;
-      --primary: #2563eb;
-      --primary-hover: #1d4ed8;
-      --primary-soft: #eff6ff;
-      --amber-soft: #fef3c7;
-      --amber-text: #92400e;
-      --emerald: #059669;
-      --emerald-soft: #ecfdf5;
-      --radius: 12px;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif;
-      background: radial-gradient(circle at 15% 10%, #eff6ff 0%, #f8fafc 45%, #f1f5f9 100%);
-      color: var(--text);
-      height: 100vh;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    header {
-      height: 58px;
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-      padding: 0 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      position: sticky;
-      top: 0;
-      z-index: 30;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 17px;
-      cursor: pointer;
-    }
-    .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--primary); }
-    .brand span.sub { font-size: 12px; color: var(--muted); font-weight: 500; }
-    button {
-      cursor: pointer;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text-2);
-      padding: 6px 12px;
-      border-radius: 8px;
-      font-size: 13px;
-      font-weight: 500;
-      transition: all 0.15s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-    button:hover { background: var(--surface-soft); color: var(--text); }
-    button.icon-btn { border-color: transparent; background: transparent; padding: 4px 7px; color: var(--muted); }
-    button.icon-btn:hover { background: var(--surface-soft); color: var(--text); }
-
-    .view { display: none; flex: 1; min-height: 0; overflow: hidden; }
-    .view.active { display: flex; flex-direction: column; }
-
-    /* 首页 */
-    .home-container { max-width: 1120px; width: 100%; margin: 0 auto; padding: 36px 24px; }
-    .home-header { margin-bottom: 24px; }
-    .home-header h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.5px; margin-bottom: 6px; }
-    .home-header p { font-size: 14px; color: var(--muted); }
-
-    .video-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 22px; }
-    .video-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      overflow: hidden;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-      max-width: 380px;
-    }
-    .video-card:hover { border-color: #93c5fd; transform: translateY(-4px); box-shadow: 0 14px 28px -6px rgba(37, 99, 235, 0.14); }
-    .card-thumb { height: 195px; position: relative; overflow: hidden; background: #0f172a; }
-    .card-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
-    .video-card:hover .card-thumb img { transform: scale(1.05); }
-    .card-play-btn {
-      position: absolute; inset: 0; margin: auto; width: 48px; height: 48px;
-      border-radius: 50%; background: rgba(15, 23, 42, 0.72); backdrop-filter: blur(4px);
-      color: #fff; display: grid; place-items: center; font-size: 16px; opacity: 0; transition: opacity 0.2s ease;
-    }
-    .video-card:hover .card-play-btn { opacity: 1; }
-    .card-duration {
-      position: absolute; bottom: 10px; right: 10px; background: rgba(15, 23, 42, 0.8);
-      color: #fff; font-size: 11px; padding: 2px 7px; border-radius: 6px; font-family: monospace;
-    }
-    .card-body { padding: 16px 18px; flex: 1; display: flex; flex-direction: column; }
-    .card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
-    .lvl-badge { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: var(--primary-soft); color: var(--primary); }
-    .card-title { font-size: 16px; font-weight: 700; line-height: 1.45; margin-bottom: 8px; }
-    .card-desc { font-size: 13px; color: var(--muted); line-height: 1.55; margin-bottom: 16px; flex: 1; }
-    .card-meta { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); padding-top: 12px; border-top: 1px solid var(--surface-soft); }
-
-    /* 精学页 */
-    .study-subbar {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 8px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 13px;
-    }
-    .study-workspace {
-      flex: 1;
-      display: flex;
-      padding: 14px 20px;
-      height: calc(100vh - 104px);
-      overflow: hidden;
-    }
-    .panel {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      min-width: 240px;
-      min-height: 0;
-    }
-    .panel.hidden { display: none; }
-
-    .resizer {
-      width: 12px; cursor: col-resize; display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-    }
-    .resizer.hidden { display: none; }
-    .resizer::after { content: ""; width: 3px; height: 32px; border-radius: 99px; background: #d4d4d8; transition: all 0.15s ease; }
-    .resizer:hover::after { background: var(--primary); height: 52px; }
-
-    .panel-header {
-      padding: 11px 16px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 13.5px;
-      font-weight: 600;
-    }
-    .panel-body { flex: 1; overflow-y: auto; padding: 14px 16px; min-height: 0; }
-
-    .sub-tools { display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; padding:6px; font-size:13px; }
-    .sub-tools input { width:110px; vertical-align:middle; }
     #stage.expanded {
       position:fixed; inset:0; z-index:9999; background:black; color:white;
       display:flex; flex-direction:column; --sub-base:clamp(20px,2vw,38px);
@@ -204,103 +42,53 @@
     }
     .video-sub-overlay .zh { color: #fde68a; font-size: .9em; margin-top: 2px; }
 
-    .cue-item { padding: 12px 14px; border-radius: 10px; border: 1px solid transparent; margin-bottom: 6px; cursor: pointer; }
-    .cue-item:hover { background: var(--bg); }
-    .cue-item.active { background: var(--primary-soft); border-color: #bfdbfe; }
-    .cue-time { font-size: 11px; color: var(--muted); font-family: monospace; margin-bottom: 4px; }
-    .cue-en { font-size: 15px; line-height: 1.65; margin-bottom: 4px; }
-    .cue-zh { font-size: 13.5px; color: var(--muted); }
-    .inline-word { background: var(--amber-soft); color: var(--amber-text); padding: 1px 5px; border-radius: 4px; font-weight: 600; }
-
-    .tab-switch { display: flex; gap: 4px; background: var(--surface-soft); padding: 3px; border-radius: 8px; }
-    .tab-btn { padding: 4px 10px; font-size: 12px; border-radius: 6px; border: none; background: transparent; color: var(--muted); }
-    .tab-btn.active { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,0.06); }
-
-    .speak-btn {
-      padding: 3px 9px; font-size: 12px; border-radius: 999px;
-      background: var(--primary-soft); color: var(--primary); border: none; font-weight: 600;
-    }
-    .vocab-card, .quiz-card { border: 1px solid var(--border); border-radius: 10px; padding: 12px; margin-bottom: 12px; }
-    .quiz-opt {
-      display: block; width: 100%; text-align: left; margin-top: 8px; padding: 8px 12px;
-      border-radius: 8px; border: 1px solid var(--border); background: var(--surface); font-size: 13px;
-    }
-    .quiz-opt.correct { background: var(--emerald-soft); border-color: var(--emerald); color: #065f46; }
-    .quiz-opt.wrong { background: #fef2f2; border-color: #ef4444; color: #991b1b; }
-  .english .cue-zh,.english #overlayZh,[hidden]{display:none!important}
-    @media(max-width:1150px){#videoPanel{width:40%!important}#teacherPanel{width:30%!important}}
-    @media(max-width:850px){.study-workspace{flex-direction:column;overflow:auto}#videoPanel,#teacherPanel,#transcriptPanel{width:100%!important;flex:none!important;height:390px}.resizer{display:none}header,.study-subbar{flex-wrap:wrap;height:auto}}
-    #homeView { overflow-y:auto; }
-    .filters,#pager {display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:22px 0 16px}
-    .filters select,.filters input {font:inherit;font-size:14px;color:var(--text);background:white;border:1px solid var(--border);padding:10px 12px;border-radius:10px;min-width:0}
-    .filters input {margin-left:auto;width:min(100%,300px)}
-    #pager {justify-content:center;font-size:14px}
-    #pager button:disabled {opacity:.45;cursor:default}
-    #notice {color:#b45309;overflow-wrap:anywhere}
-    .video-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
-    .video-card {text-align:left;align-items:stretch;padding:0;white-space:normal;max-width:none;gap:0;font-weight:400;overflow-wrap:anywhere}
-    .card-thumb {aspect-ratio:16/9;height:auto}
-    .card-top,.card-meta {color:var(--muted);font-size:12px;gap:6px;flex-wrap:wrap}
-    .card-title {font-size:18px;margin-bottom:4px}
-    .card-meta b {color:var(--primary)}
-    @media(max-width:940px){.video-grid {grid-template-columns:repeat(2,minmax(0,1fr))}.filters input {margin-left:0}}
-    @media(max-width:640px){.video-grid {grid-template-columns:1fr}.home-container {padding:22px 14px}.filters {gap:6px}.filters input {width:100%}header {flex-wrap:wrap;height:auto;padding:10px;gap:8px}.header-actions {flex-wrap:wrap}.header-actions button {font-size:11px;padding:5px}}
-    </style>
+  </style>
 </head>
 <body>
 
   <header>
-    <div class="brand" onclick="goHome()">
-      <div class="brand-dot"></div>
-      EVL
-      <span class="sub">双语精学</span>
-    </div>
+    <button class="brand" onclick="goHome()" aria-label="EVL 首页"><svg width="34" height="32" viewBox="0 0 34 32" fill="currentColor" aria-hidden="true"><path d="M1 3h7v26H1zM12 3l21 13-21 13v-8l9-5-9-5z"/></svg>EVL</button>
+    <nav id="libraryNav" aria-label="课程来源">
+      <button data-source="site" aria-pressed="true">公开课程</button>
+      <button data-source="local" aria-pressed="false">本地课程</button>
+    </nav>
+    <input id="search" type="search" placeholder="搜索课程或频道" aria-label="搜索课程或频道">
+    <button id="back" onclick="goHome()" hidden>← 返回课程库</button>
+    <span id="byline" hidden></span>
   </header>
-
-  <!-- 首页 -->
-  <div id="homeView" class="view active">
-    <div class="home-container">
-      <div class="home-header">
-        <h1>双语视频库</h1>
-        <div class="filters">
-          <select id="source" aria-label="课程来源"><option value="site">全部公开课程</option><option value="local">本地课程</option></select>
-          <select id="category" aria-label="视频分类"></select>
-          <select id="year" aria-label="发布年份"></select>
-          <input id="search" type="search" placeholder="搜索中英文标题或发布人" aria-label="搜索中英文标题或发布人">
-        </div>
-        <p id="status" role="status"></p>
-        <p id="notice" role="alert"></p>
+  <main id="homeView" class="view active">
+    <div class="container">
+      <p id="notice" role="alert"></p>
+      <section id="feature" hidden></section>
+      <div class="filters">
+        <h2 id="listTitle">最新收录</h2>
+        <select id="category" aria-label="视频分类"></select>
+        <select id="year" aria-label="发布年份"></select>
+        <span id="status" role="status"></span>
       </div>
-      <div class="video-grid" id="homeVideoGrid"></div>
+      <div id="homeVideoGrid"></div>
       <nav id="pager" aria-label="视频分页" hidden>
         <button id="prev">上一页</button><span id="pageNum"></span><button id="next">下一页</button>
       </nav>
     </div>
-  </div>
+  </main>
 
   <!-- 精学页 -->
   <div id="studyView" class="view">
     <div class="study-subbar">
-      <div style="display:flex;align-items:center;gap:12px;">
-        <button onclick="goHome()">← 返回课程库</button>
-        <strong>双语精学</strong>
-      </div>
-      <div style="display:flex;gap:8px;">
+      <strong>双语精学</strong>
+      <span id="progress"></span>
+      <div class="restore">
         <button id="restoreTranscriptBtn" style="display:none;" onclick="togglePanel('transcript', true)">+ 打开逐字稿</button>
         <button id="restoreTeacherBtn" style="display:none;" onclick="togglePanel('teacher', true)">+ 打开精讲/自测</button>
       </div>
     </div>
 
     <div class="study-workspace">
-      <section class="panel" id="videoPanel" style="width: 560px; flex-shrink: 0;">
-        <div class="panel-header">
-          <span>视频播放</span><small id="seekStatus" role="status" style="color:var(--primary)"></small>
-          <span style="font-size:11px;color:var(--muted);font-weight:400;">可拖动右侧边框调宽</span>
-        </div>
-        <div class="panel-body">
+      <section id="videoPanel">
           <div id="stage">
           <div class="video-iframe-wrap">
-            <iframe id="ytPlayer" src="https://www.youtube.com/embed/fEjvSbI_PT4?enablejsapi=1&amp;fs=0&amp;playsinline=1" allow="fullscreen 'none'"></iframe>
+            <iframe title="YouTube 视频" id="ytPlayer" src="https://www.youtube.com/embed/fEjvSbI_PT4?enablejsapi=1&amp;fs=0&amp;playsinline=1" allow="fullscreen 'none'"></iframe>
             <div class="video-sub-overlay" id="videoSubOverlay">
               <div id="overlayEn"></div>
               <div class="zh" id="overlayZh"></div>
@@ -312,45 +100,48 @@
             <button id="expandVideo">全屏</button>
           </div>
           </div>
-          <div style="display:flex;gap:8px;">
-            <button onclick="speakText(cues.find(x=>x.id===activeId)?.enPlain||'')" style="flex:1;justify-content:center;">🔊 朗读当前选中句</button>
+          <div class="transport">
+            <button id="previousCue">上一句</button>
+            <button id="repeat" aria-pressed="false">↻ 单句循环</button>
+            <button id="nextCue">下一句</button>
+            <button onclick="speakText(cues[activeId-1]?.enPlain||'')">朗读原句</button>
           </div>
-        </div>
+          <small id="seekStatus" role="status"></small>
       </section>
+      <div class="resizer" id="resizer1" title="拖动调整栏宽"></div>
 
-      <div class="resizer" id="resizer1"></div>
-
-      <section class="panel" id="transcriptPanel" style="flex: 1;">
+      <section class="panel" id="transcriptPanel">
         <div class="panel-header">
-          <span>双语逐字稿（点击句子可切换精讲）</span>
+          <span>双语逐字稿</span>
           <div style="display:flex;gap:6px;">
             <button id="toggleZhBtn" style="padding:3px 9px;font-size:12px;">仅显示英文</button>
-            <button class="icon-btn" onclick="togglePanel('transcript', false)">✕</button>
+            <button class="icon-btn" aria-label="关闭逐字稿" onclick="togglePanel('transcript', false)">✕</button>
           </div>
         </div>
         <div class="panel-body" id="transcriptList"></div>
       </section>
 
-      <div class="resizer" id="resizer2"></div>
 
-      <section class="panel" id="teacherPanel" style="width: 390px; flex-shrink: 0;">
+
+      <section class="panel" id="teacherPanel">
         <div class="panel-header">
           <div class="tab-switch">
             <button class="tab-btn active" id="tabExplain" onclick="switchRightTab('explain')">逐句精讲</button>
             <button class="tab-btn" id="tabQuiz" onclick="switchRightTab('quiz')">理解自测</button>
           </div>
-          <button class="icon-btn" onclick="togglePanel('teacher', false)">✕</button>
+          <button class="icon-btn" aria-label="关闭精讲" onclick="togglePanel('teacher', false)">✕</button>
         </div>
         <div class="panel-body" id="teacherBody"></div>
       </section>
     </div>
   </div>
 
-  <script src="./courses.js?v=2"></script><script src="./import.js?v=3"></script>
+  <script src="./courses.js?v=4"></script><script src="./import.js?v=3"></script>
   <script>
+    const el=id=>document.getElementById(id);
     let ytPlayer = null;
     let currentVideoId = "fEjvSbI_PT4";
-    let pendingVideoId = null;
+    let pendingVideoId = null, previewOnly=false;
 
     let studying = false;
     let pendingSeek = null;
@@ -361,12 +152,12 @@
       el('seekStatus').textContent = '';
     }
 
-    function selectCue(id) {
+    function selectCue(id,center=false) {
       const cue = cues.find(c => c.id === id);
       if (!cue || !studying) return;
       clearSeek();
       activeId = id;
-      renderStudy(false);
+      renderStudy(center);
       pendingSeek = {start:cue.start, end:cue.end, sent:0, attempts:0};
       el('seekStatus').textContent = '等待跳转 · ' + cue.time.slice(0,8);
       // Coalesce rapid clicks without delaying the transcript or notes.
@@ -377,7 +168,8 @@
       clearTimeout(seekTimer);
       if (!ready || !studying) return;
       if (pendingVideoId) {
-        ytPlayer.loadVideoById({videoId:pendingVideoId, startSeconds:pendingSeek?.start ?? 0});
+        if(previewOnly && !pendingSeek) ytPlayer.cueVideoById(pendingVideoId);
+        else ytPlayer.loadVideoById({videoId:pendingVideoId, startSeconds:pendingSeek?.start ?? 0});
         pendingVideoId = null;
       } else if (pendingSeek) {
         ytPlayer.seekTo(pendingSeek.start, true);
@@ -388,6 +180,15 @@
         pendingSeek.attempts++;
       }
     }
+
+    let repeating = false;
+    function setRepeat(value) {
+      repeating = value;
+      el('repeat').setAttribute('aria-pressed', String(value));
+    }
+    el('repeat').onclick = () => setRepeat(!repeating);
+    el('previousCue').onclick = () => selectCue(activeId-1,true);
+    el('nextCue').onclick = () => selectCue(activeId+1,true);
 
     function followPlayer() {
       if (!studying || !ready) return;
@@ -408,6 +209,11 @@
           return;
         }
         clearSeek();
+      }
+      const cue = cues[activeId-1];
+      if (repeating && cue && now >= cue.end && ytPlayer.getPlayerState() === 1) {
+        selectCue(activeId);
+        return;
       }
       syncAt(now);
     }
@@ -437,27 +243,42 @@
       window.speechSynthesis.speak(u);
     }
 
-    function loadVideoSafe(vid) {
-      if (!vid || vid === currentVideoId) return;
+    function loadVideoSafe(vid,preview) {
+      if (!vid) return;
+      previewOnly=preview;
       currentVideoId = vid;
       if (ready && ytPlayer && typeof ytPlayer.loadVideoById === 'function') {
-        ytPlayer.loadVideoById(vid);
+        if(preview) ytPlayer.cueVideoById(vid);
+        else ytPlayer.loadVideoById(vid);
       } else {
         pendingVideoId = vid;
       }
     }
 
-    function openStudy(vid = "fEjvSbI_PT4", title = "双语精学") {
+    function openStudy(vid = "fEjvSbI_PT4", title = "双语精学", preview=false) {
       document.querySelector(".study-subbar strong").textContent = title;
       clearSeek();
       studying = true;
-      loadVideoSafe(vid);
+      setRepeat(false);
+      setHeader(true);
+      togglePanel('teacher',true);
+      togglePanel('transcript',true);
+      document.querySelector('.study-workspace').scrollTop=0;
+      loadVideoSafe(vid,preview);
       cues=lessons.get(vid)||[];activeId=cues[0]?.id||0;transcriptRendered=false;
-      renderStudy();document.getElementById('transcriptList').scrollTop=0;
+      switchRightTab('explain');
       document.getElementById("homeView").classList.remove("active");
       document.getElementById("studyView").classList.add("active");
+      el('transcriptList').scrollTop=0;
+      workspace.scrollTop=0;
+      if(preview) el('transcriptPanel').scrollIntoView({block:'nearest'});
+    }
+    function setHeader(study) {
+      el('libraryNav').hidden = el('search').hidden = study;
+      el('back').hidden = el('byline').hidden = !study;
     }
     function goHome() {
+      setHeader(false);
       studying = false;
       clearSeek();
       if (pendingVideoId) {
@@ -470,50 +291,25 @@
     }
 
     function togglePanel(name, show) {
-      const tPanel = document.getElementById('transcriptPanel');
-      const aPanel = document.getElementById('teacherPanel');
-      const vPanel = document.getElementById('videoPanel');
-      document.getElementById(name === 'transcript' ? 'transcriptPanel' : 'teacherPanel').classList.toggle('hidden', !show);
-      document.getElementById(name === 'transcript' ? 'restoreTranscriptBtn' : 'restoreTeacherBtn').style.display = show ? 'none' : 'inline-flex';
-      const tH = tPanel.classList.contains('hidden');
-      const aH = aPanel.classList.contains('hidden');
-      document.getElementById('resizer2').classList.toggle('hidden', tH || aH);
-
-      if (!tH) {
-        tPanel.style.flex = '1';
-        aPanel.style.flex = '0 0 auto';
-        if (!aPanel.style.width) aPanel.style.width = '390px';
-      } else if (!aH) {
-        aPanel.style.flex = '1';
-      }
-      if (tH && aH) vPanel.style.width = '75%';
-      else if (vPanel.style.width === '75%') vPanel.style.width = '560px';
+      el(name+'Panel').classList.toggle('hidden', !show);
+      el(name==='transcript'?'restoreTranscriptBtn':'restoreTeacherBtn').style.display=show?'none':'inline-flex';
     }
 
-    function initResizer(resizerId, leftId, rightId) {
-      const r = document.getElementById(resizerId);
-      let sx, lw, rw;
-      r.addEventListener('mousedown', e => {
-        sx = e.clientX;
-        lw = document.getElementById(leftId).getBoundingClientRect().width;
-        rw = document.getElementById(rightId).getBoundingClientRect().width;
-        const move = ev => {
-          const dx = ev.clientX - sx;
-          if (leftId === 'videoPanel') document.getElementById(leftId).style.width = Math.max(280, lw + dx) + 'px';
-          else document.getElementById(rightId).style.width = Math.max(260, rw - dx) + 'px';
-        };
-        const up = () => { document.removeEventListener('mousemove', move); document.removeEventListener('mouseup', up); };
-        document.addEventListener('mousemove', move);
-        document.addEventListener('mouseup', up);
-      });
-    }
-    initResizer('resizer1', 'videoPanel', 'transcriptPanel');
-    initResizer('resizer2', 'transcriptPanel', 'teacherPanel');
+    const workspace = document.querySelector('.study-workspace');
+    el('resizer1').onpointerdown = event => {
+      const handle = event.currentTarget;
+      handle.setPointerCapture(event.pointerId);
+      handle.onpointermove = e => {
+        const box = workspace.getBoundingClientRect();
+        const fraction = (e.clientX-box.left)/box.width;
+        workspace.style.setProperty('--split', Math.max(36,Math.min(64,100*fraction))+'%');
+      };
+      handle.onlostpointercapture = () => handle.onpointermove=null;
+    };
 
     let cues = [];
 const lessons=new Map();
 let ready=false;
-const el=id=>document.getElementById(id);
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const stage = el('stage'), sizeControl = el('subSize');
 function applySize() {
@@ -577,8 +373,8 @@ let activeId = 1, showZh = true, rightTab = 'explain';
     let transcriptRendered = false;
     function renderTranscriptOnce() {
       document.getElementById("transcriptList").innerHTML = cues.map(c => `
-        <div id="cue-${c.id}" class="cue-item ${c.id === activeId ? 'active' : ''}" onclick="selectCue(${c.id})">
-          <div class="cue-time">${c.time}</div>
+        <div id="cue-${c.id}" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" class="cue-item ${c.id === activeId ? 'active' : ''}" onclick="selectCue(${c.id})">
+          <div class="cue-time">${c.time.slice(c.start<3600?3:0,8)}</div>
           <div class="cue-en">${c.en}</div>
           <div class="cue-zh">${esc(c.zh)}</div>
         </div>
@@ -599,6 +395,10 @@ let activeId = 1, showZh = true, rightTab = 'explain';
       }
 
       const c = cues.find(x => x.id === activeId);
+      el('progress').textContent = '第 '+activeId+' 句 / 共 '+cues.length.toLocaleString()+' 句';
+      el('previousCue').disabled = activeId<=1;
+      el('nextCue').disabled = activeId>=cues.length;
+      el('teacherBody').scrollTop=0;
       el('videoSubOverlay').hidden=!c;
       if(!c){el('teacherBody').textContent='请加载本视频对应的字幕。';el('overlayEn').textContent=el('overlayZh').textContent='';return}
       if (c) {
@@ -610,9 +410,9 @@ let activeId = 1, showZh = true, rightTab = 'explain';
           <div style="background:var(--bg);border-left:3px solid var(--primary);padding:10px 12px;border-radius:0 8px 8px 0;font-size:13.5px;line-height:1.6;margin-bottom:14px;">
             <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
               <strong>语境点拨</strong>
-              <button class="speak-btn" onclick="speakText(cues.find(x=>x.id===activeId).enPlain)">🔊 朗读原句</button>
+              <button class="speak-btn" onclick="speakText(cues.find(x=>x.id===activeId).enPlain)">▷ 朗读原句</button>
             </div>
-            ${c.note}
+            ${c.note.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')}
           </div>
           ${c.vocabs.map(v => `
             <div class="vocab-card">
@@ -620,13 +420,13 @@ let activeId = 1, showZh = true, rightTab = 'explain';
                 <div>
                   <strong style="color:var(--primary);font-size:15px;">${v.word}</strong>
                   <span style="font-size:12px;color:var(--muted);margin-left:6px;">${v.phonetic}</span>
-                  <button class="speak-btn" style="margin-left:4px;" onclick="speakText(this.parentElement.querySelector('strong').textContent)">🔊 发音</button>
+                  <button class="speak-btn" style="margin-left:4px;" onclick="speakText(this.parentElement.querySelector('strong').textContent)">▷ 发音</button>
                 </div>
               </div>
               <div style="font-size:13.5px;margin-bottom:6px;">${v.meaning}</div>
               <div style="font-size:12.5px;color:var(--muted);background:var(--bg);padding:6px 10px;border-radius:6px;display:flex;justify-content:space-between;align-items:center;">
                 <span>例：${esc(v.example)}</span>
-                <button class="speak-btn" onclick="speakText(this.previousElementSibling.textContent.slice(2))">🔊</button>
+                <button class="speak-btn" onclick="speakText(this.previousElementSibling.textContent.slice(2))">朗读</button>
               </div>
             </div>
           `).join("")}

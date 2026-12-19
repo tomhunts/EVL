@@ -67,11 +67,11 @@ async function loadCatalog() {
       } catch(error) { errors.push('第 '+(i+1)+' 项：'+error.message); }
     }
     if (errors.length) el('notice').textContent=errors.join(' / ');
-    if (el('source').value==='site') refreshFilters();
+    if (librarySource==='site') refreshFilters();
   } catch(error) { el('notice').textContent='清单加载失败：'+error.message; }
 }
 function libraryItems(){
-  return Array.from((el('source').value==='site'?catalog:localCourses).values());
+  return Array.from((librarySource==='site'?catalog:localCourses).values());
 }
 function refreshFilters(){
   const items=libraryItems();
@@ -79,11 +79,18 @@ function refreshFilters(){
     el(id).replaceChildren(new Option(label,''),...Array.from(new Set(values.filter(Boolean)),v=>new Option(v,v)));
   }
   options('category','全部分类',items.map(v=>v.category).sort());
-  options('year','发布年份',items.map(v=>v.publishedAt.slice(0,4)).sort().reverse());
+  options('year','全部年份',items.map(v=>v.publishedAt.slice(0,4)).sort().reverse());
   renderHomeGrid(1);
 }
+let librarySource='site';
 function setupLibrary(){
-  el('source').onchange=()=>{el('search').value='';refreshFilters()};
+  const tabs=document.querySelectorAll('[data-source]');
+  for(const tab of tabs) tab.onclick=()=>{
+    librarySource=tab.dataset.source;
+    for(const item of tabs) item.setAttribute('aria-pressed',String(item===tab));
+    el('search').value='';
+    refreshFilters();
+  };
   el('category').onchange=el('year').onchange=el('search').oninput=()=>renderHomeGrid(1);
   el('prev').onclick=()=>renderHomeGrid(libraryPage-1);
   el('next').onclick=()=>renderHomeGrid(libraryPage+1);
@@ -93,38 +100,67 @@ function renderHomeGrid(page){
   selection++;
   const category=el('category').value,year=el('year').value,q=el('search').value.trim().toLowerCase();
   const matches=libraryItems().filter(v=>(!category||v.category===category) &&
-    v.publishedAt.startsWith(year) && [v.titleEn,v.titleZh,v.publisher].join(' ').toLowerCase().includes(q))
+    v.publishedAt.startsWith(year) && [v.titleEn,v.titleZh,v.shortTitle,v.publisher].join(' ').toLowerCase().includes(q))
     .sort((a,b)=>(Date.parse(b.uploadedAt)||0)-(Date.parse(a.uploadedAt)||0));
   const pages=Math.max(1,Math.ceil(matches.length/pageSize));
   libraryPage=Math.min(pages,Math.max(1,page));
   const start=(libraryPage-1)*pageSize;
-  el('status').textContent=matches.length?'共 '+matches.length+' 个视频 · 最新上传优先':'暂无符合条件的视频';
+  const filtered=!!(q||category||year);
+  const visible=matches.slice(start,start+pageSize);
+  const featured=librarySource==='site' && !filtered && libraryPage===1 && visible.length;
+  el('feature').hidden=!featured;
+  if(featured) renderFeature(visible.shift());
+  el('listTitle').textContent=filtered?'筛选结果':librarySource==='site'?'最新收录':'本地课程';
+  el('status').textContent=matches.length?'共 '+matches.length+' 门课':filtered?'没有匹配的课程':'暂无课程';
   el('pager').hidden=pages===1;
   el('prev').disabled=libraryPage===1;
   el('next').disabled=libraryPage===pages;
   el('pageNum').textContent=libraryPage+' / '+pages;
   el('homeView').scrollTop=0;
-  el('homeVideoGrid').replaceChildren(...matches.slice(start,start+pageSize).map(v=>{
+  el('homeVideoGrid').replaceChildren(...visible.map(v=>{
     const card=document.createElement('button');
     card.className='video-card';
-    card.innerHTML=`<span class="card-thumb"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt=""><span class="card-play-btn">▶</span></span>
-      <span class="card-body">
-        <span class="card-top"><span class="lvl-badge">${esc(v.category)}</span>${v.publishedAt?esc(v.publishedAt.slice(0,10))+' 发布':''}</span>
-        <span class="card-title">${esc(v.titleZh||v.titleEn)}</span>
-        <span class="card-desc" lang="en">${v.titleZh?esc(v.titleEn):''}</span>
-        <span class="card-meta"><span>${esc(v.publisher)}</span><b>进入精学 →</b></span>
-      </span>`;
-    card.onclick=async()=>{
-      const token=++selection;
-      el('notice').textContent='正在加载字幕和精讲…';
-      try {
-        const rows=v.rows || prepareCourse(await fetchLesson(v.id));
-        if(token!==selection)return;
-        lessons.set(v.id,rows);
-        el('notice').textContent='';
-        openStudy(v.id,[v.titleZh,v.titleEn].filter(Boolean).join(' · '));
-      } catch(error) { if(token===selection)el('notice').textContent='课程加载失败：'+error.message; }
-    };
+    card.title=[v.titleZh,v.titleEn,v.publishedAt].filter(Boolean).join(' · ');
+    card.innerHTML=`<img loading="lazy" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="">
+      <span class="category">${esc(v.category)}${sentenceCount(v)}</span>
+      <span class="card-title">${esc(v.shortTitle||v.titleZh||v.titleEn)}</span>
+      <span class="publisher">${esc(v.publisher)}</span>`;
+    card.onclick=()=>studyCourse(v);
     return card;
   }));
+}
+
+function sentenceCount(v){
+  const count=v.rows?.length||v.cueCount;
+  return Number.isInteger(count)?'　/　'+count.toLocaleString()+' 句':'';
+}
+
+function renderFeature(v){
+  const feature=el('feature');
+  feature.innerHTML=`<div>
+    <span class="category">本期精读　 /　 ${esc(v.category)}</span>
+    <h1>${esc(v.shortTitle||v.titleZh)}</h1>
+    <p lang="en">${esc(v.titleEn)}</p>
+    <div class="publisher">${esc(v.publisher)}　 ·　 ${esc(v.category)}${sentenceCount(v)}</div>
+    <div class="actions"><button id="start">▶　开始精读</button><button id="preview">预览逐字稿　↗</button></div>
+    </div><button id="cover" aria-label="开始精读"><img alt="" src="https://i.ytimg.com/vi/${v.id}/maxresdefault.jpg"></button>`;
+  const image=feature.querySelector('img');
+  image.onerror=()=>{ image.onerror=null; image.src='https://i.ytimg.com/vi/'+v.id+'/hqdefault.jpg'; };
+  el('cover').onclick=el('start').onclick=()=>studyCourse(v);
+  el('preview').onclick=()=>studyCourse(v,true);
+}
+
+async function studyCourse(v,preview=false){
+  const token=++selection;
+  el('notice').textContent='正在加载字幕和精讲…';
+  try {
+    const rows=v.rows || prepareCourse(await fetchLesson(v.id));
+    if(token!==selection)return;
+    lessons.set(v.id,rows);
+    el('notice').textContent='';
+    el('byline').textContent=v.publisher+'　 /　 '+v.category;
+    openStudy(v.id,v.shortTitle||v.titleZh||v.titleEn,preview);
+  } catch(error) {
+    if(token===selection)el('notice').textContent='课程加载失败：'+error.message;
+  }
 }
