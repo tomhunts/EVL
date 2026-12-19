@@ -1,0 +1,439 @@
+1
+00:00:00,000 --> 00:00:05,919
+In this video I'm going to push GPT 6.3 Astra well past what it should be
+这期视频，我要让 GPT 6.3 Astra 挑战远超它应有水平的任务。
+
+2
+00:00:05,919 --> 00:00:09,519
+capable of. I'm asking it to build a movie quality
+我要求它做一个电影级别的……
+
+3
+00:00:09,519 --> 00:00:14,880
+recreation of the Death Star. I want it to create a cinematic film scene
+死星复刻。我想让它生成一段有电影感的画面……
+
+4
+00:00:14,880 --> 00:00:18,879
+zooming all the way in from space running through the trench
+镜头从太空一路推进，穿过死星表面的沟槽……
+
+5
+00:00:18,879 --> 00:00:22,240
+then destroying a planet with the super laser.
+最后用超级激光摧毁一颗行星。
+
+6
+00:00:22,240 --> 00:00:26,960
+I'll be comparing 6.3 Astra's Death Star to Fable 5.2
+我会拿 6.3 Astra 的死星和 Fable 5.2 的作品做对比。
+
+7
+00:00:26,960 --> 00:00:30,960
+and spoiler one of these destroyed the other one.
+先剧透一下，其中一个把另一个彻底比下去了。
+
+8
+00:00:30,960 --> 00:00:34,480
+The full prompt is about a page you can pause if you want to take a look
+完整提示词大约有一页，想细看可以暂停。
+
+9
+00:00:34,480 --> 00:00:37,679
+but it's basically saying that I want dramatically
+但核心意思是，我想要的制作目标得远远……
+
+10
+00:00:37,679 --> 00:00:41,600
+more ambition than a 3D scene to view in my browser.
+超过一个只能在浏览器里看的 3D 场景。
+
+11
+00:00:41,600 --> 00:00:45,600
+I want to feel the terrifying scale of this machine.
+我希望能感受到这台大家伙的庞大规模，有种令人害怕的压迫感。
+
+12
+00:00:45,600 --> 00:00:48,719
+I want it built from the ground up in C++
+我要它用 C++ 从零做起。
+
+13
+00:00:48,719 --> 00:00:51,840
+so no modeling software like Blender and no
+所以不能用 Blender 之类的建模软件，也不能用……
+
+14
+00:00:51,840 --> 00:00:55,920
+game engine. The whole thing has to be written in code.
+游戏引擎。整部片都得用代码写出来。
+
+15
+00:00:55,920 --> 00:01:00,560
+I'm giving both Astra and Fable access to their own $15,000
+我给 Astra 和 Fable 各提供一张价值 15,000 美元的……
+
+16
+00:01:00,560 --> 00:01:04,960
+professional graphics card for 20 hours to render their two minute film
+专业显卡，并给它们二十小时渲染各自两分钟的电影……
+
+17
+00:01:04,960 --> 00:01:08,560
+in 4k. They also need to create the soundtrack
+分辨率要到 4K。它们还得制作配乐……
+
+18
+00:01:08,560 --> 00:01:11,760
+and sound effects using synthesized sounds
+和音效，素材包括合成声音……
+
+19
+00:01:11,760 --> 00:01:14,879
+and open source sound libraries they find.
+以及它们找得到的开源声音素材库。
+
+20
+00:01:14,879 --> 00:01:20,079
+For example here's an open source violin recording
+比如，这是一段开源的小提琴录音。
+
+21
+00:01:20,799 --> 00:01:27,200
+and it can be combined with other files in code to make an orchestra sound.
+它可以在代码里和别的文件混合起来，做出管弦乐的效果。
+
+22
+00:01:28,400 --> 00:01:31,840
+I'll be running Astra in the ChatGPT Codex app
+我会在 ChatGPT Codex 应用里运行 Astra……
+
+23
+00:01:31,840 --> 00:01:36,239
+and Fable in the Claude Code app both on max effort.
+在 Claude Code 里运行 Fable，两个都设为最高推理强度。
+
+24
+00:01:36,239 --> 00:01:39,840
+And by the way I know there are probably passionate Gemini neon fans
+顺带一提，我知道大概有不少热情的 Gemini Neon 粉丝……
+
+25
+00:01:39,840 --> 00:01:43,200
+wondering why the heck neon isn't in this comparison.
+在想 Neon 怎么压根没参加这次比较。
+
+26
+00:01:43,200 --> 00:01:46,239
+I have a feeling there's going to be a new Opus model soon
+我有预感，新版 Opus 应该很快就要出了。
+
+27
+00:01:46,239 --> 00:01:50,000
+so if you like this test then please subscribe and I'll do it again
+所以要是喜欢这类测试，欢迎订阅，我会再做一次。
+
+28
+00:01:50,319 --> 00:01:55,200
+with neon versus whatever the next Claude model that comes out is.
+下次就用 Neon 对比届时发布的下一代 Claude。
+
+29
+00:01:55,200 --> 00:02:00,560
+I didn't get them to do this one shot. I started Astra and Fable off at midday
+我没让它们一口气就做完。我中午启动 Astra 和 Fable……
+
+30
+00:02:00,560 --> 00:02:03,439
+and gave them feedback on what they had so far
+然后针对它们当时已经做出来的东西给反馈……
+
+31
+00:02:03,439 --> 00:02:07,599
+at 4pm and 8pm. My feedback was very simple.
+在下午四点和晚上八点各给一次。我的反馈很简单。
+
+32
+00:02:07,599 --> 00:02:11,439
+I pointed out things like visual glitches and flickering that the models
+我指出视觉错乱和画面闪烁之类的问题，模型……
+
+33
+00:02:11,439 --> 00:02:14,240
+can struggle to catch and I pointed out areas where I
+自己有时不容易发现这些，还指出了我……
+
+34
+00:02:14,240 --> 00:02:18,000
+wanted more detail. Then they had all night to finish off
+希望加细节的地方。之后它们有整整一晚来完成……
+
+35
+00:02:18,000 --> 00:02:23,120
+their scene and render it in 4k. Just before we watch both of the scenes
+自己的场景，并渲染成 4K。在看两段成片之前……
+
+36
+00:02:23,120 --> 00:02:27,520
+for a point of reference here you can see a GPT 5.2 Pro
+先给大家一个参照：这是我用 GPT 5.2 Pro……
+
+37
+00:02:27,520 --> 00:02:31,360
+Death Star I created a year ago which these days seems
+一年前做的死星。以今天的眼光看，它好像……
+
+38
+00:02:31,360 --> 00:02:35,360
+shockingly bad.
+糟糕得让人吃惊。
+
+39
+00:02:32,812 --> 00:02:37,852
+These Death Stars have been one of my personal tests that I give new AI models but all year
+制作这些死星一直是我测试新 AI 模型的私房题之一，不过这一整年……
+
+40
+00:02:37,852 --> 00:02:42,972
+they've been struggling as you can see here. I made this one with Fable 5 in June just six
+它们一直表现吃力，大家现在就能看出来。这是我六月用 Fable 5 做的，也就是短短六……
+
+41
+00:02:42,972 --> 00:02:48,651
+months ago and I remember being pretty impressed by this at the time so just remember the
+个月前。当时我记得还觉得挺惊艳，所以先记住……
+
+42
+00:02:48,651 --> 00:02:52,651
+quality of this one when you're looking at the ones from today's models.
+这个作品的质量，再来看今天这些模型做出来的片段。
+
+43
+00:02:53,691 --> 00:02:57,932
+Okay let's watch the Death Star scenes starting with 6.3 Astra.
+好，我们来看死星片段，先看 6.3 Astra 的。
+
+44
+00:02:57,932 --> 00:03:01,212
+I'll play it through without speaking so you get the full experience.
+我会从头到尾播一遍，不插话，好让你完整体验。
+
+45
+00:05:02,812 --> 00:05:16,812
+Okay I'm pretty blown away by that to be honest.
+好吧，说实话，我有点被震撼到了。
+
+46
+00:05:16,974 --> 00:05:22,733
+I kind of want to reiterate how bad the models have been at this Death Star test for the past year.
+我还是想再强调一下，过去一年，这些模型在死星测试里表现有多糟。
+
+47
+00:05:22,733 --> 00:05:26,174
+So to see this level of realism is pretty shocking.
+所以看到现在这个逼真程度，我还挺震惊的。
+
+48
+00:05:26,174 --> 00:05:32,094
+Like on the left here is GPT-5.5 in Codex from April which took 35 minutes.
+比如左边这个，是四月在 Codex 里用 GPT-5.5 做的，花了 35 分钟。
+
+49
+00:05:32,094 --> 00:05:37,693
+And on the right is the first version of 6.3 Astra after 3 hours with no feedback.
+右边是 6.3 Astra 的第一版，跑了三个小时，我没有给任何反馈。
+
+50
+00:05:37,693 --> 00:05:42,094
+The older tests were using Three.js so it's not directly comparable.
+以前的测试用的是 Three.js，所以不能直接拿来比较。
+
+51
+00:05:42,094 --> 00:05:44,894
+But to be honest I think the older ones would have done even worse
+但说实话，我觉得以前的模型可能表现得更差……
+
+52
+00:05:44,894 --> 00:05:48,094
+if they had to build everything from scratch in C++.
+……如果要它们用 C++ 从零开始把一切做出来的话。
+
+53
+00:05:48,094 --> 00:05:53,134
+The hardest part of this test is capturing the feeling of a planet scale machine
+这个测试最难的是拍出一台行星级机器的压迫感……
+
+54
+00:05:53,134 --> 00:05:56,333
+as it zooms in from space down to the surface.
+……镜头要从太空一路推进到它的表面。
+
+55
+00:05:56,333 --> 00:05:59,454
+And I think Astra has done a really good job here.
+我觉得 Astra 这部分做得很好。
+
+56
+00:05:59,454 --> 00:06:03,053
+The planet exploding is obviously much too fast to be realistic
+当然，行星爆炸的速度明显太快，不够真实。
+
+57
+00:06:03,053 --> 00:06:07,934
+but the whole video is only 2 minutes and I did ask for a whole planet to explode
+不过整部短片只有两分钟，而且我确实要求它把一整颗行星炸掉。
+
+58
+00:06:07,934 --> 00:06:10,094
+so it kind of had to do it quickly like this.
+所以它也只能让爆炸这么快发生了。
+
+59
+00:06:10,734 --> 00:06:14,814
+Now let's move on to the Death Star film made by Fable 5.2.
+接下来看 Fable 5.2 做的死星短片。
+
+60
+00:06:14,814 --> 00:06:17,134
+I'll play the whole thing without talking again.
+这次我也会完整播放，中间不解说。
+
+61
+00:06:17,134 --> 00:06:20,734
+I've added chapters to the video if you want to skip ahead to the comparison
+我给视频加了章节，如果你想跳到后面的对比……
+
+62
+00:06:20,734 --> 00:06:22,014
+and how much these cost.
+……以及费用部分。
+
+63
+00:06:22,014 --> 00:06:25,454
+But I think it's worth watching for the comparison with Astra.
+不过我觉得，为了和 Astra 的成片做对比，这段值得看。
+
+64
+00:08:10,207 --> 00:08:40,046
+Okay,
+好。
+
+65
+00:08:40,046 --> 00:08:45,726
+I think Fable did pretty well here, but it's clearly not on the same level as Astra.
+我觉得 Fable 做得不错，但显然还不在 Astra 那个水平。
+
+66
+00:08:45,726 --> 00:08:50,447
+It looks smooth from space, which kind of ruins the sense of scale.
+从太空看它的表面太光滑，有点破坏了那种巨大尺度感。
+
+67
+00:08:50,447 --> 00:08:55,707
+And I especially asked them not to have things flick into detail as they get closer.
+我还特地要求，镜头接近时不要让细节突然蹦出来。
+
+68
+00:08:55,707 --> 00:09:00,366
+And here on Fable's, you can clearly see things render more detail as they get closer, which
+Fable 这版，你明显能看到镜头一靠近，画面才渲染出更多细节，这就……
+
+69
+00:09:00,366 --> 00:09:02,926
+kind of makes it feel like a video game.
+……让画面有点像电子游戏。
+
+70
+00:09:02,926 --> 00:09:06,146
+I think Astra just built a much better renderer.
+我觉得 Astra 做出来的渲染器好多了。
+
+71
+00:09:06,146 --> 00:09:11,186
+They both built the Death Star from scratch, but Astra used the graphics card's own specialist
+两边都是从零建起的死星，不过 Astra 用了显卡自带的专用……
+
+72
+00:09:11,186 --> 00:09:14,286
+software for the lighting, which was within the rules.
+……软件来处理照明，这并没有违反规则。
+
+73
+00:09:14,286 --> 00:09:17,886
+I said they had to build the simulation from scratch, but could use whatever other
+我说的是模拟本身必须从零做，但他们可以用任何其他……
+
+74
+00:09:17,886 --> 00:09:19,666
+software they wanted.
+……想用的软件。
+
+75
+00:09:19,666 --> 00:09:25,407
+Fable wrote its own raytracer in C++ and it wasn't anywhere near film quality.
+Fable 用 C++ 自己写了光线追踪器，但离电影画质还差得远。
+
+76
+00:09:25,407 --> 00:09:29,686
+Fable was about triple the API cost of Astra and used way more tokens, over a
+Fable 的 API 成本大概是 Astra 的三倍，也多用了不少 token，超过了……
+
+77
+00:09:29,686 --> 00:09:35,146
+billion tokens, which is even more than it used to write the joke in my last video.
+……十亿个，比它上期写那个笑话用的还多。
+
+78
+00:09:35,166 --> 00:09:39,646
+Fable's ships were really similar to the actual Star Wars ones, but Astra's were much
+Fable 的飞船很像《星球大战》里的原版，而 Astra 的要……
+
+79
+00:09:39,646 --> 00:09:43,487
+more original and I was expecting this to be the other way around.
+……原创得多。我本来以为结果会反过来。
+
+80
+00:09:43,487 --> 00:09:47,526
+Usually Fable is the one that's quite scared of copyright stuff.
+通常 Fable 才是那个对版权问题相当谨慎的。
+
+81
+00:09:47,526 --> 00:09:52,066
+One small touch I did like from Fable's was seeing the city lights on the planet.
+Fable 这版有个小细节我倒是挺喜欢：能看到行星上的城市灯光。
+
+82
+00:09:52,066 --> 00:09:57,207
+It gives much more emotional weight to the devastation that is about to come.
+这让即将发生的毁灭在情感上更有分量。
+
+83
+00:09:57,207 --> 00:10:02,446
+The takeaway for me here is the insane acceleration in 3D capabilities in the last
+我最大的感受是，3D 能力的进步速度非常惊人……
+
+84
+00:10:02,446 --> 00:10:03,446
+few months.
+……就在最近几个月。
+
+85
+00:10:03,447 --> 00:10:06,347
+I'd love to know what you guys think of this in the comments.
+我很想在评论区看看你们是怎么想的。
+
+86
+00:10:06,347 --> 00:10:10,887
+Subscribe if you want to see the Neon vs 5.6 Opus version next week or
+如果你想看下周 Neon 对比 5.6 Opus 的版本，就订阅吧，或者……
+
+87
+00:10:10,887 --> 00:10:12,027
+whatever it is.
+……到时不管对比的是哪个版本吧。
+
+88
+00:10:12,027 --> 00:10:13,747
+My name is Sam and thanks for watching.
+我是 Sam，谢谢观看。
