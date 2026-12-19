@@ -1,0 +1,328 @@
+{
+  "format": "videolab/1",
+  "videoId": "UC5Mpc-GQCg",
+  "title": "The Moon’s Invisible Threat",
+  "url": "https://www.youtube.com/watch?v=UC5Mpc-GQCg",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 2000,
+      "en": "Our moon has a silent killer.",
+      "zh": "月球上有个无声的“杀手”。",
+      "note": "这是新闻式比喻，先强调微小而难察觉的危险，再揭晓是月尘。",
+      "vocabs": [
+        {
+          "word": "a silent killer",
+          "meaning": "无声的杀手",
+          "example": "Slow corrosion can be a silent killer for old machinery."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 2000,
+      "endMs": 7000,
+      "en": "When a rocket lands on the moon, its exhaust fires away millions of dust particles from the moon's surface.",
+      "zh": "火箭在月面着陆时，喷出的尾气会把数以百万计的地表尘粒冲飞。",
+      "note": "particle 比 dust 更侧重单个粒子；exhaust 在这里指推进装置喷出的尾气。",
+      "vocabs": [
+        {
+          "word": "dust particles",
+          "meaning": "尘埃颗粒",
+          "example": "Dust particles became visible in the beam of light."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 7000,
+      "endMs": 12000,
+      "en": "They could even fly for hundreds of kilometers into space, dashing through anything in their path.",
+      "zh": "它们甚至可能飞出数百千米，撞上沿途的物体。",
+      "note": "could 表部分颗粒有这种可能，不是每次着陆的尘埃都会飞同样远。",
+      "vocabs": [
+        {
+          "word": "hundreds of kilometers",
+          "meaning": "数百千米",
+          "example": "The river runs for hundreds of kilometers."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 12000,
+      "endMs": 16000,
+      "en": "A spacecraft parked at the wrong spot could be struck by millions of impacts.",
+      "zh": "停在不合适位置的航天器，可能会遭遇数以百万计的尘粒撞击。",
+      "note": "parked 突出停放状态；这里的 impacts 是尘粒冲击，不是同等数量的陨石撞击。",
+      "vocabs": [
+        {
+          "word": "parked at the wrong spot",
+          "meaning": "停在不合适的位置",
+          "example": "The van was parked at the wrong spot for unloading."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 16000,
+      "endMs": 20000,
+      "en": "But moon dust is not just fast, but also incredibly sharp.",
+      "zh": "但月尘不只速度可能很快，颗粒还非常尖锐。",
+      "note": "速度来自颗粒被扬起时的运动，不是静止的月尘本来就在高速移动。",
+      "vocabs": [
+        {
+          "word": "incredibly sharp",
+          "meaning": "极其尖锐",
+          "example": "Freshly broken glass can be incredibly sharp."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 20000,
+      "endMs": 25000,
+      "en": "For billions of years, meteorite impacts have shattered the lunar surface into ultrafine powder,",
+      "zh": "数十亿年来，陨石撞击把月面物质打成极细的粉末，",
+      "note": "ultra- 表程度超出一般范围；shatter into 表撞碎后形成什么。",
+      "vocabs": [
+        {
+          "word": "ultrafine powder",
+          "meaning": "超细粉末",
+          "example": "The sample broke down into ultrafine powder."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 25000,
+      "endMs": 28000,
+      "en": "melting some of it into razor-sharp glass shards.",
+      "zh": "部分物质还会熔化，形成刀片般锋利的玻璃碎片。",
+      "note": "razor-sharp 是形容极锋利的复合形容词；shard 是破裂后的尖片。",
+      "vocabs": [
+        {
+          "word": "razor-sharp glass shards",
+          "meaning": "锋利如刀片的玻璃碎片",
+          "example": "A broken pane can leave razor-sharp glass shards."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 28000,
+      "endMs": 32000,
+      "en": "With no wind or water to blunt them, every grain is like a tiny knife.",
+      "zh": "没有风和水把它们磨钝，每一粒尘埃就像一把小刀。",
+      "note": "blunt 可作动词，与 sharpen 相反；小刀是对表面棱角的形象说法。",
+      "vocabs": [
+        {
+          "word": "to blunt them",
+          "meaning": "把它们磨钝",
+          "example": "Ordinary use was enough to blunt them over time."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 32000,
+      "endMs": 33000,
+      "en": "And it gets worse.",
+      "zh": "麻烦还不止这些。",
+      "note": "口语常用短句单独做转折，告诉读者后面还有一层风险。",
+      "vocabs": [
+        {
+          "word": "it gets worse",
+          "meaning": "情况还更糟",
+          "example": "We thought the delay was short, but it gets worse."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 33000,
+      "endMs": 38000,
+      "en": "The moon has no atmosphere, so X-ray and UV radiation knock electrons out of atoms on the day side,",
+      "zh": "月球没有像地球那样稠密的大气。在日照面，X 射线和紫外线能让原子失去电子，",
+      "note": "knock A out of B 描述把 A 从 B 中移出。月球有极稀薄的外逸层，影片说的是没有能提供类似地球屏蔽作用的大气。",
+      "vocabs": [
+        {
+          "word": "knock electrons out of atoms",
+          "meaning": "把电子从原子中击出",
+          "example": "The class examined how light can knock electrons out of atoms."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 38000,
+      "endMs": 40000,
+      "en": "leaving the dust positively charged.",
+      "zh": "使尘粒带上正电。",
+      "note": "这里的 leaving ... 表前一条造成的结果；positively 是电荷极性，不是褒义评价。",
+      "vocabs": [
+        {
+          "word": "positively charged",
+          "meaning": "带正电的",
+          "example": "A positively charged particle moves differently in the field."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 40000,
+      "endMs": 45000,
+      "en": "On the night side, solar wind particles add extra electrons, making the dust negatively charged.",
+      "zh": "在夜侧，太阳风中的粒子带来额外电子，使尘粒带负电。",
+      "note": "electrons 带负电。真实月面电荷分布也受当地照明、等离子体环境等影响。",
+      "vocabs": [
+        {
+          "word": "negatively charged",
+          "meaning": "带负电的",
+          "example": "The experiment compares positively and negatively charged particles."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 45000,
+      "endMs": 50000,
+      "en": "As a result, the electrostatic forces are so strong that grains literally levitate.",
+      "zh": "因此，静电力有时能强到让尘粒悬浮。",
+      "note": "levitate 指离开表面悬浮；是否以及悬起多少取决于条件，不能认为整个月面永远罩着尘云。",
+      "vocabs": [
+        {
+          "word": "electrostatic forces",
+          "meaning": "静电力",
+          "example": "Electrostatic forces can make light particles cling to a surface."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 50000,
+      "endMs": 57000,
+      "en": "Clouds of electrified dust hover above the surface and become a serious hazard for eyes and lungs when brought inside a spacecraft.",
+      "zh": "带电尘埃可以在月面上方悬浮。如果被带进航天器，会对眼睛和肺部造成严重风险。",
+      "note": "hazard 指潜在危险源；NASA 也把眼部与呼吸道暴露列入月尘风险评估。",
+      "vocabs": [
+        {
+          "word": "a serious hazard",
+          "meaning": "一种严重危险",
+          "example": "Loose cables can be a serious hazard on a crowded stage."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 57000,
+      "endMs": 59000,
+      "en": "Scientists are still scrambling for fixes.",
+      "zh": "科学家还在抓紧找解决办法。",
+      "note": "scramble for 比 look for 多了紧迫和忙乱的语气。",
+      "vocabs": [
+        {
+          "word": "scrambling for fixes",
+          "meaning": "争分夺秒地寻找解决办法",
+          "example": "The volunteer teams were scrambling for fixes after the storm."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 59000,
+      "endMs": 63000,
+      "en": "One idea is weaving conductive carbon nanotubes that generate a repelling force",
+      "zh": "一种思路是织入导电的碳纳米管，产生排斥力，",
+      "note": "repelling 与 attracting 相对；原片描述的是减轻月尘附着的研究设想。",
+      "vocabs": [
+        {
+          "word": "a repelling force",
+          "meaning": "一种排斥力",
+          "example": "The two magnets created a repelling force when held close together."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 63000,
+      "endMs": 67000,
+      "en": "that can create an electrostatic shield that pushes away charged dust particles.",
+      "zh": "用静电屏障把带电尘粒推开。",
+      "note": "push away 说的是移开尘粒，不是把尘粒销毁。原片没有说技术已经全面投入使用。",
+      "vocabs": [
+        {
+          "word": "pushes away",
+          "meaning": "推开；排斥",
+          "example": "The blade pushes away leaves as it moves forward."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 67000,
+      "endMs": 73000,
+      "en": "Another approach is to melt patches of lunar soil into solid landing pads by using lasers,",
+      "zh": "另一种思路是用激光熔融局部月壤，形成坚固的着陆区，",
+      "note": "pad 在航空航天语境是专门的平坦区域；这是一类在研究的月面设施方案。",
+      "vocabs": [
+        {
+          "word": "solid landing pads",
+          "meaning": "坚固的着陆坪",
+          "example": "The plan includes solid landing pads for future missions."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 73000,
+      "endMs": 77000,
+      "en": "so rockets don't blast clouds of particles into orbit in the first place.",
+      "zh": "这样就能从源头减少火箭把大量尘粒冲入轨道的情况。",
+      "note": "这里强调预防扬尘，而不是出现尘云后再清理。粒子能否入轨仍取决于发射速度和方向。",
+      "vocabs": [
+        {
+          "word": "in the first place",
+          "meaning": "从一开始；从源头",
+          "example": "The new rail is meant to prevent falls in the first place."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 77000,
+      "endMs": 79000,
+      "en": "But until then, we need to be careful.",
+      "zh": "不过在那之前，还是得小心。",
+      "note": "then 指前面提到的解决办法具备应用条件的时候，不是给出具体日期。",
+      "vocabs": [
+        {
+          "word": "until then",
+          "meaning": "在那之前",
+          "example": "The bridge will reopen next week, but until then we need another route."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 79000,
+      "endMs": 84000,
+      "en": "Every landing stirs up clouds of dust that floats, clings, and cuts.",
+      "zh": "每次着陆都可能扬起尘云：尘粒会悬浮、黏附，还会刮伤物体。",
+      "note": "三个短动词并列把全文风险压缩成一句；cling 常和 to 搭配，表示紧紧附着。",
+      "vocabs": [
+        {
+          "word": "floats, clings, and cuts",
+          "meaning": "能悬浮、黏附和割伤",
+          "example": "The demonstration shows how a jagged particle floats, clings, and cuts."
+        }
+      ]
+    }
+  ],
+  "titleZh": "月球上看不见的威胁：月尘",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "宇宙与物理",
+  "publishedAt": "2025-12-18",
+  "importedAt": "2026-12-20T04:26:20+08:00"
+}
