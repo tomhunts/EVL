@@ -1,0 +1,268 @@
+{
+  "format": "videolab/1",
+  "videoId": "Ghy3qRR6kiw",
+  "title": "Touchscreens – How Do They Work?",
+  "url": "https://www.youtube.com/watch?v=Ghy3qRR6kiw",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 2000,
+      "en": "Touchscreens, how do they work?",
+      "zh": "触摸屏究竟是怎么工作的？",
+      "note": "How do ... work? 是询问工作原理的常见问句，不是在问它们是否还能工作。",
+      "vocabs": [
+        {
+          "word": "how do they work",
+          "meaning": "它们怎样工作",
+          "example": "Smart thermostats look simple, but how do they work?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 2000,
+      "endMs": 6000,
+      "en": "Fine conductive layers of horizontal and vertical threads run through the glass of the display,",
+      "zh": "显示器的玻璃组件里，有很细的横向和纵向导电线层，",
+      "note": "conductive 表示材料能够导电。这里画的是电容触控感测层的示意，不代表每种屏幕都把线埋在玻璃内部。",
+      "vocabs": [
+        {
+          "word": "conductive layers",
+          "meaning": "导电层",
+          "example": "The device has two conductive layers separated by an insulator."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 6000,
+      "endMs": 9000,
+      "en": "producing an electric field at each intersection of wires.",
+      "zh": "在导线的每个交点附近形成电场。",
+      "note": "intersection 可指两条线的交点，也可指道路交叉口；这里说的是感测网格的节点。",
+      "vocabs": [
+        {
+          "word": "each intersection",
+          "meaning": "每个交点",
+          "example": "The map marks each intersection along the route."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 9000,
+      "endMs": 11000,
+      "en": "When a fingertip approaches the display,",
+      "zh": "指尖靠近屏幕时，",
+      "note": "approach 作动词可以直接加宾语，不需要再加 to。",
+      "vocabs": [
+        {
+          "word": "a fingertip approaches",
+          "meaning": "一根指尖靠近",
+          "example": "The sensor responds when a fingertip approaches the surface."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 11000,
+      "endMs": 15000,
+      "en": "it distorts the electrical fields of the intersections near the point of touch.",
+      "zh": "它会改变触点附近那些交点的电场。",
+      "note": "point 是位置。distort 在这里指改变原有电场分布，并不是把屏幕的图像变形。",
+      "vocabs": [
+        {
+          "word": "near the point of touch",
+          "meaning": "靠近触点的地方",
+          "example": "The paint wore away near the point of touch."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 15000,
+      "endMs": 19000,
+      "en": "Measurements of the edges of the screen locate the exact position on this invisible grid,",
+      "zh": "屏幕控制器利用测得的变化，在这张看不见的网格上找出触摸的确切位置。",
+      "note": "locate 表确定在哪里。电容触控通常通过网格电容变化推算位置，并不是只量手指到屏幕边缘的距离。",
+      "vocabs": [
+        {
+          "word": "locate the exact position",
+          "meaning": "定位到确切位置",
+          "example": "The direction finder helped them locate the exact position of the beacon."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 19000,
+      "endMs": 22000,
+      "en": "and the software acts accordingly by doing whatever we want it to do.",
+      "zh": "软件再按检测到的动作作出响应，执行对应操作。",
+      "note": "accordingly 指按前一条测得的位置和动作来反应；能触发什么由软件设计决定。",
+      "vocabs": [
+        {
+          "word": "acts accordingly",
+          "meaning": "据此作出相应动作",
+          "example": "The app reads the new setting and acts accordingly."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 22000,
+      "endMs": 25000,
+      "en": "In that way, a touchscreen can act like thousands of buttons",
+      "zh": "这样一来，一块触摸屏就像装了成千上万个按钮，",
+      "note": "act like 强调功能类似，不是在说屏幕里真的排满了机械按键。",
+      "vocabs": [
+        {
+          "word": "act like thousands of buttons",
+          "meaning": "像成千上万个按钮一样工作",
+          "example": "One screen can act like thousands of buttons when the software changes the layout."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 25000,
+      "endMs": 28000,
+      "en": "that detect multiple touches and movements along the screen.",
+      "zh": "能同时检测多个触点，也能跟踪它们在屏幕上的移动。",
+      "note": "multiple 表超过一个；这里不只是接连点两次，而是可以追踪同时或相继发生的触摸。",
+      "vocabs": [
+        {
+          "word": "multiple touches",
+          "meaning": "多个触点；多点触摸",
+          "example": "The drawing app distinguishes multiple touches from a single drag."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 28000,
+      "endMs": 31000,
+      "en": "Although touchscreens changed our lives a lot in the 21st century,",
+      "zh": "触摸屏虽然在 21 世纪才深刻改变了我们的日常生活，",
+      "note": "Although 引导让步，这句话讲普及和影响，下一句才回溯技术出现。",
+      "vocabs": [
+        {
+          "word": "changed our lives",
+          "meaning": "改变了我们的生活",
+          "example": "Video calls changed our lives without replacing every meeting."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 31000,
+      "endMs": 35000,
+      "en": "the technology for touchscreens had already been invented in the 1960s.",
+      "zh": "但相关技术早在 20 世纪 60 年代就已经出现了。",
+      "note": "过去完成时被动，用来说明相对于后来普及，发明先一步发生。不同触控技术并非同时出现。",
+      "vocabs": [
+        {
+          "word": "had already been invented",
+          "meaning": "早就已经被发明了",
+          "example": "By the time the museum opened, the technique had already been invented."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 35000,
+      "endMs": 38000,
+      "en": "It took a few more decades of research and optimization,",
+      "zh": "它又经历了几十年的研究和改进，",
+      "note": "optimization 是持续调整以改善性能，用在技术发展上不意味着已经达到唯一的最优解。",
+      "vocabs": [
+        {
+          "word": "research and optimization",
+          "meaning": "研究与改进",
+          "example": "The prototype still needed research and optimization."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 38000,
+      "endMs": 40000,
+      "en": "a video game console and of course the smartphone",
+      "zh": "还有电子游戏机，以及当然少不了的智能手机，",
+      "note": "console 在这里是游戏主机；这条和前一条一起列出推动普及的技术与产品。",
+      "vocabs": [
+        {
+          "word": "a video game console",
+          "meaning": "一台电子游戏机",
+          "example": "They connected a video game console to the old television."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 40000,
+      "endMs": 43000,
+      "en": "to finally bring it into almost every person's life.",
+      "zh": "才终于进入几乎每个人的生活。",
+      "note": "it 指触摸屏技术；进入生活是普及的比喻，不是说全世界都有同等的接触机会。",
+      "vocabs": [
+        {
+          "word": "bring it into",
+          "meaning": "把它带入",
+          "example": "Good examples can bring it into everyday conversation."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 43000,
+      "endMs": 46000,
+      "en": "It significantly reduced the distance between humans and machines,",
+      "zh": "它明显拉近了人与机器的距离，",
+      "note": "distance 是互动门槛的比喻，不是物理距离。",
+      "vocabs": [
+        {
+          "word": "the distance between humans and machines",
+          "meaning": "人与机器之间的距离",
+          "example": "A clear interface reduces the distance between humans and machines."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 46000,
+      "endMs": 48000,
+      "en": "brought dating down to the movement of a thumb,",
+      "zh": "让人只动一下拇指就能开启约会，",
+      "note": "brought ... down to 把复杂行为缩成很小的动作；这里用约会应用的滑动手势开玩笑。",
+      "vocabs": [
+        {
+          "word": "the movement of a thumb",
+          "meaning": "拇指的一次动作",
+          "example": "The controller responds to the movement of a thumb."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 48000,
+      "endMs": 50000,
+      "en": "and caused toddlers to swipe and pinch windows.",
+      "zh": "也让小孩子对着普通窗户都想滑一滑、捏一捏。",
+      "note": "swipe 通常是单指横向或纵向滑动；pinch 常指两指收拢，用来控制缩放。",
+      "vocabs": [
+        {
+          "word": "swipe and pinch",
+          "meaning": "滑动和双指捏合",
+          "example": "You can swipe and pinch to move around the map."
+        }
+      ]
+    }
+  ],
+  "titleZh": "触摸屏是怎么知道你在点哪里的？",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "科技与工程",
+  "publishedAt": "2025-10-23",
+  "importedAt": "2026-12-20T06:10:05+08:00"
+}
