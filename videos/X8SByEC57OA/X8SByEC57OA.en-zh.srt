@@ -1,0 +1,1319 @@
+1
+00:00:00,000 --> 00:00:06,120
+Hey guys, it's me again, and today we're going to talk a little bit about AI.
+各位好，又是我。今天我们来聊聊 AI。
+
+2
+00:00:06,120 --> 00:00:11,580
+Obviously Astra 6.3 came out very recently, and this kind of opened the door for a lot
+最近 Astra 6.3 刚出来，给很多人打开了大门，
+
+3
+00:00:11,580 --> 00:00:15,280
+of people to get involved with vibe coding, making their own games.
+让大家可以玩起「氛围编程」，自己做游戏。
+
+4
+00:00:15,280 --> 00:00:20,199
+I saw xQc was doing it, obviously LIRIK was getting into it, other people were getting
+我看到 xQc 在玩，LIRIK 也参与进来了，还有不少人
+
+5
+00:00:20,199 --> 00:00:25,320
+into it, so I figured why not jump on the bandwagon and try it myself.
+都在尝试。我想，何不也跟个风，亲自试试？
+
+6
+00:00:25,320 --> 00:00:27,039
+So I did.
+我就真去试了。
+
+7
+00:00:27,039 --> 00:00:28,039
+And you know what?
+你猜怎么着？
+
+8
+00:00:28,039 --> 00:00:32,479
+I learned a lot about it, and I want to talk about that in this video and kind of give,
+我学到了不少，想在这期视频里跟大家聊聊，顺便说说……
+
+9
+00:00:32,479 --> 00:00:35,000
+you know, I've made a lot of videos about AI over the years.
+你也知道，这些年我做过不少聊 AI 的视频。
+
+10
+00:00:35,000 --> 00:00:39,799
+I've talked about AI, I've talked about technology, I've played video games for my whole life,
+我聊过 AI，聊过科技，游戏更是玩了一辈子。
+
+11
+00:00:39,799 --> 00:00:45,399
+and so now to kind of be on the other side, it gave me a little bit of insight and after
+如今换到制作的一边来看，倒也有了些新认识。我
+
+12
+00:00:45,399 --> 00:00:49,560
+playing with it for maybe three or four days, I wanted to talk about kind of how
+摸索了大概三四天，想聊聊
+
+13
+00:00:49,560 --> 00:00:54,519
+that's informed my perspective on what's going to happen with the future of games,
+这段经历怎样改变了我对游戏未来的看法，
+
+14
+00:00:54,520 --> 00:01:00,840
+and how much of a threat is this AI really to developers, and really, I guess, just have
+AI 对开发者究竟构成多大的威胁。说到底，就是想
+
+15
+00:01:00,840 --> 00:01:05,379
+a conversation about my first impressions using AI to make a game.
+聊聊我第一次用 AI 做游戏的感受。
+
+16
+00:01:05,379 --> 00:01:11,560
+So my first impressions really is that it's extremely impressive, and in some ways,
+我的第一印象是，它非常惊艳。有些地方
+
+17
+00:01:11,560 --> 00:01:15,800
+it's retarded, and in other ways, it's brilliant.
+笨得离谱，有些地方又聪明得不得了。
+
+18
+00:01:15,800 --> 00:01:20,560
+And I think that's one of the most uncanny and interesting things about using AI, is
+我觉得用 AI 最奇怪、也最有意思的地方之一就是：
+
+19
+00:01:20,560 --> 00:01:26,079
+that sometimes it's able to just lock in and do exactly what you want, and other times,
+有时它能一下子抓住重点，完全按你想的做；
+
+20
+00:01:26,079 --> 00:01:31,900
+all you want it to do is one specific thing, and it just can't manage to do it just totally
+有时你明明只要它完成一件事，它却就是做不成，
+
+21
+00:01:31,900 --> 00:01:33,320
+through a prompt.
+至少单靠一条提示词做不成。
+
+22
+00:01:33,320 --> 00:01:39,400
+And I think that's really where my understanding kind of started to, like, I guess my awareness
+我想我也就是从这儿开始慢慢明白，
+
+23
+00:01:39,400 --> 00:01:42,960
+of this kind of started to grow, is that I think that what you're going to
+开始留意这件事的。我觉得接下来我们会看到，
+
+24
+00:01:42,960 --> 00:01:46,920
+see happening, and I think especially in the next like six months or so, is
+尤其是未来差不多半年，
+
+25
+00:01:46,920 --> 00:01:50,280
+obviously AI is an incredibly powerful tool.
+AI 显然是个极其强大的工具。
+
+26
+00:01:50,280 --> 00:01:53,040
+Obviously, it's something that everybody is going to be using.
+显然，人人都会用它。
+
+27
+00:01:53,040 --> 00:01:56,200
+It probably is something everybody already is using in one form or another, whether
+说不定大家已经在以某种形式使用了，比如
+
+28
+00:01:56,200 --> 00:02:00,320
+you're using Twitter, and you're using Grok, whether you're using Google, and you're
+在 Twitter 上用 Grok，在 Google 上
+
+29
+00:02:00,320 --> 00:02:04,439
+seeing the AI search result and basing your opinion off of that, or whether you're
+看 AI 生成的搜索结果并据此形成判断，或者
+
+30
+00:02:04,439 --> 00:02:09,439
+actually interfacing with one of the applications themselves, such as ChatGPT, or Claude.
+直接上手 ChatGPT、Claude 之类的应用。
+
+31
+00:02:09,439 --> 00:02:14,159
+So what I think is going to happen is you are going to see a convergence of people
+所以我认为，接下来会有两种能力汇到一起：
+
+32
+00:02:14,159 --> 00:02:20,639
+that are very technologically savvy and also people that have a competency and a fluency
+既懂技术，又熟练掌握 AI，
+
+33
+00:02:20,639 --> 00:02:21,960
+in AI.
+能把 AI 用得很自如。
+
+34
+00:02:21,960 --> 00:02:25,359
+And those are going to be the people that are really going to be able to execute on
+真正能把一个构想做出来的，
+
+35
+00:02:25,359 --> 00:02:30,319
+a vision, because I think that at least for the time being, being able to totally
+是兼具这些能力的人。因为至少眼下，要想完全
+
+36
+00:02:30,319 --> 00:02:36,960
+execute on a game without any level of human interaction or any level of, you
+不用人介入，就把一款游戏做出来，也不需要
+
+37
+00:02:36,960 --> 00:02:42,039
+know, like, debugging and moving things around and at least having an understanding
+调试、调整，甚至不用了解
+
+38
+00:02:42,120 --> 00:02:47,159
+of how the systems of something like Unreal Engine or Blender works, I think that's
+Unreal Engine 或 Blender 之类的系统怎么运作，
+
+39
+00:02:47,159 --> 00:02:48,959
+going to be a little bit farther away.
+我觉得还没那么快。
+
+40
+00:02:48,959 --> 00:02:53,519
+Now, whenever I say farther away, I could mean six months away, and that could be
+不过，我说的「还没那么快」，可能只是半年以后，而且这
+
+41
+00:02:53,519 --> 00:02:54,680
+an overstatement.
+说不定都算说多了。
+
+42
+00:02:54,680 --> 00:02:59,399
+But I think that right now, you know, we're really at no risk of somebody saying
+但眼下我觉得，不太可能有人说一句
+
+43
+00:02:59,399 --> 00:03:03,799
+ChatGPT, make me Elden Ring 2, and they just do it.
+「ChatGPT，给我做个《艾尔登法环 2》」，它就真做出来了。
+
+44
+00:03:03,799 --> 00:03:07,639
+I don't think that's going to happen, at least not in the next couple of weeks
+我不觉得这种事会发生，至少接下来几周
+
+45
+00:03:07,639 --> 00:03:08,399
+or so.
+大概不会。
+
+46
+00:03:08,439 --> 00:03:12,560
+But what I do think is going to happen is that AI, and this is probably the best
+但我觉得会发生的是……这是我目前觉得
+
+47
+00:03:12,560 --> 00:03:16,960
+way that I've found to, like, understand it and communicate it to other people,
+最好理解、也最容易跟别人解释的方式。
+
+48
+00:03:16,960 --> 00:03:21,719
+is that it feels like AI is giving people the ability to, and companies the
+AI 好像让个人，也让公司，能够
+
+49
+00:03:21,719 --> 00:03:26,680
+ability to, instead of divide by the lowest common denominator, to divide by
+不再照着能力最低的那一档来分配工作，
+
+50
+00:03:26,680 --> 00:03:28,599
+the highest common denominator.
+反倒可以照着能力最高的那一档来做。
+
+51
+00:03:28,599 --> 00:03:33,319
+So instead of having all of your low-end coders do all the easy jobs,
+过去是让初级程序员把简单活儿做完；
+
+52
+00:03:33,319 --> 00:03:37,599
+what now you're doing is you're having your high-end coder create agents
+现在是让资深程序员做出智能体，
+
+53
+00:03:37,599 --> 00:03:40,519
+for those low-end coders' jobs to be automated.
+把那些原本给初级程序员的工作自动化。
+
+54
+00:03:40,519 --> 00:03:45,680
+So you have the most experienced and the highest level people that are making
+这样，资历最深、水平最高的人
+
+55
+00:03:45,680 --> 00:03:50,240
+all of the decisions now, and they can do this at scale because of how AI can
+可以做所有决定，而且能把它大规模推广，
+
+56
+00:03:50,240 --> 00:03:51,719
+multiply a workflow.
+因为 AI 能放大整套工作流程的产出。
+
+57
+00:03:51,719 --> 00:03:56,079
+But the concern with that, obviously, and this is the big problem, is that,
+不过，显然也有个很大的隐患。
+
+58
+00:03:56,079 --> 00:03:59,319
+you know, obviously this is great if you're, like, a person that's high up
+对已经身居高位、
+
+59
+00:03:59,319 --> 00:04:02,079
+and is very experienced and has 20 years of experience.
+有二十年经验的人而言，这当然是好事；
+
+60
+00:04:02,079 --> 00:04:06,879
+But if you're an early on person, well, then how do you get into the job
+但如果你刚入行，要怎么进入就业市场？
+
+61
+00:04:06,879 --> 00:04:11,479
+market now because you can't do that because they would just have an AI do
+你没机会做那些活儿，因为 AI 就能替你
+
+62
+00:04:11,479 --> 00:04:12,240
+your job?
+把它们做了。
+
+63
+00:04:12,240 --> 00:04:14,840
+So what is the problem for that down the road?
+那长远来看，问题是什么？
+
+64
+00:04:14,840 --> 00:04:18,199
+Well, how do you get people with 20 years of experience if you're pulling
+如果能让新人迈出头几年那一步的梯子都被抽走了，
+
+65
+00:04:18,199 --> 00:04:21,920
+the ladder up from everybody to even get up to the first five, right?
+以后又从哪儿培养出有二十年经验的人呢？
+
+66
+00:04:21,920 --> 00:04:25,759
+So this is a very interesting problem, and I don't know, I'm sure that
+所以这是个很有意思的问题。我想
+
+67
+00:04:25,759 --> 00:04:28,040
+in human history we've had this problem before.
+人类历史上肯定也碰到过类似情况。
+
+68
+00:04:28,040 --> 00:04:31,399
+I can't quite think of an example off the top of my head, but I do
+我一时想不出例子，不过我确实觉得
+
+69
+00:04:31,399 --> 00:04:35,399
+think this is going to be a manifesting problem that will probably
+这个问题会逐渐显现，
+
+70
+00:04:35,400 --> 00:04:38,280
+become more relevant in the next five years.
+未来五年大概会越来越明显。
+
+71
+00:04:38,280 --> 00:04:42,680
+Now, this is also assuming that there are not some other levels of, you
+当然，这还假设不会出现什么
+
+72
+00:04:42,680 --> 00:04:47,080
+know, ridiculous breakthroughs that allow, you know, even a novice to
+惊人的新突破，让一个新手也能
+
+73
+00:04:47,080 --> 00:04:50,200
+execute at an expert's level.
+干出专家水平。
+
+74
+00:04:50,200 --> 00:04:53,680
+And I'm sure that we're in a world where that eventually will happen.
+我相信，我们最后会走到那一步。
+
+75
+00:04:53,680 --> 00:04:56,960
+That eventually will happen, but I don't know when that eventuality is
+迟早会发生，只是我不知道什么时候，
+
+76
+00:04:56,960 --> 00:04:59,960
+going to be, and I would not bet on that being, like, immediate.
+也不会押注它马上发生。
+
+77
+00:04:59,960 --> 00:05:04,800
+But what I will bet on is that the people that have the convergence of the
+但有件事我是愿意押注的：那些能兼具……
+
+78
+00:05:04,800 --> 00:05:08,520
+vocabulary, like, I think this is one of the things with AI that really
+比如说，掌握专业词汇的人。我觉得用 AI 有一点很有意思，
+
+79
+00:05:08,520 --> 00:05:12,759
+kind of was, you know, it's not really, I think you can predict a lot
+很多事好像是可以预见的，
+
+80
+00:05:12,759 --> 00:05:15,560
+of the things like this, but it's one thing to predict it and talk
+可你能预测、能谈论是一回事，
+
+81
+00:05:15,560 --> 00:05:19,160
+about it, and it's another thing to experience it, obviously.
+亲自体验则是另一回事。
+
+82
+00:05:19,160 --> 00:05:24,560
+So whenever you have the vocabulary like ocular occlusion, ambient
+比如，你能说出遮挡、环境光、
+
+83
+00:05:24,560 --> 00:05:29,280
+lighting, Nanite technology, you know, and all of the different,
+Nanite 技术，以及其他各种
+
+84
+00:05:29,280 --> 00:05:33,879
+like, terminology for how to actually use a piece of software, you
+真正用得上某个软件时需要懂的术语，
+
+85
+00:05:33,879 --> 00:05:39,439
+can direct the AI in a totally, like, you know, mastercrafted, you
+你就能非常精细地指挥 AI，
+
+86
+00:05:39,439 --> 00:05:41,959
+know, I'm hacking into the matrix level.
+感觉像在《黑客帝国》里操控一切。
+
+87
+00:05:41,959 --> 00:05:45,600
+But, like, if you're just saying make it look really good, like it
+但如果你只是说「做得好看一点，像
+
+88
+00:05:45,600 --> 00:05:48,839
+looks like Elden Ring or something, that's probably not going to
+《艾尔登法环》那样」，它大概做不出
+
+89
+00:05:48,839 --> 00:05:52,240
+execute on the vision, at least not in a way that's going to make
+你心里想的效果，至少做不出
+
+90
+00:05:52,240 --> 00:05:54,920
+a product that people are going to be that interested in.
+那种让别人真感兴趣的产品。
+
+91
+00:05:54,920 --> 00:05:58,360
+So I think that really there is going to need to be some level of
+所以我觉得，要做好这件事，
+
+92
+00:05:58,360 --> 00:06:02,800
+technical and I'd say, like, legacy knowledge for this in order to
+还是需要一些技术功底和业内积累下来的知识，
+
+93
+00:06:02,800 --> 00:06:05,240
+really create something that's of high quality.
+才能做出高质量的东西。
+
+94
+00:06:05,240 --> 00:06:08,759
+Now, this legacy knowledge is not impossible to obtain.
+当然，这些前人积累的知识不是学不到。
+
+95
+00:06:08,759 --> 00:06:12,199
+You just look it up on the Internet the same as you do as anything else.
+和查别的东西一样，在网上搜就行。
+
+96
+00:06:12,199 --> 00:06:15,400
+But it's not like you can come into it as somebody who doesn't know
+但你不能一无所知、完全没概念地入场，
+
+97
+00:06:15,400 --> 00:06:19,519
+anything and you have no idea and you can create something that's on
+却指望自己做出来的东西
+
+98
+00:06:19,519 --> 00:06:22,120
+the same level as somebody who really is an expert.
+能和真正的专家一个水平。
+
+99
+00:06:22,120 --> 00:06:27,280
+I think that basically an expert with AI is able to execute at,
+在我看来，专家配上 AI，干起活来可能比
+
+100
+00:06:27,280 --> 00:06:32,080
+like, you know, 50x the time or 10x the time that a novice would
+新手快五十倍、十倍之类的，
+
+101
+00:06:32,079 --> 00:06:34,159
+or even somebody without AI.
+也可能远快过不用 AI 的人。
+
+102
+00:06:34,159 --> 00:06:37,240
+So I think that really it's going to be a force multiplier.
+所以我觉得它主要是一种能力放大器。
+
+103
+00:06:37,240 --> 00:06:40,599
+So when you're like me and you're multiplying by zero,
+像我这种人，假设本事是零，拿它来乘，
+
+104
+00:06:40,599 --> 00:06:43,120
+well, that doesn't really do a whole lot, does it?
+那还是没多大用，对吧？
+
+105
+00:06:43,120 --> 00:06:45,599
+But whenever you give it to somebody who's a real expert that
+但把它给一个实打实的专家，
+
+106
+00:06:45,599 --> 00:06:48,000
+really knows what they're doing, I think that you're going to see
+给真正懂行的人，我觉得你就会看到
+
+107
+00:06:48,000 --> 00:06:49,599
+a lot of really amazing games.
+一大批特别惊艳的游戏。
+
+108
+00:06:49,599 --> 00:06:51,839
+And if you want me to be honest, I think that we've already been
+说实话，我觉得我们已经
+
+109
+00:06:51,839 --> 00:06:52,839
+seeing them.
+看到过这样的游戏了。
+
+110
+00:06:52,839 --> 00:06:56,319
+I think that now it seems like more and more games are just
+现在似乎有越来越多的游戏
+
+111
+00:06:56,319 --> 00:06:58,360
+adding in AI disclosures.
+开始披露自己用过 AI。
+
+112
+00:06:58,400 --> 00:07:02,520
+I think that the recent meta and the, you know, Kling AI, Higgs
+我觉得最近 Meta 的动向，还有 Kling AI、Higgsfield AI、
+
+113
+00:07:02,520 --> 00:07:07,680
+Field AI, ChatGPT Astra 6.3, and these new models,
+ChatGPT 的 Astra 6.3，以及其他新模型，
+
+114
+00:07:07,680 --> 00:07:10,800
+what these new models are doing is that they are breaking the ice.
+都在打破大家原有的成见。
+
+115
+00:07:10,800 --> 00:07:14,080
+It's like it's no longer, you no longer have the ability to say,
+现在你不能再动不动就说：
+
+116
+00:07:14,080 --> 00:07:16,120
+well, this is soulless slop.
+「这就是没灵魂的垃圾。」
+
+117
+00:07:16,120 --> 00:07:19,160
+Whenever, you know, you see the side by side of, you know,
+比如把两个版本摆在一起看，
+
+118
+00:07:19,160 --> 00:07:23,720
+Escanor versus Meliodas in, you know, an AI versus the actual
+同样是艾斯卡诺对战梅利奥达斯，一边是 AI 做的，一边是原动画，
+
+119
+00:07:23,720 --> 00:07:27,680
+animation and the AI just mocks the shit out of it.
+AI 那版直接把原版比下去了。
+
+120
+00:07:27,680 --> 00:07:31,639
+So I think that really we're in a situation where now we're
+所以我觉得，我们现在正在看到一个变化：
+
+121
+00:07:31,639 --> 00:07:36,040
+starting to see AI as an actual value add rather than
+AI 开始被看成确实能增添价值的东西，
+
+122
+00:07:36,040 --> 00:07:39,319
+something that's synonymous with low quality slop.
+而不是低质垃圾的代名词。
+
+123
+00:07:39,319 --> 00:07:41,879
+It's kind of like, and you know, like I'm 36.
+就好比……我今年三十六岁。
+
+124
+00:07:41,879 --> 00:07:43,120
+I'm an old man.
+我这年纪也不小了。
+
+125
+00:07:43,120 --> 00:07:46,160
+And so, you know, when I was growing up, it was the old
+我小时候有个老梗，
+
+126
+00:07:46,160 --> 00:07:47,840
+meme made in China.
+一说「中国制造」，
+
+127
+00:07:47,840 --> 00:07:48,960
+OK, all right.
+大家就会说：「哦，好吧……
+
+128
+00:07:48,960 --> 00:07:50,680
+It's a piece of shit, right?
+那肯定是个破玩意儿，是吧？」
+
+129
+00:07:50,680 --> 00:07:53,079
+Now, if you hear a video game's made in China, you
+可现在听说某款游戏是中国做的，
+
+130
+00:07:53,079 --> 00:07:55,319
+think to yourself, oh, thank God, at least it's going to
+你没准会想：「谢天谢地，起码
+
+131
+00:07:55,319 --> 00:07:56,319
+work, right?
+它跑得起来」，对吧？
+
+132
+00:07:56,319 --> 00:07:59,680
+Phantom Blade Zero, Black Myth Wukong, Where Winds Meet,
+《影之刃零》《黑神话：悟空》《燕云十六声》，
+
+133
+00:07:59,680 --> 00:08:01,000
+Need I Say More.
+还需要我多说吗？
+
+134
+00:08:01,000 --> 00:08:04,639
+And so what I think happens is that obviously this, you
+所以我觉得，随着技术进步、
+
+135
+00:08:04,639 --> 00:08:08,920
+know, pejorative turns into a compliment as the
+产品越来越好，以前的贬义词也会变成夸奖。
+
+136
+00:08:08,920 --> 00:08:11,360
+technology and the products improve.
+就是这么变过来的。
+
+137
+00:08:11,360 --> 00:08:13,399
+And I think that's what's happening with AI.
+我觉得 AI 也正在经历同样的变化。
+
+138
+00:08:13,399 --> 00:08:16,319
+I think that the AI is improving at a dramatic rate.
+AI 进步得特别快，
+
+139
+00:08:16,319 --> 00:08:19,079
+It's getting more people that have never gotten into
+以前从没接触过技术的人，也渐渐有能力
+
+140
+00:08:19,079 --> 00:08:21,039
+technology and ability to.
+参与进来了。
+
+141
+00:08:21,039 --> 00:08:23,199
+And I think that this is another thing is that, you
+我觉得还有一点：
+
+142
+00:08:23,199 --> 00:08:24,839
+know what it really made me be?
+你知道这让我变得怎样了吗？
+
+143
+00:08:24,880 --> 00:08:27,320
+Because I've always, like, I like being a doomer.
+我一向挺喜欢当个悲观派。
+
+144
+00:08:27,320 --> 00:08:27,680
+I do.
+没错。
+
+145
+00:08:27,680 --> 00:08:28,920
+I enjoy being a doomer.
+我就喜欢当个悲观派。
+
+146
+00:08:29,004 --> 00:08:36,883
+But the truth is that AI made me less of a doomer and the reason why is that whenever I was trying to make something with AI I
+但实际上，AI 让我没那么悲观了。因为每次我想用 AI 做点东西，
+
+147
+00:08:37,363 --> 00:08:41,004
+kept running into problems and I kept realizing that I
+我都会撞上问题，然后一次次意识到：
+
+148
+00:08:41,683 --> 00:08:46,883
+There's a solution for this, but I don't know what the solution is because I don't possess the requisite knowledge
+这个问题是有解的，只是我不具备相应的知识，不知道怎么解。
+
+149
+00:08:46,883 --> 00:08:51,563
+I don't have the vocabulary to verbalize what I actually want to see done
+我也没有足够的术语来准确表达自己到底想看到什么。
+
+150
+00:08:51,563 --> 00:08:57,164
+And I don't understand how to use this technology to multiply these efforts with this AI
+我还不知道怎么用好这项技术，让 AI 放大我投入的努力。
+
+151
+00:08:57,644 --> 00:09:02,763
+So what I think it's gonna do like if I imagine myself like I taught myself how to animate whenever I was 12
+所以我想，假如以我自己为例，我十二岁时就自学做动画，
+
+152
+00:09:02,763 --> 00:09:06,763
+I had Macromedia Flash had a pirated version. I used to love doing this, right?
+当时用的是盗版 Macromedia Flash。我以前特别喜欢做这个。
+
+153
+00:09:06,763 --> 00:09:12,763
+And I was really into that I did HTML and I think there's gonna be a lot of young guys out there that are not
+我很投入，还学过 HTML。我想会有许多年轻人，
+
+154
+00:09:12,763 --> 00:09:17,644
+You know, you know, they're not already locked into a career and they're really enthusiastic
+还没被固定在某条职业路线上，而且特别有热情。
+
+155
+00:09:17,924 --> 00:09:22,564
+They have a ton of free time. These are young guys that don't even know what taxes are anymore
+他们有大把空闲，甚至还没到要操心交税的年纪。
+
+156
+00:09:22,604 --> 00:09:27,284
+So they have all the mental energy to figure out every single one of these pieces of terminology
+所以他们可以把精力全用来搞清楚每一个术语：
+
+157
+00:09:27,804 --> 00:09:32,124
+how to execute it how to see it replicated in video games and then how to
+怎么做、去游戏里看它是怎么实现的，再琢磨怎么
+
+158
+00:09:32,363 --> 00:09:38,624
+Create it at scale for themselves and I think that this really is going to act as a equalizer and
+自己批量做出来。我觉得这真的能拉平一些差距，
+
+159
+00:09:38,924 --> 00:09:43,404
+also remove some of the gatekeeping that for example having a lot of
+还能消除一部分原来的门槛。比如原先需要
+
+160
+00:09:43,764 --> 00:09:47,844
+Artistic and I think it's not even artistic style or artistic talent
+大量美术资源。甚至不是说你有没有艺术风格、有没有天赋，
+
+161
+00:09:47,884 --> 00:09:53,004
+I think it's just artistic time like in order to for example draw out an entire
+我觉得更多是时间。举个例子，要把
+
+162
+00:09:53,443 --> 00:09:57,804
+Media space for a whole environment. This is gonna take a really long time
+整个场景所需的素材全画出来，就会花上很久。
+
+163
+00:09:57,804 --> 00:10:02,384
+and so whenever you're an individual and you can't hire a you know,
+当你只有一个人，请不起
+
+164
+00:10:02,604 --> 00:10:08,784
+You know three artists to do this and five voice actors to do something and you know three programmers to do it
+三个美术、五个配音演员、再加三个程序员，
+
+165
+00:10:08,924 --> 00:10:11,964
+Because you're just sitting there in your basement. You can't do anything
+一个人坐在地下室里，什么都做不起来。
+
+166
+00:10:11,964 --> 00:10:16,964
+I think that the ability for that person to effectively be able to do their job
+所以我觉得，如果能让这样的人
+
+167
+00:10:17,524 --> 00:10:20,964
+Through machines is going to be a very very positive thing
+借助机器把活儿做了，那是件非常好的事。
+
+168
+00:10:20,964 --> 00:10:25,604
+I think that it's always really a positive thing think about how many times you used to have to you know
+我觉得我们少依赖别人来办事，总体上是好事。想想过去有多少事
+
+169
+00:10:25,604 --> 00:10:28,804
+rely on somebody else something else in the past and
+非得依赖其他人，或别的东西才能做到。
+
+170
+00:10:29,124 --> 00:10:34,084
+Even for people that are my age imagine what it's like for somebody who's 70 right think about all of the
+不妨想想像我这么大的人，再想想七十岁的人经历过什么。
+
+171
+00:10:35,084 --> 00:10:39,524
+Inconveniences and annoyances in the world that you had to rely on a gatekeeper for you know
+过去有多少麻烦事，都得靠某个中间人才能办。
+
+172
+00:10:39,524 --> 00:10:43,604
+Even for example, they used to bring you milk like the milkman would bring you milk
+打个比方，以前有人专门送奶，送奶工会把奶送到你家。
+
+173
+00:10:43,684 --> 00:10:47,203
+Now you just go to the store and you get milk it's not a big deal
+现在，你自己去商店买就行，没什么大不了的。
+
+174
+00:10:47,203 --> 00:10:49,124
+You don't have a person that does that anymore
+也不再需要有人专门做这件事了。
+
+175
+00:10:49,124 --> 00:10:55,244
+And so the people that really I think care about this technology the people that really care about creation
+所以对于真正关心这项技术、真心想创作的人，
+
+176
+00:10:55,244 --> 00:10:59,244
+I think this is gonna basically open the door wide open for them
+我觉得这等于给他们敞开了大门。
+
+177
+00:10:59,284 --> 00:11:04,404
+it's going to give them the ability to just simply work at scale and to
+他们能把创作规模做起来，
+
+178
+00:11:04,723 --> 00:11:10,043
+realize a vision without a lot of inhibitors and I think that's going to be an incredibly good thing and
+少受很多限制，做出心里想的东西。我觉得这是非常好的事。
+
+179
+00:11:10,683 --> 00:11:14,763
+Overall, I know some people are saying that well that takes jobs away from artists
+当然我知道有人说，这会让美术从业者失去工作。
+
+180
+00:11:14,763 --> 00:11:18,363
+I think that in a lot of cases, you're right. It does and that's unfortunate
+我觉得很多时候他们是对的，确实会，这很遗憾。
+
+181
+00:11:18,363 --> 00:11:22,483
+That's what unfortunate what happens with you know painters whenever photography came out
+就像摄影出现后，画家受到的冲击一样，确实令人遗憾。
+
+182
+00:11:22,523 --> 00:11:29,203
+It was unfortunate what happened with you know, like a lamp bears and people that you know brought around wax for candles
+用上电之前，还有点灯的人，还有给人送蜡烛用蜡的人，
+
+183
+00:11:29,203 --> 00:11:34,323
+Whenever electricity was invented. This is just the this is the natural progression of life
+后来用上电，他们也受到了冲击。变化就是这样发生的。
+
+184
+00:11:34,403 --> 00:11:38,643
+It was unfortunate for blacksmiths whenever horseshoes were no longer required
+马蹄铁不再那么常用，对铁匠来说也很不幸。
+
+185
+00:11:38,804 --> 00:11:45,284
+This is just the way the world is and you know technology and progress and science waits for no man
+但世界就是这样。技术、进步和科学不等任何人，
+
+186
+00:11:45,284 --> 00:11:47,804
+And it definitely waits for no profession
+更不会停下来等某个行业。
+
+187
+00:11:47,844 --> 00:11:54,724
+So you can't expect to see the world retrograde itself in order around to keep your job on life support
+你不可能指望世界倒退，就为了勉强保住你的职位。
+
+188
+00:11:54,724 --> 00:11:59,364
+This is just never going to happen and it never has happened and we can look at the past and you can look at
+这不会发生，以前也没发生过。你可以回过去看看，
+
+189
+00:11:59,364 --> 00:12:04,444
+history when has a person trying to you know regress society and
+历史上什么时候有人想让社会倒退，
+
+190
+00:12:05,083 --> 00:12:06,443
+Basically have
+搞一套
+
+191
+00:12:06,443 --> 00:12:13,083
+degrowth solutions for society when is this ever been seen historically as a good thing or as the resounding
+让社会「去增长」的方案，然后大家觉得那是一件好事，
+
+192
+00:12:13,564 --> 00:12:17,443
+Successful outcome of any event pretty much never right?
+或者后来取得了压倒性的成功？基本没有吧？
+
+193
+00:12:17,564 --> 00:12:23,083
+So I wonder what's gonna happen this time is the thing that happened a thousand times gonna happen or the thing that never
+所以我也想看看这回会怎样：是上演已经发生过无数次的事，
+
+194
+00:12:23,083 --> 00:12:27,364
+Happened going to happen. So, you know again, you you can't really stop this
+还是发生一件从没出现过的事？所以说，你挡不住它。
+
+195
+00:12:27,364 --> 00:12:32,883
+You can't prevent it and I would also make the argument that a lot of these guys that like are in their basement
+你不能阻止它。再说，很多坐在地下室里的人，
+
+196
+00:12:32,883 --> 00:12:34,883
+And they have this idea for a video game
+可能有一个游戏的点子，
+
+197
+00:12:35,684 --> 00:12:39,203
+They have this idea for like an anime this idea for a story
+也可能有个动画或故事的点子。
+
+198
+00:12:39,523 --> 00:12:44,323
+There was never the instance where they would ever get the capital to be able to
+他们原本根本不可能拿到足够的资金，
+
+199
+00:12:44,844 --> 00:12:46,843
+Execute on that vision in the first place
+把那个构想实现。
+
+200
+00:12:46,843 --> 00:12:47,843
+Why is that?
+为什么？
+
+201
+00:12:47,843 --> 00:12:52,523
+Maybe because the idea was really niche and you wouldn't be able to make the money back if you were going through
+可能那个点子太小众，如果走
+
+202
+00:12:52,523 --> 00:12:54,364
+traditional venture capital investment
+传统的风险投资路线，本都收不回来。
+
+203
+00:12:54,364 --> 00:12:58,883
+maybe you would never be able to get a producer that would be willing to distribute the product and
+也可能根本找不到愿意发行这个作品的制作人。
+
+204
+00:12:59,124 --> 00:13:05,484
+All of these problems are inhibitors that prevent us from being able to see more people's visions come to life
+这些都是阻力，让我们见不到更多人的创意变成现实。
+
+205
+00:13:05,484 --> 00:13:13,163
+That's ultimately what it is. And as somebody who you know does genuinely enjoy that it's not necessarily about the process
+归根结底就是这样。像我这种确实喜欢这些作品的人，看重的不一定是过程。
+
+206
+00:13:13,163 --> 00:13:16,364
+I don't care really about the process. I care about the product and
+我其实不太关心过程，我关心成品。
+
+207
+00:13:17,004 --> 00:13:20,403
+I'm a customer. Do I really have an obligation to do anything else?
+我是个消费者，真还有义务多做什么吗？
+
+208
+00:13:20,403 --> 00:13:23,763
+I would say I don't you know, some people look at CGI
+我觉得没有。有人看电脑生成的画面，
+
+209
+00:13:23,804 --> 00:13:29,883
+They see it as inferior to you know, realistic practical effects personally
+觉得它不如实拍特效。就我个人而言，
+
+210
+00:13:29,883 --> 00:13:33,203
+I really don't care that much and I think that a lot of people don't either
+我真的没那么在意，而且我觉得很多人也不太在意。
+
+211
+00:13:33,443 --> 00:13:39,883
+But everything is going to be up to a value proposition in the eyes of the person that's consuming the product
+说到底，还是看消费者觉得这个产品值不值得。
+
+212
+00:13:39,883 --> 00:13:43,364
+And what I'm seeing now with a lot of this new AI
+这阵子我看到的新一轮 AI 狂热，
+
+213
+00:13:43,883 --> 00:13:48,484
+Hysteria is that it is no longer a hysteria in a negative way
+已经不完全是负面意义上的「恐慌」了。
+
+214
+00:13:48,484 --> 00:13:53,524
+It is now a hysteria in it being a zeitgeist. This is now
+它更像是这个时代的一股潮流。现在大家会想：
+
+215
+00:13:53,524 --> 00:14:00,084
+Oh my god, it's actually happening the thing that everybody said was going to happen is obviously happening
+「天哪，之前人人都说会发生的事，原来真的发生了。」
+
+216
+00:14:00,084 --> 00:14:06,404
+It is getting better. It is improving and what does that mean? That means that very clearly now the
+它正在变好，正在进步。那意味着什么？显然，
+
+217
+00:14:06,844 --> 00:14:12,084
+value-add of AI will become evident and I think this will also become more true as
+AI 的附加价值会越来越看得见。我想随着
+
+218
+00:14:12,644 --> 00:14:16,484
+Products come out and they're able to come out with faster updates
+产品陆续发布、更新速度加快，
+
+219
+00:14:16,524 --> 00:14:21,924
+They're able to come out with more comprehensive systems or a more complex game
+能够推出更完整的系统或更复杂的游戏，这会更加明显。
+
+220
+00:14:21,924 --> 00:14:23,004
+and
+还有……
+
+221
+00:14:23,004 --> 00:14:28,524
+Again, the games that are made by you know, only people and that are going to be focused and it's like a hundred percent
+话说回来，那些主打全由人制作、百分之百
+
+222
+00:14:28,524 --> 00:14:32,364
+Human-made I think that you can look at already things that are like that
+人工做出来的游戏，其实也有类似的先例。
+
+223
+00:14:32,364 --> 00:14:38,964
+You still have portraits that are drawn by painters, but that's generally done for people that are like very wealthy
+如今还有人请画家画肖像，但一般是很有钱的人才会这么做。
+
+224
+00:14:39,364 --> 00:14:45,604
+You still have blacksmiths that are made for you know, like that makes horseshoes, but this is probably you know
+也还有做马蹄铁的铁匠，但这大概只剩
+
+225
+00:14:46,244 --> 00:14:53,443
+1,000th of what it used to be and I think that really what's gonna be is it's going to be a consolidation of those different art
+以前的千分之一。我觉得这些不同的艺术
+
+226
+00:14:53,443 --> 00:15:00,284
+Forms and it's going to be a focus on those art forms being a performance of art rather than a career in itself
+形式会集中到更小的领域，更侧重展示手艺，而不是一份普遍的职业。
+
+227
+00:15:00,284 --> 00:15:03,684
+And I know it's unfortunate for a lot of people to lose their job
+我知道很多人失业是不幸的。
+
+228
+00:15:03,684 --> 00:15:04,644
+I think it sucks
+我也觉得这很糟。
+
+229
+00:15:04,644 --> 00:15:10,164
+But think about how many other times in history this has happened and also AI won't be the last time either
+可想想类似的事在历史上发生过多少回，AI 也不是最后一次。
+
+230
+00:15:10,164 --> 00:15:12,164
+It's gonna happen again after this too
+以后还会再发生。
+
+231
+00:15:12,244 --> 00:15:17,443
+So the truth is that you know, it might even happen with me right could happen with AI influencers
+说不定连我也逃不过，比如出了 AI 网红。
+
+232
+00:15:17,443 --> 00:15:18,884
+Maybe this video is AI, right?
+没准这条视频就是 AI 做的呢，对吧？
+
+233
+00:15:18,884 --> 00:15:25,804
+So, um, you know, it's actually made me being able to use AI and trying it myself has actually made me incredibly more
+说真的，能亲手试着用 AI，让我对媒体的未来，
+
+234
+00:15:26,804 --> 00:15:33,364
+enthusiastic incredibly more optimistic and incredibly more hopeful for the future of media and especially video games
+尤其是游戏的未来，热情多了，也更乐观、更有希望了。
+
+235
+00:15:33,724 --> 00:15:40,164
+Because what I'm seeing now is that the person that would have never had the capital to execute on a vision the person who?
+因为现在，那些过去永远拿不到资金实现构想的人，
+
+236
+00:15:40,164 --> 00:15:46,124
+Would have never had the opportunity to execute on some vision that they have and this person lives in Brazil
+那些原来没有机会实现自己想法的人，可能住在巴西，
+
+237
+00:15:46,124 --> 00:15:50,404
+There's impossibly, you know, they live in, you know, Africa or something like that
+也可能在非洲，或者世界上其他什么地方，
+
+238
+00:15:50,404 --> 00:15:55,384
+But they've got a really cool idea for a video game and they're able to execute and they're able to do that now
+他们有一个特别酷的游戏点子，现在就能真的做出来。
+
+239
+00:15:55,384 --> 00:16:00,364
+With AI and I think that's an amazing thing. I think it's a truly tremendous and beautiful thing
+靠的就是 AI。我觉得这太棒了，实在是件了不起又美好的事。
+
+240
+00:16:00,364 --> 00:16:02,284
+it's an amazing thing and
+真的很棒，而且……
+
+241
+00:16:02,284 --> 00:16:07,204
+You know the the sloppers and oh, it's AI slop. It's slop. It's slop
+你知道，有些人老说：「这是 AI 垃圾。就是垃圾，垃圾。」
+
+242
+00:16:07,364 --> 00:16:11,823
+Yeah, I've seen a lot of things that are made by humans that are also slop too, right?
+可我见过很多人亲手做的东西，也一样是垃圾，对吧？
+
+243
+00:16:11,823 --> 00:16:17,004
+I don't think that slop is exclusive to AI. So again after seeing it myself
+低质量又不是 AI 专属的。亲自试过以后，
+
+244
+00:16:17,043 --> 00:16:20,643
+I'm very confident that you know, really the convergence of
+我更确信，真正有用的组合是：
+
+245
+00:16:21,283 --> 00:16:22,984
+institutional knowledge and
+把组织里积累下来的经验、
+
+246
+00:16:22,984 --> 00:16:31,564
+legacy information and having a you know background in something like, you know graphic design or you know 3d rendering etc
+前人留下的知识，再加上平面设计、三维渲染这一类背景，
+
+247
+00:16:31,564 --> 00:16:36,263
+And you know just understanding how to use the technology as a game dev with a game devs
+以及懂得怎样站在游戏开发者的角度用这项技术，把这些……
+
+248
+00:16:36,263 --> 00:16:37,333
+basically
+基本上……
+
+249
+00:16:37,333 --> 00:16:44,313
+The skill set a game dev would have this person now is able to operate effectively at a multiplicative level
+一个游戏开发者本来就有的本领，现在可以成倍地发挥出来。
+
+250
+00:16:44,733 --> 00:16:51,092
+Whereas a you know random idiot. You know yeah sure you can make something silly, but you're probably not going to make a masterpiece
+换成一个不懂行的人，当然也能做出个搞笑玩意儿，但大概做不出杰作。
+
+251
+00:16:51,453 --> 00:16:58,573
+But I think that's going to give somebody who starts off making something silly the frustration that they need to motivate themselves
+不过我觉得，刚开始随手做出点东西的人，遇到挫折后反而可能有动力，
+
+252
+00:16:58,813 --> 00:17:03,573
+To educate themselves to inform themselves and to work harder to maybe one day in the future
+去学习、去查资料、去更努力地练。也许将来的某一天，
+
+253
+00:17:03,893 --> 00:17:08,533
+Actually be the one that makes that masterpiece, and I think that the less barriers to entry to that the better
+做出那件杰作的就是他。所以入门门槛越低，我觉得越好。
+
+254
+00:17:08,533 --> 00:17:14,333
+And I think that's what the internet's done with education and hopefully that's what AI is going to be able to do with creation
+互联网已经为教育做到了这一点，希望 AI 对创作也能起到同样的作用。
+
+255
+00:17:14,412 --> 00:17:18,853
+So that's the way I feel about it. I have never been more optimistic about video games
+这就是我的感受。我从没像现在这样对游戏的未来乐观。
+
+256
+00:17:18,853 --> 00:17:20,853
+I've never been more positive about it
+从来没有这么看好过。
+
+257
+00:17:20,853 --> 00:17:26,613
+And I really want to make a video and share my thoughts on this because as somebody who's talked about it forever
+我确实想做期视频分享这些想法，因为我以前没少聊这件事，
+
+258
+00:17:26,613 --> 00:17:30,493
+I thought it would be interesting to see what would be like on the other side
+也觉得站到制作的一边，会是个挺有意思的体验。
+
+259
+00:17:30,693 --> 00:17:34,573
+Actually try it out and see it for myself, and so that's the way that I feel about it
+真正上手试一试，亲眼看看。我试过以后，这就是我的感受。
+
+260
+00:17:34,573 --> 00:17:40,213
+It was exceeding my expectations in terms of what my optimism truly is after seeing it
+实际体验超出了我的预期，连我自己都没想到会变得这么乐观。
+
+261
+00:17:40,213 --> 00:17:43,772
+So that's the way I feel about it. Let me know what you think in the comments
+以上就是我的感受。你们怎么想，欢迎在评论区说说。
+
+262
+00:17:43,772 --> 00:17:46,052
+Have you felt about the content and everything about it?
+你们看这些内容有什么感受？
+
+263
+00:17:46,052 --> 00:17:52,133
+It's been really funny to see all the clips and everything so that's about all I've got so thank you all so much
+大家剪出来的那些片段挺好笑的。我就说到这儿，谢谢大家
+
+264
+00:17:52,133 --> 00:17:55,933
+For watching I really appreciate it, and I'll see you all in the next one peace
+收看，非常感谢。下期再见，拜拜。
