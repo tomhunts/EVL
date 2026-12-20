@@ -1,0 +1,3463 @@
+{
+  "format": "videolab/1",
+  "videoId": "yiw6_JakZFc",
+  "title": "Can YOU Fix Climate Change?",
+  "url": "https://www.youtube.com/watch?v=yiw6_JakZFc",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 6000,
+      "en": "Never before in human history have we been richer, more advanced, more powerful.",
+      "zh": "在人类历史上，我们从未像今天这样富裕、先进而强大。",
+      "note": "否定短语放句首引起倒装，所以 have 提到主语前；这是旁白对全球总体的概括，并非人人都更富裕。",
+      "vocabs": [
+        {
+          "word": "Never before in human history",
+          "meaning": "人类历史上从未有过",
+          "example": "Never before in human history has this fictional city hosted so many guests."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 6000,
+      "endMs": 11000,
+      "en": "And yet we feel overwhelmed in the face of rapid climate change.",
+      "zh": "可面对快速的气候变化，我们仍感到难以招架。",
+      "note": "用于引出面临的困难或压力，比字面站在某物面前更抽象。",
+      "vocabs": [
+        {
+          "word": "in the face of",
+          "meaning": "面对；在……面前",
+          "example": "The team stayed calm in the face of repeated delays."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 11000,
+      "endMs": 14000,
+      "en": "It seems simple on the surface.",
+      "zh": "表面上看，它似乎很简单。",
+      "note": "on the surface 表初步印象，暗示深入观察后可能发现不同。",
+      "vocabs": [
+        {
+          "word": "on the surface",
+          "meaning": "表面上；乍看之下",
+          "example": "On the surface, it looks like a simple scheduling problem."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 14000,
+      "endMs": 18000,
+      "en": "Greenhouse gases trap energy from the sun and transfer it to our atmosphere.",
+      "zh": "简单地说，温室气体让部分热量更难散到太空，使大气升温。",
+      "note": "原片把它说成留住热量；较准确地说，温室气体吸收并重新发射地表向外发出的红外辐射。",
+      "vocabs": [
+        {
+          "word": "Greenhouse gases",
+          "meaning": "温室气体",
+          "example": "The diagram shows how greenhouse gases affect outgoing infrared radiation."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 18000,
+      "endMs": 21000,
+      "en": "This leads to warmer winters, harsher summers.",
+      "zh": "这会使冬季总体变暖，也会让夏季的酷热更难熬。",
+      "note": "warmer 与 harsher 是并列比较级；这里只讲宽泛趋势，不表示每个地区每年都如此。",
+      "vocabs": [
+        {
+          "word": "warmer winters, harsher summers",
+          "meaning": "更暖的冬季、更难熬的夏季",
+          "example": "The model compares scenarios with warmer winters, harsher summers."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 21000,
+      "endMs": 24000,
+      "en": "Dry places become drier and wet places wetter.",
+      "zh": "有些原本干燥的地方会更干，有些湿润的地方会更湿。",
+      "note": "这里省了与前半共享的 become；这只是地区水循环变化的概括，不能套用到每个地区或季节。",
+      "vocabs": [
+        {
+          "word": "wet places wetter",
+          "meaning": "湿润的地方更湿",
+          "example": "The reviewer treats wet places wetter as only a rough shorthand."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 24000,
+      "endMs": 30000,
+      "en": "Countless ecosystems will die while the rising oceans swallow coasts and the cities we build on them.",
+      "zh": "许多生态系统将面临严重损失，海平面上升也会威胁沿海地区，以及我们建在那里的城市。",
+      "note": "them 回指 coasts；swallow 是海岸遭淹没的画面化表达，实际影响也取决于地区、时间和防护。",
+      "vocabs": [
+        {
+          "word": "the cities we build on them",
+          "meaning": "我们建在其上的城市",
+          "example": "The exhibition pairs coastal maps with the cities we build on them."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 30000,
+      "endMs": 34000,
+      "en": "So why don't we just, like, prevent all of that?",
+      "zh": "那我们干脆把这些都阻止，不就行了吗？",
+      "note": "all of that 回指一整段；口语 like 在此是缓冲词，不是“喜欢”。",
+      "vocabs": [
+        {
+          "word": "prevent all of that",
+          "meaning": "阻止刚才所说的一切",
+          "example": "Would changing one rule really prevent all of that?"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 34000,
+      "endMs": 37000,
+      "en": "Well, it's complicated.",
+      "zh": "嗯，没那么简单。",
+      "note": "well 引出回应时略有保留；整句用于把明显看似简单的设问引向细节。",
+      "vocabs": [
+        {
+          "word": "it's complicated",
+          "meaning": "情况很复杂；没那么简单",
+          "example": "I'd like a quick answer, but it's complicated."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 37000,
+      "endMs": 42000,
+      "en": "The public debate about stopping rapid climate change often focuses on a few key features,",
+      "zh": "公众在讨论怎样遏制气候快速变化时，往往会盯着少数常见议题，",
+      "note": "focus on 表把注意力放在某处；often 表常见倾向，并非囊括所有讨论。",
+      "vocabs": [
+        {
+          "word": "focuses on a few key features",
+          "meaning": "着眼于几个关键方面",
+          "example": "The tour focuses on a few key features of the building."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 42000,
+      "endMs": 45000,
+      "en": "like coal plants, cars or burping cows.",
+      "zh": "比如燃煤电厂、汽车，或者打嗝的牛。",
+      "note": "plant 在此指工业设施，不是植物；“打嗝的牛”是用幽默方式提到畜牧排放。",
+      "vocabs": [
+        {
+          "word": "coal plants",
+          "meaning": "燃煤电厂",
+          "example": "The map compares regions that rely on coal plants with other areas."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 45000,
+      "endMs": 48000,
+      "en": "And so the solutions are often simplistic.",
+      "zh": "因此，提出的办法也常把问题想得太简单。",
+      "note": "simplistic 比 simple 多了“忽略复杂因素”的批评意味；often 并不表示所有办法都如此。",
+      "vocabs": [
+        {
+          "word": "the solutions are often simplistic",
+          "meaning": "解决办法往往过于简单化",
+          "example": "The author argues that the solutions are often simplistic."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 48000,
+      "endMs": 52000,
+      "en": "Rows of solar panels, biking to work, something-something sustainability.",
+      "zh": "比如铺一排排太阳能板、骑车上班，再说些可持续发展之类的话。",
+      "note": "rows of 描写成排布置；something-something 是故意含糊略过后面的说法，带一点调侃。",
+      "vocabs": [
+        {
+          "word": "Rows of solar panels",
+          "meaning": "一排排太阳能板",
+          "example": "Rows of solar panels were visible from the train."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 52000,
+      "endMs": 56000,
+      "en": "And a huge talking point is personal responsibility.",
+      "zh": "还有一个常被反复提起的话题：个人责任。",
+      "note": "talking point 可指被反复谈起的议题，不一定是结论；huge 表关注度高。",
+      "vocabs": [
+        {
+          "word": "a huge talking point",
+          "meaning": "一个备受热议的话题",
+          "example": "The proposed timetable became a huge talking point."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 56000,
+      "endMs": 60000,
+      "en": "How you should change your lifestyle to prevent rapid climate change,",
+      "zh": "也就是你该怎样调整生活方式，以应对快速的气候变化。",
+      "note": "lifestyle 概括日常行为和消费方式；这是原片提出要讨论的问题，而非已给出的统一要求。",
+      "vocabs": [
+        {
+          "word": "change your lifestyle",
+          "meaning": "改变你的生活方式",
+          "example": "You don't have to change your lifestyle to try a new hobby."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 60000,
+      "endMs": 63000,
+      "en": "which we'll find out together in the next few minutes.",
+      "zh": "接下来的几分钟，我们会一起看看这个问题。",
+      "note": "in 用在此类时间段表达接下来会发生的事；which 接续上条提出的讨论。",
+      "vocabs": [
+        {
+          "word": "in the next few minutes",
+          "meaning": "在接下来的几分钟里",
+          "example": "We'll look at two examples in the next few minutes."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 63000,
+      "endMs": 67000,
+      "en": "This is one of those videos where we want to encourage you to watch to the end,",
+      "zh": "这期，创作者特地请观众看到最后，",
+      "note": "encourage someone to do 表鼓励某人做某事；这里转述原片对观众的邀请。",
+      "vocabs": [
+        {
+          "word": "encourage you to watch to the end",
+          "meaning": "鼓励你看到最后",
+          "example": "The hosts encourage you to watch to the end for the second example."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 67000,
+      "endMs": 73000,
+      "en": "because to discuss real, doable solutions, we first need to understand the problem.",
+      "zh": "因为要谈真正做得到的解决办法，得先弄清问题本身。",
+      "note": "doable 意为可完成、可实行；并不保证某个办法在所有场合都一样有效。",
+      "vocabs": [
+        {
+          "word": "real, doable solutions",
+          "meaning": "真实可行的办法",
+          "example": "The workshop looked for real, doable solutions."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 73000,
+      "endMs": 79000,
+      "en": "A fuller picture.",
+      "zh": "更完整的图景。",
+      "note": "fuller 是 full 的比较级；picture 这里指对局势的理解，而不是一幅实际的画。",
+      "vocabs": [
+        {
+          "word": "A fuller picture.",
+          "meaning": "更完整的图景。",
+          "example": "The final chapter gives readers a fuller picture."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 79000,
+      "endMs": 84000,
+      "en": "Modern industrial society as we constructed it in the last 150 years",
+      "zh": "旁白认为，人类在过去约一百五十年里建立的现代工业社会，",
+      "note": "as we constructed it 指按历史中实际形成的运作方式；后文是在批评这种结构。",
+      "vocabs": [
+        {
+          "word": "Modern industrial society",
+          "meaning": "现代工业社会",
+          "example": "Modern industrial society depends on extensive networks."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 84000,
+      "endMs": 87000,
+      "en": "is inherently destructive to the planet.",
+      "zh": "其运作方式本身就给地球带来很大破坏。",
+      "note": "inherently 强调来自事物自身运作方式；这是作者的论点，不等于工业活动的净影响处处相同。",
+      "vocabs": [
+        {
+          "word": "is inherently destructive",
+          "meaning": "在结构上就具有破坏性",
+          "example": "The critic argues that the system is inherently destructive."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 87000,
+      "endMs": 92000,
+      "en": "Basically, everything we do to make our lives easier, safer and more comfortable",
+      "zh": "用旁白的概括来说，为了过得更方便、更安全、更舒适，我们所做的很多事，",
+      "note": "make + 宾语 + 形容词作补语；原文 everything 是强调结构性代价的夸张，不能说所有有益活动都在造成损害。",
+      "vocabs": [
+        {
+          "word": "make our lives easier",
+          "meaning": "让我们的生活更方便",
+          "example": "Clear labels make our lives easier."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 92000,
+      "endMs": 95000,
+      "en": "is making things worse for the biosphere.",
+      "zh": "也会给生物圈增加负担。",
+      "note": "make things worse 表使整体局面恶化；for 引出受影响的对象，并不提供每项活动的具体净效应。",
+      "vocabs": [
+        {
+          "word": "making things worse for the biosphere",
+          "meaning": "让生物圈的处境变糟",
+          "example": "The panel asks which practices are making things worse for the biosphere."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 95000,
+      "endMs": 99000,
+      "en": "The food we eat, the streets we walk on, the clothes we wear,",
+      "zh": "我们吃的食物、走的街道、穿的衣服，",
+      "note": "we wear 修饰 clothes，省去关系代词；这一条与下一条一起列举生活系统。",
+      "vocabs": [
+        {
+          "word": "the clothes we wear",
+          "meaning": "我们穿的衣服",
+          "example": "The exhibition traces the history of the clothes we wear."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 100000,
+      "endMs": 103000,
+      "en": "the gadgets we use, the way we move around",
+      "zh": "用的小玩意儿、出行的方式，",
+      "note": "move around 指到各处活动或出行；the way 接从句时不用再加 how。",
+      "vocabs": [
+        {
+          "word": "the way we move around",
+          "meaning": "我们的出行方式",
+          "example": "Public transit can change the way we move around."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 103000,
+      "endMs": 107000,
+      "en": "and the pleasant temperatures we artificially create around us.",
+      "zh": "以及我们借助设备在周围营造的舒适温度。",
+      "note": "pleasant 形容体感舒适；artificially 指空调供暖等人为维持的环境，不是虚构的温度。",
+      "vocabs": [
+        {
+          "word": "the pleasant temperatures",
+          "meaning": "舒适的温度",
+          "example": "Visitors appreciated the pleasant temperatures in the reading room."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 107000,
+      "endMs": 110000,
+      "en": "While most people know about the serious impact of energy,",
+      "zh": "能源的影响很大，这点多数人都知道；牛肉、汽车",
+      "note": "impact of 接影响的来源；这里 energy 概括能源生产和使用，强度视能源种类和供应方式而变。",
+      "vocabs": [
+        {
+          "word": "the serious impact of energy",
+          "meaning": "能源使用的重大影响",
+          "example": "The report discusses the serious impact of energy on operating costs."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 110000,
+      "endMs": 115000,
+      "en": "beef, cars and planes, many major polluters are barely ever talked about.",
+      "zh": "和飞机也是常见话题；但不少排放大户很少被提到。",
+      "note": "barely ever 表频率极低，talked about 是被动；这里说公共讨论关注度，不代表缺少研究。",
+      "vocabs": [
+        {
+          "word": "are barely ever talked about",
+          "meaning": "几乎从来没人提及",
+          "example": "The smaller projects are barely ever talked about."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 115000,
+      "endMs": 118000,
+      "en": "The emissions leaking out of landfills are as significant",
+      "zh": "按影片当时引用的比较，垃圾填埋场排出的温室气体，影响大致可以",
+      "note": "leaking out 是分词作后置定语；比较可能纳入甲烷等并按二氧化碳当量表示，不是单一气体质量。",
+      "vocabs": [
+        {
+          "word": "The emissions leaking out of landfills",
+          "meaning": "从填埋场逸出的排放",
+          "example": "The paper models the emissions leaking out of landfills."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 118000,
+      "endMs": 121000,
+      "en": "as the emissions of all the jets in the air.",
+      "zh": "与航空喷气飞机的排放相比。",
+      "note": "属于原片的总量比较；航空与填埋的年份、系统边界，以及是否计入非二氧化碳效应都会影响结果。",
+      "vocabs": [
+        {
+          "word": "the emissions of all the jets in the air",
+          "meaning": "所有在空中的喷气飞机的排放",
+          "example": "The documentary compares the emissions of all the jets in the air with another category."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 121000,
+      "endMs": 126000,
+      "en": "More CO2 is released to run our homes than from all cars combined.",
+      "zh": "按片中的统计口径，住宅运行所排放的二氧化碳，比所有汽车合计的还多。",
+      "note": "combined 后置强调汇总；原片此句说 CO₂，不应和前两条含其他气体的 CO₂ 当量混为同一口径。",
+      "vocabs": [
+        {
+          "word": "from all cars combined",
+          "meaning": "来自所有汽车的合计值",
+          "example": "The chart shows the figure from all cars combined."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 126000,
+      "endMs": 129000,
+      "en": "And the emissions produced when making a new car",
+      "zh": "而一辆新车制造时产生的排放，",
+      "note": "when 加 -ing 是省略式时间从句；制造与使用是不同生命周期阶段。",
+      "vocabs": [
+        {
+          "word": "when making a new car",
+          "meaning": "在制造一辆新车时",
+          "example": "The report distinguishes materials used when making a new car from fuel used later."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 129000,
+      "endMs": 132000,
+      "en": "is equivalent to building just two meters of road.",
+      "zh": "按片中的示意对照，约等于建两米道路的排放。",
+      "note": "equivalent to 后接动名词；道路和车辆生命周期比较受道路宽度、材料等假设影响，并非普适的物理比例。",
+      "vocabs": [
+        {
+          "word": "equivalent to building",
+          "meaning": "相当于建造……",
+          "example": "The amount of material is equivalent to building a small shed."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 132000,
+      "endMs": 135000,
+      "en": "So it is nice to switch to electric cars,",
+      "zh": "所以，改用电动汽车有它的好处，",
+      "note": "switch to 表转而采用；影片把它当作系统中一项可能改变，不是针对个人的购买要求。",
+      "vocabs": [
+        {
+          "word": "switch to electric cars",
+          "meaning": "改用电动汽车",
+          "example": "The article asks what happens when more drivers switch to electric cars."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 135000,
+      "endMs": 139000,
+      "en": "but they won't solve anything if we keep building roads the same way.",
+      "zh": "但如果道路建设方式不变，只换车并不能解决整个问题。",
+      "note": "keep doing 表行为继续；原文 won't solve anything 是语气强调，不宜理解为电动车毫无任何效益。",
+      "vocabs": [
+        {
+          "word": "keep building roads the same way",
+          "meaning": "继续用同样的方式修路",
+          "example": "The researchers ask what happens if cities keep building roads the same way."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 139000,
+      "endMs": 144000,
+      "en": "Fixing one small part of the industrial system is not enough.",
+      "zh": "只修补工业系统的一个小部分，并不足够。",
+      "note": "动名词短语作主语；part 在这里是系统环节，不一定是一件机械部件。",
+      "vocabs": [
+        {
+          "word": "Fixing one small part",
+          "meaning": "修补一小部分",
+          "example": "Fixing one small part won't make the entire device work."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 144000,
+      "endMs": 147000,
+      "en": "Each of the many different parts needs its own solution",
+      "zh": "不同环节各自需要相应的办法，",
+      "note": "其主语是 Each，所以动词用 needs；its own 强调不同问题未必适用同一对策。",
+      "vocabs": [
+        {
+          "word": "needs its own solution",
+          "meaning": "需要自己的解决办法",
+          "example": "Each room needs its own solution for poor lighting."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 147000,
+      "endMs": 149000,
+      "en": "and many of them aren't straightforward.",
+      "zh": "而这里面很多都并不简单。",
+      "note": "straightforward 表好理解、好实施或没有复杂转折；这里指方案可能有权衡。",
+      "vocabs": [
+        {
+          "word": "aren't straightforward",
+          "meaning": "并不简单直接",
+          "example": "Several of the steps aren't straightforward."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 149000,
+      "endMs": 153000,
+      "en": "But even where we know what to do, just because a solution exists,",
+      "zh": "而且，即使我们知道该做什么，有解决方案也",
+      "note": "just because 引出不足以保证结论的理由；完整的否定结论留在下一条。",
+      "vocabs": [
+        {
+          "word": "just because a solution exists",
+          "meaning": "仅仅因为存在一种办法",
+          "example": "Just because a solution exists doesn't make it cheap."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 153000,
+      "endMs": 156000,
+      "en": "doesn't mean we're able or willing to implement it.",
+      "zh": "不等于有能力实行，或者有意愿实行。",
+      "note": "able 指能力，willing 指意愿，二者是不同层面的限制；implement 比 do 更强调把方案落地。",
+      "vocabs": [
+        {
+          "word": "able or willing to implement it",
+          "meaning": "有能力或愿意落实它",
+          "example": "The council asked whether the department was able or willing to implement it."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 156000,
+      "endMs": 160000,
+      "en": "There are many grey areas in the fight against rapid climate change.",
+      "zh": "应对快速气候变化的过程中，还有不少难以简单划线的灰色地带。",
+      "note": "grey area 指没有简单是非或清晰边界的问题；grey 是英式拼写，美式常见 gray。",
+      "vocabs": [
+        {
+          "word": "many grey areas",
+          "meaning": "许多灰色地带",
+          "example": "The new handbook still leaves many grey areas."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 160000,
+      "endMs": 164000,
+      "en": "The most prominent one is the divide between rich and poor.",
+      "zh": "其中最突出的，是贫富之间的鸿沟。",
+      "note": "divide 作名词表示分野或差距；rich and poor 在后文主要引出不同富裕程度的国家。",
+      "vocabs": [
+        {
+          "word": "the divide between rich and poor",
+          "meaning": "贫富之间的鸿沟",
+          "example": "The exhibition examines the divide between rich and poor in the old city."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 169759,
+      "endMs": 172759,
+      "en": "Emissions versus poverty.",
+      "zh": "排放与减贫的两难。",
+      "note": "versus 用来对照两方面；标题引出减排与发展之间表面上的冲突，不意味着只能二选一。",
+      "vocabs": [
+        {
+          "word": "Emissions versus poverty",
+          "meaning": "排放与贫困之间的两难",
+          "example": "The course uses the phrase “Emissions versus poverty” to introduce a policy debate."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 172759,
+      "endMs": 175599,
+      "en": "There is a clear connection between the prosperity of a nation",
+      "zh": "一个国家的富裕程度，与",
+      "note": "prosperity 指繁荣或富裕，不等同于每个居民的收入；这一条接下一条所列的第二个变量。",
+      "vocabs": [
+        {
+          "word": "the prosperity of a nation",
+          "meaning": "一个国家的富裕程度",
+          "example": "The essay considers the prosperity of a nation alongside its public services."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 175599,
+      "endMs": 177788,
+      "en": "and its carbon emissions.",
+      "zh": "它的碳排放有明显联系。",
+      "note": "its 回指一个国家；connection 表联系，不把所有国家或所有统计口径说成同一个比例。",
+      "vocabs": [
+        {
+          "word": "its carbon emissions",
+          "meaning": "它的碳排放",
+          "example": "The report tracks its carbon emissions over ten years."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 177788,
+      "endMs": 181308,
+      "en": "In other words, richer people tend to cause more emissions.",
+      "zh": "换句话说，收入较高的人往往造成更多排放。",
+      "note": "tend to 描述总体倾向，不表示对每个人都成立。",
+      "vocabs": [
+        {
+          "word": "tend to cause more emissions",
+          "meaning": "往往造成更多排放",
+          "example": "Longer commutes tend to cause more emissions unless people switch to cleaner transport."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 181308,
+      "endMs": 184988,
+      "en": "So the key to fixing climate change is simply for the world's richest",
+      "zh": "那要应对气候变化，关键是不是只要让世界上最富有的人",
+      "note": "the 加形容词最高级可指具有该特征的一群人；这里省略了 people。",
+      "vocabs": [
+        {
+          "word": "the world's richest",
+          "meaning": "世界上最富有的人",
+          "example": "The article compares the world's richest with middle-income households."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 184988,
+      "endMs": 187788,
+      "en": "to cut back on their extravagant lifestyles, right?",
+      "zh": "收敛一下奢侈的生活方式就够了？",
+      "note": "cut back on 后接要减少的活动或用量，不一定意味着彻底停止。",
+      "vocabs": [
+        {
+          "word": "cut back on",
+          "meaning": "减少；削减",
+          "example": "We cut back on unnecessary printing last year."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "startMs": 188508,
+      "endMs": 192028,
+      "en": "While this would help, it wouldn't make the problem go away.",
+      "zh": "这会有帮助，但不会让问题消失。",
+      "note": "make 加宾语和动词原形表示“使……发生”；句中的 wouldn't 指即使采取前一项措施，问题也不会完全解决。",
+      "vocabs": [
+        {
+          "word": "make the problem go away",
+          "meaning": "让问题消失",
+          "example": "Renaming the file won't make the problem go away."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "startMs": 192828,
+      "endMs": 198108,
+      "en": "This is because 63% of global emissions come from low- to middle-income countries.",
+      "zh": "因为按影片当时引用的口径，全球有63%的排放来自低收入和中等收入国家。",
+      "note": "这是历史收入分组及数据口径，不是对居民的道德评判。属地年度、消费端和累计历史排放不可直接互换。",
+      "vocabs": [
+        {
+          "word": "low- to middle-income countries",
+          "meaning": "低收入和中等收入国家",
+          "example": "The study examined infrastructure in low- to middle-income countries."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "startMs": 198108,
+      "endMs": 201228,
+      "en": "Countries where most people are not living extravagantly,",
+      "zh": "这些国家的大多数人并没有过着奢侈的生活，",
+      "note": "extravagantly 指消费超乎寻常，这里被 not 否定；属于影片对整体处境的概括。",
+      "vocabs": [
+        {
+          "word": "living extravagantly",
+          "meaning": "过着奢侈的生活",
+          "example": "The novel follows a family that stops living extravagantly."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "startMs": 201228,
+      "endMs": 206428,
+      "en": "but are trying to escape poverty at worst and achieve a comfortable lifestyle at best.",
+      "zh": "而是在努力摆脱贫困，或是争取过上比较舒适的生活。",
+      "note": "escape 直接接 poverty，表示走出一种处境，不需要加 from。",
+      "vocabs": [
+        {
+          "word": "escape poverty",
+          "meaning": "摆脱贫困",
+          "example": "The interview describes the barriers people face as they try to escape poverty."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "startMs": 207147,
+      "endMs": 209788,
+      "en": "The unfortunate reality is that currently,",
+      "zh": "影片认为，当时不太乐观的现实是，",
+      "note": "unfortunate 表明说话者带有遗憾；currently 的时间参照是影片制作时。",
+      "vocabs": [
+        {
+          "word": "The unfortunate reality",
+          "meaning": "不太乐观的现实",
+          "example": "The unfortunate reality is that the hall has no elevator."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 209788,
+      "endMs": 214028,
+      "en": "escaping poverty and becoming middle-class creates unavoidable emissions.",
+      "zh": "在当时的条件下，脱贫、进入中等收入群体，通常很难完全不增加排放。",
+      "note": "动名词短语可以作主语；影片在讨论当时的发展模式，并非说改善生活永远离不开增加排放。",
+      "vocabs": [
+        {
+          "word": "escaping poverty",
+          "meaning": "摆脱贫困",
+          "example": "Escaping poverty can take more than a change in income."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "startMs": 214748,
+      "endMs": 219308,
+      "en": "So asking developing countries to cut emissions just looks like an attempt to keep them down.",
+      "zh": "因此，一味要求发展中国家减排，可能会被看作试图阻碍它们发展。",
+      "note": "looks like 表示观感或解读，不能据此认定提出要求的一方确有这种动机。",
+      "vocabs": [
+        {
+          "word": "looks like an attempt",
+          "meaning": "看起来像一种尝试",
+          "example": "It looks like an attempt to make the instructions shorter."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 219947,
+      "endMs": 223867,
+      "en": "It's very hard to argue that a region should protect their primeval forests",
+      "zh": "如果一个地区处境艰难，很难有说服力地要求那里保护原始森林，",
+      "note": "primeval 强调非常古老；句中的现实约束接到后两条。",
+      "vocabs": [
+        {
+          "word": "primeval forests",
+          "meaning": "原始森林",
+          "example": "The novel is set among primeval forests."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 223867,
+      "endMs": 226908,
+      "en": "and spend money on solar panels instead of burning wood",
+      "zh": "花钱装太阳能板来代替烧柴取能，",
+      "note": "instead of 后接动名词，表示用一个选项代替另一个。",
+      "vocabs": [
+        {
+          "word": "instead of burning wood",
+          "meaning": "而不是烧柴",
+          "example": "The lodge uses electric heating instead of burning wood."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "startMs": 226908,
+      "endMs": 230587,
+      "en": "when it can't meet basic needs for significant parts of its population.",
+      "zh": "尤其是当当地还有相当多的人连基本需求都得不到满足时。",
+      "note": "meet 在这里表示达到或满足，而不是“见面”；significant parts 指不容忽视的一部分。",
+      "vocabs": [
+        {
+          "word": "meet basic needs",
+          "meaning": "满足基本需求",
+          "example": "The relief program was designed to meet basic needs."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 231708,
+      "endMs": 234587,
+      "en": "But cutting back is not a popular demand,",
+      "zh": "可要求削减排放，本来就不容易得到支持。",
+      "note": "popular 在这里是受支持或赞同，不只是知名。",
+      "vocabs": [
+        {
+          "word": "not a popular demand",
+          "meaning": "一项不受欢迎的要求",
+          "example": "Closing a busy station is not a popular demand."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "startMs": 234588,
+      "endMs": 237868,
+      "en": "especially if the countries making these demands got rich",
+      "zh": "如果提出要求的国家，当初是靠",
+      "note": "making these demands 是现在分词短语，修饰 countries；不是给所有富裕国家下同一定论。",
+      "vocabs": [
+        {
+          "word": "the countries making these demands",
+          "meaning": "提出这些要求的国家",
+          "example": "The review quotes the countries making these demands."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "startMs": 237868,
+      "endMs": 240108,
+      "en": "by causing environmental damage in the past.",
+      "zh": "牺牲环境才富起来，就更难说服别人接受。",
+      "note": "此处限定造成损害的历史时期，衔接的是作者对发展公平的论证。",
+      "vocabs": [
+        {
+          "word": "in the past",
+          "meaning": "在过去",
+          "example": "In the past, the building served as a post office."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "startMs": 241228,
+      "endMs": 245227,
+      "en": "So for billions of people, more emissions are a good thing, personally.",
+      "zh": "所以，作者想说的是：对数十亿人的个人生活而言，伴随生活改善的排放增长，可能会被视为好事。",
+      "note": "personally 把判断限于个人处境；影片说的是发展收益的感受，不是鼓励更多排放。",
+      "vocabs": [
+        {
+          "word": "a good thing, personally",
+          "meaning": "从个人角度看是件好事",
+          "example": "A shorter commute would be a good thing, personally."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "startMs": 246028,
+      "endMs": 250028,
+      "en": "When we forget about this, we tend to propose unworkable solutions.",
+      "zh": "忽略了这一点，我们就容易提出行不通的办法。",
+      "note": "unworkable 指现实条件下无法实施，不等于提出问题本身没有价值。",
+      "vocabs": [
+        {
+          "word": "unworkable solutions",
+          "meaning": "行不通的解决方案",
+          "example": "The first draft offered several unworkable solutions."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "startMs": 250668,
+      "endMs": 251868,
+      "en": "Take concrete.",
+      "zh": "就拿混凝土举例。",
+      "note": "take 在这里引出例子；concrete 是材料混凝土，而不是形容词“具体的”。",
+      "vocabs": [
+        {
+          "word": "Take concrete",
+          "meaning": "以混凝土为例",
+          "example": "Take concrete as an example of a material used at large scale."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "startMs": 251868,
+      "endMs": 256348,
+      "en": "8% of CO2 emissions are released by the concrete manufacturing industry.",
+      "zh": "按影片引用的近似数字，混凝土产业链约占全球二氧化碳排放的8%，排放主要来自生产其中的水泥。",
+      "note": "常见的约8%估算一般指水泥产业；水泥是混凝土的关键成分。这一比例对应二氧化碳，不是所有温室气体。",
+      "vocabs": [
+        {
+          "word": "8% of CO2 emissions",
+          "meaning": "二氧化碳排放量的8%",
+          "example": "The lecture discusses an estimate of 8% of CO2 emissions from a particular industrial source."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "startMs": 257388,
+      "endMs": 260028,
+      "en": "Okay, cool, stop using concrete, right?",
+      "zh": "好，那就别用混凝土了，不是吗？",
+      "note": "stop doing 表示停止某个活动；问句是反问，用于引出看似简单的方案所遇到的取舍。",
+      "vocabs": [
+        {
+          "word": "stop using concrete",
+          "meaning": "停止使用混凝土",
+          "example": "The article explains why it may be difficult to stop using concrete altogether."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 260827,
+      "endMs": 264107,
+      "en": "But right now, concrete is also a cheap and easy way",
+      "zh": "可在影片讨论的现实中，混凝土又是个便宜、好用的办法，",
+      "note": "两个形容词共同修饰 way；具体用途在下一条补全。",
+      "vocabs": [
+        {
+          "word": "a cheap and easy way",
+          "meaning": "一个便宜又容易实行的办法",
+          "example": "A paper calendar is a cheap and easy way to track deadlines."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "startMs": 264107,
+      "endMs": 268027,
+      "en": "for growing populations in developing countries to build affordable housing.",
+      "zh": "能帮助人口不断增长的发展中国家建设负担得起的住房。",
+      "note": "affordable 指对相关人群而言付得起；housing 在这里是不可数名词。",
+      "vocabs": [
+        {
+          "word": "build affordable housing",
+          "meaning": "建造负担得起的住房",
+          "example": "The site was selected to build affordable housing near bus routes."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 268587,
+      "endMs": 270267,
+      "en": "And there are many examples like that.",
+      "zh": "类似的例子还有很多。",
+      "note": "like that 表示与刚说的情况相似，并非再指同一个例子。",
+      "vocabs": [
+        {
+          "word": "examples like that",
+          "meaning": "像这样的例子",
+          "example": "The guide gives plenty of examples like that."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "startMs": 271068,
+      "endMs": 276027,
+      "en": "Even rich countries aren't immune from disagreeing about rapid climate change solutions,",
+      "zh": "就连富裕国家，在如何尽快应对气候变化上也会产生分歧。",
+      "note": "immune 在这里是比喻，表示无法置身某种争议或影响之外，不是医学含义。",
+      "vocabs": [
+        {
+          "word": "aren't immune from",
+          "meaning": "也难免受到……影响",
+          "example": "Experienced writers aren't immune from making typos."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "startMs": 276027,
+      "endMs": 279547,
+      "en": "banning coal, gas and oil from the energy mix is slowed down",
+      "zh": "要把煤、天然气和石油从能源结构里淘汰出去，进程常被拖慢，",
+      "note": "banning 是动名词，指片中讨论的政策方向；不能理解为当时已经处处禁用。",
+      "vocabs": [
+        {
+          "word": "banning coal, gas and oil",
+          "meaning": "禁止使用煤、天然气和石油",
+          "example": "The panel discussed the implications of banning coal, gas and oil."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "startMs": 279547,
+      "endMs": 282027,
+      "en": "by heated discussions about what should replace them.",
+      "zh": "因为该用什么来替代它们，常常会引起激烈争论。",
+      "note": "heated 在此表示情绪强烈，而不是有热量；them 回指前面的化石能源。",
+      "vocabs": [
+        {
+          "word": "heated discussions",
+          "meaning": "激烈的讨论",
+          "example": "The redesign led to heated discussions about the entrance."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "startMs": 282667,
+      "endMs": 285307,
+      "en": "Citizens can be strictly against nuclear power,",
+      "zh": "一些居民可能坚决反对核电，",
+      "note": "be against 表示立场；这里是在举能源转型中的社会取舍，不代表同一立场的人都反对其他选项。",
+      "vocabs": [
+        {
+          "word": "strictly against nuclear power",
+          "meaning": "坚决反对核电",
+          "example": "Some speakers at the meeting were strictly against nuclear power."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 285307,
+      "endMs": 288747,
+      "en": "but also oppose wind or solar infrastructure in their backyards.",
+      "zh": "却也不愿看到风电或太阳能设施建在自己社区附近。",
+      "note": "backyard 字面是后院，这里泛指自己生活的社区，不要求设施真的建在私人后院。",
+      "vocabs": [
+        {
+          "word": "in their backyards",
+          "meaning": "在自家附近",
+          "example": "Residents didn't want late-night construction in their backyards."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 289468,
+      "endMs": 292188,
+      "en": "In principle, all of these issues can be overcome,",
+      "zh": "原则上，这些问题都可以设法克服，",
+      "note": "表示从基本原理看可行，不保证实际实施没有阻碍。",
+      "vocabs": [
+        {
+          "word": "In principle",
+          "meaning": "原则上；理论上",
+          "example": "In principle, the two schedules could be combined."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 292188,
+      "endMs": 294748,
+      "en": "but there are things we don't currently know how to overcome.",
+      "zh": "但还有些问题，按影片当时的看法，我们还不知道怎么解决。",
+      "note": "currently 以说话时间为基准；不知道办法不等于不存在任何潜在办法。",
+      "vocabs": [
+        {
+          "word": "don't currently know",
+          "meaning": "目前尚不知道",
+          "example": "We don't currently know when the next shipment will arrive."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 295468,
+      "endMs": 297788,
+      "en": "The most problematic one is food.",
+      "zh": "其中最棘手的，是食物。",
+      "note": "one 代替前文 issues 中的一个；最高级反映影片的结论取向。",
+      "vocabs": [
+        {
+          "word": "The most problematic one",
+          "meaning": "最棘手的一个",
+          "example": "The most problematic one was the form that required two signatures."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 299148,
+      "endMs": 300508,
+      "en": "Emit or die.",
+      "zh": "排放，还是挨饿？",
+      "note": "这是一句刻意直白的章节标题，概括粮食供应与减排的冲突，不是现实只有两个选项。",
+      "vocabs": [
+        {
+          "word": "Emit or die",
+          "meaning": "排放，否则活不下去",
+          "example": "The chapter uses Emit or die as a deliberately blunt title."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 301708,
+      "endMs": 304508,
+      "en": "We will soon need to feed 10 billion people,",
+      "zh": "按影片采用的未来情景，我们可能要养活约100亿人，",
+      "note": "billion 是十亿；100亿是人口情景的近似规模，不表示眼下已达到或未来必然达到。",
+      "vocabs": [
+        {
+          "word": "feed 10 billion people",
+          "meaning": "养活100亿人",
+          "example": "The report asks how the world could feed 10 billion people."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 304508,
+      "endMs": 307868,
+      "en": "and we don't know how to do that without emitting greenhouse gases.",
+      "zh": "但我们还不知道怎样才能在做到这一点的同时，不排放温室气体。",
+      "note": "without 加动名词表示没有某个伴随结果；这里说的是整体粮食系统达到零排放的困难。",
+      "vocabs": [
+        {
+          "word": "without emitting greenhouse gases",
+          "meaning": "不排放温室气体",
+          "example": "The exercise asks whether a service can operate without emitting greenhouse gases."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 308588,
+      "endMs": 312908,
+      "en": "Because of the nature of modern food production that requires fertilizers or manure,",
+      "zh": "现代食品生产通常离不开化肥或粪肥等投入，",
+      "note": "fertilizer 常泛指肥料，manure 指粪肥；requires 概括生产体系，并不是每种食品都需要两者。",
+      "vocabs": [
+        {
+          "word": "requires fertilizers or manure",
+          "meaning": "需要化肥或粪肥",
+          "example": "The film discusses whether the growing system requires fertilizers or manure."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 312908,
+      "endMs": 315308,
+      "en": "it's impossible to have zero emissions food.",
+      "zh": "因此，按影片的说法，要让整个食品生产体系完全不排放，非常困难。",
+      "note": "zero emissions 取决于统计边界；影片说的是整体挑战，不是证明每种产品或技术都绝不可能做到。",
+      "vocabs": [
+        {
+          "word": "zero emissions food",
+          "meaning": "零排放食物",
+          "example": "The workshop discussed how to define zero emissions food."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 316028,
+      "endMs": 318828,
+      "en": "Rice alone emits so much methane each year",
+      "zh": "按影片引用的数据，单是稻米生产每年排放的甲烷，",
+      "note": "alone 放在主语后表示单这一项；比较的是排放，不是全部稻米产品采用相同生产方式。",
+      "vocabs": [
+        {
+          "word": "Rice alone",
+          "meaning": "单是稻米生产",
+          "example": "Rice alone accounts for half of the illustrated menu."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 318828,
+      "endMs": 323148,
+      "en": "that it practically equals the emissions of all the air traffic in the world.",
+      "zh": "折算下来，就差不多相当于当时全球航空交通的排放。",
+      "note": "跨气体比较需按一致的气候指标折算；结果还取决于年份，以及航空统计只计直接排放还是纳入额外效应。",
+      "vocabs": [
+        {
+          "word": "all the air traffic in the world",
+          "meaning": "全球全部航空交通",
+          "example": "The map cannot show all the air traffic in the world at once."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "startMs": 323148,
+      "endMs": 326588,
+      "en": "What's worse is that the foods we like the most emit the most.",
+      "zh": "更棘手的是，影片认为，我们特别爱吃的一些食物，排放恰恰也偏高。",
+      "note": "we like the most 修饰 foods；这种概括不代表所有人的偏好相同。",
+      "vocabs": [
+        {
+          "word": "the foods we like the most",
+          "meaning": "我们最爱吃的食物",
+          "example": "The survey asked us to list the foods we like the most."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "startMs": 327227,
+      "endMs": 332588,
+      "en": "57% of food emissions come from animal-based foods, although they make up only...",
+      "zh": "在影片所引的食品系统估算中，57%的排放来自动物性食品，",
+      "note": "come from 标明来源；57%的分母是该研究口径下的食物系统排放，而非全球全部排放，后半句接下一条。",
+      "vocabs": [
+        {
+          "word": "come from animal-based foods",
+          "meaning": "来自动物性食品",
+          "example": "Some of the examples come from animal-based foods, while others focus on plants."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "startMs": 332788,
+      "endMs": 337348,
+      "en": "18% of the world's calories and 37% of its protein.",
+      "zh": "但只提供全球膳食热量的 18% 和蛋白质的 37%。",
+      "note": "这里的分母是影片引用的全球膳食供给量，不是某个人实际吃下的比例；18% 和 37% 也不是当前实时统计。",
+      "vocabs": [
+        {
+          "word": "the world's calories",
+          "meaning": "全球膳食热量",
+          "example": "The exhibit uses a chart of the world's calories to discuss food supply."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "startMs": 338308,
+      "endMs": 341828,
+      "en": "And as people across the world grow richer, they want more meat.",
+      "zh": "而影片认为，随着世界各地的人渐渐富裕，对肉类的需求也会上升。",
+      "note": "grow 后接形容词表示逐渐变得怎样；这里说的是宏观概括，并不是每个人收入增加后都会多吃肉。",
+      "vocabs": [
+        {
+          "word": "grow richer",
+          "meaning": "变得更富裕",
+          "example": "As the towns grow richer, the old market buildings may be restored."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 342467,
+      "endMs": 347748,
+      "en": "Traditional diets in most cultures were primarily plant-based with a little meat on top.",
+      "zh": "多数文化的传统饮食以植物性食物为主，再搭配一点肉。",
+      "note": "primarily 指主要如此，允许其他成分存在，不等于完全不吃肉；整句是叙述者的历史概括，地区和时期有差异。",
+      "vocabs": [
+        {
+          "word": "primarily plant-based",
+          "meaning": "以植物性食物为主",
+          "example": "The restaurant's menu is primarily plant-based."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 347748,
+      "endMs": 351428,
+      "en": "But with the rise of industrial-style meat production and factory farming,",
+      "zh": "但随着工业化肉类生产和工厂化养殖的兴起，",
+      "note": "with 引出伴随发生的趋势，rise 这里指一种生产方式的发展普及；主句放在下一条。",
+      "vocabs": [
+        {
+          "word": "with the rise of",
+          "meaning": "随着……的兴起",
+          "example": "The neighborhood changed with the rise of commuter rail."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 351428,
+      "endMs": 356627,
+      "en": "meat has become a staple food, a regular indulgence in developed countries",
+      "zh": "肉类成了日常食物，在发达国家成了常吃的一种享受，",
+      "note": "staple 表示日常且经常食用，不一定指谷物意义上的“主食”；这是对消费模式的概括。",
+      "vocabs": [
+        {
+          "word": "a staple food",
+          "meaning": "一种日常食物；主食之一",
+          "example": "Rice is a staple food in the story's coastal village."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 356627,
+      "endMs": 360068,
+      "en": "and a symbol of status and wealth in developing countries.",
+      "zh": "在发展中国家则被片中视为地位和财富的象征。",
+      "note": "symbol of 后接被象征的事物；这里是影片概括的社会意义，并非对所有社会和个人的判断。",
+      "vocabs": [
+        {
+          "word": "a symbol of status and wealth",
+          "meaning": "地位和财富的象征",
+          "example": "The novel presents the large garden as a symbol of status and wealth."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "startMs": 361028,
+      "endMs": 366948,
+      "en": "Today, about 40% of the world's habitable land is used for meat production in some form or another,",
+      "zh": "据视频当时所引数据，全球约 40% 的宜居陆地以某种方式用于肉类生产，",
+      "note": "habitable 限定了统计分母，并非所有陆地；in some form or another 指不同形式的生产用地。",
+      "vocabs": [
+        {
+          "word": "the world's habitable land",
+          "meaning": "世界上适于居住的陆地",
+          "example": "The atlas distinguishes the world's habitable land from all land on the planet."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "startMs": 366948,
+      "endMs": 369428,
+      "en": "the size of North and South America combined.",
+      "zh": "影片把这个规模比作南北美洲面积的总和。",
+      "note": "combined 放在名词之后，强调合计而非任一单独地区；影片用这一比较帮助想象面积量级。",
+      "vocabs": [
+        {
+          "word": "North and South America combined",
+          "meaning": "南美洲与北美洲合计",
+          "example": "The infographic shows a span comparable to North and South America combined."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "startMs": 370227,
+      "endMs": 373908,
+      "en": "This is land we could otherwise allow native ecosystems to regrow,",
+      "zh": "换一种土地用途，我们原本可以让当地原生生态系统恢复，",
+      "note": "native 形容原本就在当地的生态系统；could otherwise 是替代情境，能否实际恢复还取决于土地状况和持续保护。",
+      "vocabs": [
+        {
+          "word": "native ecosystems",
+          "meaning": "本地原生生态系统",
+          "example": "The school exhibit features native ecosystems from three regions."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "startMs": 373908,
+      "endMs": 377428,
+      "en": "like forests in the Amazon, and suck carbon out of the atmosphere,",
+      "zh": "比如让亚马孙地区的森林重新生长，从大气中吸收碳。",
+      "note": "suck … out of 是口语化的比喻，指生态系统固碳；吸收量、持续时长和恢复形态都会随条件而变。",
+      "vocabs": [
+        {
+          "word": "out of the atmosphere",
+          "meaning": "从大气中移出",
+          "example": "The textbook explains how growing plants take carbon out of the atmosphere."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "startMs": 377428,
+      "endMs": 380468,
+      "en": "but instead most of it is used to feed animals.",
+      "zh": "可是按片中的概括，这些地里大部分被用来支持牲畜饲养。",
+      "note": "这里的 used to 是被用于做某事，不是“过去常常”；this land 是上文讨论的生产用地，不是全球所有土地。",
+      "vocabs": [
+        {
+          "word": "used to feed animals",
+          "meaning": "用于饲养动物；用于供给牲畜食物",
+          "example": "The display identifies some crops that are used to feed animals."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "startMs": 381587,
+      "endMs": 386548,
+      "en": "The available solutions are uniquely able to make everybody on the political spectrum,",
+      "zh": "可用的方案偏偏有一种本领：让政治立场各异的人，",
+      "note": "spectrum 比喻一系列政治立场；此处是作者夸张地说各种人都会对方案有不满，不是调查结果。",
+      "vocabs": [
+        {
+          "word": "on the political spectrum",
+          "meaning": "处于政治光谱的不同位置",
+          "example": "The moderator invited speakers from several places on the political spectrum."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "startMs": 386548,
+      "endMs": 388227,
+      "en": "rich or poor, unhappy.",
+      "zh": "不论贫富，都不开心。",
+      "note": "or 将两种情形并列；这里的短语补充说明 everybody，主句的结果 unhappy 在最后出现。",
+      "vocabs": [
+        {
+          "word": "rich or poor",
+          "meaning": "不论富裕还是贫穷",
+          "example": "The library welcomes everyone, rich or poor."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "startMs": 389187,
+      "endMs": 394387,
+      "en": "Meat is highly emotional and there are a lot of what-aboutism arguments floating around,",
+      "zh": "肉类话题很容易触动情绪，讨论中也常出现“那你怎么不说别的？”这类转移论点的说法，",
+      "note": "float around 比喻说法在流传；whataboutism 指用另一个问题转移对原问题的讨论，不是说所有比较都无效。",
+      "vocabs": [
+        {
+          "word": "arguments floating around",
+          "meaning": "流传着的论点；四处传开的说法",
+          "example": "There are several arguments floating around about when to start the rehearsals."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "startMs": 394387,
+      "endMs": 397107,
+      "en": "like comparing it to the worst sources of emissions.",
+      "zh": "比如只拿肉类和排放最严重的其他来源相比。",
+      "note": "source of 指造成某物的来源；worst 是在排放比较下的措辞，不一定意味着其他环境或社会指标最差。",
+      "vocabs": [
+        {
+          "word": "the worst sources of emissions",
+          "meaning": "排放最严重的来源",
+          "example": "The class discussed how a chart might identify the worst sources of emissions."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "startMs": 397747,
+      "endMs": 399268,
+      "en": "In the end, it's pretty simple.",
+      "zh": "说到底，作者的论点其实很简单。",
+      "note": "这里引出总结，不专指某一天的结束时刻。",
+      "vocabs": [
+        {
+          "word": "In the end",
+          "meaning": "到头来；说到底",
+          "example": "In the end, we decided to keep the original title."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "startMs": 399827,
+      "endMs": 402467,
+      "en": "Eating less meat alone won't stop climate change,",
+      "zh": "仅仅少吃肉，阻止不了气候变化。",
+      "note": "alone 放在这里强调仅依赖一个手段；这是影片对整体减排条件的判断，不是个人饮食处方。",
+      "vocabs": [
+        {
+          "word": "alone won't stop",
+          "meaning": "单靠……不能阻止",
+          "example": "Better labels alone won't stop every error."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "startMs": 402467,
+      "endMs": 405747,
+      "en": "but we also can't stop climate change without eating less meat.",
+      "zh": "但作者认为，如果不减少肉类消费，也阻止不了气候变化。",
+      "note": "without 加动名词否定一个条件；作者在 102–103 对照“单靠不够”和“系统中仍需做这一项”，并未提出个人统一做法。",
+      "vocabs": [
+        {
+          "word": "without eating less meat",
+          "meaning": "如果不减少肉类消费",
+          "example": "The article asks whether demand can fall without eating less meat worldwide."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "startMs": 406788,
+      "endMs": 410147,
+      "en": "The same holds true for other things that are less crucial to our survival,",
+      "zh": "其他一些并非生存必需的事物，也面临同样的矛盾，",
+      "note": "hold true 是固定搭配，表示前述判断对另一个领域同样适用；并非所有行业减排方式都一样。",
+      "vocabs": [
+        {
+          "word": "The same holds true",
+          "meaning": "同样的情况也成立",
+          "example": "The same holds true for the watercolor version."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "startMs": 410147,
+      "endMs": 415667,
+      "en": "but frankly not realistic to make go away, like air travel, overseas shipping,",
+      "zh": "但坦率地说，也不现实把它们统统取消，例如航空旅行、远洋航运、",
+      "note": "make something go away 是口语式因果结构，此处把 something（这些活动）承前省去；这是对制度层面的现实约束说明。",
+      "vocabs": [
+        {
+          "word": "not realistic",
+          "meaning": "不现实；难以实现",
+          "example": "It is not realistic to repaint the whole hall in one afternoon."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "startMs": 415747,
+      "endMs": 418867,
+      "en": "mining and the production of devices that play YouTube videos.",
+      "zh": "采矿，以及制造可以播放 YouTube 视频的设备。",
+      "note": "production of 说明生产对象；后置的 that 从句用一个风趣的日常用途举例。",
+      "vocabs": [
+        {
+          "word": "the production of devices",
+          "meaning": "设备的生产",
+          "example": "The museum follows the production of devices from sketches to prototypes."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "startMs": 419667,
+      "endMs": 421267,
+      "en": "So what does this mean?",
+      "zh": "那么，这意味着什么呢？",
+      "note": "用作段落转折问题，邀请听者从列举现象转向考虑背后的含义。",
+      "vocabs": [
+        {
+          "word": "what does this mean",
+          "meaning": "这意味着什么",
+          "example": "So what does this mean for the next rehearsal?"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "startMs": 421267,
+      "endMs": 424867,
+      "en": "Do we need to give up our way of life and can the poor never achieve it?",
+      "zh": "我们得放弃现在的生活方式吗？没那么富裕的人就永远无法拥有这样的生活了吗？",
+      "note": "give up 指放弃原有做法或状态；两句都是作者提出的反问，不是社会发展预测。",
+      "vocabs": [
+        {
+          "word": "give up our way of life",
+          "meaning": "放弃我们的生活方式",
+          "example": "The story asks whether moving away means we must give up our way of life."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "startMs": 425428,
+      "endMs": 431587,
+      "en": "Can't some technology save us so we can continue to drive our big cars and eat meat every day?",
+      "zh": "难道就没有某种技术能帮我们解决问题，好让我们继续开大车、每天吃肉吗？",
+      "note": "continue to 后接原本就在进行的行为；这句是作者提问是否能靠技术保留用能和消费方式。",
+      "vocabs": [
+        {
+          "word": "continue to drive",
+          "meaning": "继续驾驶；继续开车",
+          "example": "They hoped to continue to drive the old van until autumn."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "startMs": 432788,
+      "endMs": 435187,
+      "en": "Solutions versus expenses.",
+      "zh": "解决办法与成本。",
+      "note": "versus 用于把两项放在对照位置；标题不是说解决方案与成本必然无法兼容。",
+      "vocabs": [
+        {
+          "word": "Solutions versus expenses",
+          "meaning": "解决办法与成本的权衡",
+          "example": "Solutions versus expenses was the title of the planning session."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "startMs": 436307,
+      "endMs": 439187,
+      "en": "In principle, this technology already exists.",
+      "zh": "原则上说，这种技术已经存在。",
+      "note": "in principle 往往暗示可行性层面的结论，但不代表规模化已经可行、便宜或普及。",
+      "vocabs": [
+        {
+          "word": "In principle",
+          "meaning": "原则上；从理论上说",
+          "example": "In principle, the old hall could host a second performance."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "startMs": 439827,
+      "endMs": 443747,
+      "en": "Direct air capture of CO2 draws carbon dioxide from the air",
+      "zh": "直接空气捕集技术从环境空气中移除二氧化碳，",
+      "note": "draw … from … 表示从某处取出；直接空气捕集针对环境空气，不同于在排放源处捕集烟气里的二氧化碳。",
+      "vocabs": [
+        {
+          "word": "from the air",
+          "meaning": "从空气中",
+          "example": "The small filter removes some particles from the air."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "startMs": 443748,
+      "endMs": 447348,
+      "en": "so that it can be stored underground or transformed into products.",
+      "zh": "然后可将其封存在地下，或用来制成产品。",
+      "note": "be transformed into 表示转成另一种用途或形态；不等于所有产品或储存方式都能永久封存碳。",
+      "vocabs": [
+        {
+          "word": "transformed into products",
+          "meaning": "转化为产品",
+          "example": "The discarded fabric was transformed into products for the school fair."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "startMs": 447988,
+      "endMs": 451108,
+      "en": "So why aren't we implementing it in every industry everywhere?",
+      "zh": "那为什么没有在各地、各行业铺开呢？",
+      "note": "every 与 everywhere 叠加，突出全面铺开的范围；是反问，并非断言尚无任何部署。",
+      "vocabs": [
+        {
+          "word": "in every industry everywhere",
+          "meaning": "在所有地方的所有行业",
+          "example": "A single labeling rule won't work in every industry everywhere."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "startMs": 451988,
+      "endMs": 454548,
+      "en": "Because with the technology we have right now,",
+      "zh": "因为按当时拥有的技术，在全球大规模这么做，",
+      "note": "with 引出所依赖的条件；right now 要以视频录制或发布时为参照。",
+      "vocabs": [
+        {
+          "word": "with the technology we have right now",
+          "meaning": "以当时手头的技术",
+          "example": "The team can finish a simple prototype with the technology we have right now."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "startMs": 454548,
+      "endMs": 459668,
+      "en": "this would cost some 10 trillion dollars per year or half the United States GDP.",
+      "zh": "影片粗略估算，每年可能要花约 10 万亿美元，相当于当时美国 GDP 的一半。",
+      "note": "some 放在金额前表示“大约”；这是影片按 2021 年前后的技术和假设量级作出的全球部署粗估，不是现在的报价。",
+      "vocabs": [
+        {
+          "word": "some 10 trillion dollars per year",
+          "meaning": "每年约十万亿美元",
+          "example": "The graphic labels the scenario as costing some 10 trillion dollars per year."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "startMs": 460468,
+      "endMs": 464068,
+      "en": "This money has to come from somewhere and currently no one is offering it.",
+      "zh": "钱总得有个来源，而按影片当时的说法，还没有谁愿意出这笔钱。",
+      "note": "somewhere 强调来源必须存在而不点明是谁；currently 原片是以当时部署规模为背景来概括。",
+      "vocabs": [
+        {
+          "word": "come from somewhere",
+          "meaning": "总得有个来源",
+          "example": "The extra space has to come from somewhere."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "startMs": 465268,
+      "endMs": 470308,
+      "en": "Just dumping these costs on massive polluters like steel mills and coal power stations",
+      "zh": "如果直接把这类成本转给钢厂和燃煤电站一类的大排放企业，",
+      "note": "dump something on someone 描述把负担留给另一方，语气偏批评；这里引出假设案例，不是变动已发生。",
+      "vocabs": [
+        {
+          "word": "dumping these costs on",
+          "meaning": "把这些成本一股脑转嫁给……",
+          "example": "The board rejected dumping these costs on the student club."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "startMs": 470308,
+      "endMs": 472227,
+      "en": "would double the cost of their products,",
+      "zh": "按影片的假设，产品成本可能翻倍，",
+      "note": "double 作动词指变为原来的两倍，不是增加两个原先的量；实际变化取决于部署与成本分担假设。",
+      "vocabs": [
+        {
+          "word": "double the cost",
+          "meaning": "使成本变成两倍",
+          "example": "Adding hand-painted covers would double the cost of the notebooks."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "startMs": 472227,
+      "endMs": 476628,
+      "en": "and so these industries that operate on very tight profit margins would go bankrupt.",
+      "zh": "那么这些利润率本就很低的行业可能会因此破产。",
+      "note": "profit margin 是利润率，tight 强调余量有限；倒闭是作者对特定假设下的推演，不是行业预测。",
+      "vocabs": [
+        {
+          "word": "tight profit margins",
+          "meaning": "很薄的利润空间",
+          "example": "Small shops with tight profit margins watch their supply costs closely."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "startMs": 477428,
+      "endMs": 479828,
+      "en": "Getting the government to pay for it seems logical,",
+      "zh": "让政府出钱，听起来合乎道理。",
+      "note": "seem 表示看起来如此，不是说政府出资已经决定或一定可行。",
+      "vocabs": [
+        {
+          "word": "seems logical",
+          "meaning": "看起来合理",
+          "example": "Holding the first rehearsal indoors seems logical."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "startMs": 479828,
+      "endMs": 483188,
+      "en": "but a lot of state resources are actually tied up doing the opposite,",
+      "zh": "但片中指出，很多公共资源其实被用在了相反的方向，",
+      "note": "be tied up 表示资源被占用，doing the opposite 说明用途和刚才的设想方向相反。",
+      "vocabs": [
+        {
+          "word": "are actually tied up",
+          "meaning": "实际上被占用；已经有了别的用途",
+          "example": "Several rooms are actually tied up with afternoon workshops."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "startMs": 483188,
+      "endMs": 487588,
+      "en": "like subsidizing oil and gas, which seems counterintuitive but follows...",
+      "zh": "比如补贴石油和天然气。这样做看似反直觉，但背后遵循的是",
+      "note": "counterintuitive 不能简单理解为必然错误，只表示与直觉预期相反；原句在 follows 后停顿，解释待下一条。",
+      "vocabs": [
+        {
+          "word": "seems counterintuitive",
+          "meaning": "看似反直觉；似乎和原先想的不一样",
+          "example": "The shortcut seems counterintuitive until you see the map."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "startMs": 487788,
+      "endMs": 493348,
+      "en": "clear incentives. By artificially keeping fuel prices low, shipping and everyday goods",
+      "zh": "明确的激励。人为压低燃料价格，也会让运输和日用品",
+      "note": "keep + 宾语 + 形容词表示维持某个状态；句首接上文 follows，第一个短语是它的宾语。",
+      "vocabs": [
+        {
+          "word": "artificially keeping fuel prices low",
+          "meaning": "人为压低燃料价格",
+          "example": "The report looks at the effects of artificially keeping fuel prices low."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "startMs": 493348,
+      "endMs": 498348,
+      "en": "are kept artificially cheap too, which has a major social impact on billions of people",
+      "zh": "人为地保持低价，对全球几十亿人的生活产生重大影响。",
+      "note": "have an impact on 表示对某对象造成影响；major 指程度大，不说明影响一定好或坏。",
+      "vocabs": [
+        {
+          "word": "a major social impact",
+          "meaning": "重大的社会影响",
+          "example": "The factory closure had a major social impact on the town."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "startMs": 498348,
+      "endMs": 503707,
+      "en": "around the world. That creates political lobbies and incentives that perpetuate a",
+      "zh": "这又形成了推动现状持续下去的游说团体和政治激励，",
+      "note": "lobbies 作名词可以指组织化的游说团体；perpetuate 说的是把一种状况继续维持下去。",
+      "vocabs": [
+        {
+          "word": "political lobbies and incentives",
+          "meaning": "政治游说团体与激励因素",
+          "example": "The course examines political lobbies and incentives from a historical perspective."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "startMs": 503707,
+      "endMs": 507667,
+      "en": "cycle that makes it so hard to stop fossil fuel production.",
+      "zh": "周而复始，让停止生产化石燃料变得格外困难。",
+      "note": "make it hard to 中 it 是形式宾语，真正的动作由不定式给出。",
+      "vocabs": [
+        {
+          "word": "makes it so hard to stop",
+          "meaning": "让停止……变得很难",
+          "example": "The cliff path makes it so hard to stop and turn around."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "startMs": 507667,
+      "endMs": 513068,
+      "en": "Meanwhile, very costly solutions for a far-off problem like carbon capture seem like they",
+      "zh": "与此同时，碳捕集等代价高昂、针对长期问题的方案，似乎",
+      "note": "far-off 可以表示空间远，也可表示时间远；此处是旁白在解释短期激励怎样塑造人的观感。",
+      "vocabs": [
+        {
+          "word": "costly solutions for a far-off problem",
+          "meaning": "为远期问题提出的昂贵方案",
+          "example": "The story examines costly solutions for a far-off problem."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "startMs": 513228,
+      "endMs": 518868,
+      "en": "can wait, as technically nobody benefits from it right now. Some argue that a move away",
+      "zh": "可以再等等，因为从眼下的激励看，似乎没有人会立刻获益。有些人主张，",
+      "note": "nobody 是旁白对短期、直接激励不足的简写，不是经验证明任何人都没受益；it 指上一条的方案。",
+      "vocabs": [
+        {
+          "word": "nobody benefits from it right now",
+          "meaning": "眼下似乎无人直接获益",
+          "example": "The committee claimed nobody benefits from it right now, but the report pointed to long-term gains."
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "startMs": 518868,
+      "endMs": 523507,
+      "en": "from capitalism is the only solution to this mess, others insist that markets should be",
+      "zh": "摆脱资本主义是走出困境的唯一办法；另一些人坚持，市场应该",
+      "note": "argue 后可跟主张；这是介绍其中一派观点，不是旁白已经证明只有一条路。",
+      "vocabs": [
+        {
+          "word": "the only solution to this mess",
+          "meaning": "解决这一团乱局的唯一办法",
+          "example": "The character calls his proposal the only solution to this mess."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "startMs": 523507,
+      "endMs": 528308,
+      "en": "even freer, without any interventions like subsidies, and some suggest that we need",
+      "zh": "更加自由，不受补贴等手段干预；还有人主张，我们需要",
+      "note": "like 在这里用于列举例子；from… 与 markets should… 属于上条分别归给不同人的意见。",
+      "vocabs": [
+        {
+          "word": "without any interventions like subsidies",
+          "meaning": "没有补贴这类干预措施",
+          "example": "The model compares prices with and without any interventions like subsidies."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "startMs": 528308,
+      "endMs": 534188,
+      "en": "what's referred to as de-growth, and to cut back as a species overall.",
+      "zh": "所谓的“去增长”，让整个人类减少总体消耗。",
+      "note": "what is referred to as 是较正式的引入术语的方式；degrowth 是旁白列举的其中一种主张。",
+      "vocabs": [
+        {
+          "word": "what's referred to as de-growth",
+          "meaning": "所谓的“去增长”",
+          "example": "The lecture introduces what's referred to as de-growth."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "startMs": 534188,
+      "endMs": 538227,
+      "en": "But the truth is, at least as of now, no political system is doing an impressive",
+      "zh": "但在旁白看来，至少截至影片制作时，还没有哪种政治制度在",
+      "note": "as of now 限定判断时点；放在历史视频里，“目前”指视频叙述当时。",
+      "vocabs": [
+        {
+          "word": "at least as of now",
+          "meaning": "至少到目前为止",
+          "example": "At least as of now, the plans do not call for a second entrance."
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "startMs": 538307,
+      "endMs": 543987,
+      "en": "job at becoming truly sustainable, and none have really done so in the past. We also don't",
+      "zh": "真正实现可持续发展上表现出色。过去也很难说有哪种制度做到了。我们也没有",
+      "note": "do a job at doing 表示在某方面做得如何；truly 是作者对可持续标准的强调，不是正式排名。",
+      "vocabs": [
+        {
+          "word": "becoming truly sustainable",
+          "meaning": "变得真正可持续",
+          "example": "The exhibition asks what becoming truly sustainable might involve for a city."
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "startMs": 543987,
+      "endMs": 548867,
+      "en": "have the time to figure this out and do a lot of experiments. We must implement solutions",
+      "zh": "时间慢慢理清这个问题、做大量试验。作者主张，必须马上实施",
+      "note": "implement 是把方案付诸实施，比 suggest 强调落实；must 是作者的紧迫呼吁。",
+      "vocabs": [
+        {
+          "word": "implement solutions",
+          "meaning": "实施解决方案",
+          "example": "The project can implement solutions once the survey is complete."
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "startMs": 548867,
+      "endMs": 553467,
+      "en": "now. Not just to halt the release of all possible greenhouse gases, but also to",
+      "zh": "解决方案。不仅要尽可能阻止温室气体继续排放，还要",
+      "note": "halt 比 slow 更强，表示停下；Not just… but also… 是“不仅……还……”。",
+      "vocabs": [
+        {
+          "word": "halt the release",
+          "meaning": "阻止排放",
+          "example": "The valve is meant to halt the release of steam in the model."
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "startMs": 553467,
+      "endMs": 558988,
+      "en": "start reducing the amount of CO2 in the air. It's too late to just mend our ways,",
+      "zh": "开始减少空气中的二氧化碳。只是改掉现在的做法，已经来不及了；",
+      "note": "mend 原指修补；mend one's ways 习惯上指纠正以往的做法，旁白用来区分避免新增污染与处理已排放的碳。",
+      "vocabs": [
+        {
+          "word": "mend our ways",
+          "meaning": "改掉不良做法",
+          "example": "After their mistake, the characters promise to mend their ways."
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "startMs": 558988,
+      "endMs": 564227,
+      "en": "we have to actively correct our past mistakes. With every year we waste, more",
+      "zh": "我们还得主动弥补以前的过错。按旁白的说法，多耽搁一年，",
+      "note": "with every 表示伴随和逐次发生；waste 是作者带有紧迫感的评价。",
+      "vocabs": [
+        {
+          "word": "With every year we waste",
+          "meaning": "每浪费一年",
+          "example": "With every year we waste, it becomes more difficult to restore the archive."
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "startMs": 564227,
+      "endMs": 571147,
+      "en": "extreme changes will be unavoidable. OK, let's take a deep breath. Rapid climate",
+      "zh": "就会有更多剧烈变化难以避免。好，先深呼吸一下。气候的快速",
+      "note": "字面是做一次深呼吸，也常作为缓和气氛的口语过渡；本段把话题从集体行动切到个人。",
+      "vocabs": [
+        {
+          "word": "take a deep breath",
+          "meaning": "深呼吸一下",
+          "example": "Take a deep breath before reading the next paragraph."
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "startMs": 571147,
+      "endMs": 575827,
+      "en": "change and the world we live in are complicated, so here is where you, dear",
+      "zh": "变化和这个世界都很复杂。那么，亲爱的观众，轮到你",
+      "note": "here is where 可用于引出某人开始有作用的时点，而不是实际位置；come in 在下一条。",
+      "vocabs": [
+        {
+          "word": "here is where you",
+          "meaning": "这就是你……的地方",
+          "example": "The script says here is where you join the conversation."
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "startMs": 575827,
+      "endMs": 581988,
+      "en": "viewer, come in again. Could you please fix the climate? A narrative of",
+      "zh": "再次登场了。能请你把气候问题解决掉吗？我们这个时代有一种说法，",
+      "note": "please 使句型表面礼貌，整句却是有意强人所难的反问，用来批评把责任推给个人。",
+      "vocabs": [
+        {
+          "word": "Could you please fix the climate",
+          "meaning": "能请你把气候问题解决掉吗",
+          "example": "The narrator opens the satire by asking, Could you please fix the climate?"
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "startMs": 581988,
+      "endMs": 585307,
+      "en": "our time is that we are all responsible for rapid climate change,",
+      "zh": "认为气候快速变化是我们每个人的责任，",
+      "note": "be responsible for 可以表示应负责或应承担义务；原片在转述一种叙事，不是逐人归因。",
+      "vocabs": [
+        {
+          "word": "we are all responsible for",
+          "meaning": "我们都对……负有责任",
+          "example": "We are all responsible for keeping the shared room tidy."
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "startMs": 585307,
+      "endMs": 589827,
+      "en": "that everyone needs to play their part. Why don't you buy a new electric car?",
+      "zh": "说每个人都得尽一份力。“怎么不买辆新的电动汽车？”",
+      "note": "play one's part 指在集体目标中履行自己的角色；后半条是旁白模仿的质问，不是建议购买。",
+      "vocabs": [
+        {
+          "word": "everyone needs to play their part",
+          "meaning": "每个人都要尽自己的一份力",
+          "example": "Everyone needs to play their part if the performance is to run smoothly."
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "startMs": 590588,
+      "endMs": 594668,
+      "en": "Why don't you replace your gas stove with an electric one? How about you double-glaze",
+      "zh": "“怎么不把燃气灶换成电灶？窗户怎么不装上",
+      "note": "replace A with B 指用 B 替换 A；one 代替 stove。这里只是原片列举，不是家居改造建议。",
+      "vocabs": [
+        {
+          "word": "replace your gas stove with an electric one",
+          "meaning": "用电灶替换你的燃气灶",
+          "example": "The narrator uses replace your gas stove with an electric one as an example of an individual-focused message."
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "startMs": 594668,
+      "endMs": 599228,
+      "en": "your windows, stop eating meat and switch off your lights? Shifting",
+      "zh": "双层玻璃，不吃肉，随手关灯呢？”把",
+      "note": "switch off 是英式英语常见说法，和 turn off 类似；Shifting 到下一条才接上宾语。",
+      "vocabs": [
+        {
+          "word": "switch off your lights",
+          "meaning": "关掉你的灯",
+          "example": "You can hear the stage manager say switch off your lights just before the rehearsal begins."
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "startMs": 599228,
+      "endMs": 602988,
+      "en": "responsibility from the largest carbon emitters to the average person, you,",
+      "zh": "责任从最大的碳排放者推给你这样的普通人，",
+      "note": "与上条 Shifting 连读；shift responsibility from A to B 指把责任从 A 转给 B，此处是作者在批评这种叙事。",
+      "vocabs": [
+        {
+          "word": "responsibility from the largest carbon emitters",
+          "meaning": "来自最大碳排放者的责任",
+          "example": "The debate asks who should take responsibility from the largest carbon emitters."
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "startMs": 602988,
+      "endMs": 607628,
+      "en": "is much easier to do than solving problems. There's an extra bonus if",
+      "zh": "比真正解决问题容易多了。要是",
+      "note": "much 加强比较级 easier；前面 Shifting 作主语，拿转移责任和解决问题作对比。",
+      "vocabs": [
+        {
+          "word": "much easier to do than solving problems",
+          "meaning": "比解决问题更容易办到",
+          "example": "In the satire, changing the slogan is much easier to do than solving problems."
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "startMs": 607628,
+      "endMs": 611948,
+      "en": "solving rapid climate change sells a new product. If you don't have the",
+      "zh": "解决气候变化还能卖出新产品，那就更赚了。要是你没有",
+      "note": "这里把解决气候问题当作推动销量的说法带有讽刺，不是在介绍商品。",
+      "vocabs": [
+        {
+          "word": "sells a new product",
+          "meaning": "卖出一个新产品",
+          "example": "The sketch asks what happens when a good idea sells a new product."
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "startMs": 611948,
+      "endMs": 616107,
+      "en": "money or time for these things, you should feel bad. It's an effective",
+      "zh": "钱或时间做这些，就“该觉得愧疚”。这套说法之所以",
+      "note": "feel bad 在这里指内疚；引号提示这是旁白转述并批评的羞辱话术，不是给听众的指责。",
+      "vocabs": [
+        {
+          "word": "you should feel bad",
+          "meaning": "你应该感到过意不去",
+          "example": "In the play, the line you should feel bad reveals the speaker's manipulation."
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "startMs": 616147,
+      "endMs": 620908,
+      "en": "message because it's true. The quickest way to cut CO2 emissions would be if",
+      "zh": "有效，是因为它并非毫无事实依据。按旁白的设想，要最快减少二氧化碳排放，就得",
+      "note": "quickest 是旁白对一种假想途径的判断；would be if 引出非常强的条件，并非由本段证明的实际最优方案。",
+      "vocabs": [
+        {
+          "word": "The quickest way to cut CO2 emissions",
+          "meaning": "最快减少二氧化碳排放的办法",
+          "example": "The panel debated what the quickest way to cut CO2 emissions might be under different assumptions."
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "startMs": 620908,
+      "endMs": 624387,
+      "en": "all rich populations on earth drastically change their lifestyles and",
+      "zh": "让全球富裕人群大幅改变生活方式，",
+      "note": "drastically 强调改变幅度很大；本句接上条的 if，谈的是整个富裕群体的假设。",
+      "vocabs": [
+        {
+          "word": "drastically change their lifestyles",
+          "meaning": "大幅改变他们的生活方式",
+          "example": "In the novel, the characters drastically change their lifestyles after moving to the island."
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "startMs": 624387,
+      "endMs": 628468,
+      "en": "if the people on the rise would not seek to achieve it, favoring the",
+      "zh": "收入正在提高的人也不再追求那种生活，把气候放在舒适和财富",
+      "note": "favor A over B 意为优先 A；it 指较富裕群体的生活方式，而非前面的减排。",
+      "vocabs": [
+        {
+          "word": "the people on the rise",
+          "meaning": "处境或收入正得到改善的人",
+          "example": "The essay explores the idea of favoring the climate over comfort and wealth."
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "startMs": 628468,
+      "endMs": 633348,
+      "en": "climate over comfort and wealth. If you're able to watch this video, that",
+      "zh": "之前。旁白还说，如果你看得了这支视频，",
+      "note": "If 引出直接面向观众的条件；能看视频是原片的修辞性判断，不是衡量收入或责任的标准。",
+      "vocabs": [
+        {
+          "word": "If you're able to watch this video",
+          "meaning": "如果你能看这支视频",
+          "example": "If you're able to watch this video, turn on the captions if they help."
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "startMs": 633348,
+      "endMs": 637667,
+      "en": "includes you. But we've just witnessed a global experiment in staying",
+      "zh": "那也算上你。不过我们刚见证了一场全球范围内、让人们待在家里的",
+      "note": "just 指叙述当时不久前；experiment 是把疫情期间的大范围变化比作观察情景，不是人为安排的试验。",
+      "vocabs": [
+        {
+          "word": "we've just witnessed a global experiment",
+          "meaning": "我们刚见证了一场全球性的实验",
+          "example": "The documentary says we've just witnessed a global experiment in how people work together."
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "startMs": 637667,
+      "endMs": 641947,
+      "en": "at home, not using transport and consuming less during the coronavirus",
+      "zh": "大规模变化：在新冠",
+      "note": "这里是对疫情期间行为总体变化的回顾，并不是说所有交通和消费都停止了，也不是公卫指示。",
+      "vocabs": [
+        {
+          "word": "not using transport and consuming less",
+          "meaning": "减少出行和消费",
+          "example": "The chapter discusses the period when not using transport and consuming less affected the local economy."
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "startMs": 641947,
+      "endMs": 642788,
+      "en": "pandemic.",
+      "zh": "疫情期间，人们减少了出行，也减少了消费。",
+      "note": "pandemic 指跨国家或地区大范围流行；接上一条 coronavirus，组成新冠疫情的历史语境。",
+      "vocabs": [
+        {
+          "word": "pandemic",
+          "meaning": "大流行病；疫情大流行",
+          "example": "The archive collects oral histories from the pandemic."
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "startMs": 642788,
+      "endMs": 647788,
+      "en": "And all it did was reduce CO2 emissions by 7% for 2020.",
+      "zh": "按片中引用的研究，这也只让 2020 年的二氧化碳排放减少了约 7%。",
+      "note": "强调结果有限；数字限于原片引用的研究及年份，不是通用年度估计，也不是说封控是气候解决方案。",
+      "vocabs": [
+        {
+          "word": "all it did was",
+          "meaning": "它所做到的只有……",
+          "example": "All it did was delay the meeting."
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "startMs": 647788,
+      "endMs": 650788,
+      "en": "Asking average people to solve rapid climate change",
+      "zh": "把应对快速气候变化的重担交给普通人，",
+      "note": "average 在这里表示一般的、普通的，不指数学平均值。",
+      "vocabs": [
+        {
+          "word": "average people",
+          "meaning": "普通人",
+          "example": "The guide explains the system in terms average people can follow."
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "startMs": 650788,
+      "endMs": 653788,
+      "en": "breaks down when we look at the scale of the problem.",
+      "zh": "一看问题有多大，就知道这个办法行不通。",
+      "note": "scale 指大小或影响范围；break down 在这里是说论点或办法站不住。",
+      "vocabs": [
+        {
+          "word": "the scale of the problem",
+          "meaning": "问题的规模",
+          "example": "The first report underestimated the scale of the problem."
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "startMs": 653788,
+      "endMs": 657788,
+      "en": "Personal contributions towards reducing greenhouse gas emissions are nice,",
+      "zh": "个人为减少温室气体排放作出努力，当然有价值，",
+      "note": "contributions 可指行动，不只是捐款。",
+      "vocabs": [
+        {
+          "word": "Personal contributions",
+          "meaning": "个人的贡献或努力",
+          "example": "The project depended on many small personal contributions."
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "startMs": 657788,
+      "endMs": 661788,
+      "en": "but they are dwarfed by the systemic reality of global emissions.",
+      "zh": "但和全球排放的系统性规模相比，单个个体的影响很小。",
+      "note": "dwarf 作动词表示让某物显得微不足道；这里对比尺度，并不否定累积效果。",
+      "vocabs": [
+        {
+          "word": "are dwarfed by",
+          "meaning": "相比之下显得很小",
+          "example": "The smaller expenses are dwarfed by the cost of rent."
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "startMs": 661788,
+      "endMs": 665788,
+      "en": "The concept of your personal carbon footprint was popularized",
+      "zh": "旁白提到，“个人碳足迹”这个概念广为人知，",
+      "note": "footprint 比喻活动留下的排放影响；popularized 指推广普及，不是发明。",
+      "vocabs": [
+        {
+          "word": "personal carbon footprint",
+          "meaning": "个人碳足迹",
+          "example": "The class discussed what a personal carbon footprint can measure."
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "startMs": 665788,
+      "endMs": 669788,
+      "en": "by the oil producer BP in a 2005 ad campaign.",
+      "zh": "与石油公司 BP 在 2005 年做的一场广告宣传有关。",
+      "note": "年份修饰 campaign；这是原片给出的历史归因。",
+      "vocabs": [
+        {
+          "word": "a 2005 ad campaign",
+          "meaning": "一场二〇〇五年的广告宣传",
+          "example": "The archive includes posters from a 2005 ad campaign."
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "startMs": 669788,
+      "endMs": 673788,
+      "en": "Arguably, one of the most effective and sinister pieces of propaganda",
+      "zh": "在旁白看来，这堪称最有效、也最阴险的宣传之一，",
+      "note": "propaganda 通常不可数；pieces of 用来计量不同的宣传内容。",
+      "vocabs": [
+        {
+          "word": "pieces of propaganda",
+          "meaning": "宣传材料或宣传攻势",
+          "example": "The exhibit compares several pieces of propaganda from the period."
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "startMs": 673788,
+      "endMs": 677788,
+      "en": "that still seriously distracts all of us from the reality of the situation.",
+      "zh": "至今仍严重分散大家的注意力，使人忽视问题实情。",
+      "note": "distract A from B 是使 A 的注意力离开 B；此处为旁白评价。",
+      "vocabs": [
+        {
+          "word": "distracts all of us from",
+          "meaning": "使我们都分心、忽视……",
+          "example": "The noise distracts all of us from the speaker."
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "startMs": 677788,
+      "endMs": 682788,
+      "en": "If you eliminated 100% of your emissions for the rest of your life,",
+      "zh": "假设你的余生一丝排放也没有，",
+      "note": "for 引出时间跨度；if 说明这个例子是假设。",
+      "vocabs": [
+        {
+          "word": "for the rest of your life",
+          "meaning": "在你的余生里",
+          "example": "You don't have to keep the same hobby for the rest of your life."
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "startMs": 682788,
+      "endMs": 686788,
+      "en": "you would save one second's worth of emissions from the global energy sector.",
+      "zh": "按原片的类比，省下的排放也只相当于全球能源部门一秒钟的排放。",
+      "note": "时间所有格加 worth 表示按该时长计的量；类比受假设影响，不能普遍套用。",
+      "vocabs": [
+        {
+          "word": "one second's worth",
+          "meaning": "相当于一秒钟的量",
+          "example": "The editor copied one second's worth of audio."
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "startMs": 686788,
+      "endMs": 691788,
+      "en": "Even the most motivated person can't even make a tiny dent.",
+      "zh": "用旁白的话说，再有干劲的一个人，单凭自己也很难让总量明显下降。",
+      "note": "dent 本指凹痕；此处指影响总量，不是说集体行动也没用。",
+      "vocabs": [
+        {
+          "word": "make a tiny dent",
+          "meaning": "带来一点小改变；减少一点",
+          "example": "This small payment will only make a tiny dent in the bill."
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "startMs": 691788,
+      "endMs": 694788,
+      "en": "When we put together the dangers of rapid climate change,",
+      "zh": "把快速气候变化的危险、",
+      "note": "of 引出产生危险的事物；句子继续列举因素。",
+      "vocabs": [
+        {
+          "word": "the dangers of",
+          "meaning": "……带来的危险",
+          "example": "The exhibition explains the dangers of poor visibility on rural roads."
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "startMs": 694788,
+      "endMs": 697788,
+      "en": "the scale of emissions and the lack of consensus over how to solve it,",
+      "zh": "排放的规模，以及对于怎样解决问题缺乏共识这些事放在一起，",
+      "note": "consensus 指群体总体认同，不表示一定要全员同意。",
+      "vocabs": [
+        {
+          "word": "the lack of consensus",
+          "meaning": "缺乏共识",
+          "example": "The lack of consensus delayed the redesign."
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "startMs": 697788,
+      "endMs": 700788,
+      "en": "the challenge seems insurmountable.",
+      "zh": "这项挑战就显得难以克服。",
+      "note": "seems 指给人的印象，不等于结论。",
+      "vocabs": [
+        {
+          "word": "seems insurmountable",
+          "meaning": "似乎难以克服",
+          "example": "The task seems insurmountable without more time."
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "startMs": 700788,
+      "endMs": 703788,
+      "en": "It can cause decision fatigue and moral licensing,",
+      "zh": "旁白认为，这可能带来决策疲劳和“道德许可”，",
+      "note": "与下一条的道德许可并列；影片用这些概念解读感受，不是给个人诊断。",
+      "vocabs": [
+        {
+          "word": "decision fatigue",
+          "meaning": "决策疲劳",
+          "example": "Choosing supplies all afternoon led to decision fatigue."
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "startMs": 703788,
+      "endMs": 706788,
+      "en": "where you no longer feel bad about behaving in a counterproductive way.",
+      "zh": "也就是做了适得其反的事，却不再觉得过意不去。",
+      "note": "counterproductive 指行为反而阻碍预期目标。",
+      "vocabs": [
+        {
+          "word": "in a counterproductive way",
+          "meaning": "以适得其反的方式",
+          "example": "The two rules interacted in a counterproductive way."
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "startMs": 706788,
+      "endMs": 709788,
+      "en": "We have struggled a long time with this,",
+      "zh": "我们自己也为这个问题苦恼了很久，",
+      "note": "struggle 在这里不是搏斗，而是很难想清楚或处理。",
+      "vocabs": [
+        {
+          "word": "struggled a long time",
+          "meaning": "为此苦恼了很久",
+          "example": "The editors struggled a long time with the ending."
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "startMs": 709788,
+      "endMs": 712788,
+      "en": "which is why this video took us so long to make.",
+      "zh": "所以这支视频才花了这么久才做出来。",
+      "note": "take 加人和时长，再接不定式说明所做的事。",
+      "vocabs": [
+        {
+          "word": "took us so long to make",
+          "meaning": "我们花很久才做出来",
+          "example": "The model took us so long to make because every piece was cut by hand."
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "startMs": 712788,
+      "endMs": 715788,
+      "en": "So, what can you actually do?",
+      "zh": "那么，实际上能做些什么？",
+      "note": "actually 强调区别于理论上的办法。",
+      "vocabs": [
+        {
+          "word": "what can you actually do",
+          "meaning": "实际上能做什么",
+          "example": "When the bus is canceled, what can you actually do?"
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "startMs": 715788,
+      "endMs": 718788,
+      "en": "There are many different takes, and they are passionately discussed.",
+      "zh": "对此有很多不同看法，大家讨论得也很激烈。",
+      "note": "take 作名词可指对一件事的解读或立场。",
+      "vocabs": [
+        {
+          "word": "many different takes",
+          "meaning": "许多不同看法",
+          "example": "We heard many different takes on the ending."
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "startMs": 718788,
+      "endMs": 720788,
+      "en": "We don't know who's right,",
+      "zh": "我们不知道谁说得对，",
+      "note": "who's 是 who is 的缩写；这里明确承认不确定。",
+      "vocabs": [
+        {
+          "word": "We don't know who's right",
+          "meaning": "我们不知道谁说得对",
+          "example": "We don't know who's right, so we'll check both accounts."
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "startMs": 720788,
+      "endMs": 724788,
+      "en": "so we can only offer you the Kurzgesagt perspective and opinion.",
+      "zh": "所以只能分享 Kurzgesagt 自己的视角和看法。",
+      "note": "perspective 偏向看问题的角度，opinion 偏向具体判断。",
+      "vocabs": [
+        {
+          "word": "perspective and opinion",
+          "meaning": "视角和看法",
+          "example": "The assignment asks for your perspective and opinion."
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "startMs": 724788,
+      "endMs": 728788,
+      "en": "Opinion part. What can you actually do?",
+      "zh": "观点部分：实际上能做些什么？",
+      "note": "这是章节提示，提醒后面是作者立场。",
+      "vocabs": [
+        {
+          "word": "Opinion part",
+          "meaning": "观点部分",
+          "example": "The class labeled the last section Opinion part."
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "startMs": 728788,
+      "endMs": 732788,
+      "en": "We need a different way to think and talk about rapid climate change.",
+      "zh": "旁白主张，要换一种方式思考和谈论快速气候变化。",
+      "note": "to think 修饰 way，表示做事的方式。",
+      "vocabs": [
+        {
+          "word": "a different way to think",
+          "meaning": "另一种思考方式",
+          "example": "The workshop offered a different way to think about public space."
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "startMs": 732788,
+      "endMs": 734788,
+      "en": "An all-encompassing systemic approach,",
+      "zh": "也就是一种覆盖各方面、着眼整个系统的做法，",
+      "note": "all-encompassing 强调范围全面；systemic 指作用于整体系统。",
+      "vocabs": [
+        {
+          "word": "an all-encompassing systemic approach",
+          "meaning": "全面的系统性做法",
+          "example": "The report proposed an all-encompassing systemic approach to maintenance."
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "startMs": 734788,
+      "endMs": 739788,
+      "en": "nothing less than changing the fundamentals of our modern industrial societies.",
+      "zh": "甚至要改变现代工业社会的一些基本运行方式。",
+      "note": "fundamentals 指基础原则或结构，不是表面细节。",
+      "vocabs": [
+        {
+          "word": "changing the fundamentals",
+          "meaning": "改变根本要素",
+          "example": "The redesign involved changing the fundamentals of the layout."
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "startMs": 739788,
+      "endMs": 741788,
+      "en": "As discussed in frustrating length,",
+      "zh": "前面已经讲得够多了，虽然讲起来挺令人泄气，",
+      "note": "影片这里的搭配不很常见，通常说 at length；语气是自嘲。",
+      "vocabs": [
+        {
+          "word": "in frustrating length",
+          "meaning": "以让人泄气的篇幅",
+          "example": "The narrator says they discussed the setback in frustrating length."
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "startMs": 741788,
+      "endMs": 744788,
+      "en": "the personal responsibility angle is overplayed.",
+      "zh": "旁白认为，把责任放到个人头上的说法被过分强调了。",
+      "note": "overplay 表示把重要程度夸大；angle 指解读问题的角度。",
+      "vocabs": [
+        {
+          "word": "is overplayed",
+          "meaning": "被过分强调",
+          "example": "The risk is overplayed in the first chapter."
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "startMs": 744788,
+      "endMs": 749788,
+      "en": "For systemic changes in technology, politics and the economy of this magnitude,",
+      "zh": "要在技术、政治和经济上推动这个规模的系统性变革，",
+      "note": "magnitude 指程度或规模；of 短语后置修饰 changes。",
+      "vocabs": [
+        {
+          "word": "of this magnitude",
+          "meaning": "达到这种规模的",
+          "example": "A repair of this magnitude will take time."
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "startMs": 749788,
+      "endMs": 753788,
+      "en": "we need to influence the people at the levers.",
+      "zh": "作者认为，得影响那些掌握关键决策的人。",
+      "note": "借操纵杆比喻对制度有影响力的位置；此处是原片政策观点。",
+      "vocabs": [
+        {
+          "word": "the people at the levers",
+          "meaning": "掌握关键决策的人",
+          "example": "The historian wanted to identify the people at the levers."
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "startMs": 753788,
+      "endMs": 757788,
+      "en": "Politicians need to know and feel strongly that the people care,",
+      "zh": "按原片的观点，政治人物应当清楚感受到民众很在意这件事，",
+      "note": "that 从句作 know 和 feel 的内容；不是针对个人的行动指示。",
+      "vocabs": [
+        {
+          "word": "that the people care",
+          "meaning": "民众在意这件事",
+          "example": "The letters showed that the people care about the library."
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "startMs": 757788,
+      "endMs": 761788,
+      "en": "that their own success depends on tackling rapid climate change.",
+      "zh": "也要感到自己的成败与是否应对快速气候变化有关。",
+      "note": "depend on 后接动名词；tackle 指着手处理难题。",
+      "vocabs": [
+        {
+          "word": "depends on tackling",
+          "meaning": "取决于是不是着手应对",
+          "example": "Finishing on time depends on tackling the hardest parts first."
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "startMs": 761788,
+      "endMs": 765788,
+      "en": "When governments and local politicians are reluctant to change laws",
+      "zh": "当政府和地方政治人物不愿修改",
+      "note": "reluctant to 表示不情愿做某事。",
+      "vocabs": [
+        {
+          "word": "are reluctant to change laws",
+          "meaning": "不愿修改法律",
+          "example": "The article asks why some councils are reluctant to change laws."
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "startMs": 765788,
+      "endMs": 768788,
+      "en": "that affect their biggest tax contributors or campaign donors,",
+      "zh": "会影响主要纳税方或竞选捐助者的法律时，",
+      "note": "campaign 在这里指竞选；donor 指捐助者。",
+      "vocabs": [
+        {
+          "word": "campaign donors",
+          "meaning": "竞选捐助者",
+          "example": "The report lists the committees and their campaign donors."
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "startMs": 768788,
+      "endMs": 772788,
+      "en": "we need to vote them out and vote in people who respect science.",
+      "zh": "原片主张，通过选票换下这些人，选出尊重科学的人。",
+      "note": "与 vote in 对照，一个是投票换下，一个是选上；只是转述原片。",
+      "vocabs": [
+        {
+          "word": "vote them out",
+          "meaning": "通过投票让他们下台",
+          "example": "The novel follows residents who decide to vote them out."
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "startMs": 772788,
+      "endMs": 774788,
+      "en": "We need to hold them accountable",
+      "zh": "作者还主张，要问责，",
+      "note": "hold 加宾语和形容词，表示要求某人对某事负责。",
+      "vocabs": [
+        {
+          "word": "hold them accountable",
+          "meaning": "要求他们承担责任",
+          "example": "The board promised to hold them accountable for the delay."
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "startMs": 774788,
+      "endMs": 778788,
+      "en": "for implementing the most effective climate change strategies.",
+      "zh": "看他们有没有落实最有效的气候应对策略。",
+      "note": "implement 指实际执行，而不仅是提出方案；“最有效”是作者采用的目标。",
+      "vocabs": [
+        {
+          "word": "implementing the most effective",
+          "meaning": "落实最有效的……",
+          "example": "The team discussed implementing the most effective measures first."
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "startMs": 778788,
+      "endMs": 781788,
+      "en": "Not waste our time with things like banning plastic straws,",
+      "zh": "作者认为，不要把时间花在禁止塑料吸管之类的事上，",
+      "note": "waste 加时间名词表示把时间用在说话人认为不值得的地方。",
+      "vocabs": [
+        {
+          "word": "waste our time",
+          "meaning": "浪费我们的时间",
+          "example": "Let's not waste our time sorting files we no longer use."
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "startMs": 781788,
+      "endMs": 783788,
+      "en": "but by moving the big levers.",
+      "zh": "而要着眼于最有影响的几个领域，",
+      "note": "levers 用作比喻，指一处改变能带来较大影响的杠杆。",
+      "vocabs": [
+        {
+          "word": "moving the big levers",
+          "meaning": "推动关键环节",
+          "example": "The report uses moving the big levers as a metaphor for policy change."
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "startMs": 783788,
+      "endMs": 785788,
+      "en": "Food, transportation and energy,",
+      "zh": "比如食物、交通和能源，",
+      "note": "三个并列名词是旁白认为应优先关注的领域。",
+      "vocabs": [
+        {
+          "word": "Food, transportation and energy",
+          "meaning": "食物、交通和能源",
+          "example": "The exhibit has separate sections on food, transportation and energy."
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "startMs": 785788,
+      "endMs": 789788,
+      "en": "while not forgetting the smaller ones like cement or construction.",
+      "zh": "也别忽略水泥或建筑等相对较小的领域。",
+      "note": "cement 指水泥，construction 在此指建筑行业。",
+      "vocabs": [
+        {
+          "word": "cement or construction",
+          "meaning": "水泥或建筑",
+          "example": "The index groups entries under cement or construction."
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "startMs": 789788,
+      "endMs": 792788,
+      "en": "When industries fight against changing their ways,",
+      "zh": "如果行业抗拒改变做法，",
+      "note": "fight against 此处比喻抵触，不指现实冲突。",
+      "vocabs": [
+        {
+          "word": "fight against changing their ways",
+          "meaning": "抗拒改变自身的做法",
+          "example": "The story describes a company that continues to fight against changing their ways."
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "startMs": 792788,
+      "endMs": 796788,
+      "en": "for fear of losses or an honest attempt to protect their own,",
+      "zh": "无论是担心亏损，还是确实想保护自身利益，",
+      "note": "for fear of 说明动机，losses 指亏损或损失。",
+      "vocabs": [
+        {
+          "word": "for fear of losses",
+          "meaning": "因为担心损失",
+          "example": "The shop delayed the expansion for fear of losses."
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "startMs": 796788,
+      "endMs": 797788,
+      "en": "we need politicians",
+      "zh": "那旁白认为，就需要政治人物",
+      "note": "原句承接前面的条件，后续仍可补充所需角色的作用。",
+      "vocabs": [
+        {
+          "word": "we need politicians",
+          "meaning": "我们需要政治人物",
+          "example": "In the story, the residents say we need politicians who listen."
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "startMs": 797788,
+      "endMs": 802108,
+      "en": "to change the laws and incentivize the deployment of existing technologies",
+      "zh": "……修改法律，鼓励推广已经有的技术，",
+      "note": "承接前条的政治决策者；incentivize 表示设置激励，deployment 指把现有技术投入实际使用。",
+      "vocabs": [
+        {
+          "word": "incentivize the deployment",
+          "meaning": "鼓励部署或推广",
+          "example": "The grant was designed to incentivize the deployment of better lighting."
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "startMs": 802108,
+      "endMs": 807147,
+      "en": "and massively invest in innovation for the fields where we don't have great solutions yet.",
+      "zh": "……并在还没有好办法的领域，大力扶持创新。",
+      "note": "massively 强调投入规模；这里是旁白主张把资源投向创新，不是证券投资建议。",
+      "vocabs": [
+        {
+          "word": "massively invest in innovation",
+          "meaning": "大规模投入创新",
+          "example": "The council decided to massively invest in innovation at local workshops."
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "startMs": 808028,
+      "endMs": 812668,
+      "en": "There's no reason that the profit interests of industries could not match the need to reduce",
+      "zh": "在旁白看来，行业的盈利目标并非不能与尽可能减少……",
+      "note": "could not match 处在 There's no reason 的范围内，合起来是“双方面并非不能一致”。",
+      "vocabs": [
+        {
+          "word": "the profit interests of industries",
+          "meaning": "行业的盈利利益",
+          "example": "The report discusses the profit interests of industries affected by the rule."
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "startMs": 812668,
+      "endMs": 816987,
+      "en": "carbon emissions as much as possible. And if they still don't cooperate,",
+      "zh": "……碳排放的需求一致。如果这些行业还是不配合，",
+      "note": "这里修饰 reduce carbon emissions；后面的 if 开始提出另一种情形。",
+      "vocabs": [
+        {
+          "word": "as much as possible",
+          "meaning": "尽可能多、尽最大程度",
+          "example": "We reused the packing material as much as possible."
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "startMs": 816987,
+      "endMs": 821147,
+      "en": "harsh punishments and regulation need to force or bankrupt them.",
+      "zh": "旁白主张，应该用严厉处罚和监管迫使它们配合，必要时让不配合者退出市场。",
+      "note": "harsh 形容处罚严厉；regulation 在这里指监管安排，整句是创作者的政策立场。",
+      "vocabs": [
+        {
+          "word": "harsh punishments and regulation",
+          "meaning": "严厉处罚与监管",
+          "example": "The essay compares harsh punishments and regulation with other approaches."
+        }
+      ]
+    },
+    {
+      "id": 208,
+      "startMs": 822188,
+      "endMs": 827307,
+      "en": "It's still unrealistic that change of that scope can be forced onto a worldwide economy",
+      "zh": "不过，想在足够短的时间里，把如此大规模的变化强加给整个世界经济，仍不现实，",
+      "note": "scope 是范围和规模；be forced onto 是被动形式，强调施加压力。",
+      "vocabs": [
+        {
+          "word": "change of that scope",
+          "meaning": "那种规模的变革",
+          "example": "Change of that scope would require cooperation across departments."
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "startMs": 827307,
+      "endMs": 832907,
+      "en": "quickly enough, because many low carbon technologies still need a lot of time and research,",
+      "zh": "……因为许多低碳技术还需要大量时间和研究，",
+      "note": "low carbon 在这里表示关联排放较低，不等于完全没有排放。",
+      "vocabs": [
+        {
+          "word": "low carbon technologies",
+          "meaning": "低碳技术",
+          "example": "The exhibition illustrates several low carbon technologies."
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "startMs": 832907,
+      "endMs": 838268,
+      "en": "which means they're expensive. But more companies will make more efficient carbon capture systems,",
+      "zh": "……所以成本较高。但会有更多企业开发效率更高的碳捕集系统，",
+      "note": "比较级强调投入与产出之比的改善；该市场推演的条件还在后面。",
+      "vocabs": [
+        {
+          "word": "more efficient",
+          "meaning": "效率更高的",
+          "example": "A more efficient washing machine needs less water per load."
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "startMs": 838268,
+      "endMs": 842428,
+      "en": "tasty meat alternatives, better batteries, cement alternatives and so on,",
+      "zh": "……好吃的肉类替代品、更好的电池和水泥替代材料，等等，",
+      "note": "用来结束一组非穷尽的例子；better batteries 与其他产品并列。",
+      "vocabs": [
+        {
+          "word": "and so on",
+          "meaning": "等等、诸如此类",
+          "example": "We discussed signs, seating, opening hours, and so on."
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "startMs": 842428,
+      "endMs": 847227,
+      "en": "if there's a clear and growing demand. And if you're affluent enough,",
+      "zh": "……前提是需求明确而且还在增长。片中接着说，如果经济条件允许，",
+      "note": "clear 和 growing 同时修饰 demand；两个 if 分别给市场推演和后续建议加条件。",
+      "vocabs": [
+        {
+          "word": "a clear and growing demand",
+          "meaning": "明确且不断增长的需求",
+          "example": "The shop noticed a clear and growing demand for repair services."
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "startMs": 847227,
+      "endMs": 851548,
+      "en": "you can do your part by investing in these things right now while they're still expensive.",
+      "zh": "……可以趁这些东西还贵时，通过支持或率先采用它们来尽一份力。",
+      "note": "do your part 表示承担一点责任；investing in 在此指投入、支持或采用，并非叫人购买金融证券。",
+      "vocabs": [
+        {
+          "word": "do your part",
+          "meaning": "尽自己的一份力",
+          "example": "You can do your part by returning the shared tools on time."
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "startMs": 852348,
+      "endMs": 855628,
+      "en": "These are the mechanisms that will drive the prices down later on.",
+      "zh": "按旁白的推演，这些机制往后可能会压低价格。",
+      "note": "drive 加宾语和方向副词表示促成趋势；是片中的情景推演，不保证降价。",
+      "vocabs": [
+        {
+          "word": "drive the prices down",
+          "meaning": "推动价格下跌",
+          "example": "A larger harvest could drive the prices down."
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "startMs": 856428,
+      "endMs": 861308,
+      "en": "So this is basically what you can do. Vote at the ballot, vote with your wallet.",
+      "zh": "这基本就是旁白所说的个人选择：用选票表达立场，也用消费选择表达偏好。",
+      "note": "字面是“用钱包投票”，比喻花钱方式表达偏好；此处转述原片，不是让读者现在行动。",
+      "vocabs": [
+        {
+          "word": "vote with your wallet",
+          "meaning": "用消费选择表达偏好",
+          "example": "The article uses vote with your wallet to describe consumers choosing between alternatives."
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "startMs": 862028,
+      "endMs": 865468,
+      "en": "There are too many opposing interests and complicated gray zones.",
+      "zh": "这里有太多相互冲突的利益，也有很多难以划清的灰色地带。",
+      "note": "opposing 说明不同方面的利益不一致；gray zones 用灰色比喻难归类的问题。",
+      "vocabs": [
+        {
+          "word": "opposing interests",
+          "meaning": "相互冲突的利益",
+          "example": "The mediator listened to the two groups' opposing interests."
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "startMs": 866188,
+      "endMs": 870988,
+      "en": "In the end, if we truly get the systemic change we need, everybody will be unhappy",
+      "zh": "归根结底，如果真的实现了所需的系统性变革，那么每个人总会对……",
+      "note": "systemic 强调整个体系，不等于 systematic 所指的有步骤、有条理。",
+      "vocabs": [
+        {
+          "word": "systemic change",
+          "meaning": "系统性变革",
+          "example": "The report calls for systemic change rather than a one-time repair."
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "startMs": 870988,
+      "endMs": 876348,
+      "en": "about some aspect of it. Only if we all accept that some solutions will have negative impacts",
+      "zh": "……其中某个方面不满。只有大家都接受有些办法会给自己带来不利影响，",
+      "note": "it 指变革；Only if 引出必要条件，主句在下一条并采用倒装。",
+      "vocabs": [
+        {
+          "word": "some aspect of it",
+          "meaning": "它的某个方面",
+          "example": "Most readers liked the proposal, though some aspect of it worried each of them."
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "startMs": 876348,
+      "endMs": 881628,
+      "en": "for us can we have an honest conversation and make progress. Everybody will be a little",
+      "zh": "……才能坦诚地讨论并取得进展。每个人都可能有点……",
+      "note": "Only if 放句首，主句用 can we 倒装；honest 在这里强调不回避各自要承担的代价。",
+      "vocabs": [
+        {
+          "word": "have an honest conversation",
+          "meaning": "坦诚地谈一谈",
+          "example": "It's easier to have an honest conversation once everyone has read the figures."
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "startMs": 881628,
+      "endMs": 887468,
+      "en": "unhappy and that's okay. This is the best you can do. You can deal with the reality of the",
+      "zh": "……不满意，这没什么。旁白认为，能做的最好的一步，就是正视……",
+      "note": "deal with 不只是知道情况，还要应对它；这里是旁白总结自己的立场。",
+      "vocabs": [
+        {
+          "word": "deal with the reality",
+          "meaning": "面对现实、处理实际情况",
+          "example": "We had to deal with the reality that there was only one room available."
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "startMs": 887468,
+      "endMs": 892748,
+      "en": "situation and promote your priorities through your behavior and your actions. And while you",
+      "zh": "……现实处境，并通过自己的选择和行动表达重视什么。在这样做的同时，",
+      "note": "priorities 指优先考虑的问题；through 引出表达或推动的方式。",
+      "vocabs": [
+        {
+          "word": "promote your priorities",
+          "meaning": "维护或推动你所看重的事",
+          "example": "The meeting gives you a chance to promote your priorities without speaking over others."
+        }
+      ]
+    },
+    {
+      "id": 222,
+      "startMs": 892748,
+      "endMs": 898188,
+      "en": "do so, you can eat less meat, fly less or get an electric car. Not because you should feel",
+      "zh": "……旁白举的例子包括少吃肉、少坐飞机，或选择电动汽车。不是说不这样做就应该……",
+      "note": "less 修饰不可数的 meat；这里是原片列举，并非个性化消费建议。",
+      "vocabs": [
+        {
+          "word": "eat less meat",
+          "meaning": "少吃肉",
+          "example": "Some characters in the novel decide to eat less meat."
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "startMs": 898188,
+      "endMs": 902828,
+      "en": "guilty if you don't, or because you naively believe that you alone can stop rapid climate",
+      "zh": "……内疚，也不是因为你天真地以为单靠自己就能阻止快速的气候……",
+      "note": "alone 放在代词后面加强“没有别人”；not because … or because 排除两种理由。",
+      "vocabs": [
+        {
+          "word": "you alone",
+          "meaning": "只靠你一个人",
+          "example": "You alone don't have to solve every problem on the team."
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "startMs": 902828,
+      "endMs": 908428,
+      "en": "change, but to do your tiny, tiny part for the systemic change we need.",
+      "zh": "……变化，而是想为我们所需的系统性变革出一点微小的力。",
+      "note": "叠用 tiny 强调规模小；but 补上前两条排除了其他理由后，真正要说的动机。",
+      "vocabs": [
+        {
+          "word": "tiny, tiny part",
+          "meaning": "非常小的一份贡献",
+          "example": "I played a tiny, tiny part in getting the exhibition ready."
+        }
+      ]
+    },
+    {
+      "id": 225,
+      "startMs": 912668,
+      "endMs": 916988,
+      "en": "This video was supported by Gates Notes, the personal blog of Bill Gates,",
+      "zh": "这支视频获得了 Gates Notes 的支持，也就是比尔·盖茨的个人博客。",
+      "note": "过去时被动结构说明本片当时的支持方，不暗示现在仍有合作。",
+      "vocabs": [
+        {
+          "word": "was supported by",
+          "meaning": "得到了……的支持",
+          "example": "The festival was supported by a grant from the town."
+        }
+      ]
+    },
+    {
+      "id": 226,
+      "startMs": 916988,
+      "endMs": 922108,
+      "en": "where he writes about global health, climate change and more. Check out GatesNotes.com",
+      "zh": "片中说，他在那里写全球健康、气候变化等话题，并提到了博客的网址，",
+      "note": "用来表示例子不止所列的几项；此处是历史赞助口播。",
+      "vocabs": [
+        {
+          "word": "and more",
+          "meaning": "以及更多其他内容",
+          "example": "The fair features food, music, books, and more."
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "startMs": 922108,
+      "endMs": 926428,
+      "en": "to learn more about ways the world can work together to reach zero greenhouse gas emissions,",
+      "zh": "……作为了解各地如何携手实现温室气体零排放的资料来源。",
+      "note": "work together 指联合行动；to reach 引出目标，不表示目标已经实现。",
+      "vocabs": [
+        {
+          "word": "work together to reach",
+          "meaning": "共同努力以实现……",
+          "example": "The two teams worked together to reach an agreement."
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "startMs": 926428,
+      "endMs": 931388,
+      "en": "or use the link below. And in the spirit of transparency, if you want to learn more",
+      "zh": "原片也提到了说明栏。出于透明考虑，如果想进一步了解……",
+      "note": "in the spirit of 指遵循某项原则或态度；这里是说创作者为何说明合作方式。",
+      "vocabs": [
+        {
+          "word": "in the spirit of transparency",
+          "meaning": "本着公开透明的原则",
+          "example": "In the spirit of transparency, the group shared the cost breakdown."
+        }
+      ]
+    },
+    {
+      "id": 229,
+      "startMs": 931387,
+      "endMs": 935628,
+      "en": "about how we handle sponsorships like this one, we also have a Medium article",
+      "zh": "……他们如何处理这样的赞助，片中还提到一篇发布在 Medium 上的文章，",
+      "note": "handle 表示管理或处理，不是拿在手里；like this one 指这类合作。",
+      "vocabs": [
+        {
+          "word": "handle sponsorships",
+          "meaning": "处理赞助合作",
+          "example": "The club adopted a clear policy on how to handle sponsorships."
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "startMs": 935628,
+      "endMs": 949068,
+      "en": "describing how we do it. Thank you for watching.",
+      "zh": "……介绍他们具体怎么做。感谢观看。",
+      "note": "describing 是修饰文章的现在分词；how we do it 用陈述语序作间接疑问。",
+      "vocabs": [
+        {
+          "word": "describing how we do it",
+          "meaning": "介绍我们具体怎么做",
+          "example": "The notice includes a short paragraph describing how we do it."
+        }
+      ]
+    }
+  ],
+  "titleZh": "个人能阻止气候变化吗？",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "地球与环境",
+  "publishedAt": "2021-09-22",
+  "importedAt": "2026-12-20T23:45:10+08:00"
+}
