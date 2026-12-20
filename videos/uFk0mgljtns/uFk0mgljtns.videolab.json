@@ -1,0 +1,1453 @@
+{
+  "format": "videolab/1",
+  "videoId": "uFk0mgljtns",
+  "title": "How to Make a Kurzgesagt Video in 1200 Hours",
+  "url": "https://www.youtube.com/watch?v=uFk0mgljtns",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 6000,
+      "en": "For years, people have asked how we make our videos.",
+      "zh": "这些年来，总有人问，我们的视频是怎么做出来的。",
+      "note": "for 加一段时间说明持续多久，配合 have asked 表示这个问题从过去反复问到当时。",
+      "vocabs": [
+        {
+          "word": "For years",
+          "meaning": "这些年来；多年来",
+          "example": "For years, visitors have asked about the empty room upstairs."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 6000,
+      "endMs": 9000,
+      "en": "So, let's finally talk about it.",
+      "zh": "好，今天终于可以聊聊这件事了。",
+      "note": "let's 后接动词原形作提议；finally 强调等了很久，it 指做视频的过程。",
+      "vocabs": [
+        {
+          "word": "let's finally talk about it",
+          "meaning": "我们终于来聊聊这件事吧",
+          "example": "We've heard both sides, so let's finally talk about it."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 9000,
+      "endMs": 13000,
+      "en": "How to make a Kurzgesagt video in 1200 hours or more.",
+      "zh": "如何花 1200 小时甚至更久，做出一部 Kurzgesagt 视频。",
+      "note": "or more 说明是下限式标题；这是工作室当时的累计人时例子，不等于从开工到发布的日历时间。",
+      "vocabs": [
+        {
+          "word": "in 1200 hours or more",
+          "meaning": "花一千二百小时甚至更久",
+          "example": "The team estimated that it could restore the archive in 1200 hours or more."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 20000,
+      "endMs": 23000,
+      "en": "First things first, we need a topic.",
+      "zh": "第一件事：得先有个选题。",
+      "note": "固定表达，提醒先处理最重要或最早需要解决的问题。",
+      "vocabs": [
+        {
+          "word": "First things first",
+          "meaning": "先把首要的事做好",
+          "example": "First things first, let's find the right room."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 23000,
+      "endMs": 26000,
+      "en": "Our potential topic list is already endless,",
+      "zh": "我们的备选题清单本来就长得没边了，",
+      "note": "potential 指可能采用，未必已经确定；endless 是夸张，不是说清单真有无限项。",
+      "vocabs": [
+        {
+          "word": "potential topic list",
+          "meaning": "备选题清单",
+          "example": "The editor keeps a potential topic list by her desk."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 26000,
+      "endMs": 29000,
+      "en": "and every time we research something, it grows longer.",
+      "zh": "可每次研究一个东西，这份清单就会更长。",
+      "note": "grow 加比较级形容词表示逐渐变化；it 回指上一条的清单。",
+      "vocabs": [
+        {
+          "word": "it grows longer",
+          "meaning": "它变得更长了",
+          "example": "Every time someone sends a suggestion, it grows longer."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 29000,
+      "endMs": 33000,
+      "en": "So, we just work on whatever we find exciting at the time.",
+      "zh": "所以，当下什么让我们兴奋，我们就做什么。",
+      "note": "whatever 表不限定具体对象；find A exciting 表觉得 A 有意思。",
+      "vocabs": [
+        {
+          "word": "whatever we find exciting",
+          "meaning": "任何让我们感到兴奋的东西",
+          "example": "For the final project, we'll explore whatever we find exciting."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 33000,
+      "endMs": 38000,
+      "en": "This could be something serious, fascinating, personal, or just really stupid.",
+      "zh": "可能是严肃的、迷人的、很个人的，也可能纯粹蠢得好玩。",
+      "note": "just 和 really 加强口语语气；四种形容并列，是团队自嘲而非质量承诺。",
+      "vocabs": [
+        {
+          "word": "just really stupid",
+          "meaning": "就是很蠢；纯粹傻得好玩",
+          "example": "The stunt looked clever on paper but turned out to be just really stupid."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 38000,
+      "endMs": 41000,
+      "en": "The variety is half the fun.",
+      "zh": "有一半的乐趣，就在于什么都能讲。",
+      "note": "half the fun 是习惯性夸张，强调乐趣很大一部分来自变化，不是精确量化。",
+      "vocabs": [
+        {
+          "word": "The variety is half the fun.",
+          "meaning": "多样性本身就占了乐趣的一半。",
+          "example": "Each group makes a different version, and the variety is half the fun."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 41000,
+      "endMs": 45000,
+      "en": "We want to explain complicated things in an easily graspable way",
+      "zh": "我们想用好懂的方式，把复杂的东西讲清楚，",
+      "note": "grasp 由“抓住”引申为明白，graspable 表容易被把握；in a ... way 说明方式。",
+      "vocabs": [
+        {
+          "word": "in an easily graspable way",
+          "meaning": "以容易理解的方式",
+          "example": "The diagram explains the process in an easily graspable way."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 45000,
+      "endMs": 48000,
+      "en": "and make sciency topics fascinating and beautiful.",
+      "zh": "让科学话题既迷人，也好看。",
+      "note": "make + 宾语 + 形容词表带来某种效果；sciency 是带玩笑的非正式形容。",
+      "vocabs": [
+        {
+          "word": "make sciency topics fascinating and beautiful",
+          "meaning": "让科学话题变得迷人而好看",
+          "example": "The illustrator wants to make sciency topics fascinating and beautiful."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 48000,
+      "endMs": 51000,
+      "en": "But we also want to tell stories",
+      "zh": "不过，我们也想讲故事，",
+      "note": "tell a story 可数，泛指讲故事时可用复数 stories；But also 引入科普以外的另一个目标。",
+      "vocabs": [
+        {
+          "word": "tell stories",
+          "meaning": "讲故事",
+          "example": "Photographs can tell stories without using words."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 51000,
+      "endMs": 55000,
+      "en": "and express how we feel about the universe from time to time.",
+      "zh": "偶尔也说说我们对宇宙的感受。",
+      "note": "固定副词短语，用于并非经常或按固定频率发生的事。",
+      "vocabs": [
+        {
+          "word": "from time to time",
+          "meaning": "偶尔；时不时",
+          "example": "We take the longer route from time to time."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 56000,
+      "endMs": 59000,
+      "en": "Laying the foundation. Script.",
+      "zh": "先打好地基：写脚本。",
+      "note": "lay a foundation 本指铺设实体地基，也比喻为后续工作准备；这里作分节标题。",
+      "vocabs": [
+        {
+          "word": "Laying the foundation",
+          "meaning": "打基础",
+          "example": "Laying the foundation took longer than drawing the first plans."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 59000,
+      "endMs": 62000,
+      "en": "Our research begins by reading books or scientific papers",
+      "zh": "我们先读书、看论文，做初步研究，",
+      "note": "by 后接 -ing，交代开始研究所用的方法；对应下一条的第二个 by。",
+      "vocabs": [
+        {
+          "word": "Our research begins by",
+          "meaning": "我们的研究从……开始",
+          "example": "Our research begins by looking through the old records."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 62000,
+      "endMs": 66000,
+      "en": "and by talking to different experts who point us in the right direction.",
+      "zh": "也会去和不同的专家交流，请他们指明方向。",
+      "note": "可指实际指路，也可比喻提供调查线索，而不等于直接交付最终答案。",
+      "vocabs": [
+        {
+          "word": "point us in the right direction",
+          "meaning": "给我们指明正确方向",
+          "example": "The librarian can point us in the right direction."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 66000,
+      "endMs": 68000,
+      "en": "We want to have a fact-based world view,",
+      "zh": "我们希望对世界的看法能以事实为依据，",
+      "note": "fact-based 在名词前用连字符；world view 也常合写为 worldview。",
+      "vocabs": [
+        {
+          "word": "a fact-based world view",
+          "meaning": "以事实为依据的世界观",
+          "example": "The course encourages students to build a fact-based world view."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 68000,
+      "endMs": 71000,
+      "en": "and our videos are trying to reflect that.",
+      "zh": "做视频时，我们也尽量体现这一点。",
+      "note": "reflect 在这里意为体现某种原则；that 指前面提到的基于事实的世界观。",
+      "vocabs": [
+        {
+          "word": "trying to reflect that",
+          "meaning": "努力体现那一点",
+          "example": "The revised design is trying to reflect that."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 71000,
+      "endMs": 75000,
+      "en": "So, we often have to change our view on an issue while working on it.",
+      "zh": "所以经常在做视频的过程中，我们对某个问题的看法也得改。",
+      "note": "view on 表对问题的观点；while working on 表工作正在进行时，观点也可以更新。",
+      "vocabs": [
+        {
+          "word": "change our view on an issue",
+          "meaning": "改变我们对一个问题的看法",
+          "example": "New evidence can make us change our view on an issue."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 75000,
+      "endMs": 79000,
+      "en": "Usually, after a few weeks of researching, we start writing.",
+      "zh": "一般研究几周之后，我们才开始写。",
+      "note": "after 引出时间顺序，a few 说大概数周；是影片介绍的经验，并非每一期固定工期。",
+      "vocabs": [
+        {
+          "word": "after a few weeks of researching",
+          "meaning": "研究几周之后",
+          "example": "After a few weeks of researching, we narrowed the shortlist."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 79000,
+      "endMs": 81000,
+      "en": "A script begins with a rough first draft",
+      "zh": "脚本先从粗略的初稿写起，",
+      "note": "rough 在写作中指尚未打磨，draft 是还可继续修订的版本。",
+      "vocabs": [
+        {
+          "word": "a rough first draft",
+          "meaning": "粗略的第一稿",
+          "example": "She brought a rough first draft to the meeting."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 81000,
+      "endMs": 85000,
+      "en": "that's then rewritten and edited over and over again.",
+      "zh": "然后一遍又一遍地重写、编辑。",
+      "note": "两个过去分词共用前面的 is；over and over again 强调多次重复。",
+      "vocabs": [
+        {
+          "word": "rewritten and edited over and over again",
+          "meaning": "一次又一次地重写和编辑",
+          "example": "The opening paragraph was rewritten and edited over and over again."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 85000,
+      "endMs": 88000,
+      "en": "To make sure we don't misrepresent something,",
+      "zh": "为了尽量避免讲歪一个问题，",
+      "note": "mis- 表错误，misrepresent 指对事实或看法作出失真呈现；这不只包括算错数字。",
+      "vocabs": [
+        {
+          "word": "we don't misrepresent something",
+          "meaning": "我们没有把事情讲错或讲歪",
+          "example": "We check the context so we don't misrepresent something important."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 88000,
+      "endMs": 91000,
+      "en": "we ask experts to fact-check and correct us.",
+      "zh": "我们请专家核查事实，也帮我们纠错。",
+      "note": "fact-check 作动词，指核对可查证的陈述；ask somebody to do 表请人做某事。",
+      "vocabs": [
+        {
+          "word": "fact-check and correct us",
+          "meaning": "核查事实并纠正我们",
+          "example": "Two reviewers agreed to fact-check and correct us before publication."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 91000,
+      "endMs": 96000,
+      "en": "Writing is the bottleneck for our videos and very hard to speed up.",
+      "zh": "写脚本是我们制作流程的瓶颈，也是最难加快的一环。",
+      "note": "bottleneck 借瓶颈狭窄引申为限制整体进度的步骤，不一定是耗时最多的每一项工作。",
+      "vocabs": [
+        {
+          "word": "the bottleneck for our videos",
+          "meaning": "制作视频的瓶颈",
+          "example": "Approval became the bottleneck for our videos."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 96000,
+      "endMs": 99000,
+      "en": "Usually, finishing a script takes between a few weeks",
+      "zh": "一般来说，一份脚本写完，少则几周，",
+      "note": "finishing a script 是动名词短语主语，takes between 与下一条的 and 搭配给出范围。",
+      "vocabs": [
+        {
+          "word": "finishing a script takes between",
+          "meaning": "写完一份脚本需要……到……",
+          "example": "Finishing a script takes between two and four weeks for this project."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 99000,
+      "endMs": 102000,
+      "en": "and literally years to complete.",
+      "zh": "长起来，还真可能要好几年。",
+      "note": "literally 在这里强调不是夸张；口语在 finishing ... takes ... 后又加 to complete，意义有些重复。",
+      "vocabs": [
+        {
+          "word": "literally years to complete",
+          "meaning": "真的要花好几年才能完成",
+          "example": "The larger restoration took literally years to complete."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 102000,
+      "endMs": 105000,
+      "en": "Let's visualize. Illustration.",
+      "zh": "接下来，把它变成画面：插画。",
+      "note": "visualize 可指在脑中想象，也可指把概念表现成图像；这里用于切换到插画流程。",
+      "vocabs": [
+        {
+          "word": "Let's visualize.",
+          "meaning": "来把它变成画面吧。",
+          "example": "Let's visualize. A map might make the idea easier to follow."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 105000,
+      "endMs": 109000,
+      "en": "When the script is ready, we begin sketching out the video.",
+      "zh": "脚本定下来，我们就开始给视频画草图。",
+      "note": "sketch out 既可指画草图，也可指概述方案；在此指尚未精修的画面规划。",
+      "vocabs": [
+        {
+          "word": "sketching out the video",
+          "meaning": "勾画视频的初步画面",
+          "example": "They spent the afternoon sketching out the video."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 109000,
+      "endMs": 112000,
+      "en": "We try to think of visual metaphors, transitions between ideas,",
+      "zh": "我们会琢磨有哪些合适的视觉比喻、想法之间怎么转场，",
+      "note": "visual metaphors 指用看得见的形象帮助理解抽象内容，不表示图中的事物确实存在。",
+      "vocabs": [
+        {
+          "word": "visual metaphors",
+          "meaning": "视觉隐喻；画面比喻",
+          "example": "The poster uses visual metaphors to explain the idea."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 112000,
+      "endMs": 115000,
+      "en": "and decide which scenes need the most attention.",
+      "zh": "再决定哪些场景最值得花心思。",
+      "note": "which scenes 是 need 的主语，整体作 decide 的宾语；attention 在这里指制作上的精力。",
+      "vocabs": [
+        {
+          "word": "which scenes need the most attention",
+          "meaning": "哪些场景最需要用心",
+          "example": "The director decides which scenes need the most attention."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 115000,
+      "endMs": 120000,
+      "en": "On average, 200 panels need to be illustrated in Adobe Illustrator.",
+      "zh": "按视频当时给出的平均值，每集需要用 Adobe Illustrator 绘制约 200 个画面。",
+      "note": "in 引出使用的软件；Adobe Illustrator 是产品名，200 是当时每集的平均估算，不是统一要求。",
+      "vocabs": [
+        {
+          "word": "illustrated in Adobe Illustrator",
+          "meaning": "在 Adobe Illustrator 中绘制",
+          "example": "The opening sequence was illustrated in Adobe Illustrator."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 120000,
+      "endMs": 123000,
+      "en": "Although we have built up an illustration library,",
+      "zh": "虽然我们已经慢慢攒出了一套插画素材库，",
+      "note": "build up 强调逐步积累；library 可指可复用资源的集合，不一定是实体图书馆。",
+      "vocabs": [
+        {
+          "word": "built up an illustration library",
+          "meaning": "积累出一套插画素材库",
+          "example": "The team built up an illustration library over several years."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 123000,
+      "endMs": 128000,
+      "en": "we still do most illustrations from scratch to give our videos a more unique look.",
+      "zh": "但大多数插画还是从头画，这样每期看起来更有自己的风格。",
+      "note": "固定短语，强调不依靠现成版本直接完成；这里是当时的制作习惯。",
+      "vocabs": [
+        {
+          "word": "from scratch",
+          "meaning": "从零开始；从头做",
+          "example": "We designed the new poster from scratch."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 128000,
+      "endMs": 132000,
+      "en": "The general idea is to find the right images to the words in the script",
+      "zh": "大致思路就是给脚本里的话配上合适的画面，",
+      "note": "words 泛指脚本文字；find the right images 在这里讲让画面和文字相互配合。",
+      "vocabs": [
+        {
+          "word": "the words in the script",
+          "meaning": "脚本里的文字",
+          "example": "The final animation follows the words in the script closely."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 132000,
+      "endMs": 138000,
+      "en": "to explain as clearly as possible while also having interesting things to look at.",
+      "zh": "既尽量解释清楚，又让观众有好玩的东西可看。",
+      "note": "to look at 后置修饰 things；while also 让清楚和好看并列，而不是二选一。",
+      "vocabs": [
+        {
+          "word": "interesting things to look at",
+          "meaning": "有趣的画面可看",
+          "example": "The garden has interesting things to look at in every season."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 138000,
+      "endMs": 142000,
+      "en": "Also, here we include all the visual Easter eggs.",
+      "zh": "还有，画面里藏的那些彩蛋，也是在这一步放进去的。",
+      "note": "Easter egg 在媒体语境指藏起来的小细节、玩笑或致意，不是字面的复活节鸡蛋。",
+      "vocabs": [
+        {
+          "word": "visual Easter eggs",
+          "meaning": "画面彩蛋",
+          "example": "The animated short is full of visual Easter eggs."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 142000,
+      "endMs": 148000,
+      "en": "In total, two to three illustrators spend eight to twelve weeks illustrating the video.",
+      "zh": "按当时的介绍，一期视频的插画工作通常由两到三位插画师做八到十二周。",
+      "note": "spend + 时间 + doing 表花时间做事；这是影片描述该环节的人员与周期，不等同于标题的总人时。",
+      "vocabs": [
+        {
+          "word": "spend eight to twelve weeks",
+          "meaning": "花八到十二周",
+          "example": "Some teams spend eight to twelve weeks on the drawings."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 148000,
+      "endMs": 152000,
+      "en": "Now it's my turn. Narration.",
+      "zh": "现在轮到我了：录旁白。",
+      "note": "one's turn 轮到某人；此处从插画切到旁白，也切到配音者的第一人称。",
+      "vocabs": [
+        {
+          "word": "Now it's my turn.",
+          "meaning": "现在轮到我了。",
+          "example": "Now it's my turn. Hand me the score."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 152000,
+      "endMs": 155000,
+      "en": "When the whole video is illustrated, the narration is recorded",
+      "zh": "整期的视频画面都画好以后，就开始录制旁白。",
+      "note": "is recorded 为现在时被动，适合描述流程；When 给出当时创作者所说的工作顺序。",
+      "vocabs": [
+        {
+          "word": "the narration is recorded",
+          "meaning": "旁白开始被录制",
+          "example": "When the visuals are ready, the narration is recorded."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 155000,
+      "endMs": 160000,
+      "en": "in a small recording studio on a Neumann TLM-103 microphone and Pro Tools.",
+      "zh": "就在一间小录音室里，用 Neumann TLM 103 麦克风和 Pro Tools 录音。",
+      "note": "in 表示录音地点；麦克风型号和 Pro Tools 软件是片中记录的当时设备。",
+      "vocabs": [
+        {
+          "word": "in a small recording studio",
+          "meaning": "在一间小录音室里",
+          "example": "They recorded the interview in a small recording studio."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 160000,
+      "endMs": 165000,
+      "en": "It's important to keep the flow, so I try to get one version done and then go back through,",
+      "zh": "保持叙述流畅很重要，所以我会先从头到尾录一遍，再回头检查，",
+      "note": "flow 比喻说话连贯、自然；go back through 指回头逐段复查。",
+      "vocabs": [
+        {
+          "word": "keep the flow",
+          "meaning": "保持流畅；维持节奏",
+          "example": "Short transitions help keep the flow of a presentation."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 165000,
+      "endMs": 170000,
+      "en": "retaking paragraphs and sentences until they feel right and a full version is ready.",
+      "zh": "把没录好的段落和句子重录，直到听起来顺耳，能凑成一版完整录音。",
+      "note": "until 引出持续到的时点；feel right 强调录音者对语气和节奏的判断。",
+      "vocabs": [
+        {
+          "word": "until they feel right",
+          "meaning": "直到感觉合适为止",
+          "example": "We kept moving the captions until they feel right next to the illustrations."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 175000,
+      "endMs": 178000,
+      "en": "Now the scenes and audio need to be animated.",
+      "zh": "接下来，要配合已经录好的声音，把插画场景做成动画。",
+      "note": "animate 的主要对象是画面；此处把场景和音轨并列说，是指按现成音轨来安排动画。",
+      "vocabs": [
+        {
+          "word": "the scenes and audio",
+          "meaning": "这些场景和音轨",
+          "example": "The editor checked that the scenes and audio were in sync."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 178000,
+      "endMs": 184000,
+      "en": "We make things move in Adobe After Effects, and recently we've begun experimenting with Cinema 4D.",
+      "zh": "我们用 Adobe After Effects 让画面动起来。拍这部片时，我们也刚开始尝试用 Cinema 4D。",
+      "note": "experiment with 可表示摸索一种工具，并不等于工作流程已完全切换；recently 以录制时点为准。",
+      "vocabs": [
+        {
+          "word": "experimenting with",
+          "meaning": "试用；尝试使用",
+          "example": "We started experimenting with a simpler layout."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 184000,
+      "endMs": 189000,
+      "en": "The first thing to do is take the illustrated scenes apart and organize them.",
+      "zh": "第一步，是把画好的场景拆分成各个部件，再整理好。",
+      "note": "take apart 是可分的短语动词；这里拆分的是画面素材，不是物理场景。",
+      "vocabs": [
+        {
+          "word": "take the illustrated scenes apart",
+          "meaning": "把画好的场景拆开",
+          "example": "We take the illustrated scenes apart before comparing their layouts."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 189000,
+      "endMs": 193000,
+      "en": "The hundreds or thousands of parts are then imported into After Effects.",
+      "zh": "随后，再把数百甚至数千个部件导入 After Effects。",
+      "note": "被动语态突出素材怎么进入软件；into 强调导入目标。",
+      "vocabs": [
+        {
+          "word": "are then imported into",
+          "meaning": "随后被导入……",
+          "example": "The captions are then imported into the editing program."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 193000,
+      "endMs": 198000,
+      "en": "Each character is rigged so we can move them more naturally.",
+      "zh": "每个角色都会绑定动画控制，这样我们就能更自然地让他们动起来。",
+      "note": "rig 在动画里指给角色建立骨架、控制器或类似控制，不是这里以外常见的操纵比赛之意。",
+      "vocabs": [
+        {
+          "word": "Each character is rigged",
+          "meaning": "每个角色都完成了动画绑定",
+          "example": "Each character is rigged before the animation begins."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "startMs": 199000,
+      "endMs": 202000,
+      "en": "Aside from a few plug-ins that help us save time,",
+      "zh": "除了借助少数插件省些时间，",
+      "note": "help 后可接人再接动词原形；aside from 引出后面概括的例外。",
+      "vocabs": [
+        {
+          "word": "help us save time",
+          "meaning": "帮我们节省时间",
+          "example": "Well-organized folders help us save time."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "startMs": 202000,
+      "endMs": 206000,
+      "en": "every single thing that's moving on screen has been moved manually.",
+      "zh": "屏幕上每一样会动的东西，都是我们手动做出的动作。",
+      "note": "single 在这里加强 every，强调没有漏掉任何一项。",
+      "vocabs": [
+        {
+          "word": "every single thing",
+          "meaning": "每一样东西",
+          "example": "We checked every single thing on the packing list."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "startMs": 206000,
+      "endMs": 212000,
+      "en": "So two to three animators animate scene after scene for about eight to ten weeks in total.",
+      "zh": "所以通常由两三名动画师一幕一幕制作，加起来要花大约8到10周。",
+      "note": "名词 after 同一个名词强调接连重复；周数是片中对动画阶段的典型描述。",
+      "vocabs": [
+        {
+          "word": "scene after scene",
+          "meaning": "一幕接一幕",
+          "example": "The director reviewed scene after scene before lunch."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "startMs": 213000,
+      "endMs": 217000,
+      "en": "Ending on a high note, music and sound design.",
+      "zh": "让影片漂亮收尾：音乐和声音设计。",
+      "note": "on a high note 是惯用语，表示以好势头结束；high note 同时与下一段音乐形成双关。",
+      "vocabs": [
+        {
+          "word": "Ending on a high note",
+          "meaning": "以亮眼、愉快的方式收尾",
+          "example": "Ending on a high note made the rehearsal feel worthwhile."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "startMs": 218000,
+      "endMs": 220000,
+      "en": "The final step is the music.",
+      "zh": "最后一步是音乐。",
+      "note": "final 修饰 step；这里是单支影片的流程阶段，不代表工作室各项目都按同一时刻进行。",
+      "vocabs": [
+        {
+          "word": "The final step",
+          "meaning": "最后一步",
+          "example": "The final step is to check the title."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 220000,
+      "endMs": 224000,
+      "en": "Every song is original music composed to the finished video",
+      "zh": "每首曲子都是为已经完成的画面专门创作的原创音乐，",
+      "note": "composed 是过去分词；to 在此表示曲子与画面长度、节奏和内容相配。",
+      "vocabs": [
+        {
+          "word": "composed to the finished video",
+          "meaning": "按完成的画面配乐创作",
+          "example": "The score was composed to the finished video."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "startMs": 224000,
+      "endMs": 228000,
+      "en": "to create a unique atmosphere and to highlight the important parts.",
+      "zh": "是为了营造独特的气氛，也为了突出重要的段落。",
+      "note": "两个 to 短语并列说明配乐目的；highlight 作动词表示突出重点。",
+      "vocabs": [
+        {
+          "word": "to highlight the important parts",
+          "meaning": "突出重要的部分",
+          "example": "The speaker used pauses to highlight the important parts."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 228000,
+      "endMs": 233000,
+      "en": "You can listen to all of the songs on SoundCloud and Spotify.",
+      "zh": "按影片所说，当时你可以在 SoundCloud 和 Spotify 听到这些曲子。",
+      "note": "listen 后要加 to 引出内容；这里转述片中当时的获取方式，不保证今天的曲目状态。",
+      "vocabs": [
+        {
+          "word": "listen to all of the songs",
+          "meaning": "听所有这些曲子",
+          "example": "You can listen to all of the songs in the archive."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 233000,
+      "endMs": 236000,
+      "en": "The icing on the cake are the sound effects.",
+      "zh": "音效则是锦上添花。",
+      "note": "字面是蛋糕上的糖霜；原片口语中按后面的复数 sound effects 说 are，书面常按 icing 用 is。",
+      "vocabs": [
+        {
+          "word": "The icing on the cake",
+          "meaning": "锦上添花；额外的亮点",
+          "example": "The icing on the cake was a note from the illustrator."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "startMs": 236000,
+      "endMs": 239000,
+      "en": "Many of you might not even really notice them,",
+      "zh": "很多人可能压根儿没注意到它们，",
+      "note": "might not 表示可能没有，even 和 really 一起强调音效可以相当不显眼。",
+      "vocabs": [
+        {
+          "word": "might not even really notice them",
+          "meaning": "可能压根儿没真正注意到它们",
+          "example": "The changes are subtle, and visitors might not even really notice them."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 239000,
+      "endMs": 242000,
+      "en": "which is a shame because they really add an additional layer.",
+      "zh": "这有点可惜，因为音效确实给影片加了一层东西。",
+      "note": "layer 原是物理层，这里指声音给画面带来的额外细节和层次。",
+      "vocabs": [
+        {
+          "word": "add an additional layer",
+          "meaning": "多添一层表现",
+          "example": "The interviews add an additional layer to the documentary."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "startMs": 242000,
+      "endMs": 247000,
+      "en": "So try watching a video with headphones if you want to get the full depth of it.",
+      "zh": "所以，如果你想把这些层次都听出来，可以试试戴着耳机看一集。",
+      "note": "depth 在这里指体验的丰富程度，不是声音的物理深度；这是叙述者给观众的观看建议。",
+      "vocabs": [
+        {
+          "word": "get the full depth of it",
+          "meaning": "充分感受它的层次",
+          "example": "The commentary helps you get the full depth of it."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "startMs": 247000,
+      "endMs": 254000,
+      "en": "All of these steps happen in parallel since we usually work on two to four videos at the same time in various stages.",
+      "zh": "这些步骤会并行推进，因为我们通常同时做两到四支影片，每支处于不同阶段。",
+      "note": "in parallel 说不同项目的阶段重叠，并不是说同一支影片的所有步骤都不分先后。",
+      "vocabs": [
+        {
+          "word": "happen in parallel",
+          "meaning": "并行发生；同时推进",
+          "example": "Several independent checks can happen in parallel."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "startMs": 254000,
+      "endMs": 258000,
+      "en": "What we haven't mentioned are the countless revisions and edits.",
+      "zh": "我们还没提到的，是数不清的修改和剪辑调整。",
+      "note": "countless 用来强调很多，不是说真的无法计数；revision 常指复查后的改动。",
+      "vocabs": [
+        {
+          "word": "countless revisions and edits",
+          "meaning": "无数次修订和编辑",
+          "example": "The final draft reflects countless revisions and edits."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "startMs": 258000,
+      "endMs": 264000,
+      "en": "Every few days we sit together and review our work and tweak it until it feels just right.",
+      "zh": "每隔几天，我们就坐下来一起审看，再微调，直到觉得刚刚好。",
+      "note": "tweak 常指范围不大的改动，不等于把成品从头重做。",
+      "vocabs": [
+        {
+          "word": "tweak it",
+          "meaning": "对它作些微调",
+          "example": "If the layout feels crowded, we can tweak it."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "startMs": 264000,
+      "endMs": 270000,
+      "en": "And that's it. At least 1,200 hours for a single Kurzgesagt video.",
+      "zh": "这就是全过程。一支 Kurzgesagt 影片，团队总共至少要投入1200个工时。",
+      "note": "这里是不同成员投入时间加总的工时，不是1200小时的制作日历时长。",
+      "vocabs": [
+        {
+          "word": "At least 1,200 hours",
+          "meaning": "至少1200小时",
+          "example": "The team logged at least 1,200 hours across all departments."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "startMs": 270000,
+      "endMs": 274000,
+      "en": "As you can imagine, making videos for thousands of hours as a big team",
+      "zh": "你可以想象，一大群人投入数千工时制作影片，",
+      "note": "as 说明参与工作的身份或组织方式；小时数承接团队累计投入。",
+      "vocabs": [
+        {
+          "word": "as a big team",
+          "meaning": "作为一支大团队；由大团队合作",
+          "example": "It took practice to work smoothly as a big team."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "startMs": 274000,
+      "endMs": 278000,
+      "en": "and then putting them on the internet for free is a weird business model.",
+      "zh": "然后免费放到网上，作为商业模式确实挺奇怪。",
+      "note": "weird 在这里语气轻松，指模式与寻常付费模式不太一样。",
+      "vocabs": [
+        {
+          "word": "a weird business model",
+          "meaning": "一种挺奇怪的商业模式",
+          "example": "It sounded like a weird business model at first."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 278000,
+      "endMs": 282000,
+      "en": "Over the years, we've relied on a number of different things to stay afloat.",
+      "zh": "这些年，为了把工作室维持下去，我们靠过好几种收入来源。",
+      "note": "stay afloat 本指浮在水面，这里借指维持财务运转，而非扩大规模。",
+      "vocabs": [
+        {
+          "word": "to stay afloat",
+          "meaning": "为了撑下去；维持运营",
+          "example": "The small publisher sold used books to stay afloat."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "startMs": 282000,
+      "endMs": 286000,
+      "en": "Commercial work for NGOs, startups or corporations,",
+      "zh": "我们替非政府组织、初创公司和企业做过商业项目，",
+      "note": "commercial 说的是有偿业务，不一定是在做广告。",
+      "vocabs": [
+        {
+          "word": "Commercial work",
+          "meaning": "商业项目；有偿委托",
+          "example": "Commercial work paid for some of the independent projects."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 286000,
+      "endMs": 290000,
+      "en": "sponsorships and grants by companies or organizations.",
+      "zh": "也收到过企业和机构的赞助与资助。",
+      "note": "sponsorship 往往有宣传或合作背景；grant 是资助款。此处是片中回顾的来源，不代表现状。",
+      "vocabs": [
+        {
+          "word": "sponsorships and grants",
+          "meaning": "赞助和资助",
+          "example": "The annual report lists sponsorships and grants separately."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "startMs": 290000,
+      "endMs": 294000,
+      "en": "We struck a deal with Funk from German Public Broadcasting to revive the German channel",
+      "zh": "我们曾与德国公共广播机构的 Funk 合作，重新运营德语频道；",
+      "note": "strike a deal 是惯用搭配，过去式 struck；此处回顾当时的合作，不说明今天的协议状态。",
+      "vocabs": [
+        {
+          "word": "We struck a deal",
+          "meaning": "我们达成了协议",
+          "example": "We struck a deal to share the rehearsal room."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "startMs": 294000,
+      "endMs": 297000,
+      "en": "and with Wix to start a Spanish channel.",
+      "zh": "也曾和 Wix 合作，开设西班牙语频道。",
+      "note": "to 引出合作的目的；Spanish 在此指语言，而非限定观众必须住在西班牙。",
+      "vocabs": [
+        {
+          "word": "to start a Spanish channel",
+          "meaning": "开设西班牙语频道",
+          "example": "The team discussed what it would take to start a Spanish channel."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "startMs": 297000,
+      "endMs": 301000,
+      "en": "But the reality is, we can only do what we do because of you.",
+      "zh": "但说到底，我们能把这件事做下去，是因为有你们。",
+      "note": "because of 后接名词或代词；这里是工作室对观众的第一人称致谢。",
+      "vocabs": [
+        {
+          "word": "because of you",
+          "meaning": "因为有你们；多亏你们",
+          "example": "The exhibition stayed open because of you."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "startMs": 301000,
+      "endMs": 306000,
+      "en": "Our two most important sources of income by far come from your direct support.",
+      "zh": "在影片讲述的那个时期，我们最重要的两项收入，遥遥领先于其他来源，都来自你们的直接支持。",
+      "note": "direct 指观众直接给团队带来的收入；by far 加强最高级，排名只描述创作者当时的说法。",
+      "vocabs": [
+        {
+          "word": "your direct support",
+          "meaning": "你们的直接支持",
+          "example": "Your direct support helped us finish the project."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 306000,
+      "endMs": 309000,
+      "en": "Merchandise and Patreon.",
+      "zh": "也就是周边商品，以及 Patreon 上的支持。",
+      "note": "merchandise 通常不可数，此处指工作室相关商品；Patreon 是片中提到的支持平台。",
+      "vocabs": [
+        {
+          "word": "Merchandise and Patreon",
+          "meaning": "周边商品和 Patreon",
+          "example": "The episode ends with a mention of Merchandise and Patreon."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 310000,
+      "endMs": 314280,
+      "en": "So if you want to help us stay afloat and keep making more videos, you can directly support",
+      "zh": "所以，如果你想帮我们继续维持运转、做更多视频，可以直接支持",
+      "note": "原义是保持浮在水上，在团队语境里引申为在财务或运营上继续撑下去；并非保证长期运营。",
+      "vocabs": [
+        {
+          "word": "stay afloat",
+          "meaning": "维持运转；继续撑下去",
+          "example": "The little bookshop managed to stay afloat through the quiet winter."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 314280,
+      "endMs": 318960,
+      "en": "Kurzgesagt by getting something beautiful from our store, or by becoming a patron",
+      "zh": "Kurzgesagt。你可以从我们的商店选件好看的东西，或者成为赞助会员，",
+      "note": "get 在这里婉转地表示购买；patron 是支持者本人，Patreon 是平台名，不能把两者当成同一个身份名词。",
+      "vocabs": [
+        {
+          "word": "getting something beautiful",
+          "meaning": "选购一件好看的东西",
+          "example": "She wanted the gift to feel like getting something beautiful and useful."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 318960,
+      "endMs": 320919,
+      "en": "and joining the bird army.",
+      "zh": "加入我们的“鸟军团”。",
+      "note": "bird army 是团队拿频道的鸟形象给支持者起的趣味昵称，并非正式组织。",
+      "vocabs": [
+        {
+          "word": "joining the bird army",
+          "meaning": "加入“鸟军团”",
+          "example": "The cartoon ends with a tiny sparrow joining the bird army."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 320919,
+      "endMs": 326359,
+      "en": "Don't feel obligated though, watching, engaging or sharing our videos is already",
+      "zh": "不过，请不要觉得非做不可。观看、互动或分享我们的视频，已经",
+      "note": "feel obligated 指主观上觉得欠着一份义务；though 在原句位置是口语转折，后文说明无需付费。",
+      "vocabs": [
+        {
+          "word": "Don't feel obligated",
+          "meaning": "别觉得有义务；不用觉得非做不可",
+          "example": "Don't feel obligated to bring anything to the picnic."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 326359,
+      "endMs": 328240,
+      "en": "helping us a lot.",
+      "zh": "给了我们很大帮助。",
+      "note": "分词短语承接上条的 is already；a lot 修饰 helping，表示对帮助程度的感谢。",
+      "vocabs": [
+        {
+          "word": "helping us a lot",
+          "meaning": "给我们很大帮助",
+          "example": "Your notes are helping us a lot with the final draft."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 328240,
+      "endMs": 332600,
+      "en": "But if you want to support us directly, thank you so much, you're making our videos",
+      "zh": "如果你确实想直接支持我们，那就太感谢了。是你们让这些视频能够",
+      "note": "directly 把购买或赞助等直接支持与上一句的观看、分享等帮助对照；后一句还接下一条。",
+      "vocabs": [
+        {
+          "word": "support us directly",
+          "meaning": "直接支持我们",
+          "example": "If you'd like to support us directly, you can help at the weekend fair."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 332600,
+      "endMs": 334600,
+      "en": "free for everyone.",
+      "zh": "继续免费给所有人看。",
+      "note": "free 在这里是“不收费”，而非“不受约束”；for everyone 指谁都可以观看。",
+      "vocabs": [
+        {
+          "word": "free for everyone",
+          "meaning": "对所有人免费",
+          "example": "Admission to the garden is free for everyone on Sundays."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 334600,
+      "endMs": 339679,
+      "en": "You are enabling us to practice and improve, to stay independent and to work on ambitious",
+      "zh": "你们让我们得以不断练习和改进、保持独立，还能投入一些有野心的",
+      "note": "stay 加形容词表示延续某种状态；三个并列的不定式列出了支持在团队看来带来的帮助。",
+      "vocabs": [
+        {
+          "word": "to stay independent",
+          "meaning": "保持独立",
+          "example": "The publisher chose a small office to stay independent."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 339679,
+      "endMs": 343600,
+      "en": "projects that would be too scary or too big otherwise.",
+      "zh": "项目；没有这些支持，它们也许就大到不敢着手。",
+      "note": "otherwise 意为“否则”，在这里暗指假如没有观众支持；too 表示程度超过当时能应付的范围。",
+      "vocabs": [
+        {
+          "word": "too scary or too big otherwise",
+          "meaning": "不然就太吓人或太大了",
+          "example": "We divided the project into sections because it felt too scary or too big otherwise."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 343600,
+      "endMs": 348679,
+      "en": "Kurzgesagt did not start with an end goal in mind, it began as a personal project because",
+      "zh": "Kurzgesagt 起步时并没有设定什么终极目标，只是作为一个个人项目开始，因为",
+      "note": "with … in mind 表示心里考虑着某事；原文否定它，强调项目不是按既定终局启动的。",
+      "vocabs": [
+        {
+          "word": "with an end goal in mind",
+          "meaning": "心中已有最终目标；带着明确的终点目标",
+          "example": "I started the sketchbook without an end goal in mind."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "startMs": 348679,
+      "endMs": 352079,
+      "en": "it felt good to make something with time and love.",
+      "zh": "愿意花时间、用心做点东西，本身就让人觉得很好。",
+      "note": "with 引出创作中的投入和态度；felt good 说的是团队的感受，不是市场表现。",
+      "vocabs": [
+        {
+          "word": "with time and love",
+          "meaning": "花时间并用心；倾注时间和热爱",
+          "example": "The old quilt was sewn with time and love."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "startMs": 352079,
+      "endMs": 354480,
+      "en": "And this is still true today.",
+      "zh": "到那时，这一点也没变。",
+      "note": "still 强调从创办时延续到这段话所处的 2020 年，不应当作团队对当前状态的最新声明。",
+      "vocabs": [
+        {
+          "word": "still true today",
+          "meaning": "到今天仍是如此",
+          "example": "What she said twenty years ago is still true today."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "startMs": 354480,
+      "endMs": 359920,
+      "en": "Making these videos is our goal, doing the work every day and getting better, to make",
+      "zh": "做这些视频本身就是我们的目标：每天动手，不断进步，好让",
+      "note": "动名词短语补充解释 goal，并与 getting better 并列；此处重在持续创作的过程。",
+      "vocabs": [
+        {
+          "word": "doing the work every day",
+          "meaning": "每天做眼前的工作",
+          "example": "She learned the craft by doing the work every day."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "startMs": 359920,
+      "endMs": 363640,
+      "en": "science beautiful and interesting.",
+      "zh": "科学变得好看又有趣。",
+      "note": "两形容词受上一条 to make 支配，表示他们想把科学内容呈现成怎样。",
+      "vocabs": [
+        {
+          "word": "beautiful and interesting",
+          "meaning": "好看而有趣；美而有意思",
+          "example": "The exhibit is beautiful and interesting without being crowded."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 363640,
+      "endMs": 367960,
+      "en": "Thank you so much for sticking with us for seven years and from our first subscriber",
+      "zh": "感谢你们一直陪伴了我们七年，从第一个订阅者，",
+      "note": "stick with 表示遇到变化仍继续陪伴或支持；七年和下一条的一千万都以视频发表时为准。",
+      "vocabs": [
+        {
+          "word": "sticking with us",
+          "meaning": "一直陪着我们；持续支持我们",
+          "example": "Thanks for sticking with us while we learned how to run the festival."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 367960,
+      "endMs": 369000,
+      "en": "to the ten millionth.",
+      "zh": "走到第一千万个订阅者。",
+      "note": "millionth 是序数；the ten millionth 承接前面的 subscriber，不是说当前账号仍停在这一里程碑。",
+      "vocabs": [
+        {
+          "word": "the ten millionth",
+          "meaning": "第一千万个",
+          "example": "The museum celebrated the ten millionth visitor."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 369920,
+      "endMs": 373479,
+      "en": "This journey has been so wild and so much fun.",
+      "zh": "这一路真是跌宕起伏，也特别好玩。",
+      "note": "wild 在这里不是“野生”，而是口语里形容经历热闹、难预料；重复 so 强调情绪。",
+      "vocabs": [
+        {
+          "word": "so wild and so much fun",
+          "meaning": "太出乎意料，也太有趣了",
+          "example": "The improvised performance was so wild and so much fun."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 373479,
+      "endMs": 378599,
+      "en": "And we can't wait to share the stuff we're working on right now with you, in a year",
+      "zh": "当时手头还在做的东西，我们也迫不及待想和你们分享，也许一年后，",
+      "note": "can't wait to 是表示很期待的习语，并非时间上的“等不了”；right now 指视频说明时。",
+      "vocabs": [
+        {
+          "word": "we can't wait to share",
+          "meaning": "我们迫不及待想分享",
+          "example": "We can't wait to share the final illustration with the class."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "startMs": 378599,
+      "endMs": 381760,
+      "en": "or maybe two.",
+      "zh": "也许两年后。",
+      "note": "two 后省略上一条的 years；maybe 说明只是团队当时的粗略预计，不是现在的发布日程。",
+      "vocabs": [
+        {
+          "word": "or maybe two",
+          "meaning": "也许两年；也可能是两个",
+          "example": "The repairs might take a week, or maybe two."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "startMs": 381760,
+      "endMs": 385000,
+      "en": "We want to make meta videos like this from time to time now.",
+      "zh": "我们那时还想时不时做点像这样、聊团队自己和创作过程的视频。",
+      "note": "meta 指转而讨论本身，例如解释频道怎样工作；from time to time 表示不定期。",
+      "vocabs": [
+        {
+          "word": "meta videos",
+          "meaning": "关于创作者或创作本身的视频；幕后话题视频",
+          "example": "The channel mixes interviews with meta videos about how the episodes are made."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "startMs": 385000,
+      "endMs": 389560,
+      "en": "If you want to ask us questions that you want us to answer, you can do so on Reddit,",
+      "zh": "如果你们有想让我们回答的问题，当时可以到 Reddit 提问，",
+      "note": "that 引出修饰 questions 的关系从句；这一问答途径是 2020 年视频里的邀请，不代表现在仍开放。",
+      "vocabs": [
+        {
+          "word": "questions that you want us to answer",
+          "meaning": "你希望我们回答的问题",
+          "example": "Please flag any questions that you want us to answer in the meeting."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "startMs": 389560,
+      "endMs": 390560,
+      "en": "link in the description.",
+      "zh": "链接放在视频简介里。",
+      "note": "这是视频常用的省略写法，完整说法是 The link is in the description；此处指原片发布时的简介。",
+      "vocabs": [
+        {
+          "word": "link in the description",
+          "meaning": "链接在简介里",
+          "example": "The caption ends with “link in the description.”"
+        }
+      ]
+    }
+  ],
+  "titleZh": "做一支 Kurzgesagt 视频，为什么要花 1200 小时？",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "创作与媒体",
+  "publishedAt": "2020-02-16",
+  "importedAt": "2026-12-21T03:41:34+08:00"
+}
