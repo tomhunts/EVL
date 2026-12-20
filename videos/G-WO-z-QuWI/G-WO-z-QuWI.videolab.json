@@ -1,0 +1,2278 @@
+{
+  "format": "videolab/1",
+  "videoId": "G-WO-z-QuWI",
+  "title": "How To Terraform Venus (Quickly)",
+  "url": "https://www.youtube.com/watch?v=G-WO-z-QuWI",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 9000,
+      "en": "Leaving Earth to find new homes in space is an old dream of humanity and will sooner or later be necessary for our survival.",
+      "zh": "离开地球、到太空寻找新家园，是人类由来已久的梦想。按影片的设想，这迟早会成为延续生存的需要。",
+      "note": "常用于预期某事最终发生；这里的 will 是旁白对遥远未来的判断，并非已经确定的定居时间表。",
+      "vocabs": [
+        {
+          "word": "sooner or later",
+          "meaning": "迟早",
+          "example": "Sooner or later, we'll have to replace the old sign."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 9000,
+      "endMs": 21000,
+      "en": "The planet that gets the most attention is Mars, a small, toxic and energy-poor planet that just about seems good enough for a colony of depressed humans huddled in underground cities.",
+      "zh": "最受关注的是火星。它体积较小，环境不宜居、可用能量也有限；用旁白的玩笑来说，大概只够一群闷闷不乐的人挤在地下城里。",
+      "note": "get attention 是“引起关注”，不表示哪颗行星已被证实适合定居；depressed 在此是调侃人物心情，并非诊断。",
+      "vocabs": [
+        {
+          "word": "gets the most attention",
+          "meaning": "最受关注",
+          "example": "The oldest painting usually gets the most attention."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 21000,
+      "endMs": 30000,
+      "en": "But what if we think bigger? What if we take Venus, one of the most hostile and deadly places in the solar system, and turn it into a colony?",
+      "zh": "但要是想得再大胆一点呢？如果把金星——太阳系中环境最恶劣的地方之一——变为人类的定居地呢？",
+      "note": "What if ...? 引出假设，think bigger 指把构想的范围放大，而非真的做大某个物件。",
+      "vocabs": [
+        {
+          "word": "what if we think bigger?",
+          "meaning": "要是我们想得更大胆些呢？",
+          "example": "What if we think bigger? We could invite the whole neighborhood."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 30000,
+      "endMs": 38000,
+      "en": "Not by building lofty cloud cities, but by creating a proper second Earth. It might be easier than you think.",
+      "zh": "不是在高空建云上城市，而是把它想象成真正的第二个地球。影片说，这也许比你以为的简单。",
+      "note": "proper 在此强调真正符合设想的，不是说有既定标准或可行方案。",
+      "vocabs": [
+        {
+          "word": "a proper second Earth",
+          "meaning": "一个真正意义上的第二地球",
+          "example": "The novel imagines a proper second Earth."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 38000,
+      "endMs": 55000,
+      "en": "Venus is by far the hottest planet in the solar system with a surface temperature of 460 degrees Celsius, hot enough to melt lead.",
+      "zh": "金星是太阳系中最热的行星，表面温度约为 460 摄氏度，足以熔化铅。",
+      "note": "形容词加 enough to 表程度足以出现某结果；温度是近似表面值，用铅只是帮助理解尺度。",
+      "vocabs": [
+        {
+          "word": "hot enough to melt lead",
+          "meaning": "热得足以熔化铅",
+          "example": "The documentary describes an environment hot enough to melt lead."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 55000,
+      "endMs": 60000,
+      "en": "This heat is due to the most extreme greenhouse effect in the solar system.",
+      "zh": "这份高温来自太阳系中极强的温室效应。",
+      "note": "greenhouse effect 指大气改变地表向外散失热量的过程；影片用简化说法，不是大气直接加热的操作说明。",
+      "vocabs": [
+        {
+          "word": "the most extreme greenhouse effect",
+          "meaning": "最极端的温室效应",
+          "example": "The exhibit compares planets to explain the most extreme greenhouse effect."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 60000,
+      "endMs": 70000,
+      "en": "CO2 is great at trapping heat. Even a rise from 0.03% to 0.04% in Earth's atmosphere is heating up our planet right now.",
+      "zh": "二氧化碳能让地表热量更难散到太空。影片用地球大气中其占比从约 0.03% 升到约 0.04% 来说明升温影响。",
+      "note": "from ... to ... 标明两个参照值；是原片取整的历史示例，不是当前浓度，也不是说两者仅差 0.01% 的相对比例。",
+      "vocabs": [
+        {
+          "word": "from 0.03% to 0.04%",
+          "meaning": "从百分之零点零三到百分之零点零四",
+          "example": "The figure in the old report rose from 0.03% to 0.04%."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 70000,
+      "endMs": 79000,
+      "en": "[Science clarification] Venus's atmosphere is mostly carbon dioxide, and its surface pressure is about 93 times Earth's sea-level pressure.",
+      "zh": "【科学说明】金星大气主要由二氧化碳组成，地表气压约为地球海平面气压的 93 倍。",
+      "note": "pressure 是单位面积所受作用力，与单位体积的质量即 density 不同；93 倍是近似值。",
+      "vocabs": [
+        {
+          "word": "its surface pressure",
+          "meaning": "它的地表气压",
+          "example": "The table lists its surface pressure beside its average temperature."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 79000,
+      "endMs": 87000,
+      "en": "That pressure is comparable to being about 900 metres under Earth's ocean. An unprotected person could not survive Venus’s surface conditions.",
+      "zh": "这个压力大致相当于地球海面以下 900 米处的压力。没有防护的人无法在金星地表环境中生存。",
+      "note": "comparable to 表可在某一指标上类比；高温、大气成分等也影响生存，不能把两种环境当成相同。",
+      "vocabs": [
+        {
+          "word": "comparable to being about 900 metres under Earth's ocean",
+          "meaning": "大致相当于处在地球海面以下约九百米",
+          "example": "The film calls the pressure comparable to being about 900 metres under Earth's ocean."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 87000,
+      "endMs": 91000,
+      "en": "It's a truly horrible place, so why should we even bother?",
+      "zh": "这地方实在恶劣，我们何必考虑它？",
+      "note": "even 加重反问语气，bother 在这里指费力考虑或去做某事。",
+      "vocabs": [
+        {
+          "word": "why should we even bother",
+          "meaning": "那我们干吗还要费这份心",
+          "example": "If the hall is already booked, why should we even bother?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 91000,
+      "endMs": 97000,
+      "en": "First and foremost, Venus is almost as big as Earth and has 90% of its surface gravity.",
+      "zh": "首先，金星和地球差不多大，地表重力约为地球的九成。",
+      "note": "用于引出最优先考虑的因素；表面重力比较不是尺寸或质量的直接换算。",
+      "vocabs": [
+        {
+          "word": "First and foremost",
+          "meaning": "首先也是最重要的一点",
+          "example": "First and foremost, this is a public reading room."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 97000,
+      "endMs": 106000,
+      "en": "Surface gravity is a big problem when colonizing the solar system because it's very likely that long stays in low-gravity places will have negative health effects.",
+      "zh": "设想在太阳系别处定居时，地表重力是个重要问题。长期生活在较低重力下可能影响健康，但具体影响仍不清楚。",
+      "note": "low-gravity 作名词前的复合定语；人类在部分重力下长期生活的证据有限，不能从其他环境直接推定具体结果。",
+      "vocabs": [
+        {
+          "word": "long stays in low-gravity places",
+          "meaning": "长期待在低重力环境中",
+          "example": "The study proposal discusses long stays in low-gravity places."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 106000,
+      "endMs": 111000,
+      "en": "Venus's size means it could be the second largest habitat in the solar system.",
+      "zh": "单从大小来看，影片设想，金星或许能成为太阳系里仅次于地球的居住地。",
+      "note": "最高级加序数表示排名；这里是改造后的假定空间，不是目前宜居性排名。",
+      "vocabs": [
+        {
+          "word": "the second largest habitat",
+          "meaning": "第二大的居住地",
+          "example": "The large enclosure is the second largest habitat in the model park."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 111000,
+      "endMs": 119000,
+      "en": "A new home for billions of humans and trillions of animals, with oceans, lush forests and a beautiful blue sky.",
+      "zh": "想象它成了数十亿人、数万亿动物的新家，有海洋、茂密的森林和湛蓝的天空。",
+      "note": "lush 形容植被茂密；整条列举的是影片想象的远景，不是环境容量测算。",
+      "vocabs": [
+        {
+          "word": "lush forests",
+          "meaning": "茂密葱郁的森林",
+          "example": "The illustration shows lush forests around a river."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 119000,
+      "endMs": 125000,
+      "en": "A properly terraformed Venus may be the most pleasant place to live outside of Earth.",
+      "zh": "在这个设想中，金星如果真能被改造成类地环境，或许会成为地球外最宜人的居所。",
+      "note": "terraform 指把天体环境改造成类似地球的条件；properly 表按设想成功完成，不是已具备可行方法。",
+      "vocabs": [
+        {
+          "word": "A properly terraformed Venus",
+          "meaning": "一颗被改造成类地环境的金星",
+          "example": "A properly terraformed Venus appears in the opening of the novel."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 125000,
+      "endMs": 133000,
+      "en": "While we can't exactly terraform Venus today, a slightly more ambitious future version of us could take this project on.",
+      "zh": "我们今天还做不到，但影片设想，未来若技术和雄心都更进一步，也许能接下这个项目。",
+      "note": "take on 可说承担任务或责任；could 表假想可能，而不是承诺现实能做成。",
+      "vocabs": [
+        {
+          "word": "take this project on",
+          "meaning": "接下这个项目",
+          "example": "The team might take this project on next year."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 133000,
+      "endMs": 139000,
+      "en": "It will take a few generations to complete and be a huge challenge like building the Great Pyramids was for our ancestors.",
+      "zh": "影片把它想象成要跨越几代人的大挑战，好比我们的祖先建造大金字塔。",
+      "note": "take + 时长 + to do 用来说明预计耗时；这里的代数是思维实验中的叙事尺度，不是经验证的工程工期。",
+      "vocabs": [
+        {
+          "word": "take a few generations to complete",
+          "meaning": "要花上几代人才完成",
+          "example": "Restoring the whole valley could take a few generations to complete."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 139000,
+      "endMs": 145000,
+      "en": "But then, it's not like humans have never started projects that took more than a lifetime to complete.",
+      "zh": "不过，人类又不是从没启动过要跨越一生才能完成的项目。",
+      "note": "more than 表超过这个时间尺度；it's not like ... 口语中常用于反驳某个过强的假设。",
+      "vocabs": [
+        {
+          "word": "more than a lifetime to complete",
+          "meaning": "要超过一辈子的时间才能完成",
+          "example": "The family chronicle took more than a lifetime to complete."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 145000,
+      "endMs": 147000,
+      "en": "Okay, let's do it.",
+      "zh": "好，那就开始这个思想实验吧。",
+      "note": "let's 接动词原形，表示邀请一起行动；原片邀请观众顺着假设往下想，不是下达现实指令。",
+      "vocabs": [
+        {
+          "word": "let's do it",
+          "meaning": "那就开始吧",
+          "example": "The others agreed on the mural, so I said, “Okay, let's do it.”"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 147000,
+      "endMs": 154000,
+      "en": "Before anything else, we need to cool Venus down and remove the gas that makes up the extremely heavy atmosphere.",
+      "zh": "在这套设想里，首先要考虑让金星降温，并减少构成厚重大气层的气体。",
+      "note": "置于句首给处理顺序排优先级；这里概括假想改造面临的问题，未说明工程可行性。",
+      "vocabs": [
+        {
+          "word": "Before anything else",
+          "meaning": "在做其他事之前；首先",
+          "example": "Before anything else, let's make sure the dates are correct."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 155000,
+      "endMs": 160000,
+      "en": "There's a lot of it. Around 465 million billion tons.",
+      "zh": "量实在太大了，约有46.5亿亿吨。",
+      "note": "million 为10的6次方，billion 为10的9次方，合起来乘465得约4.65×10的17次方吨。",
+      "vocabs": [
+        {
+          "word": "465 million billion tons",
+          "meaning": "约46.5亿亿吨",
+          "example": "The animation labels the rough estimate as 465 million billion tons."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 160000,
+      "endMs": 163000,
+      "en": "How do we do that? There are a few options.",
+      "zh": "那该怎么做？影片设想了几种办法。",
+      "note": "a few 表示有一些；这里引出思想实验，不表示这些办法现实可行。",
+      "vocabs": [
+        {
+          "word": "There are a few options",
+          "meaning": "有几种选择",
+          "example": "There are a few options for where to hold the meeting."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 163000,
+      "endMs": 167000,
+      "en": "[Safety summary] One proposal would remove part of the atmosphere by adding an enormous amount of energy.",
+      "zh": "【安全概述】有一种设想认为，投入极其巨大的能量或许可以移除部分大气。",
+      "note": "amount of 用于衡量不可数事物；这里只对比任务所需的能量规模。",
+      "vocabs": [
+        {
+          "word": "an enormous amount of energy",
+          "meaning": "极其巨大的能量",
+          "example": "The animation depicts an event that releases an enormous amount of energy."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 167000,
+      "endMs": 171000,
+      "en": "The point of the comparison is the scale of the task, not a feasible project.",
+      "zh": "这个比较想说明的是任务有多庞大，不是说它是一个可行项目。",
+      "note": "scale 指总体规模或难度；not a feasible project 划清了思想实验和可实施方案的区别。",
+      "vocabs": [
+        {
+          "word": "the scale of the task",
+          "meaning": "任务的规模",
+          "example": "Once we saw the archive, we understood the scale of the task."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 171000,
+      "endMs": 176000,
+      "en": "Although we would need thousands of times the entire power generating capacity of humanity",
+      "zh": "按影片的估算，即使把全人类的发电能力扩大到几千倍，",
+      "note": "capacity 是可提供的功率能力，不等于某时段已经产生的总能量；这里只是影片对数量级的对照。",
+      "vocabs": [
+        {
+          "word": "power generating capacity",
+          "meaning": "发电能力",
+          "example": "The report summarizes the region's power generating capacity."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 176000,
+      "endMs": 180000,
+      "en": "and it would still take thousands of years to remove the atmosphere.",
+      "zh": "也得花上几千年才能移除这些大气。",
+      "note": "it would take 加时长表示假设中的耗时；still 强调即便放宽前提也不够快。",
+      "vocabs": [
+        {
+          "word": "it would still take",
+          "meaning": "仍然需要花费……",
+          "example": "Even with more volunteers, it would still take several days."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 180000,
+      "endMs": 183000,
+      "en": "Another way is to sequester the atmosphere.",
+      "zh": "另一个设想，是把大气里的二氧化碳封存起来。",
+      "note": "sequester 指将物质隔离或长期留存在某种形态；这里重点是大气中的二氧化碳。",
+      "vocabs": [
+        {
+          "word": "sequester the atmosphere",
+          "meaning": "封存大气中的成分",
+          "example": "The animation asks what it might mean to sequester the atmosphere."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 183000,
+      "endMs": 187000,
+      "en": "Binding the CO2 in different compounds through chemical reactions.",
+      "zh": "也就是让二氧化碳经化学反应，留在不同的化合物里。",
+      "note": "through 在这里引出过程或途径；此处仅概述材料转化的化学原理。",
+      "vocabs": [
+        {
+          "word": "through chemical reactions",
+          "meaning": "通过化学反应",
+          "example": "The lesson shows how pigments can change through chemical reactions."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 187000,
+      "endMs": 191000,
+      "en": "We could mine elements like calcium or magnesium on mercury",
+      "zh": "影片设想在水星开采钙、镁之类的元素，",
+      "note": "like 后举例，不是完整的材料清单；水星是影片假设中的来源，并非实际供给方案。",
+      "vocabs": [
+        {
+          "word": "elements like calcium or magnesium",
+          "meaning": "钙、镁之类的元素",
+          "example": "The school chart lists elements like calcium or magnesium."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 191000,
+      "endMs": 194000,
+      "en": "and shoot them at Venus via mass driver systems.",
+      "zh": "再设想用电磁发射系统把这些材料运往金星。",
+      "note": "这个词在科幻和航天设想中指向运送物质的系统；此处只谈行星际物流概念。",
+      "vocabs": [
+        {
+          "word": "mass driver systems",
+          "meaning": "电磁发射系统",
+          "example": "The science-fiction novel mentions mass driver systems in passing."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 194000,
+      "endMs": 198000,
+      "en": "Electric rails that make rockets unnecessary on smaller planets.",
+      "zh": "影片把它们想象成电力轨道，作为较小天体上用火箭运货的替代设想。",
+      "note": "on 表示过程发生在天体表面，smaller 是相对比较；这里没有现成的货运系统。",
+      "vocabs": [
+        {
+          "word": "on smaller planets",
+          "meaning": "在较小的行星上",
+          "example": "The story places several research outposts on smaller planets."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 198000,
+      "endMs": 204000,
+      "en": "The metals would combine to bind the CO2 into different carbonates basically forever.",
+      "zh": "按设想，二氧化碳会进入各种碳酸盐，长期留存下来。",
+      "note": "carbonate 指一类化合物；basically forever 是强调长时间留存的说法，不是对稳定性的绝对保证。",
+      "vocabs": [
+        {
+          "word": "different carbonates",
+          "meaning": "不同的碳酸盐",
+          "example": "The chart distinguishes different carbonates found in rocks."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 204000,
+      "endMs": 207000,
+      "en": "But the scale makes the whole thing impractical.",
+      "zh": "但需要处理的规模，让这个设想一点也不现实。",
+      "note": "make 加宾语和形容词说明某种条件带来的结果；impractical 不一定等于理论上不可能。",
+      "vocabs": [
+        {
+          "word": "makes the whole thing impractical",
+          "meaning": "让整件事变得不切实际",
+          "example": "The travel time makes the whole thing impractical."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 207000,
+      "endMs": 213000,
+      "en": "The amount of material required would be enormous on a planetary scale.",
+      "zh": "所需物料即使用行星尺度来衡量，也大得惊人。",
+      "note": "on a scale 指以特定尺度来理解；这里采用笼统的量级描述，不给出不确定数值。",
+      "vocabs": [
+        {
+          "word": "on a planetary scale",
+          "meaning": "在行星尺度上",
+          "example": "The documentary examines weather patterns on a planetary scale."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 213000,
+      "endMs": 217000,
+      "en": "Seems like a waste of material and might take too long.",
+      "zh": "这似乎既浪费材料，又可能耗时太长。",
+      "note": "a waste of 后接被浪费的资源；这里是影片评价，不是经济评估。",
+      "vocabs": [
+        {
+          "word": "a waste of material",
+          "meaning": "浪费材料",
+          "example": "Printing every draft would be a waste of material."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 217000,
+      "endMs": 222000,
+      "en": "An equally ridiculous idea that could actually work is to put Venus in the shade.",
+      "zh": "还有个同样离谱、按影片设想却可能行得通的点子：给金星遮阳。",
+      "note": "in the shade 是避开直射阳光；这里取字面义，设想给整颗行星部分遮光。",
+      "vocabs": [
+        {
+          "word": "put Venus in the shade",
+          "meaning": "把金星置于阴影中",
+          "example": "The poster asks what it would mean to put Venus in the shade."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 222000,
+      "endMs": 229000,
+      "en": "Literally. By constructing a huge mirror to blot out the sun to just freeze the atmosphere.",
+      "zh": "真的是遮阳。影片设想用一面巨大的反射镜挡住阳光，让大气冷到可以凝结甚至冻结。",
+      "note": "blot out 表示挡得看不见或几乎看不见；这句话是影片借用的夸张场景，不是实用工程结论。",
+      "vocabs": [
+        {
+          "word": "blot out the sun",
+          "meaning": "遮住太阳",
+          "example": "The dark clouds seemed to blot out the sun."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 229000,
+      "endMs": 235000,
+      "en": "The mirror doesn't need to be complex or massive, just a very thin foil with a little structural support.",
+      "zh": "按设想，反射镜不必复杂，也不用很厚重：像有轻型支撑的薄膜就行。",
+      "note": "foil 可指薄片或薄膜；这里为思想实验中的质量对比，不是给出可用的构造规格。",
+      "vocabs": [
+        {
+          "word": "a very thin foil",
+          "meaning": "一层很薄的箔膜",
+          "example": "A very thin foil covered the craft project."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 235000,
+      "endMs": 242000,
+      "en": "Building such a large flat surface so close to the sun will turn it effectively into a solar sail and push it out of position.",
+      "zh": "靠近太阳的巨大平面会受到光的推力，表现得像太阳帆，可能偏离原来位置。",
+      "note": "effectively 表示作用上等同；这里说的是光照造成辐射压力，不是来自太阳的普通风吹。",
+      "vocabs": [
+        {
+          "word": "turn it effectively into a solar sail",
+          "meaning": "使它实际表现得像太阳帆",
+          "example": "The illustration asks whether the flat sheet would turn into something like a solar sail."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 242000,
+      "endMs": 247000,
+      "en": "So instead of one giant circular object, our mirror will consist of many different pieces.",
+      "zh": "所以影片设想的不是一个巨大的圆盘，而是由许多小块组成的反射面。",
+      "note": "consist of 一般用主动形式，不说 is consisted of；这里仍是虚构的行星遮光系统。",
+      "vocabs": [
+        {
+          "word": "consist of many different pieces",
+          "meaning": "由许多不同的部分组成",
+          "example": "The display will consist of many different pieces."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 247000,
+      "endMs": 252000,
+      "en": "Annular slats of angled mirrors can reflect sunlight from one set of mirrors to the next.",
+      "zh": "按概念示意，环形排布的反射面可以把光在不同组之间传递。",
+      "note": "reflect 表示令光改变传播方向并折返；这里只概述思想实验中的光路。",
+      "vocabs": [
+        {
+          "word": "reflect sunlight",
+          "meaning": "反射阳光",
+          "example": "The windows reflect sunlight in the late afternoon."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 252000,
+      "endMs": 258000,
+      "en": "Mirrors would be angled, reflecting light from one to another until the light is redirected to the back,",
+      "zh": "图中的反射面呈一定倾斜，阳光来回反射，最后被引到背面，",
+      "note": "被动形式突出光线传播方向的改变，并不说明实际装置已能做到。",
+      "vocabs": [
+        {
+          "word": "the light is redirected",
+          "meaning": "光线被转向",
+          "example": "In the animation, the light is redirected toward the ceiling."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 258000,
+      "endMs": 262000,
+      "en": "balancing the force on the front and holding them in position.",
+      "zh": "理论上用来抵消正面受到的推力，让它们维持位置。",
+      "note": "分词短语补充设想中的结果；position 指位置，不表示模型已验证可控。",
+      "vocabs": [
+        {
+          "word": "holding them in position",
+          "meaning": "使它们保持在原位",
+          "example": "The clips are holding them in position during the display."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 262000,
+      "endMs": 268000,
+      "en": "After a few years of getting the infrastructure in place, things start slowly and then escalate.",
+      "zh": "按影片的时间设定，这些设施花几年就位。变化先慢慢出现，随后加快。",
+      "note": "things 概括之前计划引起的变化；时间跨度是叙事假定，不是预测或建设工期。",
+      "vocabs": [
+        {
+          "word": "things start slowly",
+          "meaning": "事情一开始进展很慢",
+          "example": "In the film, things start slowly before the pace picks up."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 268000,
+      "endMs": 274000,
+      "en": "For the first few decades, the atmosphere slowly cools down but stays dense and deadly.",
+      "zh": "最初几十年里，大气逐渐冷却，但依然稠密，无法让人安全生存。",
+      "note": "cool down 在这里是不及物用法；叙事里的冷却进程取决于假想模型。",
+      "vocabs": [
+        {
+          "word": "slowly cools down",
+          "meaning": "逐渐冷却",
+          "example": "The room slowly cools down after sunset."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 274000,
+      "endMs": 280000,
+      "en": "Until after some 60 years, it reaches the critical temperature of 31 degrees Celsius.",
+      "zh": "按影片模型，大约60年后，温度降到二氧化碳的临界温度附近，也就是约31摄氏度。",
+      "note": "二氧化碳临界温度约31摄氏度；这是该物质的性质，是否发生液化仍取决于压力和所处相态。",
+      "vocabs": [
+        {
+          "word": "the critical temperature",
+          "meaning": "临界温度",
+          "example": "The chart marks the critical temperature for the substance."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 280000,
+      "endMs": 287000,
+      "en": "Suddenly, the great flood begins on Venus as CO2 turns to liquid at this pressure and begins to rain down.",
+      "zh": "在影片设定的压力下，二氧化碳液化并降落，于是金星迎来了一场“大洪水”。",
+      "note": "at 引出相变发生时的压力条件，提醒不能只按温度判断相态。",
+      "vocabs": [
+        {
+          "word": "at this pressure",
+          "meaning": "在这一压力下",
+          "example": "The diagram shows the expected state at this pressure."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 287000,
+      "endMs": 292000,
+      "en": "A constant global rainstorm of unbelievable proportions, lasting 30 years.",
+      "zh": "按故事设定，这场全球性的暴雨规模难以想象，会持续30年。",
+      "note": "of…proportions 描述规模；30年是电影式推演的假定时长。",
+      "vocabs": [
+        {
+          "word": "of unbelievable proportions",
+          "meaning": "规模大得难以置信",
+          "example": "The crew discovered a cavern of unbelievable proportions."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "startMs": 292000,
+      "endMs": 297000,
+      "en": "The pressure and temperature suddenly begin to drop in unison.",
+      "zh": "气压和温度突然开始一起下降。",
+      "note": "in unison 原可说齐声或协调同步，放在这里不表示两者以完全相同的速率下降。",
+      "vocabs": [
+        {
+          "word": "drop in unison",
+          "meaning": "一起下降",
+          "example": "The two lines drop in unison on the simplified graph."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "startMs": 297000,
+      "endMs": 301000,
+      "en": "For almost a century, puddles turn into lakes and oceans.",
+      "zh": "接下来的近一个世纪里，小水洼般的液体积成湖泊，甚至汇成海洋。",
+      "note": "for 加时长，almost 表示接近但未满；液体在这里是影片设想的液态二氧化碳，而不是水。",
+      "vocabs": [
+        {
+          "word": "For almost a century",
+          "meaning": "近一个世纪里",
+          "example": "For almost a century, the building served as a train station."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "startMs": 301000,
+      "endMs": 308000,
+      "en": "The surface temperature is now minus 56 degrees Celsius and the pressure has dropped to only seven times the pressure on Earth.",
+      "zh": "在这幅想象图景中，地表已降到零下56摄氏度，而气压降到了地球气压的约七倍。",
+      "note": "times 后直接接比较基准；数字是影片设定下的模拟结果，不是对真实金星未来的预报。",
+      "vocabs": [
+        {
+          "word": "seven times the pressure on Earth",
+          "meaning": "地球气压的七倍",
+          "example": "The illustration labels the pressure as seven times the pressure on Earth."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "startMs": 308000,
+      "endMs": 310000,
+      "en": "Finally, at a really unpleasant minus 81 degrees Celsius,",
+      "zh": "最后，温度降到冷得够呛的零下81摄氏度时，",
+      "note": "用来引出末段变化；此处温度是影片模拟值，结果在下一条继续。",
+      "vocabs": [
+        {
+          "word": "Finally",
+          "meaning": "最后",
+          "example": "Finally, we reached the coast."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "startMs": 310000,
+      "endMs": 314560,
+      "en": "the CO2 oceans begin to freeze",
+      "zh": "二氧化碳海洋开始结冰，",
+      "note": "begin to 加动词表示变化启动；这里结冰的是设想中的二氧化碳海洋，不是水。",
+      "vocabs": [
+        {
+          "word": "begin to freeze",
+          "meaning": "开始凝固；开始结冰",
+          "example": "The puddles begin to freeze after sunset."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 314560,
+      "endMs": 319320,
+      "en": "and the rain turns into snow. This leaves us with a frozen Venus covered in",
+      "zh": "雨也变成了雪。于是，冰冻的金星表面覆盖着",
+      "note": "turn into 表示形态发生变化；片中延续的是此前假想降温过程中二氧化碳的相态变化。",
+      "vocabs": [
+        {
+          "word": "the rain turns into snow",
+          "meaning": "雨变成了雪",
+          "example": "In the final scene, the rain turns into snow."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "startMs": 319320,
+      "endMs": 324759,
+      "en": "oceans as hard as rock and gigantic CO2 glaciers. What remains of the atmosphere",
+      "zh": "硬如岩石的冰封海洋和巨大的二氧化碳冰川。大气剩下的部分，",
+      "note": "as 加形容词再加 as 用于同级比较；岩石只是硬度比喻，不是说冰变成了岩石。",
+      "vocabs": [
+        {
+          "word": "as hard as rock",
+          "meaning": "像岩石一样坚硬",
+          "example": "By morning, the old clay was as hard as rock."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 324759,
+      "endMs": 329460,
+      "en": "is mostly nitrogen at about three times Earth's surface pressure. If you",
+      "zh": "主要是氮气，压力约为地球表面气压的三倍。如果你",
+      "note": "surface pressure 指行星表面的气压，不能等同于大气是否适合呼吸；这也是模拟中的约数。",
+      "vocabs": [
+        {
+          "word": "Earth's surface pressure",
+          "meaning": "地球表面的气压",
+          "example": "The exhibit uses Earth's surface pressure as a reference point."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 329460,
+      "endMs": 333000,
+      "en": "don't mind freezing and suffocating, you can now take a stroll over Venus's",
+      "zh": "不介意冻僵和窒息，现在倒可以去金星",
+      "note": "stroll 通常是悠闲地散步；旁白故意把它放在致冷和缺氧的描述之后，是反讽。",
+      "vocabs": [
+        {
+          "word": "take a stroll",
+          "meaning": "散步；溜达一会儿",
+          "example": "We decided to take a stroll after lunch."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "startMs": 333000,
+      "endMs": 338160,
+      "en": "surface. But the frozen CO2 remains a bit of a problem. At some point we",
+      "zh": "表面走走。可冻结的二氧化碳仍是个问题。迟早，我们",
+      "note": "a bit of 用弱化的语气引出问题，常在口语里为接下来的转折作铺垫。",
+      "vocabs": [
+        {
+          "word": "a bit of a problem",
+          "meaning": "有点成问题",
+          "example": "The missing table is a bit of a problem for tonight's event."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 338160,
+      "endMs": 342560,
+      "en": "want to warm up the planet, but if we do the CO2 ice will melt and fill up the",
+      "zh": "还得让这颗行星回暖；但一回暖，固态二氧化碳就可能重新变成气体，充满",
+      "note": "warm up 可作及物短语。原片说 melt，重点是二氧化碳可能重返大气；干冰在某些压力条件下也会直接升华。",
+      "vocabs": [
+        {
+          "word": "warm up the planet",
+          "meaning": "使行星回暖；让行星升温",
+          "example": "In the story, a brighter sun starts to warm up the planet."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "startMs": 342560,
+      "endMs": 347600,
+      "en": "atmosphere again. So we need some way to keep it from doing that. One is to simply",
+      "zh": "大气层。所以得想个办法防止这种事发生。一个设想是先",
+      "note": "keep … from doing 是防止某事发生；that 指二氧化碳重返大气的情况。",
+      "vocabs": [
+        {
+          "word": "keep it from doing that",
+          "meaning": "不让它那么做；防止发生那种变化",
+          "example": "A small weight should keep it from doing that again."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "startMs": 347600,
+      "endMs": 351240,
+      "en": "cover it all with cheap plastic insulation and cover it up with ground",
+      "zh": "用廉价的塑料隔热材料把它覆盖，再盖上磨碎的",
+      "note": "insulation 指阻碍热量传递的材料；此处只是对影片科幻设想的转述，不代表工程可行。",
+      "vocabs": [
+        {
+          "word": "cheap plastic insulation",
+          "meaning": "廉价的塑料隔热材料",
+          "example": "The stage set labels this layer “cheap plastic insulation.”"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "startMs": 351240,
+      "endMs": 355760,
+      "en": "up Venus rock or water oceans. Although some planetary scientists will be very",
+      "zh": "金星岩石，或铺上水形成的海洋。但有些行星科学家会",
+      "note": "planetary 是 planet 的形容词；scientists 在这里是影片想象的评价者，不是说他们已对方案达成共识。",
+      "vocabs": [
+        {
+          "word": "planetary scientists",
+          "meaning": "行星科学家",
+          "example": "Planetary scientists joined the museum's public discussion."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "startMs": 355760,
+      "endMs": 359719,
+      "en": "stressed out about us building a new planet containing a potential time bomb",
+      "zh": "很担心：我们改造出的这颗行星，可能埋着一颗“定时炸弹”。",
+      "note": "time bomb 在这里比喻回暖后可能突然显现的隐患，不是实物，也没有明确发作时间。",
+      "vocabs": [
+        {
+          "word": "a potential time bomb",
+          "meaning": "潜在的“定时炸弹”；潜伏隐患",
+          "example": "Neglecting the old roof was described as a potential time bomb."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "startMs": 359719,
+      "endMs": 365039,
+      "en": "like that. A few unfortunately timed volcanoes could melt a lot of CO2 at",
+      "zh": "几座火山要是碰巧在不合时宜的时候喷发，就可能让大量二氧化碳",
+      "note": "timed 在这里说事件发生的时机，不是有人安排火山喷发；could 引出假想风险。",
+      "vocabs": [
+        {
+          "word": "unfortunately timed",
+          "meaning": "发生得不凑巧的；时机不妙的",
+          "example": "An unfortunately timed shower interrupted the outdoor concert."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "startMs": 365039,
+      "endMs": 369719,
+      "en": "once and ruin everything. Another obvious solution is to shoot it all out",
+      "zh": "一下子重新成为气体，前功尽弃。另一种一眼能想到的设想，是把它全部运到",
+      "note": "ruin 指让原先的计划或成果无法维持；everything 在这里指改造情境中的成果，不是说宇宙中一切被毁。",
+      "vocabs": [
+        {
+          "word": "ruin everything",
+          "meaning": "毁掉一切；使前功尽弃",
+          "example": "A missing final page could ruin everything for the mystery reader."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "startMs": 369719,
+      "endMs": 374400,
+      "en": "into space and collect it into a small moon for storage and future use. We",
+      "zh": "太空，聚成一颗小卫星，供储存和日后使用。接着，我们",
+      "note": "for 加名词短语说明目的；storage 是一般储存概念，此处并非可执行的行星建设方案。",
+      "vocabs": [
+        {
+          "word": "for storage and future use",
+          "meaning": "用于储存和日后使用",
+          "example": "The notebooks were packed for storage and future use."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 374400,
+      "endMs": 378000,
+      "en": "can make this more efficient by using mass drivers instead of rockets, but",
+      "zh": "可以设想用质量投射器替代火箭，提高运输效率，但",
+      "note": "efficient 表示同样任务消耗较少资源，不等于轻松或可行；影片只在比较虚构运输设想。",
+      "vocabs": [
+        {
+          "word": "more efficient",
+          "meaning": "效率更高；更省力",
+          "example": "A shared index made the filing process more efficient."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "startMs": 378000,
+      "endMs": 381480,
+      "en": "moving all that mass will still be a pretty intense challenge that will",
+      "zh": "要搬动这么多物质，依然会是一项相当艰巨的难题，",
+      "note": "pretty 在形容词前是“相当”，与“漂亮”无关；intense 强调难度或投入程度。",
+      "vocabs": [
+        {
+          "word": "a pretty intense challenge",
+          "meaning": "一项相当艰巨的挑战",
+          "example": "Organizing the festival with one rehearsal was a pretty intense challenge."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 381480,
+      "endMs": 385640,
+      "en": "take some time to solve. Whatever we end up doing with the atmosphere, to",
+      "zh": "需要花些时间解决。不管最终怎么处理大气，要",
+      "note": "whatever 引导让步条件；end up 后接动名词，表示最终形成的做法或结果。",
+      "vocabs": [
+        {
+          "word": "Whatever we end up doing",
+          "meaning": "无论我们最终怎么做",
+          "example": "Whatever we end up doing, we should leave time for lunch."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "startMs": 385640,
+      "endMs": 390159,
+      "en": "move forward we need water which we could get from ice moons. Europa, a",
+      "zh": "继续这个设想，就得有水，而冰冻卫星或许能提供水源。比如木卫二，",
+      "note": "move forward 在这里是推进设想，不是实际移动；could 表明水源只是设想。",
+      "vocabs": [
+        {
+          "word": "move forward",
+          "meaning": "为了继续推进",
+          "example": "We need a clearer sketch to move forward."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "startMs": 390200,
+      "endMs": 394920,
+      "en": "moon of Jupiter, may contain about twice as much water as Earth’s oceans. Now transporting an entire",
+      "zh": "也就是木星的卫星欧罗巴。估计它的地下海洋可能拥有相当于地球海洋总水量约两倍的水。当然，要把整颗",
+      "note": "twice as much 是对不可数的 water 作倍数比较；木卫二地下水量基于间接观测及模型，不是直接量得的。",
+      "vocabs": [
+        {
+          "word": "about twice as much water",
+          "meaning": "大约两倍的水量",
+          "example": "The larger tank holds about twice as much water."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "startMs": 394920,
+      "endMs": 399120,
+      "en": "moon through the solar system is not exactly easy.",
+      "zh": "卫星运过太阳系，可没那么简单。",
+      "note": "not exactly 是委婉加强否定的口语说法；这里是对虚构尺度的反衬，不是实际运送计划。",
+      "vocabs": [
+        {
+          "word": "is not exactly easy",
+          "meaning": "可没那么容易",
+          "example": "Moving the old piano downstairs is not exactly easy."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "startMs": 399120,
+      "endMs": 403560,
+      "en": "instead it might be easier to cut chunks of ice off Europa with an army",
+      "zh": "另一个或许较容易的设想，是让一大批工程无人机从木卫二取下冰块，",
+      "note": "might 表示没有把握；比较级只是相对于上条运送整颗卫星的虚构方案，不等于任务真的简单。",
+      "vocabs": [
+        {
+          "word": "it might be easier",
+          "meaning": "或许更容易",
+          "example": "It might be easier to draw the room before moving the furniture."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 403560,
+      "endMs": 407759,
+      "en": "of construction drones and shoot them at Venus using more of those mass",
+      "zh": "再用同类的质量投射装置把冰运往金星。",
+      "note": "construction 作名词定语，指用于工程的设想设备；本段对象是科幻故事中的冰货物。",
+      "vocabs": [
+        {
+          "word": "construction drones",
+          "meaning": "工程无人机",
+          "example": "The novel mentions construction drones on a distant moon."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 407759,
+      "endMs": 412799,
+      "en": "drivers. Space tethers could save us a lot of effort and energy here. We",
+      "zh": "在这里，太空系绳或许能节省大量工作和能量。我们",
+      "note": "save somebody something 表示为某人省去某种开销；could 把节省的效果限定为模型设想。",
+      "vocabs": [
+        {
+          "word": "save us a lot of effort and energy",
+          "meaning": "为我们省下不少力气和能量",
+          "example": "A shared checklist could save us a lot of effort and energy."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 412799,
+      "endMs": 416280,
+      "en": "made a whole video explaining how they work, but in a nutshell they are",
+      "zh": "曾经做过一期视频解释这种装置；简而言之，",
+      "note": "这个习语提示听者下面只讲大意；这里转入影片的系绳运输类比。",
+      "vocabs": [
+        {
+          "word": "in a nutshell",
+          "meaning": "简而言之",
+          "example": "In a nutshell, we need fewer copies and a clearer layout."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 416280,
+      "endMs": 421640,
+      "en": "slings that can take a payload on both ends. On Europa they do most of the",
+      "zh": "它们就像两端都能接货的投索。在木卫二那边，它们会承担大部分",
+      "note": "payload 指运输时所载的有效载荷；本片设想里载荷是冰，投索只是电影式的直观比喻。",
+      "vocabs": [
+        {
+          "word": "take a payload",
+          "meaning": "接收或承载货物",
+          "example": "The model train can take a payload of small wooden blocks."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 421640,
+      "endMs": 426799,
+      "en": "work needed to catapult our ice to Venus. The ice hits the Venus tethers",
+      "zh": "把冰送向金星的运送工作。到达时，金星一端的系绳会接到冰块，",
+      "note": "our ice 指前面取下的冰；影片是在描述想象中的物流，运输效果不是实际测得的。",
+      "vocabs": [
+        {
+          "word": "our ice to Venus",
+          "meaning": "把我们的冰送向金星",
+          "example": "The story follows a shipment called “our ice to Venus.”"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 426799,
+      "endMs": 430480,
+      "en": "which gently drop it into the atmosphere where it falls down as",
+      "zh": "再让冰轻轻进入大气层，向下落成",
+      "note": "into 强调从外部进入；where 引入画面中的后续变化，as 的宾语在下一条。",
+      "vocabs": [
+        {
+          "word": "into the atmosphere",
+          "meaning": "进入大气层",
+          "example": "The diagram follows water vapor as it rises into the atmosphere."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 430480,
+      "endMs": 435719,
+      "en": "snow. In exchange the Venus tethers get to catch CO2 ice shot up from",
+      "zh": "雪。作为交换，金星一端的系绳会接收从",
+      "note": "in exchange 引出双向情境中的另一环节；此处承接送冰进入大气的虚构叙事。",
+      "vocabs": [
+        {
+          "word": "In exchange",
+          "meaning": "作为交换；相应地",
+          "example": "I lent her a book, and in exchange she helped me find the right page."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 435719,
+      "endMs": 441280,
+      "en": "below and accelerate it into orbit. We can remove excess nitrogen using",
+      "zh": "下方送来的固态二氧化碳，再将它送入轨道。多余的氮气也可以",
+      "note": "excess 指超过原设想所需数量的部分；这里只是指出虚构改造的目标，不说明操作参数。",
+      "vocabs": [
+        {
+          "word": "remove excess nitrogen",
+          "meaning": "移除多余的氮气",
+          "example": "The fictional team lists “remove excess nitrogen” among its goals."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 441280,
+      "endMs": 445680,
+      "en": "this same method to further lower our atmospheric pressure. After a few",
+      "zh": "用同一思路处理，从而进一步降低大气压力。再过",
+      "note": "further 是程度副词，说明在此前变化基础上继续降低；时间词 a few 在下一条与 decades 或 centuries 连读。",
+      "vocabs": [
+        {
+          "word": "further lower",
+          "meaning": "进一步降低",
+          "example": "The new curtains could further lower the noise in this room."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 445680,
+      "endMs": 450040,
+      "en": "decades or centuries Venus would be covered by a nice shallow frozen ocean",
+      "zh": "几十年或几百年，按模拟，金星表面就会覆盖上一片浅浅的冰封海洋，",
+      "note": "shallow 与深海相比表示相对浅；时间范围和地理面貌都是虚构模拟的产物，不是预测。",
+      "vocabs": [
+        {
+          "word": "a nice shallow frozen ocean",
+          "meaning": "一片浅浅的冰封海洋",
+          "example": "The illustrator painted a nice shallow frozen ocean for the final scene."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 450040,
+      "endMs": 454319,
+      "en": "a few hundred meters deep. It would look extremely different from today. A",
+      "zh": "深约几百米。它看起来会与今天大不相同：",
+      "note": "extremely 加强 different；today 是与影片所说的现实金星作对照，深度仍是模拟量级。",
+      "vocabs": [
+        {
+          "word": "extremely different from today",
+          "meaning": "与今天大不相同",
+          "example": "The proposed courtyard would look extremely different from today."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "startMs": 454319,
+      "endMs": 459319,
+      "en": "few continents and countless islands have formed. This is beginning to look",
+      "zh": "会出现几片大陆和无数岛屿，看起来已经开始",
+      "note": "countless 常是夸张地说“很多”，不等于真正无限；岛屿和大陆都是模拟中假设的地形。",
+      "vocabs": [
+        {
+          "word": "countless islands",
+          "meaning": "无数岛屿",
+          "example": "The story opens with a map of countless islands."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "startMs": 459319,
+      "endMs": 463920,
+      "en": "a bit like our planet. Now the last and most magnificent phase of",
+      "zh": "有点像地球了。现在，行星改造的最后、也是最壮观的一个",
+      "note": "a bit 弱化相似程度；像地球是画面和地形的比喻，不表示大气或其他条件已经适合人类。",
+      "vocabs": [
+        {
+          "word": "a bit like our planet",
+          "meaning": "有点像我们的地球",
+          "example": "The illustration looks a bit like our planet from far away."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "startMs": 463920,
+      "endMs": 465000,
+      "en": "terraforming begins.",
+      "zh": "阶段开始了。",
+      "note": "terraforming 指把其他天体环境改造得更像地球的假想概念；这里承接上条的 phase，表示模拟故事进入下一部分。",
+      "vocabs": [
+        {
+          "word": "terraforming begins",
+          "meaning": "行星改造开始了",
+          "example": "In the novel, terraforming begins long after the travelers arrive."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "startMs": 465000,
+      "endMs": 468000,
+      "en": "making the atmosphere breathable and adding life.",
+      "zh": "让大气变得可以呼吸，并让这里有生命。",
+      "note": "make + 宾语 + 形容词表示改变状态；这里是思想实验的目标，并非金星已知可达到的状态。",
+      "vocabs": [
+        {
+          "word": "making the atmosphere breathable",
+          "meaning": "让大气变得可供呼吸",
+          "example": "The story treats making the atmosphere breathable as a distant goal."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 468000,
+      "endMs": 472000,
+      "en": "First, we need light, though, and we need to heat the planet up again.",
+      "zh": "不过，首先需要光照，也要让这颗行星重新暖起来。",
+      "note": "heat up 可以作及物短语，表示使某物升温；again 表示恢复到先前的状态。",
+      "vocabs": [
+        {
+          "word": "heat the planet up again",
+          "meaning": "让这颗行星重新升温",
+          "example": "The cartoon asks what would heat the planet up again."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 472000,
+      "endMs": 479000,
+      "en": "A Venus day is 2,802 hours long, more than 116 Earth days.",
+      "zh": "金星的一个太阳日长达 2,802 小时，超过地球的 116 天。",
+      "note": "这里是当地从一次正午到下一次正午的太阳日，约 117 个地球日，不是约 243 个地球日的逆向自转周期。",
+      "vocabs": [
+        {
+          "word": "more than 116 Earth days",
+          "meaning": "超过 116 个地球日",
+          "example": "The caption compares the fictional interval with more than 116 Earth days."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 479000,
+      "endMs": 484000,
+      "en": "So, if we just remove our giant mirror, we would grill half of our planet.",
+      "zh": "所以，照这个设想，直接撤掉那面巨型镜子，会把半颗行星烤得过热。",
+      "note": "grill 本指烧烤，这里夸张地说部分区域照射太强；would 对应 if 引出的虚拟情景。",
+      "vocabs": [
+        {
+          "word": "grill half of our planet",
+          "meaning": "把半颗行星烤得过热",
+          "example": "The narrator jokes that the sudden change would grill half of our planet."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 484000,
+      "endMs": 489000,
+      "en": "Even without the massive atmosphere, temperatures would reach unbearable levels.",
+      "zh": "即便没有原本厚重的大气，温度也可能升到无法忍受的程度。",
+      "note": "reach levels 表示达到某种程度；这里的 would 接续前条假设，并非真实环境预报。",
+      "vocabs": [
+        {
+          "word": "temperatures would reach unbearable levels",
+          "meaning": "温度会达到无法忍受的程度",
+          "example": "In the story, the forecast warns that temperatures would reach unbearable levels."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "startMs": 489000,
+      "endMs": 493000,
+      "en": "The simplest way to create a day-night cycle and let some energy in again",
+      "zh": "要创造昼夜循环，让一部分能量重新进入，片中设想最简单的办法",
+      "note": "day-night 带连字符修饰 cycle，表示明暗交替；所谓最简单是思想实验中的判断。",
+      "vocabs": [
+        {
+          "word": "create a day-night cycle",
+          "meaning": "创造昼夜循环",
+          "example": "The illustrated model uses lighting to create a day-night cycle."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "startMs": 493000,
+      "endMs": 498000,
+      "en": "is with another set of mirrors to illuminate our continents and melt our water oceans,",
+      "zh": "是用另一组镜子照亮陆地，并让冻结的海洋融化，",
+      "note": "illuminate 是较书面的“照亮”；这里谈假想的行星照明方式，不是有效性已证实的方案。",
+      "vocabs": [
+        {
+          "word": "illuminate our continents",
+          "meaning": "照亮我们的大陆",
+          "example": "In the drawing, broad beams illuminate our continents."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "startMs": 498000,
+      "endMs": 503000,
+      "en": "which would let us completely control how much energy we get and where it goes.",
+      "zh": "这样就能控制得到多少能量，以及能量照向哪里。",
+      "note": "how much 引导间接疑问，we get 用陈述语序；completely 是片中理想化设定的强调。",
+      "vocabs": [
+        {
+          "word": "how much energy we get",
+          "meaning": "我们得到多少能量",
+          "example": "The report asks how much energy we get from sunlight during winter."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "startMs": 503000,
+      "endMs": 508000,
+      "en": "The atmosphere is now mostly made up of nitrogen and basically devoid of oxygen,",
+      "zh": "此时，按影片设定，大气主要由氮组成，基本不含氧。",
+      "note": "be made up of 表示由某些成分组成；now 指这条虚构时间线的当前步骤，不是现实金星大气。",
+      "vocabs": [
+        {
+          "word": "mostly made up of nitrogen",
+          "meaning": "主要由氮组成",
+          "example": "The model depicts an atmosphere mostly made up of nitrogen."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "startMs": 508000,
+      "endMs": 513000,
+      "en": "so the first inhabitants will likely be trillions and trillions of cyanobacteria",
+      "zh": "片中因此想象，第一批“居民”或许会是数量极其庞大的蓝细菌，",
+      "note": "inhabitants 可泛指生活在某地的生物；will likely 是设想的可能进程，庞大数量只用于叙事。",
+      "vocabs": [
+        {
+          "word": "the first inhabitants",
+          "meaning": "第一批居民",
+          "example": "The story introduces the first inhabitants of the imaginary island."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "startMs": 513000,
+      "endMs": 517000,
+      "en": "which can get photosynthesizing and release oxygen.",
+      "zh": "它们能够进行光合作用并释放氧。",
+      "note": "release 表示让某物进入周围环境；这里仅描述光合作用的大致结果，不意味着气体一定能累积到可供呼吸。",
+      "vocabs": [
+        {
+          "word": "release oxygen",
+          "meaning": "释放氧气",
+          "example": "The diagram illustrates how photosynthetic organisms release oxygen."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "startMs": 517000,
+      "endMs": 520000,
+      "en": "[Science clarification] Photosynthetic microbes helped oxygenate early Earth over geological timescales.",
+      "zh": "【科学说明】光合微生物曾在地质时间尺度上帮助早期地球积累氧气。",
+      "note": "over 表示过程跨越一段时期；地质时间尺度远超人的一生，不是短期变化。",
+      "vocabs": [
+        {
+          "word": "over geological timescales",
+          "meaning": "在地质时间尺度上",
+          "example": "The cliffs have changed over geological timescales."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "startMs": 520000,
+      "endMs": 523000,
+      "en": "The video uses that history as a comparison,",
+      "zh": "影片引用这段历史是为了类比，",
+      "note": "use A as B 表示将 A 用作 B；比较本身不能证明在另一处会重复相同过程。",
+      "vocabs": [
+        {
+          "word": "uses that history as a comparison",
+          "meaning": "把这段历史用作对照",
+          "example": "The lecturer uses that history as a comparison, not an exact parallel."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "startMs": 523000,
+      "endMs": 526000,
+      "en": "not as evidence that another planet could be changed at the same rate",
+      "zh": "而非证据，不能据此认定另一颗行星也会以同样速度变化，",
+      "note": "at 加速率；not as evidence 否定的是类比的证明力，而不是否定地球曾发生过相关变化。",
+      "vocabs": [
+        {
+          "word": "at the same rate",
+          "meaning": "以同样的速度或速率",
+          "example": "The two seedlings did not grow at the same rate."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "startMs": 526000,
+      "endMs": 530000,
+      "en": "or that it would develop a breathable atmosphere on schedule.",
+      "zh": "或按预定时间形成可供呼吸的大气。",
+      "note": "on schedule 指依照时间表；这里正说明实际现象不保证符合假定时间。",
+      "vocabs": [
+        {
+          "word": "a breathable atmosphere on schedule",
+          "meaning": "按时形成可呼吸的大气",
+          "example": "The novel treats a breathable atmosphere on schedule as an uncertain goal."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "startMs": 530000,
+      "endMs": 534000,
+      "en": "Some cyanobacteria can also fix nitrogen from the atmosphere,",
+      "zh": "有些蓝细菌也能固定大气中的氮，",
+      "note": "some 表示仅一部分，不应将固氮能力归给所有蓝细菌；fix nitrogen 是这里的科学术语。",
+      "vocabs": [
+        {
+          "word": "Some cyanobacteria",
+          "meaning": "有些蓝细菌",
+          "example": "The overview notes that some cyanobacteria have different ecological roles from others."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "startMs": 534000,
+      "endMs": 538000,
+      "en": "and turn it into nutrients that can be used by living beings.",
+      "zh": "将其转化成生物能利用的营养物质。",
+      "note": "that 引导修饰 nutrients 的从句，can be used 是被动形式，强调生物对物质的可利用性。",
+      "vocabs": [
+        {
+          "word": "nutrients that can be used",
+          "meaning": "可以被利用的营养物质",
+          "example": "The guide distinguishes between nutrients that can be used and those that are not accessible to the plant."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "startMs": 538000,
+      "endMs": 542000,
+      "en": "This way, they will essentially fertilize our dead ocean water",
+      "zh": "这样一来，理论上就像给原本没有生命的海水增加了养分，",
+      "note": "fertilize 常指施肥，这里是旁白对增加营养的类比；dead 指情景中缺少生命，并非所有生态限制都能靠增添养分解决。",
+      "vocabs": [
+        {
+          "word": "fertilize our dead ocean water",
+          "meaning": "给原本无生命的海水增添养分",
+          "example": "The film uses fertilize our dead ocean water as a metaphor in its imagined setting."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "startMs": 542000,
+      "endMs": 545000,
+      "en": "and prepare it for more complex organisms.",
+      "zh": "为更复杂的生物创造一些条件。",
+      "note": "prepare A for B 是让 A 为 B 的出现作准备，it 指海水环境；具备条件不等于这些生物一定能存活。",
+      "vocabs": [
+        {
+          "word": "prepare it for more complex organisms",
+          "meaning": "为更复杂的生物准备条件",
+          "example": "The habitat model asks what might prepare it for more complex organisms."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "startMs": 546000,
+      "endMs": 550000,
+      "en": "On land, our colonists need to grind down some of the former Venusian surface",
+      "zh": "至于陆地，影片设想可以利用原先的一部分金星地表物质，",
+      "note": "Venusian 是金星的形容词，former 指行星在影片之前阶段的地表；这里只保留设想用途。",
+      "vocabs": [
+        {
+          "word": "some of the former Venusian surface",
+          "meaning": "原先的一部分金星地表",
+          "example": "The fictional museum labels one sample some of the former Venusian surface."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "startMs": 550000,
+      "endMs": 553000,
+      "en": "to make soil for nitrogen-fixing plants to grow on.",
+      "zh": "为具备固氮作用的植物群落提供生长所需的土壤。",
+      "note": "to grow on 修饰 soil；nitrogen-fixing plants 常为功能性简称，并不表示所有植物都能独自固定氮。",
+      "vocabs": [
+        {
+          "word": "to grow on",
+          "meaning": "供其生长",
+          "example": "The seedlings need a suitable surface to grow on."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "startMs": 553000,
+      "endMs": 556000,
+      "en": "Eventually, billions of trees would spread,",
+      "zh": "最终，按这个设想，数十亿棵树会渐渐扩展开来，",
+      "note": "billions of 给粗略数量级，不保证这种数量在金星环境下能够实现。",
+      "vocabs": [
+        {
+          "word": "billions of trees",
+          "meaning": "数十亿棵树",
+          "example": "In the story, billions of trees cover the imagined landscape."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "startMs": 556000,
+      "endMs": 560000,
+      "en": "creating large forests covering massive parts of the continents.",
+      "zh": "形成大片森林，覆盖陆地的广阔区域。",
+      "note": "covering 作分词短语描述森林扩展的情景；massive parts 是宽泛的面积描述。",
+      "vocabs": [
+        {
+          "word": "covering massive parts of the continents",
+          "meaning": "覆盖各大陆的广阔区域",
+          "example": "The painting shows ice covering massive parts of the continents."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "startMs": 560000,
+      "endMs": 563000,
+      "en": "Venus would turn green.",
+      "zh": "金星于是会披上绿色。",
+      "note": "turn 后接颜色形容词表示变成某种颜色；would 标明这条演变路线是设想。",
+      "vocabs": [
+        {
+          "word": "Venus would turn green",
+          "meaning": "金星会变绿",
+          "example": "The illustration imagines that Venus would turn green."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "startMs": 563000,
+      "endMs": 566000,
+      "en": "To speed things up, CO2 would be strategically released",
+      "zh": "为了加快这一进程，影片还设想提高部分区域的二氧化碳供应，",
+      "note": "speed up 作短语动词表示提速；这里是片中对假想生态条件的叙述，而不是现实操作建议。",
+      "vocabs": [
+        {
+          "word": "To speed things up",
+          "meaning": "为了加快进程",
+          "example": "To speed things up, we sorted the books before the volunteers arrived."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "startMs": 566000,
+      "endMs": 569000,
+      "en": "to supply the plants and cyanobacteria.",
+      "zh": "让植物和蓝细菌利用。",
+      "note": "and 连接同一设想中两类光合生物；供给某个条件不等于能控制它们的生长。",
+      "vocabs": [
+        {
+          "word": "the plants and cyanobacteria",
+          "meaning": "植物和蓝细菌",
+          "example": "The illustration distinguishes the plants and cyanobacteria by color."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "startMs": 569000,
+      "endMs": 573000,
+      "en": "Areas already covered with plants could get extra daylight from our orbital mirrors",
+      "zh": "已经有植被的区域，也许还能靠轨道上的镜子得到额外日照，",
+      "note": "daylight 通常不可数；could 表示情景中可能具备的条件。",
+      "vocabs": [
+        {
+          "word": "get extra daylight",
+          "meaning": "得到额外的日照",
+          "example": "The rooms facing the garden get extra daylight in the winter."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "startMs": 573000,
+      "endMs": 576000,
+      "en": "so the plants would be active for most of each day.",
+      "zh": "让植物在一天中有更长时间保持活跃。",
+      "note": "for 引出持续时长；most of each day 是模型假设，并非所有植物能无限延长活跃时间。",
+      "vocabs": [
+        {
+          "word": "for most of each day",
+          "meaning": "每天大部分时间",
+          "example": "The archive is open for most of each day."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "startMs": 576000,
+      "endMs": 580000,
+      "en": "[Safety summary] Introducing life into a new environment would raise major ecological questions.",
+      "zh": "【安全概述】把生命引入陌生环境，会带来重大的生态问题。",
+      "note": "raise questions 是提出或引发尚待回答的问题；这里谈的是生态影响，不是引入生物的做法。",
+      "vocabs": [
+        {
+          "word": "major ecological questions",
+          "meaning": "重大的生态问题",
+          "example": "The proposal raises major ecological questions that the essay cannot answer."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "startMs": 580000,
+      "endMs": 583000,
+      "en": "Any proposed ecosystem would depend on conditions such as temperature and available nutrients.",
+      "zh": "任何设想中的生态系统，都要受温度、可用养分等条件影响。",
+      "note": "such as 用于举例而不是穷举；would depend on 指结果受条件制约。",
+      "vocabs": [
+        {
+          "word": "conditions such as temperature",
+          "meaning": "温度之类的条件",
+          "example": "The model compares conditions such as temperature and rainfall."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "startMs": 583000,
+      "endMs": 586000,
+      "en": "Its development and long-term stability would remain uncertain.",
+      "zh": "它会怎样发展、长期能不能稳定，依旧无法确定。",
+      "note": "long-term 带连字符修饰 stability，说明关注的是持续时间而非短期表现。",
+      "vocabs": [
+        {
+          "word": "long-term stability",
+          "meaning": "长期稳定性",
+          "example": "The architects discussed the bridge's long-term stability."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "startMs": 586000,
+      "endMs": 589000,
+      "en": "This is a thought experiment, not a plan for designing or releasing organisms.",
+      "zh": "这是一个思想实验，不是设计或释放生物的行动方案。",
+      "note": "thought experiment 指用假设探究事物的思考方式，此处概述强调它不是实际方案。",
+      "vocabs": [
+        {
+          "word": "a thought experiment",
+          "meaning": "一个思想实验",
+          "example": "The question was meant as a thought experiment, not a proposal."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "startMs": 589000,
+      "endMs": 592000,
+      "en": "All in all, it would take several thousand years",
+      "zh": "总的来说，按片中设想，可能要花几千年，",
+      "note": "it takes time to do 结构把要做的事放在下一条；would 对应假设，数字不是经验证的工期。",
+      "vocabs": [
+        {
+          "word": "it would take several thousand years",
+          "meaning": "可能需要几千年",
+          "example": "The story suggests it would take several thousand years for the valley to look different."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "startMs": 592000,
+      "endMs": 595000,
+      "en": "to make the atmosphere breathable by humans.",
+      "zh": "大气才可能达到人类可以呼吸的状态。",
+      "note": "breathable 描述适合呼吸，不只意味着有氧；这里讨论的只是模型目标，不能当作环境会变得安全的保证。",
+      "vocabs": [
+        {
+          "word": "breathable by humans",
+          "meaning": "人类可以呼吸的",
+          "example": "The novel asks whether the atmosphere could ever be breathable by humans."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "startMs": 595000,
+      "endMs": 598000,
+      "en": "[Science clarification] Until an atmosphere is demonstrably safe,",
+      "zh": "【科学说明】在证明这种大气确实安全之前，",
+      "note": "demonstrably 表示有证据能够证明，区别于仅看起来可能安全；until 引出前提。",
+      "vocabs": [
+        {
+          "word": "demonstrably safe",
+          "meaning": "可证实是安全的",
+          "example": "The antique lift won't reopen until it is demonstrably safe."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "startMs": 598000,
+      "endMs": 601000,
+      "en": "this imagined environment would not be a place to walk around in ordinary clothes.",
+      "zh": "不能把这个想象中的环境当成可以穿着普通衣服四处走动的地方。",
+      "note": "walk around 强调在某处随意行走；would not 是对假想安全状态的限定，不是现实户外指导。",
+      "vocabs": [
+        {
+          "word": "walk around in ordinary clothes",
+          "meaning": "穿着普通衣服四处走动",
+          "example": "In the novel, visitors dream of being able to walk around in ordinary clothes."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "startMs": 601000,
+      "endMs": 605000,
+      "en": "Venus is a vast new planet, filled with resources and bathed in sunlight.",
+      "zh": "在影片的想象里，金星成了一片被日光照耀、资源丰富的新天地。",
+      "note": "be bathed in 表示被光线大量笼罩，带有描写性的色彩；这一景象是虚构的未来。",
+      "vocabs": [
+        {
+          "word": "bathed in sunlight",
+          "meaning": "沐浴在阳光下",
+          "example": "The courtyard was bathed in sunlight by noon."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "startMs": 605000,
+      "endMs": 609000,
+      "en": "They might think of new ways to use the vast amounts of carbon dioxide ice",
+      "zh": "人们或许还会设想，怎样利用大量的固态二氧化碳，",
+      "note": "carbon dioxide ice 是固态二氧化碳；think of new ways 指提出想象中的用途，不是实现方法。",
+      "vocabs": [
+        {
+          "word": "the vast amounts of carbon dioxide ice",
+          "meaning": "大量固态二氧化碳",
+          "example": "The drawing labels the vast amounts of carbon dioxide ice in its imagined reservoir."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "startMs": 609000,
+      "endMs": 612000,
+      "en": "and nitrogen orbiting in space above.",
+      "zh": "以及在上方太空轨道上的氮。",
+      "note": "orbiting 作分词修饰前面的资源；above 从置身金星的叙事角度出发，本段不涉及实际储运办法。",
+      "vocabs": [
+        {
+          "word": "orbiting in space above",
+          "meaning": "在上方太空中绕轨道运行",
+          "example": "In the story, the characters notice something orbiting in space above."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "startMs": 612000,
+      "endMs": 615000,
+      "en": "Industrial processes, rocket fuel,",
+      "zh": "可能用在工业，或作为火箭燃料方面的资源，",
+      "note": "processes 泛指工业环节；片中列的是用途设想，不表示这些材料可以直接当燃料，也没有给出方法。",
+      "vocabs": [
+        {
+          "word": "Industrial processes",
+          "meaning": "工业流程",
+          "example": "Industrial processes are the subject of the museum's next exhibition."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "startMs": 615000,
+      "endMs": 619000,
+      "en": "or even boosting the terraforming of another planet like tiny Mars.",
+      "zh": "甚至可能用来推进另一颗行星的地球化，比如小小的火星。",
+      "note": "terraforming 指在设想中改变行星环境使其更接近地球；even 用于提出更远一步的猜想。",
+      "vocabs": [
+        {
+          "word": "the terraforming of another planet",
+          "meaning": "另一颗行星的地球化",
+          "example": "Science fiction often imagines the terraforming of another planet."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "startMs": 620000,
+      "endMs": 626000,
+      "en": "In this hypothetical future, Venus is terraformed. Animals roam through vast ecosystems. Cities are being constructed.",
+      "zh": "在这个假想的未来，金星已经被改造成类似地球的环境。动物在广阔的生态系统中漫游，城市也在兴建。",
+      "note": "hypothetical 明确这是一种设想，而非已实现或必然的结果。",
+      "vocabs": [
+        {
+          "word": "In this hypothetical future",
+          "meaning": "在这个假想的未来",
+          "example": "In this hypothetical future, the old harbor becomes a public park."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "startMs": 626560,
+      "endMs": 631919,
+      "en": "Billions of settlers and their descendants make this world their home. They will see images of",
+      "zh": "数十亿定居者及其后代把这里当成家园。他们会看到",
+      "note": "make 加宾语再加名词补语，表示让某地成为自己的家。",
+      "vocabs": [
+        {
+          "word": "make this world their home",
+          "meaning": "把这个世界当成家园",
+          "example": "The novel follows travelers who make this world their home."
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "startMs": 631919,
+      "endMs": 637679,
+      "en": "the past. How Venus was once the most hostile planet around. How it took hundreds of years",
+      "zh": "过去的影像：金星曾经是附近环境最恶劣的行星；按片中的设想，人们花了数百年",
+      "note": "hostile 可形容环境不适宜人类生存，不表示行星有敌意。",
+      "vocabs": [
+        {
+          "word": "the most hostile planet",
+          "meaning": "环境最恶劣的行星",
+          "example": "The game begins on what its characters call the most hostile planet."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "startMs": 637679,
+      "endMs": 642160,
+      "en": "to freeze hell and to ship in the oceans. And another few thousand years to make it",
+      "zh": "才让这座“地狱”降到冰点，并运来了海洋；又花几千年，才让",
+      "note": "another 表示在前述时间之外再加一段；时长是故事假设。",
+      "vocabs": [
+        {
+          "word": "another few thousand years",
+          "meaning": "又过了几千年",
+          "example": "The rock layers preserve another few thousand years of history."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "startMs": 642160,
+      "endMs": 646400,
+      "en": "possible to breathe freely. They will barely be able to believe it.",
+      "zh": "人们能够自由呼吸。那时的人几乎不敢相信这一切。",
+      "note": "freely 说明不受限制；这是假想环境，不是现有技术成果。",
+      "vocabs": [
+        {
+          "word": "breathe freely",
+          "meaning": "自由呼吸；不受阻碍地呼吸",
+          "example": "The character opened the mask only when she could breathe freely."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "startMs": 647360,
+      "endMs": 652880,
+      "en": "Okay, maybe it's not that easy to terraform Venus and a lot of things must go right for",
+      "zh": "好吧，把金星改造成宜居环境也许没那么容易。很多条件都得满足，",
+      "note": "go right 指进展顺利；must 表达假设中的必要条件。",
+      "vocabs": [
+        {
+          "word": "things must go right",
+          "meaning": "很多事必须顺利进行",
+          "example": "Several things must go right for the event to start on time."
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "startMs": 652880,
+      "endMs": 657920,
+      "en": "this future to become reality. But it is possible and with technology that is within",
+      "zh": "这一未来才有可能成真。不过，按旁白的乐观判断，所需技术有可能落在",
+      "note": "become 后接名词表示状态变化；旁白的乐观判断不是已验证的工程可行性。",
+      "vocabs": [
+        {
+          "word": "become reality",
+          "meaning": "成为现实",
+          "example": "The team hopes the sketch will become reality."
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "startMs": 657920,
+      "endMs": 662480,
+      "en": "the reach of a motivated and slightly more advanced humanity that wants to venture into",
+      "zh": "更有动力、技术略为先进且愿意迈向",
+      "note": "接上条的 within；within the reach of 表示在能力或可达范围内。",
+      "vocabs": [
+        {
+          "word": "the reach of",
+          "meaning": "……可达到的范围",
+          "example": "The reforms brought the service within the reach of more families."
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "startMs": 662480,
+      "endMs": 667760,
+      "en": "space. The only thing that's stopping it is our imagination. And that, at least,",
+      "zh": "太空的人类的能力范围内。旁白甚至说，挡住我们的只有想象力。至少，",
+      "note": "that 从句修饰 thing；“唯一”是旁白的夸张，并不排除科学与工程障碍。",
+      "vocabs": [
+        {
+          "word": "that's stopping it",
+          "meaning": "阻碍它实现的因素",
+          "example": "The missing permit is the thing that's stopping it."
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "startMs": 667760,
+      "endMs": 674560,
+      "en": "is a problem that's easy to overcome. Welcome to the Kurzgesagt lab. Let's",
+      "zh": "按旁白的说法，这个难关倒比较容易克服。欢迎来到 Kurzgesagt 实验室。接下来",
+      "note": "overcome 指跨过障碍；后半切到频道的虚构动画演示。",
+      "vocabs": [
+        {
+          "word": "easy to overcome",
+          "meaning": "容易克服",
+          "example": "The first obstacle was easy to overcome."
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "startMs": 674560,
+      "endMs": 679760,
+      "en": "conduct a few stellar experiments. We'll first add some more mass to this protostar.",
+      "zh": "做几个恒星实验吧。先给这颗原恒星加一点质量。",
+      "note": "protostar 是恒星形成的早期阶段；“加质量”是示意，不是真实实验。",
+      "vocabs": [
+        {
+          "word": "this protostar",
+          "meaning": "这颗原恒星",
+          "example": "The exhibit shows the cloud around this protostar."
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "startMs": 680640,
+      "endMs": 688719,
+      "en": "More. A bit more. Wow, we've just created a blue giant. A star with 10 times the mass of our sun.",
+      "zh": "再多一点。哇，这就造出了一颗蓝巨星，一颗质量约为太阳十倍的恒星。",
+      "note": "倍数加 the mass of 作相对比较；数字是演示所选的例子，不是统一形成条件。",
+      "vocabs": [
+        {
+          "word": "10 times the mass",
+          "meaning": "十倍的质量",
+          "example": "The larger block has 10 times the mass of the smaller sample."
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "startMs": 688719,
+      "endMs": 694480,
+      "en": "Let's now add a couple of million years and see what happens. A supernova. Breathtaking.",
+      "zh": "现在快进几百万年，看看会怎样。是超新星！真壮观。",
+      "note": "a couple of 在口语里可作约数；快进是动画安排。",
+      "vocabs": [
+        {
+          "word": "a couple of million years",
+          "meaning": "大约两百万年；几百万年",
+          "example": "The exhibit describes changes over a couple of million years."
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "startMs": 695040,
+      "endMs": 702800,
+      "en": "In this imagined example, the collapse leaves a black hole. Fascinating stuff. Now we record our findings.",
+      "zh": "在这个假想示例里，坍缩后留下了一个黑洞。真有意思。现在记录一下。",
+      "note": "imagined 限定情境；并非每种恒星坍缩都会留下黑洞。",
+      "vocabs": [
+        {
+          "word": "In this imagined example",
+          "meaning": "在这个假想示例里",
+          "example": "In this imagined example, tiny changes produce a very different ending."
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "startMs": 703359,
+      "endMs": 708319,
+      "en": "Be careful to preserve the sparkle. It's now time for Duck's final inspection.",
+      "zh": "可别把闪光弄没了。现在轮到鸭鸭做最后检查。",
+      "note": "preserve 强调使已有的状态不消失；此处配合动画玩笑。",
+      "vocabs": [
+        {
+          "word": "preserve the sparkle",
+          "meaning": "保留闪光效果",
+          "example": "A soft cloth helps preserve the sparkle of the decoration."
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "startMs": 708879,
+      "endMs": 712640,
+      "en": "This one is always a nail-biter. He has incredibly high standards.",
+      "zh": "这一关总让人捏把汗，鸭鸭的标准高得惊人。",
+      "note": "来自紧张时咬指甲的形象，常形容结果悬而未决。",
+      "vocabs": [
+        {
+          "word": "a nail-biter",
+          "meaning": "让人捏把汗的事",
+          "example": "The last round of the match was a nail-biter."
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "startMs": 712640,
+      "endMs": 717920,
+      "en": "Luckily for us, our work is scientifically accurate, offers an overview of important",
+      "zh": "幸好，按团队当时的说法，这幅作品在科学上准确，也概括了重要的",
+      "note": "scientifically 限定评价角度；这是原片对自家作品的表述。",
+      "vocabs": [
+        {
+          "word": "scientifically accurate",
+          "meaning": "在科学上准确",
+          "example": "The editor asked whether the drawing was scientifically accurate."
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "startMs": 717920,
+      "endMs": 724879,
+      "en": "astrophysical processes and is a real stunner. Duck approves. Looks like it's ready to be",
+      "zh": "天体物理过程，而且特别好看。鸭鸭点头了。看来它可以",
+      "note": "stunner 是口语称赞视觉效果；指演示里的海报。",
+      "vocabs": [
+        {
+          "word": "a real stunner",
+          "meaning": "真正让人惊艳的作品",
+          "example": "The final photograph was a real stunner."
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "startMs": 724879,
+      "endMs": 729519,
+      "en": "shared with the world as a poster. A very special piece of Kurzgesagt you can take home",
+      "zh": "做成海报和全世界见面了。这是一份能带回家、",
+      "note": "shared 接上一条的 ready to be 构成被动；这里的分享是让作品公开。",
+      "vocabs": [
+        {
+          "word": "shared with the world",
+          "meaning": "与全世界分享",
+          "example": "The finished recordings were shared with the world."
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "startMs": 729599,
+      "endMs": 735439,
+      "en": "and touch. You can get this very special poster along with many other sciency and spacey things",
+      "zh": "摸得到的特别 Kurzgesagt 作品。原片说，这张海报和其他不少带科学和太空味的作品，",
+      "note": "两词是俏皮的口语化形容；这里转述历史商品口播。",
+      "vocabs": [
+        {
+          "word": "sciency and spacey",
+          "meaning": "带科学和太空风格的",
+          "example": "The classroom has a few sciency and spacey decorations."
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "startMs": 735439,
+      "endMs": 742079,
+      "en": "created with love and care from our shop. Every Kurzgesagt product you buy directly funds",
+      "zh": "都是团队用心制作的，当时在他们的店里能找到。按原片说法，每买一件产品，就会直接支持团队",
+      "note": "fund 作动词表示提供资金；收入用途是频道在原片的自述。",
+      "vocabs": [
+        {
+          "word": "directly funds",
+          "meaning": "直接资助",
+          "example": "The annual fair directly funds the public garden."
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "startMs": 742079,
+      "endMs": 747199,
+      "en": "another moment we get to spend working on our videos. Thank you so much for",
+      "zh": "多花一点时间做视频。非常感谢你",
+      "note": "work on 表示持续投入；spend time 后可接动名词。",
+      "vocabs": [
+        {
+          "word": "working on our videos",
+          "meaning": "制作我们的影片",
+          "example": "We spent the afternoon working on our videos."
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "startMs": 747200,
+      "endMs": 750879,
+      "en": "being a part of our story and for making this channel possible.",
+      "zh": "成为我们故事的一部分，让这个频道得以存在。",
+      "note": "make 加宾语和形容词，表示促成结果。",
+      "vocabs": [
+        {
+          "word": "making this channel possible",
+          "meaning": "让这个频道得以存在",
+          "example": "The host thanked the volunteers for making this channel possible."
+        }
+      ]
+    }
+  ],
+  "titleZh": "如何（相对）快速地改造金星？",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "科学奇想",
+  "publishedAt": "2021-07-06",
+  "importedAt": "2026-12-21T00:22:08+08:00"
+}
