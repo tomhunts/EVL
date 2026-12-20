@@ -1,0 +1,1393 @@
+{
+  "format": "videolab/1",
+  "videoId": "p_8yK2kmxoo",
+  "title": "The Most Dangerous Stuff in the Universe - Strange Stars Explained",
+  "url": "https://www.youtube.com/watch?v=p_8yK2kmxoo",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 5000,
+      "en": "Neutron stars are among the densest objects we can observe directly.",
+      "zh": "中子星是我们可以直接观测到的密度最高的天体之一。",
+      "note": "among 表属于一组，不是说只能有一个最密的天体。",
+      "vocabs": [
+        {
+          "word": "among the densest objects",
+          "meaning": "在密度最高的天体之列",
+          "example": "The samples are among the densest objects in the display."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 5000,
+      "endMs": 10000,
+      "en": "Their cores may contain forms of matter that do not exist in ordinary surroundings.",
+      "zh": "它们的核心可能含有在日常环境中不存在的物质形态。",
+      "note": "forms 侧重物质呈现的不同形态；may 表尚有不确定性。",
+      "vocabs": [
+        {
+          "word": "forms of matter",
+          "meaning": "物质形态",
+          "example": "The display compares several forms of matter."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 10000,
+      "endMs": 12000,
+      "en": "One proposed form is called strange matter.",
+      "zh": "其中一种被提出的形态叫作奇异物质。",
+      "note": "strange matter 是术语；proposed 说明它是被提出的设想，不是已确认的发现。",
+      "vocabs": [
+        {
+          "word": "called strange matter",
+          "meaning": "叫作奇异物质",
+          "example": "The chapter introduces a hypothetical form called strange matter."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 12000,
+      "endMs": 16000,
+      "en": "[Science clarification] This is a hypothesis about matter under extreme conditions, not a confirmed discovery.",
+      "zh": "【科学说明】这是关于极端条件下物质的一种假设，不是已经证实的发现。",
+      "note": "confirmed 表已得到证实；not 把假设与实证发现明确区分开。",
+      "vocabs": [
+        {
+          "word": "not a confirmed discovery",
+          "meaning": "不是已经确认的发现",
+          "example": "The tentative result is not a confirmed discovery."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 16000,
+      "endMs": 21000,
+      "en": "Whether it can be stable outside a star is an open question.",
+      "zh": "它能否在恒星外保持稳定，仍是个没有定论的问题。",
+      "note": "open 在这里不是开门，而是指问题尚无定论。",
+      "vocabs": [
+        {
+          "word": "is an open question",
+          "meaning": "仍是个未决问题",
+          "example": "Whether the route will reopen is an open question."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 21000,
+      "endMs": 24000,
+      "en": "The kinds of matter that can exist under extreme conditions could also teach us about the early universe.",
+      "zh": "研究极端条件下可能存在的物质，也可能帮助我们了解早期宇宙。",
+      "note": "teach A about B 表帮助 A 了解 B；could 保留推测。",
+      "vocabs": [
+        {
+          "word": "teach us about the early universe",
+          "meaning": "帮助我们了解早期宇宙",
+          "example": "The lecture asks what these models might teach us about the early universe."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 24000,
+      "endMs": 26000,
+      "en": "Those possibilities are still being studied.",
+      "zh": "这些可能性还在研究中。",
+      "note": "are being studied 是进行时的被动形式；still 表研究尚未结束。",
+      "vocabs": [
+        {
+          "word": "are still being studied",
+          "meaning": "还在研究中",
+          "example": "Several explanations are still being studied."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 30000,
+      "endMs": 33000,
+      "en": "What is a neutron star?",
+      "zh": "什么是中子星？",
+      "note": "What is ...? 直接询问定义；这是引出下面一节的标题式问题。",
+      "vocabs": [
+        {
+          "word": "What is a neutron star?",
+          "meaning": "什么是中子星？",
+          "example": "The guide starts with “What is a neutron star?”"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 36000,
+      "endMs": 39000,
+      "en": "To see why strange matter has been proposed,",
+      "zh": "想弄清为什么有人提出奇异物质这种设想，",
+      "note": "现在完成时被动突出已有人提出，不表示该主张已获证实。",
+      "vocabs": [
+        {
+          "word": "has been proposed",
+          "meaning": "已经被提出",
+          "example": "A second explanation has been proposed."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 39000,
+      "endMs": 41000,
+      "en": "we first need a few basics.",
+      "zh": "得先了解几个基础概念。",
+      "note": "basics 通常用复数，指入门知识；a few 表少量但不为零。",
+      "vocabs": [
+        {
+          "word": "a few basics",
+          "meaning": "几个基础概念",
+          "example": "We should review a few basics first."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 41000,
+      "endMs": 43000,
+      "en": "What is a neutron star",
+      "zh": "中子星是什么，",
+      "note": "这里的 a 表任意一个此类天体；问题在下一条继续。",
+      "vocabs": [
+        {
+          "word": "a neutron star",
+          "meaning": "一颗中子星",
+          "example": "The drawing represents a neutron star."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 43000,
+      "endMs": 47000,
+      "en": "and what could be different about the matter at its centre?",
+      "zh": "而它中心的物质又可能有什么不同？",
+      "note": "centre 是英式拼法；at its centre 标出讨论的位置，而非整个天体。",
+      "vocabs": [
+        {
+          "word": "the matter at its centre",
+          "meaning": "它中心的物质",
+          "example": "The scale model highlights the matter at its centre."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 47000,
+      "endMs": 51000,
+      "en": "To get all of this into one video we'll grossly oversimplify a few things",
+      "zh": "为了在一部视频里讲完，我们会把有些地方大幅简化，",
+      "note": "grossly 加重程度；oversimplify 本身已含省略过多的意思。",
+      "vocabs": [
+        {
+          "word": "grossly oversimplify",
+          "meaning": "过度简化；大幅简化",
+          "example": "A single diagram may grossly oversimplify the process."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 51000,
+      "endMs": 55000,
+      "en": "but we'll provide you with further reading if you want more details.",
+      "zh": "如果你想了解更多细节，原片也会提供延伸阅读材料。",
+      "note": "further 在这里指更多、更深入；reading 可泛指可读资料。",
+      "vocabs": [
+        {
+          "word": "further reading",
+          "meaning": "延伸阅读材料",
+          "example": "The handout ends with suggestions for further reading."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 55000,
+      "endMs": 61000,
+      "en": "A neutron star can be left behind after the core of a massive star collapses in a supernova.",
+      "zh": "大质量恒星的核心在超新星爆发过程中坍缩后，可能留下中子星。",
+      "note": "can be 加过去分词是情态被动；can 说明是可能的演化结果，不是每次都如此。",
+      "vocabs": [
+        {
+          "word": "can be left behind",
+          "meaning": "可能会留下",
+          "example": "A faint mark can be left behind when the label is removed."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 61000,
+      "endMs": 65000,
+      "en": "During collapse, the star’s core contracts under its own gravity.",
+      "zh": "坍缩时，恒星的核心在自身引力作用下收缩。",
+      "note": "under 此处引出影响过程的条件；own 强调引力来自自身。",
+      "vocabs": [
+        {
+          "word": "under its own gravity",
+          "meaning": "在自身引力作用下",
+          "example": "The model shows a cloud shrinking under its own gravity."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 65000,
+      "endMs": 71000,
+      "en": "The density rises to extraordinary levels.",
+      "zh": "密度升至极高的水平。",
+      "note": "rise to 表达到某个值，rise by 则说增加了多少。",
+      "vocabs": [
+        {
+          "word": "rises to extraordinary levels",
+          "meaning": "升至极高水平",
+          "example": "The demand rises to extraordinary levels during the festival."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 71000,
+      "endMs": 76000,
+      "en": "Many protons capture electrons and become neutrons, giving off neutrinos.",
+      "zh": "许多质子俘获电子，转变为中子，同时释放中微子。",
+      "note": "give off 表释放；现在分词短语说明伴随过程，中微子与中子不是一回事。",
+      "vocabs": [
+        {
+          "word": "giving off neutrinos",
+          "meaning": "释放中微子",
+          "example": "The caption describes the process as giving off neutrinos."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 76000,
+      "endMs": 80000,
+      "en": "The collapse compresses the matter far beyond the density of ordinary atoms.",
+      "zh": "坍缩把物质压到远高于普通原子密度的状态。",
+      "note": "far 修饰 beyond，加强差距；这里比较的是密度。",
+      "vocabs": [
+        {
+          "word": "far beyond the density of ordinary atoms",
+          "meaning": "远超普通原子的密度",
+          "example": "The model places the core far beyond the density of ordinary atoms."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 80000,
+      "endMs": 84000,
+      "en": "At those densities, quantum effects and the interactions among particles become important.",
+      "zh": "在这样的密度下，量子效应和粒子之间的相互作用变得重要。",
+      "note": "among 表多者之间；interactions 强调并非各个粒子独立作用。",
+      "vocabs": [
+        {
+          "word": "the interactions among particles",
+          "meaning": "粒子之间的相互作用",
+          "example": "The display highlights the interactions among particles."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 84000,
+      "endMs": 88000,
+      "en": "Pressure can resist further collapse.",
+      "zh": "压力能够抵抗进一步坍缩。",
+      "note": "further 表进一步发生；can 说明这种作用有其适用条件。",
+      "vocabs": [
+        {
+          "word": "resist further collapse",
+          "meaning": "抵抗进一步坍缩",
+          "example": "The structure was designed to resist further collapse."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 88000,
+      "endMs": 91000,
+      "en": "If the remnant is too massive to be supported, it can collapse into a black hole.",
+      "zh": "要是残骸质量太大，无法维持支撑，就可能坍缩成黑洞。",
+      "note": "too ... to 表程度过高、无法满足后面的条件；massive 指质量大。",
+      "vocabs": [
+        {
+          "word": "too massive to be supported",
+          "meaning": "质量太大而无法得到支撑",
+          "example": "The upper platform was too massive to be supported in the first design."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 91000,
+      "endMs": 94000,
+      "en": "Otherwise, a neutron star can remain.",
+      "zh": "否则，就可能留下中子星。",
+      "note": "otherwise 接上句的条件，表示相反情形；remain 指作为残骸留存。",
+      "vocabs": [
+        {
+          "word": "a neutron star can remain",
+          "meaning": "可以留下中子星",
+          "example": "The diagram shows one case in which a neutron star can remain."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 94000,
+      "endMs": 99000,
+      "en": "A neutron star is sometimes compared with a giant atomic nucleus because of its density,",
+      "zh": "由于密度很高，有时会把中子星比作巨大的原子核，",
+      "note": "compare with 引出比较对象；这里只是用密度打比方，不是同一种物体。",
+      "vocabs": [
+        {
+          "word": "compared with a giant atomic nucleus",
+          "meaning": "被拿来与巨大的原子核相比",
+          "example": "The exhibit explains why a neutron star is compared with a giant atomic nucleus."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 99000,
+      "endMs": 101000,
+      "en": "though it is a stellar remnant about the size of a city and can carry more mass than the Sun.",
+      "zh": "不过，它其实是约一座城市大小的恒星残骸，质量却可能超过太阳。",
+      "note": "the size of 用具体参照物表达大小；后面的 mass 是另一项指标。",
+      "vocabs": [
+        {
+          "word": "about the size of a city",
+          "meaning": "大约一座城市那么大",
+          "example": "The island is about the size of a city."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 101000,
+      "endMs": 104000,
+      "en": "And here things get weird.",
+      "zh": "接下来，事情就有点奇特了。",
+      "note": "get 加形容词表示进入新状态；weird 是口语化的转场。",
+      "vocabs": [
+        {
+          "word": "things get weird",
+          "meaning": "事情变得奇特起来",
+          "example": "Things get weird in the third chapter."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 104000,
+      "endMs": 110000,
+      "en": "At the densities expected in the core, the familiar laws of physics still apply,",
+      "zh": "即便在预计中心会达到的高密度下，熟悉的物理规律仍然适用，",
+      "note": "apply 在此不及物，指规律仍然有效，不是申请。",
+      "vocabs": [
+        {
+          "word": "the familiar laws of physics still apply",
+          "meaning": "熟悉的物理规律仍适用",
+          "example": "In that simplified model, the familiar laws of physics still apply."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 110000,
+      "endMs": 115000,
+      "en": "but matter may take forms that are not found in everyday conditions.",
+      "zh": "但物质可能呈现日常条件下见不到的形态。",
+      "note": "everyday 连写作形容词；may 说明特殊形态是可能性。",
+      "vocabs": [
+        {
+          "word": "everyday conditions",
+          "meaning": "日常条件",
+          "example": "The test was designed for everyday conditions."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 115000,
+      "endMs": 117000,
+      "en": "But let's not get ahead of ourselves.",
+      "zh": "不过，先别急着往后跳。",
+      "note": "这个惯用表达指还没讲清前提就过早讲结论。",
+      "vocabs": [
+        {
+          "word": "get ahead of ourselves",
+          "meaning": "说得太超前；跳过必要铺垫",
+          "example": "Let's not get ahead of ourselves before reviewing the first example."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 117000,
+      "endMs": 122000,
+      "en": "First, let’s look at the particles that make up normal atomic nuclei.",
+      "zh": "先来看看构成普通原子核的粒子。",
+      "note": "make up 在这里表示组成；nuclei 是 nucleus 的复数。",
+      "vocabs": [
+        {
+          "word": "make up normal atomic nuclei",
+          "meaning": "构成普通原子核",
+          "example": "The diagram names the particles that make up normal atomic nuclei."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 122000,
+      "endMs": 125000,
+      "en": "Protons and neutrons the particles making up the nuclei of atoms",
+      "zh": "质子和中子是构成原子核的粒子，",
+      "note": "of 说明所属；本条给主语补充定义，实际谓语要看下一条。",
+      "vocabs": [
+        {
+          "word": "the nuclei of atoms",
+          "meaning": "原子核",
+          "example": "The first slide labels the nuclei of atoms."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 125000,
+      "endMs": 129000,
+      "en": "are made up of smaller particles called quarks.",
+      "zh": "它们本身由更小的粒子组成，叫作夸克。",
+      "note": "be made up of 表由若干成分构成；和上一条的 make up 是相反方向的表述。",
+      "vocabs": [
+        {
+          "word": "are made up of smaller particles",
+          "meaning": "由更小的粒子组成",
+          "example": "The model shows which objects are made up of smaller particles."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 129000,
+      "endMs": 131000,
+      "en": "Under ordinary conditions, isolated quarks are not found.",
+      "zh": "在一般条件下，找不到孤立的夸克。",
+      "note": "under 可引出观察或判断的条件，而非表示空间上的下面。",
+      "vocabs": [
+        {
+          "word": "Under ordinary conditions",
+          "meaning": "在一般条件下",
+          "example": "Under ordinary conditions, the material stays solid."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 131000,
+      "endMs": 134000,
+      "en": "This is known as quark confinement.",
+      "zh": "这叫作夸克禁闭。",
+      "note": "confinement 在此是物理术语，不是把实际物体关进容器。",
+      "vocabs": [
+        {
+          "word": "quark confinement",
+          "meaning": "夸克禁闭",
+          "example": "The textbook introduces quark confinement."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 134000,
+      "endMs": 137000,
+      "en": "It is often pictured as a force that resists attempts to pull quarks far apart.",
+      "zh": "人们常用这样的图景来解释：有一种作用阻碍夸克彼此拉得很远。",
+      "note": "resist 可直接接宾语；此处的“图景”是帮助理解禁闭的类比。",
+      "vocabs": [
+        {
+          "word": "resists attempts",
+          "meaning": "抵抗尝试；阻碍尝试成功",
+          "example": "The old lid resists attempts to open it by hand."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 137000,
+      "endMs": 140000,
+      "en": "That picture helps explain why pulling apart particles does not normally leave a single free quark.",
+      "zh": "这种图景能帮助解释，为什么把粒子拉开通常不会单独留下一个自由夸克。",
+      "note": "single 强调单独一个；free 在这里说未被束缚，不是免费。",
+      "vocabs": [
+        {
+          "word": "a single free quark",
+          "meaning": "一个单独的自由夸克",
+          "example": "The lecture asks what would count as a single free quark."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 140000,
+      "endMs": 144000,
+      "en": "Instead, enough energy can lead to the production of new particles.",
+      "zh": "相反，足够的能量可能导致新粒子产生。",
+      "note": "production 是 produce 的名词形式；lead to 引出可能的结果。",
+      "vocabs": [
+        {
+          "word": "the production of new particles",
+          "meaning": "新粒子的产生",
+          "example": "The illustration represents the production of new particles."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 144000,
+      "endMs": 148000,
+      "en": "In ordinary matter, quarks occur in composite particles.",
+      "zh": "在普通物质中，夸克存在于复合粒子里。",
+      "note": "composite 指由多个组成部分构成；occur in 表存在于某种结构里。",
+      "vocabs": [
+        {
+          "word": "composite particles",
+          "meaning": "复合粒子",
+          "example": "The chapter distinguishes composite particles from their constituents."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 148000,
+      "endMs": 151000,
+      "en": "An individual free quark has never been observed.",
+      "zh": "迄今没有观测到单独的自由夸克。",
+      "note": "现在完成时被动表示截至叙述时没有这样的观测。",
+      "vocabs": [
+        {
+          "word": "has never been observed",
+          "meaning": "从未被观测到",
+          "example": "That outcome has never been observed in the model."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 151000,
+      "endMs": 155000,
+      "en": "Quarks come in several types, called flavours; ordinary protons and neutrons contain up and down quarks.",
+      "zh": "夸克有几种类型，称为不同的“味”；普通质子和中子含有上夸克和下夸克。",
+      "note": "flavour 在粒子物理里指类型而非味觉；strange quark 即奇夸克，是这套命名中的术语。",
+      "vocabs": [
+        {
+          "word": "called flavours",
+          "meaning": "称为不同的“味”",
+          "example": "The lesson explains why these types are called flavours."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 155000,
+      "endMs": 159000,
+      "en": "Up and down quarks are the familiar ones from atomic nuclei.",
+      "zh": "上夸克和下夸克，就是构成原子核的粒子里我们熟悉的那两类夸克。",
+      "note": "ones 代替前面出现的复数名词 quarks，避免重复。",
+      "vocabs": [
+        {
+          "word": "the familiar ones",
+          "meaning": "熟悉的那些",
+          "example": "Of all the shapes, circles and squares were the familiar ones."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 159000,
+      "endMs": 162000,
+      "en": "Particles containing other quark flavours are often short-lived under ordinary conditions.",
+      "zh": "在通常条件下，含有其他味夸克的粒子往往很短命。",
+      "note": "under 在这里引出条件，不是方位；often 表示常见趋势而非没有例外。",
+      "vocabs": [
+        {
+          "word": "under ordinary conditions",
+          "meaning": "在通常条件下",
+          "example": "The material stays flexible under ordinary conditions."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 162000,
+      "endMs": 166000,
+      "en": "But this may be different inside neutron stars.",
+      "zh": "但中子星内部的情况也许不一样。",
+      "note": "may 给结论留出余地；this 回指上一条说的通常情况。",
+      "vocabs": [
+        {
+          "word": "may be different",
+          "meaning": "可能会有所不同",
+          "example": "The result may be different in a larger room."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 166000,
+      "endMs": 174000,
+      "en": "A neutron star’s core and the early universe are very different environments, but both raise questions about matter under extreme conditions.",
+      "zh": "中子星核心和早期宇宙是截然不同的环境，却都促使我们追问物质在极端条件下会怎样。",
+      "note": "under 突出物质所处的环境；这里说的是共同的科学问题，不表示两种环境相同。",
+      "vocabs": [
+        {
+          "word": "matter under extreme conditions",
+          "meaning": "处于极端条件下的物质",
+          "example": "The exhibit explores matter under extreme conditions."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 174000,
+      "endMs": 180000,
+      "en": "Dense stars offer a way to test models of matter that complement studies of the early universe.",
+      "zh": "致密星为检验物质模型提供了一条途径，可以补充对早期宇宙的研究。",
+      "note": "offer a way to 强调提供一种途径，并不表明靠这一点就能证实模型。",
+      "vocabs": [
+        {
+          "word": "offer a way to test models",
+          "meaning": "提供检验模型的办法",
+          "example": "These records offer a way to test models against older observations."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 180000,
+      "endMs": 188000,
+      "en": "They are not direct fossils of the moment the universe began.",
+      "zh": "它们并不是宇宙诞生那一刻直接留下的化石。",
+      "note": "fossil 在这里是比喻，指过去留下的实物记录；影片明确说并非如此。",
+      "vocabs": [
+        {
+          "word": "direct fossils",
+          "meaning": "直接留下的化石",
+          "example": "The guide distinguishes direct fossils from other traces."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 188000,
+      "endMs": 194000,
+      "en": "One hypothesis is that matter deep in some neutron stars contains deconfined quarks.",
+      "zh": "有一种假说认为，一些中子星深处的物质含有解禁闭的夸克。",
+      "note": "de- 表示解除或脱离；这里说的是不再局限于单个质子或中子这一假说。",
+      "vocabs": [
+        {
+          "word": "deconfined quarks",
+          "meaning": "解禁闭的夸克",
+          "example": "The chapter discusses deconfined quarks as a model possibility."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 194000,
+      "endMs": 200000,
+      "en": "In this picture, the quarks would no longer be confined within individual protons or neutrons.",
+      "zh": "按这种图景，夸克就不再被禁闭在单个质子或中子里面。",
+      "note": "be confined within 强调局限在一个范围内；would 表示假说所推得的结果。",
+      "vocabs": [
+        {
+          "word": "no longer be confined within",
+          "meaning": "不再被限制在……内部",
+          "example": "With the new entrance, visitors would no longer be confined within the courtyard."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "startMs": 200000,
+      "endMs": 206000,
+      "en": "The core could contain a different phase of matter.",
+      "zh": "核心里可能存在一种不同的物质相态。",
+      "note": "phase 在此是特定物理状态，不是叙事的阶段；could 表示可能而非肯定。",
+      "vocabs": [
+        {
+          "word": "a different phase of matter",
+          "meaning": "一种不同的物质相态",
+          "example": "The simulation explores a different phase of matter."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "startMs": 206000,
+      "endMs": 208000,
+      "en": "Quark matter.",
+      "zh": "也就是夸克物质。",
+      "note": "matter 在此指物质，通常不可数；独立短句承接上一条介绍名称。",
+      "vocabs": [
+        {
+          "word": "Quark matter",
+          "meaning": "夸克物质",
+          "example": "Quark matter is the topic of the next chapter."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "startMs": 208000,
+      "endMs": 216000,
+      "en": "Some models describe stars with a quark core or stars made largely of quark matter. Their appearance may be hard to distinguish from other compact stars.",
+      "zh": "有些模型描述的是具有夸克核心的星体，或主要由夸克物质构成的星体。它们从外表看可能很难和其他致密星区分。",
+      "note": "distinguish from 引出对照对象；外观相似并不表示内部成分也相同。",
+      "vocabs": [
+        {
+          "word": "hard to distinguish from",
+          "meaning": "很难和……区分",
+          "example": "The copies are hard to distinguish from the originals."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "startMs": 216000,
+      "endMs": 220000,
+      "en": "This brings us to the idea of strange matter.",
+      "zh": "这就引出了奇异物质这一概念。",
+      "note": "用作过渡，把刚讲完的内容与下一个主题联系起来。",
+      "vocabs": [
+        {
+          "word": "This brings us to the idea of",
+          "meaning": "这就引出了……的概念",
+          "example": "This brings us to the idea of a shared timetable."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "startMs": 220000,
+      "endMs": 227000,
+      "en": "A different form of quark matter might be possible in very dense cores.",
+      "zh": "在密度极高的核心里，可能存在另一种形式的夸克物质。",
+      "note": "dense 指密度高，而不是体积大；might 限定为可能存在。",
+      "vocabs": [
+        {
+          "word": "in very dense cores",
+          "meaning": "在密度极高的核心里",
+          "example": "The simulation compares several possibilities in very dense cores."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 227000,
+      "endMs": 232000,
+      "en": "Some models allow the presence of strange quarks alongside up and down quarks.",
+      "zh": "有些模型容许奇夸克与上夸克、下夸克一同存在。",
+      "note": "alongside 表示与另一对象并存；allow 在这儿说的是模型不排除这种情况。",
+      "vocabs": [
+        {
+          "word": "alongside up and down quarks",
+          "meaning": "与上夸克和下夸克一同存在",
+          "example": "The chart lists strange quarks alongside up and down quarks."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "startMs": 232000,
+      "endMs": 239000,
+      "en": "Strange quarks are heavier than up or down quarks, but this is not a claim that they are “stronger”.",
+      "zh": "奇夸克的质量比上夸克和下夸克更大，但这不是说它们“更强”。",
+      "note": "heavier 在粒子物理语境里比较质量，不能换成表示能力或作用更强的 stronger。",
+      "vocabs": [
+        {
+          "word": "are heavier than",
+          "meaning": "质量比……大",
+          "example": "The larger tiles are heavier than the smaller ones."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 239000,
+      "endMs": 242000,
+      "en": "A dense phase that includes strange quarks is one meaning of strange quark matter.",
+      "zh": "含有奇夸克的一种致密相态，就是奇异夸克物质的一个含义。",
+      "note": "strange 是与奇夸克相关的术语，不只是日常形容词“古怪”。",
+      "vocabs": [
+        {
+          "word": "strange quark matter",
+          "meaning": "奇异夸克物质",
+          "example": "The glossary defines strange quark matter."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 242000,
+      "endMs": 246000,
+      "en": "One longstanding hypothesis says that bulk strange quark matter might be unusually stable.",
+      "zh": "有个由来已久的假说认为，大量奇异夸克物质聚在一起时，可能异常稳定。",
+      "note": "longstanding 表示长期存在，不表示已被证实；might 仍保留可能性。",
+      "vocabs": [
+        {
+          "word": "One longstanding hypothesis",
+          "meaning": "一个由来已久的假说",
+          "example": "One longstanding hypothesis links the marks to an earlier settlement."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "startMs": 246000,
+      "endMs": 249000,
+      "en": "This is not established, and the answer depends on the properties of dense matter.",
+      "zh": "不过，这一点尚无定论，答案取决于致密物质的性质。",
+      "note": "depend on 引出决定结论的条件；properties 指物理性质，不是所有权。",
+      "vocabs": [
+        {
+          "word": "depends on the properties of dense matter",
+          "meaning": "取决于致密物质的性质",
+          "example": "The calculation depends on the properties of dense matter."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 249000,
+      "endMs": 253000,
+      "en": "Higher stability in a model does not mean that a substance is indestructible.",
+      "zh": "就算某个模型里它更稳定，也不代表这种物质永远不会被破坏。",
+      "note": "用于阻止把较有限的判断推成绝对结论；比较稳定和无法破坏不是一回事。",
+      "vocabs": [
+        {
+          "word": "does not mean that",
+          "meaning": "并不意味着……",
+          "example": "A better fit does not mean that the design is perfect."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "startMs": 253000,
+      "endMs": 257000,
+      "en": "Whether it could remain stable outside the conditions of a compact star is also uncertain.",
+      "zh": "离开致密星的环境后，它还能不能保持稳定，也不确定。",
+      "note": "outside the conditions 不只指位置在外面，还指已不具备原本的环境条件。",
+      "vocabs": [
+        {
+          "word": "outside the conditions of a compact star",
+          "meaning": "在致密星的环境条件之外",
+          "example": "The story asks what could happen outside the conditions of a compact star."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "startMs": 257000,
+      "endMs": 260000,
+      "en": "The film explores what that possibility might mean.",
+      "zh": "影片接着思考，这种可能性可能意味着什么。",
+      "note": "what 引导间接疑问，用陈述语序；might 表示是在探索假设所带来的含义。",
+      "vocabs": [
+        {
+          "word": "what that possibility might mean",
+          "meaning": "这种可能性也许意味着什么",
+          "example": "The group discussed what that possibility might mean."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "startMs": 260000,
+      "endMs": 262000,
+      "en": "The word “infectious” here is a metaphor from a speculative physical model, not a biological process.",
+      "zh": "这里所谓“会传染”，是推测性物理模型里的比喻，不是生物过程。",
+      "note": "metaphor 表示借词作类比；speculative 划清尚未实证的理论与观察事实。",
+      "vocabs": [
+        {
+          "word": "a metaphor from a speculative physical model",
+          "meaning": "来自推测性物理模型的比喻",
+          "example": "The author uses a metaphor from a speculative physical model."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "startMs": 262000,
+      "endMs": 270000,
+      "en": "The film imagines interactions with ordinary matter under special model assumptions.",
+      "zh": "影片想象的是，在特定模型假设下，它与普通物质的相互作用。",
+      "note": "under 标出说法依赖的前提；这里不是关于日常物体会发生什么的预测。",
+      "vocabs": [
+        {
+          "word": "under special model assumptions",
+          "meaning": "在特定的模型假设下",
+          "example": "The effect appears only under special model assumptions."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "startMs": 270000,
+      "endMs": 278000,
+      "en": "There is no experimental evidence that ordinary objects transform on contact.",
+      "zh": "并没有实验证据表明，普通物体一接触它就会转变。",
+      "note": "there is no 表示缺乏这类证据，不要改说已经证实该现象会发生。",
+      "vocabs": [
+        {
+          "word": "There is no experimental evidence",
+          "meaning": "没有实验证据",
+          "example": "There is no experimental evidence for that claim."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "startMs": 278000,
+      "endMs": 282000,
+      "en": "Nor is a black hole established as the only way such hypothetical matter could disappear.",
+      "zh": "也没有证据确定，黑洞就是这种假想物质消失的唯一途径。",
+      "note": "only 给出排他性结论；句首 Nor 明确否定这种结论已经成立。",
+      "vocabs": [
+        {
+          "word": "the only way",
+          "meaning": "唯一的途径",
+          "example": "That is not the only way to reach the station."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "startMs": 282000,
+      "endMs": 287000,
+      "en": "Even the existence of this material inside neutron stars has not been confirmed.",
+      "zh": "甚至连中子星内部是否真的存在这种物质，都还没有得到证实。",
+      "note": "现在完成时被动强调截至讨论时点仍未证实，不表示已经证实不存在。",
+      "vocabs": [
+        {
+          "word": "has not been confirmed",
+          "meaning": "尚未得到证实",
+          "example": "The identity of the artist has not been confirmed."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 287000,
+      "endMs": 295000,
+      "en": "Some compact-object mergers can eject matter into space.",
+      "zh": "有些致密天体合并时，物质可能被抛入太空。",
+      "note": "eject 表示向外抛出；some 和 can 限定为一部分合并可能出现的情况。",
+      "vocabs": [
+        {
+          "word": "can eject matter into space",
+          "meaning": "可以把物质抛入太空",
+          "example": "The documentary shows how an impact can eject matter into space."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "startMs": 295000,
+      "endMs": 300000,
+      "en": "Models have considered whether that ejecta could include small pieces of hypothetical strange quark matter, called strangelets.",
+      "zh": "一些模型探讨过，这些抛出物会不会含有小块假想的奇异夸克物质，也就是“奇异滴”。",
+      "note": "called 是过去分词，后置说明这些假想小块物质的名称。",
+      "vocabs": [
+        {
+          "word": "called strangelets",
+          "meaning": "被称为奇异滴",
+          "example": "The glossary includes hypothetical objects called strangelets."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 300000,
+      "endMs": 304000,
+      "en": "Their possible properties depend on the model,",
+      "zh": "这些假想小块物质可能具有哪些性质，要看所用的模型，",
+      "note": "depend on 表示结论与假设相关，并非各模型都给出相同结果。",
+      "vocabs": [
+        {
+          "word": "depend on the model",
+          "meaning": "取决于模型",
+          "example": "The expected costs depend on the model."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "startMs": 304000,
+      "endMs": 310000,
+      "en": "and no observation has confirmed a naturally occurring strangelet.",
+      "zh": "目前还没有观测证实自然界中存在奇异滴。",
+      "note": "naturally occurring 强调并非只在理论构想中讨论；本句说尚未观测证实。",
+      "vocabs": [
+        {
+          "word": "a naturally occurring strangelet",
+          "meaning": "一个自然形成的奇异滴",
+          "example": "The article asks what would count as evidence for a naturally occurring strangelet."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "startMs": 310000,
+      "endMs": 315280,
+      "en": "If such particles could persist, some models allow them to travel through space.",
+      "zh": "假如这类粒子能长期存在，一些模型允许它们在太空中运动。",
+      "note": "persist 指持续存在；if 保留稳定性前提，some models 也说明这不是已有观测。",
+      "vocabs": [
+        {
+          "word": "could persist",
+          "meaning": "可能持续存在；能够存续",
+          "example": "The fog could persist until late afternoon."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "startMs": 315280,
+      "endMs": 321279,
+      "en": "The film imagines a chance encounter with a star or planet.",
+      "zh": "影片设想，它们可能偶然遇到恒星或行星。",
+      "note": "chance 作定语表示偶然，不是“机会”这一名词用法；imagines 表明接下来说的是假想场景。",
+      "vocabs": [
+        {
+          "word": "a chance encounter",
+          "meaning": "一次偶然相遇",
+          "example": "A chance encounter at the station led to a long conversation."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "startMs": 321279,
+      "endMs": 326000,
+      "en": "That scenario depends on multiple unverified assumptions about the particles and the matter they encounter.",
+      "zh": "这一情景依赖好几个尚未验证的假设，既涉及这些粒子，也涉及它们遇到的物质。",
+      "note": "unverified 强调还没有证实，不等于已证伪；depend on 表示若前提不成立，设想也未必成立。",
+      "vocabs": [
+        {
+          "word": "multiple unverified assumptions",
+          "meaning": "多项未经验证的假设",
+          "example": "The rough budget rests on multiple unverified assumptions."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 326640,
+      "endMs": 329839,
+      "en": "An apparent conversion in a speculative model is not an observed process.",
+      "zh": "推测模型中看起来会发生的转化，并不是已经观测到的过程。",
+      "note": "observed 指经观测记录的；模型运行结果与现实中已经发生、有可辨证据不是一回事。",
+      "vocabs": [
+        {
+          "word": "not an observed process",
+          "meaning": "不是已观测到的过程",
+          "example": "The glowing outline in the illustration is not an observed process."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 330640,
+      "endMs": 334800,
+      "en": "There is no evidence of this happening to a planet.",
+      "zh": "没有证据表明行星上发生过这样的事。",
+      "note": "of 后用动名词结构；this 指前一条所说的假想转化，并非已经建立的现象。",
+      "vocabs": [
+        {
+          "word": "evidence of this happening",
+          "meaning": "这种事发生的证据",
+          "example": "We found no evidence of this happening before."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 335760,
+      "endMs": 341519,
+      "en": "The film also imagines an encounter involving the Sun.",
+      "zh": "影片还想象了这样一次相遇发生在太阳附近的情形。",
+      "note": "involving 作后置定语，说明相遇涉及的对象；影片仍在设定情景。",
+      "vocabs": [
+        {
+          "word": "an encounter involving the Sun",
+          "meaning": "一次涉及太阳的相遇",
+          "example": "The story opens with an encounter involving the Sun."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 341519,
+      "endMs": 347200,
+      "en": "Its proposed outcome is not a prediction from established stellar physics,",
+      "zh": "它设想的结果并不是用已确立的恒星物理推导出的预测，",
+      "note": "established 强调得到广泛验证的物理框架；not a prediction 区分想象的结果和有实证基础的预报。",
+      "vocabs": [
+        {
+          "word": "established stellar physics",
+          "meaning": "已确立的恒星物理",
+          "example": "The exhibit distinguishes the fictional idea from established stellar physics."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 347200,
+      "endMs": 353040,
+      "en": "and there is no evidence of this as a threat to Earth.",
+      "zh": "也没有证据表明它对地球构成威胁。",
+      "note": "threat to 后接受威胁的对象；no evidence of 明确不应把上一条的假说当成现实风险。",
+      "vocabs": [
+        {
+          "word": "a threat to Earth",
+          "meaning": "对地球的威胁",
+          "example": "In the novel, the object is mistaken for a threat to Earth."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 353040,
+      "endMs": 359040,
+      "en": "Other hypotheses consider how abundant strangelets might be, if they exist at all.",
+      "zh": "另有假说探讨：如果奇异滴真的存在，宇宙中可能有多少。",
+      "note": "at all 加强对存在本身的怀疑；they 指 strangelets，也就是奇异滴。",
+      "vocabs": [
+        {
+          "word": "if they exist at all",
+          "meaning": "假如它们真的存在；姑且假设它们存在",
+          "example": "We cannot say when the letters were written, if they exist at all."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 359040,
+      "endMs": 364320,
+      "en": "One line of research has asked whether unusual forms of matter might have been produced early",
+      "zh": "还有一类研究提问：某些不寻常的物质形态，会不会早在",
+      "note": "forms 指物质可能表现的形态；might have been produced 是对很早以前的可能情况发问，而非给出实证。",
+      "vocabs": [
+        {
+          "word": "unusual forms of matter",
+          "meaning": "不寻常的物质形态",
+          "example": "The astronomy lesson takes a brief look at unusual forms of matter."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 364320,
+      "endMs": 368560,
+      "en": "in the universe, which was very hot and dense after the Big Bang.",
+      "zh": "大爆炸之后又热又密的早期宇宙中就形成了？",
+      "note": "after 引出时间参照；本条讲的是早期宇宙环境，承接上一条提出的研究问题。",
+      "vocabs": [
+        {
+          "word": "after the Big Bang",
+          "meaning": "在大爆炸之后",
+          "example": "The documentary compares several periods after the Big Bang."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 369600,
+      "endMs": 374719,
+      "en": "That is not the same environment as the core of a mature neutron star.",
+      "zh": "那种环境与一颗演化成熟的中子星内部并不相同。",
+      "note": "core 指内部最中心的部分；not the same as 明确两类环境不能互相等同。",
+      "vocabs": [
+        {
+          "word": "the core of a mature neutron star",
+          "meaning": "成熟中子星的核心",
+          "example": "The illustration labels the core of a mature neutron star."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 375680,
+      "endMs": 380319,
+      "en": "A few speculative models have considered a connection to dark",
+      "zh": "少数推测性模型还考虑过，奇异滴是否与暗",
+      "note": "a few 表示有少数模型；speculative 提醒这是理论探索，dark 与下一条 matter 合起来才是“暗物质”。",
+      "vocabs": [
+        {
+          "word": "A few speculative models",
+          "meaning": "少数推测性模型",
+          "example": "A few speculative models appear in the final chapter."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 380319,
+      "endMs": 387200,
+      "en": "matter, but it has not been observed and is not an established explanation.",
+      "zh": "物质有关，但这种联系尚未得到观测证实，也不是已经确立的解释。",
+      "note": "established 强调解释已有足够认可或验证；这里连所说的联系也没有观测确认。",
+      "vocabs": [
+        {
+          "word": "not an established explanation",
+          "meaning": "并非已确立的解释",
+          "example": "The idea is interesting, but it is not an established explanation."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "startMs": 387200,
+      "endMs": 391280,
+      "en": "Over the history of the Earth and Sun, no such conversion has been seen.",
+      "zh": "纵观地球和太阳的历史，没有观察到这种转化发生。",
+      "note": "such 指前文模型中的那一类转化；现在完成时的被动表明截至叙述时没有相应记录。",
+      "vocabs": [
+        {
+          "word": "no such conversion has been seen",
+          "meaning": "未观察到这种转化",
+          "example": "The summary states that no such conversion has been seen."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "startMs": 391280,
+      "endMs": 395840,
+      "en": "The scenarios described here are conjectures, not forecasts.",
+      "zh": "这里描述的情景都是猜想，不是预测。",
+      "note": "conjecture 指尚未证实的猜想；forecast 通常指基于信息或模型的预测，这句特意把两者区分开。",
+      "vocabs": [
+        {
+          "word": "conjectures, not forecasts",
+          "meaning": "是猜想，不是预测",
+          "example": "The final chapter offers conjectures, not forecasts."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "startMs": 398000,
+      "endMs": 402560,
+      "en": "Studying compact stars could help us understand how matter behaves at extreme density",
+      "zh": "研究致密星体，或许能帮助我们了解物质在极高密度下的表现，",
+      "note": "how 引出间接疑问，采用 matter behaves 的陈述语序；could help 表示研究的可能用途。",
+      "vocabs": [
+        {
+          "word": "how matter behaves at extreme density",
+          "meaning": "物质在极高密度下的表现",
+          "example": "The course asks how matter behaves at extreme density."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "startMs": 402560,
+      "endMs": 408640,
+      "en": "and test ideas that may be relevant to the early universe. When scientists first started playing",
+      "zh": "也能检验一些可能与早期宇宙有关的想法。当年，科学家刚开始摆弄",
+      "note": "relevant to 表示对某个问题有关系或参考价值；may 保留是否确有关联的不确定性。",
+      "vocabs": [
+        {
+          "word": "may be relevant to",
+          "meaning": "可能与……有关",
+          "example": "This old map may be relevant to our research."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 408640,
+      "endMs": 413680,
+      "en": "with magnets and wires and thinking about electrons, they had no idea how technology",
+      "zh": "磁铁和导线、思考电子时，他们并不知道技术",
+      "note": "have no idea 是口语化的“完全不知道”；how 从句接到下一条，说明不知道的是技术怎样发展。",
+      "vocabs": [
+        {
+          "word": "had no idea how",
+          "meaning": "完全不知道会怎样",
+          "example": "They had no idea how the public would respond."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 413680,
+      "endMs": 418719,
+      "en": "would evolve in the next hundred years. Researchers who study neutron",
+      "zh": "会在此后百年间如何发展。研究中子星",
+      "note": "would 在这里是从过去时点看未来的“会”；evolve 用于技术时是发展变化，不专指生物进化。",
+      "vocabs": [
+        {
+          "word": "would evolve",
+          "meaning": "会如何演化；会发展",
+          "example": "No one could tell how the festival would evolve."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 418799,
+      "endMs": 424480,
+      "en": "stars and strange matter may uncover results with implications we cannot yet predict.",
+      "zh": "和奇异物质的人，也许会得到一些我们还预想不到其影响的结果。",
+      "note": "we cannot yet predict 是修饰 implications 的关系从句；implication 可指结果对其他问题可能产生的影响。",
+      "vocabs": [
+        {
+          "word": "implications we cannot yet predict",
+          "meaning": "目前仍无法预测的影响；尚未知的意义",
+          "example": "The discovery could have implications we cannot yet predict."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 424480,
+      "endMs": 429200,
+      "en": "For now, the main questions remain open.",
+      "zh": "目前，主要问题仍未有定论。",
+      "note": "remain 加形容词表示状态持续；open 形容研究问题时是“尚无公认答案”。",
+      "vocabs": [
+        {
+          "word": "the main questions remain open",
+          "meaning": "主要问题仍未有定论",
+          "example": "After reviewing the records, the main questions remain open."
+        }
+      ]
+    }
+  ],
+  "titleZh": "宇宙中最危险的物质？奇异星的假说",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "天文学",
+  "publishedAt": "2019-04-14",
+  "importedAt": "2026-12-21T05:35:06+08:00"
+}
