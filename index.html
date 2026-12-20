@@ -90,7 +90,7 @@
           <div id="stage">
           <div class="video-iframe-wrap">
             <iframe title="YouTube 视频" id="ytPlayer" src="https://www.youtube.com/embed/fEjvSbI_PT4?enablejsapi=1&amp;fs=0&amp;playsinline=1" allow="fullscreen 'none'"></iframe>
-            <div class="video-sub-overlay" id="videoSubOverlay">
+            <div class="video-sub-overlay" id="videoSubOverlay" hidden>
               <div id="overlayEn"></div>
               <div class="zh" id="overlayZh"></div>
             </div>
@@ -159,6 +159,7 @@
       const cue = cues.find(c => c.id === id);
       if (!cue || !studying) return;
       clearSeek();
+      suspendCaptions();
       activeId = id;
       renderStudy(center);
       pendingSeek = {start:cue.start, end:cue.end, sent:0, attempts:0};
@@ -193,17 +194,64 @@
     el('previousCue').onclick = () => selectCue(activeId-1,true);
     el('nextCue').onclick = () => selectCue(activeId+1,true);
 
+    // The iframe API has no dedicated ad state. Only follow a clock that
+    // belongs to this lesson. Never use an ad clock for seeks or repeats.
+    let contentDuration = 0, clockSample = null;
+    function suspendCaptions() {
+      el('videoSubOverlay').hidden = true;
+      clockSample = null;
+    }
+
+    function lessonClock(now, state) {
+      if (!Number.isFinite(now) || now < 0 || !cues.length ||
+          (state !== 1 && state !== 2)) return false;
+      const duration = ytPlayer.getDuration();
+      const url = ytPlayer.getVideoUrl();
+      if (!Number.isFinite(duration) || duration <= 0 || now > duration + 1) return false;
+      try {
+        if (catalogId(url) !== currentVideoId) return false;
+      } catch { return false; }
+
+      // A pre-roll may report its own duration before we know the runtime.
+      // Allow small timing differences and silent credits after the last cue.
+      const lastEnd = cues[cues.length-1].end;
+      if (duration + Math.max(3,lastEnd*0.005) < lastEnd) return false;
+      if (contentDuration && Math.abs(contentDuration-duration)>2) return false;
+      return true;
+    }
+
     function followPlayer() {
       if (!studying || !ready) return;
       const now = ytPlayer.getCurrentTime();
-      if (!Number.isFinite(now)) return;
+      const state = ytPlayer.getPlayerState();
+      if (!lessonClock(now,state)) {
+        suspendCaptions();
+        return;
+      }
+      // A frozen content clock can persist behind an ad. Require movement
+      // on first play, after interruption, or after a backward seek.
+      const stamp = performance.now();
+      if (state === 1) {
+        if (!clockSample || now < clockSample.time - 0.35) {
+          clockSample = {time:now, stamp, moving:false};
+        }
+        if (now > clockSample.time) {
+          clockSample = {time:now, stamp, moving:true};
+          contentDuration = ytPlayer.getDuration();
+        }
+        if (!clockSample.moving || stamp-clockSample.stamp > 850) {
+          el('videoSubOverlay').hidden = true;
+          return;
+        }
+      } else if (!contentDuration && !pendingSeek) {
+        suspendCaptions();
+        return;
+      }
       const target = pendingSeek;
       if (target) {
         if (!target.sent) return;
-        const state = ytPlayer.getPlayerState();
         const elapsed = Date.now() - target.sent;
-        // Buffering can report the old playback position for several seconds.
-        if (state !== 1 && state !== 2) return;
+        // Wait for the requested position before displaying its captions.
         if (now < target.start || now >= Math.max(target.end,target.start+0.8)) {
           if (elapsed < 1800) return;
           if (target.attempts < 3) return sendLatestSeek();
@@ -229,6 +277,10 @@
           modestbranding: 1
         },
         events: {
+          onStateChange: ({data}) => {
+            if (data !== 1 && data !== 2) suspendCaptions();
+          },
+          onError: suspendCaptions,
           onReady: () => {
             ready = true;
             sendLatestSeek();
@@ -261,6 +313,8 @@
     function openStudy(vid = "fEjvSbI_PT4", title = "双语精学", preview=false) {
       document.querySelector(".study-subbar strong").textContent = title;
       clearSeek();
+      suspendCaptions();
+      contentDuration = 0;
       studying = true;
       setRepeat(false);
       setHeader(true);
@@ -282,6 +336,7 @@
     }
     function goHome() {
       setHeader(false);
+      suspendCaptions();
       studying = false;
       clearSeek();
       if (pendingVideoId) {
@@ -402,7 +457,8 @@ let activeId = 1, showZh = true, rightTab = 'explain';
       el('previousCue').disabled = activeId<=1;
       el('nextCue').disabled = activeId>=cues.length;
       el('teacherBody').scrollTop=0;
-      el('videoSubOverlay').hidden=!c;
+      // Only syncAt may reveal captions, including after a tab change.
+      if(!c) suspendCaptions();
       if(!c){el('teacherBody').textContent='请加载本视频对应的字幕。';el('overlayEn').textContent=el('overlayZh').textContent='';return}
       if (c) {
         document.getElementById("overlayEn").textContent = c.enPlain || "";
