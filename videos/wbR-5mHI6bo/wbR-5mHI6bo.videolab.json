@@ -1,0 +1,1678 @@
+{
+  "format": "videolab/1",
+  "videoId": "wbR-5mHI6bo",
+  "title": "Is It Too Late To Stop Climate Change? Well, it's Complicated.",
+  "url": "https://www.youtube.com/watch?v=wbR-5mHI6bo",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 8000,
+      "en": "Climate change is just too much. There's never any good news, only graphs that get more and more red and angry.",
+      "zh": "气候变化实在让人有些招架不住。好消息仿佛总不见踪影，只有图表越来越红、越来越吓人。",
+      "note": "get more and more + 形容词表示程度不断加深；angry 把图表拟人化，表达旁白的压迫感。",
+      "vocabs": [
+        {
+          "word": "get more and more red",
+          "meaning": "变得越来越红",
+          "example": "In the animation, the warning lights get more and more red."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 8000,
+      "endMs": 15000,
+      "en": "Almost every year breaks some horrible record from the harshest heat waves to the most rapid glacier melt.",
+      "zh": "几乎每年都会打破某项糟糕的纪录，从越来越严酷的热浪，到越来越快的冰川融化。",
+      "note": "break a record 是固定搭配；horrible 说明纪录本身可能代表负面变化，而不是好成绩。",
+      "vocabs": [
+        {
+          "word": "breaks some horrible record",
+          "meaning": "打破某项令人忧心的纪录",
+          "example": "The headline says that the latest outage breaks some horrible record."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 15000,
+      "endMs": 18000,
+      "en": "It's endless and relentless.",
+      "zh": "坏消息接连不断，几乎没有喘息的机会。",
+      "note": "endless 强调看不到终点，relentless 强调过程不停歇；两者并列加强叙事感受。",
+      "vocabs": [
+        {
+          "word": "endless and relentless",
+          "meaning": "没完没了，毫不间断",
+          "example": "The rehearsal schedule felt endless and relentless."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 18000,
+      "endMs": 24000,
+      "en": "We've known for decades that rapid climate change is being caused by the release of greenhouse gases.",
+      "zh": "几十年前我们就已知道，温室气体排放正在推动快速的气候变化。",
+      "note": "release 在这里作名词；be caused by 是被动，说明影片所指的成因。",
+      "vocabs": [
+        {
+          "word": "the release of greenhouse gases",
+          "meaning": "温室气体的释放或排放",
+          "example": "The report tracks the release of greenhouse gases across several sectors."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 25000,
+      "endMs": 33000,
+      "en": "But instead of reducing them, in 2019 the world was emitting 50% more CO2 than in the year 2000.",
+      "zh": "可排放没有降下来：按影片引用的数据，2019 年全球二氧化碳排放量比 2000 年高 50%。",
+      "note": "instead of 后接动名词；这个百分比严格比较 2019 年与 2000 年，不是当前值。",
+      "vocabs": [
+        {
+          "word": "instead of reducing them",
+          "meaning": "非但没有减少它们",
+          "example": "Instead of reducing them, the company added several requirements."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 33000,
+      "endMs": 41000,
+      "en": "And emissions are still rising. Why is that? Why is it so hard to just stop emitting these gases?",
+      "zh": "而按影片制作时的资料，排放还在增长。为什么？为什么停排这些气体这么难？",
+      "note": "stop doing 指停止原来在做的事；still rising 是影片基于当时趋势的判断，不能当今天的实时数据。",
+      "vocabs": [
+        {
+          "word": "stop emitting these gases",
+          "meaning": "停止排放这些气体",
+          "example": "The lesson asks why it is difficult to stop emitting these gases."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 41000,
+      "endMs": 56000,
+      "en": "Our collective CO2 emissions can be expressed as a product of four factors and their relationship with each other.",
+      "zh": "我们的二氧化碳总排放，可以写成四个因素的乘积。",
+      "note": "product 在数学里是“乘积”，不是商品；这是 Kaya 恒等式，用于核算分解，不单独证明因果。",
+      "vocabs": [
+        {
+          "word": "as a product of four factors",
+          "meaning": "表示为四个因素的乘积",
+          "example": "The value can be expressed as a product of four factors."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 56000,
+      "endMs": 63000,
+      "en": "Two of them explain why worldwide CO2 emissions are still rising and two explain how we can stop that.",
+      "zh": "按影片的讲法，两个因素有助于理解排放为何增长，另两个则说明可以从哪里着手减排。",
+      "note": "how 从句用陈述语序；四个因素均可变化，前二后二的说法只是原片用来组织解说的方式。",
+      "vocabs": [
+        {
+          "word": "explain how we can stop that",
+          "meaning": "解释怎样才能阻止这种趋势",
+          "example": "The guidelines explain how we can stop that problem from recurring."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 64000,
+      "endMs": 71000,
+      "en": "Population size, economic output per person, energy intensity and CO2 emissions per unit of energy.",
+      "zh": "这四项是人口、人均经济产出、单位经济产出的能耗，以及单位能耗对应的二氧化碳排放。",
+      "note": "Kaya 式中富裕程度用人均 GDP 而非 GDP 增长率表示；能源强度指单位 GDP 的能耗，区别于单位能耗对应的排放强度。",
+      "vocabs": [
+        {
+          "word": "energy intensity",
+          "meaning": "能源强度",
+          "example": "The firm tracks energy intensity alongside its total energy use."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 76000,
+      "endMs": 84000,
+      "en": "People need food, homes and clothing and they demand luxury products from iPhones to $1 cheeseburgers.",
+      "zh": "人们需要食物、住房和衣服，也想要从 iPhone 到一美元芝士汉堡的各种消费品。",
+      "note": "from A to B 描述一组例子的跨度；价格是影片用来对比的历史示例，不是当前报价。",
+      "vocabs": [
+        {
+          "word": "from iPhones to $1 cheeseburgers",
+          "meaning": "从 iPhone 到一美元芝士汉堡",
+          "example": "The exhibit traces everyday design from iPhones to $1 cheeseburgers."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 84000,
+      "endMs": 89000,
+      "en": "More people can mean more CO2 emissions if other factors stay unchanged. It is a simple accounting relationship.",
+      "zh": "如果别的因素都不变，人口越多，二氧化碳排放量就越高。这是个很简单的算式。",
+      "note": "这里是“人口越多，总量越高”的压缩句式，前提是人均产出和两种强度不变，不能把它当成个人层面或必然预测。",
+      "vocabs": [
+        {
+          "word": "More people",
+          "meaning": "更多的人；人口更多",
+          "example": "More people arrived after the rain stopped."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 89000,
+      "endMs": 99000,
+      "en": "The older forecast said it will level off near 11 billion. [Update] The UN's 2024 projection peaks near 10.3 billion in the mid-2080s.",
+      "zh": "旧预测认为人口会在约 110 亿趋稳。【更新】联合国 2024 年估计，全球人口将在 2080 年代中期达到约 103 亿峰值。",
+      "note": "level off 指曲线由升降走向平稳；这是原片引用的旧预测，不能混作联合国今天的最新口径。联合国《世界人口展望 2024》还预计本世纪末约 102 亿；这是模型预测，不是必然结果。",
+      "vocabs": [
+        {
+          "word": "will level off",
+          "meaning": "将趋于平稳",
+          "example": "The demand will level off once the new timetable settles."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 99000,
+      "endMs": 108000,
+      "en": "Health care and voluntary access to contraception and education can influence population trends.",
+      "zh": "旁白把投资医疗、扩大避孕和教育机会列为减缓人口增速的重要途径，尤其谈到发展中国家。",
+      "note": "access to 指可以获得，而不是强迫使用；这些是在自愿前提下的途径，不是所谓“唯一办法”。",
+      "vocabs": [
+        {
+          "word": "access to contraception and education",
+          "meaning": "获得避孕服务和受教育的机会",
+          "example": "The survey measures access to contraception and education."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 108000,
+      "endMs": 115000,
+      "en": "But even with massive investment it will take a few decades for the effects of lower birth rates to manifest themselves.",
+      "zh": "即使大量投入，生育率下降的影响也往往要经过几十年才会逐渐显现。",
+      "note": "manifest oneself 表通过可观察的变化表现出来；even with 强调有投入也不代表立刻看到人口结构变化。",
+      "vocabs": [
+        {
+          "word": "manifest themselves",
+          "meaning": "显现出来",
+          "example": "The changes may take a while to manifest themselves."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 115000,
+      "endMs": 124000,
+      "en": "So the global population may keep growing for the foreseeable future, putting upward pressure on CO2 emissions if other factors stay unchanged.",
+      "zh": "在影片当时的预测里，可预见时期内全球人口仍会增长；其他因素不变时，这会在未来几十年增加排放。",
+      "note": "foreseeable 指在合理预测范围内；从恒等式出发，其他因素都可能变，人口上升不保证总排放一定增加。",
+      "vocabs": [
+        {
+          "word": "for the foreseeable future",
+          "meaning": "在可预见的未来",
+          "example": "The old bridge will remain open for the foreseeable future."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 129000,
+      "endMs": 136000,
+      "en": "But it's not just about our numbers. The richer and more developed we are, the more emissions our lifestyle produces.",
+      "zh": "但问题不只在人数。总体上，更富裕、更发达地区的生活方式往往对应更多排放。",
+      "note": "not just 表另有因素；the richer ..., the more ... 描述影片所指的平均关系，不能从地区水平推到个人。",
+      "vocabs": [
+        {
+          "word": "it's not just about our numbers",
+          "meaning": "问题不只在人数",
+          "example": "When we plan the event, it's not just about our numbers."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 136000,
+      "endMs": 142000,
+      "en": "The film illustrates the gap by comparing a US programmer with Ugandan farmers: one may have a higher CO2 footprint than many of the others combined.",
+      "zh": "影片用美国程序员和乌干达农民作强烈对照：按它的示例，一个前者的碳足迹可能超过五十个后者。",
+      "note": "higher 修饰 footprint 所对应的排放量；是为解释平均差异的示意比较，具体数值依个人行为、边界与方法变化。",
+      "vocabs": [
+        {
+          "word": "a higher CO2 footprint",
+          "meaning": "更高的二氧化碳足迹",
+          "example": "The model gives the longer journey a higher CO2 footprint."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 142000,
+      "endMs": 146000,
+      "en": "The world's wealth is growing almost everywhere.",
+      "zh": "按当时的概括，全球几乎各地都变得更加富裕。",
+      "note": "almost 限定范围，不是“无一例外”；这也是影片发布时对趋势的描述。",
+      "vocabs": [
+        {
+          "word": "almost everywhere",
+          "meaning": "几乎各地；几乎无处不在",
+          "example": "The old ticket is accepted almost everywhere in the region."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 146000,
+      "endMs": 154000,
+      "en": "And although it's far from evenly distributed, economic growth has led to the highest standards of living and the largest reduction in extreme poverty in",
+      "zh": "尽管财富分配远不均衡，经济增长带来了空前高的生活水平，也使极端贫困人数出现了大幅下降。",
+      "note": "far from 表程度离目标很远；前文说的是整体概括，字幕在 in 后断开，不补写后续时间或比较范围。",
+      "vocabs": [
+        {
+          "word": "far from evenly distributed",
+          "meaning": "远非均匀分布",
+          "example": "The trees are far from evenly distributed across the park."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 155000,
+      "endMs": 157560,
+      "en": "human history.",
+      "zh": "放在人类历史上看，也是如此。",
+      "note": "human 修饰 history；这是一句跨字幕的尾部，具体关系承接前面的叙述。",
+      "vocabs": [
+        {
+          "word": "human history",
+          "meaning": "人类历史",
+          "example": "The museum covers a small chapter of human history."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 157560,
+      "endMs": 161860,
+      "en": "Growth has become the dominant mantra of the world's economies, no matter what kind of",
+      "zh": "经济增长已经成为世界各地经济体奉行的主要信条，不管它们实行哪种",
+      "note": "mantra 原可指反复诵念的语句，这里比喻不断重申的基本主张。",
+      "vocabs": [
+        {
+          "word": "the dominant mantra",
+          "meaning": "居于主导地位的信条",
+          "example": "Speed became the dominant mantra at the start of the project."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 161860,
+      "endMs": 164380,
+      "en": "political system they have.",
+      "zh": "政治制度。",
+      "note": "这里的名词短语接上一条 what kind of，说明前述观点不限定于一种政体。",
+      "vocabs": [
+        {
+          "word": "political system",
+          "meaning": "政治制度",
+          "example": "The book describes changes to the political system."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 164380,
+      "endMs": 169380,
+      "en": "It's unlikely that rich countries will give up the concept of growth any time soon.",
+      "zh": "富裕国家不太可能很快放弃经济增长这个理念。",
+      "note": "give up 指不再坚持；any time soon 常用在否定或不太可能的情形里。",
+      "vocabs": [
+        {
+          "word": "give up the concept of growth",
+          "meaning": "放弃增长这个理念",
+          "example": "The author doubts that governments will give up the concept of growth."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 169380,
+      "endMs": 174140,
+      "en": "But even if they were to, developing countries want to become rich too.",
+      "zh": "但即便它们真的放弃了，发展中国家也希望变得富裕。",
+      "note": "were to 表示假设；to 后省略了上一条已说出的动作。",
+      "vocabs": [
+        {
+          "word": "even if they were to",
+          "meaning": "即便它们真的会这样",
+          "example": "Even if they were to, the rest of the group could continue."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 174140,
+      "endMs": 178780,
+      "en": "For billions of people, the end of growth would probably mean staying poor, and so",
+      "zh": "对数十亿人来说，增长停止可能意味着继续困在贫困里，因此",
+      "note": "mean 后接动名词时常表示带来的结果；probably 体现叙述者的推测。",
+      "vocabs": [
+        {
+          "word": "mean staying poor",
+          "meaning": "意味着仍然贫困",
+          "example": "For some households, losing stable work can mean staying poor."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 178780,
+      "endMs": 183140,
+      "en": "developing countries are not willing to stop growing their economies.",
+      "zh": "发展中国家并不愿意让自己的经济停止增长。",
+      "note": "willing to 说的是意愿，不是能力；句子是影片对发展诉求的总体概括。",
+      "vocabs": [
+        {
+          "word": "are not willing to",
+          "meaning": "不愿意……",
+          "example": "They are not willing to cancel the event without discussing alternatives."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 183140,
+      "endMs": 187780,
+      "en": "All in all, we can be sure that growth as a guiding economic ideology is not going to",
+      "zh": "总的来说，影片认为，把增长当成经济指导理念的做法",
+      "note": "as 引出所充当的角色；这是作者在2020年的宏观判断。",
+      "vocabs": [
+        {
+          "word": "as a guiding economic ideology",
+          "meaning": "作为指导经济的理念",
+          "example": "The essay examines growth as a guiding economic ideology."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 187780,
+      "endMs": 190460,
+      "en": "go away any time soon.",
+      "zh": "短期内不会消失。",
+      "note": "any time soon 常与否定连用；go away 在此说的是一种观念失去影响，而非某人离开。",
+      "vocabs": [
+        {
+          "word": "go away any time soon",
+          "meaning": "短期内消失",
+          "example": "The noise won't go away any time soon."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 190460,
+      "endMs": 194899,
+      "en": "More countries and their citizens around the world will grow and become richer, while",
+      "zh": "作者预计，世界上还会有更多国家的经济增长，人民变得更富裕，而",
+      "note": "become 加比较级表示状态改变；while 引出同时发生的另一种变化。",
+      "vocabs": [
+        {
+          "word": "and become richer",
+          "meaning": "并变得更富有",
+          "example": "The fictional towns trade with each other and become richer."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 194899,
+      "endMs": 198899,
+      "en": "the rich economies will continue to grow their wealth.",
+      "zh": "已经富裕的经济体也还会继续积累财富。",
+      "note": "grow 在这里带宾语 their wealth，表示使某项规模增大。",
+      "vocabs": [
+        {
+          "word": "continue to grow",
+          "meaning": "继续增长；继续增加",
+          "example": "Some trees continue to grow through the winter."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 198899,
+      "endMs": 203140,
+      "en": "There are some signs that growth can be decoupled from CO2 emissions, but we're",
+      "zh": "一些迹象表明，经济增长可以和二氧化碳排放脱钩，",
+      "note": "decouple A from B 指两者不再必须一起增长；有些地方已做到经济增长、排放绝对下降。",
+      "vocabs": [
+        {
+          "word": "be decoupled from CO2 emissions",
+          "meaning": "与二氧化碳排放脱钩",
+          "example": "The report asks whether growth can be decoupled from CO2 emissions."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 203140,
+      "endMs": 205159,
+      "en": "though the 2020 film emphasizes that globally we were not close to that yet.",
+      "zh": "但按影片当时的全球视角，这还没有成为普遍现象。",
+      "note": "yet 表示截至所说时间尚未达到；这里不否认局部出现绝对脱钩，也不保证全球趋势。",
+      "vocabs": [
+        {
+          "word": "not close to that yet",
+          "meaning": "目前离那一步还很远",
+          "example": "We're not close to that yet, but the early results are useful."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 205159,
+      "endMs": 209260,
+      "en": "As a consequence of this growth, CO2 emissions can rise if other factors do not change enough.",
+      "zh": "在其他条件不变的情况下，这种增长会推高二氧化碳排放。",
+      "note": "as a consequence of 表示因果；影片的简化模型没有把其他因素引起的抵消视为自动发生。",
+      "vocabs": [
+        {
+          "word": "As a consequence of this growth",
+          "meaning": "随着这种增长所带来的结果",
+          "example": "As a consequence of this growth, the town added more bus routes."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 209780,
+      "endMs": 214699,
+      "en": "OK, so far we've learned that because of population growth and economic growth, humanity's",
+      "zh": "好，说到这里，我们看到人口和经济增长",
+      "note": "增长的两个维度并列；影片把它们视为其他因素不变时的排放压力。",
+      "vocabs": [
+        {
+          "word": "population growth and economic growth",
+          "meaning": "人口增长与经济增长",
+          "example": "The chapter considers population growth and economic growth separately."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 214699,
+      "endMs": 217420,
+      "en": "CO2 emissions face upward pressure, not an inevitable increase.",
+      "zh": "都会给人类的二氧化碳排放带来上升压力。",
+      "note": "emissions 通常用复数；实际总量还会随能源结构与能效等因素变化。",
+      "vocabs": [
+        {
+          "word": "CO2 emissions",
+          "meaning": "二氧化碳排放",
+          "example": "The graph tracks CO2 emissions over several decades."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 217420,
+      "endMs": 220420,
+      "en": "Which is the opposite of what should be happening.",
+      "zh": "这恰恰与我们需要的方向相反。",
+      "note": "of 引出用来对照的目标；这里对照的是排放应当下降。",
+      "vocabs": [
+        {
+          "word": "the opposite of",
+          "meaning": "与……正相反；……的反面",
+          "example": "The second result was the opposite of what I expected."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 220420,
+      "endMs": 225200,
+      "en": "We need to slow, peak, and then reduce annual emissions.",
+      "zh": "我们得先放慢年度排放的增速，让它达峰，再把它降下来。",
+      "note": "annual 是年度的；减少某年的排放量，与只是让排放增长得慢一点不同。",
+      "vocabs": [
+        {
+          "word": "reduce annual emissions",
+          "meaning": "减少年度排放",
+          "example": "The plan aims to reduce annual emissions over time."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 225200,
+      "endMs": 230060,
+      "en": "The next two factors describe how we can actually do this.",
+      "zh": "接下来的两个因素，说明我们可以从哪里着手。",
+      "note": "how 引导间接问句，语序是 we can，不用疑问句倒装。",
+      "vocabs": [
+        {
+          "word": "how we can actually do this",
+          "meaning": "我们究竟怎么做到这一点",
+          "example": "The next chapter explains how we can actually do this."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 230060,
+      "endMs": 233379,
+      "en": "Number three, energy intensity.",
+      "zh": "第三，能源强度。",
+      "note": "在本片的宏观框架中，指单位经济产出所需的能源，常用能源消费量除以 GDP 衡量。",
+      "vocabs": [
+        {
+          "word": "energy intensity",
+          "meaning": "能源强度",
+          "example": "The report compares energy intensity over several decades."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 233379,
+      "endMs": 237180,
+      "en": "Energy intensity describes how much energy is used per unit of economic output, a measure of how efficiently we use energy.",
+      "zh": "能源强度说的是：每生产一单位经济产出，要用多少能源。",
+      "note": "影片用效率作通俗类比；设备效率衡量单项服务的能耗，经济体能源强度还会随产业结构等变化。",
+      "vocabs": [
+        {
+          "word": "how efficiently we use energy",
+          "meaning": "我们利用能源有多高效",
+          "example": "The audit asks how efficiently we use energy across the whole building."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 237180,
+      "endMs": 241940,
+      "en": "A street food vendor in rural Brazil might burn coal to cook, while a street food vendor",
+      "zh": "比如设想在巴西乡村，有个摊贩烧煤做饭，而另一个摊贩",
+      "note": "might 提示是假设样例，不是在概括巴西街头摊贩一贯的做法。",
+      "vocabs": [
+        {
+          "word": "a street food vendor",
+          "meaning": "街头小吃摊贩",
+          "example": "A street food vendor gave us directions."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 241940,
+      "endMs": 246540,
+      "en": "in France might use an induction stove powered by nuclear energy.",
+      "zh": "在法国用核电供能的电磁炉做饭。",
+      "note": "induction 是感应；powered by 修饰炉具用电的来源，此处不是说法国所有摊位都这样做。",
+      "vocabs": [
+        {
+          "word": "an induction stove",
+          "meaning": "一台电磁炉",
+          "example": "The test kitchen has an induction stove near the window."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 246540,
+      "endMs": 249380,
+      "en": "The latter is way more efficient.",
+      "zh": "在这个设想中，后者的效率高不少。",
+      "note": "the latter 指前面列举的第二项；way 在口语中加强比较级，结论仅用于这组示例。",
+      "vocabs": [
+        {
+          "word": "The latter is way more efficient",
+          "meaning": "后者的效率高得多",
+          "example": "Given these two test results, the latter is way more efficient."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 249380,
+      "endMs": 254460,
+      "en": "The more efficient something is, the less energy we need to do something, be it powering",
+      "zh": "效率越高，做同样的事所需的能源就越少，无论是给",
+      "note": "the more…, the less… 把两个变化联系起来；这里隐含比较相同服务。",
+      "vocabs": [
+        {
+          "word": "the less energy we need",
+          "meaning": "我们需要的能源就越少",
+          "example": "The better the insulation, the less energy we need."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 254460,
+      "endMs": 258180,
+      "en": "a metropolitan area or grilling a kebab.",
+      "zh": "整个都市圈供电，还是烤一串肉。",
+      "note": "前一条的 be it 相当于 whether it is；这里用大小差异很大的任务作例子。",
+      "vocabs": [
+        {
+          "word": "or grilling a kebab",
+          "meaning": "或是烤一串肉",
+          "example": "Whether making a soup or grilling a kebab, the chef kept the same calm pace."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 258180,
+      "endMs": 261980,
+      "en": "So making our technology more efficient and coming up with more efficient ways to",
+      "zh": "所以，提高技术的效率，并找出更高效的办法来",
+      "note": "come up with 后接点子、方案或办法，强调构思出某物。",
+      "vocabs": [
+        {
+          "word": "coming up with",
+          "meaning": "想出；提出",
+          "example": "The group is coming up with names for the new library."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 261980,
+      "endMs": 266140,
+      "en": "organize our societies is one of the most important ways to reduce the modern",
+      "zh": "组织社会运行，是现代社会减少",
+      "note": "organize 在这里指安排整体运行，不只是把东西收拾整齐。",
+      "vocabs": [
+        {
+          "word": "organize our societies",
+          "meaning": "组织社会运行",
+          "example": "The book discusses different ways to organize our societies."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 266180,
+      "endMs": 269019,
+      "en": "world's CO2 dependency.",
+      "zh": "对高二氧化碳排放模式依赖的重要途径之一。",
+      "note": "dependency 指结构性依赖；影片不是说经济活动以二氧化碳气体本身作为能源。",
+      "vocabs": [
+        {
+          "word": "CO2 dependency",
+          "meaning": "对高二氧化碳排放模式的依赖",
+          "example": "The policy paper uses CO2 dependency as shorthand for reliance on carbon-intensive systems."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "startMs": 269019,
+      "endMs": 273739,
+      "en": "This can mean everything from reducing power consumption with AI, the electrification",
+      "zh": "比如用人工智能减少用电，或推动交通与工业",
+      "note": "consumption 指用掉的电能；电气化的实际能效与排放取决于用途、替代方案和供电结构。",
+      "vocabs": [
+        {
+          "word": "reducing power consumption",
+          "meaning": "减少用电；降低电耗",
+          "example": "The building team is testing ways of reducing power consumption."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "startMs": 273739,
+      "endMs": 279019,
+      "en": "of the transportation and industrial sectors, or sustainable concrete production.",
+      "zh": "电气化，又比如让混凝土生产更可持续。",
+      "note": "sustainable 在此表示降低相关环境影响的目标，不等于已无排放。",
+      "vocabs": [
+        {
+          "word": "sustainable concrete production",
+          "meaning": "更可持续的混凝土生产",
+          "example": "The conference included a session on sustainable concrete production."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "startMs": 279019,
+      "endMs": 285939,
+      "en": "The opportunities for improvement are almost limitless and human ingenuity can run wild.",
+      "zh": "可改进的地方似乎数不胜数，人类的创造力也可以尽情发挥。",
+      "note": "for 引出机会的用途；almost limitless 是作者用来强调潜力的说法。",
+      "vocabs": [
+        {
+          "word": "opportunities for improvement",
+          "meaning": "改进的机会；改进空间",
+          "example": "The inspection revealed several opportunities for improvement."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "startMs": 285939,
+      "endMs": 292580,
+      "en": "But we know that increasing efficiency alone will not be enough, mostly for three reasons.",
+      "zh": "不过，我们知道光提高效率还不够，主要有三个原因。",
+      "note": "alone 后置限制方式，强调还需考虑其他影响。",
+      "vocabs": [
+        {
+          "word": "increasing efficiency alone",
+          "meaning": "单靠提高效率",
+          "example": "The report argues that increasing efficiency alone will not solve the problem."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "startMs": 292580,
+      "endMs": 295580,
+      "en": "One, direct rebound effects.",
+      "zh": "第一，直接反弹效应。",
+      "note": "指同一项服务变省后，使用量可能上升，抵消节约量的一部分；幅度随情境而变。",
+      "vocabs": [
+        {
+          "word": "direct rebound effects",
+          "meaning": "直接反弹效应",
+          "example": "The economics class discussed direct rebound effects with a simple example."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 295620,
+      "endMs": 299460,
+      "en": "This means that once something becomes more efficient, it's used more.",
+      "zh": "也就是说，一样东西变得更高效之后，有时反而会用得更多。",
+      "note": "become 加比较级表示变化；原片用一般现在时概括，但使用增加并非每次都会发生。",
+      "vocabs": [
+        {
+          "word": "becomes more efficient",
+          "meaning": "变得更高效",
+          "example": "When the process becomes more efficient, check whether demand changes too."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "startMs": 299460,
+      "endMs": 304580,
+      "en": "And so overall, the increased efficiency does not lead to a reduction as impressive",
+      "zh": "结果是，即使效率提高了，实际的能耗降幅也可能没有",
+      "note": "increased 修饰 efficiency，指改善后的效率；用量变动往往只抵消部分预期节约，也可能程度不同。",
+      "vocabs": [
+        {
+          "word": "the increased efficiency",
+          "meaning": "提高后的效率",
+          "example": "The report measured the increased efficiency over three months."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 304580,
+      "endMs": 306260,
+      "en": "as you would first think.",
+      "zh": "你一开始想象的那么大。",
+      "note": "与上一条的 as impressive 连读；would 在这里描述读者可能的初步预期。",
+      "vocabs": [
+        {
+          "word": "as you would first think",
+          "meaning": "如你起初所想",
+          "example": "The route isn't as direct as you would first think."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 306260,
+      "endMs": 309939,
+      "en": "Or worse, sometimes more efficiency can lead people to use",
+      "zh": "更糟的是，有时提高效率反而会让人",
+      "note": "这条字幕的后半句在接缝处不完整；此处保留转折，不先断定具体结果。",
+      "vocabs": [
+        {
+          "word": "more efficiency",
+          "meaning": "更高的效率",
+          "example": "More efficiency can leave time for careful proofreading."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "startMs": 310000,
+      "endMs": 316879,
+      "en": "more of a resource, not less. When planes became more fuel-efficient, ticket prices decreased",
+      "zh": "多用而不是少用某种资源。影片举例说，飞机变得更省油后，票价曾随之下降，",
+      "note": "fuel-efficient 强调每单位活动耗油较少；需求可能回升是反弹效应的例子，但机票价格还受供需、竞争等多种因素影响。",
+      "vocabs": [
+        {
+          "word": "became more fuel-efficient",
+          "meaning": "变得更省油；燃油效率提高",
+          "example": "The city buses became more fuel-efficient after the fleet was renewed."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 316879,
+      "endMs": 322480,
+      "en": "and more people started to travel by plane. So making things more efficient does not",
+      "zh": "也有更多人选择乘飞机出行。因此，提升效率并不",
+      "note": "by 后接交通方式时通常不用冠词；原句用这个出行例子说明成本下降后用量可能增加。",
+      "vocabs": [
+        {
+          "word": "travel by plane",
+          "meaning": "乘飞机出行",
+          "example": "The group decided to travel by plane for the last leg."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "startMs": 322480,
+      "endMs": 327679,
+      "en": "automatically mean less energy use in total. It might have the opposite effect.",
+      "zh": "必然意味着总用能量更少。甚至可能适得其反。",
+      "note": "effect 是结果或影响，opposite 表示方向相反；might 说明总量上升是可能性而非效率改进的必然结果。",
+      "vocabs": [
+        {
+          "word": "the opposite effect",
+          "meaning": "相反的效果",
+          "example": "The longer introduction had the opposite effect and made the talk harder to follow."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "startMs": 328960,
+      "endMs": 334879,
+      "en": "2. Indirect rebound effects. Sometimes when you save money on a thing that's become more",
+      "zh": "第二，间接反弹效应。有时，一件东西变得更",
+      "note": "indirect 指反弹来自把节约的资源转向了其他活动，而非直接多用原本的东西；下一条接完整条件。",
+      "vocabs": [
+        {
+          "word": "Indirect rebound effects",
+          "meaning": "间接反弹效应",
+          "example": "The economics class discussed “Indirect rebound effects” after reviewing the example."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "startMs": 334959,
+      "endMs": 339919,
+      "en": "efficient, you might spend it elsewhere. For example, if you buy a more fuel-efficient car,",
+      "zh": "高效，你省了钱，却可能在别处把钱花掉。比如买了一辆更省油的汽车，",
+      "note": "might 表示可能性，it 指前文省下的钱；elsewhere 是“在别处”，这里指改花在其他项目上。",
+      "vocabs": [
+        {
+          "word": "you might spend it elsewhere",
+          "meaning": "你可能把它花在别处",
+          "example": "If you save part of your allowance, you might spend it elsewhere."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "startMs": 339919,
+      "endMs": 345119,
+      "en": "you save money on fuel and end up with extra funds in your bank account that you might spend",
+      "zh": "油钱省下来，账户里便多出一笔你可能会拿去",
+      "note": "end up with 后接最后得到的事物；extra funds 指节省后多出来可支配的资金。",
+      "vocabs": [
+        {
+          "word": "end up with",
+          "meaning": "最后得到；结果手上有……",
+          "example": "If both stores send a replacement, we might end up with two lamps."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "startMs": 345119,
+      "endMs": 351120,
+      "en": "on a vacation and take a flight with. So in the end, you might actually emit more CO2,",
+      "zh": "度假和坐飞机的钱。结果，即便换了车，你最后的二氧化碳排放反而可能更多，",
+      "note": "in the end 强调整个过程的最终结果；个人总排放是否上升还取决于钱实际花到哪里。",
+      "vocabs": [
+        {
+          "word": "in the end",
+          "meaning": "最终；到头来",
+          "example": "In the end, we chose the simpler design."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "startMs": 351120,
+      "endMs": 358799,
+      "en": "despite getting a more efficient car. 3. And lastly, the more you optimize for efficiency,",
+      "zh": "尽管车更省油。第三，也是最后一点：你越是追求效率优化，",
+      "note": "optimize for 指把某一方面作为优化目标；the more 和下一条的 the harder 构成“越……越……”。",
+      "vocabs": [
+        {
+          "word": "optimize for efficiency",
+          "meaning": "以效率为目标进行优化",
+          "example": "The designers had to optimize for efficiency without making the controls harder to use."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "startMs": 358799,
+      "endMs": 363679,
+      "en": "the harder and more expensive it becomes to get more efficient. So over time,",
+      "zh": "要再提高一点效率就越难，代价也越高。因此随着时间推移，",
+      "note": "两个比较级并列，承接上文的 the more；这里是收益递减的概括，不排除新技术带来跃升。",
+      "vocabs": [
+        {
+          "word": "the harder and more expensive it becomes",
+          "meaning": "事情就越难、代价越高",
+          "example": "The farther we move the event from the station, the harder and more expensive it becomes to get there."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 363679,
+      "endMs": 369600,
+      "en": "the return on investment slows down. And with many technologies, we are already pretty efficient.",
+      "zh": "投资带来的回报增幅放缓，而许多技术的效率已经相当高了。",
+      "note": "此处说为额外节能投入资源时能获得多少增益，并非给出投资收益率或理财建议。",
+      "vocabs": [
+        {
+          "word": "the return on investment",
+          "meaning": "投资回报；投入带来的收益",
+          "example": "The committee considered the return on investment before buying a new printer."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "startMs": 370560,
+      "endMs": 375039,
+      "en": "But regardless of how efficient we make our economies, as long as we need at least",
+      "zh": "不过，无论经济活动的效率提到多高，只要我们还需要",
+      "note": "regardless of 后可接 how 引导的从句，表示不受某个程度左右；下一条含供能结构这一前提。",
+      "vocabs": [
+        {
+          "word": "regardless of how efficient",
+          "meaning": "无论效率有多高",
+          "example": "Regardless of how efficient the meeting is, we still need time for questions."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 375039,
+      "endMs": 382239,
+      "en": "some energy sourced from fossil fuels, we still have emissions. Efficiency alone will not bring them to zero.",
+      "zh": "一些能源，而供能仍然依赖高碳来源，就还会有排放。单靠能效提升，不能实现零碳。",
+      "note": "alone 限定效率是唯一手段；持续排放的判断以仍有高碳能源等为前提，不是说使用任何能源一定排放同样多。",
+      "vocabs": [
+        {
+          "word": "Efficiency alone",
+          "meaning": "单靠效率；仅靠提高能效",
+          "example": "Efficiency alone cannot fix a badly designed schedule."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "startMs": 383120,
+      "endMs": 390240,
+      "en": "This brings us to our last factor. 4. CO2 emissions per energy unit used",
+      "zh": "这就到了最后一个因素：第四，每使用一单位能源所产生的二氧化碳排放。",
+      "note": "per 表示逐单位计算；在该分解框架里说的是能源的碳强度，不是全球排放总量。",
+      "vocabs": [
+        {
+          "word": "per energy unit used",
+          "meaning": "每使用一单位能源",
+          "example": "The chart puts the costs in dollars per energy unit used."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "startMs": 390239,
+      "endMs": 397119,
+      "en": "This is the carbon intensity of energy: the CO2 released",
+      "zh": "也就是能源碳强度，衡量的是",
+      "note": "released 是后置分词，说明被排入环境的 CO₂；这里的比率应与泛指总排放的绝对“碳足迹”区分开。",
+      "vocabs": [
+        {
+          "word": "CO2 released",
+          "meaning": "排放的二氧化碳",
+          "example": "The report compares the CO2 released under two assumptions."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "startMs": 397119,
+      "endMs": 402959,
+      "en": "per energy unit generated. For example, coal plants release much, much more CO2 than solar",
+      "zh": "每生产一单位能源排多少二氧化碳。比如按单位发电量比较，燃煤发电的二氧化碳排放就远高于太阳能",
+      "note": "generated 修饰 energy unit；煤电运营燃烧与太阳能运营的排放差别显著，生命周期比较还要统一范围，不能把太阳能的全周期排放说成绝对为零。",
+      "vocabs": [
+        {
+          "word": "per energy unit generated",
+          "meaning": "每生产一单位能源",
+          "example": "The table gives maintenance costs per energy unit generated."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "startMs": 402959,
+      "endMs": 409199,
+      "en": "power per unit of energy. This relationship is crystal clear. The more fossil fuels we burn,",
+      "zh": "发电。这个关系很清楚：化石燃料烧得越多，",
+      "note": "这是用水晶清澈作比喻；the more 接下一条的 the higher，说明其他条件相近时的关系。",
+      "vocabs": [
+        {
+          "word": "crystal clear",
+          "meaning": "非常明白；一清二楚",
+          "example": "The chair's instructions were crystal clear."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 409199,
+      "endMs": 415039,
+      "en": "the higher the CO2 output. Reducing fossil fuel use is the greatest lever identified in the film.",
+      "zh": "二氧化碳排放就越高。按影片的观点，减少化石燃料使用，是人类当时手上影响最大的减排杠杆。",
+      "note": "lever 在此比喻有助于撬动结果的做法；重点是减少化石燃料使用，不是承诺某一个政策一定奏效。",
+      "vocabs": [
+        {
+          "word": "the greatest lever",
+          "meaning": "影响最大的杠杆；最有力的着力点",
+          "example": "The director saw better lighting as the greatest lever for improving the room."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 415680,
+      "endMs": 421280,
+      "en": "Of course, it's impossible to shut down coal and oil overnight without throwing society into chaos.",
+      "zh": "当然，影片认为，要是不想让社会陷入混乱，就不可能一夜停掉煤炭和石油。",
+      "note": "overnight 在政策讨论中常夸张地表示迅速完成，并非精确的一晚；本句是影片对转型节奏的看法。",
+      "vocabs": [
+        {
+          "word": "overnight",
+          "meaning": "一夜之间；极短时间内",
+          "example": "The team won't be able to change the whole layout overnight."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 422160,
+      "endMs": 426880,
+      "en": "But the reality is that we're not doing nearly enough to keep fossil fuels in the ground",
+      "zh": "但影片也认为，为了让化石燃料留在地下，",
+      "note": "keep + 宾语 + 位置短语强调维持状态；not nearly enough 表示远远不够，是作者的评价。",
+      "vocabs": [
+        {
+          "word": "keep fossil fuels in the ground",
+          "meaning": "让化石燃料留在地下；不再开采",
+          "example": "The policy debate includes proposals to keep fossil fuels in the ground."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 426880,
+      "endMs": 433200,
+      "en": "and use lower carbon alternatives. We need to do two things to speed the transition away from",
+      "zh": "并改用低碳方案，我们所做的还远远不够。要加快摆脱",
+      "note": "lower 是比较级，意味着相对于别的方案更低，不保证没有排放；transition away from 表示逐步摆脱。",
+      "vocabs": [
+        {
+          "word": "lower carbon alternatives",
+          "meaning": "碳排放较低的替代方案",
+          "example": "The panel compared several lower carbon alternatives."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 433200,
+      "endMs": 439280,
+      "en": "fossil fuels. First, we need to use the real leverage we have today with today's technology.",
+      "zh": "化石燃料，需要做两件事。第一，善用当时已有技术能带来的实际影响。",
+      "note": "with 表示利用的手段；today's 以原视频发布时为参照，不是现在技术与政策的实时清单。",
+      "vocabs": [
+        {
+          "word": "with today's technology",
+          "meaning": "凭当时已有的技术",
+          "example": "The team asked what it could do with today's technology."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 440240,
+      "endMs": 445199,
+      "en": "There are a lot of things we can do extremely quickly. We can leave nuclear power plants",
+      "zh": "作者认为，有不少事可以很快做。例如，可以让核电站",
+      "note": "leave 在这里不是离开，而是使某物维持某种状态；补足状态的 online longer 在下一条。",
+      "vocabs": [
+        {
+          "word": "leave nuclear power plants",
+          "meaning": "让核电站保持……",
+          "example": "The policy paper asks whether to leave nuclear power plants online for longer."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 445199,
+      "endMs": 450639,
+      "en": "online longer. We can cut subsidies to the fossil fuel industry and funnel them into",
+      "zh": "继续运行久一些，或者削减化石燃料行业的补贴，把这笔钱转向",
+      "note": "cut 在财政语境表示削减额度；句中是作者举的政策例子，是否采用及执行条件因地区而异。",
+      "vocabs": [
+        {
+          "word": "cut subsidies",
+          "meaning": "削减补贴",
+          "example": "The fictional council decided to cut subsidies for the old rail line."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 450639,
+      "endMs": 456159,
+      "en": "renewables. We can price carbon emissions harshly and increase the price each year",
+      "zh": "可再生能源。也可以设置较高的碳价，并逐年提高，",
+      "note": "each year 表示每一年；这里是影片建议讨论的碳定价方式，不是对任何地区法律或收费的现行说明。",
+      "vocabs": [
+        {
+          "word": "increase the price each year",
+          "meaning": "逐年提高价格",
+          "example": "The board chose not to increase the price each year."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 456159,
+      "endMs": 459520,
+      "en": "to create strong incentives for the world's industries to transition.",
+      "zh": "给各地产业足够的动力去转型。",
+      "note": "incentive 指能促使某种行为的好处或条件；to transition 指激励所针对的行动，不意味着转型一定成功。",
+      "vocabs": [
+        {
+          "word": "create strong incentives",
+          "meaning": "形成强有力的激励",
+          "example": "The school hopes to create strong incentives for students to return books on time."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 460560,
+      "endMs": 464879,
+      "en": "We can enforce strict standards for energy efficiency and for any type of",
+      "zh": "也可以对能效以及各种……制定并执行严格标准。",
+      "note": "enforce 强调执行，而不仅是发布；能效之外的另一类对象接下条，译文暂留续句。",
+      "vocabs": [
+        {
+          "word": "enforce strict standards",
+          "meaning": "执行严格标准",
+          "example": "The tournament organizers enforce strict standards for equipment."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 465000,
+      "endMs": 471160,
+      "en": "new construction. We can phase out fossil fuel vehicles. Next, we also need to",
+      "zh": "新建项目。也可以逐步淘汰化石燃料汽车。接下来，我们还得",
+      "note": "phase out 强调分阶段停止使用或生产，不是立刻禁用；开头 new construction 承接上句。",
+      "vocabs": [
+        {
+          "word": "phase out fossil fuel vehicles",
+          "meaning": "逐步淘汰化石燃料汽车",
+          "example": "The agency plans to phase out fossil fuel vehicles in its own fleet."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "startMs": 471160,
+      "endMs": 477179,
+      "en": "invent new and better technology. Without new technologies and innovation, it will",
+      "zh": "发明更好的新技术。按作者 2020 年的看法，如果没有新技术和创新，就",
+      "note": "invent 强调创造新事物，和改进既有产品的 improve 不同；下面是作者当时对创新必要性的判断。",
+      "vocabs": [
+        {
+          "word": "invent new and better technology",
+          "meaning": "发明更好的新技术",
+          "example": "The engineers hope to invent new and better technology for quieter trains."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "startMs": 477179,
+      "endMs": 481500,
+      "en": "be hard to reach net-zero CO2 emissions, be it from technologies",
+      "zh": "无法实现全球二氧化碳净零排放。创新可以来自各种技术，",
+      "note": "be it… 是引出不同情形的凝练用法。净零指排放量与移除量相抵，和所有活动完全不产生排放不同。",
+      "vocabs": [
+        {
+          "word": "be it from technologies",
+          "meaning": "无论是来自哪些技术",
+          "example": "We welcome a better solution, be it from technologies already in use or from a new idea."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "startMs": 481500,
+      "endMs": 485359,
+      "en": "like carbon capture or a new generation of nuclear power plants to",
+      "zh": "从碳捕集、新一代核电站，到",
+      "note": "a new generation of 用于指更新的一类产品或技术；这些都是原片举例，不是保证可行的单一路线。",
+      "vocabs": [
+        {
+          "word": "a new generation of nuclear power plants",
+          "meaning": "新一代核电站",
+          "example": "The report compares several concepts for a new generation of nuclear power plants."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "startMs": 485359,
+      "endMs": 489900,
+      "en": "new batteries that revolutionize the energy storage from renewables. But",
+      "zh": "能显著改进可再生能源储存方式的新型电池。不过，",
+      "note": "renewables 泛指可再生能源；revolutionize 表示重大变革，是影片对潜力的强调。",
+      "vocabs": [
+        {
+          "word": "energy storage from renewables",
+          "meaning": "可再生能源产生的能量的储存",
+          "example": "The panel examined different approaches to energy storage from renewables."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 489900,
+      "endMs": 497300,
+      "en": "innovation takes time, years and decades, and we don't have this time. Every year",
+      "zh": "创新需要时间，几年乃至几十年，而我们等不起。每一年，",
+      "note": "take time 表示需要一段过程；后面的 years and decades 强调不同创新成熟的时间尺度很长。",
+      "vocabs": [
+        {
+          "word": "innovation takes time",
+          "meaning": "创新需要时间",
+          "example": "The team learned that innovation takes time."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 497300,
+      "endMs": 501460,
+      "en": "we keep adding more carbon to the atmosphere. This means we can't keep",
+      "zh": "我们都在继续向大气排放更多的碳。这意味着，我们不能继续",
+      "note": "keep 加 -ing 表示持续行为；这里说每年新增排放及其累积的影响，不是把每年排放和大气总量混为一谈。",
+      "vocabs": [
+        {
+          "word": "adding more carbon to the atmosphere",
+          "meaning": "往大气中增加更多的碳",
+          "example": "The model compares different rates of adding more carbon to the atmosphere."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 501460,
+      "endMs": 506140,
+      "en": "relying on innovation alone. We need to find ways to reduce emissions today",
+      "zh": "只依靠创新。我们要用现在就能用的办法减少排放，",
+      "note": "alone 限定“单靠”，并不是否定创新；本句和下一条的 while 构成两条行动同时推进。",
+      "vocabs": [
+        {
+          "word": "relying on innovation alone",
+          "meaning": "仅仅依赖创新",
+          "example": "The planners warned against relying on innovation alone."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 506140,
+      "endMs": 510900,
+      "en": "while we invent what we will need in the future. The less fossil fuel we",
+      "zh": "同时研发未来需要的技术。未来几年里，我们烧的化石燃料越少，",
+      "note": "what 引导宾语从句，指将来需要的技术；while 此处强调与今天减排并行。",
+      "vocabs": [
+        {
+          "word": "invent what we will need in the future",
+          "meaning": "发明未来将需要的东西",
+          "example": "The lab is trying to invent what we will need in the future."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "startMs": 510900,
+      "endMs": 514820,
+      "en": "burn over the next few years, the more time we give innovation to catch",
+      "zh": "就越能为创新成熟争取时间。",
+      "note": "与上一条 The less 连读构成“越少……越多……”；catch up 跨到下一条，借拟人表示技术追上需要。",
+      "vocabs": [
+        {
+          "word": "the more time we give innovation",
+          "meaning": "就越能为创新争取时间",
+          "example": "The sooner we start the trials, the more time we give innovation to prove useful."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "startMs": 514820,
+      "endMs": 519060,
+      "en": "up. The more low carbon energy infrastructure we build today, the",
+      "zh": "今天建成的低碳能源基础设施越多，",
+      "note": "作前置定语时也常写作 low-carbon；本句的 the more 与后句配对。",
+      "vocabs": [
+        {
+          "word": "low carbon energy infrastructure",
+          "meaning": "低碳能源基础设施",
+          "example": "The proposal prioritizes low carbon energy infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "startMs": 519060,
+      "endMs": 524340,
+      "en": "more we can compensate for economic growth and the people born today. The",
+      "zh": "就越有机会抵消经济增长和人口增加原本可能带来的额外排放。",
+      "note": "compensate for 此处指抵消增长伴随的排放压力，不是补偿人口出生，也不是说经济成长必定增加排放。",
+      "vocabs": [
+        {
+          "word": "compensate for economic growth",
+          "meaning": "抵消经济增长带来的影响",
+          "example": "The planners asked whether better transit could compensate for economic growth in the region."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "startMs": 524340,
+      "endMs": 528740,
+      "en": "more coal power plants in construction we stop from being finished, the more CO2",
+      "zh": "让越多在建燃煤电厂不再建成投运，我们就越有机会避免相应的二氧化碳排放。",
+      "note": "仍是 the more… the more…；避免排放多少要看替代电源和运行时长，年度排放量也不同于多年累积排放。",
+      "vocabs": [
+        {
+          "word": "the more CO2",
+          "meaning": "就越多的二氧化碳",
+          "example": "The more coal the model burns, the more CO2 it adds to the atmosphere."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "startMs": 528740,
+      "endMs": 533780,
+      "en": "we save. Neither innovation nor the alternatives we're using today alone",
+      "zh": "无论是创新，还是今天正在用的替代方案，单靠其中一项，",
+      "note": "neither A nor B 并列否定；alone 是关键限定，指没有哪一项能独力解决，而不是说两项都没有用。",
+      "vocabs": [
+        {
+          "word": "Neither innovation nor the alternatives",
+          "meaning": "既非创新，也非替代方案",
+          "example": "Neither innovation nor the alternatives on the table will suffice by itself."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "startMs": 533780,
+      "endMs": 538500,
+      "en": "can solve rapid climate change. But innovation together with a decisive",
+      "zh": "都解决不了气候快速变化。但如果一边创新，一边果断",
+      "note": "together with 强调结合，不是二选一；后面以 move 补齐另一项行动。",
+      "vocabs": [
+        {
+          "word": "innovation together with",
+          "meaning": "创新与……相结合",
+          "example": "The project needs innovation together with careful testing."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "startMs": 538500,
+      "endMs": 542820,
+      "en": "move away from fossil fuels where it's possible today could do it.",
+      "zh": "在今天可行的领域逐步摆脱化石燃料，就有可能做到。",
+      "note": "move away from 常比喻改变依赖或做法；where it's possible today 限定范围，could 说明不是保证。",
+      "vocabs": [
+        {
+          "word": "move away from fossil fuels",
+          "meaning": "摆脱对化石燃料的依赖",
+          "example": "The city discussed how to move away from fossil fuels in its public buildings."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "startMs": 542820,
+      "endMs": 547900,
+      "en": "Solving climate change will be complicated. We have to account for the",
+      "zh": "应对气候变化并不简单。我们得把",
+      "note": "account for 可指解释，也可指把某因素纳入考虑；本句是后一义，因素接下一条。",
+      "vocabs": [
+        {
+          "word": "We have to account for",
+          "meaning": "我们得考虑到……",
+          "example": "We have to account for travel time when we set the schedule."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "startMs": 548380,
+      "endMs": 552580,
+      "en": "needs of billions of people and the reality that right now society runs",
+      "zh": "几十亿人的需求，以及当时社会运转",
+      "note": "billions of 表示数量级；本句引出作者对政策可行性的两个约束，而不是宣布固定成本。",
+      "vocabs": [
+        {
+          "word": "needs of billions of people",
+          "meaning": "几十亿人的需求",
+          "example": "The course considers the needs of billions of people who rely on public infrastructure."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "startMs": 552580,
+      "endMs": 558100,
+      "en": "mostly on fossil fuels. This will not change overnight, but it needs to",
+      "zh": "仍主要靠化石燃料的现实都考虑进去。这不会一夜改变，却需要",
+      "note": "overnight 常比喻变化非常快；this 回指对化石燃料的依赖，属于作者对转型难度的判断。",
+      "vocabs": [
+        {
+          "word": "This will not change overnight",
+          "meaning": "这不会一夜之间改变",
+          "example": "This will not change overnight, even with a clear plan."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "startMs": 558100,
+      "endMs": 565540,
+      "en": "change as quickly as possible. And it is still very much possible. We'll look",
+      "zh": "尽快改变。按作者看法，这仍然完全有可能。接下来他们还会",
+      "note": "as + 副词 + as possible 表示在现有条件下尽量达到某个程度，不给出具体政策或期限。",
+      "vocabs": [
+        {
+          "word": "as quickly as possible",
+          "meaning": "尽可能快地",
+          "example": "We tried to finish the repairs as quickly as possible."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "startMs": 565540,
+      "endMs": 569180,
+      "en": "at different aspects of climate change and how to solve it in more videos.",
+      "zh": "用更多视频探讨气候变化的不同方面，以及有哪些应对办法。",
+      "note": "aspect 指一个问题的侧面；in more videos 是原片当时的内容预告。",
+      "vocabs": [
+        {
+          "word": "different aspects of climate change",
+          "meaning": "气候变化的不同方面",
+          "example": "The exhibition presents different aspects of climate change."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "startMs": 569180,
+      "endMs": 573620,
+      "en": "Let us know what kind of stuff you want to know more about here on",
+      "zh": "如果还想进一步了解什么，创作者请大家当时在",
+      "note": "stuff 是口语不可数名词；about 留在从句末尾，和 what kind of stuff 相连。",
+      "vocabs": [
+        {
+          "word": "what kind of stuff you want to know more about",
+          "meaning": "还想进一步了解哪类事情",
+          "example": "Tell us what kind of stuff you want to know more about at the next workshop."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "startMs": 573620,
+      "endMs": 578480,
+      "en": "YouTube or join us in our subreddit. This video is part of a series about",
+      "zh": "YouTube 或他们的 Reddit 社区留言。原片是气候变化系列的",
+      "note": "part of 表示隶属关系；join us 是当时片尾给观众的邀请，不是本课程要求采取的行动。",
+      "vocabs": [
+        {
+          "word": "part of a series",
+          "meaning": "某个系列的一部分",
+          "example": "The documentary is part of a series on transport history."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "startMs": 578480,
+      "endMs": 582980,
+      "en": "climate change supported by Breakthrough Energy, a coalition founded by Bill Gates",
+      "zh": "一集，系列在当时获得了由比尔·盖茨创立的 Breakthrough Energy 联盟支持。",
+      "note": "founded by 是过去分词短语，补充说明联盟由谁创立；赞助关系按 2020 年原片披露转述。",
+      "vocabs": [
+        {
+          "word": "a coalition founded by Bill Gates",
+          "meaning": "由比尔·盖茨创立的联盟",
+          "example": "The archive describes the initiative as a coalition founded by Bill Gates."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "startMs": 582980,
+      "endMs": 586820,
+      "en": "that's working to expand clean energy investment and support the innovations",
+      "zh": "据当时介绍，该联盟致力于扩大清洁能源投资，并支持相关创新，",
+      "note": "expand 表示扩大规模，investment 指资金投入；这不是对当前项目或成效的核实。",
+      "vocabs": [
+        {
+          "word": "expand clean energy investment",
+          "meaning": "扩大清洁能源投资",
+          "example": "The historical briefing explained a plan to expand clean energy investment."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "startMs": 586820,
+      "endMs": 591100,
+      "en": "that will lead the world to net zero carbon emissions. Also a special",
+      "zh": "希望借此推动全球实现碳净零排放。片尾也特别",
+      "note": "net zero 指净排放为零，不等于完全没有排放；will lead 是赞助介绍中的目标表述，而非我们保证结果。",
+      "vocabs": [
+        {
+          "word": "net zero carbon emissions",
+          "meaning": "碳净零排放",
+          "example": "The policy document sets a goal of net zero carbon emissions."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "startMs": 591100,
+      "endMs": 594580,
+      "en": "thanks to the team at Our World in Data for helping us out with data",
+      "zh": "感谢 Our World in Data 团队提供数据",
+      "note": "help someone out 表示在需要时搭把手；with 说明所提供帮助的方面。",
+      "vocabs": [
+        {
+          "word": "helping us out with data",
+          "meaning": "在数据方面给我们帮忙",
+          "example": "Thanks for helping us out with data before the presentation."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "startMs": 594580,
+      "endMs": 597259,
+      "en": "and research.",
+      "zh": "和研究支持。",
+      "note": "research 在此通常作不可数名词；上一条 data 和本条 research 由 and 并列，都是当时创作者感谢的事项。",
+      "vocabs": [
+        {
+          "word": "research",
+          "meaning": "研究；资料查证",
+          "example": "The team spent several weeks on research."
+        }
+      ]
+    }
+  ],
+  "titleZh": "阻止气候变化已经太晚了吗？答案没那么简单",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "能源与环境",
+  "publishedAt": "2020-09-29",
+  "importedAt": "2026-12-21T02:11:12+08:00"
+}
