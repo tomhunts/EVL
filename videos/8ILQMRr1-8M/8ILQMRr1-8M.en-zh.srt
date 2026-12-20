@@ -1,0 +1,94 @@
+1
+00:00:00,000 --> 00:00:04,740
+AI can literally lend you a hand, but hands are complicated.
+AI 真的能「借」你一只手，不过，手可没那么简单。
+
+2
+00:00:04,740 --> 00:00:09,179
+If your hand were a video game character, you'd need 27 buttons to control it.
+如果你的手是个游戏角色，你得用二十七个按键来控制它。
+
+3
+00:00:09,179 --> 00:00:12,700
+Millions of possible button combinations need to be translated to a robotic hand in real
+数百万种可能的按键组合，需要实时转换成机器手能执行的动作，
+
+4
+00:00:12,700 --> 00:00:15,060
+time with as little delay as possible.
+而且延迟要尽可能小。
+
+5
+00:00:15,060 --> 00:00:18,800
+So for the past 60 years, researchers have basically been working through one combination
+过去六十年，按片中的说法，研究人员基本上都在一次处理一种动作组合，
+
+6
+00:00:18,800 --> 00:00:19,800
+at a time.
+一种一种地推进。
+
+7
+00:00:19,800 --> 00:00:22,379
+AI comes in handy by speeding up the process.
+AI 这时候就派上用场了，它可以加快这个过程。
+
+8
+00:00:22,379 --> 00:00:25,800
+Learning the move set from a healthy hand and adapting it to a robotic hand is much
+从健侧手上学习一组动作，再把这些动作适配到机器手上，
+
+9
+00:00:25,800 --> 00:00:27,000
+faster now.
+现在快得多了。
+
+10
+00:00:27,000 --> 00:00:28,620
+So how does it work?
+它是怎么运作的？
+
+11
+00:00:28,620 --> 00:00:32,140
+What you need is one healthy hand to wear a data glove, and a microchip riddled with
+片中的研究方案让健侧手戴上数据手套，并用一枚配有多个
+
+12
+00:00:32,140 --> 00:00:35,140
+a bunch of electrical sensors in your residual limb.
+电传感器的微型芯片，在残肢处采集信号。
+
+13
+00:00:35,140 --> 00:00:38,200
+Many of the movements of your hand are made in tandem with muscles in the rest of your
+手的很多动作都会与手臂其他部位的肌肉活动同步，
+
+14
+00:00:38,200 --> 00:00:39,200
+arm.
+也就是说，动作不只涉及手本身。
+
+15
+00:00:39,200 --> 00:00:42,700
+When you try to move your missing hand, the sensors on the chip read these movements
+当你试着活动已经缺失的手时，芯片上的传感器会读取相关信号，
+
+16
+00:00:42,700 --> 00:00:44,820
+and send them to a machine learning algorithm.
+再把它们传给机器学习算法。
+
+17
+00:00:44,820 --> 00:00:49,179
+After an initial training phase, it can translate these signals into moving a robotic
+经过初步训练后，算法就能把这些信号转换为动作，驱动一只机器
+
+18
+00:00:49,179 --> 00:00:51,859
+hand that's connected via Bluetooth.
+手，片中这只手通过蓝牙连接。
+
+19
+00:00:51,859 --> 00:00:52,939
+And just like that...
+就这么一来……
