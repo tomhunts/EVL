@@ -1,0 +1,2608 @@
+{
+  "format": "videolab/1",
+  "videoId": "isdLel273rQ",
+  "title": "The Paradox of an Infinite Universe",
+  "url": "https://www.youtube.com/watch?v=isdLel273rQ",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 12000,
+      "en": "Is the universe infinite? Does it have an edge? And if so, what would you see if you went there?",
+      "zh": "宇宙是无限的吗？它有边缘吗？如果有，到了那里会看到什么？",
+      "note": "so 代替上一问「有边缘」的肯定答案；would 用在设想中。",
+      "vocabs": [
+        {
+          "word": "And if so",
+          "meaning": "而如果真是这样",
+          "example": "Is the shop open, and if so, when does it close?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 12000,
+      "endMs": 19000,
+      "en": "Today we know that the universe had a beginning 14 billion years ago and that it's been expanding ever since.",
+      "zh": "根据今天的宇宙学模型，宇宙大约在一百四十亿年前开始演化，此后一直在膨胀。",
+      "note": "现在完成进行时强调延续；年份是片中的约数，不用于断言模型适用范围之外发生过什么。",
+      "vocabs": [
+        {
+          "word": "been expanding ever since",
+          "meaning": "自那以后一直在膨胀",
+          "example": "The garden has been expanding ever since the first beds were planted."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 19000,
+      "endMs": 25000,
+      "en": "But something that's expanding should also have an edge, right? Well, it sort of does.",
+      "zh": "可一个正在膨胀的东西照理该有边缘，对吧？嗯，某种意义上是有的。",
+      "note": "does 代替 has an edge；sort of 保留界限的特殊含义，不承诺有一道物理墙。",
+      "vocabs": [
+        {
+          "word": "it sort of does",
+          "meaning": "某种意义上是的",
+          "example": "Does the shortcut save time? It sort of does."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 25000,
+      "endMs": 34000,
+      "en": "Information can't travel faster than light. That means that we can only see parts of the universe whose light has had time to reach us in the last 14 billion years.",
+      "zh": "信息不能比光传得更快。也就是说，按这段简化解释，我们只看得到那些发来的光在约一百四十亿年内来得及抵达我们的区域。",
+      "note": "这里讲信号可达性；光的飞行时间不能简单换成发光物体当前距离，因为宇宙在膨胀。",
+      "vocabs": [
+        {
+          "word": "has had time to reach us",
+          "meaning": "有足够时间抵达我们",
+          "example": "The first letter has had time to reach us."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 34000,
+      "endMs": 40000,
+      "en": "When we look outwards, what we see is a sphere centered on us, the observable universe.",
+      "zh": "往外看，我们所能观测的范围像一颗以我们为中心的球：可观测宇宙。",
+      "note": "球心指观测者的位置；不表示我们是整个宇宙的物理中心。",
+      "vocabs": [
+        {
+          "word": "the observable universe",
+          "meaning": "可观测宇宙",
+          "example": "The diagram distinguishes the observable universe from the universe as a whole."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 40000,
+      "endMs": 52000,
+      "en": "But it gets a tad more complicated. Because the universe has been expanding, we know that the most far away things whose light we can see are actually 45 billion light years from us right now.",
+      "zh": "但情况稍微更复杂。宇宙一直在膨胀，因此按片中使用的模型，那些可见光最遥远来源的现在距离，实际上约为四百五十亿光年。",
+      "note": "a tad 是口语的一点点；right now 指换算到当前宇宙时刻的模型距离，不是光在途中走的时间。",
+      "vocabs": [
+        {
+          "word": "a tad more complicated",
+          "meaning": "稍微更复杂一点",
+          "example": "The second route is a tad more complicated."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 52000,
+      "endMs": 58000,
+      "en": "So the observable universe is a sphere with a radius of 45 billion light years.",
+      "zh": "所以，片中把可观测宇宙描绘成一个半径约四百五十亿光年的球。",
+      "note": "半径是从中心到外缘的距离，不是直径；数值是片中近似。",
+      "vocabs": [
+        {
+          "word": "a radius of",
+          "meaning": "半径为……",
+          "example": "The search covered a circle with a radius of two kilometers."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 58000,
+      "endMs": 63000,
+      "en": "It contains around 200 billion galaxies, each with hundreds of billions of stars.",
+      "zh": "按影片的估计，里面有约两千亿个星系，旁白把其中的恒星数量概括为每个星系数千亿颗。",
+      "note": "around 标近似；星系数量估计依模型和观测口径而变，单个星系的恒星数差异也很大。",
+      "vocabs": [
+        {
+          "word": "around 200 billion galaxies",
+          "meaning": "大约两千亿个星系",
+          "example": "The old display used around 200 billion galaxies as an illustrative figure."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 63000,
+      "endMs": 70000,
+      "en": "So for us, there is an edge. We're looking at the past until there is just no past left.",
+      "zh": "所以对我们而言，可观测范围确实有个边缘。望得越远，就越像在看过去，直到再也看不到更早的部分。",
+      "note": "光到达需要时间；「再没有过去」是可观测性比喻，不是说时间在某处被删掉。",
+      "vocabs": [
+        {
+          "word": "looking at the past",
+          "meaning": "在看过去",
+          "example": "Looking at the past through photographs can change what you notice."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 70000,
+      "endMs": 76000,
+      "en": "This edge is really more like an edge in time and, in a sense, meaningless.",
+      "zh": "这个边缘更像观测时间上的边界；从某个意义上说，它并不是宇宙的真正边缘。",
+      "note": "in a sense 提示特定意义下的说法；可观测边界不是整体的空间墙。",
+      "vocabs": [
+        {
+          "word": "an edge in time",
+          "meaning": "时间上的边界",
+          "example": "The presenter describes the limit as an edge in time."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 76000,
+      "endMs": 80000,
+      "en": "The real universe is for sure bigger than what we can see.",
+      "zh": "至于整个宇宙，影片认为它比我们看得见的范围大。",
+      "note": "what ... 从句整体作比较参照；关键是区分可观测范围与整体。",
+      "vocabs": [
+        {
+          "word": "bigger than what we can see",
+          "meaning": "比我们看得到的范围更大",
+          "example": "The field is bigger than what we can see from the gate."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 80000,
+      "endMs": 88000,
+      "en": "But how much? There are two options. Either the universe is really big but finite or it's truly infinite.",
+      "zh": "可究竟大多少？影片列出两种可能：要么极大但有限，要么真正无限。",
+      "note": "finite 指量有上限，不等于小；either ... or 并列模型选项。",
+      "vocabs": [
+        {
+          "word": "really big but finite",
+          "meaning": "非常大但有限",
+          "example": "The network is really big but finite."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 88000,
+      "endMs": 93000,
+      "en": "A finite universe means that if you want to fill it with ice cream, you can do it.",
+      "zh": "如果宇宙有限，那在这个比喻里，只要想用冰淇淋把它填满，就能做到。",
+      "note": "fill A with B 描述把某物装满；纯为说明有限体积，不是现实操作。",
+      "vocabs": [
+        {
+          "word": "fill it with ice cream",
+          "meaning": "用冰淇淋把它填满",
+          "example": "The chef split the bun to fill it with ice cream."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 93000,
+      "endMs": 97000,
+      "en": "You need a lot of ice cream, but it is a finite amount.",
+      "zh": "你当然得要非常多的冰淇淋，可所需的总量仍然有限。",
+      "note": "finite 与 a lot 不矛盾；讨论是否有限，不是在求一个确切数字。",
+      "vocabs": [
+        {
+          "word": "a finite amount",
+          "meaning": "有限的量",
+          "example": "We have a finite amount of paint left."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 97000,
+      "endMs": 105000,
+      "en": "But that leads to a weird problem. Such a universe should have an edge, a cosmic wall where space ends.",
+      "zh": "可这就引出一个古怪的问题：你可能以为，这样的宇宙必然有个边缘，有一道空间到此为止的宇宙之墙。",
+      "note": "should 表按直觉推断；这里刻意提出误解，马上用无边界几何反驳直觉。",
+      "vocabs": [
+        {
+          "word": "a cosmic wall",
+          "meaning": "一道宇宙之墙",
+          "example": "The novel builds its mystery around a cosmic wall."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 105000,
+      "endMs": 109000,
+      "en": "And if there's an edge, there should be something outside that edge.",
+      "zh": "如果有一道边缘，那边缘外面不就该还有东西吗？",
+      "note": "that 回指假想的空间边界；问题并未先确认边界真实存在。",
+      "vocabs": [
+        {
+          "word": "outside that edge",
+          "meaning": "在那个边缘之外",
+          "example": "Do not draw outside that edge of the template."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 109000,
+      "endMs": 116000,
+      "en": "But the universe by definition is all there is. So how could there be stuff outside all there is?",
+      "zh": "但按定义，宇宙就是所有存在的东西。既然如此，「一切」之外还能有什么？",
+      "note": "说明所用词的范围，而不是再给观测结论；all there is 表所有存在之物。",
+      "vocabs": [
+        {
+          "word": "by definition",
+          "meaning": "按定义",
+          "example": "By definition, a triangle has three sides."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 116000,
+      "endMs": 121000,
+      "en": "Does the idea of something outside of everything even make sense?",
+      "zh": "「一切之外还有东西」这种想法，说得通吗？",
+      "note": "even 强化疑问；outside of everything 指问题中看似互相矛盾的两部分。",
+      "vocabs": [
+        {
+          "word": "even make sense",
+          "meaning": "到底说不说得通",
+          "example": "Does that explanation even make sense?"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 121000,
+      "endMs": 124000,
+      "en": "Except, of course, there is a physics hack.",
+      "zh": "不过，物理学倒有个很巧的思路。",
+      "note": "hack 在此指巧妙的入门解释，不是破解系统或改变物理定律。",
+      "vocabs": [
+        {
+          "word": "a physics hack",
+          "meaning": "一个物理上的巧办法",
+          "example": "The teacher called the simplified diagram a physics hack."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 124000,
+      "endMs": 130000,
+      "en": "You can have a universe that has no border, but that still could be filled with a finite amount of ice cream.",
+      "zh": "一个宇宙可以没有边界，但仍然只需要有限量的冰淇淋就能填满。",
+      "note": "有限体积与有没有边界是不同的几何性质；这只说明一种可能的模型，并非确定宇宙就是如此。",
+      "vocabs": [
+        {
+          "word": "has no border",
+          "meaning": "没有边界",
+          "example": "In this model, the surface has no border."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 130000,
+      "endMs": 133000,
+      "en": "What if the universe is truly finite?",
+      "zh": "那如果整个宇宙真是有限的呢？",
+      "note": "What if 改从假设的模型出发；truly 不意味着当前已经证实。",
+      "vocabs": [
+        {
+          "word": "truly finite",
+          "meaning": "确实有限",
+          "example": "The mathematician asked whether the set was truly finite."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 133000,
+      "endMs": 137000,
+      "en": "Imagine an orange and a really tiny ant.",
+      "zh": "想象一个橙子，再想象一只特别小的蚂蚁。",
+      "note": "小蚂蚁是生活在二维表面上的观察者类比；橙子不代表宇宙是现实中的实体球。",
+      "vocabs": [
+        {
+          "word": "a really tiny ant",
+          "meaning": "一只特别小的蚂蚁",
+          "example": "A really tiny ant crossed the table."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 137000,
+      "endMs": 144000,
+      "en": "The ant can only see a small piece of the skin, just as you can only see a small chunk of the universe.",
+      "zh": "蚂蚁只能看到一小片橙皮，就像你也只能看到宇宙的一小部分。",
+      "note": "just as 用来建立对应关系；可见区域不能直接说明整体的大小。",
+      "vocabs": [
+        {
+          "word": "a small chunk of the universe",
+          "meaning": "宇宙的一小部分",
+          "example": "The telescope images show a small chunk of the universe."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 144000,
+      "endMs": 150000,
+      "en": "But if the ant starts walking, it will eventually walk around the whole orange and be back to its starting point.",
+      "zh": "但如果蚂蚁开始走，最终可以绕橙子一圈，回到出发点。",
+      "note": "walk around 形容沿曲面行走；回到起点是橙皮例子的路径性质，并非观测到的宇宙绕行。",
+      "vocabs": [
+        {
+          "word": "its starting point",
+          "meaning": "它的出发点",
+          "example": "The circular trail returns to its starting point."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 150000,
+      "endMs": 155000,
+      "en": "So the skin of an orange is not infinite, but it doesn't have a border.",
+      "zh": "因此，橙皮的面积有限，却没有边界。",
+      "note": "说的是二维橙皮表面的有限无边，不是说橙子整个三维内部无边，也不确定真实宇宙的几何。",
+      "vocabs": [
+        {
+          "word": "doesn't have a border",
+          "meaning": "没有边界",
+          "example": "The curved surface in the model doesn't have a border."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 155000,
+      "endMs": 159000,
+      "en": "The universe is not like the skin of an orange, but it could be very similar.",
+      "zh": "宇宙并不真像橙子皮，不过两者的空间关系可能有点相似。",
+      "note": "could 保留假设；对照的是几何性质，不是材质或颜色。",
+      "vocabs": [
+        {
+          "word": "could be very similar",
+          "meaning": "可能很相似",
+          "example": "The two designs could be very similar from a distance."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 159000,
+      "endMs": 164000,
+      "en": "Instead of a sphere, it could be a hypersphere, where 3D space is curled on itself.",
+      "zh": "它不是一个普通球体，而可能是超球体：三维空间弯曲并接回自身。",
+      "note": "旁白用卷曲帮助想象闭合空间，不意味着实际空间在某个外部房间里折叠。",
+      "vocabs": [
+        {
+          "word": "curled on itself",
+          "meaning": "弯曲并接回自身",
+          "example": "The sketch shows a ribbon curled on itself."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 164000,
+      "endMs": 167000,
+      "en": "Which is impossible for your brain to visualize, unfortunately.",
+      "zh": "可惜，我们的大脑很难把这种空间完整地想象出来。",
+      "note": "visualize 强调在脑中形成图像，并非不能使用数学描述。",
+      "vocabs": [
+        {
+          "word": "impossible for your brain to visualize",
+          "meaning": "大脑难以形成直观画面",
+          "example": "The designer called the illusion impossible for your brain to visualize all at once."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 167000,
+      "endMs": 171000,
+      "en": "But the point is, no borders, no outside of the hypersphere.",
+      "zh": "关键是：在这个超球体模型里，没有边界，也没有我们需要假定的外部。",
+      "note": "无边界不等于体积无限；也不需要添加一个可到达的外部空间。",
+      "vocabs": [
+        {
+          "word": "no borders",
+          "meaning": "没有边界",
+          "example": "The worksheet shows a simple surface with no borders."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 171000,
+      "endMs": 176000,
+      "en": "From our human-ant perspective, our whole 3D space is like the peel of the orange.",
+      "zh": "从我们这些「人类蚂蚁」的视角看，整个三维空间就像那层橙子皮。",
+      "note": "human-ant 是有意的造词，沿用蚂蚁只能直接探索橙皮表面的比喻。",
+      "vocabs": [
+        {
+          "word": "our human-ant perspective",
+          "meaning": "我们这些「人类蚂蚁」的视角",
+          "example": "The narrator returns to our human-ant perspective when the orange reappears."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 176000,
+      "endMs": 181000,
+      "en": "If you were aboard a spaceship flying in a straight line, you would eventually come back to Earth.",
+      "zh": "在这个模型里，假如你坐着飞船一直沿直线飞，最后可能又回到地球。",
+      "note": "aboard 可直接接交通工具；「直线」是在假想曲空间内部理解的路径。",
+      "vocabs": [
+        {
+          "word": "aboard a spaceship",
+          "meaning": "在一艘飞船上",
+          "example": "The characters wake up aboard a spaceship."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 181000,
+      "endMs": 183000,
+      "en": "How does any of this make sense?",
+      "zh": "这到底怎么说得通？",
+      "note": "make sense 表能理解；any of this 强调连其中一点都难以直观理解。",
+      "vocabs": [
+        {
+          "word": "how does any of this make sense",
+          "meaning": "这些事情究竟怎么说得通",
+          "example": "I looked again at the strange map and asked, “How does any of this make sense?”"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 183000,
+      "endMs": 188000,
+      "en": "The actual physics is hard, so we have to simplify and lie a bit here.",
+      "zh": "实际的物理很难讲，所以我们得简化一下，借旁白的玩笑说法，就是「撒一点小谎」。",
+      "note": "不是鼓励造假，而是自嘲接下来的类比会省掉复杂细节。",
+      "vocabs": [
+        {
+          "word": "lie a bit",
+          "meaning": "小小地「撒个谎」；有意略作简化",
+          "example": "The magician says he will lie a bit before explaining the trick."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 188000,
+      "endMs": 191000,
+      "en": "But in a nutshell, it all boils down to gravity.",
+      "zh": "一句话，讲到底还是引力。",
+      "note": "boil down to 用浓缩比喻提取要点，不是讨论加热。",
+      "vocabs": [
+        {
+          "word": "it all boils down to",
+          "meaning": "归根结底是……",
+          "example": "For this route, it all boils down to timing."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 191000,
+      "endMs": 195000,
+      "en": "The way it works is that mass creates gravity by bending spacetime.",
+      "zh": "基本思路是：质量使时空弯曲，而我们把这种现象描述为引力。",
+      "note": "by 加动名词交代方式；影片用质量作入门概括，未展现完整理论。",
+      "vocabs": [
+        {
+          "word": "by bending spacetime",
+          "meaning": "通过使时空弯曲",
+          "example": "The animation explains gravity by bending spacetime in a visual model."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 195000,
+      "endMs": 200000,
+      "en": "This bending is the strongest where the mass is, but sort of stretches on forever,",
+      "zh": "在旁白的示意中，这种弯曲在质量所在处最明显，影响则仿佛持续延伸出去，",
+      "note": "sort of 缓和措辞；是描述影响的类比，不能据此说已知无限空间。",
+      "vocabs": [
+        {
+          "word": "sort of stretches on forever",
+          "meaning": "仿佛无限延伸",
+          "example": "In the painting, the road sort of stretches on forever."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 200000,
+      "endMs": 204000,
+      "en": "like a very mild tension in the fabric of spacetime itself.",
+      "zh": "就像时空织物里有一点非常轻微的张力。",
+      "note": "fabric 是把几何结构比作布料，不表示时空本身有纤维。",
+      "vocabs": [
+        {
+          "word": "the fabric of spacetime",
+          "meaning": "时空的织物；时空结构",
+          "example": "The documentary describes the geometry as the fabric of spacetime."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 204000,
+      "endMs": 208000,
+      "en": "This could bend the whole universe in a way where it bends back on itself,",
+      "zh": "按这个设想，整个宇宙也可能这样弯曲，最后接回自身，",
+      "note": "could 标明这是一种模型可能；不是已经测到闭合。",
+      "vocabs": [
+        {
+          "word": "bends back on itself",
+          "meaning": "弯回并接到自身",
+          "example": "On the map, the path bends back on itself after the bridge."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 208000,
+      "endMs": 210000,
+      "en": "which then makes the hypersphere.",
+      "zh": "于是就形成了这个超球体模型。",
+      "note": "which 回指上一条所说的闭合方式，承接示意结果。",
+      "vocabs": [
+        {
+          "word": "which then makes",
+          "meaning": "这就形成了……",
+          "example": "Two paths meet at the gate, which then makes a useful loop."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 211000,
+      "endMs": 214000,
+      "en": "If you find this confusing, we're with you.",
+      "zh": "如果你听得有些迷糊，我们也一样。",
+      "note": "这里是表示理解或同感，不是说真的站在听众身边。",
+      "vocabs": [
+        {
+          "word": "we're with you",
+          "meaning": "我们和你有同感",
+          "example": "If the instructions seem confusing, we're with you."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 214000,
+      "endMs": 218000,
+      "en": "If the universe happens to be a hypersphere, how could we find out how big it is?",
+      "zh": "如果宇宙恰好是个超球体，我们怎么知道它有多大呢？",
+      "note": "happens to be 表条件下的可能状态，并非确认事实。",
+      "vocabs": [
+        {
+          "word": "happens to be a hypersphere",
+          "meaning": "恰好是个超球体",
+          "example": "If the model happens to be a hypersphere, this diagram is only a rough guide."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 218000,
+      "endMs": 221000,
+      "en": "On Earth, we can see things disappear below the horizon,",
+      "zh": "在地球上，我们能看到东西逐渐消失在地平线下，",
+      "note": "below 与视线和地平线相关；这里用直观曲率现象作为类比。",
+      "vocabs": [
+        {
+          "word": "disappear below the horizon",
+          "meaning": "消失在地平线以下",
+          "example": "We watched the boat disappear below the horizon."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 221000,
+      "endMs": 224000,
+      "en": "and that helps us calculate how big the Earth is.",
+      "zh": "这种现象有助于我们推算地球有多大。",
+      "note": "help 接人和不带 to 的动词，也可以用带 to 的形式。",
+      "vocabs": [
+        {
+          "word": "helps us calculate",
+          "meaning": "帮助我们计算；推算",
+          "example": "The old receipt helps us calculate the total."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 224000,
+      "endMs": 228000,
+      "en": "Scientists tried to find some sort of universe horizon",
+      "zh": "科学家也试着找某种「宇宙地平线」，",
+      "note": "some sort of 表大致类比；这里指能看出闭合曲率的信号，不直接等同于可观测范围边界。",
+      "vocabs": [
+        {
+          "word": "some sort of universe horizon",
+          "meaning": "某种宇宙尺度的「地平线」",
+          "example": "The video asks whether there might be some sort of universe horizon in the model."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 228000,
+      "endMs": 232000,
+      "en": "that would reveal the scale of the cosmic sphere, but didn't see anything.",
+      "zh": "希望它能显露出这个宇宙球体的尺度，不过没有看到这样的迹象。",
+      "note": "would 表预期作用；没看到信号不等于排除所有闭合模型。",
+      "vocabs": [
+        {
+          "word": "reveal the scale",
+          "meaning": "揭示尺度；显示规模",
+          "example": "The aerial view helps reveal the scale of the building."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 232000,
+      "endMs": 236000,
+      "en": "Which means that if the universe is a hypersphere, it needs to be so big",
+      "zh": "按片中的推理，如果宇宙是超球体，它就需要大到一个程度，",
+      "note": "so big 需要与下条 that 连读；结论受比较方式和数据约束。",
+      "vocabs": [
+        {
+          "word": "it needs to be so big",
+          "meaning": "它得大到这种程度",
+          "example": "It needs to be so big that everyone can read it from the back row."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 236000,
+      "endMs": 240000,
+      "en": "that from our perspective, it looks like we're living on a flat surface.",
+      "zh": "从我们的观测范围看，就像生活在一块平面上。",
+      "note": "局部看来平坦，不等于整个空间在全局都无曲率。",
+      "vocabs": [
+        {
+          "word": "from our perspective",
+          "meaning": "从我们的视角看",
+          "example": "From our perspective, the two signs line up exactly."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 240000,
+      "endMs": 243000,
+      "en": "For this to make sense, a hyperspherical universe",
+      "zh": "按影片要让这种解释成立的推算，一个超球形宇宙……",
+      "note": "this 指超球体模型与观测一致；hyperspherical 是 hypersphere 的形容词。",
+      "vocabs": [
+        {
+          "word": "for this to make sense",
+          "meaning": "要让这个解释讲得通",
+          "example": "For this to make sense, both groups must use the same dates."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "startMs": 243000,
+      "endMs": 247000,
+      "en": "should be at least 1,000 times bigger than our observable part.",
+      "zh": "至少得比我们能观测到的那一部分大约一千倍。",
+      "note": "数值沿用片中的示例界限，不能不加条件地套用到所有模型或把尺度倍数当成体积倍数。",
+      "vocabs": [
+        {
+          "word": "our observable part",
+          "meaning": "我们能观测到的那一部分",
+          "example": "The diagram shades our observable part in a different color."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "startMs": 247000,
+      "endMs": 251000,
+      "en": "It could be a trillion times bigger for all we know, but not smaller than that.",
+      "zh": "照这个说法，目前也不能排除它大上万亿倍，但片中所指的模型不能比那个下限更小。",
+      "note": "固定表达强调证据有限；not smaller 是片中有特定前提的范围，不是测到的宇宙大小。",
+      "vocabs": [
+        {
+          "word": "for all we know",
+          "meaning": "就现有了解而言；我们也不能排除",
+          "example": "For all we know, the note may have been written much later."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "startMs": 251000,
+      "endMs": 255000,
+      "en": "Some scientists thought all of this is way too straightforward",
+      "zh": "有些科学家觉得，这个想法还太直白了，",
+      "note": "way 是口语中加强 too 的程度词；此处是旁白戏谑转场。",
+      "vocabs": [
+        {
+          "word": "way too straightforward",
+          "meaning": "也太直截了当了",
+          "example": "The opening seemed way too straightforward for a mystery."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "startMs": 255000,
+      "endMs": 257000,
+      "en": "and came up with a wilder option.",
+      "zh": "于是提出了一个更大胆的选项。",
+      "note": "come up with 常跟 idea 或 option，强调提出方案。",
+      "vocabs": [
+        {
+          "word": "came up with",
+          "meaning": "想出；提出",
+          "example": "The class came up with a different title."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "startMs": 257000,
+      "endMs": 260000,
+      "en": "The universe could be like the frosting of a donut.",
+      "zh": "宇宙说不定像甜甜圈外面的糖霜。",
+      "note": "强调表面拓扑的类比，不是实心点心的整个形状。",
+      "vocabs": [
+        {
+          "word": "the frosting of a donut",
+          "meaning": "甜甜圈表面的糖霜",
+          "example": "The little beads looked like the frosting of a donut."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 260000,
+      "endMs": 263000,
+      "en": "A hyperdonut, also impossible to visualize for your brain.",
+      "zh": "也就是一种「高维甜甜圈」：三维环面模型，同样难以在脑中直接成像。",
+      "note": "这里是指不容易借日常三维图像直观呈现，不是否认可以用数学表示。",
+      "vocabs": [
+        {
+          "word": "impossible to visualize",
+          "meaning": "难以在脑中想象",
+          "example": "The designer called it impossible to visualize without a model."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "startMs": 263000,
+      "endMs": 266000,
+      "en": "This, too, means that if you travel in a straight line,",
+      "zh": "这种模型也意味着，如果沿一条直线一直走，",
+      "note": "「直线」在该空间规则里理解；确切能否回到原点还取决于方向和模型。",
+      "vocabs": [
+        {
+          "word": "travel in a straight line",
+          "meaning": "沿直线行进",
+          "example": "Draw an arrow showing how the cart would travel in a straight line."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 266000,
+      "endMs": 270000,
+      "en": "you'd get back to where you started, but with fun complications.",
+      "zh": "就可能回到起点，但事情会多出些有意思的变化。",
+      "note": "where 从句说明回到哪里；would 是原片模型下的假设。",
+      "vocabs": [
+        {
+          "word": "where you started",
+          "meaning": "你出发的地方；起点",
+          "example": "Follow the circle back to where you started."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 270000,
+      "endMs": 274000,
+      "en": "In a hyperdonut universe, there's not the same amount of stuff in every direction.",
+      "zh": "在这个「高维甜甜圈」模型的示意里，不同方向上的空间尺度不必相同。",
+      "note": "这里用不同绕行尺度来解释下一条，不是实际测出不同方向有多少物质。",
+      "vocabs": [
+        {
+          "word": "in every direction",
+          "meaning": "在每一个方向上",
+          "example": "The lamp casts light in every direction."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "startMs": 274000,
+      "endMs": 277000,
+      "en": "If two spaceships fly in different directions,",
+      "zh": "要是两艘飞船各自朝不同方向飞，",
+      "note": "if 设定模型情景；结果延续到下一条。",
+      "vocabs": [
+        {
+          "word": "fly in different directions",
+          "meaning": "向不同方向飞行",
+          "example": "The birds suddenly fly in different directions when the gate opens."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 277000,
+      "endMs": 280000,
+      "en": "one could get back to the start way earlier.",
+      "zh": "其中一艘可能早得多就回到起点。",
+      "note": "could 表可能；way earlier 是口语强调时间差。",
+      "vocabs": [
+        {
+          "word": "get back to the start",
+          "meaning": "回到起点",
+          "example": "The group took a shortcut to get back to the start."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "startMs": 280000,
+      "endMs": 283000,
+      "en": "This also means that light from faraway galaxies",
+      "zh": "这也意味着，遥远星系发出的光，",
+      "note": "from 标明光的来源；句子后半部分接着描述模型效果。",
+      "vocabs": [
+        {
+          "word": "light from faraway galaxies",
+          "meaning": "来自遥远星系的光",
+          "example": "The telescope collects light from faraway galaxies."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "startMs": 283000,
+      "endMs": 288000,
+      "en": "would do fun and confusing stuff in a sort of cosmic Hall of Mirrors effect.",
+      "zh": "在设想中可能造成一种有趣又让人迷糊的「宇宙镜厅」效果。",
+      "note": "a sort of 表近似；镜厅是比喻，不是说真的存在反射镜。",
+      "vocabs": [
+        {
+          "word": "a sort of cosmic Hall of Mirrors effect",
+          "meaning": "一种宇宙镜厅式的效果",
+          "example": "The animation portrays a sort of cosmic Hall of Mirrors effect."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "startMs": 288000,
+      "endMs": 291000,
+      "en": "We could see faraway things in two places,",
+      "zh": "我们可能会在两个方位看到同一个遥远天体，",
+      "note": "这里说同一对象的光可能从不同方向到达，并非对象复制，也不是观测报告。",
+      "vocabs": [
+        {
+          "word": "in two places",
+          "meaning": "在两个地方；在两个位置",
+          "example": "The same image appears in two places on the printed page."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "startMs": 291000,
+      "endMs": 295000,
+      "en": "but not just that, we would see it in different moments in time,",
+      "zh": "不只是两个位置，还可能看到它在不同时刻的样子。",
+      "note": "说的是光离开天体时的不同阶段，不是观众经历两条现实时间线。",
+      "vocabs": [
+        {
+          "word": "in different moments in time",
+          "meaning": "在不同的时间点",
+          "example": "The photographs show the same garden in different moments in time."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "startMs": 295000,
+      "endMs": 300000,
+      "en": "because its light would have taken much longer to travel in one direction than the other.",
+      "zh": "因为它的光从一个方向走过来，可能比从另一个方向用时长得多。",
+      "note": "much 加强比较级 longer；时间差来自假设光路长度不等。",
+      "vocabs": [
+        {
+          "word": "much longer to travel",
+          "meaning": "传播所需的时间长得多",
+          "example": "The winding road takes much longer to travel than the direct route."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "startMs": 300000,
+      "endMs": 303000,
+      "en": "You could see a star being born in front of you",
+      "zh": "按照这种设想，你可能看到面前的一颗恒星刚刚诞生，",
+      "note": "see 接宾语和 being born，突出所看见的阶段；仍是模型例子。",
+      "vocabs": [
+        {
+          "word": "see a star being born",
+          "meaning": "看到一颗恒星正在诞生",
+          "example": "The animation lets viewers see a star being born."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "startMs": 303000,
+      "endMs": 307000,
+      "en": "and see that same star die on the opposite side of the sky.",
+      "zh": "同时在天空另一边，看到同一颗恒星走向死亡。",
+      "note": "opposite 强调方向上的相对位置；两幅影像示意不同光路和不同发光年代。",
+      "vocabs": [
+        {
+          "word": "on the opposite side of the sky",
+          "meaning": "在天空的另一侧",
+          "example": "A second bright dot appeared on the opposite side of the sky."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 307000,
+      "endMs": 310000,
+      "en": "How big would such a hyperdonut universe be?",
+      "zh": "那么，这样一个「高维甜甜圈」宇宙会有多大？",
+      "note": "would 保留假设语气，问题引向此类模型的尺度估计。",
+      "vocabs": [
+        {
+          "word": "how big would",
+          "meaning": "会有多大",
+          "example": "How big would the room need to be for thirty people?"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "startMs": 310000,
+      "endMs": 315560,
+      "en": "Well, because of its strange geometry, actually, this is kind of the smallest possible universe.",
+      "zh": "其实，正因为这种几何形状特殊，按影片所举的模型，这差不多是所设想的最小宇宙。",
+      "note": "because of 后接名词短语；这里的结论依赖前文讨论的特定模型。",
+      "vocabs": [
+        {
+          "word": "because of its strange geometry",
+          "meaning": "因为它特殊的几何形状",
+          "example": "The box looks small because of its strange geometry."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 315560,
+      "endMs": 319120,
+      "en": "Potentially, just a few times bigger than the observable universe.",
+      "zh": "它也许只有可观测宇宙的几倍大。",
+      "note": "observable 指原则上可由信号观测到的部分，并不等同于整个宇宙。",
+      "vocabs": [
+        {
+          "word": "the observable universe",
+          "meaning": "可观测宇宙",
+          "example": "The exhibit distinguishes the observable universe from the universe as a whole."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "startMs": 319120,
+      "endMs": 322640,
+      "en": "But it could also be way, way bigger. We don't know.",
+      "zh": "可它也可能大得多、远远不止如此。我们不知道。",
+      "note": "way 在口语中加强比较级，重复用是为了进一步强调差距。",
+      "vocabs": [
+        {
+          "word": "way, way bigger",
+          "meaning": "大得多、大得多",
+          "example": "The new hall was way, way bigger than I expected."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "startMs": 322640,
+      "endMs": 326320,
+      "en": "Okay, so much for finite universes.",
+      "zh": "好，有限的宇宙就先讲到这儿。",
+      "note": "这次是话题转换；在别处也可用来表示某个计划落空。",
+      "vocabs": [
+        {
+          "word": "so much for",
+          "meaning": "……就先到这里",
+          "example": "So much for the opening chapter."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "startMs": 326320,
+      "endMs": 330839,
+      "en": "But, what if it's truly infinite and space goes on forever?",
+      "zh": "可如果宇宙真的无限，空间一直延伸、永无尽头呢？",
+      "note": "这里的 forever 不只是时间久，而是向任意远处延伸的想象。",
+      "vocabs": [
+        {
+          "word": "space goes on forever",
+          "meaning": "空间永远延伸下去",
+          "example": "The story imagines a place where space goes on forever."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "startMs": 330839,
+      "endMs": 332839,
+      "en": "What would that be like?",
+      "zh": "那会是什么样？",
+      "note": "would 维持假设语气；like 在这里问性质，不是喜欢。",
+      "vocabs": [
+        {
+          "word": "What would that be like?",
+          "meaning": "那会是什么样？",
+          "example": "What would that be like if we moved the whole event outdoors?"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 332839,
+      "endMs": 336839,
+      "en": "What if the universe is truly infinite?",
+      "zh": "如果宇宙真的没有尽头呢？",
+      "note": "truly 用来强调不是很大，而是真的没有有限上界。",
+      "vocabs": [
+        {
+          "word": "truly infinite",
+          "meaning": "真正无限的",
+          "example": "The thought experiment asks what truly infinite space would mean."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 337440,
+      "endMs": 343480,
+      "en": "Actually, the cosmological model used by most scientists describes an infinite universe.",
+      "zh": "其实，很多科学家常用的宇宙学模型，在一种标准读法下描述的是无限宇宙。",
+      "note": "model 是一套假设和方程，不等于已经测得整体宇宙的大小。",
+      "vocabs": [
+        {
+          "word": "the cosmological model",
+          "meaning": "这个宇宙学模型",
+          "example": "The textbook explains the cosmological model with a simple diagram."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 343480,
+      "endMs": 347759,
+      "en": "We mostly use it to calculate what happens inside our observable chunk,",
+      "zh": "我们多半用它来计算自己能观测到的这一片区域里发生什么，",
+      "note": "chunk 是非正式的「一块」；这一区域并不等同整个宇宙。",
+      "vocabs": [
+        {
+          "word": "inside our observable chunk",
+          "meaning": "在我们能观测到的这一块区域内",
+          "example": "The animation marks the region inside our observable chunk."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 347759,
+      "endMs": 351880,
+      "en": "but if taken literally, it predicts an infinite universe.",
+      "zh": "不过，如果把模型按字面外推，它预测的是一个无限宇宙。",
+      "note": "省略主语与被动动词，完整可理解为 if it is taken literally。",
+      "vocabs": [
+        {
+          "word": "if taken literally",
+          "meaning": "如果按字面理解",
+          "example": "The line sounds odd if taken literally."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 351880,
+      "endMs": 356679,
+      "en": "An infinite universe goes on, well, forever, with no border anywhere.",
+      "zh": "无限的宇宙，嗯，会一直延伸下去，哪里都没有边界。",
+      "note": "anywhere 加强否定范围；无边界的直观图像不能单独用来证明空间无限。",
+      "vocabs": [
+        {
+          "word": "with no border anywhere",
+          "meaning": "无论哪里都没有边界",
+          "example": "The designer imagined a pattern with no border anywhere."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 356679,
+      "endMs": 359039,
+      "en": "Also impossible to visualize.",
+      "zh": "这也根本画不出来。",
+      "note": "visualize 指形成视觉图像，这里说的是直观困难而非不能用数学描述。",
+      "vocabs": [
+        {
+          "word": "impossible to visualize",
+          "meaning": "无法在脑海中完整想象或画出来",
+          "example": "The whole network is almost impossible to visualize at once."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 359039,
+      "endMs": 364159,
+      "en": "Wherever you look, you'll find more and more stuff in every possible direction.",
+      "zh": "不管朝哪里看、朝什么方向，前方都还会有更多东西。",
+      "note": "是视频对所设想的「无限且有物质」空间的描述，不是无限二字本身的后果。",
+      "vocabs": [
+        {
+          "word": "in every possible direction",
+          "meaning": "向每一个可能的方向",
+          "example": "The paths lead away in every possible direction."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 364200,
+      "endMs": 367440,
+      "en": "This kind of breaks our brain a bit for a few reasons.",
+      "zh": "这让人有点想不明白，原因不止一个。",
+      "note": "轻松夸张地形容反直觉，a bit 使语气缓和。",
+      "vocabs": [
+        {
+          "word": "breaks our brain a bit",
+          "meaning": "让人有点想不通",
+          "example": "This puzzle breaks our brain a bit."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 367440,
+      "endMs": 374040,
+      "en": "First of all, if the universe is infinite, is it also eternal and has been there forever?",
+      "zh": "第一，如果空间无限，宇宙是不是连时间上也是永恒的，永远都存在？",
+      "note": "问的是时间上的永恒，与空间无限是不同问题。",
+      "vocabs": [
+        {
+          "word": "has been there forever",
+          "meaning": "一直存在；自始就有",
+          "example": "In the old legend, the mountain has been there forever."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 374040,
+      "endMs": 379920,
+      "en": "Was there a time when there was nothing everywhere and then there was something everywhere?",
+      "zh": "有没有过某个时刻，到处什么都没有，后来却到处都有了东西？",
+      "note": "这是反问式思想实验，不能读成大爆炸理论已经确定宇宙来自绝对虚无。",
+      "vocabs": [
+        {
+          "word": "there was nothing everywhere",
+          "meaning": "到处什么都没有",
+          "example": "In the story, there was nothing everywhere before the first light."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 379920,
+      "endMs": 382960,
+      "en": "Well, we don't know, but we have a lot of evidence for the Big Bang,",
+      "zh": "我们并不知道。不过，有很多证据支持大爆炸理论。",
+      "note": "evidence 是不可数名词，for 引出所支持的观点。",
+      "vocabs": [
+        {
+          "word": "a lot of evidence for",
+          "meaning": "有大量支持……的证据",
+          "example": "There is a lot of evidence for the earlier date."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "startMs": 382960,
+      "endMs": 387320,
+      "en": "so it really seems like the universe started at some point in the past.",
+      "zh": "所以按影片的概括，宇宙似乎在遥远过去的某个时点开始了演化。",
+      "note": "some point 不明确具体时间；这句话着重早期演化，不单独证明绝对的时间起点。",
+      "vocabs": [
+        {
+          "word": "at some point in the past",
+          "meaning": "在过去的某个时点",
+          "example": "The roof was repaired at some point in the past."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "startMs": 387320,
+      "endMs": 391120,
+      "en": "But wait, since the Big Bang, the universe has been expanding.",
+      "zh": "等等，从大爆炸以来，宇宙一直在膨胀。",
+      "note": "现在完成进行时把过去开始的变化延续到现在。",
+      "vocabs": [
+        {
+          "word": "has been expanding",
+          "meaning": "一直在膨胀",
+          "example": "The library has been expanding its catalog since spring."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "startMs": 391160,
+      "endMs": 395480,
+      "en": "How can an infinite thing that's everywhere become even bigger?",
+      "zh": "一个本来无限、无处不在的东西，又怎么能变得更大？",
+      "note": "问题把日常大小和空间无限并置，引出距离与边界的区别。",
+      "vocabs": [
+        {
+          "word": "an infinite thing",
+          "meaning": "一个无限的东西",
+          "example": "A finite drawing cannot show an infinite thing in full."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "startMs": 395480,
+      "endMs": 400400,
+      "en": "Cosmic expansion just means that the distance between galaxies is growing with time.",
+      "zh": "宇宙膨胀，在这里说的是随着时间推移，星系之间的距离变大。",
+      "note": "在宇宙大尺度的平均图景下描述间距变化，不表示每个相邻且受引力束缚的星系都远离。",
+      "vocabs": [
+        {
+          "word": "the distance between galaxies",
+          "meaning": "星系之间的距离",
+          "example": "The model tracks the distance between galaxies."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 400400,
+      "endMs": 403240,
+      "en": "Even an infinite space can become bigger.",
+      "zh": "即使空间是无限的，其中的距离也照样可以增大。",
+      "note": "bigger 在此指同样的参照点之间距离拉大，不是无穷空间又长出外边界。",
+      "vocabs": [
+        {
+          "word": "an infinite space can become bigger",
+          "meaning": "无限空间的距离尺度也可增大",
+          "example": "The animation shows one sense in which an infinite space can become bigger."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 403240,
+      "endMs": 406640,
+      "en": "Welcome to the paradoxes of infinity.",
+      "zh": "欢迎来到无限带来的种种反直觉问题。",
+      "note": "paradox 可指看似矛盾，不意味着这里的问题已经构成逻辑矛盾。",
+      "vocabs": [
+        {
+          "word": "the paradoxes of infinity",
+          "meaning": "无限带来的悖论或反直觉现象",
+          "example": "The book opens with the paradoxes of infinity."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 406640,
+      "endMs": 409120,
+      "en": "Infinity gets much weirder, though.",
+      "zh": "不过，无限还会带来更奇怪的设想。",
+      "note": "much 加强比较级 weirder，几乎可译「更离奇」。",
+      "vocabs": [
+        {
+          "word": "gets much weirder",
+          "meaning": "变得奇怪得多",
+          "example": "The plot gets much weirder in the second chapter."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 409120,
+      "endMs": 411600,
+      "en": "As you travel with your spaceship in a straight line,",
+      "zh": "假设你驾驶飞船，沿一条直线走下去，",
+      "note": "这是思想实验的简化路径，不表示现实中能跨越任意遥远的区域。",
+      "vocabs": [
+        {
+          "word": "in a straight line",
+          "meaning": "沿着直线",
+          "example": "Please arrange the chairs in a straight line."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "startMs": 411600,
+      "endMs": 416439,
+      "en": "you find new galaxies, stars and planets, new wonders, new weird stuff,",
+      "zh": "你会看到新的星系、恒星、行星，还会看到新的奇观和怪东西，",
+      "note": "wonders 指令人惊叹的事物，和后面的口语 weird stuff 形成语气搭配。",
+      "vocabs": [
+        {
+          "word": "new wonders",
+          "meaning": "新的奇观",
+          "example": "The old map promised new wonders beyond the mountains."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "startMs": 416439,
+      "endMs": 420880,
+      "en": "probably new aliens and new life forms stranger than you could ever imagine.",
+      "zh": "说不定还能遇到新的外星生物，以及远比想象更奇异的生命形态。",
+      "note": "could ever 强化比较的上限；外星生命是原片想象，不是观测。",
+      "vocabs": [
+        {
+          "word": "stranger than you could ever imagine",
+          "meaning": "比你所能想象的更奇异",
+          "example": "The ending was stranger than you could ever imagine."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "startMs": 420879,
+      "endMs": 426439,
+      "en": "But after a long time, you might find the most special thing in the universe, yourself.",
+      "zh": "过了很久以后，影片设想，你还可能碰到宇宙里最特别的东西：你自己。",
+      "note": "might 与 after 共同引入假想结果，非确定的航行时间或观测。",
+      "vocabs": [
+        {
+          "word": "after a long time",
+          "meaning": "很久以后",
+          "example": "They met again after a long time."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "startMs": 426439,
+      "endMs": 430359,
+      "en": "An exact copy of you watching this video right now.",
+      "zh": "另一个和你一模一样的人，也正在看这支视频。",
+      "note": "exact 强调状态完全相同；这里设想某片有限区域可重复相同配置。",
+      "vocabs": [
+        {
+          "word": "An exact copy of you",
+          "meaning": "和你一模一样的另一个你",
+          "example": "An exact copy of you appears in the cartoon."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "startMs": 430359,
+      "endMs": 431959,
+      "en": "How can that be?",
+      "zh": "这怎么可能？",
+      "note": "that 回指刚才的假想结果，常用于惊讶后追问解释。",
+      "vocabs": [
+        {
+          "word": "How can that be?",
+          "meaning": "这怎么回事；怎么可能？",
+          "example": "How can that be? Both clocks were reset this morning."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "startMs": 431959,
+      "endMs": 436119,
+      "en": "Well, everything in existence is made of a finite amount of different particles.",
+      "zh": "影片的推理从一个简化前提出发：构成物质的基本成分种类是有限的。",
+      "note": "原片主要强调类型或用作局部例子的有限成分，不断言无限宇宙的粒子总数有限。",
+      "vocabs": [
+        {
+          "word": "a finite amount of different particles",
+          "meaning": "有限数量的不同粒子",
+          "example": "The model uses a finite amount of different particles."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "startMs": 436119,
+      "endMs": 441079,
+      "en": "And a finite number of different particles can only be combined in a finite number of ways.",
+      "zh": "再假定一块有限区域只有有限种可区分的局部状态，那么这些粒子的组合方式也有限。",
+      "note": "只有种类有限并不单独推出所有排列有限，还须限定局部范围、数量或不同状态的定义。",
+      "vocabs": [
+        {
+          "word": "in a finite number of ways",
+          "meaning": "以有限种方式",
+          "example": "You can arrange these four tiles in a finite number of ways."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "startMs": 441079,
+      "endMs": 446120,
+      "en": "That number may be so large that it feels like infinity to our brains, but it's not really.",
+      "zh": "这个数可能大得让我们感觉像是无穷，但它仍不是无穷。",
+      "note": "feels like 标明主观感受，并不宣称数字实际无限。",
+      "vocabs": [
+        {
+          "word": "feels like infinity",
+          "meaning": "感觉像是无穷",
+          "example": "The waiting time feels like infinity when you're tired."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "startMs": 446120,
+      "endMs": 448439,
+      "en": "If you have finite options to build things,",
+      "zh": "如果可用来搭建局部事物的组合只有有限种，",
+      "note": "if 是条件标记；这里回指对局部状态作的假定。",
+      "vocabs": [
+        {
+          "word": "finite options to build things",
+          "meaning": "构建事物的有限种选项",
+          "example": "The kit offers finite options to build things."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "startMs": 448439,
+      "endMs": 451960,
+      "en": "but infinite space that is full of things in all directions forever,",
+      "zh": "但空间无限，而且影片又假设四面八方一直有物质，",
+      "note": "无限空间与物质分布是两项不同假设，不能从前者直接推出后者。",
+      "vocabs": [
+        {
+          "word": "in all directions forever",
+          "meaning": "朝所有方向无休止地延伸",
+          "example": "In the story, the pattern stretches in all directions forever."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "startMs": 451960,
+      "endMs": 456120,
+      "en": "then it makes sense that by pure chance there will likely be repetition.",
+      "zh": "那么，如果条件合适，影片认为偶然重复某些配置并不奇怪。",
+      "note": "重复某些状态不等于每种可能状态都会出现；后一结论还需要分布等额外假设。",
+      "vocabs": [
+        {
+          "word": "by pure chance",
+          "meaning": "纯属偶然；凭概率碰巧",
+          "example": "We met at the station by pure chance."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "startMs": 456120,
+      "endMs": 460199,
+      "en": "Although just because something is possible doesn't mean it will actually happen.",
+      "zh": "不过，某件事有可能发生，并不等于它真的会发生。",
+      "note": "区分逻辑上的可能、模型里的概率和实际发生。",
+      "vocabs": [
+        {
+          "word": "doesn't mean it will actually happen",
+          "meaning": "并不意味着它真的会发生",
+          "example": "A reservation doesn't mean it will actually happen if the venue closes."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "startMs": 460199,
+      "endMs": 464639,
+      "en": "Maybe the universe goes on forever, but only the boring stuff repeats itself endlessly.",
+      "zh": "也许宇宙永远延伸，反复出现的却只是那些没什么新意的东西。",
+      "note": "maybe 与 only 提出反例式的想象：即使有无限空间，也未必重复每一种布局。",
+      "vocabs": [
+        {
+          "word": "repeats itself endlessly",
+          "meaning": "不停地重复出现",
+          "example": "The background tune repeats itself endlessly."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "startMs": 464639,
+      "endMs": 467399,
+      "en": "Maybe there is really only one you.",
+      "zh": "也许，真的只有一个你。",
+      "note": "把 you 当作可比较的个体，强调独一无二。",
+      "vocabs": [
+        {
+          "word": "only one you",
+          "meaning": "只有一个你",
+          "example": "The letter reminded her that there is only one you."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "startMs": 467399,
+      "endMs": 469759,
+      "en": "But if the laws of physics are the same everywhere,",
+      "zh": "不过，如果物理定律在所有地方都一样，",
+      "note": "if 指明推演前提；视频没有据此证明宇宙每个遥远区域都相同。",
+      "vocabs": [
+        {
+          "word": "the same everywhere",
+          "meaning": "在所有地方都一样",
+          "example": "The signs look the same everywhere along the route."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "startMs": 469759,
+      "endMs": 472400,
+      "en": "then far, far away, gas could have given birth",
+      "zh": "那么在极其遥远的地方，气体也可能孕育出",
+      "note": "give birth 在这里是比喻，描述气体形成天体，实际宾语接下一条。",
+      "vocabs": [
+        {
+          "word": "could have given birth",
+          "meaning": "可能孕育出了",
+          "example": "The historian wondered what could have given birth to the tradition."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "startMs": 472400,
+      "endMs": 475279,
+      "en": "to stars and planets where primitive genetic information",
+      "zh": "恒星和行星；在那里，原始遗传信息",
+      "note": "primitive 在这里指早期或较简单，并非落后；是假想中的起始条件。",
+      "vocabs": [
+        {
+          "word": "primitive genetic information",
+          "meaning": "原始遗传信息",
+          "example": "The chapter asks what primitive genetic information might have looked like."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "startMs": 475279,
+      "endMs": 476960,
+      "en": "could emerge from chemistry,",
+      "zh": "也许能从化学过程中涌现，",
+      "note": "could 表可能；不是说这一具体路径已被观测到。",
+      "vocabs": [
+        {
+          "word": "could emerge from",
+          "meaning": "可能从……中出现",
+          "example": "A different pattern could emerge from the same instructions."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "startMs": 476960,
+      "endMs": 479359,
+      "en": "which might have ended up in cells and animals",
+      "zh": "并可能最终进入细胞和动物体内。接下来，这些生命",
+      "note": "end up 描述过程的结果；might have 保留推测。",
+      "vocabs": [
+        {
+          "word": "might have ended up",
+          "meaning": "可能最终进入；有可能后来成了……",
+          "example": "The missing letters might have ended up in another box."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "startMs": 479359,
+      "endMs": 481800,
+      "en": "that evolved in really unlikely ways,",
+      "zh": "沿着一些极其不大可能的路径演化，",
+      "note": "unlikely 说不大可能，并非逻辑上不可能；此处是叙事推想。",
+      "vocabs": [
+        {
+          "word": "evolved in really unlikely ways",
+          "meaning": "沿着极不寻常的路径演化",
+          "example": "The clubs evolved in really unlikely ways after the merger."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "startMs": 481800,
+      "endMs": 485359,
+      "en": "and eventually apes that learn how to create online videos.",
+      "zh": "最后甚至演化出学会制作网络视频的猿类。",
+      "note": "用熟悉的现代行为作幽默落点，不是在预测外星生物一定会重走人类路线。",
+      "vocabs": [
+        {
+          "word": "create online videos",
+          "meaning": "制作网络视频",
+          "example": "The students learned to create online videos for the archive."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "startMs": 485359,
+      "endMs": 489240,
+      "en": "It happened at least once, so the chance is not zero.",
+      "zh": "这样的事至少发生过一次。所以按旁白的推理，可能性并非为零。",
+      "note": "at least 给出下限；发生过一次指我们自己的历史，不能由此计算另一处发生的概率。",
+      "vocabs": [
+        {
+          "word": "at least once",
+          "meaning": "至少一次",
+          "example": "I remember seeing the sign at least once."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "startMs": 489240,
+      "endMs": 491920,
+      "en": "Even if the chance of there being an exact copy of you",
+      "zh": "就算别处存在一个与你一模一样的人，",
+      "note": "an exact copy 强调设想是完全相同，不是仅仅相似；主句接后文。",
+      "vocabs": [
+        {
+          "word": "an exact copy of you",
+          "meaning": "与你一模一样的另一个你",
+          "example": "The novel asks what it would be like to meet an exact copy of you."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "startMs": 491920,
+      "endMs": 494679,
+      "en": "watching this video right now is almost zero,",
+      "zh": "而且此刻也在看这个视频的概率几乎为零，",
+      "note": "almost 强调极小但非零；这里并没有给出测得的概率。",
+      "vocabs": [
+        {
+          "word": "is almost zero",
+          "meaning": "几乎为零",
+          "example": "The chance of finding the spare key there is almost zero."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "startMs": 494679,
+      "endMs": 499439,
+      "en": "almost zero is still a huge number in an infinite universe.",
+      "zh": "但在无限宇宙的设想里，哪怕概率极小，重复的机会多了，仍可能出现很多次。",
+      "note": "“几乎为零也是个大数”是修辞：指极多机会下的出现次数，不是说单次概率会大于一；仍依赖模型假设。",
+      "vocabs": [
+        {
+          "word": "in an infinite universe",
+          "meaning": "在无限宇宙中",
+          "example": "The story imagines two travelers searching for each other in an infinite universe."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "startMs": 499439,
+      "endMs": 501560,
+      "en": "Unfortunately, you'll never meet,",
+      "zh": "可惜，你们永远也见不到面。",
+      "note": "是旁白对距离极端遥远的叙事概括，并非证实有一个副本。",
+      "vocabs": [
+        {
+          "word": "you'll never meet",
+          "meaning": "你们永远见不到面",
+          "example": "The letters sound as if you'll never meet the person who wrote them."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "startMs": 501560,
+      "endMs": 505320,
+      "en": "because almost zero still means the chance is incredibly small.",
+      "zh": "因为“几乎为零”说到底仍然意味着概率极低。",
+      "note": "incredibly 强调程度；与上一条相连，说明在可达范围内仍极不可能。",
+      "vocabs": [
+        {
+          "word": "the chance is incredibly small",
+          "meaning": "可能性极小",
+          "example": "The chance is incredibly small that all the lamps will fail together."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "startMs": 505320,
+      "endMs": 508079,
+      "en": "Earth, as it exists right now, is so unlikely",
+      "zh": "地球要恰好是现在这个样子，本身就很不容易，",
+      "note": "as 表当前状态；不是泛指任何类地星球。",
+      "vocabs": [
+        {
+          "word": "as it exists right now",
+          "meaning": "按它此刻存在的样子",
+          "example": "The guide documents the building as it exists right now."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "startMs": 508079,
+      "endMs": 509600,
+      "en": "you'd have to travel incredibly far",
+      "zh": "所以你得走到难以想象的远处，",
+      "note": "incredibly 修饰 far；后面接目的，仍属假想尺度。",
+      "vocabs": [
+        {
+          "word": "travel incredibly far",
+          "meaning": "去到极其遥远的地方",
+          "example": "You'd have to travel incredibly far to visit every branch."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "startMs": 509600,
+      "endMs": 511920,
+      "en": "to find a second identical Earth.",
+      "zh": "才有可能找到第二个完全相同的地球。",
+      "note": "identical 意为完全一样；此处假设的是严格相同的副本。",
+      "vocabs": [
+        {
+          "word": "a second identical Earth",
+          "meaning": "第二个完全相同的地球",
+          "example": "The book imagines finding a second identical Earth."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "startMs": 511920,
+      "endMs": 514239,
+      "en": "Some 10 to the 10 to the 29,",
+      "zh": "按片中的量级估算，大约要走十的（十的二十九次方）次方，",
+      "note": "这里记作 10^(10^29)，不是 (10^10)^29；some 表大约，是模型推演。",
+      "vocabs": [
+        {
+          "word": "some 10 to the 10 to the 29",
+          "meaning": "约十的（十的二十九次方）次方",
+          "example": "The presenter gives some 10 to the 10 to the 29 as a deliberately enormous estimate."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "startMs": 514239,
+      "endMs": 516799,
+      "en": "a one followed by 100 octillion zeros,",
+      "zh": "也就是在 1 后面写上十的二十九次方个零，",
+      "note": "followed by 表书写顺序；短标度中 100 octillion 等于 10²⁹，因此这正是上一条的零的个数。",
+      "vocabs": [
+        {
+          "word": "a one followed by",
+          "meaning": "一个 1，后面跟着……",
+          "example": "Write a one followed by three zeros."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "startMs": 516799,
+      "endMs": 519519,
+      "en": "times the size of the observable universe,",
+      "zh": "再把这个数乘以可观测宇宙的大小。",
+      "note": "按旁白，是用可观测宇宙的尺度作比较单位，不是观测到了这个距离。",
+      "vocabs": [
+        {
+          "word": "the size of the observable universe",
+          "meaning": "可观测宇宙的大小",
+          "example": "The graphic uses the size of the observable universe as its largest scale."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "startMs": 519519,
+      "endMs": 522879,
+      "en": "so far that it kind of means forever far away.",
+      "zh": "远到几乎可以说，永远也到不了。",
+      "note": "kind of 说明这是形象说法，不是严格的距离单位。",
+      "vocabs": [
+        {
+          "word": "forever far away",
+          "meaning": "远到永远够不着",
+          "example": "In the fairy tale, home seemed forever far away."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "startMs": 522920,
+      "endMs": 525120,
+      "en": "Still, in a truly infinite universe,",
+      "zh": "不过，在一个真正无限的宇宙里，",
+      "note": "truly 强化前提确实是无限；是否符合真实宇宙尚未确定。",
+      "vocabs": [
+        {
+          "word": "in a truly infinite universe",
+          "meaning": "在一个真正无限的宇宙里",
+          "example": "The lecture asks what might happen in a truly infinite universe."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "startMs": 525120,
+      "endMs": 526560,
+      "en": "every combination of particles",
+      "zh": "每一种粒子排列，",
+      "note": "combination 在这里泛指粒子组成和排列；是否每种都能出现还取决于模型。",
+      "vocabs": [
+        {
+          "word": "every combination of particles",
+          "meaning": "每一种粒子的组合",
+          "example": "The simplified model lists every combination of particles allowed by its rules."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "startMs": 526560,
+      "endMs": 528960,
+      "en": "could reasonably not just occur only once,",
+      "zh": "都有可能不只出现一次，",
+      "note": "not just 否定只发生一次，接下条 but 作递进。",
+      "vocabs": [
+        {
+          "word": "not just occur only once",
+          "meaning": "不只发生一次",
+          "example": "Such errors might not just occur only once in a long rehearsal."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "startMs": 528960,
+      "endMs": 530879,
+      "en": "but an infinite number of times.",
+      "zh": "而是出现无穷多次。",
+      "note": "在片中是无限重复机会等假设下的推演，不是无限空间本身就保证所有组合重复。",
+      "vocabs": [
+        {
+          "word": "an infinite number of times",
+          "meaning": "无穷多次",
+          "example": "The pattern could repeat an infinite number of times in the idealized drawing."
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "startMs": 531840,
+      "endMs": 533840,
+      "en": "It's time to stop now.",
+      "zh": "是时候打住了。",
+      "note": "口语转折，旁白暂时退出想象，转向证据限制。",
+      "vocabs": [
+        {
+          "word": "it's time to stop now",
+          "meaning": "现在是时候打住了",
+          "example": "We have enough examples; it's time to stop now."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "startMs": 533840,
+      "endMs": 536240,
+      "en": "While these scenarios are possible on paper,",
+      "zh": "尽管这些情景在理论设想中可以成立，",
+      "note": "on paper 指在假设或计算中可行，并非实际观测发现。",
+      "vocabs": [
+        {
+          "word": "possible on paper",
+          "meaning": "在纸面上可能成立",
+          "example": "The new entrance looks possible on paper."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "startMs": 536240,
+      "endMs": 538480,
+      "en": "we've entered science philosophy here.",
+      "zh": "我们已经走到了科学哲学的领域。",
+      "note": "现在完成时突出演讲从天文观测与模型转入哲学讨论。",
+      "vocabs": [
+        {
+          "word": "we've entered",
+          "meaning": "我们已经进入",
+          "example": "At this point, we've entered a different stage of the project."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "startMs": 538480,
+      "endMs": 542000,
+      "en": "Currently, none of these ideas are testable or provable.",
+      "zh": "按片中的说法，目前这些想法都还无法检验或证实。",
+      "note": "testable 指能接受观察检验，provable 侧重能证明；这里以创作者所谈设想为限。",
+      "vocabs": [
+        {
+          "word": "testable or provable",
+          "meaning": "可以检验或证明的",
+          "example": "The discussion separates ideas that are testable or provable from pure speculation."
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "startMs": 542000,
+      "endMs": 545680,
+      "en": "If the universe is infinite, we will never know.",
+      "zh": "就算宇宙无限，旁白认为，我们也永远无法知道。",
+      "note": "will 是影片对认识限度的概括，不是已经证明宇宙有限。",
+      "vocabs": [
+        {
+          "word": "we will never know",
+          "meaning": "我们永远无法知道",
+          "example": "We will never know who moved the original marker."
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "startMs": 545680,
+      "endMs": 547560,
+      "en": "The reality is, for us,",
+      "zh": "但就我们所能接触的范围而言，实际情况是：",
+      "note": "引出收束，从整个宇宙的假设回到可观测、可接触的范围。",
+      "vocabs": [
+        {
+          "word": "the reality is",
+          "meaning": "实际情况是",
+          "example": "The reality is, we only have one day to finish."
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "startMs": 547560,
+      "endMs": 550240,
+      "en": "the universe is finite and has an edge,",
+      "zh": "可观测的宇宙是有限的，也有一个观测边界，",
+      "note": "edge 在下条特指观测视界，不是说整个宇宙有一堵实体的墙。",
+      "vocabs": [
+        {
+          "word": "finite and has an edge",
+          "meaning": "有限，而且有边界",
+          "example": "The map is finite and has an edge, even if the landscape extends beyond it."
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "startMs": 550280,
+      "endMs": 553599,
+      "en": "and we can see the edge, the edge in time.",
+      "zh": "而我们能看见的是时间上的边界：能望得多远，也受能接收到多早的信号限制。",
+      "note": "是对有限光传播时间和观测视界的通俗说法。",
+      "vocabs": [
+        {
+          "word": "the edge in time",
+          "meaning": "时间上的边界",
+          "example": "The author uses the edge in time to describe the view into the remote past."
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "startMs": 553599,
+      "endMs": 555199,
+      "en": "Everything we can interact with",
+      "zh": "我们能与之发生相互作用的一切，",
+      "note": "定语从句修饰 everything；下条给出影片所谈的范围。",
+      "vocabs": [
+        {
+          "word": "we can interact with",
+          "meaning": "我们可以与之发生相互作用的",
+          "example": "The exhibit separates objects we can interact with from those behind glass."
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "startMs": 555199,
+      "endMs": 557280,
+      "en": "is within the observable universe,",
+      "zh": "都在可观测宇宙的范围内。",
+      "note": "within 表在某范围里；这是影片对可接触世界的概括。",
+      "vocabs": [
+        {
+          "word": "within the observable universe",
+          "meaning": "在可观测宇宙之内",
+          "example": "The diagram labels several galaxies within the observable universe."
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "startMs": 557280,
+      "endMs": 560239,
+      "en": "and most likely, this will stay true forever.",
+      "zh": "而且，大概永远都会如此。",
+      "note": "most likely 表高可能性，不是确定预言。",
+      "vocabs": [
+        {
+          "word": "most likely",
+          "meaning": "很可能",
+          "example": "Most likely, the rain will stop before sunset."
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "startMs": 561119,
+      "endMs": 564280,
+      "en": "Even if this finite universe feels small to you,",
+      "zh": "即便在你看来，这个有限的宇宙显得很小，",
+      "note": "这里承接有限的可观测范围；与整个宇宙是否无限区分开。",
+      "vocabs": [
+        {
+          "word": "this finite universe",
+          "meaning": "这个有限的宇宙",
+          "example": "The narrator asks whether this finite universe would still feel vast."
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "startMs": 564280,
+      "endMs": 566759,
+      "en": "it's more than big enough to fulfill all the dreams",
+      "zh": "它也足够广阔，能容纳所有梦想，",
+      "note": "more than enough 强调远超所需；这里转入哲思而非物理量测。",
+      "vocabs": [
+        {
+          "word": "more than big enough",
+          "meaning": "大得绰绰有余",
+          "example": "The room is more than big enough for the whole class."
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "startMs": 566759,
+      "endMs": 569560,
+      "en": "that we and our descendants can ever come up with,",
+      "zh": "包括我们和后代所能想出的每一个梦想。",
+      "note": "descendants 是后代；come up with 指想出主意或梦想。",
+      "vocabs": [
+        {
+          "word": "we and our descendants",
+          "meaning": "我们和我们的后代",
+          "example": "The archive was built so that we and our descendants could use it."
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "startMs": 569560,
+      "endMs": 571640,
+      "en": "infinitely enough for all of us.",
+      "zh": "对我们所有人来说，足够得近乎无穷。",
+      "note": "结尾故意把有限范围与主观上的无限可能并置，不是对尺寸的数学判断。",
+      "vocabs": [
+        {
+          "word": "infinitely enough",
+          "meaning": "足够得像是无穷无尽",
+          "example": "For the poet, one clear night was infinitely enough."
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "startMs": 574439,
+      "endMs": 577640,
+      "en": "While we can't be sure whether the universe is infinite,",
+      "zh": "虽然我们无法确定宇宙是否无限，",
+      "note": "whether 引出间接疑问，用陈述句语序。",
+      "vocabs": [
+        {
+          "word": "whether the universe is infinite",
+          "meaning": "宇宙是否无限",
+          "example": "Astronomers still debate whether the universe is infinite."
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "startMs": 577640,
+      "endMs": 580840,
+      "en": "many fascinating questions do have definitive answers",
+      "zh": "但许多有意思的问题确实有明确答案，",
+      "note": "definitive 强调足以结束某种疑问；do 加在 have 前加强肯定。",
+      "vocabs": [
+        {
+          "word": "definitive answers",
+          "meaning": "明确的答案；定论",
+          "example": "The first survey did not provide definitive answers."
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "startMs": 580840,
+      "endMs": 583400,
+      "en": "in science, maths, and technology,",
+      "zh": "比如科学、数学和技术领域的一些问题。",
+      "note": "maths 是英式拼写；美式英语通常用 math。",
+      "vocabs": [
+        {
+          "word": "in science, maths, and technology",
+          "meaning": "在科学、数学和技术领域",
+          "example": "The exhibition highlights new ideas in science, maths, and technology."
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "startMs": 583400,
+      "endMs": 587200,
+      "en": "and you can learn all about them on brilliant.org.",
+      "zh": "按当时广告的说法，你能在 Brilliant 上进一步了解这些问题。",
+      "note": "them 回指前面提到的问题；all about 强调了解得比较全面。",
+      "vocabs": [
+        {
+          "word": "learn all about them",
+          "meaning": "全面了解它们",
+          "example": "The museum offers a tour where you can learn all about them."
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "startMs": 587200,
+      "endMs": 590319,
+      "en": "Brilliant will make you a better thinker and problem solver",
+      "zh": "广告称，Brilliant 能帮你更善于思考和解决问题，",
+      "note": "solver 指解决问题的人；此处是历史广告的效果主张。",
+      "vocabs": [
+        {
+          "word": "problem solver",
+          "meaning": "善于解决问题的人",
+          "example": "Our new colleague is a calm problem solver."
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "startMs": 590319,
+      "endMs": 592120,
+      "en": "with thousands of hands-on lessons",
+      "zh": "提供数以千计的动手实践课程，",
+      "note": "hands-on 作形容词，强调亲自做，而不是只听讲。",
+      "vocabs": [
+        {
+          "word": "hands-on lessons",
+          "meaning": "动手实践课程",
+          "example": "The library offers hands-on lessons in bookbinding."
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "startMs": 592120,
+      "endMs": 594840,
+      "en": "on just about anything you may be curious about.",
+      "zh": "涵盖几乎所有你可能感兴趣的主题。",
+      "note": "just about 表示几乎，不是字面上的“刚好关于”。",
+      "vocabs": [
+        {
+          "word": "just about anything",
+          "meaning": "几乎任何事物",
+          "example": "The repair shop can handle just about anything."
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "startMs": 594840,
+      "endMs": 598039,
+      "en": "They recently launched a whole new suite of data courses",
+      "zh": "原片介绍，Brilliant 当时刚推出一整套数据课程，",
+      "note": "suite 在此指配套的一组课程；recently 以 2024 年影片的播出时点为准。",
+      "vocabs": [
+        {
+          "word": "a whole new suite",
+          "meaning": "一整套全新的内容",
+          "example": "The team released a whole new suite of classroom tools."
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "startMs": 598039,
+      "endMs": 601120,
+      "en": "that use real data to tell powerful stories",
+      "zh": "用真实数据讲出有说服力的故事，",
+      "note": "use 后接数据作宾语；to tell 说明使用数据的目的。",
+      "vocabs": [
+        {
+          "word": "use real data",
+          "meaning": "使用真实数据",
+          "example": "Students use real data to compare local rainfall."
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "startMs": 601120,
+      "endMs": 603319,
+      "en": "while training your brain to see trends",
+      "zh": "同时练习从杂乱的资料里辨认趋势，",
+      "note": "train someone to do something 指练习某项能力；while 表示同时发生。",
+      "vocabs": [
+        {
+          "word": "training your brain to see trends",
+          "meaning": "训练你看出趋势",
+          "example": "Comparing monthly charts is one way of training your brain to see trends."
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "startMs": 603319,
+      "endMs": 606199,
+      "en": "through the chaos of truly massive data sets.",
+      "zh": "哪怕面对的是极其庞大的数据集。",
+      "note": "truly 加强 massive；data set 指为分析而整理的一组数据。",
+      "vocabs": [
+        {
+          "word": "truly massive data sets",
+          "meaning": "规模极为庞大的数据集",
+          "example": "The old computer struggled to open truly massive data sets."
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "startMs": 606240,
+      "endMs": 608520,
+      "en": "You'll answer practical questions like",
+      "zh": "原广告说，课程会让你解答一些实际问题，例如",
+      "note": "practical 强调涉及实际应用；like 引出例子。",
+      "vocabs": [
+        {
+          "word": "answer practical questions",
+          "meaning": "解答实际问题",
+          "example": "The workshop helps volunteers answer practical questions about the event."
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "startMs": 608520,
+      "endMs": 611400,
+      "en": "how to maximize revenue hosting on Airbnb",
+      "zh": "如何提高在 Airbnb 上出租房源的收入。",
+      "note": "revenue 指收入，不等同于扣除成本后的利润；这是广告里的教学示例。",
+      "vocabs": [
+        {
+          "word": "maximize revenue",
+          "meaning": "让收入尽可能高",
+          "example": "The cafe changed its hours to maximize revenue during the festival."
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "startMs": 611400,
+      "endMs": 614160,
+      "en": "using the same analysis techniques that scientists use",
+      "zh": "分析时，用的正是科学家用来",
+      "note": "same 通常和 the 连用；后面的定语从句说明与什么相同。",
+      "vocabs": [
+        {
+          "word": "the same analysis techniques",
+          "meaning": "同样的分析方法",
+          "example": "We used the same analysis techniques on the second survey."
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "startMs": 614160,
+      "endMs": 616280,
+      "en": "to explore the distribution of galaxies",
+      "zh": "研究星系分布、",
+      "note": "distribution 在天文语境指天体在空间里如何分布。",
+      "vocabs": [
+        {
+          "word": "the distribution of galaxies",
+          "meaning": "星系的分布",
+          "example": "The map shows the distribution of galaxies in one region."
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "startMs": 616280,
+      "endMs": 618720,
+      "en": "and unravel the mysteries of the cosmos,",
+      "zh": "解开宇宙谜团的方法。",
+      "note": "unravel 本指解开缠绕的线，在此引申为弄清谜题。",
+      "vocabs": [
+        {
+          "word": "unravel the mysteries",
+          "meaning": "解开谜团",
+          "example": "The museum hopes the letters will help unravel the mysteries of the old house."
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "startMs": 618720,
+      "endMs": 620160,
+      "en": "a foundation that can...",
+      "zh": "这样的基础，可以……",
+      "note": "that 引出修饰 foundation 的定语从句；原字幕未说完，保留省略。",
+      "vocabs": [
+        {
+          "word": "a foundation that can",
+          "meaning": "一种能够……的基础",
+          "example": "We need a foundation that can support later lessons."
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "startMs": 620000,
+      "endMs": 624759,
+      "en": "take your understanding to astronomical heights. We've also partnered with",
+      "zh": "把你的理解提升到一个「天文级」的高度。我们也和",
+      "note": "astronomical 既可字面表示天文的，也常形容程度极高；在宇宙主题里是双关。",
+      "vocabs": [
+        {
+          "word": "to astronomical heights",
+          "meaning": "提升到天文般的高度",
+          "example": "Public interest rose to astronomical heights after the discovery."
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "startMs": 624759,
+      "endMs": 628419,
+      "en": "Brilliant to create a series of lessons to take your scientific knowledge to the",
+      "zh": "Brilliant 合作制作了一系列课程，把你的科学知识带到",
+      "note": "a series of 表示彼此相关、成组安排的内容；下一条接 to the next level。",
+      "vocabs": [
+        {
+          "word": "a series of lessons",
+          "meaning": "一系列课程",
+          "example": "The library offered a series of lessons on local history."
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "startMs": 628419,
+      "endMs": 632599,
+      "en": "next level. These lessons let you further explore the topics in our most popular",
+      "zh": "一个新水平。通过这些课，你可以深入探索我们最受欢迎的一些",
+      "note": "further 作副词，强调在已有了解之上继续深入。",
+      "vocabs": [
+        {
+          "word": "further explore",
+          "meaning": "进一步探索",
+          "example": "We can further explore the topic during the workshop."
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "startMs": 632599,
+      "endMs": 636500,
+      "en": "videos from rabies and mammalian metabolism to climate science and",
+      "zh": "视频主题，从狂犬病、哺乳动物代谢，到气候科学和",
+      "note": "mammalian 是 mammal 的形容词；from A to B 在这里概括题材跨度。",
+      "vocabs": [
+        {
+          "word": "mammalian metabolism",
+          "meaning": "哺乳动物代谢",
+          "example": "The lecture compared mammalian metabolism with metabolism in birds."
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "startMs": 636500,
+      "endMs": 641359,
+      "en": "supernovae. Each lesson on Brilliant is interactive like a one-on-one version",
+      "zh": "超新星。Brilliant 上的每节课都能互动，就像一对一版的",
+      "note": "one-on-one 作定语时用连字符；这里是产品的比喻性描述。",
+      "vocabs": [
+        {
+          "word": "a one-on-one version",
+          "meaning": "一对一版本",
+          "example": "The teacher prepared a one-on-one version of the workshop."
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "startMs": 641359,
+      "endMs": 646480,
+      "en": "of a Kurzgesagt video and you can get started whenever, wherever, right from",
+      "zh": "Kurzgesagt 视频，你可以随时随地开始，用",
+      "note": "省略后面的从句是口语化的并列结构，简洁表达时间地点不限。",
+      "vocabs": [
+        {
+          "word": "whenever, wherever",
+          "meaning": "无论何时，无论何地",
+          "example": "You can practice whenever, wherever, as long as you have your notes."
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "startMs": 646480,
+      "endMs": 650399,
+      "en": "whatever device you'd like. To get hands-on with Kurzgesagt lessons and",
+      "zh": "任何你喜欢的设备。要亲自体验我们的课程，",
+      "note": "whatever 在这里表示不限定哪一种；you'd 是 you would。",
+      "vocabs": [
+        {
+          "word": "whatever device you'd like",
+          "meaning": "你喜欢的任意设备",
+          "example": "Use whatever device you'd like to open the file."
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "startMs": 650399,
+      "endMs": 654960,
+      "en": "explore everything Brilliant has to offer, you can start your free 30-day trial by",
+      "zh": "并探索 Brilliant 的其他内容，原片介绍了为期三十天的免费试用，方式是",
+      "note": "30-day 作形容词时，用单数 day 和连字符；这里只转述原片的推广活动。",
+      "vocabs": [
+        {
+          "word": "free 30-day trial",
+          "meaning": "三十天免费试用",
+          "example": "The old advertisement mentioned a free 30-day trial."
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "startMs": 654960,
+      "endMs": 659159,
+      "en": "signing up at brilliant.org/nutshell. There's even an extra perk for",
+      "zh": "在 brilliant.org/nutshell 注册。当时还有一项额外福利，面向",
+      "note": "perk 指额外好处，语气比 formal benefit 更随意；优惠是原片当时的信息。",
+      "vocabs": [
+        {
+          "word": "an extra perk",
+          "meaning": "一项额外福利",
+          "example": "An extra perk of the job was flexible hours."
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "startMs": 659159,
+      "endMs": 664000,
+      "en": "Kurzgesagt viewers. The first 200 people to use the link get 20% off an",
+      "zh": "Kurzgesagt 的观众：最先使用链接的两百人，可以享受",
+      "note": "first 修饰到达或参加的次序，不是年龄；这是历史优惠条款。",
+      "vocabs": [
+        {
+          "word": "The first 200 people",
+          "meaning": "最先的两百人",
+          "example": "The first 200 people received a numbered ticket."
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "startMs": 664000,
+      "endMs": 668159,
+      "en": "annual membership once their trial ends.",
+      "zh": "试用结束后，年度会员费打八折。",
+      "note": "once 这里是时间连词，表示“……之后”，不是数量“一次”。",
+      "vocabs": [
+        {
+          "word": "once their trial ends",
+          "meaning": "一旦试用结束；试用期结束后",
+          "example": "The app closes once their trial ends."
+        }
+      ]
+    }
+  ],
+  "titleZh": "无限宇宙的悖论",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "宇宙与天文",
+  "publishedAt": "2024-02-27",
+  "importedAt": "2026-12-20T15:52:09+08:00"
+}
