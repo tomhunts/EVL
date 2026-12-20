@@ -1,0 +1,2713 @@
+{
+  "format": "videolab/1",
+  "videoId": "rhFK5_Nx9xY",
+  "title": "What Do Alien Civilizations Look Like? The Kardashev Scale",
+  "url": "https://www.youtube.com/watch?v=rhFK5_Nx9xY",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 7000,
+      "en": "The observable universe is an enormous place, about 13.8 billion years old.",
+      "zh": "可观测宇宙大得惊人，已经存在了约 138 亿年。",
+      "note": "observable 限定为我们原则上能收到信号的区域，不是整个宇宙必然只有那么大。",
+      "vocabs": [
+        {
+          "word": "The observable universe",
+          "meaning": "可观测宇宙",
+          "example": "The lecturer began by defining the observable universe."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 7000,
+      "endMs": 15000,
+      "en": "By one extrapolation, up to roughly two trillion galaxies surround our home galaxy, and their star counts are likewise estimated.",
+      "zh": "围绕我们银河系的是数量惊人的星系；影片采用的估算多达两万亿个，其中还有极其庞大的恒星群。",
+      "note": "surround 在这里说广阔分布，并非星系都排成一圈；总数包括对暗弱星系的外推，不是逐个数出的。",
+      "vocabs": [
+        {
+          "word": "surround our home galaxy",
+          "meaning": "环绕着我们所在的星系",
+          "example": "The simulation shows several groups that surround our home galaxy."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 15000,
+      "endMs": 24000,
+      "en": "In the Milky Way alone, one earlier estimate suggested tens of billions of planets meeting particular size and habitable-zone criteria.",
+      "zh": "仅在银河系，一项早期估计就认为，数百亿颗行星或符合特定的尺寸和宜居带条件。这并不代表它们与地球相同，更不代表上面有生命。",
+      "note": "alone 放在这里强调“只算银河系”。早期估算取决于行星大小和宜居带定义；潜在宜居不等于类地或已有生命。",
+      "vocabs": [
+        {
+          "word": "In the Milky Way alone",
+          "meaning": "仅在银河系内",
+          "example": "The documentary considers possible worlds in the Milky Way alone."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 24000,
+      "endMs": 29000,
+      "en": "When we look at these numbers, it's hard to imagine that there is nobody else out there.",
+      "zh": "看着这些数字，很难想象外面真的没有别的生命。",
+      "note": "it 是形式主语，真正的内容由后面的 to imagine ... 引入；这是直觉反应，不是发现外星生命的证据。",
+      "vocabs": [
+        {
+          "word": "it's hard to imagine",
+          "meaning": "很难想象",
+          "example": "It's hard to imagine that the station was once surrounded by fields."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 29000,
+      "endMs": 34000,
+      "en": "It would change our perception of ourselves forever if we found others.",
+      "zh": "如果发现了别的文明，我们看待自己的方式会从此改变。",
+      "note": "perception of 指对某人或某事的认识；would 与 if 配合提出未发生的设想。",
+      "vocabs": [
+        {
+          "word": "change our perception of ourselves",
+          "meaning": "改变我们对自己的看法",
+          "example": "Seeing the old photographs might change our perception of ourselves."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 34000,
+      "endMs": 43000,
+      "en": "Just knowing that this vast place is not dead would shift our perspective outwards and could help us get over our irrelevant quarrels.",
+      "zh": "只要知道这片浩瀚空间并非一片死寂，我们也许就会把目光转向外面，不再那么纠缠于那些无关紧要的争论。",
+      "note": "shift 表改变方向或思路；could help 是影片的希望，并非会自动发生的社会效应。",
+      "vocabs": [
+        {
+          "word": "shift our perspective outwards",
+          "meaning": "把视野转向外部",
+          "example": "The visit helped shift our perspective outwards."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 43000,
+      "endMs": 49000,
+      "en": "But before looking for our new best friends or worst enemies, we have a problem to solve.",
+      "zh": "可在寻找未来最好的朋友或最糟的对头之前，我们还有个问题得解决。",
+      "note": "to solve 作后置定语修饰 problem；朋友和对头是影片对未知文明的戏剧化两端。",
+      "vocabs": [
+        {
+          "word": "we have a problem to solve",
+          "meaning": "我们还有个问题要解决",
+          "example": "Before we open the doors, we have a problem to solve."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 49000,
+      "endMs": 51000,
+      "en": "What are we actually looking for?",
+      "zh": "我们真正要找的，究竟是什么？",
+      "note": "actually 强调真正的目标；look for 指寻找，区别于 look at“看”。",
+      "vocabs": [
+        {
+          "word": "What are we actually looking for?",
+          "meaning": "我们究竟在找什么？",
+          "example": "Before we sort the files, what are we actually looking for?"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 60000,
+      "endMs": 69000,
+      "en": "In a universe that big and old, we have to assume that civilizations start millions of years apart from each other and develop in different directions and speeds.",
+      "zh": "在这样古老又浩瀚的宇宙里，我们只能先设想：不同文明可能相隔数百万年才出现，发展方向和速度也各不相同。",
+      "note": "这是通俗表达，更常见的搭配是 in different directions and at different speeds；时间差仍为假设。",
+      "vocabs": [
+        {
+          "word": "develop in different directions and speeds",
+          "meaning": "以不同方向和速度发展",
+          "example": "In the simulation, communities develop in different directions and speeds."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 69000,
+      "endMs": 80000,
+      "en": "So not only are we looking over distances of dozens to hundreds of thousands of light-years, we're looking for a civilization ranging from cavemen to super-advanced.",
+      "zh": "所以，我们要搜寻的不仅是几十到几十万光年之外的地方，还得设想要找的文明可能处在完全不同的技术阶段。",
+      "note": "not only 放句首会引起倒装；从“洞穴居民”到发达文明是想象范围，迄今没有已知地外文明可对照。",
+      "vocabs": [
+        {
+          "word": "not only are we looking",
+          "meaning": "我们不仅在寻找……",
+          "example": "Not only are we looking for a larger room, but we also need a quieter one."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 80000,
+      "endMs": 87000,
+      "en": "So we need a conceptual framework to enable us to think better thoughts that make us able to search better.",
+      "zh": "所以，我们需要一套概念框架，让思考更有条理，也让搜寻更有方向。",
+      "note": "framework 比喻一套组织问题和推理的结构，而不是某一项观测技术。",
+      "vocabs": [
+        {
+          "word": "a conceptual framework",
+          "meaning": "一套概念框架",
+          "example": "The chapter offers a conceptual framework for comparing the four proposals."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 87000,
+      "endMs": 91000,
+      "en": "Are there universal rules that intelligent species follow?",
+      "zh": "智慧物种是否都遵循某些共同规律？",
+      "note": "universal 强调不论对象都适用；疑问句提出待检验的问题，并不预设规律存在。",
+      "vocabs": [
+        {
+          "word": "universal rules",
+          "meaning": "普遍适用的规律",
+          "example": "The study asks whether there are universal rules for designing clear signs."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 91000,
+      "endMs": 99000,
+      "en": "Currently, our civilization sample size is only one, so we may make incorrect assumptions based solely on ourselves.",
+      "zh": "目前，已知的技术文明样本只有一个，只从我们自己出发，可能会作出错误推断。",
+      "note": "solely 表仅仅；样本是人类这一已知技术物种，而不是说人类历史只出现过一种社会。",
+      "vocabs": [
+        {
+          "word": "based solely on ourselves",
+          "meaning": "只依据我们自己",
+          "example": "We cannot draw conclusions about all teams based solely on ourselves."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 99000,
+      "endMs": 102000,
+      "en": "Still, better than nothing.",
+      "zh": "不过，总比没有起点好。",
+      "note": "常作省略主语的独立句，指不理想但仍有用。",
+      "vocabs": [
+        {
+          "word": "better than nothing",
+          "meaning": "总比什么都没有好",
+          "example": "A rough outline is better than nothing."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 102000,
+      "endMs": 107000,
+      "en": "We know that humans started out with nothing but minds and hands that could build tools.",
+      "zh": "我们知道，最早的人类有能思考的头脑，也能动手做工具。",
+      "note": "that 引导定语从句；nothing but 是叙事强调，不是对人类早期社会条件的完整说明。",
+      "vocabs": [
+        {
+          "word": "hands that could build tools",
+          "meaning": "可以制作工具的双手",
+          "example": "The story follows people with hands that could build tools from scraps."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 107000,
+      "endMs": 113000,
+      "en": "We know that humans are curious, competitive, greedy for resources, and expansionist.",
+      "zh": "按旁白的概括，人类有好奇心和竞争意识，常寻求更多资源，也会扩大活动范围。",
+      "note": "greedy 带评价色彩；这些是片中抽取的历史倾向，不代表每个人群必然扩张或竞争。",
+      "vocabs": [
+        {
+          "word": "greedy for resources",
+          "meaning": "强烈渴求资源",
+          "example": "The fictional company becomes greedy for resources."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 113000,
+      "endMs": 119000,
+      "en": "In the civilization building game as the film imagines it, some of these traits may sometimes favor expansion.",
+      "zh": "片中的比喻是：在一些历史情景里，这些特点可能帮助祖先建立起更大的社会。",
+      "note": "game 是把复杂历史过程比作竞赛；实际社会发展也依赖合作、环境及多种条件。",
+      "vocabs": [
+        {
+          "word": "the civilization building game",
+          "meaning": "建立文明这场“游戏”",
+          "example": "The author calls this simplified model the civilization building game."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 119000,
+      "endMs": 126000,
+      "en": "Being one with nature is nice, but it's not the path to irrigation systems or gunpowder or cities.",
+      "zh": "与自然和谐相处当然很好，但仅靠这一点，不会自然产生灌溉系统、各种新技术或城市。",
+      "note": "动名词短语作主语；the path to 说达成某结果的途径，旁白用它衬托技术投入，不说明具体技术做法。",
+      "vocabs": [
+        {
+          "word": "Being one with nature",
+          "meaning": "与自然融为一体；与自然和谐相处",
+          "example": "Being one with nature is a recurring theme in the poems."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 126000,
+      "endMs": 133000,
+      "en": "The film asks if it's reasonable to assume that other technological civilizations could have similar traits.",
+      "zh": "影片据此类推：能在母星上大范围行动的外星文明，也许具有类似特点。",
+      "note": "reasonable to assume 表作者认为有理由作此假设，并不等于证实外星文明存在或一定扩张。",
+      "vocabs": [
+        {
+          "word": "it's reasonable to assume",
+          "meaning": "可以暂且假定",
+          "example": "It's reasonable to assume the shop will be busy on Saturday."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 133000,
+      "endMs": 141000,
+      "en": "And if aliens have to follow the same laws of physics, then there is a measurable metric for progress – energy use.",
+      "zh": "如果外星生命也遵循同样的物理规律，那么有一项可以用来比较技术规模的指标：能量使用。",
+      "note": "metric 是衡量尺度；能量使用是该框架的一种代理指标，不等同于文明福祉或道德进步。",
+      "vocabs": [
+        {
+          "word": "a measurable metric for progress",
+          "meaning": "一种可测量的进展指标",
+          "example": "The team chose a measurable metric for progress, while noting what it leaves out."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 141000,
+      "endMs": 149000,
+      "en": "We can compare some kinds of technological development by how much energy we gathered and how we made it usable.",
+      "zh": "沿着这套框架，人类从环境中获取多少能量、能把多少用于生产和活动，可以作为衡量技术发展的一个角度。",
+      "note": "make + 宾语 + 形容词表使之进入某种状态；能量或功率能做比较，但不精确代表所有维度的进步。",
+      "vocabs": [
+        {
+          "word": "how we made it usable",
+          "meaning": "我们怎样让它可以被利用",
+          "example": "The guide explains how we made it usable for the second workshop."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 149000,
+      "endMs": 153000,
+      "en": "We started with muscles until we learned to control fire.",
+      "zh": "按影片的简化时间线，我们先依靠肌肉的力量，后来学会了用火。",
+      "note": "learn to do 表学会某项能力；这是按能量来源讲的简化顺序，不是完整的人类技术史。",
+      "vocabs": [
+        {
+          "word": "learned to control fire",
+          "meaning": "学会了用火",
+          "example": "The exhibit asks how early humans learned to control fire."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 153000,
+      "endMs": 155000,
+      "en": "Then we made machines that",
+      "zh": "后来，我们又发明了机器，",
+      "note": "后面的 that 引出修饰 machines 的关系从句，原句此处未说完，所以不补写用途。",
+      "vocabs": [
+        {
+          "word": "we made machines",
+          "meaning": "我们造出了机器",
+          "example": "In the workshop, we made machines from cardboard and rubber bands."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 155000,
+      "endMs": 157919,
+      "en": "used kinetic energy from water and wind.",
+      "zh": "也利用了流水和风的动能。",
+      "note": "kinetic 与运动有关，这里指运动中的水和空气所带的能量。",
+      "vocabs": [
+        {
+          "word": "kinetic energy",
+          "meaning": "动能",
+          "example": "The moving wheel carries kinetic energy."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 157919,
+      "endMs": 160320,
+      "en": "As our machines got better and our knowledge",
+      "zh": "随着机器越来越先进，我们对",
+      "note": "got 加形容词比较级描述变化；as 引出与后面同时发展的背景。",
+      "vocabs": [
+        {
+          "word": "our machines got better",
+          "meaning": "我们的机器变得更先进",
+          "example": "As our machines got better, the work took less time."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 160320,
+      "endMs": 162759,
+      "en": "of materials expanded, we began to harness",
+      "zh": "材料的认识不断加深，也开始利用",
+      "note": "harness 作动词可指把一种资源变为可用的能量；宾语接下一条。",
+      "vocabs": [
+        {
+          "word": "we began to harness",
+          "meaning": "我们开始利用",
+          "example": "At that point, we began to harness the river current."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 162759,
+      "endMs": 164960,
+      "en": "the concentrated energy from dead plants",
+      "zh": "古代植物遗骸里保存的高密度能量，",
+      "note": "concentrated 强调能量集中；这里说的是植物遗存参与形成的化石燃料。",
+      "vocabs": [
+        {
+          "word": "the concentrated energy",
+          "meaning": "集中的能量",
+          "example": "The lesson compares the concentrated energy in different fuels."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 164960,
+      "endMs": 166960,
+      "en": "we dug up from the ground.",
+      "zh": "也就是从地下开采出来的燃料。",
+      "note": "dig up 的过去式是 dug up；句中修饰前面说的地下材料。",
+      "vocabs": [
+        {
+          "word": "dug up from the ground",
+          "meaning": "从地下挖出来的",
+          "example": "The coins were dug up from the ground."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 166960,
+      "endMs": 169560,
+      "en": "As our energy consumption grew exponentially,",
+      "zh": "随着人类的能源消费量急剧增长，",
+      "note": "consumption 指用量；片中的 exponentially 强调增长很快，不等于每段时间都严格符合指数曲线。",
+      "vocabs": [
+        {
+          "word": "our energy consumption",
+          "meaning": "我们的能源消费量",
+          "example": "The meters track our energy consumption."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 169560,
+      "endMs": 172400,
+      "en": "so did the abilities of our civilization.",
+      "zh": "文明能做到的事也随之增多。",
+      "note": "前面的 so did 是承接省略，相当于“也同样增长了”。",
+      "vocabs": [
+        {
+          "word": "the abilities of our civilization",
+          "meaning": "我们文明所具备的能力",
+          "example": "The exhibition asks how tools changed the abilities of our civilization."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 172400,
+      "endMs": 175760,
+      "en": "Between 1800 and 2015, population size",
+      "zh": "按影片引用的历史估算，从1800年到2015年，全球人口",
+      "note": "between 和 and 配对，规定历史比较的起止时点。",
+      "vocabs": [
+        {
+          "word": "Between 1800 and 2015",
+          "meaning": "在1800年至2015年间",
+          "example": "The chart covers the period between 1800 and 2015."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 175760,
+      "endMs": 177359,
+      "en": "had increased sevenfold,",
+      "zh": "增至大约原来的七倍，",
+      "note": "sevenfold 表示最终值约为基准的七倍；这里的基准是1800年人口。",
+      "vocabs": [
+        {
+          "word": "had increased sevenfold",
+          "meaning": "已增至原来的七倍",
+          "example": "By the final season, attendance had increased sevenfold."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 177359,
+      "endMs": 181920,
+      "en": "while humanity was consuming 25 times more energy.",
+      "zh": "同期人类的能源消费总量则大约是1800年的25倍。",
+      "note": "was consuming 描述比较期末的用量；影片比的是总量，不是人均，也不是在25倍之外再加基准值。",
+      "vocabs": [
+        {
+          "word": "humanity was consuming",
+          "meaning": "人类当时正在消耗",
+          "example": "The report estimates how much electricity humanity was consuming at the time."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 181920,
+      "endMs": 184240,
+      "en": "It's likely that this process will continue",
+      "zh": "作者认为，这种趋势可能还会持续，",
+      "note": "likely 表示较可能，而不是必然；this process 回指此前描述的增长。",
+      "vocabs": [
+        {
+          "word": "It's likely that this process will continue",
+          "meaning": "这一过程可能会持续",
+          "example": "It's likely that this process will continue for another week."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 184240,
+      "endMs": 186440,
+      "en": "into the far future.",
+      "zh": "延伸到遥远的未来。",
+      "note": "into 带出持续进入的时段；far 强调距离现在很远。",
+      "vocabs": [
+        {
+          "word": "into the far future",
+          "meaning": "延伸至遥远的未来",
+          "example": "The story projects today's choices into the far future."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 186440,
+      "endMs": 189560,
+      "en": "Based on these facts, scientist Nikolai Kardashev",
+      "zh": "基于能源消费与技术发展的关系，科学家尼古拉·卡尔达肖夫",
+      "note": "based on 用于引出论述的依据；文明分级是其后的理论框架，不是对外星社会的实测。",
+      "vocabs": [
+        {
+          "word": "Based on these facts",
+          "meaning": "基于这些事实",
+          "example": "Based on these facts, we adjusted the schedule."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 189560,
+      "endMs": 192480,
+      "en": "developed a method of categorizing civilizations",
+      "zh": "提出了一种给文明分类的方法，",
+      "note": "method of 后可接动名词说明用途；分类依据在接下来两条给出。",
+      "vocabs": [
+        {
+          "word": "a method of categorizing civilizations",
+          "meaning": "一种对文明分类的方法",
+          "example": "The article outlines a method of categorizing civilizations in fiction."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 192480,
+      "endMs": 195679,
+      "en": "from cave dwellers to gods ruling over galaxies.",
+      "zh": "一端是穴居者，另一端是仿佛能主宰星系的“神明”。",
+      "note": "dweller 是居住者；两端的描述是影片夸张比喻，不是严格的历史或天文分类。",
+      "vocabs": [
+        {
+          "word": "cave dwellers",
+          "meaning": "穴居者",
+          "example": "The novel begins with a community of cave dwellers."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 195679,
+      "endMs": 199240,
+      "en": "The Kardashev Scale, a method of ranking civilizations",
+      "zh": "这就是卡尔达肖夫等级，一种给文明分级的办法，",
+      "note": "scale 在这里是分级框架，不是测量单个文明的实体仪器。",
+      "vocabs": [
+        {
+          "word": "The Kardashev Scale",
+          "meaning": "卡尔达肖夫等级",
+          "example": "The Kardashev Scale appears in many discussions of speculative astronomy."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 199240,
+      "endMs": 201240,
+      "en": "by their energy use.",
+      "zh": "依据的是它们可以利用多少能量。",
+      "note": "by 表示分类依据；不代表文明的社会价值、幸福或道德水平。",
+      "vocabs": [
+        {
+          "word": "by their energy use",
+          "meaning": "按它们利用的能量划分",
+          "example": "The appliances were grouped by their energy use."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 201240,
+      "endMs": 203960,
+      "en": "The scale has been refined and expanded on",
+      "zh": "这么多年，这套分级一直在被完善和拓展。",
+      "note": "现在完成时被动表示多次调整累积至今；expanded on 指进一步扩展。",
+      "vocabs": [
+        {
+          "word": "has been refined",
+          "meaning": "已经被完善；已有调整",
+          "example": "The process has been refined through several rounds of testing."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 203960,
+      "endMs": 205680,
+      "en": "over the decades, but in general,",
+      "zh": "几十年下来，概括地说，",
+      "note": "in general 提示接下来是概括，不必理解为对原始定义逐字转述。",
+      "vocabs": [
+        {
+          "word": "but in general",
+          "meaning": "不过总体来说",
+          "example": "Some exceptions exist, but in general the route is straightforward."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 205680,
+      "endMs": 209560,
+      "en": "the film uses four different categories: the original three plus a later speculative extension.",
+      "zh": "影片采用四种类别：原始的三种，再加一种后来的推测性扩展。",
+      "note": "原始卡尔达肖夫等级只有I到III级；影片列出的IV级是后来推测性的扩展。卡尔达肖夫 1964 年论文的原始三类为 I、II、III；IV 是后续推测。",
+      "vocabs": [
+        {
+          "word": "different categories",
+          "meaning": "不同类别",
+          "example": "The labels place the books into different categories."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 209560,
+      "endMs": 212160,
+      "en": "A Type I civilization is able to use",
+      "zh": "I级文明可以利用",
+      "note": "Type I 是第一档的名称；以下行星尺度说法是通俗化的现代版本。",
+      "vocabs": [
+        {
+          "word": "A Type I civilization",
+          "meaning": "I级文明",
+          "example": "A Type I civilization is a concept in this thought experiment."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 212160,
+      "endMs": 215000,
+      "en": "the available energy of their home planet.",
+      "zh": "自己所在行星上可利用的能量。",
+      "note": "home 作定语指出发点或家园，不意味着每种能源都可实际采集或有必要使用。",
+      "vocabs": [
+        {
+          "word": "their home planet",
+          "meaning": "它们所在的家园行星",
+          "example": "The travelers eventually return to their home planet."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 215000,
+      "endMs": 217640,
+      "en": "A Type II civilization is able to use",
+      "zh": "II级文明能够利用",
+      "note": "罗马数字 II 用于标签；下一条接续这种假想文明的能量尺度。",
+      "vocabs": [
+        {
+          "word": "A Type II civilization",
+          "meaning": "II级文明",
+          "example": "A Type II civilization appears in the science-fiction novel."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 217640,
+      "endMs": 221520,
+      "en": "the available energy of their star and planetary system.",
+      "zh": "其恒星和行星系统中可利用的能量。",
+      "note": "planetary system 泛指围绕恒星的行星系统，不专指太阳系。",
+      "vocabs": [
+        {
+          "word": "their star and planetary system",
+          "meaning": "它们所在的恒星和行星系统",
+          "example": "The fictional astronomers map their star and planetary system."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 221520,
+      "endMs": 224280,
+      "en": "A Type III civilization is able to use",
+      "zh": "III级文明能够利用",
+      "note": "这是原分级中最高一档的名称；该级别在影片中是假想类型。",
+      "vocabs": [
+        {
+          "word": "A Type III civilization",
+          "meaning": "III级文明",
+          "example": "A Type III civilization is the subject of the final chapter."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "startMs": 224280,
+      "endMs": 226880,
+      "en": "the available energy of their galaxy.",
+      "zh": "它们所在星系中可利用的能量。",
+      "note": "available 指可取得或利用；galaxy 是星系，不是由单颗恒星构成的行星系统。",
+      "vocabs": [
+        {
+          "word": "the available energy of their galaxy",
+          "meaning": "它们星系中可利用的能量",
+          "example": "The author asks what it would mean to use the available energy of their galaxy."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "startMs": 226880,
+      "endMs": 229640,
+      "en": "A Type IV civilization is able to use",
+      "zh": "在扩展版本里，IV级文明能够利用",
+      "note": "这是原框架之外的推测性扩展，不能当成已发现的文明层级。",
+      "vocabs": [
+        {
+          "word": "A Type IV civilization",
+          "meaning": "IV级文明",
+          "example": "A Type IV civilization belongs to the speculative part of the discussion."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "startMs": 229640,
+      "endMs": 232200,
+      "en": "the available energy of multiple galaxies.",
+      "zh": "多个星系中可利用的能量。",
+      "note": "multiple 表示不只一个；这里沿用影片中扩展版本的粗略能量尺度。",
+      "vocabs": [
+        {
+          "word": "multiple galaxies",
+          "meaning": "多个星系",
+          "example": "The illustration shows multiple galaxies."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "startMs": 233120,
+      "endMs": 236400,
+      "en": "These levels differ by orders of magnitude.",
+      "zh": "这些等级之间的差距，是按数量级算的。",
+      "note": "一个十进制数量级通常意味着十倍差距；复数表示跨越不止一个量级。",
+      "vocabs": [
+        {
+          "word": "orders of magnitude",
+          "meaning": "数量级",
+          "example": "The two samples differ by several orders of magnitude."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "startMs": 236400,
+      "endMs": 238600,
+      "en": "It's like comparing an ant colony",
+      "zh": "就好比拿一个蚁群",
+      "note": "compare A to B 指把 A 和 B 对照；比较对象在下一条。",
+      "vocabs": [
+        {
+          "word": "comparing an ant colony",
+          "meaning": "拿一个蚁群作比较",
+          "example": "The teacher began by comparing an ant colony with a city."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 238600,
+      "endMs": 240719,
+      "en": "to a human metropolitan area.",
+      "zh": "和人类的大都市圈作比较。",
+      "note": "metropolitan area 包含城市中心及与之密切联系的周边区域。",
+      "vocabs": [
+        {
+          "word": "a human metropolitan area",
+          "meaning": "一个人类的大都市圈",
+          "example": "The model represents a human metropolitan area at night."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "startMs": 240719,
+      "endMs": 243599,
+      "en": "To ants, we are so complex and powerful,",
+      "zh": "如果站在蚂蚁的角度，人类如此复杂、又有这么强的能力，",
+      "note": "so 加形容词加强程度，下一条给出由此产生的比喻。",
+      "vocabs": [
+        {
+          "word": "so complex and powerful",
+          "meaning": "如此复杂而强大",
+          "example": "The system looked so complex and powerful to the students."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 243599,
+      "endMs": 245599,
+      "en": "we might as well be gods.",
+      "zh": "在它们眼里，我们简直像神明。",
+      "note": "这里不是建议“不妨”，而是说效果看起来近乎一样。",
+      "vocabs": [
+        {
+          "word": "might as well be",
+          "meaning": "简直就像；几乎等同于",
+          "example": "From a distance, the two houses might as well be twins."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 245599,
+      "endMs": 249599,
+      "en": "So to make the scale more useful, we need subcategories.",
+      "zh": "为了让这套分级更实用，还需要划分一些子类别。",
+      "note": "make 加宾语和形容词表示使其产生变化；子类别是后来的细化。",
+      "vocabs": [
+        {
+          "word": "make the scale more useful",
+          "meaning": "让分级更实用",
+          "example": "Adding clearer labels would make the scale more useful."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "startMs": 249599,
+      "endMs": 251239,
+      "en": "On the lower end of the spectrum,",
+      "zh": "在这个序列比较靠下的一端，",
+      "note": "spectrum 指连续范围，并非这里真的在讨论光谱。",
+      "vocabs": [
+        {
+          "word": "On the lower end of the spectrum",
+          "meaning": "在序列偏低的一端",
+          "example": "The older devices are on the lower end of the spectrum."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 251239,
+      "endMs": 254159,
+      "en": "there are Type Zero to Type I civilizations.",
+      "zh": "就是从0级到I级这一段。",
+      "note": "0级和小数等级属于后来的延伸，不是卡尔达肖夫最初提出的类别。",
+      "vocabs": [
+        {
+          "word": "Type Zero to Type I",
+          "meaning": "从0级到I级",
+          "example": "The chart compares examples from Type Zero to Type I."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "startMs": 254159,
+      "endMs": 256519,
+      "en": "Anything from hunter-gatherers to something",
+      "zh": "这之间有很大的跨度，从采猎群体，到",
+      "note": "from…to… 表示范围；hunter-gatherers 指以狩猎和采集作为主要生计的人群。",
+      "vocabs": [
+        {
+          "word": "from hunter-gatherers",
+          "meaning": "从狩猎采集者起",
+          "example": "The museum traces food systems from hunter-gatherers to early farmers."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "startMs": 256519,
+      "endMs": 259599,
+      "en": "we could achieve in the next few hundred years.",
+      "zh": "人类未来几百年也许能达到的水平。",
+      "note": "这里的 could 指假想可能性，不是预测技术会按时实现。",
+      "vocabs": [
+        {
+          "word": "in the next few hundred years",
+          "meaning": "在未来几百年里",
+          "example": "The author imagines new cities in the next few hundred years."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "startMs": 259599,
+      "endMs": 263200,
+      "en": "We do not know whether these civilizations could be abundant in the Milky Way,",
+      "zh": "这类文明在银河系里或许不少，但数量究竟怎样，我们并不知道。",
+      "note": "might 表示猜测；目前没有证据能据此估算这类文明的实际丰度。",
+      "vocabs": [
+        {
+          "word": "be abundant in the Milky Way",
+          "meaning": "在银河系中大量存在",
+          "example": "The paper asks whether certain planets might be abundant in the Milky Way."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "startMs": 263200,
+      "endMs": 266120,
+      "en": "but a civilization that is not actively transmitting",
+      "zh": "如果某个文明不主动向太空发射",
+      "note": "actively 强调主动；这并不等于完全没有任何可观测信号。",
+      "vocabs": [
+        {
+          "word": "not actively transmitting",
+          "meaning": "没有主动发射",
+          "example": "The device is not actively transmitting during the test."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "startMs": 266120,
+      "endMs": 268840,
+      "en": "radio signals into space might be as close",
+      "zh": "无线电信号，它可能离我们非常近，",
+      "note": "into 描述传播方向；信号能否被发现还取决于观测范围和条件。",
+      "vocabs": [
+        {
+          "word": "radio signals into space",
+          "meaning": "发往太空的无线电信号",
+          "example": "The film discusses radio signals into space at a high level."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "startMs": 268840,
+      "endMs": 270600,
+      "en": "as our nearest stellar neighbor,",
+      "zh": "甚至就在我们最近的恒星邻居那里，",
+      "note": "stellar 意为与恒星有关；这里指邻近的恒星系统。",
+      "vocabs": [
+        {
+          "word": "our nearest stellar neighbor",
+          "meaning": "我们最近的恒星邻居",
+          "example": "The diagram marks our nearest stellar neighbor."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "startMs": 270600,
+      "endMs": 272120,
+      "en": "the Alpha Centauri system,",
+      "zh": "也就是半人马座α星系统，",
+      "note": "Alpha Centauri 是名称；system 指该邻近恒星系统。",
+      "vocabs": [
+        {
+          "word": "the Alpha Centauri system",
+          "meaning": "半人马座α星系统",
+          "example": "The chart shows the Alpha Centauri system."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 272120,
+      "endMs": 275799,
+      "en": "and we could have trouble realizing they exist.",
+      "zh": "我们也不一定能明确发现它的存在。",
+      "note": "realize 指察觉或认识到；不能从是否主动发射无线电信号就绝对判断其可探测性。",
+      "vocabs": [
+        {
+          "word": "realizing they exist",
+          "meaning": "意识到它们存在",
+          "example": "The novel describes years passing before anyone starts realizing they exist."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "startMs": 275799,
+      "endMs": 278960,
+      "en": "But even if they transmitted radio signals like we do,",
+      "zh": "但即便它们和我们一样发出无线电信号，",
+      "note": "even if 引出假设的让步条件；并非已经知道外星文明在发射信号。",
+      "vocabs": [
+        {
+          "word": "even if they transmitted",
+          "meaning": "即使它们发出……",
+          "example": "Even if they transmitted a message, someone would still have to receive it."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 278960,
+      "endMs": 281240,
+      "en": "it might not be very helpful.",
+      "zh": "也未必很有帮助。",
+      "note": "might not 是保留条件的判断，而非宣称任何此类信号都一定没有用。",
+      "vocabs": [
+        {
+          "word": "it might not be very helpful",
+          "meaning": "这未必很有帮助",
+          "example": "Without context, it might not be very helpful."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "startMs": 281240,
+      "endMs": 282760,
+      "en": "On an interstellar scale,",
+      "zh": "放到星际尺度看，",
+      "note": "interstellar 指恒星之间，区别于 interplanetary 的行星之间。",
+      "vocabs": [
+        {
+          "word": "On an interstellar scale",
+          "meaning": "在星际尺度上",
+          "example": "On an interstellar scale, even a light-year is a unit of local distance."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "startMs": 282760,
+      "endMs": 286000,
+      "en": "humanity is practically invisible.",
+      "zh": "人类几乎很难被察觉。",
+      "note": "practically 表示几乎；影片是在概括探测难度，不是说地球没有任何可能被观测的信号。",
+      "vocabs": [
+        {
+          "word": "practically invisible",
+          "meaning": "几乎看不见；很难察觉",
+          "example": "The pencil marks are practically invisible in dim light."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "startMs": 286000,
+      "endMs": 290199,
+      "en": "After about a century of broadcasting, our earliest signals would span a region roughly 200 light years across.",
+      "zh": "如果按约一百年的无线电传播来算，信号前沿所包围区域的直径约为200光年，",
+      "note": "光年是距离单位；这里200光年指信号前沿所包围区域的直径，不是距地球的半径，也不是可探测距离。",
+      "vocabs": [
+        {
+          "word": "light years",
+          "meaning": "光年",
+          "example": "The stars are separated by several light years."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "startMs": 290199,
+      "endMs": 294080,
+      "en": "but this is only a tiny fraction of the Milky Way.",
+      "zh": "但与整个银河系相比，这只是一小部分。",
+      "note": "fraction 可表示相对于总体的份额，不一定需要写成具体分数。",
+      "vocabs": [
+        {
+          "word": "a tiny fraction",
+          "meaning": "很小的一部分",
+          "example": "The notes represent a tiny fraction of the archive."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 294080,
+      "endMs": 296199,
+      "en": "And even if someone were listening,",
+      "zh": "即使有人正好在监听，",
+      "note": "were listening 表示设想中的条件；监听本身不保证能分辨信号。",
+      "vocabs": [
+        {
+          "word": "even if someone were listening",
+          "meaning": "即便有人在监听",
+          "example": "Even if someone were listening, the quiet remark might go unnoticed."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 296199,
+      "endMs": 297439,
+      "en": "depending on distance and signal strength,",
+      "zh": "随着传播距离增加，较弱的信号也可能越来越难从背景中分辨，",
+      "note": "strength 可指信号的强弱；这里不设统一的距离上限。",
+      "vocabs": [
+        {
+          "word": "signal strength",
+          "meaning": "信号强度",
+          "example": "The receivers reported very different signal strength in the two tests."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 297439,
+      "endMs": 299599,
+      "en": "ordinary transmissions can be lost in background noise,",
+      "zh": "在接收端，它们可能被噪声掩盖，",
+      "note": "这里指影响识别的随机或背景信号，不一定是耳朵能听见的声音。",
+      "vocabs": [
+        {
+          "word": "noise",
+          "meaning": "噪声",
+          "example": "The software filters noise from the recording."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 299599,
+      "endMs": 301719,
+      "en": "so it can be hard to attribute a signal to",
+      "zh": "因而很难确认，信号的来源",
+      "note": "attribute A to B 是将现象 A 归因于来源 B；仅检测到信号并不能确认来源。",
+      "vocabs": [
+        {
+          "word": "attribute a signal to",
+          "meaning": "把信号归因于",
+          "example": "The team could not attribute a signal to a specific transmitter."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 301719,
+      "endMs": 303599,
+      "en": "an intelligent species on the basis of the signal alone.",
+      "zh": "是否为一种智慧生物。",
+      "note": "species 单复数同形；intelligent 在这里说的是推定的信号产生者。",
+      "vocabs": [
+        {
+          "word": "an intelligent species",
+          "meaning": "一种智慧生物",
+          "example": "The story imagines an intelligent species living beneath the ice."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 303599,
+      "endMs": 307840,
+      "en": "On one later version of the scale, humanity is estimated to rank at about level 0.75.",
+      "zh": "按一种后来用小数细分的换算法，影片把现代人类排在约0.75级。",
+      "note": "about 表示约数；这属于萨根式连续换算，并不是原始三个类别的精确测量。",
+      "vocabs": [
+        {
+          "word": "about level 0.75",
+          "meaning": "约0.75级",
+          "example": "The fictional scale places the society at about level 0.75."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 307840,
+      "endMs": 309719,
+      "en": "We have altered our planet.",
+      "zh": "我们已经改变了自己的行星。",
+      "note": "现在完成时强调过去的累积改变与当前状态有关。",
+      "vocabs": [
+        {
+          "word": "have altered our planet",
+          "meaning": "已经改变了我们的行星",
+          "example": "The documentary asks how we have altered our planet."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 309719,
+      "endMs": 310000,
+      "en": "We've",
+      "zh": "我们还……",
+      "note": "We've 是 we have 的缩写；这一条尚未给出后面的动词，不猜补。",
+      "vocabs": [
+        {
+          "word": "We've",
+          "meaning": "我们已经……",
+          "example": "We've only just started the project."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 310000,
+      "endMs": 313000,
+      "en": "created huge structures, mined and stripped mountains,",
+      "zh": "建起巨大的构筑物，挖矿并剥去山体表层，",
+      "note": "structure 在这里指实体构筑物，不是社会组织结构；这个动词串承接上条回顾人类改造环境的说法。",
+      "vocabs": [
+        {
+          "word": "created huge structures",
+          "meaning": "建造了巨大的构筑物",
+          "example": "The art students created huge structures from cardboard."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 313000,
+      "endMs": 316000,
+      "en": "removed rainforests and drained swamps.",
+      "zh": "还砍伐雨林、排干沼泽。",
+      "note": "drain 作动词指使其中的水排出；这是旁白列举的历史性土地变化，不是行为建议。",
+      "vocabs": [
+        {
+          "word": "drained swamps",
+          "meaning": "排干了沼泽",
+          "example": "The old map marks places where settlers drained swamps."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 316000,
+      "endMs": 321000,
+      "en": "We've created rivers and lakes and changed the composition and temperature of the atmosphere.",
+      "zh": "我们造出了河流和湖泊，也改变了大气的成分和温度。",
+      "note": "composition 指组成及比例，temperature 指冷热程度；影片把不同尺度的人类活动汇总到一句。",
+      "vocabs": [
+        {
+          "word": "the composition and temperature",
+          "meaning": "成分与温度",
+          "example": "The report describes the composition and temperature of the mixture."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "startMs": 321000,
+      "endMs": 325000,
+      "en": "If progress continues, and we don't make Earth uninhabitable,",
+      "zh": "如果技术还在进步，而且我们没有让地球变得无法居住，",
+      "note": "make 加宾语和形容词表示造成某种状态；if 引出条件，而不是说未来一定走这条路。",
+      "vocabs": [
+        {
+          "word": "don't make Earth uninhabitable",
+          "meaning": "没有让地球变得不宜居",
+          "example": "The novel asks what choices could keep people from doing things that make Earth uninhabitable."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "startMs": 325000,
+      "endMs": 330000,
+      "en": "we might reach Type I in the next few hundred years, according to the film’s scenario.",
+      "zh": "按影片的设想，未来几百年里，我们或许会成为完整的 I 型文明。",
+      "note": "in 后接从叙事时点往后的一段时间；这里的时间是卡尔达肖夫等级推演，不是确定预报。",
+      "vocabs": [
+        {
+          "word": "in the next few hundred years",
+          "meaning": "在接下来的几百年里",
+          "example": "The story takes place in the next few hundred years."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "startMs": 330000,
+      "endMs": 334000,
+      "en": "A civilization that becomes Type I might look outside its home planet,",
+      "zh": "影片接着设想，一个文明成为 I 型后，很可能会把目光投向母星之外，",
+      "note": "此处用 might 表达假设，不是说达到某个能源规模就必然外扩。",
+      "vocabs": [
+        {
+          "word": "look outside",
+          "meaning": "把目光投向外部",
+          "example": "The team might look outside its usual sources for inspiration."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "startMs": 334000,
+      "endMs": 339000,
+      "en": "because it's likely that it's still curious, competitive, greedy and expansionist.",
+      "zh": "因为它可能依旧好奇、好竞争、贪婪，并且倾向扩张。",
+      "note": "几个形容词并列刻画作者想象中的文明特征；likely 提醒这些性格并非所有未来文明都必须有。",
+      "vocabs": [
+        {
+          "word": "curious, competitive",
+          "meaning": "好奇、好竞争",
+          "example": "The children were curious, competitive, and quick to share what they had learned."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 339000,
+      "endMs": 342000,
+      "en": "The next reasonable step towards transitioning to Type II",
+      "zh": "照这套设想，向 II 型过渡的下一步，",
+      "note": "reasonable 表示在给定设想下说得通，不是唯一或必经的下一步；真正的动作接到下一条。",
+      "vocabs": [
+        {
+          "word": "The next reasonable step",
+          "meaning": "下一个看起来合理的步骤",
+          "example": "The next reasonable step is to compare the two drafts."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 342000,
+      "endMs": 346000,
+      "en": "is trying to alter and mine other planets and bodies.",
+      "zh": "可能是尝试改造其他行星和天体，从中获取资源。",
+      "note": "body 在航天语境指天体，而不是人的身体；这句是宽泛的未来构想，不给出现实工程步骤。",
+      "vocabs": [
+        {
+          "word": "other planets and bodies",
+          "meaning": "其他行星和天体",
+          "example": "The lesson compares Earth with other planets and bodies."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 346000,
+      "endMs": 352000,
+      "en": "This might start with outposts in space, transition to infrastructure and industries near the home planet,",
+      "zh": "这或许会从太空前哨开始，逐步发展到母星附近的基础设施和产业，",
+      "note": "outpost 指离主要活动中心较远的小型站点；might 说明这是多种可能发展路径中的一种。",
+      "vocabs": [
+        {
+          "word": "outposts in space",
+          "meaning": "太空前哨；在太空设立的站点",
+          "example": "The novel describes small outposts in space."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 352000,
+      "endMs": 355000,
+      "en": "move on to colonies and end with terraforming other planets",
+      "zh": "继而发展出定居点，最终尝试对其他行星进行类地化改造，",
+      "note": "terraform 指设想中使行星环境更像地球；end with 说的是作者排出的顺序，并非技术方案或必然结果。",
+      "vocabs": [
+        {
+          "word": "terraforming other planets",
+          "meaning": "对其他行星进行类地化改造",
+          "example": "The film imagines terraforming other planets at some point in the distant future."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "startMs": 355000,
+      "endMs": 358000,
+      "en": "for example by changing their atmosphere or other surface conditions in this thought experiment.",
+      "zh": "把行星的整体环境变得更适宜居住，比如设想改变它的大气条件。",
+      "note": "their 回指其他行星；原片列出大气等行星条件作为假想改造对象，并不表示已有手段或可行性。",
+      "vocabs": [
+        {
+          "word": "their atmosphere",
+          "meaning": "它们的大气；这些行星的大气层",
+          "example": "The diagram compares the planets by the composition of their atmosphere."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "startMs": 358000,
+      "endMs": 362000,
+      "en": "As a civilization expands and uses more and more stuff and space,",
+      "zh": "文明规模扩大、占用的物质与空间越来越多时，",
+      "note": "more and more 描述趋势逐步加深；stuff 是非正式总称，在这里概括各类资源。",
+      "vocabs": [
+        {
+          "word": "more and more stuff and space",
+          "meaning": "越来越多的物质和空间",
+          "example": "The costume department needed more and more stuff and space as the show grew."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "startMs": 362000,
+      "endMs": 365000,
+      "en": "its energy consumption scales with them.",
+      "zh": "它的能源消耗也可能随之增长。",
+      "note": "consumption 指在一定范围或时期内的消耗；scale with 表示随另一因素变化，不必理解为精确同比例。",
+      "vocabs": [
+        {
+          "word": "its energy consumption",
+          "meaning": "它的能耗；它的能源消耗",
+          "example": "The new building reduced its energy consumption."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "startMs": 365000,
+      "endMs": 371000,
+      "en": "So at some point they may embark on the largest project a lower Type II civilization can take on,",
+      "zh": "于是，在这个设想中，初阶 II 型文明或许会着手一项它们所能承担的最大工程：",
+      "note": "embark on 后常接项目、旅程或新阶段；may 表明这里只是可能走的一条路。",
+      "vocabs": [
+        {
+          "word": "embark on",
+          "meaning": "开始从事；着手进行",
+          "example": "The students decided to embark on a new research project."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "startMs": 371000,
+      "endMs": 375000,
+      "en": "harnessing the energy of their star by building a Dyson swarm.",
+      "zh": "建造“戴森群”来获取母恒星的能量。",
+      "note": "harness 在这里不是套马具，而是利用能量；Dyson swarm 是思想实验中常见的巨型构造设想，并非已做成的技术。",
+      "vocabs": [
+        {
+          "word": "harnessing the energy of their star",
+          "meaning": "获取并利用母恒星的能量",
+          "example": "The novel imagines a society harnessing the energy of their star."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "startMs": 375000,
+      "endMs": 380000,
+      "en": "If this megastructure is finished, it could make a vast but finite supply of power available",
+      "zh": "在片中的设想里，这个巨构一旦完成，它们可利用的能源规模会极其庞大，",
+      "note": "megastructure 指体量极大的构造；practically unlimited 是夸张说法，恒星能量和可获取量仍然有限。",
+      "vocabs": [
+        {
+          "word": "this megastructure is finished",
+          "meaning": "这座巨型构造建成",
+          "example": "In the story, the city lights come on when this megastructure is finished."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "startMs": 380000,
+      "endMs": 383000,
+      "en": "for molding the home system however they see fit.",
+      "zh": "也就有可能按自己的构想改造母恒星系。",
+      "note": "see fit 是“认为合适”的固定搭配；however 在这里表示方式由当事者决定，不是转折连词“然而”。",
+      "vocabs": [
+        {
+          "word": "however they see fit",
+          "meaning": "按它们认为合适的方式；由它们酌情处理",
+          "example": "The students can arrange the chairs however they see fit."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "startMs": 383000,
+      "endMs": 387000,
+      "en": "If they are still curious, competitive, greedy and expansionist",
+      "zh": "假如这个文明仍然好奇、竞争心强、贪婪且有扩张倾向，",
+      "note": "这是作者对假想文明性格的一种设定；If 说明不是等级本身必然带来这些特征。",
+      "vocabs": [
+        {
+          "word": "greedy and expansionist",
+          "meaning": "贪婪并倾向扩张",
+          "example": "The novel portrays its imaginary council as greedy and expansionist."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "startMs": 387000,
+      "endMs": 390000,
+      "en": "and now have complete control over their home system,",
+      "zh": "又已经有能力广泛影响自己的母恒星系，",
+      "note": "home 在这里作定语，说明文明的发源地，不只是家住的一颗行星；complete control 是科幻叙事的夸张。",
+      "vocabs": [
+        {
+          "word": "their home system",
+          "meaning": "它们的母恒星系；自己的恒星系",
+          "example": "The travelers return to their home system at the end of the story."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "startMs": 390000,
+      "endMs": 394000,
+      "en": "stellar infrastructure in place and the energy output of a star,",
+      "zh": "拥有星际规模的基础设施，并能利用相当于一颗恒星输出的能量，",
+      "note": "output 指产生的输出量；它描述能量规模，即便极大仍然有限。",
+      "vocabs": [
+        {
+          "word": "the energy output of a star",
+          "meaning": "一颗恒星输出的能量",
+          "example": "The science exhibit compares the energy output of a star with familiar quantities."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "startMs": 394000,
+      "endMs": 398000,
+      "en": "the next frontier moves to other stars light years away.",
+      "zh": "那么它们的下一个探索边界就可能移到数光年外的恒星。",
+      "note": "light year 是距离单位；light years away 是放在 stars 后的距离说明，不是说要花同样数量的年份才能抵达。",
+      "vocabs": [
+        {
+          "word": "other stars light years away",
+          "meaning": "数光年以外的其他恒星",
+          "example": "The novel follows signals from other stars light years away."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "startMs": 398000,
+      "endMs": 401000,
+      "en": "For a Type II civilization, the distance to other stars",
+      "zh": "对一个 II 型文明来说，前往其他恒星的距离，",
+      "note": "distance to 指到某地点的空间距离；后面的地球和冥王星只作文明视角下的体感类比。",
+      "vocabs": [
+        {
+          "word": "the distance to other stars",
+          "meaning": "去其他恒星的距离",
+          "example": "The first chart shows the distance to other stars."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "startMs": 401000,
+      "endMs": 405000,
+      "en": "might feel like the distance between Earth and Pluto does to us today.",
+      "zh": "或许就像今天我们看待地球到冥王星的距离一样。",
+      "note": "between 连接两端；might feel like 讲的是相对感受或挑战量级，不表示两个实际距离相等。",
+      "vocabs": [
+        {
+          "word": "the distance between Earth and Pluto",
+          "meaning": "地球与冥王星之间的距离",
+          "example": "The classroom model uses a ruler to represent the distance between Earth and Pluto."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "startMs": 405000,
+      "endMs": 408000,
+      "en": "Technically within reach, but only with immense investments",
+      "zh": "也就是理论上可能够得着，但需要投入极大的",
+      "note": "technically 强调在设想的条件下可能；within reach 是能触及的状态，不等于实际工程已经实现。",
+      "vocabs": [
+        {
+          "word": "Technically within reach",
+          "meaning": "理论上可及；技术上够得到",
+          "example": "The destination is technically within reach, but the path is long."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "startMs": 408000,
+      "endMs": 411000,
+      "en": "in terms of time, ingenuity and resources.",
+      "zh": "时间、才智和资源。",
+      "note": "in terms of 用来说明考量维度；这里列出的时间、才智与资源不是一份现实任务清单。",
+      "vocabs": [
+        {
+          "word": "in terms of time",
+          "meaning": "在时间方面；就时间投入而言",
+          "example": "The simpler option made sense in terms of time."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "startMs": 411000,
+      "endMs": 415000,
+      "en": "This begins their transition towards Type III.",
+      "zh": "按这个模型，那就标志着向 III 型文明过渡的开始。",
+      "note": "towards 表示方向，不表示已经达到；III 型是设想中可利用星系量级能量的分类，并非已观测到的文明。",
+      "vocabs": [
+        {
+          "word": "their transition towards Type III",
+          "meaning": "它们向 III 型文明的过渡",
+          "example": "The novel's final section describes their transition towards Type III."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "startMs": 415000,
+      "endMs": 418000,
+      "en": "This step is so far beyond us that it becomes hard to imagine",
+      "zh": "这一步离我们实在太遥远，已经很难想象，",
+      "note": "beyond us 表示超出现有经验、能力或理解；so far 与下文的 that 结果结构连用。",
+      "vocabs": [
+        {
+          "word": "so far beyond us",
+          "meaning": "远远超出我们的范围；离我们太遥远",
+          "example": "The project's scale seemed so far beyond us at the time."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "startMs": 418000,
+      "endMs": 422000,
+      "en": "what exactly these challenges will look like and how they'll be solved.",
+      "zh": "这些挑战究竟是什么样，又能怎样应对。",
+      "note": "这是 imagine 后的间接疑问，采用 these challenges will 的陈述语序；并非说我们能预测具体挑战。",
+      "vocabs": [
+        {
+          "word": "what exactly these challenges will look like",
+          "meaning": "这些挑战究竟会是什么样",
+          "example": "We don't know what exactly these challenges will look like."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "startMs": 422000,
+      "endMs": 425000,
+      "en": "Will they be able to find a solution to the vast distances",
+      "zh": "它们能找到跨越浩瀚距离的方法吗？",
+      "note": "a solution to 后接要解决的难题；这是开放性问题，没有提供旅行方法。",
+      "vocabs": [
+        {
+          "word": "find a solution to the vast distances",
+          "meaning": "找到应对遥远距离的办法",
+          "example": "The story asks whether the travelers can find a solution to the vast distances."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "startMs": 425000,
+      "endMs": 428000,
+      "en": "and travel times of hundreds or thousands of years?",
+      "zh": "又能应对动辄数百、数千年的旅行时间吗？",
+      "note": "time 在表示不同行程的用时可用复数 times；片中的数量是科幻设想，不是星际航行的实测条件。",
+      "vocabs": [
+        {
+          "word": "travel times",
+          "meaning": "旅行所需时间；行程时长",
+          "example": "The two routes have different travel times."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "startMs": 428000,
+      "endMs": 432000,
+      "en": "Will they be able to communicate and keep a shared culture and biology",
+      "zh": "它们能保持彼此通信，也保持共同的文化和生物特征吗？",
+      "note": "shared 强调由多个群体共同拥有；原句共用 keep 修饰 culture 和 biology，这里不必理解为生物特征完全不变。",
+      "vocabs": [
+        {
+          "word": "keep a shared culture",
+          "meaning": "保持共同的文化",
+          "example": "The characters try to keep a shared culture after moving to separate islands."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "startMs": 432000,
+      "endMs": 435000,
+      "en": "between colonies light years apart?",
+      "zh": "要知道，各个定居点之间相隔数光年。",
+      "note": "apart 强调分隔的距离；light years 量的是长度，即使按最快已知的信号也存在传播时差。",
+      "vocabs": [
+        {
+          "word": "light years apart",
+          "meaning": "相隔数光年",
+          "example": "The science-fiction cities are light years apart."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "startMs": 435000,
+      "endMs": 439000,
+      "en": "Or will they split into separate Type II civilizations?",
+      "zh": "还是说，它们会分化成互不相同的 II 型文明，",
+      "note": "split into 用来说明由一个整体变成数个部分；这只是讨论中的一种可能。",
+      "vocabs": [
+        {
+          "word": "split into",
+          "meaning": "分裂成；分化为",
+          "example": "The group may split into three smaller teams."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "startMs": 439000,
+      "endMs": 441000,
+      "en": "Maybe even different species?",
+      "zh": "甚至变成不同的物种？",
+      "note": "species 单复数同形；Maybe even 引出很远期的推测，不是说人群隔离就必然形成新物种。",
+      "vocabs": [
+        {
+          "word": "different species",
+          "meaning": "不同的物种",
+          "example": "The photographer visited a reserve with many different species."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "startMs": 441000,
+      "endMs": 445000,
+      "en": "Are there deadly challenges between the stars?",
+      "zh": "恒星之间又会不会有致命的挑战？",
+      "note": "between 在这句强调星际空间；deadly 只是作者用疑问句设想未知风险，没有指出已知必然发生的情况。",
+      "vocabs": [
+        {
+          "word": "between the stars",
+          "meaning": "在恒星之间",
+          "example": "The artist placed thin lines between the stars."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "startMs": 445000,
+      "endMs": 448000,
+      "en": "So the closer a species gets to Type III,",
+      "zh": "所以，一个物种越接近 III 型文明，",
+      "note": "the closer 与下条的 the harder 构成“越……越……”的相关比较结构；靠近是发展程度的比喻。",
+      "vocabs": [
+        {
+          "word": "the closer a species gets to",
+          "meaning": "一个物种越接近……",
+          "example": "The exhibit asks what changes the closer a species gets to a new habitat."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "startMs": 448000,
+      "endMs": 451000,
+      "en": "the harder it becomes to fathom what it might actually look like.",
+      "zh": "我们就越难想象，它实际上会是什么样。",
+      "note": "fathom 在这里是深入理解而非测水深；句式强调认知难度，而非说未来一定无法研究。",
+      "vocabs": [
+        {
+          "word": "the harder it becomes to fathom",
+          "meaning": "就越难以理解或想象",
+          "example": "The more pages I find missing, the harder it becomes to fathom the ending."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "startMs": 451000,
+      "endMs": 453000,
+      "en": "They might discover new physics,",
+      "zh": "它们或许会发现新的物理规律，",
+      "note": "new physics 指现有框架之外的新理解；might 表明没有已知结论或保证。",
+      "vocabs": [
+        {
+          "word": "discover new physics",
+          "meaning": "发现新的物理规律",
+          "example": "The fictional researchers hope to discover new physics."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "startMs": 453000,
+      "endMs": 456000,
+      "en": "may understand and control dark matter and energy,",
+      "zh": "或许能理解，甚至控制暗物质与暗能量，",
+      "note": "此处 energy 与前面的 dark 共用修饰语，指暗能量，不是一般意义的能量；控制两者没有已证明的方法。",
+      "vocabs": [
+        {
+          "word": "dark matter and energy",
+          "meaning": "暗物质与暗能量",
+          "example": "The course has a lecture on dark matter and energy."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "startMs": 456000,
+      "endMs": 459000,
+      "en": "or imagine ways to travel faster than light, which no known technology can do.",
+      "zh": "甚至可能找到比光更快的旅行方式。",
+      "note": "faster than 引入比较基准；这是高度推测或科幻情形，目前没有证实可实现的方法。",
+      "vocabs": [
+        {
+          "word": "travel faster than light",
+          "meaning": "比光更快地旅行；超光速旅行",
+          "example": "The novel imagines what might happen if people could travel faster than light."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "startMs": 459000,
+      "endMs": 464000,
+      "en": "We might be unable to grasp their motives, technology and actions.",
+      "zh": "也许我们根本无法理解它们的动机、技术和行动。",
+      "note": "grasp 可指用手抓住，也可比喻理解；might 保留关于双方理解差距的假设。",
+      "vocabs": [
+        {
+          "word": "be unable to grasp",
+          "meaning": "可能无法理解；无从领会",
+          "example": "Without a map, visitors might be unable to grasp the layout."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "startMs": 465000,
+      "endMs": 470000,
+      "en": "Humans are the ants, trying to understand the galactic metropolitan area.",
+      "zh": "我们就像蚂蚁，试着理解一座银河级的大都市。",
+      "note": "trying 是分词，说明主语正在做什么；蚂蚁与大都市是用来想象认识尺度差异的比喻。",
+      "vocabs": [
+        {
+          "word": "trying to understand",
+          "meaning": "试着理解",
+          "example": "The group is trying to understand the old street plan."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "startMs": 470000,
+      "endMs": 476000,
+      "en": "A high type 2 civilization might already consider humanity too primitive to even talk to.",
+      "zh": "接近 II 型高端的文明，也许已觉得人类太原始，连交谈都不值得。",
+      "note": "too…to 表示程度足以阻碍某事；might 和 consider 都提醒这是创作者设想的对方视角。",
+      "vocabs": [
+        {
+          "word": "too primitive to even talk to",
+          "meaning": "太原始，连交谈都不值得",
+          "example": "In the story, the visitors dismiss a society as too primitive to even talk to."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "startMs": 476000,
+      "endMs": 482000,
+      "en": "A Type III civilization might feel about us the way we feel about the bacteria living on the anthill.",
+      "zh": "而 III 型文明看我们，可能就像我们看蚁丘上生活的细菌。",
+      "note": "living on the anthill 是分词短语，修饰 bacteria；这只是关于尺度差距的类比。",
+      "vocabs": [
+        {
+          "word": "the bacteria living on the anthill",
+          "meaning": "生活在蚁丘上的细菌",
+          "example": "The narrator points to the bacteria living on the anthill as a thought experiment."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "startMs": 482000,
+      "endMs": 487000,
+      "en": "Maybe they wouldn't even consider us conscious or our survival relevant.",
+      "zh": "说不定它们都不认为我们有意识，也不在意我们的存亡。",
+      "note": "consider A relevant 指认为 A 与当前关注相关；Maybe 明确这不是关于任何已知文明的判断。",
+      "vocabs": [
+        {
+          "word": "our survival relevant",
+          "meaning": "我们的存亡与它们有关",
+          "example": "The novel asks whether the visitors would consider our survival relevant."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "startMs": 487000,
+      "endMs": 491000,
+      "en": "We could only pray that they're nice gods.",
+      "zh": "我们大概只能祈祷，这些“神”心地好一点。",
+      "note": "nice 是轻松的口语用词，与 gods 并置带有戏谑，原片并非提出宗教或事实主张。",
+      "vocabs": [
+        {
+          "word": "nice gods",
+          "meaning": "仁慈一点的神",
+          "example": "The characters joke that they can only hope for nice gods."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "startMs": 491000,
+      "endMs": 494000,
+      "en": "But the scale doesn't necessarily end here.",
+      "zh": "不过，这套尺度也不一定到此为止。",
+      "note": "not necessarily 表示“不见得”，并不等同于断言它一定还会继续。",
+      "vocabs": [
+        {
+          "word": "doesn't necessarily end here",
+          "meaning": "不一定到此为止",
+          "example": "The discussion doesn't necessarily end here."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "startMs": 494000,
+      "endMs": 498000,
+      "en": "Some scientists suggest there might be type 4 and type 5 civilizations",
+      "zh": "有人设想，也许还有 IV 型和 V 型文明，",
+      "note": "might 表示推测；IV、V 型是对分类框架的设想性扩展，不是观测到的科学等级。",
+      "vocabs": [
+        {
+          "word": "there might be",
+          "meaning": "也许存在……",
+          "example": "There might be another explanation for the pattern."
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "startMs": 498000,
+      "endMs": 502000,
+      "en": "whose influence stretches over galaxy clusters or super clusters,",
+      "zh": "其影响范围延伸到星系团，甚至超星系团，",
+      "note": "whose 引导定语从句表示所属；stretch over 指跨越一片空间，不表示这类文明已存在。",
+      "vocabs": [
+        {
+          "word": "whose influence stretches over",
+          "meaning": "其影响范围延伸至……",
+          "example": "The story portrays a dynasty whose influence stretches over several islands."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "startMs": 502000,
+      "endMs": 506000,
+      "en": "structures comprising thousands of galaxies and trillions of stars.",
+      "zh": "也就是由成千上万座星系和许多万亿颗恒星组成的大型结构。",
+      "note": "comprising 是 comprise 的现在分词，表示由若干部分组成；数字只是这类大尺度结构的示意。",
+      "vocabs": [
+        {
+          "word": "structures comprising thousands of galaxies",
+          "meaning": "由数千座星系组成的结构",
+          "example": "The atlas includes illustrations of structures comprising thousands of galaxies."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "startMs": 506000,
+      "endMs": 510000,
+      "en": "Ultimately, there might be a type omega civilization,",
+      "zh": "推到极致，也许还会有一种“Ω 型文明”，",
+      "note": "omega 是希腊字母表的末一个字母；这里象征想象的极限，并非可测出的文明等级。",
+      "vocabs": [
+        {
+          "word": "a type omega civilization",
+          "meaning": "一种 Ω 型文明",
+          "example": "The comic imagines a type omega civilization beyond its other categories."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "startMs": 510000,
+      "endMs": 514000,
+      "en": "able to manipulate the entire universe and possibly others.",
+      "zh": "能够左右整个宇宙，或许还能左右别的宇宙。",
+      "note": "others 省略前面已经出现的 universes；possibly 把猜想再往外推，绝不是实证。",
+      "vocabs": [
+        {
+          "word": "and possibly others",
+          "meaning": "或许还有其他……",
+          "example": "The change may affect the first two groups and possibly others."
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "startMs": 514000,
+      "endMs": 519000,
+      "en": "Type omega civilizations might be the actual creators of our universe",
+      "zh": "按这个故事的想象，说不定我们的宇宙正是 Ω 型文明创造的，",
+      "note": "actual 强调“真正的”，但整句仍受 might 限制，是原片的科幻玩笑。",
+      "vocabs": [
+        {
+          "word": "the actual creators of our universe",
+          "meaning": "我们宇宙真正的创造者",
+          "example": "The story leaves the actual creators of our universe a mystery."
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "startMs": 519000,
+      "endMs": 522000,
+      "en": "for reasons beyond our comprehension.",
+      "zh": "至于理由，可能超出我们的理解。",
+      "note": "beyond 指超过可及范围；comprehension 是较书面的“理解能力”。",
+      "vocabs": [
+        {
+          "word": "beyond our comprehension",
+          "meaning": "超出我们的理解",
+          "example": "The characters fear that the explanation is beyond our comprehension."
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "startMs": 522000,
+      "endMs": 524000,
+      "en": "Maybe they were just bored.",
+      "zh": "也许它们只是闲得无聊。",
+      "note": "just 语气弱化，只说一个最平常的原因，与上面宏大的设想形成反差。",
+      "vocabs": [
+        {
+          "word": "they were just bored",
+          "meaning": "它们只是觉得无聊",
+          "example": "The narrator suggests they were just bored when they started the game."
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "startMs": 524000,
+      "endMs": 527000,
+      "en": "As flawed as this classification may be,",
+      "zh": "这套分类或许有不少缺陷，",
+      "note": "As + 形容词 + as 位于句首可表达让步；may be 让评价保留余地。",
+      "vocabs": [
+        {
+          "word": "As flawed as this classification may be",
+          "meaning": "尽管这套分类可能有缺陷",
+          "example": "As flawed as this classification may be, it gives us a place to start."
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "startMs": 527000,
+      "endMs": 531000,
+      "en": "this thought experiment is already telling us interesting things.",
+      "zh": "不过，这个思想实验已经让我们想到了一些有趣的问题。",
+      "note": "thought experiment 是用假想场景探索推论的方法，和观测到的证据不能等同。",
+      "vocabs": [
+        {
+          "word": "this thought experiment",
+          "meaning": "这个思想实验",
+          "example": "This thought experiment explores how the decision might change."
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "startMs": 531000,
+      "endMs": 537000,
+      "en": "If our ideas about the nature of species that form interstellar civilizations is sort of correct,",
+      "zh": "假如我们对能够发展出星际文明的物种的想象大致靠谱，",
+      "note": "nature 这里是本性或一般特征；if 和 sort of 都限制接下来推断的力度。",
+      "vocabs": [
+        {
+          "word": "the nature of species",
+          "meaning": "物种的性质或特征",
+          "example": "The first chapter discusses the nature of species without treating them as identical."
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "startMs": 537000,
+      "endMs": 543000,
+      "en": "we might expect some very energy-intensive civilizations near the Milky Way to leave signs.",
+      "zh": "那么在银河系附近，某些规模极大、信号显眼的 III 型及更高类型文明，可能会更容易被发现。",
+      "note": "near 限定搜索范围；没有确认发现只给某些可探测情景加上限制，不等于一概排除这些文明。",
+      "vocabs": [
+        {
+          "word": "near the Milky Way",
+          "meaning": "在银河系附近",
+          "example": "The telescope survey includes several objects near the Milky Way."
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "startMs": 543000,
+      "endMs": 547000,
+      "en": "Their influence could in some models be far-reaching,",
+      "zh": "按这种设想，它们的影响可能遍及极广的范围，",
+      "note": "far-reaching 常形容效果、联系或影响延伸到很远；此处有 could 的不确定限定。",
+      "vocabs": [
+        {
+          "word": "far-reaching",
+          "meaning": "影响广泛",
+          "example": "The discovery could have far-reaching effects on future research."
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "startMs": 547000,
+      "endMs": 551000,
+      "en": "and their technology might yield signatures that some searches could detect.",
+      "zh": "技术也可能比我们的先进许多，显眼的活动会更难被我们忽略。",
+      "note": "their 指假想文明；先进并不必然高亮或留下可见信号，这种判断依赖模型。",
+      "vocabs": [
+        {
+          "word": "their technology",
+          "meaning": "它们的技术",
+          "example": "The novel leaves their technology largely unexplained."
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "startMs": 551000,
+      "endMs": 556000,
+      "en": "One possibility is visible activity in many star systems.",
+      "zh": "如果它们的活动特别明亮，成千上万个恒星系统里或许会有醒目的迹象。",
+      "note": "visible 强调在观测条件下可以看到，与实际发生是两个问题。",
+      "vocabs": [
+        {
+          "word": "visible activity",
+          "meaning": "可见的活动",
+          "example": "There was little visible activity on the platform that morning."
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "startMs": 556000,
+      "endMs": 562000,
+      "en": "We may try to detect their artifacts or movements, within the limits of our observations.",
+      "zh": "在适当的搜索条件下，也许能探测到它们留下的物件，或不同区域间活动的迹象。",
+      "note": "detect 指发现信号或迹象；artifact 指制造出来的东西。能否探测取决于范围、灵敏度和信号是否存在。",
+      "vocabs": [
+        {
+          "word": "detect their artifacts",
+          "meaning": "探测到它们留下的人造物",
+          "example": "The researchers wondered whether the new survey could detect their artifacts."
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "startMs": 562000,
+      "endMs": 567000,
+      "en": "Even if a Type III civilization did exist in the past and then disappeared,",
+      "zh": "即便有个 III 型文明曾经存在，后来又不知为何消亡了，",
+      "note": "did 放在动词原形前加强肯定，但仍处于 even if 的假设范围，不代表事实确认。",
+      "vocabs": [
+        {
+          "word": "did exist in the past",
+          "meaning": "过去的确存在过",
+          "example": "The teacher asked whether that building did exist in the past."
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "startMs": 567000,
+      "endMs": 571000,
+      "en": "some of the remnants might persist, but detection is not assured.",
+      "zh": "在有利条件下，我们或许仍能探测到它留下的某些遗迹。",
+      "note": "some of 只指一部分；remnants 指残留之物，是否保存且能被看见要另作判断。",
+      "vocabs": [
+        {
+          "word": "some of the remnants",
+          "meaning": "其中一些遗迹",
+          "example": "The builders preserved some of the remnants of the older wall."
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "startMs": 571000,
+      "endMs": 576000,
+      "en": "When scientists looked, they found no confirmed signatures of extraterrestrial technology,",
+      "zh": "但至今的搜寻尚未确认发现过恒星被大规模利用后的遗迹，",
+      "note": "look 在这里可指进行搜寻，不只是目视。未确认指已有搜寻范围和可识别信号，不涵盖所有时间或地点。",
+      "vocabs": [
+        {
+          "word": "when scientists looked",
+          "meaning": "当科学家寻找时",
+          "example": "When scientists looked at the records, the pattern was less clear than expected."
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "startMs": 576000,
+      "endMs": 581000,
+      "en": "for example decaying megastructures or other clearly artificial traces.",
+      "zh": "也没确认发现过崩解中的巨构体，或科幻故事里那种星际战争的痕迹。",
+      "note": "decaying 指逐渐损坏；megastructure 是假想的超大型构造，此处并未观测到可确认的实例。",
+      "vocabs": [
+        {
+          "word": "decaying megastructures",
+          "meaning": "正在衰败的巨型结构",
+          "example": "The artist imagined decaying megastructures hanging above the landscape."
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "startMs": 581000,
+      "endMs": 584000,
+      "en": "That does not prove nobody is out there or ever was.",
+      "zh": "所以，我们还不能确认那里存在过这样的文明；但也不能把它们一概排除。",
+      "note": "out there 泛指我们看不全的远方；搜寻未发现能限制某类明亮或废热显著的情景，不能证明过去和现在都不存在。",
+      "vocabs": [
+        {
+          "word": "out there",
+          "meaning": "在远方；在外面某处",
+          "example": "There may still be answers out there."
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "startMs": 584000,
+      "endMs": 588000,
+      "en": "In a sense, this is very sad but also very reassuring.",
+      "zh": "从某个角度看，这让人难过；不过，也让人安心。",
+      "note": "but also 并列两种相反的感受；这里是旁白反应，不是由调查直接得出的事实。",
+      "vocabs": [
+        {
+          "word": "very sad but also very reassuring",
+          "meaning": "很让人难过，但也很让人放心",
+          "example": "The ending was very sad but also very reassuring."
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "startMs": 588000,
+      "endMs": 593000,
+      "en": "It leaves the galaxy to us and others similar to us.",
+      "zh": "这让我们可以想象，银河系也许留给了我们这样的生命，以及与我们相近的其他生命。",
+      "note": "similar to 是“与……相近”，不是“相同”；本句延续旁白猜想，不表示已找到其他生命。",
+      "vocabs": [
+        {
+          "word": "others similar to us",
+          "meaning": "与我们类似的其他生命",
+          "example": "The characters wondered whether there were others similar to us."
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "startMs": 593000,
+      "endMs": 601000,
+      "en": "So the most promising civilizations to look for may be somewhere in the spectrum from type 1.5 to type 2.5.",
+      "zh": "于是，影片设想，I.5 型到 II.5 型之间的文明，或许是可以关注的搜寻目标。",
+      "note": "spectrum 指连续范围；may 表示作者尝试提出候选对象，不证明这一段最值得找或实际有这样的文明。",
+      "vocabs": [
+        {
+          "word": "somewhere in the spectrum",
+          "meaning": "落在这个范围内的某个位置",
+          "example": "The samples fall somewhere in the spectrum between pale yellow and orange."
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "startMs": 601000,
+      "endMs": 605000,
+      "en": "We might be better able to make sense of their motives and activity, though that is a guess.",
+      "zh": "它们也许还没有先进到让我们完全无法理解其行为和动机。",
+      "note": "motive 指采取行为的原因；wouldn't be too advanced 是对假想文明的设定，不是已知心理。",
+      "vocabs": [
+        {
+          "word": "their motives",
+          "meaning": "它们的动机",
+          "example": "The detective spent much of the story trying to understand their motives."
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "startMs": 605000,
+      "endMs": 608000,
+      "en": "They may have finished their first megastructures",
+      "zh": "它们也许已经建成第一批巨型结构，",
+      "note": "may have finished 对可能已发生的行为作推测；并未由此提供实证或支持该设想已实现。",
+      "vocabs": [
+        {
+          "word": "finished their first megastructures",
+          "meaning": "建成了它们首批巨型结构",
+          "example": "In the novel, they have finished their first megastructures."
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "startMs": 608000,
+      "endMs": 611000,
+      "en": "and they might be in the process of moving stuff between stars",
+      "zh": "也可能正在把物资运送到不同恒星之间，",
+      "note": "in the process of 后接动名词，强调行动进行中；might 保留设想。",
+      "vocabs": [
+        {
+          "word": "in the process of",
+          "meaning": "正在……的过程中",
+          "example": "The library is in the process of moving to a larger room."
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "startMs": 611000,
+      "endMs": 616000,
+      "en": "and transmitting enormous amounts of information into space by accident or on purpose.",
+      "zh": "并有意或无意地向太空发出大量信息。",
+      "note": "by accident 和 on purpose 是固定搭配，分别表示非故意和故意；发射信号仍是设想中的可搜索线索。",
+      "vocabs": [
+        {
+          "word": "by accident or on purpose",
+          "meaning": "无意中或有意地",
+          "example": "No one knew whether the clue had been left by accident or on purpose."
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "startMs": 616000,
+      "endMs": 620000,
+      "en": "They would probably also look to the stars and look for others.",
+      "zh": "它们或许也会仰望星空，寻找其他生命。",
+      "note": "look to 在这里是向某个方向看；would probably 延续对假想文明行为的猜测。",
+      "vocabs": [
+        {
+          "word": "look to the stars",
+          "meaning": "仰望星空",
+          "example": "The children look to the stars whenever the sky clears."
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "startMs": 620000,
+      "endMs": 623000,
+      "en": "Then again, maybe we've got it all wrong.",
+      "zh": "话又说回来，也许我们从头到尾都想错了。",
+      "note": "it 概括前面的推测；all 加强错误的程度。",
+      "vocabs": [
+        {
+          "word": "got it all wrong",
+          "meaning": "从头到尾都想错了",
+          "example": "We thought the doors opened at six, but we got it all wrong."
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "startMs": 623000,
+      "endMs": 627000,
+      "en": "Maybe progress to Type 2 does not mean expanding outwards,",
+      "zh": "也许迈向 II 型文明并不意味着要向外扩张，",
+      "note": "outwards 指朝外；II 型是片中讨论的文明分类，不是已发现的实例。",
+      "vocabs": [
+        {
+          "word": "expanding outwards",
+          "meaning": "向外扩张",
+          "example": "The drawn circles looked as if they were expanding outwards."
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "startMs": 627000,
+      "endMs": 632000,
+      "en": "and humanity is still too immature to imagine otherwise.",
+      "zh": "只是人类还太不成熟，想象不出别的可能。",
+      "note": "too 加形容词再接不定式表示程度造成限制；此处是旁白自我反思。",
+      "vocabs": [
+        {
+          "word": "too immature to imagine",
+          "meaning": "还太不成熟，想象不出……",
+          "example": "The fictional society was too immature to imagine a different future."
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "startMs": 632000,
+      "endMs": 636000,
+      "en": "For now, all we really know is that we haven't seen anybody yet.",
+      "zh": "眼下我们真正知道的，不过是还没有发现其他文明。",
+      "note": "yet 表示截至所说时点；原片没有把尚未发现说成确定不存在。",
+      "vocabs": [
+        {
+          "word": "we haven't seen anybody yet",
+          "meaning": "我们还没发现任何其他人",
+          "example": "We haven't seen anybody yet, so the hall must still be closed."
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "startMs": 636000,
+      "endMs": 640000,
+      "en": "But we've only just started looking.",
+      "zh": "而我们的搜寻才刚开始。",
+      "note": "only just 加强“刚开始”，表示不能过早下结论。",
+      "vocabs": [
+        {
+          "word": "only just started looking",
+          "meaning": "才刚刚开始寻找",
+          "example": "We've only just started looking through the archive."
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "startMs": 641000,
+      "endMs": 644000,
+      "en": "Until we finally find friendly super aliens",
+      "zh": "在我们真找到友善又格外先进的外星人之前，",
+      "note": "super 是口语加强语；此处是想象，不是探测结果。",
+      "vocabs": [
+        {
+          "word": "friendly super aliens",
+          "meaning": "友善而格外先进的外星人",
+          "example": "The comic is about friendly super aliens who visit a school."
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "startMs": 644000,
+      "endMs": 647000,
+      "en": "and can ask them to explain the rules of the universe to us,",
+      "zh": "还没法请它们给我们讲讲宇宙的规则；",
+      "note": "rule 也可指一套运行规律，不一定是人为制定的规则。",
+      "vocabs": [
+        {
+          "word": "the rules of the universe",
+          "meaning": "宇宙的规则",
+          "example": "The story asks whether a machine could discover the rules of the universe."
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "startMs": 647000,
+      "endMs": 650000,
+      "en": "most of us have to make do with learning stuff ourselves.",
+      "zh": "我们大多数人只能靠自己一点点学。",
+      "note": "后接名词或动名词，表示先用手头条件应付。",
+      "vocabs": [
+        {
+          "word": "make do with",
+          "meaning": "只好用……将就；靠……应付",
+          "example": "We had to make do with a small kitchen."
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "startMs": 650000,
+      "endMs": 653000,
+      "en": "Whether you're going back to school, leaving home for the first time,",
+      "zh": "无论你是返校，还是第一次离开家，",
+      "note": "for the first time 强调首次经历；这里进入 2020 年原片的商品介绍。",
+      "vocabs": [
+        {
+          "word": "leaving home for the first time",
+          "meaning": "第一次离开家",
+          "example": "The film follows three students leaving home for the first time."
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "startMs": 653000,
+      "endMs": 655000,
+      "en": "or if you're just entering a new phase in your life,",
+      "zh": "或者只是迈入人生的新阶段，",
+      "note": "phase 指一个时期；enter 可直接接宾语，不用 into。",
+      "vocabs": [
+        {
+          "word": "entering a new phase",
+          "meaning": "进入新的阶段",
+          "example": "The project is entering a new phase."
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "startMs": 655000,
+      "endMs": 659000,
+      "en": "our shop is stocked and ready for all your back-to-school needs.",
+      "zh": "按当时的广告说法，店里备好了各种返校用品。",
+      "note": "back-to-school 作复合定语；库存是原片当时的表述。",
+      "vocabs": [
+        {
+          "word": "back-to-school needs",
+          "meaning": "返校需要的东西",
+          "example": "The old brochure listed basic back-to-school needs."
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "startMs": 659000,
+      "endMs": 662000,
+      "en": "Notebooks and notepads to organise your work.",
+      "zh": "有笔记本和记事本，帮你整理手头的事；",
+      "note": "to 引出用途；organise 是英式拼法。",
+      "vocabs": [
+        {
+          "word": "to organise your work",
+          "meaning": "整理你的工作或学习任务",
+          "example": "A short list can help you to organise your work."
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "startMs": 662000,
+      "endMs": 664000,
+      "en": "Stickers and mugs to make things look nice.",
+      "zh": "还有贴纸和马克杯，让身边的东西更好看。",
+      "note": "make 加宾语和动词原形；look 后接形容词。",
+      "vocabs": [
+        {
+          "word": "make things look nice",
+          "meaning": "让东西看起来好看",
+          "example": "A few plants make things look nice without taking much space."
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "startMs": 664000,
+      "endMs": 667000,
+      "en": "Lots and lots of posters to turn your dorm or room",
+      "zh": "还有好多海报，把宿舍或房间变成",
+      "note": "下一条以 into 引出改造结果；dorm 是宿舍的口语称呼。",
+      "vocabs": [
+        {
+          "word": "turn your dorm or room",
+          "meaning": "把宿舍或房间变成……",
+          "example": "A reading lamp can turn your dorm or room into a cozy spot."
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "startMs": 667000,
+      "endMs": 670000,
+      "en": "into an inspiring oasis of knowledge.",
+      "zh": "一片启发灵感的知识绿洲。",
+      "note": "oasis 比喻让人眼前一亮的空间，非字面上的沙漠绿洲。",
+      "vocabs": [
+        {
+          "word": "an inspiring oasis of knowledge",
+          "meaning": "一片启发灵感的知识绿洲",
+          "example": "The small library became an inspiring oasis of knowledge."
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "startMs": 670000,
+      "endMs": 672000,
+      "en": "We have new shirts and, for the first time,",
+      "zh": "按当时的介绍，他们还出了新款上衣，并首次推出了",
+      "note": "表示此前未做过；时间基准是原片。",
+      "vocabs": [
+        {
+          "word": "for the first time",
+          "meaning": "第一次；首次",
+          "example": "The band played the song for the first time."
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "startMs": 672000,
+      "endMs": 675000,
+      "en": "a Kurzgesagt earth sweater.",
+      "zh": "Kurzgesagt 地球款毛衣。",
+      "note": "earth 在这里修饰商品款式，不是材料。",
+      "vocabs": [
+        {
+          "word": "a Kurzgesagt earth sweater",
+          "meaning": "一件 Kurzgesagt 地球款毛衣",
+          "example": "The old catalog showed a Kurzgesagt earth sweater."
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "startMs": 675000,
+      "endMs": 678000,
+      "en": "All of these products are designed and produced with love",
+      "zh": "据团队介绍，这些产品都由他们悉心设计、用心制作，",
+      "note": "两个过去分词并列；with love 描述投入的心意。",
+      "vocabs": [
+        {
+          "word": "designed and produced with love",
+          "meaning": "悉心设计并用心制作",
+          "example": "The puppets were designed and produced with love."
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "startMs": 678000,
+      "endMs": 680000,
+      "en": "by the Kurzgesagt merch birbs.",
+      "zh": "出自 Kurzgesagt 的周边团队“小鸟们”。",
+      "note": "by 引出制作方；merch 是 merchandise 的口语缩写，这里的小鸟是团队昵称。",
+      "vocabs": [
+        {
+          "word": "by the Kurzgesagt merch",
+          "meaning": "由 Kurzgesagt 的周边团队……",
+          "example": "The exhibit included illustrations by the Kurzgesagt merch team."
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "startMs": 680000,
+      "endMs": 683000,
+      "en": "Our merch is the easiest way to support what we do",
+      "zh": "按频道当时的说法，购买周边是支持他们工作的最简单方式，",
+      "note": "easiest 是最高级；这里是原片的广告表述。",
+      "vocabs": [
+        {
+          "word": "the easiest way to support",
+          "meaning": "最简单的支持方式",
+          "example": "The organizers called volunteering the easiest way to support the fair."
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "startMs": 683000,
+      "endMs": 685000,
+      "en": "and keep our videos free for everyone.",
+      "zh": "也能帮助他们继续让所有人免费看视频。",
+      "note": "keep 加宾语和形容词表示维持状态；只是频道当时的说法。",
+      "vocabs": [
+        {
+          "word": "keep our videos free for everyone",
+          "meaning": "让所有人继续免费观看我们的视频",
+          "example": "The archived notice said donations help keep our videos free for everyone."
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "startMs": 685000,
+      "endMs": 687000,
+      "en": "Thank you for watching.",
+      "zh": "感谢观看。",
+      "note": "for 后接动名词说明致谢原因。",
+      "vocabs": [
+        {
+          "word": "Thank you for watching",
+          "meaning": "感谢观看",
+          "example": "Thank you for watching our rehearsal."
+        }
+      ]
+    }
+  ],
+  "titleZh": "外星文明会是什么样？卡尔达肖夫等级",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "宇宙与天文",
+  "publishedAt": "2020-08-02",
+  "importedAt": "2026-12-21T02:45:45+08:00"
+}
