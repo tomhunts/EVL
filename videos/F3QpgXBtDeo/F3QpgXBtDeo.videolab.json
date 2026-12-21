@@ -1,0 +1,688 @@
+{
+  "format": "videolab/1",
+  "videoId": "F3QpgXBtDeo",
+  "title": "How The Stock Exchange Works (For Dummies)",
+  "url": "https://www.youtube.com/watch?v=F3QpgXBtDeo",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 3000,
+      "en": "What is the stock exchange and how does it work?",
+      "zh": "【金融知识校订版】什么是证券交易所？它是怎么运作的？",
+      "note": "how 询问运作方式；it 回指 stock exchange，不是在问怎么买卖。",
+      "vocabs": [
+        {
+          "word": "how does it work",
+          "meaning": "它是怎么运作的",
+          "example": "How does it work when two rooms are booked at the same time?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 3000,
+      "endMs": 9000,
+      "en": "A stock exchange is an organized marketplace connected to the wider financial system,",
+      "zh": "证券交易所是一个与更广泛的金融体系相连、有组织的市场，",
+      "note": "organized 修饰 marketplace，强调这是有组织的交易场所；关系从句接下一条。",
+      "vocabs": [
+        {
+          "word": "an organized marketplace",
+          "meaning": "一个有组织的市场",
+          "example": "The exhibition describes an organized marketplace."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 9000,
+      "endMs": 14000,
+      "en": "where buyers and sellers trade large volumes of securities.",
+      "zh": "买卖双方在这里交易大量证券。",
+      "note": "trade 在这里作及物动词；large volumes 说明交易规模，不代表实体商品产出。",
+      "vocabs": [
+        {
+          "word": "trade large volumes of securities",
+          "meaning": "大量交易证券",
+          "example": "The documentary shows where buyers and sellers trade large volumes of securities."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 14000,
+      "endMs": 18000,
+      "en": "Annual exchange turnover can be enormous,",
+      "zh": "交易所一年的成交额可能非常庞大，",
+      "note": "turnover 此处为交易成交额；annual 说明统计时间单位，不是经济产出的总量。",
+      "vocabs": [
+        {
+          "word": "Annual exchange turnover",
+          "meaning": "交易所年度成交额",
+          "example": "The report lists annual exchange turnover."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 18000,
+      "endMs": 24000,
+      "en": "but trading volume and the value of goods and services produced are different measures.",
+      "zh": "但交易规模和所生产的商品与服务的价值，是不同的衡量指标。",
+      "note": "measures 是统计口径；trading volume 在这里指交易规模，不等同于产出价值。",
+      "vocabs": [
+        {
+          "word": "are different measures",
+          "meaning": "是不同的衡量指标",
+          "example": "Attendance and revenue are different measures."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 24000,
+      "endMs": 29000,
+      "en": "However, it's not apples or second-hand toothbrushes that are traded on this marketplace,",
+      "zh": "不过，这个市场里交易的并不是苹果或二手牙刷，",
+      "note": "are traded 是被动结构；it's not … that … 将注意力放在交易对象上。",
+      "vocabs": [
+        {
+          "word": "are traded on this marketplace",
+          "meaning": "在这个市场上交易",
+          "example": "The notice lists the items that are traded on this marketplace."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 29000,
+      "endMs": 32000,
+      "en": "but predominantly securities.",
+      "zh": "主要交易的是证券。",
+      "note": "predominantly 表示占主要部分；but 承接上一句的不是甲而是乙。",
+      "vocabs": [
+        {
+          "word": "predominantly securities",
+          "meaning": "主要是证券",
+          "example": "The collection contains predominantly handwritten letters."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 32000,
+      "endMs": 36000,
+      "en": "Securities include shares and bonds, among other financial instruments.",
+      "zh": "证券包括股票和债券，也包括其他金融工具。",
+      "note": "among other … 表明前面只是举例，不是完整清单。",
+      "vocabs": [
+        {
+          "word": "among other financial instruments",
+          "meaning": "还有其他金融工具",
+          "example": "The course discusses shares and bonds, among other financial instruments."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 36000,
+      "endMs": 39000,
+      "en": "A share represents an ownership stake in a company.",
+      "zh": "一股股票代表对一家公司的一部分所有权。",
+      "note": "stake 在这里指持有的权益，不是木桩；in 引出所涉及的公司。",
+      "vocabs": [
+        {
+          "word": "an ownership stake in a company",
+          "meaning": "在一家公司中的所有权份额",
+          "example": "The textbook defines an ownership stake in a company."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 39000,
+      "endMs": 42000,
+      "en": "But why are shares traded at all?",
+      "zh": "不过，股票为什么要进行交易呢？",
+      "note": "at all 加强疑问，追问现象本身；are traded 是被动式。",
+      "vocabs": [
+        {
+          "word": "why are shares traded at all",
+          "meaning": "股票究竟为什么会交易",
+          "example": "The student asked why shares are traded at all."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 42000,
+      "endMs": 47000,
+      "en": "Well, first and foremost the value of a share relates to the company behind it.",
+      "zh": "首先，股票的价值与它所代表的公司有关。",
+      "note": "这是强调首要考虑的固定搭配；relates to 表示相关，不是说两者完全相等。",
+      "vocabs": [
+        {
+          "word": "first and foremost",
+          "meaning": "首先；最重要的是",
+          "example": "First and foremost, the report needs a clear title."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 47000,
+      "endMs": 50000,
+      "en": "If you think of the value of the company in terms of a pizza,",
+      "zh": "如果把公司的价值想象成一张比萨，",
+      "note": "in terms of 表示所选的理解角度；比萨只是用来说明整体和份额。",
+      "vocabs": [
+        {
+          "word": "in terms of a pizza",
+          "meaning": "用一张比萨来比喻",
+          "example": "The teacher explains fractions in terms of a pizza."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 50000,
+      "endMs": 54000,
+      "en": "the bigger the overall size of the pizza, the bigger every piece is.",
+      "zh": "那么，整张比萨越大，分到的每块也越大。",
+      "note": "the bigger …, the bigger … 表示两项随同变化；比喻默认切法比例相同，不是投资收益保证。",
+      "vocabs": [
+        {
+          "word": "the bigger the overall size",
+          "meaning": "整体越大",
+          "example": "The bigger the overall size, the more space the display takes up."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 55000,
+      "endMs": 60000,
+      "en": "If a company's expected future profits grow,",
+      "zh": "如果一家公司的预期未来利润增加，",
+      "note": "expected 表示预计，不是已经实现；If 引出的条件还要接下文。",
+      "vocabs": [
+        {
+          "word": "a company's expected future profits",
+          "meaning": "一家公司的预期未来利润",
+          "example": "The lecture discusses how analysts describe a company's expected future profits."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 60000,
+      "endMs": 63000,
+      "en": "investors may value the whole company more highly,",
+      "zh": "投资者可能会给整家公司更高的估值，",
+      "note": "value 在这里作动词，指估算价值；may 表示有这种可能。",
+      "vocabs": [
+        {
+          "word": "value the whole company more highly",
+          "meaning": "给整家公司更高的估值",
+          "example": "The analysts may value the whole company more highly after reviewing its assets."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 63000,
+      "endMs": 66000,
+      "en": "although that does not guarantee a higher share price.",
+      "zh": "但这并不能保证股价会上涨。",
+      "note": "guarantee 后可直接接名词短语；原文区分公司估值与股价结果。",
+      "vocabs": [
+        {
+          "word": "does not guarantee",
+          "meaning": "并不能保证",
+          "example": "A larger budget does not guarantee a better film."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 66000,
+      "endMs": 69000,
+      "en": "This is of course great for the shareholders.",
+      "zh": "股价如果真的上涨，对股东当然是好消息。",
+      "note": "great for 表示对某人有利；this 在这里承接上文所讨论的股价上涨，并非保证会上涨。",
+      "vocabs": [
+        {
+          "word": "great for the shareholders",
+          "meaning": "对股东是好消息",
+          "example": "The article explains why the proposed change might be great for the shareholders."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 69000,
+      "endMs": 75000,
+      "en": "As a hypothetical example, a share bought for 38 euros might later sell for 50 euros.",
+      "zh": "举个假设的例子：以 38 欧元买入的一股，后来或许能以 50 欧元卖出。",
+      "note": "hypothetical 表示为了说明概念而设想；might 不是收益承诺。",
+      "vocabs": [
+        {
+          "word": "As a hypothetical example",
+          "meaning": "举个假设的例子",
+          "example": "As a hypothetical example, suppose the hall seats two hundred people."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 75000,
+      "endMs": 79000,
+      "en": "That would be a gross gain of 12 euros per share, before costs and taxes.",
+      "zh": "这样每股的毛收益就是 12 欧元，还没扣除费用和税款。",
+      "note": "gross gain 是毛收益，不是到手净额；这只是按假设价格做的算术，不是投资建议。",
+      "vocabs": [
+        {
+          "word": "before costs and taxes",
+          "meaning": "扣除费用和税款之前",
+          "example": "The invoice total was reported before costs and taxes."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 79000,
+      "endMs": 81000,
+      "en": "But when does the company itself receive money?",
+      "zh": "那么，公司自己什么时候才能收到钱？",
+      "note": "itself 在这里加强语气，强调钱是否进入公司，而不只是投资者之间换手。",
+      "vocabs": [
+        {
+          "word": "the company itself",
+          "meaning": "公司本身",
+          "example": "The report was issued by the company itself."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 81000,
+      "endMs": 87000,
+      "en": "A company can raise funds by selling newly issued shares; trades between existing investors normally do not fund it.",
+      "zh": "公司可以通过出售新发行的股票筹资；投资者之间买卖已有股票，通常不会让公司拿到这笔钱。",
+      "note": "newly 修饰 issued；只有公司卖出自己新发的股票时，出售所得才直接成为公司的融资，二级市场交易一般不是公司融资。",
+      "vocabs": [
+        {
+          "word": "newly issued shares",
+          "meaning": "新发行的股票",
+          "example": "The report distinguishes newly issued shares from shares sold by existing holders."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 87000,
+      "endMs": 92000,
+      "en": "Facebook reported about 6.8 billion dollars in net proceeds from its 2012 initial public offering.",
+      "zh": "Facebook 报告称，2012 年首次公开募股为公司带来约 68 亿美元净收入。",
+      "note": "net 与上一例的 gross 相对；这里是公司在提交给美国证交会的 2012 年 10-K 年报里披露的净募集资金：https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/fb-12312012x10k.htm 。",
+      "vocabs": [
+        {
+          "word": "net proceeds",
+          "meaning": "扣除相关费用后的净所得",
+          "example": "The charity used the net proceeds from the book sale to repair the hall."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 92000,
+      "endMs": 96000,
+      "en": "Investing in shares always involves uncertainty.",
+      "zh": "股票投资始终伴有不确定性。",
+      "note": "involve 在这里表示含有某种无法消除的因素，并不评价风险大小。",
+      "vocabs": [
+        {
+          "word": "always involves uncertainty",
+          "meaning": "始终伴有不确定性",
+          "example": "Planning an outdoor event always involves uncertainty."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 96000,
+      "endMs": 100000,
+      "en": "No one knows with certainty which company will perform well.",
+      "zh": "没有人能确定哪家公司会表现出色。",
+      "note": "with certainty 作方式状语，表示有把握地，而非泛指根据已有信息作判断。",
+      "vocabs": [
+        {
+          "word": "with certainty",
+          "meaning": "确定无疑地",
+          "example": "We cannot say with certainty when the rain will stop."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 100000,
+      "endMs": 104000,
+      "en": "A good reputation can attract investors,",
+      "zh": "好名声可能吸引投资者，",
+      "note": "can 表示存在这种可能；attract 不是承诺投资者一定会来。",
+      "vocabs": [
+        {
+          "word": "attract investors",
+          "meaning": "吸引投资者",
+          "example": "The case study asks how an established business can attract investors."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 104000,
+      "endMs": 110000,
+      "en": "while poor performance or a damaged reputation may put them off.",
+      "zh": "反过来，表现不佳或声誉受损，也可能让他们望而却步。",
+      "note": "put someone off 指让某人不愿参与，不是把事情推迟；them 回指投资者。",
+      "vocabs": [
+        {
+          "word": "may put them off",
+          "meaning": "可能让他们打消念头",
+          "example": "The long application form may put them off."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 110000,
+      "endMs": 113000,
+      "en": "Unlike a normal market in which goods can be touched and taken home,",
+      "zh": "普通市场上的商品可以摸得着、带回家，但股票市场不一样：",
+      "note": "两个过去分词共享 can be，呈现被动结构；这里拿实物市场作对照。",
+      "vocabs": [
+        {
+          "word": "can be touched and taken home",
+          "meaning": "可以摸到并带回家",
+          "example": "The samples can be touched and taken home."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 113000,
+      "endMs": 117000,
+      "en": "shares and other securities are typically held and traded electronically.",
+      "zh": "股票和其他证券通常以电子方式持有和交易。",
+      "note": "held 指持有，traded 指交易；electronically 同时修饰这两个动作。",
+      "vocabs": [
+        {
+          "word": "held and traded electronically",
+          "meaning": "以电子方式持有和交易",
+          "example": "The museum timeline shows how securities came to be held and traded electronically."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 118000,
+      "endMs": 122000,
+      "en": "Traders see information like quoted prices and volumes on a screen.",
+      "zh": "交易人员可以在屏幕上查看报价、成交量等信息。",
+      "note": "quoted 修饰 prices，表示报出的价格，不等于每笔交易的实际成交价；volumes 在此指成交量。",
+      "vocabs": [
+        {
+          "word": "quoted prices and volumes",
+          "meaning": "报价和成交量",
+          "example": "The textbook chart displays quoted prices and volumes for a fictional market."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 122000,
+      "endMs": 125000,
+      "en": "Such share prices can rise or fall within seconds.",
+      "zh": "这类股价可能在几秒钟内就上涨或下跌。",
+      "note": "rise 和 fall 都是不及物动词；within 表示在给定时间范围内，can 表示可能而非必然。",
+      "vocabs": [
+        {
+          "word": "rise or fall within seconds",
+          "meaning": "在几秒内上涨或下跌",
+          "example": "Water levels can rise or fall within seconds in the classroom model."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 125000,
+      "endMs": 130000,
+      "en": "But fast price movements do not mean that investors need to trade quickly.",
+      "zh": "但价格波动快，并不意味着投资者就得赶快交易。",
+      "note": "movement 用复数可概括多次价格变化；do not mean 否定从价格速度推导交易必要性的说法。",
+      "vocabs": [
+        {
+          "word": "fast price movements",
+          "meaning": "快速的价格波动",
+          "example": "The class used a simulated chart to discuss fast price movements."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 130000,
+      "endMs": 133000,
+      "en": "Even a simple rumour can result in the demand for a share falling fast",
+      "zh": "哪怕只是一条传言，也可能导致市场对一只股票的需求迅速下降，",
+      "note": "result in 后可接名词或动名词结构，后面说的是结果；result from 则引出原因。",
+      "vocabs": [
+        {
+          "word": "result in",
+          "meaning": "导致；造成",
+          "example": "A missing label can result in unnecessary confusion."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 133000,
+      "endMs": 136000,
+      "en": "regardless of the real value of the company.",
+      "zh": "不论这家公司的实际价值如何。",
+      "note": "regardless of 后接名词或从句，表示前述情况可以不受此因素限制。",
+      "vocabs": [
+        {
+          "word": "regardless of",
+          "meaning": "不论；不管",
+          "example": "The library welcomes visitors regardless of their reading level."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 137000,
+      "endMs": 140000,
+      "en": "Of course, the opposite is also possible.",
+      "zh": "当然，反过来的情况也有可能。",
+      "note": "the opposite 指与前面描述相反的方向；also 表示把另一种可能一起考虑。",
+      "vocabs": [
+        {
+          "word": "the opposite is also possible",
+          "meaning": "相反的情况也可能出现",
+          "example": "Some readers may find the story funny, but the opposite is also possible."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 140000,
+      "endMs": 143000,
+      "en": "If buying demand rises relative to selling interest,",
+      "zh": "如果买入需求相对于卖出意愿有所增强，",
+      "note": "relative to 给出比较基准；这里说的是买卖意愿的相对变化，不是只看买入需求。",
+      "vocabs": [
+        {
+          "word": "relative to",
+          "meaning": "相对于",
+          "example": "The new shelf is quite small relative to the old one."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 143000,
+      "endMs": 146000,
+      "en": "perhaps because investors see potential in an idea,",
+      "zh": "比如因为投资者看到了某个想法的潜力，",
+      "note": "see 在这里是「认为、看出」；perhaps because 引出举例性质的可能原因。",
+      "vocabs": [
+        {
+          "word": "see potential in",
+          "meaning": "看出……的潜力",
+          "example": "The teachers see potential in the new reading program."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 146000,
+      "endMs": 148000,
+      "en": "the price may rise.",
+      "zh": "价格就有可能上涨。",
+      "note": "may 提示只是一种可能；这里说的仍是市场上交易的价格，下一条转向公司新发股份。",
+      "vocabs": [
+        {
+          "word": "the price may rise",
+          "meaning": "价格可能上涨",
+          "example": "In the story problem, the price may rise when more people want tickets."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 148000,
+      "endMs": 151000,
+      "en": "Young companies may also raise money by issuing new shares.",
+      "zh": "成立不久的公司，也可能靠发行新股来筹资。",
+      "note": "issue 作动词指发行；by 加动名词表示方式。公司新发股筹资不同于投资者之间转手旧股。",
+      "vocabs": [
+        {
+          "word": "issuing new shares",
+          "meaning": "发行新股",
+          "example": "The fictional company considers issuing new shares in the textbook example."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 151000,
+      "endMs": 157000,
+      "en": "Even if sales are weak, investors may fund a new issue if they see potential.",
+      "zh": "即使销售表现不佳，只要看到了潜力，投资者也可能出资认购新发行的股份。",
+      "note": "issue 在这里是发行，不是「问题」；Even if … may … 表示有这种可能，不保证能筹到钱。",
+      "vocabs": [
+        {
+          "word": "a new issue",
+          "meaning": "一次新发行；新发行的证券",
+          "example": "The worksheet contrasts a new issue with a sale between two existing shareholders."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 157000,
+      "endMs": 162000,
+      "en": "In the best case, the company puts the new funds to productive use.",
+      "zh": "在最理想的情况下，公司会把新筹到的资金用在有成效的地方。",
+      "note": "put something to use 表示把某物用起来；In the best case 表明这是理想情形，不是承诺。",
+      "vocabs": [
+        {
+          "word": "puts the new funds to productive use",
+          "meaning": "把新筹资金用于产生实际成效的地方",
+          "example": "The story ends when the library puts the new funds to productive use."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 162000,
+      "endMs": 168000,
+      "en": "In the worst case, speculation can drive prices far above what fundamentals support.",
+      "zh": "在最糟的情况下，投机可能把价格推到远高于公司基本面所能支撑的水平。",
+      "note": "fundamentals 在这里指公司的基本状况；far 强化 above，但并不提供判断具体股票的标准。",
+      "vocabs": [
+        {
+          "word": "far above what fundamentals support",
+          "meaning": "远高于基本面所能支撑的水平",
+          "example": "The textbook's fictional example shows prices far above what fundamentals support."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 167888,
+      "endMs": 171888,
+      "en": "If a speculative bubble bursts, prices can fall sharply.",
+      "zh": "如果投机泡沫破裂，价格可能大幅下跌。",
+      "note": "burst 在这里是不及物动词；if 和 can 表明这是条件下的可能结果。",
+      "vocabs": [
+        {
+          "word": "a speculative bubble bursts",
+          "meaning": "投机泡沫破裂",
+          "example": "The lesson asks what happens when a speculative bubble bursts."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 171888,
+      "endMs": 176888,
+      "en": "Germany's DAX index covered 30 major stocks in 2013. It expanded to 40 constituents in 2021.",
+      "zh": "德国 DAX 指数在 2013 年包含 30 只主要股票，2021 年扩至 40 只成分股。",
+      "note": "to 后接扩容后的总数；constituent 在这里指成分股。参见德国交易所的历史公告：https://www.deutsche-boerse.com/dbg-en/media/news-stories/press-releases/DAX-welcomes-ten-new-members--2766886 。",
+      "vocabs": [
+        {
+          "word": "expanded to 40 constituents",
+          "meaning": "扩至 40 只成分股",
+          "example": "The archive records when the index expanded to 40 constituents."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 178888,
+      "endMs": 185888,
+      "en": "It measures those stocks' performance, not that of the entire economy.",
+      "zh": "它衡量的是这些股票的表现，而不是整个经济体的表现。",
+      "note": "that 代替前面的 performance，避免重复；指数表现与整体经济表现不是同一指标。",
+      "vocabs": [
+        {
+          "word": "not that of the entire economy",
+          "meaning": "而不是整个经济体的表现",
+          "example": "The chart shows the sector’s performance, not that of the entire economy."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 187888,
+      "endMs": 195888,
+      "en": "Stock exchanges in other countries also have their own indices, and all of these markets together create a globally networked marketplace.",
+      "zh": "其他国家的证券交易所也有各自的指数；这些市场共同构成一个在全球范围内相互连通的市场。",
+      "note": "globally 修饰 networked，强调联系遍及全球；indices 是 index 的复数形式之一。",
+      "vocabs": [
+        {
+          "word": "a globally networked marketplace",
+          "meaning": "一个全球互联的市场",
+          "example": "The lecture describes how trade created a globally networked marketplace."
+        }
+      ]
+    }
+  ],
+  "titleZh": "证券交易所是怎么运作的？",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "经济金融",
+  "publishedAt": "2013-11-28",
+  "importedAt": "2026-12-21T14:38:05+08:00"
+}
