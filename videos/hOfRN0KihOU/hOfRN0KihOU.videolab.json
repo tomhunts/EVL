@@ -1,0 +1,2023 @@
+{
+  "format": "videolab/1",
+  "videoId": "hOfRN0KihOU",
+  "title": "How Evolution works",
+  "url": "https://www.youtube.com/watch?v=hOfRN0KihOU",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 7000,
+      "en": "Mechanisms of Evolution",
+      "zh": "【科学校订版】演化机制",
+      "note": "mechanisms 用复数，指不止一种促成演化变化的过程；标题省略谓语。",
+      "vocabs": [
+        {
+          "word": "Mechanisms of Evolution",
+          "meaning": "演化机制",
+          "example": "The chapter begins with the heading “Mechanisms of Evolution.”"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 7000,
+      "endMs": 10000,
+      "en": "What is evolution?",
+      "zh": "什么是演化？",
+      "note": "what 加 be 动词构成定义式问句，下面会说明这个术语。",
+      "vocabs": [
+        {
+          "word": "What is evolution",
+          "meaning": "什么是演化",
+          "example": "“What is evolution?” was the first question on the worksheet."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 10000,
+      "endMs": 14000,
+      "en": "Evolution is change in heritable traits in populations over generations.",
+      "zh": "演化是种群的可遗传性状在代际之间发生改变。",
+      "note": "over generations 表明变化跨越世代；对象是种群，不是某个个体一生的变化。参考 OpenStax：https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution。",
+      "vocabs": [
+        {
+          "word": "heritable traits in populations over generations",
+          "meaning": "种群中随世代传递的可遗传性状",
+          "example": "The diagram tracks heritable traits in populations over generations."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 14000,
+      "endMs": 20000,
+      "en": "This is a process that began billions of years ago and is still continuing to this day.",
+      "zh": "这个过程几十亿年前就已开始，至今仍在继续。",
+      "note": "still 与 to this day 都强化延续性；现在进行时把叙述接到当下。",
+      "vocabs": [
+        {
+          "word": "is still continuing to this day",
+          "meaning": "时至今日仍在继续",
+          "example": "The restoration is still continuing to this day."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 20000,
+      "endMs": 25000,
+      "en": "Evolution tells us how it was possible for the enormous diversity of life to develop.",
+      "zh": "演化帮助我们理解，生命何以发展出如此丰富的多样性。",
+      "note": "diversity of 后接具有多样性的对象；enormous 表示程度很高。",
+      "vocabs": [
+        {
+          "word": "the enormous diversity of life",
+          "meaning": "生命极其丰富的多样性",
+          "example": "The exhibit celebrates the enormous diversity of life."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 25000,
+      "endMs": 31000,
+      "en": "It helps explain how diverse species descended from common ancestors over long spans of time.",
+      "zh": "这也有助于解释，不同物种怎样在漫长岁月中从共同祖先演化而来。",
+      "note": "descend from 表达谱系渊源，不是从较高的地势降下来；common 指共同拥有。",
+      "vocabs": [
+        {
+          "word": "descended from common ancestors",
+          "meaning": "由共同祖先演化而来",
+          "example": "The chart shows which groups descended from common ancestors."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 34000,
+      "endMs": 41000,
+      "en": "Evolution, then, is the answer to the question that we have all asked on seeing a Dachshund and a Great Dane together.",
+      "zh": "所以演化能解释那个我们看到腊肠犬和大丹犬站在一起时都会问的问题。",
+      "note": "on 加动名词表示「一看到」或「看到时」；犬种对比是引子，并没说两种犬是不同物种。",
+      "vocabs": [
+        {
+          "word": "on seeing a Dachshund and a Great Dane together",
+          "meaning": "看到腊肠犬和大丹犬在一起时",
+          "example": "She smiled on seeing a Dachshund and a Great Dane together."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 43000,
+      "endMs": 48000,
+      "en": "How is it possible for ancestors to have descendants that look so very different to them?",
+      "zh": "祖先怎么可能有看起来跟自己如此不一样的后代？",
+      "note": "that 从句修饰 descendants；them 回指祖先，different to 也是英式英语中可见的说法。",
+      "vocabs": [
+        {
+          "word": "descendants that look so very different to them",
+          "meaning": "看起来跟它们很不一样的后代",
+          "example": "The photographs show descendants that look so very different to their ancestors."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 49000,
+      "endMs": 56000,
+      "en": "In answering this question, we want to focus on animals, excluding other forms of life such as fungi and plants.",
+      "zh": "回答时，我们只聚焦动物，不讨论真菌、植物等其他生命形式。",
+      "note": "focus on 表示集中在某个范围；excluding 特意说明这一集没有包揽所有生命形式。",
+      "vocabs": [
+        {
+          "word": "focus on animals",
+          "meaning": "聚焦动物",
+          "example": "The first chapter will focus on animals."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 57000,
+      "endMs": 64000,
+      "en": "Our first question is how one population can eventually give rise to a new species.",
+      "zh": "我们的第一个问题是，一个种群怎么会最终产生一个新物种。",
+      "note": "give rise to 表示导致产生；eventually 提醒这是逐步发展的结果。",
+      "vocabs": [
+        {
+          "word": "eventually give rise to a new species",
+          "meaning": "最终产生一个新物种",
+          "example": "The lesson asks how a population can eventually give rise to a new species."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 64000,
+      "endMs": 67000,
+      "en": "Ah, but just a quick question.",
+      "zh": "啊，先插一个小问题。",
+      "note": "just 和 quick 都缓和语气，是口语中暂停主线、先问一句的表达。",
+      "vocabs": [
+        {
+          "word": "just a quick question",
+          "meaning": "就问个小问题",
+          "example": "Before we move on, just a quick question."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 67000,
+      "endMs": 71000,
+      "en": "What exactly is a species?",
+      "zh": "物种到底是什么？",
+      "note": "exactly 强调需要明确回答，而非只给一个模糊印象。",
+      "vocabs": [
+        {
+          "word": "What exactly is a species",
+          "meaning": "物种究竟是什么",
+          "example": "The teacher asked, “What exactly is a species?”"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 71000,
+      "endMs": 77000,
+      "en": "Under one widely used definition, a species is a group of populations whose members can interbreed",
+      "zh": "按照一种广泛采用的定义，物种是一组种群，这些种群的成员能够相互繁殖，",
+      "note": "Under 限定在指定定义之下；one 说明这是众多定义中的一种。",
+      "vocabs": [
+        {
+          "word": "Under one widely used definition",
+          "meaning": "按照一种广泛采用的定义",
+          "example": "Under one widely used definition, the term has a narrower meaning."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 77000,
+      "endMs": 81000,
+      "en": "and produce fertile offspring. This definition is useful but does not fit every case.",
+      "zh": "并产生有繁殖能力的后代。这个定义有用，但不是每种情况都适用。",
+      "note": "fertile 在此指具有繁殖能力；not every case 明确提醒存在不适用的情形。",
+      "vocabs": [
+        {
+          "word": "produce fertile offspring",
+          "meaning": "产生有繁殖能力的后代",
+          "example": "The glossary explains what it means to produce fertile offspring."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 82000,
+      "endMs": 86000,
+      "en": "To understand this answer better, we need to take a closer look at the following points.",
+      "zh": "要更好地理解这个回答，我们得细看下面几点。",
+      "note": "take a closer look at 是「进一步审视」的固定说法；following points 预告接下来的结构。",
+      "vocabs": [
+        {
+          "word": "take a closer look at the following points",
+          "meaning": "仔细看看以下几点",
+          "example": "Let's take a closer look at the following points before we decide."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 87000,
+      "endMs": 93000,
+      "en": "We will look at variation, inheritance and reproduction,",
+      "zh": "我们先来看看变异、遗传和繁殖，",
+      "note": "三个并列名词依次指个体差异、性状如何传给后代以及后代的产生。",
+      "vocabs": [
+        {
+          "word": "variation, inheritance and reproduction",
+          "meaning": "变异、遗传和繁殖",
+          "example": "The first chapter introduces variation, inheritance and reproduction."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 93000,
+      "endMs": 96000,
+      "en": "and then at how selection can change which traits become common.",
+      "zh": "再来看看选择怎样改变哪些性状在种群中更常见。",
+      "note": "which 引导的从句指出变化的具体内容；trait 在这里译作生物的“性状”。",
+      "vocabs": [
+        {
+          "word": "which traits become common",
+          "meaning": "哪些性状变得常见",
+          "example": "The lesson asks which traits become common over time."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 98000,
+      "endMs": 100000,
+      "en": "Let's begin with uniqueness.",
+      "zh": "先说个体的独特性。",
+      "note": "begin with 后接开场主题；uniqueness 强调个体并非完全一样。",
+      "vocabs": [
+        {
+          "word": "begin with uniqueness",
+          "meaning": "从独特性说起",
+          "example": "The speaker chose to begin with uniqueness before discussing what the designs shared."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 101000,
+      "endMs": 106000,
+      "en": "Individuals vary, and heritable variation is essential for changes by natural selection.",
+      "zh": "个体之间有差异，而可遗传的变异是自然选择带来变化的必要条件。",
+      "note": "heritable 表示可传给后代，并不是所有个体差异都能遗传。",
+      "vocabs": [
+        {
+          "word": "heritable variation",
+          "meaning": "可遗传的变异",
+          "example": "The textbook distinguishes heritable variation from temporary differences."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 107000,
+      "endMs": 111000,
+      "en": "The members of a species may strongly resemble each other in appearance.",
+      "zh": "同一物种的成员，外表可能非常相像。",
+      "note": "resemble 直接接 each other；in appearance 限定相似之处是外表。",
+      "vocabs": [
+        {
+          "word": "resemble each other in appearance",
+          "meaning": "在外表上彼此相像",
+          "example": "The two designs resemble each other in appearance."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 111000,
+      "endMs": 115000,
+      "en": "However, they all have slightly different traits and characteristics.",
+      "zh": "不过，它们的性状和特征还是各有些差异。",
+      "note": "slightly 修饰 different，表示差别程度不大，但并非没有差别。",
+      "vocabs": [
+        {
+          "word": "slightly different traits and characteristics",
+          "meaning": "略有不同的性状和特征",
+          "example": "The descriptions highlight slightly different traits and characteristics."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 116000,
+      "endMs": 121000,
+      "en": "They may be a bit bigger, fatter, stronger or bolder than their fellow animals.",
+      "zh": "有的个体可能比同类稍大、稍胖、稍强壮，或更大胆一点。",
+      "note": "a bit 可用来修饰比较级，缓和差异的程度；than 引出与谁相比。",
+      "vocabs": [
+        {
+          "word": "a bit bigger",
+          "meaning": "稍大一点",
+          "example": "The new desk is a bit bigger than the old one."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 122000,
+      "endMs": 125000,
+      "en": "So what is the reason for these differences?",
+      "zh": "那么，这些差异是怎么来的呢？",
+      "note": "reason for 后接要解释的事物，提问时用 What is the reason for ...?。",
+      "vocabs": [
+        {
+          "word": "the reason for",
+          "meaning": "……的原因",
+          "example": "What was the reason for the change in schedule?"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 126000,
+      "endMs": 128000,
+      "en": "Let's take a closer look at a creature.",
+      "zh": "我们来仔细看看一个生物个体。",
+      "note": "closer 在这里表示观察更细致，不一定真要靠近。",
+      "vocabs": [
+        {
+          "word": "take a closer look at",
+          "meaning": "仔细看看；进一步观察",
+          "example": "Let's take a closer look at the map before we leave."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 129000,
+      "endMs": 131000,
+      "en": "Animals are made of cells.",
+      "zh": "动物是由细胞组成的。",
+      "note": "be made of 用来说明组成；此处对象是动物整体。",
+      "vocabs": [
+        {
+          "word": "are made of cells",
+          "meaning": "由细胞组成",
+          "example": "The lesson explains that animals are made of cells."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 132000,
+      "endMs": 134000,
+      "en": "Most animal cells have a nucleus.",
+      "zh": "大多数动物细胞都有细胞核。",
+      "note": "most 表示多数而不是所有，翻译时应保留这个限定。",
+      "vocabs": [
+        {
+          "word": "Most animal cells",
+          "meaning": "大多数动物细胞",
+          "example": "Most animal cells are too small to see without magnification."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 134000,
+      "endMs": 140000,
+      "en": "The nucleus holds chromosomes, which contain DNA.",
+      "zh": "细胞核里有染色体，染色体中含有 DNA。",
+      "note": "逗号后的 which 补充描述紧挨着的复数名词 chromosomes，不是回指 nucleus。",
+      "vocabs": [
+        {
+          "word": "which contain DNA",
+          "meaning": "其中含有 DNA",
+          "example": "The diagram labels the chromosomes, which contain DNA."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 141000,
+      "endMs": 148000,
+      "en": "Genes are stretches of DNA that contribute to traits.",
+      "zh": "基因是参与形成性状的 DNA 片段。",
+      "note": "contribute to 表示提供部分影响，并不等于单独决定；下一条继续补充。",
+      "vocabs": [
+        {
+          "word": "contribute to traits",
+          "meaning": "对性状形成有影响",
+          "example": "The course discusses how many factors contribute to traits."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 149000,
+      "endMs": 155000,
+      "en": "Traits may depend on many genes and on the environment.",
+      "zh": "性状可能受到多个基因和环境的共同影响。",
+      "note": "两个 on 分别引出影响性状的因素，may 则保留不同性状之间的差别。",
+      "vocabs": [
+        {
+          "word": "depend on many genes and on the environment",
+          "meaning": "受到多个基因及环境的影响",
+          "example": "The lesson explains why visible differences may depend on many genes and on the environment."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 156632,
+      "endMs": 160632,
+      "en": "Individuals usually differ somewhat in their DNA,",
+      "zh": "个体之间的 DNA 通常会有些差异，",
+      "note": "somewhat 表示程度有限；differ in 后可以接发生差异的方面。",
+      "vocabs": [
+        {
+          "word": "differ somewhat",
+          "meaning": "存在一些差异",
+          "example": "The two drafts differ somewhat in tone."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 161632,
+      "endMs": 164632,
+      "en": "though some, such as identical twins, start with nearly identical genomes.",
+      "zh": "不过，有些个体，比如同卵双胞胎，一开始的基因组几乎相同。",
+      "note": "nearly 明确是「几乎」，不是完全相同；start with 指起始情况，不是对日后情况的完整说明。",
+      "vocabs": [
+        {
+          "word": "start with nearly identical genomes",
+          "meaning": "一开始的基因组几乎相同",
+          "example": "The textbook notes that identical twins start with nearly identical genomes."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 164632,
+      "endMs": 168632,
+      "en": "Both inherited differences and different environments can affect traits.",
+      "zh": "遗传上的差异和所处环境的不同，都可以影响性状。",
+      "note": "affect 是动词，表示影响；both A and B 把两种因素并列，并未说二者作用大小相同。",
+      "vocabs": [
+        {
+          "word": "can affect traits",
+          "meaning": "可以影响性状",
+          "example": "The lesson explains that both inherited differences and environment can affect traits."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 169632,
+      "endMs": 173632,
+      "en": "So where does genetic variation between individuals come from?",
+      "zh": "那么，个体之间的遗传差异是从哪里来的？",
+      "note": "variation 在这里常作不可数名词，统指个体间存在的差异；between 指比较的对象。",
+      "vocabs": [
+        {
+          "word": "genetic variation between individuals",
+          "meaning": "个体间的遗传变异",
+          "example": "The lesson introduces genetic variation between individuals without focusing on any particular species."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 175632,
+      "endMs": 178632,
+      "en": "First, many animals produce a large number of offspring.",
+      "zh": "首先，许多动物会产生大量后代。",
+      "note": "a large number of 后接可数名词复数；offspring 单复数同形。",
+      "vocabs": [
+        {
+          "word": "a large number of offspring",
+          "meaning": "大量后代",
+          "example": "The chapter notes that some animals produce a large number of offspring."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 179632,
+      "endMs": 183632,
+      "en": "In some species, many offspring are born,",
+      "zh": "有些物种会产生很多后代，",
+      "note": "some 表示只适用于一部分；species 单复数同形，可由 some 或 a 判断数量。",
+      "vocabs": [
+        {
+          "word": "In some species",
+          "meaning": "在某些物种中",
+          "example": "In some species, members of the same group can look quite different."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 183632,
+      "endMs": 185632,
+      "en": "but only some survive long enough to reproduce,",
+      "zh": "但只有一部分能活到可以繁殖的时候，",
+      "note": "long enough to do 指持续得足以做某事；在原句中，only some 把范围限定为一部分后代。",
+      "vocabs": [
+        {
+          "word": "survive long enough to reproduce",
+          "meaning": "活到能够繁殖的时候",
+          "example": "The documentary asks how many young animals survive long enough to reproduce."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 185632,
+      "endMs": 188632,
+      "en": "in part because resources and other conditions limit survival.",
+      "zh": "部分原因是，资源和其他环境条件限制了它们的存活。",
+      "note": "in part 限定后面只是部分解释，不排除还有别的因素。",
+      "vocabs": [
+        {
+          "word": "in part because",
+          "meaning": "部分是因为",
+          "example": "The shop closed early in part because the street was being repaired."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 189632,
+      "endMs": 193632,
+      "en": "This means many individuals with different combinations of traits may be born,",
+      "zh": "因此，出生的许多个体可能各有不同的性状组合，",
+      "note": "combinations 用复数，强调不同个体可有不同搭配；trait 指一个可描述的性状。",
+      "vocabs": [
+        {
+          "word": "different combinations of traits",
+          "meaning": "不同的性状组合",
+          "example": "The worksheet uses drawings to represent different combinations of traits."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 193632,
+      "endMs": 196632,
+      "en": "but producing more offspring does not itself create a new kind of genetic variation.",
+      "zh": "但后代数量更多，本身并不会创造出一种新的遗传变异。",
+      "note": "itself 强调主语所说的事情本身不是原因；不是否认变异存在。",
+      "vocabs": [
+        {
+          "word": "does not itself create",
+          "meaning": "本身并不会创造出",
+          "example": "A new heading does not itself create a better argument."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 197632,
+      "endMs": 201632,
+      "en": "Offspring often differ from one another,",
+      "zh": "后代彼此常有差异，",
+      "note": "differ from 标明比较对象；one another 表示相互，不必对应某个特定个体。",
+      "vocabs": [
+        {
+          "word": "differ from one another",
+          "meaning": "彼此不同",
+          "example": "The three designs differ from one another in size."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 202632,
+      "endMs": 207632,
+      "en": "without nature having an aim or intention.",
+      "zh": "但这并不意味着自然界有什么目的或意图。",
+      "note": "without 否定拥有这类主观目的；aim 偏向目标，intention 偏向有意采取某种行动。",
+      "vocabs": [
+        {
+          "word": "an aim or intention",
+          "meaning": "目的或意图",
+          "example": "A diary can reveal an aim or intention that is not clear from a photograph."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 209632,
+      "endMs": 214632,
+      "en": "To explain inherited variation, we need to look at heredity itself.",
+      "zh": "要解释可遗传的差异，我们得看看遗传本身。",
+      "note": "inherited 修饰 variation，限定讨论的是与遗传有关的差异，不是环境造成的所有变化。",
+      "vocabs": [
+        {
+          "word": "inherited variation",
+          "meaning": "可遗传的变异",
+          "example": "The diagram uses colors to represent inherited variation."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 215632,
+      "endMs": 220632,
+      "en": "Heredity is the passing on of genetic information to offspring.",
+      "zh": "遗传就是把遗传信息传给后代。",
+      "note": "pass on 表示传给后来的人或下一代；the passing on of 把动作写成名词短语。",
+      "vocabs": [
+        {
+          "word": "the passing on of",
+          "meaning": "……的传递",
+          "example": "The festival celebrates the passing on of local stories."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 221632,
+      "endMs": 225632,
+      "en": "Two very interesting factors come into play in this process.",
+      "zh": "在这个过程中，有两个很有意思的因素开始发挥作用。",
+      "note": "固定搭配，表示某因素开始影响结果，不是字面上的玩耍。",
+      "vocabs": [
+        {
+          "word": "come into play",
+          "meaning": "开始发挥作用",
+          "example": "Several factors come into play when we choose a meeting time."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 226632,
+      "endMs": 229632,
+      "en": "Recombination and mutation.",
+      "zh": "它们是重组和突变。",
+      "note": "这是承接上条的名词短语，补出两个因素的名称。",
+      "vocabs": [
+        {
+          "word": "Recombination and mutation",
+          "meaning": "重组和突变",
+          "example": "The textbook introduces recombination and mutation in separate sections."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 230632,
+      "endMs": 234632,
+      "en": "Recombination reshuffles inherited genetic material into new combinations.",
+      "zh": "重组让遗传物质重新排列，形成新的组合。",
+      "note": "into 引出变化后的结果；reshuffle 借洗牌比喻重新组合。",
+      "vocabs": [
+        {
+          "word": "into new combinations",
+          "meaning": "形成新的组合",
+          "example": "The artist arranged the shapes into new combinations."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 235632,
+      "endMs": 240632,
+      "en": "In animals that reproduce sexually, genetic material can be reshuffled",
+      "zh": "在进行有性生殖的动物中，遗传物质可以重新组合，",
+      "note": "that 引导定语从句，限定所讨论的动物。",
+      "vocabs": [
+        {
+          "word": "animals that reproduce sexually",
+          "meaning": "进行有性生殖的动物",
+          "example": "The lesson focuses on animals that reproduce sexually."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 241632,
+      "endMs": 247632,
+      "en": "when gametes, such as sperm and egg cells, form.",
+      "zh": "这种重组可发生在精子和卵细胞等配子形成时。",
+      "note": "such as 引出例子，不表示定义或穷举。",
+      "vocabs": [
+        {
+          "word": "such as sperm and egg cells",
+          "meaning": "例如精子和卵细胞",
+          "example": "The diagram labels gametes such as sperm and egg cells."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "startMs": 249632,
+      "endMs": 252632,
+      "en": "A gamete usually carries one set of chromosomes.",
+      "zh": "一个配子通常携带一套染色体。",
+      "note": "a set of 用来计数一组；usually 表明这里只概述常见情况。",
+      "vocabs": [
+        {
+          "word": "one set of chromosomes",
+          "meaning": "一套染色体",
+          "example": "The chart shows one set of chromosomes in blue."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "startMs": 254632,
+      "endMs": 258632,
+      "en": "At fertilization, two gametes combine.",
+      "zh": "受精时，两个配子结合。",
+      "note": "combine 在这里作不及物动词，表示两个对象结合到一起。",
+      "vocabs": [
+        {
+          "word": "two gametes combine",
+          "meaning": "两个配子结合",
+          "example": "The classroom diagram shows how two gametes combine."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "startMs": 259632,
+      "endMs": 266632,
+      "en": "The offspring usually receives one set of nuclear chromosomes from each parent,",
+      "zh": "子代通常从父母双方各获得一套核染色体，",
+      "note": "each 分别指父母两方；下一条说明染色体的来源不能直接换算成可见性状。",
+      "vocabs": [
+        {
+          "word": "from each parent",
+          "meaning": "来自父母各一方",
+          "example": "The exercise asks what comes from each parent."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "startMs": 267632,
+      "endMs": 272632,
+      "en": "but that does not mean it inherits exactly half of each parent's visible traits.",
+      "zh": "但这不等于子代会从父母双方各继承恰好一半的可见性状。",
+      "note": "exactly 强调数量精确；整句否定按这个比例理解可见性状。",
+      "vocabs": [
+        {
+          "word": "exactly half",
+          "meaning": "恰好一半",
+          "example": "Exactly half of the class chose the first topic."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "startMs": 273632,
+      "endMs": 279632,
+      "en": "Each offspring inherits a combination that can differ from that of its siblings.",
+      "zh": "每个子代继承的组合，可能和兄弟姐妹的不同。",
+      "note": "differ 常与 from 搭配；that 代指前面提到的 combination。",
+      "vocabs": [
+        {
+          "word": "can differ from",
+          "meaning": "可能与……不同",
+          "example": "One drawing can differ from another even when they use the same colors."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 280632,
+      "endMs": 285632,
+      "en": "These new combinations contribute to variation within a population.",
+      "zh": "这些新的组合有助于形成种群内部的差异。",
+      "note": "within 将比较范围限定在同一个种群内；contribute to 表示其中一个来源。",
+      "vocabs": [
+        {
+          "word": "variation within a population",
+          "meaning": "种群内部的差异",
+          "example": "The class discussed variation within a population."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "startMs": 287632,
+      "endMs": 290632,
+      "en": "But mutations are also important for evolution.",
+      "zh": "不过，突变对演化也很重要。",
+      "note": "for 说明重要性体现在哪方面；also 补充重组之外的另一个因素。",
+      "vocabs": [
+        {
+          "word": "important for evolution",
+          "meaning": "对演化很重要",
+          "example": "The lesson explains why variation is important for evolution."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 291632,
+      "endMs": 294632,
+      "en": "Mutations are changes in DNA.",
+      "zh": "突变就是 DNA 发生了变化。",
+      "note": "changes in 说明什么发生了变化；这里是术语定义，不涉及人为操作。",
+      "vocabs": [
+        {
+          "word": "changes in DNA",
+          "meaning": "DNA 的变化",
+          "example": "The glossary defines mutations as changes in DNA."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 294632,
+      "endMs": 303632,
+      "en": "Some happen when DNA is copied; changes that are inherited can add variation to a population.",
+      "zh": "有些变化出现在 DNA 复制时；能遗传下去的变化可以增加种群中的变异。",
+      "note": "that 从句限定是哪类变化；can 表示可能增加差异，并非每次都会有同样的结果。",
+      "vocabs": [
+        {
+          "word": "changes that are inherited",
+          "meaning": "能够遗传下去的变化",
+          "example": "The family diagram highlights changes that are inherited."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "startMs": 305252,
+      "endMs": 310252,
+      "en": "A mutation exists when a part of the DNA is altered.",
+      "zh": "DNA 的一部分发生改变，就出现了突变。",
+      "note": "is altered 是被动式，强调呈现的变化，不说明由谁或怎样改变。",
+      "vocabs": [
+        {
+          "word": "a part of the DNA is altered",
+          "meaning": "DNA 的一部分发生改变",
+          "example": "The worksheet asks what it means when a part of the DNA is altered."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 310252,
+      "endMs": 316252,
+      "en": "The effects depend on where the change occurs and what it changes.",
+      "zh": "这种变化的影响，取决于它发生在哪里，以及它改变了什么。",
+      "note": "where 引导宾语从句，用陈述语序；原句并列提出位置与变化内容。",
+      "vocabs": [
+        {
+          "word": "where the change occurs",
+          "meaning": "变化发生在何处",
+          "example": "The answer depends on where the change occurs."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "startMs": 316252,
+      "endMs": 320252,
+      "en": "Some changes have little effect; others can be harmful or beneficial",
+      "zh": "有些变化几乎没有影响；另一些可能有害，也可能有益，",
+      "note": "can 表示可能；or 引出不同结果，具体条件接在下一条。",
+      "vocabs": [
+        {
+          "word": "can be harmful or beneficial",
+          "meaning": "可能有害，也可能有益",
+          "example": "A change in the schedule can be harmful or beneficial, depending on the context."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "startMs": 320252,
+      "endMs": 326252,
+      "en": "depending on the trait and the environment.",
+      "zh": "要看涉及什么性状，以及身处怎样的环境。",
+      "note": "depending on 是补充条件的分词短语，与上条连读。",
+      "vocabs": [
+        {
+          "word": "depending on the trait and the environment",
+          "meaning": "取决于性状和环境",
+          "example": "The effect varies depending on the trait and the environment."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "startMs": 326252,
+      "endMs": 332252,
+      "en": "In animals, changes that enter the reproductive lineage can be inherited,",
+      "zh": "在动物中，进入生殖细胞谱系的变化有可能被遗传，",
+      "note": "can 与被动式 be inherited 搭配，表示可以传给后代，不表示必然传递。",
+      "vocabs": [
+        {
+          "word": "can be inherited",
+          "meaning": "可能被遗传",
+          "example": "The glossary describes traits that can be inherited."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "startMs": 332252,
+      "endMs": 337252,
+      "en": "because eggs and sperm pass genetic information to offspring.",
+      "zh": "因为卵细胞和精子会把遗传信息传给后代。",
+      "note": "pass A to B 指把 A 传给 B；offspring 在此指后代。",
+      "vocabs": [
+        {
+          "word": "pass genetic information to offspring",
+          "meaning": "把遗传信息传给后代",
+          "example": "The diagram shows how parents pass genetic information to offspring."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "startMs": 337252,
+      "endMs": 342252,
+      "en": "A change limited to an ordinary body cell can affect that individual",
+      "zh": "如果变化只发生在普通体细胞里，就可能影响该个体，",
+      "note": "limited to 后置修饰 change，把变化的范围限定在普通体细胞。",
+      "vocabs": [
+        {
+          "word": "limited to an ordinary body cell",
+          "meaning": "仅限于一个普通体细胞",
+          "example": "The example describes a change limited to an ordinary body cell."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "startMs": 342252,
+      "endMs": 345252,
+      "en": "without normally being passed on to its offspring.",
+      "zh": "但通常不会传给后代。",
+      "note": "without 后接动名词的被动形式；normally 不表示绝无例外。",
+      "vocabs": [
+        {
+          "word": "without normally being passed on",
+          "meaning": "而通常不会被传下去",
+          "example": "A note may stay in a person's files without normally being passed on."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "startMs": 345252,
+      "endMs": 348252,
+      "en": "In summary, during inheritance,",
+      "zh": "总的来说，在遗传过程中，",
+      "note": "常放在句首引出概括；本条时间短语接下一条主句。",
+      "vocabs": [
+        {
+          "word": "In summary",
+          "meaning": "总的来说",
+          "example": "In summary, the two ideas are related."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 348252,
+      "endMs": 353252,
+      "en": "parents pass on genetic information that can help shape traits.",
+      "zh": "亲代会传递遗传信息，这些信息有助于塑造性状。",
+      "note": "help 可直接接动词原形；can help 表明这是影响因素，而不是排除其他因素。",
+      "vocabs": [
+        {
+          "word": "can help shape traits",
+          "meaning": "有助于塑造性状",
+          "example": "The lesson explains how inherited differences can help shape traits."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "startMs": 353252,
+      "endMs": 356252,
+      "en": "Recombination reshuffles inherited material, and mutation can introduce new variants.",
+      "zh": "重组会重新组合遗传物质，突变则可能带来新的变异。",
+      "note": "reshuffle 字面是重新洗牌，在此比喻重新组合；句中与突变引入新变异作区分。",
+      "vocabs": [
+        {
+          "word": "reshuffles inherited material",
+          "meaning": "重新组合遗传物质",
+          "example": "The illustration shows how recombination reshuffles inherited material."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 356252,
+      "endMs": 359252,
+      "en": "Siblings often differ from one another,",
+      "zh": "兄弟姐妹往往彼此不同，",
+      "note": "differ 通常与 from 连用；one another 表示相互，often 不等于每个方面都不同。",
+      "vocabs": [
+        {
+          "word": "differ from one another",
+          "meaning": "彼此不同",
+          "example": "The three versions differ from one another."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "startMs": 359252,
+      "endMs": 364252,
+      "en": "partly because they inherit different combinations of variants.",
+      "zh": "其中一个原因是，他们继承了不同的变异组合。",
+      "note": "combinations of 指多种成分的搭配方式；partly 限定它只是部分原因。",
+      "vocabs": [
+        {
+          "word": "inherit different combinations of variants",
+          "meaning": "继承不同的变异组合",
+          "example": "The exercise compares siblings who inherit different combinations of variants."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "startMs": 366252,
+      "endMs": 370252,
+      "en": "There is an element of chance here.",
+      "zh": "这里面有偶然的成分。",
+      "note": "an element of 表示含有某种因素，并不等于把结果完全归因于它。",
+      "vocabs": [
+        {
+          "word": "an element of chance",
+          "meaning": "一定的偶然成分",
+          "example": "There is an element of chance in the draw."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "startMs": 370252,
+      "endMs": 373252,
+      "en": "Variation does not appear because individuals need it.",
+      "zh": "变异并不是因为个体需要它才出现。",
+      "note": "because 引出被否定的原因；原句区分变异的出现和个体的需要。",
+      "vocabs": [
+        {
+          "word": "because individuals need it",
+          "meaning": "因为个体需要它",
+          "example": "The report questions whether a change happens merely because individuals need it."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "startMs": 373252,
+      "endMs": 376252,
+      "en": "Recombination and mutation generate or reshuffle variation,",
+      "zh": "重组和突变会产生变异，或改变已有变异的组合，",
+      "note": "or 并列不同结果；结合第 68 条可区分引入新变异和重组既有变异。",
+      "vocabs": [
+        {
+          "word": "generate or reshuffle variation",
+          "meaning": "产生变异或重新排列已有变异",
+          "example": "The diagram compares processes that generate or reshuffle variation."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 376252,
+      "endMs": 379252,
+      "en": "so individuals in the same population can differ.",
+      "zh": "所以同一种群里的个体也可能彼此不同。",
+      "note": "in the same population 修饰 individuals；can 不表示每一个性状都不同。",
+      "vocabs": [
+        {
+          "word": "individuals in the same population can differ",
+          "meaning": "同一种群内的个体也可能不同",
+          "example": "The lesson shows that individuals in the same population can differ."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 379252,
+      "endMs": 383252,
+      "en": "Some of those differences can then be passed to the next generation.",
+      "zh": "其中有些差异还能传给下一代。",
+      "note": "be passed 是被动语态；some of 限定为其中一部分，而不是所有差异。",
+      "vocabs": [
+        {
+          "word": "be passed to the next generation",
+          "meaning": "被传给下一代",
+          "example": "These stories can be passed to the next generation."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 385252,
+      "endMs": 388252,
+      "en": "But if some variation arises by chance,",
+      "zh": "不过，既然有些变异是偶然产生的，",
+      "note": "arise 表示出现，by chance 表示偶然；some 指部分变异，并非所有演化过程都纯属偶然。",
+      "vocabs": [
+        {
+          "word": "arises by chance",
+          "meaning": "偶然产生",
+          "example": "Not every good idea arises by chance."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 388252,
+      "endMs": 392252,
+      "en": "why do so many animals have traits that fit their environment so well?",
+      "zh": "为什么那么多动物的性状，却和它们的生活环境如此契合？",
+      "note": "fit 在此是适合、契合，不表示动物有意改变性状来迎合环境。",
+      "vocabs": [
+        {
+          "word": "fit their environment so well",
+          "meaning": "与它们的环境如此契合",
+          "example": "The display asks why certain features fit their environment so well."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 392252,
+      "endMs": 398252,
+      "en": "For example, the stick insect, the hummingbird and the frogfish.",
+      "zh": "比如竹节虫、蜂鸟和躄鱼。",
+      "note": "stick 描述外形像树枝，不是说昆虫本身是树枝。",
+      "vocabs": [
+        {
+          "word": "the stick insect",
+          "meaning": "竹节虫",
+          "example": "The stick insect was hard to spot among the branches."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 400252,
+      "endMs": 404252,
+      "en": "The answer is provided by the second key point, selection.",
+      "zh": "答案要从第二个要点找：选择。",
+      "note": "key 在此修饰 point，意为关键的；冒号后说出第二个要点是什么。",
+      "vocabs": [
+        {
+          "word": "the second key point",
+          "meaning": "第二个关键点",
+          "example": "The second key point is easier to see in the revised chart."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 404252,
+      "endMs": 409252,
+      "en": "Natural selection occurs when heritable differences affect survival or reproduction.",
+      "zh": "当可遗传的差异影响生存或繁殖时，自然选择就会发生。",
+      "note": "heritable 表示能够传给后代；此处自然选择指与生存或繁殖结果有关的差异，不是主动挑选。",
+      "vocabs": [
+        {
+          "word": "heritable differences",
+          "meaning": "可以遗传的差异",
+          "example": "The chapter distinguishes heritable differences from short-term changes."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 410252,
+      "endMs": 414252,
+      "en": "As we have learned, each individual is somewhat different to its fellows,",
+      "zh": "前面说过，每个个体都和它的同类略有不同，",
+      "note": "somewhat 缓和不同的程度；its fellows 指同物种中的其他个体。",
+      "vocabs": [
+        {
+          "word": "somewhat different",
+          "meaning": "略有不同",
+          "example": "The second drawing looks somewhat different from the first."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 414252,
+      "endMs": 418252,
+      "en": "and there is extensive variation within a species.",
+      "zh": "同一物种内部存在丰富的变异。",
+      "note": "within 限定比较发生在同一种群类别内部，不是在说不同物种之间的差异。",
+      "vocabs": [
+        {
+          "word": "variation within a species",
+          "meaning": "物种内部的变异",
+          "example": "The illustrations show variation within a species."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 420252,
+      "endMs": 423252,
+      "en": "The environment helps determine which traits matter in a particular setting.",
+      "zh": "哪些性状在特定情境下起作用，部分取决于环境。",
+      "note": "setting 表示具体环境或情境；helps determine 不表示环境是唯一决定因素。",
+      "vocabs": [
+        {
+          "word": "in a particular setting",
+          "meaning": "在特定情境下",
+          "example": "A phrase can have a different meaning in a particular setting."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 423252,
+      "endMs": 426252,
+      "en": "Selection pressures can include",
+      "zh": "选择压力可以来自",
+      "note": "这是指可能影响不同性状所对应生存或繁殖结果的因素，而非有意施压。",
+      "vocabs": [
+        {
+          "word": "Selection pressures",
+          "meaning": "选择压力",
+          "example": "Selection pressures can differ from one habitat to another."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "startMs": 426252,
+      "endMs": 430252,
+      "en": "predators, competitors and other organisms,",
+      "zh": "捕食者、竞争者及其他生物，",
+      "note": "other organisms 表明所列的生物因素没有穷尽，下一条还有其他因素。",
+      "vocabs": [
+        {
+          "word": "predators, competitors and other organisms",
+          "meaning": "捕食者、竞争者和其他生物",
+          "example": "The field guide discusses predators, competitors and other organisms in the forest."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "startMs": 430252,
+      "endMs": 434252,
+      "en": "as well as changes in habitat or climate.",
+      "zh": "也可以来自栖息地或气候的变化。",
+      "note": "as well as 承接上句，补充非同一类的因素，不是要在其中二选一。",
+      "vocabs": [
+        {
+          "word": "changes in habitat or climate",
+          "meaning": "栖息地或气候变化",
+          "example": "The report covers changes in habitat or climate."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "startMs": 434252,
+      "endMs": 438252,
+      "en": "Selection acts through differences among individuals.",
+      "zh": "选择是通过个体之间的差异起作用的。",
+      "note": "among 这里表示多个个体之间；selection 并不会为了某个目标改变单个个体。",
+      "vocabs": [
+        {
+          "word": "differences among individuals",
+          "meaning": "个体之间的差异",
+          "example": "The survey revealed differences among individuals in how they read the map."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "startMs": 439252,
+      "endMs": 443252,
+      "en": "Each individual has a particular mix of traits,",
+      "zh": "每个个体都有一组特定的性状，",
+      "note": "mix 表示多项性状的组合，而非一个性状单独决定结果。",
+      "vocabs": [
+        {
+          "word": "a particular mix of traits",
+          "meaning": "一组特定的性状",
+          "example": "Each character in the story has a particular mix of traits."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 444252,
+      "endMs": 447252,
+      "en": "and that mix can affect survival and reproduction",
+      "zh": "这组性状可能影响它的生存和繁殖，",
+      "note": "affect 是及物动词，后直接接受影响的事项；can 保留可能性。",
+      "vocabs": [
+        {
+          "word": "affect survival and reproduction",
+          "meaning": "影响生存和繁殖",
+          "example": "The lesson asks how seasonal changes can affect survival and reproduction."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 447252,
+      "endMs": 450252,
+      "en": "in ways that depend on the environment.",
+      "zh": "具体怎样影响，要看所处的环境。",
+      "note": "depend on 强调影响随环境变化，不是某一组合总占优势。",
+      "vocabs": [
+        {
+          "word": "depend on the environment",
+          "meaning": "取决于环境",
+          "example": "The best choices depend on the environment."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 451252,
+      "endMs": 455252,
+      "en": "Individuals with some combinations may leave fewer offspring than others.",
+      "zh": "有些性状组合的个体，留下的后代可能比其他个体少。",
+      "note": "fewer 和可数名词搭配；others 指其他个体，may 则提醒这是可能结果。",
+      "vocabs": [
+        {
+          "word": "leave fewer offspring than others",
+          "meaning": "留下的后代比其他个体少",
+          "example": "In the model, some individuals leave fewer offspring than others."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 458271,
+      "endMs": 464271,
+      "en": "Others may leave more offspring and pass on the heritable traits involved.",
+      "zh": "另一些个体可能留下更多后代，并把相关的可遗传性状传下去。",
+      "note": "pass on 表示传给后代；involved 放在 traits 之后，指与前文情形相关的性状。",
+      "vocabs": [
+        {
+          "word": "pass on the heritable traits involved",
+          "meaning": "把相关的可遗传性状传下去",
+          "example": "The diagram shows how parents may pass on the heritable traits involved."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "startMs": 467271,
+      "endMs": 470271,
+      "en": "That is why variation matters for natural selection.",
+      "zh": "这就是为什么个体间的差异对自然选择很重要。",
+      "note": "matter 作动词，表示有影响；for natural selection 交代这种差异在哪个过程中重要。",
+      "vocabs": [
+        {
+          "word": "variation matters",
+          "meaning": "变异很重要",
+          "example": "Variation matters when you test whether an interface works for different readers."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "startMs": 470271,
+      "endMs": 475271,
+      "en": "Animals do not need to aim for diversity.",
+      "zh": "动物并不需要以多样性为目标。",
+      "note": "aim for 指有意识地追求某个目标；此处是否定，避免把自然界的变化说成动物事先计划的结果。",
+      "vocabs": [
+        {
+          "word": "aim for diversity",
+          "meaning": "以多样性为目标",
+          "example": "The editors aim for diversity in the stories they publish."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "startMs": 476271,
+      "endMs": 481271,
+      "en": "Different traits can be useful under different conditions,",
+      "zh": "不同性状在不同条件下可能各有用处，",
+      "note": "under 在这里表示某种判断适用的条件；can 表示可能，不等于一直有同样作用。",
+      "vocabs": [
+        {
+          "word": "under different conditions",
+          "meaning": "在不同条件下",
+          "example": "The paint looks different under different conditions."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "startMs": 481271,
+      "endMs": 484271,
+      "en": "so no single mix of traits is always the best.",
+      "zh": "所以，没有哪一种性状组合永远最好。",
+      "note": "no single 强调不存在一个普遍最优的组合；mix 在这里指不同性状的搭配。",
+      "vocabs": [
+        {
+          "word": "no single mix of traits",
+          "meaning": "没有哪一种性状组合",
+          "example": "The chapter explains why no single mix of traits works equally well in every habitat."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "startMs": 485271,
+      "endMs": 490271,
+      "en": "A famous example comes from a group of finches on the Galápagos Islands.",
+      "zh": "加拉帕戈斯群岛的一群雀类，就是一个著名的例子。",
+      "note": "a group of 后接复数名词；不必按中文「群」的字面想象成当时都聚在一起。",
+      "vocabs": [
+        {
+          "word": "a group of finches",
+          "meaning": "一群雀类",
+          "example": "The illustration shows a group of finches on separate branches."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "startMs": 491271,
+      "endMs": 498271,
+      "en": "They are known as Darwin's finches, named for Charles Darwin and studied by many researchers.",
+      "zh": "它们被称为达尔文雀，以查尔斯·达尔文命名，许多研究人员都研究过它们。",
+      "note": "named for 后接被纪念的人；逗号后的 named 和 studied 都在补充说明这群鸟。",
+      "vocabs": [
+        {
+          "word": "named for",
+          "meaning": "以……命名",
+          "example": "The reading room is named for a local writer."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "startMs": 499271,
+      "endMs": 502271,
+      "en": "Their history is more complicated than a single simple story,",
+      "zh": "它们的演化历史，比一个简单说法要复杂得多。",
+      "note": "than 引出参照对象；a single simple story 表示不宜只用一条线索解释整个历史。",
+      "vocabs": [
+        {
+          "word": "more complicated than",
+          "meaning": "比……更复杂",
+          "example": "The renovation turned out to be more complicated than we expected."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "startMs": 502271,
+      "endMs": 509271,
+      "en": "but evidence suggests their ancestors reached the islands long before Darwin's visit.",
+      "zh": "不过，有证据表明，它们的祖先早在达尔文到访之前很久就抵达了群岛。",
+      "note": "long 加强 before，说的是明显更早；evidence suggests 表示有证据支持这种判断，不给出确切日期。",
+      "vocabs": [
+        {
+          "word": "long before Darwin's visit",
+          "meaning": "早在达尔文到访之前很久",
+          "example": "The caption describes the islands long before Darwin's visit."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "startMs": 510271,
+      "endMs": 515271,
+      "en": "Over generations, populations came to occupy different island habitats.",
+      "zh": "一代代下来，不同种群逐渐在岛上的不同栖息地生活。",
+      "note": "come to do 强调逐渐达到某种状态；occupy 在这里表示分布或栖居，不带军事含义。",
+      "vocabs": [
+        {
+          "word": "came to occupy",
+          "meaning": "逐渐占据；逐渐在……栖居",
+          "example": "Over the years, small shops came to occupy the ground floor."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "startMs": 515271,
+      "endMs": 520271,
+      "en": "Different islands and habitats offered different foods.",
+      "zh": "不同岛屿和栖息地能提供的食物也不同。",
+      "note": "foods 用复数强调不同种类；offer 在这里指环境里有食物可利用，并不表示自然界有提供食物的意图。",
+      "vocabs": [
+        {
+          "word": "offered different foods",
+          "meaning": "提供了不同的食物",
+          "example": "The two cafés offered different foods at lunch."
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "startMs": 521271,
+      "endMs": 524271,
+      "en": "The available food could change from one year to the next.",
+      "zh": "能找到的食物，也可能每年都不一样。",
+      "note": "这个短语强调相邻年份之间的变化；could 表示可能变化，不等于每年一定不同。",
+      "vocabs": [
+        {
+          "word": "from one year to the next",
+          "meaning": "每年之间；一年到下一年",
+          "example": "The festival lineup changes from one year to the next."
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "startMs": 524271,
+      "endMs": 527271,
+      "en": "On some islands, researchers followed these birds across generations.",
+      "zh": "在一些岛上，研究人员持续追踪了好几代达尔文雀。",
+      "note": "across 强调观察的时间跨度；on some islands 不应推广到所有岛屿。",
+      "vocabs": [
+        {
+          "word": "across generations",
+          "meaning": "跨越多代",
+          "example": "The collection traces changes in family stories across generations."
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "startMs": 527271,
+      "endMs": 530271,
+      "en": "When food was scarce, competition could become more intense.",
+      "zh": "食物短缺时，竞争可能变得更激烈。",
+      "note": "scarce 表示供给不足，并不等于完全没有；could 表示可能的变化。",
+      "vocabs": [
+        {
+          "word": "food was scarce",
+          "meaning": "食物短缺",
+          "example": "The diary describes a winter when food was scarce."
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "startMs": 530271,
+      "endMs": 535271,
+      "en": "Under different conditions, particular beak shapes could offer an advantage.",
+      "zh": "在不同条件下，某些喙形可能带来优势。",
+      "note": "offer 在此是带来；优势取决于句首所说的具体条件。",
+      "vocabs": [
+        {
+          "word": "could offer an advantage",
+          "meaning": "可能带来优势",
+          "example": "A shorter route could offer an advantage in bad weather."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "startMs": 535271,
+      "endMs": 538271,
+      "en": "That is where natural selection can make a difference.",
+      "zh": "这正是自然选择可能发挥作用的地方。",
+      "note": "make a difference 是固定搭配，表示对结果产生影响，而非制造差异。",
+      "vocabs": [
+        {
+          "word": "can make a difference",
+          "meaning": "可以产生影响",
+          "example": "Clear signs can make a difference for first-time visitors."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "startMs": 538271,
+      "endMs": 547271,
+      "en": "Differences in beak shape and size affect how the birds use different sources of food.",
+      "zh": "鸟喙的形状和大小不同，会影响鸟类怎样利用不同的食物来源。",
+      "note": "source of 后接来自该来源的事物；different 表示类型有别，不表示优劣。",
+      "vocabs": [
+        {
+          "word": "different sources of food",
+          "meaning": "不同的食物来源",
+          "example": "The exhibit introduces different sources of food for woodland birds."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "startMs": 550271,
+      "endMs": 554271,
+      "en": "Some birds are better suited to feeding on insects.",
+      "zh": "有些鸟更适合以昆虫为食。",
+      "note": "suited to 中的 to 是介词，后接动名词；feed on 表示以某物为食。",
+      "vocabs": [
+        {
+          "word": "better suited to feeding on insects",
+          "meaning": "更适合以昆虫为食",
+          "example": "The guide describes birds better suited to feeding on insects."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "startMs": 555271,
+      "endMs": 559271,
+      "en": "Others are better at cracking particular kinds of seeds.",
+      "zh": "另一些鸟则更善于啄开特定种类的种子。",
+      "note": "particular 表示特定的；better at 后接动名词表示更擅长做某事。",
+      "vocabs": [
+        {
+          "word": "particular kinds of seeds",
+          "meaning": "特定种类的种子",
+          "example": "The label identifies particular kinds of seeds."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "startMs": 560271,
+      "endMs": 563271,
+      "en": "Different populations came to use different ecological niches.",
+      "zh": "不同种群逐渐占据不同的生态位。",
+      "note": "ecological niche 指生物在环境中利用资源等形成的角色；came to 表示逐渐形成的情况。",
+      "vocabs": [
+        {
+          "word": "different ecological niches",
+          "meaning": "不同的生态位",
+          "example": "The animals in the chart occupy different ecological niches."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "startMs": 563271,
+      "endMs": 567271,
+      "en": "Using different resources may reduce direct competition.",
+      "zh": "利用不同资源，可能减少直接竞争。",
+      "note": "reduce 表示降低程度，may 则说明这种效果不一定出现。",
+      "vocabs": [
+        {
+          "word": "reduce direct competition",
+          "meaning": "减少直接竞争",
+          "example": "Separate rehearsal times may reduce direct competition for space."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "startMs": 568271,
+      "endMs": 572271,
+      "en": "Over time, differences in habitat and mate choice can limit breeding between groups.",
+      "zh": "久而久之，栖息地和择偶偏好的差异，可能减少不同群体之间的交配繁殖。",
+      "note": "limit 表示限制而非彻底阻止；between groups 指不同群体之间。",
+      "vocabs": [
+        {
+          "word": "limit breeding between groups",
+          "meaning": "限制群体之间的交配繁殖",
+          "example": "The lesson discusses factors that can limit breeding between groups."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "startMs": 573271,
+      "endMs": 580271,
+      "en": "Heritable differences can accumulate over generations.",
+      "zh": "可遗传的差异可能经过多代逐渐累积。",
+      "note": "over 表示跨越一段时间；accumulate 指一点点增多。",
+      "vocabs": [
+        {
+          "word": "accumulate over generations",
+          "meaning": "经过多代累积",
+          "example": "Small changes can accumulate over generations."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "startMs": 581271,
+      "endMs": 588271,
+      "en": "That can contribute to reproductive separation, although some finch species still interbreed.",
+      "zh": "这些差异可能促成生殖隔离，不过有些雀类物种之间仍能杂交。",
+      "note": "although 引出让步；still 提醒并非完全隔绝。参见普林斯顿大学的研究介绍：https://www.princeton.edu/news/2020/05/07/gene-flow-between-species-influences-evolution-darwins-finches 。",
+      "vocabs": [
+        {
+          "word": "some finch species still interbreed",
+          "meaning": "有些雀类物种之间仍能杂交",
+          "example": "The reading notes that some finch species still interbreed."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "startMs": 588271,
+      "endMs": 591271,
+      "en": "Multiple species emerged as their populations diversified.",
+      "zh": "随着种群逐渐分化，出现了多个物种。",
+      "note": "as 表示两个过程随时间并行；diversify 指变得更加多样。",
+      "vocabs": [
+        {
+          "word": "as their populations diversified",
+          "meaning": "随着它们的种群逐渐分化",
+          "example": "The animation shows the birds spreading as their populations diversified."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "startMs": 593232,
+      "endMs": 598672,
+      "en": "The Galápagos are now home to multiple species of Darwin's finches.",
+      "zh": "如今，加拉帕戈斯群岛生活着多种达尔文雀。",
+      "note": "be home to 表示某地是某些生物的家园；multiple 是多种，不给出具体数量。",
+      "vocabs": [
+        {
+          "word": "home to multiple species",
+          "meaning": "多种物种的栖息地",
+          "example": "The wetland is home to multiple species."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "startMs": 598672,
+      "endMs": 602491,
+      "en": "They share a common ancestor.",
+      "zh": "它们有一个共同祖先。",
+      "note": "share 在这里是「共同具有」；common ancestor 指不同支系追溯到的共同祖先。",
+      "vocabs": [
+        {
+          "word": "share a common ancestor",
+          "meaning": "拥有共同祖先",
+          "example": "The diagram shows which species share a common ancestor."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "startMs": 602491,
+      "endMs": 606052,
+      "en": "This is one example of how new species can arise.",
+      "zh": "这是新物种可能怎样形成的一个例子。",
+      "note": "arise 在这里是不及物动词「出现」；one example 不意味着这是唯一情形。",
+      "vocabs": [
+        {
+          "word": "how new species can arise",
+          "meaning": "新物种可能如何出现",
+          "example": "The exhibit illustrates how new species can arise."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "startMs": 606052,
+      "endMs": 612372,
+      "en": "Heritable variation gives selection something to act on.",
+      "zh": "可遗传的变异为自然选择提供了作用的对象。",
+      "note": "act on 在这里表示对某事物产生作用；to act on 后置修饰 something。",
+      "vocabs": [
+        {
+          "word": "something to act on",
+          "meaning": "可以作用的对象",
+          "example": "The new evidence gives the committee something to act on."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "startMs": 612372,
+      "endMs": 618692,
+      "en": "Differences can also accumulate through chance and through reduced gene flow.",
+      "zh": "差异也可能因偶然因素和基因流动减少而逐渐积累。",
+      "note": "accumulate 强调逐步累积；also 提醒差异不只会受自然选择影响。",
+      "vocabs": [
+        {
+          "word": "accumulate through chance",
+          "meaning": "因偶然因素而积累",
+          "example": "Small differences can accumulate through chance."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "startMs": 618692,
+      "endMs": 620692,
+      "en": "Why is this so important?",
+      "zh": "这为什么这么重要？",
+      "note": "so 在这里修饰 important，强调程度；this 回指前面讲的演化。",
+      "vocabs": [
+        {
+          "word": "Why is this so important",
+          "meaning": "这为什么这么重要",
+          "example": "Why is this so important to the final decision?"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "startMs": 620692,
+      "endMs": 625292,
+      "en": "It helps explain the diversity of life and why many of the traits we see",
+      "zh": "它帮助我们解释生命的多样性，也帮助我们理解，为何所见的许多性状",
+      "note": "diversity of 表示哪个范围内的多样性；末尾的 why 从句接下一条。",
+      "vocabs": [
+        {
+          "word": "the diversity of life",
+          "meaning": "生命的多样性",
+          "example": "The exhibition celebrates the diversity of life."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "startMs": 625292,
+      "endMs": 628131,
+      "en": "are useful in particular environments.",
+      "zh": "在特定环境中能发挥作用。",
+      "note": "particular 限定环境；有用并非在所有环境里都成立。",
+      "vocabs": [
+        {
+          "word": "useful in particular environments",
+          "meaning": "在特定环境中有用",
+          "example": "Features that are useful in particular environments may be less useful elsewhere."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "startMs": 628131,
+      "endMs": 631091,
+      "en": "But it also affects us personally.",
+      "zh": "不过，这件事也与我们每个人有关。",
+      "note": "personally 把话题从总体拉回个人；also 表示在解释多样性之外还有这一层。",
+      "vocabs": [
+        {
+          "word": "it also affects us personally",
+          "meaning": "它也与每个人息息相关",
+          "example": "The policy is widely discussed, but it also affects us personally."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "startMs": 631091,
+      "endMs": 635692,
+      "en": "All of us are part of a lineage going back billions of years.",
+      "zh": "我们每个人都属于一个可以追溯到几十亿年前的谱系。",
+      "note": "going back 是后置修饰；这里指谱系的历史，并非现存物种已经存在这么久。",
+      "vocabs": [
+        {
+          "word": "a lineage going back billions of years",
+          "meaning": "可以追溯到几十亿年前的谱系",
+          "example": "The documentary follows a lineage going back billions of years."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "startMs": 635692,
+      "endMs": 637432,
+      "en": "And that includes you.",
+      "zh": "当然，也包括你。",
+      "note": "that 回指上一条所说的「我们每个人」，第二人称让语气更亲近。",
+      "vocabs": [
+        {
+          "word": "that includes you",
+          "meaning": "这也包括你",
+          "example": "Everyone can join, and that includes you."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "startMs": 637432,
+      "endMs": 641811,
+      "en": "Your ancestors lived through changing environments.",
+      "zh": "你的祖先曾在不断变化的环境中生活。",
+      "note": "live through 指经历一段变化过程；changing 描述环境并非始终如一。",
+      "vocabs": [
+        {
+          "word": "lived through changing environments",
+          "meaning": "经历过不断变化的环境",
+          "example": "The family lived through changing conditions."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "startMs": 641811,
+      "endMs": 645811,
+      "en": "Their survival and reproduction were never guaranteed.",
+      "zh": "它们能否存活并繁衍，从来都不是有保证的。",
+      "note": "never 强调没有必然性；were 与 survival and reproduction 的并列主语相配。",
+      "vocabs": [
+        {
+          "word": "were never guaranteed",
+          "meaning": "从来都没有保证",
+          "example": "Those results were never guaranteed."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "startMs": 645811,
+      "endMs": 650451,
+      "en": "Most species that have ever lived are now extinct,",
+      "zh": "曾经存在过的物种，大多数如今已经灭绝，",
+      "note": "Most 只说大多数，并不给出精确的灭绝比例；that 从句修饰 species。",
+      "vocabs": [
+        {
+          "word": "Most species that have ever lived",
+          "meaning": "曾经存在过的大多数物种",
+          "example": "Most species that have ever lived are known only indirectly, if at all."
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "startMs": 650451,
+      "endMs": 655652,
+      "en": "so you are part of a lineage that has made it to the present.",
+      "zh": "而你属于一直延续到今天的一支谱系。",
+      "note": "make it to 是口语，意为成功到达；这里比喻谱系经过时间延续下来。",
+      "vocabs": [
+        {
+          "word": "made it to the present",
+          "meaning": "一路延续到了现在",
+          "example": "Only a few early recordings made it to the present."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "startMs": 655652,
+      "endMs": 661212,
+      "en": "The non-avian dinosaurs are gone, but you are here watching this video.",
+      "zh": "非鸟类恐龙已经消失，而你还在这里看这部视频。",
+      "note": "non-avian 限定「非鸟类」，所以不是说所有恐龙谱系都消失了；鸟类谱系延续至今。",
+      "vocabs": [
+        {
+          "word": "The non-avian dinosaurs are gone",
+          "meaning": "非鸟类恐龙已经灭绝",
+          "example": "The display notes that the non-avian dinosaurs are gone."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "startMs": 661212,
+      "endMs": 666331,
+      "en": "Like every living creature today, you are part of this long history.",
+      "zh": "就像今天的每个生物，你都是这段漫长历史的一部分。",
+      "note": "like 引出与其他现存生物的共同点；把观众放进漫长演化史是结尾的抒情视角。",
+      "vocabs": [
+        {
+          "word": "Like every living creature today",
+          "meaning": "就像今天的每个生物",
+          "example": "Like every living creature today, it has an evolutionary history."
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "startMs": 666331,
+      "endMs": 669451,
+      "en": "And that is something special.",
+      "zh": "而这一点，本身就很特别。",
+      "note": "something 后接形容词 special；这是旁白对共同历史的感慨，不是给物种排等级。",
+      "vocabs": [
+        {
+          "word": "something special",
+          "meaning": "一件特别的事",
+          "example": "Finding that old letter felt like something special."
+        }
+      ]
+    }
+  ],
+  "titleZh": "进化是如何发生的？",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "生命科学",
+  "publishedAt": "2013-07-11",
+  "importedAt": "2026-12-21T15:04:09+08:00"
+}
