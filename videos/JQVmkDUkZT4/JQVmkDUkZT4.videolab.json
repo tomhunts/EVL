@@ -53,14 +53,14 @@
       "id": 4,
       "startMs": 8839,
       "endMs": 13400,
-      "en": "What makes a person the same person when their body changes?",
-      "zh": "当一个人的身体发生变化，是什么让这个人依然是同一个人？",
-      "note": "same 通常搭配 the；这里问的是身份的延续，而不是外表毫无变化。",
+      "en": "How much of yourself can you remove before you stop being you?",
+      "zh": "一个人可以失去多少身体的一部分，才不再是原来的自己？",
+      "note": "stop 加动名词表示某种状态终止，这里问的是身份。",
       "vocabs": [
         {
-          "word": "the same person",
-          "meaning": "同一个人",
-          "example": "She sounded like the same person even after many years away."
+          "word": "stop being you",
+          "meaning": "不再是原来的你",
+          "example": "Changing careers doesn't mean you stop being you."
         }
       ]
     },
@@ -69,12 +69,12 @@
       "startMs": 13400,
       "endMs": 26359,
       "en": "And does the question even make sense?",
-      "zh": "这个问题本身，真的说得通吗？",
-      "note": "even 在疑问句里加强质疑；make sense 指在逻辑或语境上说得通。",
+      "zh": "这个问题本身，到底说不说得通？",
+      "note": "even 在问句中加强质疑。",
       "vocabs": [
         {
           "word": "even make sense",
-          "meaning": "甚至说得通；到底有没有道理",
+          "meaning": "到底有没有道理",
           "example": "Does the title even make sense without the illustration?"
         }
       ]
@@ -83,14 +83,14 @@
       "id": 6,
       "startMs": 26359,
       "endMs": 31679,
-      "en": "Your body contains tens of trillions of human cells,",
-      "zh": "你的身体里有数十万亿个人体细胞，",
-      "note": "【科普编辑版，局部措辞与原音不同】tens of trillions 表示数量级，不是精确计数；一个 trillion 是一万亿。细胞数量估算：https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533",
+      "en": "Your physical existence is cells, trillions of them, at least ten times more than there",
+      "zh": "有形的你是由数以万亿计的细胞组成的。按片中的粗略比较，细胞至少是",
+      "note": "physical 在这里与抽象的身份相对；数量比较是旁白的量级示意。",
       "vocabs": [
         {
-          "word": "tens of trillions of human cells",
-          "meaning": "数十万亿个人体细胞",
-          "example": "The booklet describes the body as containing tens of trillions of human cells."
+          "word": "Your physical existence",
+          "meaning": "你在物质层面的存在",
+          "example": "The essay asks how your physical existence shapes your experiences."
         }
       ]
     },
@@ -98,14 +98,14 @@
       "id": 7,
       "startMs": 31679,
       "endMs": 34000,
-      "en": "though the count varies from one person to another.",
-      "zh": "不过具体数量因人而异。",
-      "note": "from one … to another 表示不同个体之间有变化，不是在描述位移。",
+      "en": "are stars in the Milky Way.",
+      "zh": "银河系恒星数量的十倍。",
+      "note": "片段接上一条比较；两类数量都不是精确计数。",
       "vocabs": [
         {
-          "word": "varies from one person to another",
-          "meaning": "因人而异",
-          "example": "The preferred pace varies from one person to another."
+          "word": "stars in the Milky Way",
+          "meaning": "银河系中的恒星",
+          "example": "The chart shows the distribution of stars in the Milky Way."
         }
       ]
     },
@@ -113,14 +113,14 @@
       "id": 8,
       "startMs": 34000,
       "endMs": 40000,
-      "en": "Cells are living units with many molecular components, including many kinds of proteins.",
-      "zh": "细胞是有生命的单位，由许多分子成分组成，其中包括多种蛋白质。",
-      "note": "molecular 修饰 components，说明是分子层面的组成部分。",
+      "en": "A cell is a living being, a machine made of up to 50,000 different proteins.",
+      "zh": "细胞是一个有生命的单位，像一台由多达五万种不同蛋白质组成的机器。",
+      "note": "up to 表示上限；这是影片的示意，不是每个细胞的固定数量，机器也是比喻。",
       "vocabs": [
         {
-          "word": "many molecular components",
-          "meaning": "许多分子成分",
-          "example": "The diagram labels many molecular components."
+          "word": "up to 50,000 different proteins",
+          "meaning": "多达五万种不同蛋白质",
+          "example": "The hall can hold up to 500 people."
         }
       ]
     },
@@ -128,14 +128,14 @@
       "id": 9,
       "startMs": 40000,
       "endMs": 45280,
-      "en": "A cell's activity does not mean it has its own intentions or consciousness.",
-      "zh": "细胞会活动，并不意味着它有自己的意图或意识。",
-      "note": "its own 加强「它自身的」；does not mean 不把可观察的活动等同于主观体验。",
+      "en": "It has no consciousness, no will, no purpose, it just is.",
+      "zh": "它没有意识、没有意志，也没有自己的目的；它就只是存在着。",
+      "note": "句末的 is 不加表语，重在表达存在，不是给细胞赋予动机。",
       "vocabs": [
         {
-          "word": "its own intentions or consciousness",
-          "meaning": "它自身的意图或意识",
-          "example": "A friendly greeting does not show that a program has its own intentions or consciousness."
+          "word": "it just is",
+          "meaning": "它就只是存在着",
+          "example": "The silence has no hidden meaning; it just is."
         }
       ]
     },
@@ -143,14 +143,14 @@
       "id": 10,
       "startMs": 45280,
       "endMs": 47560,
-      "en": "But many cells carry out functions as individual units.",
-      "zh": "不过，许多细胞能作为一个个独立单位执行功能。",
-      "note": "carry out 常用于完成任务或发挥功能；这里的 individual 强调细胞单位，不等于能脱离整个身体。",
+      "en": "But it is still an individual.",
+      "zh": "可它仍然是一个独立的单位。",
+      "note": "still 和前句形成转折；individual 不意味着能独立承担全身功能。",
       "vocabs": [
         {
-          "word": "carry out functions",
-          "meaning": "执行功能",
-          "example": "Different parts of the library carry out functions that support the whole service."
+          "word": "it is still an individual",
+          "meaning": "它仍是一个独立单位",
+          "example": "Although it belongs to the set, it is still an individual work."
         }
       ]
     },
@@ -159,13 +159,13 @@
       "startMs": 47560,
       "endMs": 53719,
       "en": "Together, your cells form huge structures for jobs like preparing food, gathering resources,",
-      "zh": "你的细胞组合成庞大的结构，承担处理食物、获取资源、",
-      "note": "together 放句首强调许多单位形成整体；列举在下一条结束。",
+      "zh": "你的细胞共同组成庞大的结构，承担处理食物、获取资源、",
+      "note": "together 放句首强调多个部分组成整体；任务清单未完。",
       "vocabs": [
         {
           "word": "Together, your cells form",
-          "meaning": "你的细胞共同组成……",
-          "example": "Together, these pieces form a sturdy frame."
+          "meaning": "你的细胞共同组成",
+          "example": "Together, the panels form a sturdy wall."
         }
       ]
     },
@@ -175,12 +175,12 @@
       "endMs": 58399,
       "en": "transporting stuff around, scanning the environment, and so on.",
       "zh": "在体内运送物质、感知周围环境等任务。",
-      "note": "scan 在这里指接收和察看环境信息；and so on 表示没有列尽所有任务。",
+      "note": "用于列举后，表示还有没一一说出的例子。",
       "vocabs": [
         {
-          "word": "scanning the environment",
-          "meaning": "感知或探查周围环境",
-          "example": "The guide was scanning the environment for familiar landmarks."
+          "word": "and so on",
+          "meaning": "等等",
+          "example": "The kit includes pencils, paper, rulers, and so on."
         }
       ]
     },
@@ -188,14 +188,14 @@
       "id": 13,
       "startMs": 58399,
       "endMs": 62780,
-      "en": "Some cells can remain alive outside the body under specialized laboratory conditions.",
-      "zh": "有些细胞在特定的实验室条件下可以在体外存活。",
-      "note": "remain 后用形容词 alive 表示状态延续；some 和条件短语限定了范围。",
+      "en": "If you extract cells from your body and put them in the right environment, they will continue",
+      "zh": "有些细胞离开身体后，在适合它们的环境里仍能",
+      "note": "right 在此是「合适的」，不是方向；这里只讲概念，不涉及实现条件。",
       "vocabs": [
         {
-          "word": "remain alive outside the body",
-          "meaning": "在体外继续存活",
-          "example": "The lecture asks whether certain cells can remain alive outside the body."
+          "word": "the right environment",
+          "meaning": "合适的环境",
+          "example": "The right environment can make it easier to concentrate."
         }
       ]
     },
@@ -203,14 +203,14 @@
       "id": 14,
       "startMs": 62780,
       "endMs": 64920,
-      "en": "That does not mean every organ or tissue can function alone.",
-      "zh": "这并不意味着每个器官或每种组织都能独立运作。",
-      "note": "function 在这里作动词；not … every 否定的是「每一个都能」，不是「都不能」。",
+      "en": "to stay alive for a while.",
+      "zh": "存活一段时间。",
+      "note": "for 表示状态的持续时间；a while 未指定长短。",
       "vocabs": [
         {
-          "word": "can function alone",
-          "meaning": "能独立运作",
-          "example": "The unit can function alone or as part of the larger display."
+          "word": "for a while",
+          "meaning": "一段时间",
+          "example": "We waited for a while before leaving."
         }
       ]
     },
@@ -218,14 +218,14 @@
       "id": 15,
       "startMs": 64920,
       "endMs": 71280,
-      "en": "The relationship between cells and the whole body is not symmetrical.",
-      "zh": "细胞与整个身体之间的关系并不对称。",
-      "note": "symmetrical 在这里描述两边的依赖关系不相同，不是在讲外形。",
+      "en": "So your cells can exist without you, but you can't exist without them.",
+      "zh": "所以，你的某些细胞可以离开你而存活，但你不能离开细胞而存在。",
+      "note": "without 后接缺少的对象；原句作对照，不意味着所有细胞都能单独存活。",
       "vocabs": [
         {
-          "word": "is not symmetrical",
-          "meaning": "并不对称",
-          "example": "The agreement is not symmetrical: each side has different duties."
+          "word": "exist without you",
+          "meaning": "离开你而存在",
+          "example": "The club can exist without you, but it won't feel the same."
         }
       ]
     },
@@ -233,14 +233,14 @@
       "id": 16,
       "startMs": 71280,
       "endMs": 75560,
-      "en": "A body needs coordinated tissues and organs, not merely a collection of cells.",
-      "zh": "身体需要的是相互协调的组织和器官，而不只是一堆细胞。",
-      "note": "not merely 把重点从组成部分的集合，转向它们配合运作的方式。",
+      "en": "If we take all the cells away, there is no you anymore.",
+      "zh": "如果把所有细胞都去掉，也就没有你了。",
+      "note": "anymore 与否定搭配表示不再如此；这里是假想的极端情形。",
       "vocabs": [
         {
-          "word": "not merely a collection of cells",
-          "meaning": "不只是一组细胞",
-          "example": "A library is not merely a collection of books."
+          "word": "there is no you anymore",
+          "meaning": "再也没有你了",
+          "example": "Without a place to rehearse, there is no club anymore."
         }
       ]
     },
@@ -248,14 +248,14 @@
       "id": 17,
       "startMs": 75560,
       "endMs": 80239,
-      "en": "What does that mean for the idea of personal identity?",
-      "zh": "这对理解「我是谁」这件事意味着什么？",
-      "note": "这里的 personal identity 是哲学上的身份延续问题，不是身份证明。",
+      "en": "Is there a line where a pile of your cells stops being you?",
+      "zh": "有没有一条界线，过了它，那些细胞就不能再算是「你」了？",
+      "note": "where 从句修饰抽象的 line，也就是身份概念的界线。",
       "vocabs": [
         {
-          "word": "the idea of personal identity",
-          "meaning": "个人同一性这一概念",
-          "example": "The story explores the idea of personal identity through memory."
+          "word": "stops being you",
+          "meaning": "不再是你",
+          "example": "The novel asks when an old photograph stops being you and becomes someone you remember."
         }
       ]
     },
@@ -263,14 +263,14 @@
       "id": 18,
       "startMs": 80239,
       "endMs": 84839,
-      "en": "For example, cells in a transplanted donor organ",
-      "zh": "比如，移植器官里的供者细胞，",
-      "note": "transplanted 修饰 donor organ；这一条是句子的主语部分，谓语在下一条。",
+      "en": "For example, if you donate an organ, billions of your cells will continue to live on inside",
+      "zh": "比如，假如你捐献一个器官，数十亿个你的细胞可能会继续存活在",
+      "note": "live on 在此强调延续；这是身份问题的引子，不是对个体移植结果的保证。",
       "vocabs": [
         {
-          "word": "a transplanted donor organ",
-          "meaning": "一个移植的供者器官",
-          "example": "The book briefly mentions a transplanted donor organ."
+          "word": "continue to live on",
+          "meaning": "继续存活",
+          "example": "The songs continue to live on through new recordings."
         }
       ]
     },
@@ -278,14 +278,14 @@
       "id": 19,
       "startMs": 84839,
       "endMs": 86599,
-      "en": "may continue to function in the recipient.",
-      "zh": "可能会在受者体内继续发挥功能。",
-      "note": "may 表示可能，不保证任何个例的结果；continue to 表示动作或状态延续。",
+      "en": "someone else.",
+      "zh": "另一个人的体内。",
+      "note": "else 放在不定代词之后；本条补全上一条 inside 的宾语。",
       "vocabs": [
         {
-          "word": "may continue to function",
-          "meaning": "可能继续发挥功能",
-          "example": "The old clock may continue to function for years."
+          "word": "someone else",
+          "meaning": "另一个人；别人",
+          "example": "Someone else left a note at the desk."
         }
       ]
     },
@@ -294,13 +294,13 @@
       "startMs": 86599,
       "endMs": 90319,
       "en": "Does this mean that a part of you became a part of another person?",
-      "zh": "这是不是意味着，你的一部分成了另一个人的一部分？",
-      "note": "become 后接名词短语，表示身份或归属的转变；became 是过去式。",
+      "zh": "这意味着你的一部分变成了另一个人的一部分吗？",
+      "note": "become 引出变化后的状态；句子是在提问，不是在断定身份发生改变。",
       "vocabs": [
         {
-          "word": "became a part of",
-          "meaning": "成了……的一部分",
-          "example": "The old railway became a part of the city's walking network."
+          "word": "a part of another person",
+          "meaning": "另一个人的一部分",
+          "example": "In the story, a memory becomes a part of another person's life."
         }
       ]
     },
@@ -309,13 +309,13 @@
       "startMs": 90319,
       "endMs": 95199,
       "en": "Or is this other body keeping a part of you alive?",
-      "zh": "还是说，是对方的身体让你的一部分继续活着？",
-      "note": "keep＋宾语＋alive 表示维持某人或某物的存活，也可比喻传统延续。",
+      "zh": "还是说，另一个人的身体让你的一部分继续活着？",
+      "note": "keep 加宾语和形容词表示维持状态；与上一条构成两种解读。",
       "vocabs": [
         {
           "word": "keeping a part of you alive",
           "meaning": "让你的一部分继续活着",
-          "example": "By sharing her stories, you're keeping a part of your grandmother alive."
+          "example": "The old letters are a way of keeping a part of you alive in family stories."
         }
       ]
     },
@@ -323,14 +323,14 @@
       "id": 22,
       "startMs": 95199,
       "endMs": 97299,
-      "en": "[Thought experiment] Imagine two fictional people whose bodies gradually gain cells from each other.",
-      "zh": "【思想实验】想象两个人，他们的身体逐渐接纳了来自彼此的细胞。",
-      "note": "fictional 表示为故事或设想所虚构；这里不是在讲实际的移植案例。",
+      "en": "Or let us imagine an experiment.",
+      "zh": "或者，我们来想象一个实验。",
+      "note": "imagine 标明接下来是思想实验，不是在建议现实操作。",
       "vocabs": [
         {
-          "word": "two fictional people",
-          "meaning": "两个虚构的人",
-          "example": "The novel follows two fictional people who meet by chance."
+          "word": "let us imagine an experiment",
+          "meaning": "我们来想象一个实验",
+          "example": "To test the idea, let us imagine an experiment on paper."
         }
       ]
     },
@@ -338,14 +338,14 @@
       "id": 23,
       "startMs": 97299,
       "endMs": 101000,
-      "en": "Their bodies change little by little.",
-      "zh": "他们的身体一点一点地发生变化。",
-      "note": "副词短语，强调变化逐步发生，不说明每一步的具体速度。",
+      "en": "You and a random person from the street exchange cells.",
+      "zh": "设想你和街上随便遇到的一个人互换细胞。",
+      "note": "random 在这里表示没有特意挑选，不是说这个人古怪。",
       "vocabs": [
         {
-          "word": "little by little",
-          "meaning": "一点一点地",
-          "example": "Little by little, the garden came back to life."
+          "word": "a random person from the street",
+          "meaning": "街上随便遇到的一个人",
+          "example": "The director interviewed a random person from the street for the scene."
         }
       ]
     },
@@ -353,14 +353,14 @@
       "id": 24,
       "startMs": 101000,
       "endMs": 105119,
-      "en": "At what point, if any, would it make sense",
-      "zh": "究竟到了什么时候，如果真有这么一个时点，我们才可以说，",
-      "note": "询问转折发生的节点；if any 补充说这个节点未必存在。",
+      "en": "One at a time, your body gets one of their cells, their body gets one of your",
+      "zh": "一次换一个：你的身体得到对方的一个细胞，对方的身体也得到你的一个",
+      "note": "at a time 说明每次的数量；本句仍属于虚构设定。",
       "vocabs": [
         {
-          "word": "At what point",
-          "meaning": "到了什么时候；在哪一步",
-          "example": "At what point did the casual conversation become an interview?"
+          "word": "One at a time",
+          "meaning": "一次一个",
+          "example": "One at a time, the guests stepped onto the platform."
         }
       ]
     },
@@ -368,14 +368,14 @@
       "id": 25,
       "startMs": 105119,
       "endMs": 108799,
-      "en": "to say that their identities had changed places?",
-      "zh": "两人的身份互换了呢？",
-      "note": "既可说实际换座，也可抽象地说身份或角色互换；had changed 表示先于被讨论的判断节点。",
+      "en": "cells, at which point would they become you?",
+      "zh": "细胞。换到什么时候，对方才会变成你呢？",
+      "note": "which point 问范围内哪个节点；这里追问身份是否存在可划定的界线。",
       "vocabs": [
         {
-          "word": "changed places",
-          "meaning": "互换了位置；互换了身份",
-          "example": "The twins changed places for the class photo."
+          "word": "at which point",
+          "meaning": "到哪一个时点",
+          "example": "At which point does the trail become a paved road?"
         }
       ]
     },
@@ -383,14 +383,14 @@
       "id": 26,
       "startMs": 108799,
       "endMs": 114840,
-      "en": "The example asks about identity, not a real transplant plan.",
-      "zh": "这个例子讨论的是个人身份，并不是一项真实的移植计划。",
-      "note": "ask about 后接所探讨的话题；这里的 identity 指一个人何以仍是同一个人。",
+      "en": "Would they ever, or is this just a very slow and gross way to teleport you?",
+      "zh": "对方真会变成你吗？还是说，这只是一种特别慢、又有点恶心的「瞬移」？",
+      "note": "gross 是口语，表示让人反感；与 teleport 的突兀组合制造笑点。",
       "vocabs": [
         {
-          "word": "asks about identity",
-          "meaning": "探问身份认同",
-          "example": "The first question asks about identity rather than nationality."
+          "word": "a very slow and gross way",
+          "meaning": "一种很慢又让人恶心的方式",
+          "example": "The cartoon invents a very slow and gross way to deliver a letter."
         }
       ]
     },
@@ -400,12 +400,12 @@
       "endMs": 116599,
       "en": "Let's make this more complicated.",
       "zh": "我们再把问题弄复杂一点。",
-      "note": "make＋宾语＋形容词作宾语补足语；more 表示在现有复杂程度上再提高。",
+      "note": "make 加宾语和比较级形容词，表示引起新的状态。",
       "vocabs": [
         {
           "word": "make this more complicated",
-          "meaning": "把这件事变得更复杂",
-          "example": "Adding an exception would make this more complicated."
+          "meaning": "让这件事变得更复杂",
+          "example": "Adding another option might make this more complicated."
         }
       ]
     },
@@ -414,13 +414,13 @@
       "startMs": 116599,
       "endMs": 120399,
       "en": "The image of ourselves as a static thing is untenable.",
-      "zh": "把自己想成一个静止不变的东西，这种看法站不住脚。",
-      "note": "static 此处指不随时间改变，并非指物体没有移动。",
+      "zh": "把自己想成一个固定不变的东西，这种想法站不住脚。",
+      "note": "static 强调不随时间改变；untenable 表明旁白认为这种看法难以成立。",
       "vocabs": [
         {
           "word": "a static thing",
-          "meaning": "一个静止不变的东西",
-          "example": "A language is not a static thing."
+          "meaning": "一个固定不变的东西",
+          "example": "The exhibit treats the city as a living place rather than a static thing."
         }
       ]
     },
@@ -428,14 +428,14 @@
       "id": 29,
       "startMs": 120399,
       "endMs": 124239,
-      "en": "Many human cells turn over during a lifetime.",
-      "zh": "人的一生中，许多细胞会不断更新。",
-      "note": "指旧细胞逐渐被替换，不是身体同时重置；动词短语与名词 turnover 拼写不同。",
+      "en": "Almost all of your cells have to die during your lifetime.",
+      "zh": "在你的一生中，几乎所有细胞都会死亡。",
+      "note": "during 接时间范围；原片概括过强，有些细胞可以存续很久。",
       "vocabs": [
         {
-          "word": "turn over",
-          "meaning": "更新；更替",
-          "example": "The cells on the skin's surface turn over regularly."
+          "word": "during your lifetime",
+          "meaning": "在你一生中",
+          "example": "You may see several changes in the neighborhood during your lifetime."
         }
       ]
     },
@@ -443,14 +443,14 @@
       "id": 30,
       "startMs": 124239,
       "endMs": 128840,
-      "en": "Other cells can last much longer.",
-      "zh": "另一些细胞则可以存续得久得多。",
-      "note": "last 在这里是动词，much 修饰比较级 longer，强调相差较大。",
+      "en": "250 million have died since the beginning of this video alone.",
+      "zh": "光是从这段视频开头到现在，就已经有两亿五千万个细胞死亡了。",
+      "note": "since 和现在完成时搭配；这里是影片的粗略估计，不是对观众实测。",
       "vocabs": [
         {
-          "word": "last much longer",
-          "meaning": "持续得久得多",
-          "example": "The new batteries last much longer than the old ones."
+          "word": "since the beginning",
+          "meaning": "自开始以来",
+          "example": "We have kept a record since the beginning."
         }
       ]
     },
@@ -458,14 +458,14 @@
       "id": 31,
       "startMs": 128840,
       "endMs": 132919,
-      "en": "Turnover rates vary greatly across tissues.",
-      "zh": "不同组织的细胞更新速度差异很大。",
-      "note": "across 引出比较所覆盖的类别，而非表示实际跨越某处。",
+      "en": "Between 1 and 3 million per second.",
+      "zh": "每秒一百万到三百万个。",
+      "note": "per 表示以某单位计；接上句，仍是估计速率。",
       "vocabs": [
         {
-          "word": "vary greatly across",
-          "meaning": "在……之间差异很大",
-          "example": "Rent prices vary greatly across neighborhoods."
+          "word": "per second",
+          "meaning": "每秒",
+          "example": "The counter updates twice per second."
         }
       ]
     },
@@ -473,44 +473,44 @@
       "id": 32,
       "startMs": 132919,
       "endMs": 138519,
-      "en": "There is no universal cycle that replaces the entire body every seven years.",
-      "zh": "不存在一个通用的周期，让全身每七年就全部换新一次。",
-      "note": "universal 表示对所有情形都适用；否定统一周期并不等于否定细胞会更新。",
+      "en": "In a seven-year period, most of your cells are replaced at least once.",
+      "zh": "在七年里，大部分细胞至少会更换一次。",
+      "note": "at least 表示下限；不同组织的更新速度差异很大，不存在全身统一的七年周期。",
       "vocabs": [
         {
-          "word": "no universal cycle",
-          "meaning": "没有通用的周期",
-          "example": "There is no universal cycle for replacing outdoor furniture."
+          "word": "at least once",
+          "meaning": "至少一次",
+          "example": "I visit that library at least once a month."
         }
       ]
     },
     {
       "id": 33,
       "startMs": 138520,
-      "endMs": 142760,
-      "en": "A gradual change in your cells does not usually feel like becoming someone else.",
-      "zh": "细胞逐渐变化，通常不会让你觉得自己变成了另一个人。",
-      "note": "feel like 在这里引出主观体验，后接动名词；usually 保留例外。",
+      "endMs": 143600,
+      "en": "Every time your cell set up changes, you are slightly different than before, so a part",
+      "zh": "每次体内的细胞构成发生变化，你都会和从前有些不同，所以",
+      "note": "slightly 缓和比较；different than 在美式英语中常见。",
       "vocabs": [
         {
-          "word": "does not usually feel like",
-          "meaning": "通常感觉不像……",
-          "example": "Working from home does not usually feel like taking a day off."
+          "word": "slightly different than before",
+          "meaning": "比以前略有不同",
+          "example": "The revised map looks slightly different than before."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 142760,
+      "startMs": 143600,
       "endMs": 146320,
-      "en": "The body keeps maintaining itself as parts change.",
-      "zh": "即使身体各部分在变化，身体仍在维持自身运作。",
-      "note": "keep doing 表示持续进行，反身代词 itself 指回主语 the body。",
+      "en": "of you is dying constantly.",
+      "zh": "你的一部分一直在死去。",
+      "note": "constantly 表示持续或反复；“你的一部分”是片中把细胞更新联系到身份的说法。",
       "vocabs": [
         {
-          "word": "keeps maintaining itself",
-          "meaning": "持续维持自身",
-          "example": "With only a few volunteers, the community garden keeps maintaining itself."
+          "word": "dying constantly",
+          "meaning": "不断死去",
+          "example": "In the game, the lights keep dying constantly because the batteries are old."
         }
       ]
     },
@@ -518,14 +518,14 @@
       "id": 35,
       "startMs": 146320,
       "endMs": 149760,
-      "en": "Over a lifetime, many of those changes accumulate.",
-      "zh": "一生之中，许多这样的变化会逐渐累积。",
-      "note": "over 标明累积覆盖的整个时间段，不表示某件事发生在生命结束后。",
+      "en": "If you are lucky enough to become old, you would have cycled through roughly a",
+      "zh": "如果你有幸活到老，一生中前后更替的细胞数大约会达到",
+      "note": "enough 在形容词后，接不定式说明幸运体现在哪。",
       "vocabs": [
         {
-          "word": "Over a lifetime",
-          "meaning": "在一生之中",
-          "example": "Over a lifetime, small habits can add up."
+          "word": "lucky enough to",
+          "meaning": "足够幸运，得以……",
+          "example": "We were lucky enough to catch the last train."
         }
       ]
     },
@@ -533,564 +533,744 @@
       "id": 36,
       "startMs": 149760,
       "endMs": 152800,
-      "en": "That makes a person's body more like an ongoing process than a fixed inventory.",
-      "zh": "所以，一个人的身体更像一个持续发生的过程，而不是一份固定不变的清单。",
-      "note": "ongoing 表示过程仍在进行；more like A than B 用来说明哪个比喻更贴切。",
+      "en": "million billion cells.",
+      "zh": "一千万亿个。",
+      "note": "million 乘以 billion 是 10 的 15 次方；这里只是影片给出的粗略量级。",
       "vocabs": [
         {
-          "word": "an ongoing process",
-          "meaning": "一个持续进行的过程",
-          "example": "Learning to listen is an ongoing process."
+          "word": "million billion",
+          "meaning": "一千万亿",
+          "example": "The author used a million billion to illustrate the scale."
         }
       ]
     },
     {
       "id": 37,
       "startMs": 152800,
-      "endMs": 154960,
-      "en": "So what you consider yourself is",
-      "zh": "那么，你所认为的「自己」，就是……",
-      "note": "what 引导的整段在句中作主语；此处 is 之后的内容留到下一条。",
+      "endMs": 157260,
+      "en": "So what you consider yourself is really just a snapshot.",
+      "zh": "所以，你所认为的自己，其实只是某一刻的快照。",
+      "note": "snapshot 比喻对持续变化过程的瞬时截取；这是哲学视角，不是实验证明。",
       "vocabs": [
         {
-          "word": "what you consider yourself",
-          "meaning": "你认定的自己",
-          "example": "What you consider yourself may change as you take on new roles."
+          "word": "just a snapshot",
+          "meaning": "只是某一刻的快照",
+          "example": "The survey is just a snapshot of public opinion."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 155000,
-      "endMs": 160360,
-      "en": "really just a snapshot. But cancer poses a different question.",
-      "zh": "其实只是一张快照。但癌症提出了一个不同的问题。",
-      "note": "pose a question 是较正式的搭配，与 ask a question 相近；主语也可以是引人思考的现象。",
+      "startMs": 157260,
+      "endMs": 162200,
+      "en": "But sometimes cells are broken and don't want to die, questioning the very nature",
+      "zh": "但有时细胞出了问题，却不肯死去，这让我们不禁质疑",
+      "note": "very 放在名词前加强语气；“不肯”是拟人，不表示细胞有意愿。",
       "vocabs": [
         {
-          "word": "poses a different question",
-          "meaning": "提出另一个问题",
-          "example": "The final chapter poses a different question about friendship."
+          "word": "the very nature",
+          "meaning": "本质本身",
+          "example": "The discovery changed our view of the very nature of the problem."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 160360,
-      "endMs": 166060,
-      "en": "It challenges the idea that our bodies work as a unified whole.",
-      "zh": "它让我们重新思考：身体真的像一个统一的整体那样运作吗？",
-      "note": "as 表示以某种身份或方式；whole 在这里是名词，指整体。",
+      "startMs": 162200,
+      "endMs": 164080,
+      "en": "of the unity of our bodies.",
+      "zh": "身体作为一个整体，究竟意味着什么。",
+      "note": "unity 指各部分共同构成整体的状态，承接上一句。",
       "vocabs": [
         {
-          "word": "as a unified whole",
-          "meaning": "作为一个统一的整体",
-          "example": "The editor wanted the essays to read as a unified whole."
+          "word": "the unity of our bodies",
+          "meaning": "身体作为整体的统一性",
+          "example": "The exhibition considers how we experience the unity of our bodies."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 166060,
-      "endMs": 171839,
-      "en": "The film calls this a break in a biological social contract.",
-      "zh": "影片把这形容为一份生物学意义上的「社会契约」被打破。",
-      "note": "break in 后可接原本连续的过程或安排；「契约」是影片借用的比喻。",
+      "startMs": 164080,
+      "endMs": 166000,
+      "en": "We call them cancer.",
+      "zh": "我们把这种情况称为癌症。",
+      "note": "call A B 用 B 给 A 命名；癌症在这里泛指影片所说异常生长的现象，并非所有异常细胞都是癌细胞。",
       "vocabs": [
         {
-          "word": "a break in",
-          "meaning": "对……的打破；……中的中断",
-          "example": "We took a walk during a break in the rain."
+          "word": "We call them",
+          "meaning": "我们把它们称为……",
+          "example": "We call them pocket notebooks."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 171839,
-      "endMs": 175920,
-      "en": "Cancer is not an outside invader; it starts in the body's own cells.",
-      "zh": "癌症并非外来的入侵者，而是从人体自身的细胞中产生的。",
-      "note": "outside 作定语表示来自外部；这里借入侵者作对比，不是说细胞有意图。",
+      "startMs": 166000,
+      "endMs": 171599,
+      "en": "They cancel the biological social contract and become basically immortal.",
+      "zh": "它们打破了生物学上的「社会契约」，变得近乎不死。",
+      "note": "这是对细胞与整体关系的比喻；所谓“不死”不表示每个癌细胞都不会死亡。",
       "vocabs": [
         {
-          "word": "an outside invader",
-          "meaning": "外来的入侵者",
-          "example": "In the play, the villagers mistake their new neighbor for an outside invader."
+          "word": "the biological social contract",
+          "meaning": "生物学上的「社会契约」",
+          "example": "The writer uses the biological social contract as a metaphor."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 175920,
-      "endMs": 180080,
-      "en": "The film imagines a cancer cell as a separate entity inside us.",
-      "zh": "影片把癌细胞想象成我们体内一个独立的存在。",
-      "note": "entity 指被单独看待的事物；这里跟在 as 后，交代影片如何做比喻。",
+      "startMs": 171599,
+      "endMs": 176199,
+      "en": "Cancer is not an outside invader, it's a part of you that puts its own survival over",
+      "zh": "癌症不是来自外部的入侵者，而是你身体的一部分；它把自己的生存",
+      "note": "outside 说明来源；此处用入侵作比喻，下一条补足比较。",
       "vocabs": [
         {
-          "word": "a separate entity",
-          "meaning": "一个独立的存在；独立实体",
-          "example": "The library became a separate entity after the reorganization."
+          "word": "an outside invader",
+          "meaning": "外来的入侵者",
+          "example": "The novel introduces an outside invader in its final chapter."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 180080,
-      "endMs": 185440,
-      "en": "That is a metaphor, not a claim that a cell has intentions.",
-      "zh": "这只是一个比喻，并不是说细胞有自己的意图。",
-      "note": "claim 后的 that 从句交代说法的具体内容；not 在这里划清比喻和断言。",
+      "startMs": 176199,
+      "endMs": 177199,
+      "en": "yours.",
+      "zh": "放在了你的生存之上。",
+      "note": "独立的所有格代词，代替前句已出现的 survival，避免重复。",
       "vocabs": [
         {
-          "word": "not a claim that",
-          "meaning": "并不是在声称……",
-          "example": "This is an estimate, not a claim that the figures are exact."
+          "word": "yours",
+          "meaning": "你的；你的生存",
+          "example": "I brought my umbrella, but I forgot yours."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 185440,
-      "endMs": 190600,
-      "en": "A real case behind the question is Henrietta Lacks, a young cancer patient",
-      "zh": "这个问题背后有一个真实案例：年轻的癌症患者亨丽埃塔·拉克斯。",
-      "note": "real 在此强调例子取自实际事件，与前面的想象和比喻形成对照。",
+      "startMs": 177199,
+      "endMs": 181479,
+      "en": "But you could also argue that a cancer cell becomes another entity inside us, another",
+      "zh": "不过，你也可以说，癌细胞成了我们体内另一个独立的存在，",
+      "note": "could 让这句话成为一种可讨论的观点，不是生物学分类。",
       "vocabs": [
         {
-          "word": "A real case",
-          "meaning": "一个真实案例",
-          "example": "A real case helped the students see why clear records matter."
+          "word": "you could also argue",
+          "meaning": "你也可以主张",
+          "example": "You could also argue that the earlier ending is more effective."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 190600,
-      "endMs": 195520,
-      "en": "who died in 1951. Her tissue was used in research without her consent.",
-      "zh": "【史实说明】她于1951年去世。她的组织在未经本人同意的情况下被用于研究。",
-      "note": "without 强调缺少本人许可；consent 比 agreement 更明确地指同意或授权。参见 NIH 亨丽埃塔·拉克斯资料：https://acd.od.nih.gov/working-groups/hlgda.html",
+      "startMs": 181479,
+      "endMs": 184680,
+      "en": "being that just wants to thrive and survive.",
+      "zh": "另一个只想兴旺下去、活下去的存在。",
+      "note": "thrive 比 survive 更进一步；“想”仍是拟人化。",
       "vocabs": [
         {
-          "word": "without her consent",
-          "meaning": "未经她本人同意",
-          "example": "The editor did not publish the interview without her consent."
+          "word": "thrive and survive",
+          "meaning": "蓬勃发展并存活",
+          "example": "Small libraries need stable funding to thrive and survive."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 195520,
-      "endMs": 200939,
-      "en": "The resulting cell line became known as HeLa.",
-      "zh": "由此得到的细胞系后来被称为 HeLa（海拉）。",
-      "note": "as 后接获得的称呼，与 become known for（因……出名）不同。",
+      "startMs": 184680,
+      "endMs": 186520,
+      "en": "Can we blame it for that?",
+      "zh": "我们能为此责怪它吗？",
+      "note": "blame A for B 指因 B 怪罪 A；这是延续拟人的反问。",
       "vocabs": [
         {
-          "word": "became known as",
-          "meaning": "后来被称为……",
-          "example": "The neighborhood became known as the Lantern District."
+          "word": "blame it for that",
+          "meaning": "因此责怪它",
+          "example": "The old clock stopped during the storm; can we blame it for that?"
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 200939,
-      "endMs": 204840,
-      "en": "Over the decades, HeLa cells have been used in many",
-      "zh": "几十年来，海拉细胞被用于许多",
-      "note": "over 在此表示动作持续或反复发生于一段较长的时间；本句跨到下一条。",
+      "startMs": 186520,
+      "endMs": 191000,
+      "en": "A chilling cell story is that of Henrietta Lacks, a young cancer patient who died",
+      "zh": "有一个让人不寒而栗的细胞故事，主角是年轻的癌症患者亨丽埃塔·拉克斯，她",
+      "note": "chilling 是带情绪色彩的叙事用词；本段还涉及未经本人同意取得细胞的伦理背景。",
       "vocabs": [
         {
-          "word": "Over the decades",
-          "meaning": "几十年来",
-          "example": "Over the decades, the little station has changed its name twice."
+          "word": "A chilling cell story",
+          "meaning": "一个令人不寒而栗的细胞故事",
+          "example": "A chilling cell story opened the documentary."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 204840,
-      "endMs": 209960,
-      "en": "research projects and have contributed to biomedical discoveries.",
-      "zh": "研究项目，并为生物医学发现作出了贡献。",
-      "note": "contribute to 强调是促成结果的一个因素，不表示是唯一原因。",
+      "startMs": 191000,
+      "endMs": 193000,
+      "en": "in 1951.",
+      "zh": "在 1951 年去世。",
+      "note": "in 用于年份；本条补全上一条的 died。",
       "vocabs": [
         {
-          "word": "have contributed to",
-          "meaning": "为……作出了贡献；促成了……",
-          "example": "Local volunteers have contributed to the success of the festival."
+          "word": "in 1951",
+          "meaning": "在 1951 年",
+          "example": "The library opened in 1951."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 209960,
-      "endMs": 215240,
-      "en": "The HeLa cell line is still used in research today.",
-      "zh": "如今，海拉细胞系仍被用于研究。",
-      "note": "is used 为一般现在时的被动语态；still 表示从过去延续至今。",
+      "startMs": 193080,
+      "endMs": 198520,
+      "en": "Usually, cells only survived for a few days in the lab, making research very hard.",
+      "zh": "通常，细胞在实验室里只能存活几天，这让研究非常困难。",
+      "note": "only 限定存活时间；这是影片对当时研究限制的概括，不适用于所有情形。",
       "vocabs": [
         {
-          "word": "is still used",
-          "meaning": "仍在使用；仍被使用",
-          "example": "The old guidebook is still used by some visitors."
+          "word": "cells only survived",
+          "meaning": "细胞只能存活",
+          "example": "The report notes that the cells only survived for a short time."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 215240,
-      "endMs": 218560,
-      "en": "The cells and the person they came from are not the same thing.",
-      "zh": "这些细胞和它们最初来自的那个人，并不是同一回事。",
-      "note": "they came from 修饰 the person，省略了关系代词 whom 或 who，介词 from 留在末尾。",
+      "startMs": 198520,
+      "endMs": 200800,
+      "en": "Henrietta's cancer cells were immortal.",
+      "zh": "亨丽埃塔的癌细胞却能「永生」。",
+      "note": "这里指源自其肿瘤的细胞系可持续增殖，并不是每一个细胞永远存活。",
       "vocabs": [
         {
-          "word": "the person they came from",
-          "meaning": "它们来自的那个人",
-          "example": "The recorded stories should name the person they came from."
+          "word": "were immortal",
+          "meaning": "是「不死的」",
+          "example": "In the legend, the guardians were immortal."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 218560,
-      "endMs": 225000,
-      "en": "So what makes one of your cells part of you?",
-      "zh": "那么，是什么让你的一个细胞成为你的一部分？",
-      "note": "make A part of B 表示使 A 成为 B 的一部分，part 前在这一结构中常不加冠词。",
+      "startMs": 200800,
+      "endMs": 205400,
+      "en": "Over the decades, they were multiplied over and over again and used for countless research",
+      "zh": "几十年来，这些细胞被反复扩增，用于无数个研究",
+      "note": "习惯用语，突出重复；后半句的 research 和下一条的 projects 是一个词组。",
       "vocabs": [
         {
-          "word": "part of you",
-          "meaning": "你的一部分",
-          "example": "Years of playing piano made music part of who she is."
+          "word": "over and over again",
+          "meaning": "一遍又一遍",
+          "example": "We listened to that song over and over again."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 225000,
-      "endMs": 231000,
-      "en": "Maybe the information contained in it, your DNA. Until",
-      "zh": "也许在于细胞承载的信息，也就是你的 DNA。直到",
-      "note": "contained in it 是过去分词短语，修饰 information，相当于 that is contained in it。",
+      "startMs": 205400,
+      "endMs": 208680,
+      "en": "projects, saving countless lives.",
+      "zh": "项目，挽救了无数生命。",
+      "note": "现在分词短语说明影片所说的影响；countless 强调影响广泛，并非精确统计。",
       "vocabs": [
         {
-          "word": "the information contained in it",
-          "meaning": "其中包含的信息",
-          "example": "Read the guide for the information contained in it, not just for its pictures."
+          "word": "saving countless lives",
+          "meaning": "挽救了无数生命",
+          "example": "The documentary credits the warning system with saving countless lives."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 231000,
-      "endMs": 234239,
-      "en": "recently it was believed that all the cells in your body had basically",
-      "zh": "不久前，人们还认为人体内所有细胞的 DNA 序列基本上",
-      "note": "it 是形式主语，that 从句交代过去的看法；basically 与下一条的 the same 相连。",
+      "startMs": 208680,
+      "endMs": 213159,
+      "en": "Henrietta's cells are still alive and overall have been grown to at least 20 tons of",
+      "zh": "亨丽埃塔的细胞至今仍然存活；按影片估算，历年来培养出的细胞总量至少达20吨",
+      "note": "at least 给出说话者估计的下限；不是实测的全球总量。",
       "vocabs": [
         {
-          "word": "it was believed that",
-          "meaning": "当时人们认为……",
-          "example": "For years, it was believed that the sketch was unsigned."
+          "word": "at least",
+          "meaning": "至少",
+          "example": "The repair will take at least two days."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 234239,
-      "endMs": 241039,
-      "en": "the same DNA sequence, but individual cells can accumulate differences.",
-      "zh": "都相同，但不同细胞的 DNA 序列也可能逐渐出现差异。",
-      "note": "accumulate 强调差异随时间一点点累积，不指突然改变。",
+      "startMs": 213159,
+      "endMs": 214400,
+      "en": "biomass.",
+      "zh": "生物量。",
+      "note": "这里指细胞的总质量，承接上一条的吨数。",
       "vocabs": [
         {
-          "word": "accumulate differences",
-          "meaning": "逐渐积累差异",
-          "example": "Copies of a handwritten recipe can accumulate differences over the years."
+          "word": "biomass",
+          "meaning": "生物量",
+          "example": "The exhibit explains how scientists estimate forest biomass."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 241039,
-      "endMs": 245599,
-      "en": "Mutations can make the DNA in some cells different from that in others.",
-      "zh": "突变可能使某些细胞的 DNA 与其他细胞的不同。",
-      "note": "that 代替 DNA，others 回指其他细胞；can 表示可能。",
+      "startMs": 214400,
+      "endMs": 218039,
+      "en": "So there are living parts around the world from someone who has been considered",
+      "zh": "所以，世界各地还有来自一个人的活细胞，而这个人",
+      "note": "around the world 描述分布范围；who 引出的内容在下一条补完。",
       "vocabs": [
         {
-          "word": "different from that in others",
-          "meaning": "与其他细胞中的不同",
-          "example": "The color in this sample is different from that in others."
+          "word": "around the world",
+          "meaning": "世界各地",
+          "example": "The postcards came from around the world."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 245599,
-      "endMs": 249399,
-      "en": "Researchers have documented such differences in neurons.",
-      "zh": "研究人员曾在神经元中记录过这样的差异。",
-      "note": "现在完成时表示已有记录；such 回指上条提到的差异。",
+      "startMs": 218039,
+      "endMs": 220039,
+      "en": "dead for decades.",
+      "zh": "已经去世几十年了。",
+      "note": "for 接持续时间；这里谈的是人的死亡，不能与细胞仍存活混为一谈。",
       "vocabs": [
         {
-          "word": "have documented such differences",
-          "meaning": "记录了这样的差异",
-          "example": "Several historians have documented such differences."
+          "word": "for decades",
+          "meaning": "几十年来",
+          "example": "The family has run the shop for decades."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 249399,
-      "endMs": 253799,
-      "en": "But the number of changes varies from cell to cell.",
-      "zh": "不过，不同细胞里的变化数量并不相同。",
-      "note": "from A to A 可表达逐个出现差异；vary 指并不统一。",
+      "startMs": 220039,
+      "endMs": 224280,
+      "en": "How much of Henrietta is in these cells?",
+      "zh": "这些细胞里，有多少还算是亨丽埃塔本人？",
+      "note": "how much of 问的是在何种程度上仍可算作本人，不是要求计算质量或比例。",
       "vocabs": [
         {
-          "word": "varies from cell to cell",
-          "meaning": "因细胞而异",
-          "example": "The diagram shows why the response varies from cell to cell."
+          "word": "in these cells",
+          "meaning": "在这些细胞里",
+          "example": "The illustration highlights what is visible in these cells."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 253799,
-      "endMs": 257640,
-      "en": "How much of your identity is defined by your DNA?",
-      "zh": "你之所以是你，有多少由 DNA 决定？",
-      "note": "define 此处指界定身份；疑问句提出哲学问题，并非给出定论。",
+      "startMs": 224280,
+      "endMs": 227120,
+      "en": "What makes one of your cells you anyway?",
+      "zh": "到底是什么让你的一个细胞算是你的一部分？",
+      "note": "one of 后接复数名词；anyway 在提问末尾有「究竟」的语气。",
       "vocabs": [
         {
-          "word": "is defined by your DNA",
-          "meaning": "由你的 DNA 界定",
-          "example": "The essay asks whether identity is defined by your DNA."
+          "word": "one of your cells",
+          "meaning": "你的细胞中的一个",
+          "example": "The narrator asks you to imagine one of your cells."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 257640,
-      "endMs": 263439,
-      "en": "A portion of the human genome contains remnants",
-      "zh": "【科学说明】人类基因组有一部分保留了",
-      "note": "此处科学说明指历史上留下的 DNA 痕迹；参见美国国立人类基因组研究所《基因组学与病毒学》：https://www.genome.gov/about-genomics/fact-sheets/Genomics-and-Virology",
+      "startMs": 227120,
+      "endMs": 229519,
+      "en": "Maybe the information contained in it?",
+      "zh": "也许是它里面包含的信息？",
+      "note": "过去分词短语修饰 information，相当于 that is contained in it。",
       "vocabs": [
         {
-          "word": "the human genome",
-          "meaning": "人类基因组",
-          "example": "The exhibit introduces the human genome."
+          "word": "contained in it",
+          "meaning": "包含在其中的",
+          "example": "The editor checked the information contained in it."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 263439,
-      "endMs": 267039,
-      "en": "of ancient viruses, not intact viruses circulating in the body.",
-      "zh": "古老病毒的 DNA 残留，并不是说体内有完整病毒在流转。",
-      "note": "intact 意为完整无缺；本句把古老 DNA 残留与体内完整病毒区分开。",
+      "startMs": 229519,
+      "endMs": 230959,
+      "en": "Your DNA.",
+      "zh": "也就是你的 DNA。",
+      "note": "独立的名词短语作强调，说明上一条所说的信息是什么。",
       "vocabs": [
         {
-          "word": "not intact viruses",
-          "meaning": "不是完整的病毒",
-          "example": "The labels refer to historical DNA remnants, not intact viruses."
+          "word": "Your DNA",
+          "meaning": "你的 DNA",
+          "example": "Your DNA is the subject of the next chapter."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 267039,
-      "endMs": 271799,
-      "en": "Mitochondria, power plants of the cell, once were bacteria that merged with",
-      "zh": "线粒体就像细胞里的发电站，曾经是细菌，后来与",
-      "note": "power plant 原指发电站，这里是对线粒体功能的比喻。",
+      "startMs": 230959,
+      "endMs": 234399,
+      "en": "Until recently, it was believed that all the cells in your body had basically the",
+      "zh": "直到不久前，人们还认为，人体内所有细胞的",
+      "note": "形式主语 it 配合被动语态，后面的 that 从句才交代观点。",
       "vocabs": [
         {
-          "word": "power plants of the cell",
-          "meaning": "细胞的发电站",
-          "example": "The illustration calls mitochondria the power plants of the cell."
+          "word": "it was believed that",
+          "meaning": "当时人们认为……",
+          "example": "For years it was believed that the mural was older."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 271799,
-      "endMs": 277840,
-      "en": "the ancestors of your cells. They still have their own DNA. An average cell",
-      "zh": "人体细胞的祖先融合。线粒体仍有自己的 DNA。一般来说，一个细胞",
-      "note": "own 强调归属；they 回指线粒体，不是所有细胞部件。",
+      "startMs": 234399,
+      "endMs": 237079,
+      "en": "same genetic code.",
+      "zh": "遗传信息基本相同。",
+      "note": "严格说 genetic code 指遗传密码的对应规则；此处影片所讨论的是细胞间 DNA 序列的差异。",
       "vocabs": [
         {
-          "word": "have their own DNA",
-          "meaning": "拥有它们自己的 DNA",
-          "example": "The lesson explains that mitochondria have their own DNA."
+          "word": "genetic code",
+          "meaning": "遗传密码；此处泛指遗传序列",
+          "example": "The textbook distinguishes the genetic code from a particular DNA sequence."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 277840,
-      "endMs": 281599,
-      "en": "can contain many mitochondria; the count varies by cell type.",
-      "zh": "可以含有很多线粒体，具体数目因细胞类型而异。",
-      "note": "vary by 引出决定差异的分类维度；count 指数目。",
+      "startMs": 237079,
+      "endMs": 240000,
+      "en": "But it turns out this is wrong.",
+      "zh": "但事实证明，这个说法并不准确。",
+      "note": "turn out 后可接省略 that 的从句，引出与预期不同的结果。",
       "vocabs": [
         {
-          "word": "the count varies by cell type",
-          "meaning": "数量因细胞类型而异",
-          "example": "The chart notes that the count varies by cell type."
+          "word": "it turns out",
+          "meaning": "结果发现；事实证明",
+          "example": "It turns out we already have a spare key."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 281599,
-      "endMs": 288479,
-      "en": "Their evolutionary origin complicates the idea of what counts as human.",
-      "zh": "这一演化起源，让“什么算是人类”变得更难界定。",
-      "note": "count as 表示算作某类；这句话把生物学事实引向哲学讨论。",
+      "startMs": 240000,
+      "endMs": 245399,
+      "en": "Your genome is mobile, changing over time through mutations and environmental influences.",
+      "zh": "基因组并非一成不变，会随着时间受到突变和环境因素的影响。",
+      "note": "现在分词解释前面的 mobile；不是说基因组整体在身体内移动。",
       "vocabs": [
         {
-          "word": "what counts as human",
-          "meaning": "什么算是人类",
-          "example": "The novel asks what counts as human."
+          "word": "changing over time",
+          "meaning": "随时间变化",
+          "example": "The photographs show the neighborhood changing over time."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 288479,
-      "endMs": 291639,
-      "en": "know that you're made up of trillions of little things made from",
-      "zh": "要知道，你由数以万亿计的小东西组成，而它们又由",
-      "note": "be made up of 介绍构成成分；后面的 made from 继续描述这些成分。",
+      "startMs": 245399,
+      "endMs": 248039,
+      "en": "This is especially the case in your brain.",
+      "zh": "在大脑里，这一点尤其明显。",
+      "note": "the case 指前面提到的情况属实；especially 强化程度，不代表只在这里发生。",
       "vocabs": [
         {
-          "word": "you're made up of",
-          "meaning": "你由……组成",
-          "example": "The metaphor suggests you're made up of many small habits."
+          "word": "especially the case",
+          "meaning": "尤其如此",
+          "example": "This is especially the case on weekends."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 291760,
-      "endMs": 295960,
-      "en": "more little things that are constantly changing. Together all those little",
-      "zh": "更多不断变化的小东西组成。所有这些小东西合在一起，",
-      "note": "constantly 表示持续或反复发生；关系从句描述前面的组成部分。",
+      "startMs": 248039,
+      "endMs": 252959,
+      "en": "According to recent discoveries, a single neuron in an adult brain has more than 1,000",
+      "zh": "按影片引用的当时研究，成人大脑中的一个神经元可能有一千多处",
+      "note": "single 强调讨论的是一个；测得的变异数量因细胞、年龄及研究方法而异，不是所有神经元的固定下限。",
       "vocabs": [
         {
-          "word": "constantly changing",
-          "meaning": "不断变化的",
-          "example": "The neighborhood is constantly changing."
+          "word": "a single neuron",
+          "meaning": "单个神经元",
+          "example": "The diagram shows a single neuron at the center."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 295960,
-      "endMs": 300400,
-      "en": "things are not static but dynamic. Their composition and condition is",
-      "zh": "构成的整体并非静止，而是动态的。它们的组成和状态",
-      "note": "not A but B 进行对照；dynamic 在这里强调会随时间变化。",
+      "startMs": 252959,
+      "endMs": 257399,
+      "en": "mutations in its genetic code that are not present in the cells surrounding it.",
+      "zh": "周围细胞所没有的遗传变异。",
+      "note": "present 此处是形容词，表示存在；that 从句限定前面所说的变异。",
       "vocabs": [
         {
-          "word": "not static but dynamic",
-          "meaning": "不是静止的，而是动态的",
-          "example": "The exhibition is not static but dynamic."
+          "word": "not present in",
+          "meaning": "不存在于……之中",
+          "example": "That warning is not present in the earlier edition."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 300400,
-      "endMs": 305880,
-      "en": "changing constantly. So we might just be a self-sustaining pattern without",
-      "zh": "一直在变。所以，我们也许只是一种能自我维持、没有",
-      "note": "self-sustaining 表示能自行维持；might 明确这是一种看待自我的角度。",
+      "startMs": 257399,
+      "endMs": 261079,
+      "en": "But how much you is your DNA really?",
+      "zh": "但你的 DNA 究竟在多大程度上代表了你？",
+      "note": "原句把 you 当作可衡量的概念，带有口语化的哲学意味；really 强调追问。",
       "vocabs": [
         {
-          "word": "a self-sustaining pattern",
-          "meaning": "一种能自我维持的模式",
-          "example": "The essay describes the routine as a self-sustaining pattern."
+          "word": "your DNA really",
+          "meaning": "你的 DNA 究竟……",
+          "example": "Does your DNA really tell the whole story of who you are?"
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 305880,
-      "endMs": 309520,
-      "en": "clear borders that gained self-awareness at some point and now",
-      "zh": "清晰边界的模式，在某个时点有了自我意识，如今",
-      "note": "gain 表示获得；at some point 不给出精确时间。",
+      "startMs": 261079,
+      "endMs": 265560,
+      "en": "About 8% of the human genome is made up of viruses that once infected our ancestors",
+      "zh": "人类基因组中约有8%的序列源自曾感染我们祖先的古老病毒，",
+      "note": "about 表示约数；这里指遗留的序列，不表示人体基因组里有同样比例的活病毒。",
       "vocabs": [
         {
-          "word": "gained self-awareness",
-          "meaning": "有了自我意识",
-          "example": "The story imagines a character who gradually gained self-awareness."
+          "word": "About 8%",
+          "meaning": "约百分之八",
+          "example": "About 8% of the forms arrived late."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 309520,
-      "endMs": 310000,
-      "en": "has the ability to",
-      "zh": "已经能够",
-      "note": "ability to 后接动词原形，具体能力见下一条，谈的是对自身跨时间和空间的思考。",
+      "startMs": 265560,
+      "endMs": 267560,
+      "en": "and merged with us.",
+      "zh": "这些遗留序列成为了我们遗传信息的一部分。",
+      "note": "merged with 是形象说法；这里指遗留下来的序列，而非活病毒或个人身份。",
       "vocabs": [
         {
-          "word": "has the ability to",
-          "meaning": "有能力做……",
-          "example": "She has the ability to explain difficult ideas simply."
+          "word": "merged with us",
+          "meaning": "与我们融为一体",
+          "example": "The smaller club merged with us last spring."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 310000,
-      "endMs": 315320,
-      "en": "think about itself through time and space, yet it only ever experiences this",
-      "zh": "在时间与空间中思考自身，但它能亲身体验的始终只有",
-      "note": "itself 是反身代词，指回正在思考的主体；yet 引出转折。",
+      "startMs": 267560,
+      "endMs": 272560,
+      "en": "Mitochondria, power plants of the cell, once were bacteria that merged with the ancestors",
+      "zh": "线粒体常被称为细胞的「发电站」；它们源自很久以前与",
+      "note": "这是能量转换的比喻，不表示细胞里真有发电厂；句子接下一条。",
       "vocabs": [
         {
-          "word": "think about itself",
-          "meaning": "思考自身",
-          "example": "The story asks whether a community can think about itself in a new way."
+          "word": "power plants of the cell",
+          "meaning": "细胞的「发电站」",
+          "example": "The illustration calls mitochondria the power plants of the cell."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 315320,
-      "endMs": 317640,
-      "en": "present moment.",
-      "zh": "当下。",
-      "note": "present 作形容词修饰 moment，表示当前，不是名词“礼物”。",
+      "startMs": 272560,
+      "endMs": 274240,
+      "en": "of your cells.",
+      "zh": "我们细胞的祖先结合的细菌。",
+      "note": "of 短语修饰上一条的 ancestors；这里讲的是漫长的演化历史。",
       "vocabs": [
         {
-          "word": "present moment",
-          "meaning": "此时此刻；当下",
-          "example": "The sound of rain brought her attention back to the present moment."
+          "word": "of your cells",
+          "meaning": "你的细胞的",
+          "example": "The animation shows the outlines of your cells."
         }
       ]
     },
     {
       "id": 73,
+      "startMs": 274240,
+      "endMs": 277079,
+      "en": "They still have their own DNA.",
+      "zh": "线粒体仍有自己的 DNA。",
+      "note": "own 强调归属；有自己的 DNA 并不等于能作为独立生物生活。",
+      "vocabs": [
+        {
+          "word": "their own DNA",
+          "meaning": "它们自己的 DNA",
+          "example": "The caption notes that mitochondria have their own DNA."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 277120,
+      "endMs": 279759,
+      "en": "An average cell has hundreds of them.",
+      "zh": "一个普通细胞里可能有几百个线粒体。",
+      "note": "them 指线粒体；影片给的是量级示意，实际数量随细胞类型变化。",
+      "vocabs": [
+        {
+          "word": "hundreds of them",
+          "meaning": "其中几百个",
+          "example": "There were hundreds of them in the collection."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 279759,
+      "endMs": 284479,
+      "en": "Hundreds of little things that are not really human, but they still kind of are.",
+      "zh": "数百个小东西，说它们不算是人类的一部分吧，却又在某种意义上算是。",
+      "note": "kind of 用来缓和判断；are 省略了前面重复的内容。这是关于身份的修辞，线粒体确实是人体细胞的组成部分。",
+      "vocabs": [
+        {
+          "word": "kind of are",
+          "meaning": "某种程度上算是",
+          "example": "They aren't quite neighbors, though in a way they kind of are."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 284479,
+      "endMs": 286560,
+      "en": "It is confusing.",
+      "zh": "这让人有点困惑。",
+      "note": "confusing 形容让人困惑的事物；confused 则形容感到困惑的人。",
+      "vocabs": [
+        {
+          "word": "It is confusing",
+          "meaning": "这让人困惑",
+          "example": "It is confusing when two files have the same title."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 286560,
+      "endMs": 288439,
+      "en": "Let's backtrack a bit.",
+      "zh": "我们先回过头来看看。",
+      "note": "backtrack 可指沿原路返回，也可指在叙述中回到前一点。",
+      "vocabs": [
+        {
+          "word": "backtrack a bit",
+          "meaning": "往回说一点；回头看看",
+          "example": "Let's backtrack a bit and check where the misunderstanding began."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 288439,
+      "endMs": 292399,
+      "en": "We know that you're made up of trillions of little things, made from more little",
+      "zh": "我们知道，你由数以万亿计的小东西组成，这些东西又由更多",
+      "note": "be made up of 引出构成成分。",
+      "vocabs": [
+        {
+          "word": "you're made up of",
+          "meaning": "你由……组成",
+          "example": "You're made up of more than your achievements, the narrator reminds us."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 292399,
+      "endMs": 294560,
+      "en": "things that are constantly changing.",
+      "zh": "不断变化的小东西组成。",
+      "note": "constantly 强调变化持续或反复发生。",
+      "vocabs": [
+        {
+          "word": "constantly changing",
+          "meaning": "不断变化",
+          "example": "The view from the train is constantly changing."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 294560,
+      "endMs": 298599,
+      "en": "Together, all those little things are not static, but dynamic.",
+      "zh": "这些小东西合在一起，并非静止不变，而是动态的。",
+      "note": "not A but B 将两种状态对照。",
+      "vocabs": [
+        {
+          "word": "not static, but dynamic",
+          "meaning": "并非静态，而是动态",
+          "example": "The exhibition is not static, but dynamic."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 298599,
+      "endMs": 302479,
+      "en": "Their composition and condition is changing constantly.",
+      "zh": "它们的组成和状态一直在变。",
+      "note": "composition 指由什么构成，condition 指目前处于什么状态。",
+      "vocabs": [
+        {
+          "word": "Their composition and condition",
+          "meaning": "它们的组成和状态",
+          "example": "The report describes their composition and condition."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 302480,
+      "endMs": 308120,
+      "en": "So we might just be a self-sustaining pattern without clear borders that gained self-awareness",
+      "zh": "所以，我们或许只是一种能自我维持、没有清晰边界的模式，并在",
+      "note": "might 表明这里是对自我的一种哲学设想，并非定论。",
+      "vocabs": [
+        {
+          "word": "a self-sustaining pattern",
+          "meaning": "一种能自我维持的模式",
+          "example": "The dance settles into a self-sustaining pattern."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 308120,
+      "endMs": 312920,
+      "en": "at some point and now has the ability to think about itself through time and space,",
+      "zh": "某个时点有了自我意识，如今能跨越时间和空间思考自身，",
+      "note": "through 在这里表示思考所跨越的范围，并非说人可以实际穿越。",
+      "vocabs": [
+        {
+          "word": "through time and space",
+          "meaning": "跨越时间和空间",
+          "example": "The novel follows the same melody through time and space."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 312920,
+      "endMs": 317640,
+      "en": "but really only exists in this exact very moment.",
+      "zh": "但真正存在的，却只是此时此刻。",
+      "note": "only 限定存在的时点；这是旁白对自我的哲学设想。",
+      "vocabs": [
+        {
+          "word": "only exists",
+          "meaning": "只存在",
+          "example": "In the story, the island only exists at low tide."
+        }
+      ]
+    },
+    {
+      "id": 85,
       "startMs": 317640,
-      "endMs": 319620,
+      "endMs": 319600,
       "en": "Where did this pattern start?",
       "zh": "这种模式是从哪里开始的？",
-      "note": "did 承担过去时，后面的 start 保持原形。",
+      "note": "疑问句用了 did，后面的 start 保持原形。",
       "vocabs": [
         {
           "word": "Where did this pattern start",
@@ -1100,234 +1280,244 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 319620,
+      "id": 86,
+      "startMs": 319600,
       "endMs": 321120,
       "en": "With your conception?",
-      "zh": "是你受孕的那一刻吗？",
-      "note": "conception 在此指受孕，不是“构想”；with 承接上一条的 start。",
+      "zh": "从你受孕的那一刻？",
+      "note": "with 引出被考虑的起点；这是上一问的省略式延续。",
       "vocabs": [
         {
-          "word": "your conception",
-          "meaning": "你受孕的时候",
-          "example": "The chapter traces the artist's family story from before her conception."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 321120,
-      "endMs": 322919,
-      "en": "When the first human arose?",
-      "zh": "还是第一个人类出现的时候？",
-      "note": "arose 是 arise 的过去式，指出现；这里属于影片的哲学追问，不是在划定物种分界。",
-      "vocabs": [
-        {
-          "word": "the first human arose",
-          "meaning": "第一个人类出现",
-          "example": "The guide asked when the first settlements arose."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 322919,
-      "endMs": 326399,
-      "en": "When life first began conquering our small planet?",
-      "zh": "又或者，是生命开始在我们这颗小小的星球上扩展的时候？",
-      "note": "our 指人类共同生活的地球；conquering 在这里是形容生命扩展的比喻。",
-      "vocabs": [
-        {
-          "word": "our small planet",
-          "meaning": "我们这颗小小的星球",
-          "example": "The photo made our small planet look unusually bright."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 326399,
-      "endMs": 330460,
-      "en": "Or when the elements that make up your body were forged in a star?",
-      "zh": "又或者，是构成你身体的元素在一颗恒星中形成的时候？",
-      "note": "make up 在此表示组成，不是编造；that 引导修饰 elements 的从句。",
-      "vocabs": [
-        {
-          "word": "make up your body",
-          "meaning": "构成你的身体",
-          "example": "Several layers make up the roof."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 330460,
-      "endMs": 333640,
-      "en": "We often think in terms of clear categories.",
-      "zh": "我们常用界限分明的类别来思考。",
-      "note": "in terms of 指所采用的角度或框架，不是指一串术语。",
-      "vocabs": [
-        {
-          "word": "think in terms of",
-          "meaning": "以……为框架思考",
-          "example": "Try to think in terms of time rather than distance."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 333640,
-      "endMs": 338560,
-      "en": "The fuzzy borders that make up reality are hard to grasp.",
-      "zh": "构成现实的那些模糊边界很难理解。",
-      "note": "grasp 本指抓住，这里比喻理解抽象概念。",
-      "vocabs": [
-        {
-          "word": "hard to grasp",
-          "meaning": "难以理解",
-          "example": "At first, the difference between the two rules was hard to grasp."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 338560,
-      "endMs": 345480,
-      "en": "In the film's philosophical framing, beginning and end, life and death, you and me,",
-      "zh": "在影片的哲学视角下，开始与结束、生与死、你与我，",
-      "note": "framing 指呈现和理解问题的方式，不等于客观结论。",
-      "vocabs": [
-        {
-          "word": "the film's philosophical framing",
-          "meaning": "影片采用的哲学视角",
-          "example": "The film's philosophical framing gives familiar scenes a new meaning."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 345480,
-      "endMs": 352120,
-      "en": "are not fixed boundaries, but ideas about a pattern that keeps changing in this",
-      "zh": "都不是固定的边界，而是人们对一种模式的理解。这种模式不断变化，存在于这个",
-      "note": "keep 接 -ing 表示持续或反复发生；that 引出修饰 pattern 的从句。",
-      "vocabs": [
-        {
-          "word": "a pattern that keeps changing",
-          "meaning": "一个不断变化的模式",
-          "example": "The tiles form a pattern that keeps changing as you walk past them."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 352120,
-      "endMs": 355320,
-      "en": "universe.",
-      "zh": "宇宙里。",
-      "note": "本条接续上一条的 in this；在此指整体宇宙，而不是虚构故事的世界观。",
-      "vocabs": [
-        {
-          "word": "universe",
-          "meaning": "宇宙",
-          "example": "The two books are set in the same fictional universe."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 355320,
-      "endMs": 360040,
-      "en": "The problem of who we are isn't just a question of our cells but it's also a question of",
-      "zh": "“我们是谁”这个问题，不只关乎细胞，也关乎",
-      "note": "isn't just 为后面的 but it's also 铺垫，突出还有另一个层面。",
-      "vocabs": [
-        {
-          "word": "isn't just a question of",
-          "meaning": "不只是关于……的问题",
-          "example": "Planning the trip isn't just a question of money."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 360040,
-      "endMs": 361700,
-      "en": "our minds.",
-      "zh": "我们的心智。",
-      "note": "mind 在哲学语境中可涵盖意识与思维，不只指某个念头。",
-      "vocabs": [
-        {
-          "word": "our minds",
-          "meaning": "我们的心智",
-          "example": "Long walks can leave room for new ideas to form in our minds."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 361700,
-      "endMs": 367160,
-      "en": "CGP Grey's companion video explores the question from the perspective of the mind.",
-      "zh": "CGP Grey 的配套视频从心智的角度探讨了这个问题。",
-      "note": "from the perspective of 表示从某个视角出发，限定探讨问题的方式。",
-      "vocabs": [
-        {
-          "word": "from the perspective of the mind",
-          "meaning": "从心智的角度",
-          "example": "The novel tells the story from the perspective of a child."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 368160,
-      "endMs": 373680,
-      "en": "This is where the companion video takes over.",
-      "zh": "接下来，由那部配套视频接着讲。",
-      "note": "take over 在此指接续同一话题的讲述，不表示取得控制权。",
-      "vocabs": [
-        {
-          "word": "takes over",
-          "meaning": "接下来接手",
-          "example": "After the introduction, the guest speaker takes over."
+          "word": "With your conception",
+          "meaning": "从你受孕时开始",
+          "example": "The story could begin with your conception or with earlier generations."
         }
       ]
     },
     {
       "id": 87,
-      "startMs": 373680,
-      "endMs": 377760,
-      "en": "Okay, so now go watch CGP Grey's video.",
-      "zh": "好，原片接着请观众去看 CGP Grey 的视频。",
-      "note": "go watch 是常见的口语表达，可理解为 go and watch；这里转述原片邀请。",
+      "startMs": 321120,
+      "endMs": 322920,
+      "en": "When the first human arose?",
+      "zh": "从第一个人类出现时？",
+      "note": "arose 是 arise 的过去式；这里设问，而非断言有一条清晰的演化分界。",
       "vocabs": [
         {
-          "word": "go watch",
-          "meaning": "去看",
-          "example": "We can go watch the parade after lunch."
+          "word": "the first human arose",
+          "meaning": "第一个人类出现了",
+          "example": "The film asks what it would mean to say that the first human arose."
         }
       ]
     },
     {
       "id": 88,
-      "startMs": 377760,
-      "endMs": 381240,
-      "en": "If you're not yet subscribed to his channel, you should really change that now.",
-      "zh": "原片还请当时尚未订阅的观众订阅他的频道。",
-      "note": "not yet 表示截至所说的时间还未发生；subscribed to 后接频道或服务。",
+      "startMs": 322920,
+      "endMs": 326400,
+      "en": "When life first began conquering our small planet?",
+      "zh": "从生命初次在这颗小小的行星上扩展时？",
+      "note": "conquering 在此比喻扩展，并不赋予生命有意征服的动机；planet 指地球，不是 asteroid。",
       "vocabs": [
         {
-          "word": "not yet subscribed to",
-          "meaning": "还没订阅……",
-          "example": "I had not yet subscribed to the newsletter when the first issue came out."
+          "word": "our small planet",
+          "meaning": "我们的小行星世界",
+          "example": "The photograph offers a new view of our small planet."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 326400,
+      "endMs": 330439,
+      "en": "Or when the elements that make up your body were forged in a star?",
+      "zh": "还是从构成你身体的元素在恒星里形成时？",
+      "note": "forge 原指锻造；此处借指形成元素，不是字面上的锻打。",
+      "vocabs": [
+        {
+          "word": "were forged in a star",
+          "meaning": "在恒星里形成",
+          "example": "The exhibit describes elements that were forged in a star."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 330439,
+      "endMs": 333639,
+      "en": "Our human brains evolved to deal with absolutes.",
+      "zh": "人类的大脑在演化中习惯于处理界限分明的概念。",
+      "note": "deal with 意为处理；absolutes 在作者论证中指非此即彼的分类。",
+      "vocabs": [
+        {
+          "word": "deal with absolutes",
+          "meaning": "处理绝对、分明的概念",
+          "example": "The puzzle asks us to deal with absolutes rather than degrees."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 333639,
+      "endMs": 338360,
+      "en": "The fuzzy borders that make up reality are hard to grasp.",
+      "zh": "可现实中的边界往往模糊，并不容易理解。",
+      "note": "grasp 由“抓住”引申为理解抽象概念。",
+      "vocabs": [
+        {
+          "word": "are hard to grasp",
+          "meaning": "很难理解",
+          "example": "These differences are hard to grasp without examples."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 338360,
+      "endMs": 345560,
+      "en": "Maybe ideas like beginning and end, life and death, you and me, are really not absolutes,",
+      "zh": "也许开始与结束、生与死、你与我，并不是非黑即白、界限绝对的概念，",
+      "note": "not absolutes 否定界限绝对；Maybe 表明这是旁白的思考。",
+      "vocabs": [
+        {
+          "word": "are really not absolutes",
+          "meaning": "实际上并不是绝对的",
+          "example": "The essay argues that the two categories are really not absolutes."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "startMs": 345560,
+      "endMs": 351439,
+      "en": "but ideas belonging to a fluent pattern, a pattern that is lost in this strange and",
+      "zh": "而是属于一种流动的模式，一个隐没在这奇异而",
+      "note": "that 引导限定从句；lost 指在广阔背景中难以辨明，句意跨到下一条。",
+      "vocabs": [
+        {
+          "word": "a pattern that is lost",
+          "meaning": "一个隐没其中的模式",
+          "example": "The artist drew a pattern that is lost in the shadows."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "startMs": 351439,
+      "endMs": 355319,
+      "en": "beautiful universe.",
+      "zh": "美丽的宇宙里的模式。",
+      "note": "beautiful 与上一条末尾的 strange 并列，共同修饰 universe。",
+      "vocabs": [
+        {
+          "word": "beautiful universe",
+          "meaning": "美丽的宇宙",
+          "example": "The illustrations invite readers to explore a beautiful universe."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "startMs": 355319,
+      "endMs": 359399,
+      "en": "The problem of who we are isn't just a question of our cells, but it's also",
+      "zh": "我们是谁，不只是关于我们的细胞的问题，也是……",
+      "note": "is not just … but also … 表示「不只是……也……」；这里用 our cells 和下一条的 our minds 对照，连读时 our cells 容易听成 ourselves。",
+      "vocabs": [
+        {
+          "word": "The problem of who we are",
+          "meaning": "“我们是谁”这个问题",
+          "example": "The novel returns to the problem of who we are."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "startMs": 359400,
+      "endMs": 361680,
+      "en": "a question of our minds.",
+      "zh": "关乎我们的心智。",
+      "note": "a question of 表示讨论所关乎的主题；mind 在此指心智。",
+      "vocabs": [
+        {
+          "word": "a question of our minds",
+          "meaning": "一个关于我们心智的问题",
+          "example": "The essay calls perception a question of our minds and our surroundings."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "startMs": 361680,
+      "endMs": 367160,
+      "en": "Just as our cells can be divided and separated from us, so can our very brains be divided",
+      "zh": "就像我们的细胞可以分开、脱离身体，连我们的大脑也可以被分开，",
+      "note": "just as 与后面的 so 构成类比；这是片尾提问的铺垫，不是操作说明。",
+      "vocabs": [
+        {
+          "word": "Just as our cells",
+          "meaning": "正如我们的细胞……",
+          "example": "Just as our cells differ in shape, the illustrations differ in color."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "startMs": 367160,
+      "endMs": 368480,
+      "en": "and separated from us.",
+      "zh": "并与我们分离。",
+      "note": "separate from 表示与某个整体或对象分开；本条接上句的并列说法。",
+      "vocabs": [
+        {
+          "word": "separated from us",
+          "meaning": "与我们分离",
+          "example": "In the story, the dog was briefly separated from us."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "startMs": 368480,
+      "endMs": 373840,
+      "en": "While still in the skull, click here to go to my channel and watch the next part.",
+      "zh": "即使它仍在颅骨里。原片接着邀请观众到配套频道观看下一部分。",
+      "note": "next part 指系列中紧接着的部分；这里仅转述原片邀请。",
+      "vocabs": [
+        {
+          "word": "watch the next part",
+          "meaning": "观看下一部分",
+          "example": "We decided to watch the next part after lunch."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "startMs": 373840,
+      "endMs": 377800,
+      "en": "Okay, so now go watch CGP Grey's video.",
+      "zh": "接下来，原片推荐观看 CGP Grey 的视频。",
+      "note": "美式口语常用 go 加动词原形；这里是原片推荐，不是新的操作要求。",
+      "vocabs": [
+        {
+          "word": "go watch",
+          "meaning": "去看看",
+          "example": "Let's go watch the rehearsal."
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "startMs": 377800,
+      "endMs": 381280,
+      "en": "If you're not yet subscribed to his channel, you should really change that now.",
+      "zh": "原片还打趣说，如果当时还没订阅他的频道，不妨订阅一下。",
+      "note": "not yet 表示到某时点尚未发生；subscribe to 是固定搭配，此处只转述历史口播。",
+      "vocabs": [
+        {
+          "word": "not yet subscribed to his channel",
+          "meaning": "还没有订阅他的频道",
+          "example": "The old announcement was aimed at viewers not yet subscribed to his channel."
         }
       ]
     }
-  ],
-  "titleZh": "你究竟是什么？从细胞到自我",
-  "publisher": "Kurzgesagt – In a Nutshell",
-  "category": "生命科学与哲学",
-  "publishedAt": "2016-05-31",
-  "importedAt": "2026-12-21T11:12:40+08:00"
+  ]
 }
