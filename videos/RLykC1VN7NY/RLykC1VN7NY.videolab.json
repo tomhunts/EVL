@@ -1,0 +1,1408 @@
+{
+  "format": "videolab/1",
+  "videoId": "RLykC1VN7NY",
+  "title": "Death From Space — Gamma-Ray Bursts Explained",
+  "url": "https://www.youtube.com/watch?v=RLykC1VN7NY",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 4280,
+      "en": "Some of the brightest known flashes in the universe come from",
+      "zh": "宇宙中已知最明亮的一些闪光，来自",
+      "note": "known 限定为已知记录；some of 说明只取其中一部分。",
+      "vocabs": [
+        {
+          "word": "the brightest known flashes",
+          "meaning": "已知最明亮的闪光",
+          "example": "The exhibit includes images of some of the brightest known flashes."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 4280,
+      "endMs": 9800,
+      "en": "rare cosmic events far beyond our own galaxy.",
+      "zh": "银河系之外极远处罕见的宇宙事件。",
+      "note": "far 加强 beyond，说明距离远超前面提出的边界。",
+      "vocabs": [
+        {
+          "word": "far beyond our own galaxy",
+          "meaning": "远在我们银河系之外",
+          "example": "The signal came from far beyond our own galaxy."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 9800,
+      "endMs": 14280,
+      "en": "Their energy output can be enormous,",
+      "zh": "这类事件释放的能量可能极为巨大，",
+      "note": "output 在这里指向外释放的能量；can 提醒这是可能达到的量级。",
+      "vocabs": [
+        {
+          "word": "energy output",
+          "meaning": "能量释放量",
+          "example": "The report compares the energy output of several solar installations."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 14280,
+      "endMs": 19879,
+      "en": "although the exact amount depends on the burst and how narrowly its radiation is directed.",
+      "zh": "不过确切的能量取决于具体的暴发，以及辐射方向有多集中。",
+      "note": "depend on 后接影响结果的因素；后面的 how 引出第二个因素。",
+      "vocabs": [
+        {
+          "word": "depends on the burst",
+          "meaning": "取决于具体的暴发",
+          "example": "The final appearance depends on the lighting and the camera angle."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 19879,
+      "endMs": 24800,
+      "en": "Astronomers call these natural events gamma-ray",
+      "zh": "天文学家把这类自然现象称为伽马射线",
+      "note": "events 在这里指自然发生的事件；术语被字幕切开，接下一条。",
+      "vocabs": [
+        {
+          "word": "these natural events",
+          "meaning": "这些自然现象",
+          "example": "The museum explains how observers recorded these natural events."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 24800,
+      "endMs": 30920,
+      "en": "bursts. What produces one, and what does it mean",
+      "zh": "暴。它是怎么产生的？对地球上的",
+      "note": "one 代替前面的单数同类事物，即一次伽马射线暴，避免重复术语。",
+      "vocabs": [
+        {
+          "word": "What produces one",
+          "meaning": "是什么产生了这种现象",
+          "example": "The guide shows a rainbow and asks what produces one."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 30920,
+      "endMs": 33439,
+      "en": "for observers on Earth?",
+      "zh": "观测者来说，这又意味着什么？",
+      "note": "on Earth 表示地点；本条接上一条末尾的 for。",
+      "vocabs": [
+        {
+          "word": "observers on Earth",
+          "meaning": "地球上的观测者",
+          "example": "The eclipse was visible to some observers on Earth."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 40159,
+      "endMs": 46159,
+      "en": "To understand gamma ray bursts we first have to understand gamma rays. Gamma",
+      "zh": "要了解伽马射线暴，首先要了解伽马射线。伽马",
+      "note": "first 表示先后次序；have to 突出这是理解后续内容的前提。",
+      "vocabs": [
+        {
+          "word": "we first have to understand",
+          "meaning": "我们首先得了解……",
+          "example": "To read the chart, we first have to understand its labels."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 46159,
+      "endMs": 51240,
+      "en": "rays are electromagnetic radiation waves which carry energy just like visible",
+      "zh": "射线是携带能量的电磁波，就像可见",
+      "note": "which carry energy 补充这些电磁波的共同点；并不表示各种波的能量相等。",
+      "vocabs": [
+        {
+          "word": "electromagnetic radiation waves",
+          "meaning": "电磁辐射波",
+          "example": "The display identifies several types of electromagnetic radiation waves."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 51240,
+      "endMs": 56160,
+      "en": "light. Visible light is a tiny part of the electromagnetic spectrum. It's the",
+      "zh": "光一样。可见光只占电磁谱的一小部分，也就是",
+      "note": "part of 表示局部与整体的关系；tiny 强调所占范围很小。",
+      "vocabs": [
+        {
+          "word": "a tiny part of the electromagnetic spectrum",
+          "meaning": "电磁谱中极小的一部分",
+          "example": "Visible light is a tiny part of the electromagnetic spectrum."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 56160,
+      "endMs": 60719,
+      "en": "part your eyes can see. At lower energies there are radio waves,",
+      "zh": "肉眼能看见的那部分。能量更低的有无线电波，",
+      "note": "lower 是比较级；这里在介绍谱段顺序，并不用于判断肉眼能不能看见。",
+      "vocabs": [
+        {
+          "word": "At lower energies",
+          "meaning": "在较低能量一侧",
+          "example": "At lower energies, the chart lists radio waves."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 60719,
+      "endMs": 67000,
+      "en": "microwaves and infrared and at higher energies ultraviolet, x-rays and gamma",
+      "zh": "微波和红外线；能量更高的有紫外线、X 射线和伽马",
+      "note": "与前面的 at lower energies 对照；本条最后一个术语接下一条。",
+      "vocabs": [
+        {
+          "word": "at higher energies",
+          "meaning": "在较高能量一侧",
+          "example": "The illustration uses a different color at higher energies."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 67000,
+      "endMs": 72760,
+      "en": "rays. Gamma rays are at the high-energy end of the electromagnetic spectrum.",
+      "zh": "射线。伽马射线处于电磁谱的高能端。",
+      "note": "high-energy 作带连字符的复合形容词，修饰 end。",
+      "vocabs": [
+        {
+          "word": "the high-energy end",
+          "meaning": "高能端",
+          "example": "The label sits at the high-energy end of the spectrum."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 72760,
+      "endMs": 78400,
+      "en": "The exact comparison with visible light depends on each photon's energy.",
+      "zh": "要和可见光作精确比较，还得看每个光子的能量。",
+      "note": "each 后接单数；photon's 表示这一光子对应的能量，不是整束光的总能量。",
+      "vocabs": [
+        {
+          "word": "each photon's energy",
+          "meaning": "每个光子的能量",
+          "example": "The explanation focuses on each photon's energy."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 78400,
+      "endMs": 83200,
+      "en": "makes gamma rays a form of ionizing radiation meaning they are energetic",
+      "zh": "这使伽马射线成为一种电离辐射，也就是说，它有足够的能量",
+      "note": "a form of 指同一类别中的一种；meaning 引出术语含义，接下一条。",
+      "vocabs": [
+        {
+          "word": "a form of ionizing radiation",
+          "meaning": "一种电离辐射",
+          "example": "The glossary gives an example of a form of ionizing radiation."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 83200,
+      "endMs": 89320,
+      "en": "enough to remove electrons from atoms or molecules.",
+      "zh": "让电子脱离原子或分子。",
+      "note": "remove A from B 表示使 A 脱离 B；与上条的 energetic enough to 连读。",
+      "vocabs": [
+        {
+          "word": "remove electrons from atoms or molecules",
+          "meaning": "让电子脱离原子或分子",
+          "example": "The textbook defines ionization as a change that can remove electrons from atoms or molecules."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 89320,
+      "endMs": 93080,
+      "en": "Ionizing radiation can cause damage in biological tissue.",
+      "zh": "电离辐射可能损伤生物组织。",
+      "note": "can 说明潜在影响，原句没有断言一旦接触就必然受损。",
+      "vocabs": [
+        {
+          "word": "can cause damage",
+          "meaning": "可能造成损伤",
+          "example": "Strong sunlight can cause damage to old photographs."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 93080,
+      "endMs": 96400,
+      "en": "The actual effect depends on exposure and other factors.",
+      "zh": "实际影响取决于暴露情况以及其他因素。",
+      "note": "exposure 在此指接触辐射的情况；and other factors 提示不只有一个决定因素。",
+      "vocabs": [
+        {
+          "word": "depends on exposure and other factors",
+          "meaning": "取决于暴露及其他因素",
+          "example": "Fading depends on exposure and other factors."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 96400,
+      "endMs": 100800,
+      "en": "[Science note] Earth's atmosphere absorbs most gamma rays from space. The ozone layer's best-known role is filtering ultraviolet radiation.",
+      "zh": "【科学说明】地球大气会吸收来自太空的大部分伽马射线。臭氧层最广为人知的作用，是过滤紫外线。",
+      "note": "filtering 是动名词作表语；此处特指臭氧层常被提及的作用，不是把它当作伽马射线的主要屏障。",
+      "vocabs": [
+        {
+          "word": "filtering ultraviolet radiation",
+          "meaning": "过滤紫外线",
+          "example": "The exhibit includes a panel on filtering ultraviolet radiation."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 100800,
+      "endMs": 104840,
+      "en": "These are different processes.",
+      "zh": "这是两个不同的过程。",
+      "note": "These 回指上面两种情形；processes 用复数，强调不要混为一谈。",
+      "vocabs": [
+        {
+          "word": "different processes",
+          "meaning": "不同的过程",
+          "example": "Printing and binding are different processes."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 104840,
+      "endMs": 110760,
+      "en": "How, then, were bursts of gamma rays from space discovered?",
+      "zh": "那么，来自太空的伽马射线暴最初是怎么被发现的？",
+      "note": "were … discovered 构成被动疑问句；How, then 引出接下来解释的历史问题。",
+      "vocabs": [
+        {
+          "word": "were bursts of gamma rays from space discovered",
+          "meaning": "来自太空的伽马射线暴是怎样被发现的",
+          "example": "How were the paintings discovered?"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 110760,
+      "endMs": 115120,
+      "en": "During the Cold War, space-based monitoring instruments",
+      "zh": "冷战期间，部署在太空的监测仪器",
+      "note": "space-based 是带连字符的前置形容词，表示仪器所在的环境；谓语接下一条。",
+      "vocabs": [
+        {
+          "word": "space-based monitoring instruments",
+          "meaning": "天基监测仪器",
+          "example": "The article discusses how space-based monitoring instruments widened the record."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 115120,
+      "endMs": 119859,
+      "en": "recorded unexpected gamma-ray flashes.",
+      "zh": "记录到一些出乎意料的伽马射线闪光。",
+      "note": "record 这里是把观测数据记录下来，unexpected 说明信号未在预料之中。",
+      "vocabs": [
+        {
+          "word": "recorded unexpected gamma-ray flashes",
+          "meaning": "记录到出乎意料的伽马射线闪光",
+          "example": "The instrument recorded unexpected changes in brightness."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 119859,
+      "endMs": 125620,
+      "en": "The flashes came from space and many of them lasted only seconds.",
+      "zh": "这些闪光来自太空，许多只持续了几秒。",
+      "note": "last 在这里作动词「持续」；only 强调时间很短，many 不等于全部。",
+      "vocabs": [
+        {
+          "word": "lasted only seconds",
+          "meaning": "只持续了几秒",
+          "example": "The burst of applause lasted only seconds."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 125620,
+      "endMs": 129159,
+      "en": "The detection opened up a new area of astronomical research.",
+      "zh": "这一发现开辟了一个新的天文学研究领域。",
+      "note": "open up 在学术语境中可指创造新的研究机会，不是打开实体空间。",
+      "vocabs": [
+        {
+          "word": "opened up a new area",
+          "meaning": "开辟了一个新领域",
+          "example": "The archive opened up a new area of research."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 129159,
+      "endMs": 134420,
+      "en": "Astronomers use telescopes that detect different parts of the spectrum.",
+      "zh": "天文学家用不同的望远镜来观测电磁谱的不同部分。",
+      "note": "different parts 指不同波段；detect 是探测，不限于看得见的光。",
+      "vocabs": [
+        {
+          "word": "detect different parts of the spectrum",
+          "meaning": "探测电磁谱的不同部分",
+          "example": "The instruments detect different parts of the spectrum."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 134420,
+      "endMs": 138100,
+      "en": "Space-based instruments can detect gamma rays before they reach the lower atmosphere.",
+      "zh": "天基仪器能在伽马射线抵达低层大气前探测到它们。",
+      "note": "before 引出时间条件；they 回指伽马射线，不是监测仪器。",
+      "vocabs": [
+        {
+          "word": "before they reach the lower atmosphere",
+          "meaning": "在它们抵达低层大气之前",
+          "example": "The instruments make observations before the signals reach the ground."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 138100,
+      "endMs": 142140,
+      "en": "For decades, the distances and causes were uncertain.",
+      "zh": "几十年来，人们一直不能确定这些暴发的距离和成因。",
+      "note": "were uncertain 表示当时的认识状态，不等于天体的距离本身发生变化。",
+      "vocabs": [
+        {
+          "word": "the distances and causes were uncertain",
+          "meaning": "距离和成因尚不确定",
+          "example": "For years, the dates and causes were uncertain."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 142140,
+      "endMs": 147020,
+      "en": "Observations of afterglows helped identify host galaxies",
+      "zh": "对余辉的观测帮助天文学家识别了这些暴发所在的星系，",
+      "note": "help 后可直接接动词原形；host galaxy 指相关天文事件所在的星系。",
+      "vocabs": [
+        {
+          "word": "helped identify host galaxies",
+          "meaning": "帮助识别宿主星系",
+          "example": "The new labels helped identify the oldest items in the display."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 147020,
+      "endMs": 151460,
+      "en": "and showed that many bursts were far outside the Milky Way.",
+      "zh": "也表明，许多暴发远在银河系之外。",
+      "note": "far 强化 outside 表示的位置；the Milky Way 是银河系的固定名称。",
+      "vocabs": [
+        {
+          "word": "far outside the Milky Way",
+          "meaning": "远在银河系之外",
+          "example": "The observations point to objects far outside the Milky Way."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 151460,
+      "endMs": 155000,
+      "en": "Detecting them at those distances implied very high energy output.",
+      "zh": "能在那么远的地方探测到它们，意味着它们释放的能量极高。",
+      "note": "imply 描述根据观测作出推断，不是直接读出某次暴发的精确能量。",
+      "vocabs": [
+        {
+          "word": "implied very high energy output",
+          "meaning": "意味着能量释放极高",
+          "example": "Detecting the signal from that distance implied very high energy output."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 155000,
+      "endMs": 159000,
+      "en": "The inferred energy also depends on how narrowly the emission is directed.",
+      "zh": "推算出的能量，也取决于辐射集中在多窄的范围内。",
+      "note": "inferred 表明数值是由观测推断的，不是直接测得的总量。",
+      "vocabs": [
+        {
+          "word": "The inferred energy",
+          "meaning": "推算出的能量",
+          "example": "The inferred energy differs between the two models."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 159000,
+      "endMs": 162000,
+      "en": "Gamma-ray bursts are among the brightest high-energy events astronomers observe.",
+      "zh": "伽马射线暴是天文学家观测到的最明亮的高能现象之一。",
+      "note": "among 加最高级表示位居前列，但不确定单一名次。",
+      "vocabs": [
+        {
+          "word": "among the brightest",
+          "meaning": "跻身最明亮的一批",
+          "example": "These stars are among the brightest in the image."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 162000,
+      "endMs": 165000,
+      "en": "So, where do they come from?",
+      "zh": "那么，它们从哪里来？",
+      "note": "come from 在这里问成因和来源，不只问方位。",
+      "vocabs": [
+        {
+          "word": "where do they come from?",
+          "meaning": "它们从哪儿来？",
+          "example": "We found two unfamiliar words, but where do they come from?"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 165000,
+      "endMs": 169000,
+      "en": "They are associated with some extreme stellar events.",
+      "zh": "它们与某些极端的恒星事件有关。",
+      "note": "be associated with 表示存在关联；some 限定为部分恒星事件。",
+      "vocabs": [
+        {
+          "word": "are associated with",
+          "meaning": "与……有关",
+          "example": "These patterns are associated with seasonal changes."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 169000,
+      "endMs": 172000,
+      "en": "Some involve the formation of a black hole or another compact remnant.",
+      "zh": "有些事件涉及黑洞或其他致密遗迹的形成。",
+      "note": "remnant 指过程结束后留下的部分，compact 强调物质集中。",
+      "vocabs": [
+        {
+          "word": "another compact remnant",
+          "meaning": "另一种致密遗迹",
+          "example": "The animation compares a black hole with another compact remnant."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 172000,
+      "endMs": 175000,
+      "en": "Astronomers often classify bursts as short or long by duration.",
+      "zh": "天文学家通常按持续时间，把伽马射线暴分为短暴和长暴。",
+      "note": "classify A as B 指把对象划入某类；持续时间是这里的分类指标。",
+      "vocabs": [
+        {
+          "word": "classify bursts as short or long",
+          "meaning": "把暴分为短暴或长暴",
+          "example": "The researchers classify bursts as short or long in the chart."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 175000,
+      "endMs": 178000,
+      "en": "Duration is useful but is not a perfect guide to origin.",
+      "zh": "持续时间是有用的线索，却不能完全用来判断起源。",
+      "note": "guide to 指判断时参考的线索，不表示可以凭这一项确定结果。",
+      "vocabs": [
+        {
+          "word": "not a perfect guide to origin",
+          "meaning": "不能完全指示其起源",
+          "example": "Color is not a perfect guide to origin in this collection."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 178000,
+      "endMs": 180000,
+      "en": "Long bursts can last tens of seconds or more.",
+      "zh": "长暴可以持续几十秒，甚至更久。",
+      "note": "tens of 表示大致量级；or more 给较长的情况留出余地。",
+      "vocabs": [
+        {
+          "word": "tens of seconds or more",
+          "meaning": "几十秒或更长",
+          "example": "The recording may pause for tens of seconds or more."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 180000,
+      "endMs": 183000,
+      "en": "Many are associated with the collapse of massive stars.",
+      "zh": "许多长暴与大质量恒星坍缩有关。",
+      "note": "massive 比较质量，不能仅理解为体积大。",
+      "vocabs": [
+        {
+          "word": "the collapse of massive stars",
+          "meaning": "大质量恒星的坍缩",
+          "example": "The exhibit discusses the collapse of massive stars."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 183000,
+      "endMs": 186000,
+      "en": "The outcome depends on the star and may involve a compact remnant.",
+      "zh": "结果取决于恒星本身，也可能留下致密遗迹。",
+      "note": "depend on 引出使结果出现差异的条件。",
+      "vocabs": [
+        {
+          "word": "depends on the star",
+          "meaning": "取决于这颗恒星",
+          "example": "The exact color in the model depends on the star."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 186000,
+      "endMs": 188000,
+      "en": "Many short bursts last less than a few seconds.",
+      "zh": "许多短暴持续不到几秒。",
+      "note": "less than 给出范围上限；many 指许多，不是全部。",
+      "vocabs": [
+        {
+          "word": "less than a few seconds",
+          "meaning": "不到几秒",
+          "example": "The display flickered for less than a few seconds."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 188000,
+      "endMs": 192000,
+      "en": "Observations connect many of them to mergers involving neutron stars.",
+      "zh": "观测表明，许多短暴与涉及中子星的合并事件有关。",
+      "note": "involving 后置修饰 mergers，说明哪些天体参与。",
+      "vocabs": [
+        {
+          "word": "mergers involving neutron stars",
+          "meaning": "涉及中子星的合并事件",
+          "example": "The lecture covers mergers involving neutron stars."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 192000,
+      "endMs": 194000,
+      "en": "Over millions of years,",
+      "zh": "在数百万年的时间里，",
+      "note": "over 强调变化跨越一段时间；具体变化由下一条说明。",
+      "vocabs": [
+        {
+          "word": "Over millions of years",
+          "meaning": "历经数百万年",
+          "example": "Over millions of years, the canyon grew deeper."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 194000,
+      "endMs": 197000,
+      "en": "their orbits decay by emitting gravitational waves.",
+      "zh": "它们通过发出引力波损失能量，轨道逐渐收缩。",
+      "note": "decay 在此指轨道随时间变化，不指材料腐烂。",
+      "vocabs": [
+        {
+          "word": "their orbits decay",
+          "meaning": "它们的轨道逐渐衰减",
+          "example": "The animation follows the stars as their orbits decay."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 197000,
+      "endMs": 199000,
+      "en": "Once they are close enough to touch,",
+      "zh": "等它们近到足以接触时，",
+      "note": "enough 放在形容词后，说明达到接触所需的程度。",
+      "vocabs": [
+        {
+          "word": "close enough to touch",
+          "meaning": "近到足以接触",
+          "example": "The branches grew close enough to touch."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 199000,
+      "endMs": 202000,
+      "en": "The merger can leave a black hole or a massive neutron star.",
+      "zh": "合并可能留下黑洞，也可能留下质量较大的中子星。",
+      "note": "massive 指质量大；can leave 给出可能结果，而非确定结局。",
+      "vocabs": [
+        {
+          "word": "a massive neutron star",
+          "meaning": "一颗大质量中子星",
+          "example": "The model includes a massive neutron star."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 202000,
+      "endMs": 206000,
+      "en": "Both kinds of events can produce energetic outflows.",
+      "zh": "这两类事件都可能产生高能外流。",
+      "note": "outflow 指向外流动的物质或能量；can 表示可能。",
+      "vocabs": [
+        {
+          "word": "energetic outflows",
+          "meaning": "高能外流",
+          "example": "The illustration shows energetic outflows around the star."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "startMs": 206000,
+      "endMs": 210000,
+      "en": "A compact remnant can be surrounded by matter,",
+      "zh": "致密遗迹周围可能环绕着物质，",
+      "note": "被动中的 by 引出围绕它的东西；此处仍是可能情形。",
+      "vocabs": [
+        {
+          "word": "be surrounded by matter",
+          "meaning": "被物质包围",
+          "example": "The model allows the object to be surrounded by matter."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "startMs": 210000,
+      "endMs": 212000,
+      "en": "and the ensuing dynamics are still being studied.",
+      "zh": "之后的动力学过程，仍在研究中。",
+      "note": "ensuing 指接着发生；dynamics 指这些物质如何运动与演变。",
+      "vocabs": [
+        {
+          "word": "the ensuing dynamics",
+          "meaning": "随之发生的动力学过程",
+          "example": "The film illustrates the ensuing dynamics with a simplified sequence."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "startMs": 212000,
+      "endMs": 216000,
+      "en": "Some of the material and energy can escape in narrow jets.",
+      "zh": "一部分物质和能量可能以狭窄喷流的形式向外逸出，",
+      "note": "in 描述逸出的形式；some 限定只有一部分。",
+      "vocabs": [
+        {
+          "word": "escape in narrow jets",
+          "meaning": "以狭窄喷流的形式逸出",
+          "example": "The simulation shows how material might escape in narrow jets."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "startMs": 216000,
+      "endMs": 220000,
+      "en": "which funnels hot jets of particles traveling at nearly the speed of light.",
+      "zh": "喷流中的高温粒子运动得非常快，接近光速。",
+      "note": "nearly 表示接近但不等于；traveling 修饰 particles。",
+      "vocabs": [
+        {
+          "word": "traveling at nearly the speed of light",
+          "meaning": "以接近光速的速度运动",
+          "example": "The illustration depicts particles traveling at nearly the speed of light."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "startMs": 220000,
+      "endMs": 224000,
+      "en": "Under suitable conditions these jets emit high-energy gamma rays.",
+      "zh": "在合适的条件下，这些喷流会发出高能伽马射线。",
+      "note": "under 引出成立条件，不是所有喷流都能产生同样的辐射。",
+      "vocabs": [
+        {
+          "word": "Under suitable conditions",
+          "meaning": "在适当条件下",
+          "example": "Under suitable conditions, the instrument can record a clear signal."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 224000,
+      "endMs": 226000,
+      "en": "They are natural astrophysical phenomena, not directed weapons.",
+      "zh": "这些是自然发生的天体物理现象，并非人为定向的装置。",
+      "note": "phenomena 是 phenomenon 的复数；natural 明确来源。",
+      "vocabs": [
+        {
+          "word": "natural astrophysical phenomena",
+          "meaning": "自然天体物理现象",
+          "example": "The exhibit describes several natural astrophysical phenomena."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "startMs": 226000,
+      "endMs": 230000,
+      "en": "A jet can look particularly bright",
+      "zh": "喷流在我们看来可能特别亮，",
+      "note": "look 表明这里说的是观测到的亮度；下一条给出观察角度的条件。",
+      "vocabs": [
+        {
+          "word": "look particularly bright",
+          "meaning": "看上去特别亮",
+          "example": "The snow can look particularly bright in the morning."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 230000,
+      "endMs": 234000,
+      "en": "when it points near our line of sight.",
+      "zh": "尤其是在它指向接近我们视线的方向时。",
+      "note": "near 提示不必完全对齐；line of sight 说的是从观察者看去的方向。",
+      "vocabs": [
+        {
+          "word": "near our line of sight",
+          "meaning": "接近我们的视线方向",
+          "example": "The telescope tracked an object near our line of sight."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 234000,
+      "endMs": 239000,
+      "en": "The full explanation requires more physical modeling.",
+      "zh": "要完整解释这一现象，还需要进一步建立物理模型。",
+      "note": "require 表示需要；modeling 是构建理论描述，不等于已有完整结论。",
+      "vocabs": [
+        {
+          "word": "requires more physical modeling",
+          "meaning": "需要进一步建立物理模型",
+          "example": "Explaining the tide in that bay requires more physical modeling."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "startMs": 239000,
+      "endMs": 242000,
+      "en": "Telescopes look for naturally occurring bursts across the sky.",
+      "zh": "望远镜在天空各处寻找自然发生的暴发事件。",
+      "note": "naturally occurring 在名词前作定语，强调自然发生。",
+      "vocabs": [
+        {
+          "word": "naturally occurring bursts",
+          "meaning": "自然发生的暴发",
+          "example": "The exhibit displays images of naturally occurring bursts of light."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 242000,
+      "endMs": 245000,
+      "en": "Their apparent rate depends on the sensitivity and sky coverage of the instruments.",
+      "zh": "看起来发生得有多频繁，取决于仪器的灵敏度和天空覆盖范围。",
+      "note": "apparent rate 指仪器所见的频率，不能直接等同于实际发生率。",
+      "vocabs": [
+        {
+          "word": "the sensitivity and sky coverage",
+          "meaning": "灵敏度和天空覆盖范围",
+          "example": "The report compares the sensitivity and sky coverage of two instruments."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "startMs": 245000,
+      "endMs": 247000,
+      "en": "The bursts that are detected from distant galaxies do not normally threaten life here.",
+      "zh": "通常，从遥远星系探测到的这类暴发不会威胁地球上的生命。",
+      "note": "from 指信号来源；normally 说明通常情形，并非下文假设的情境。",
+      "vocabs": [
+        {
+          "word": "from distant galaxies",
+          "meaning": "来自遥远星系",
+          "example": "The telescope can record faint light from distant galaxies."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "startMs": 247000,
+      "endMs": 250000,
+      "en": "Some space telescopes see roughly daily events, depending on the instrument.",
+      "zh": "有些太空望远镜平均大约每天能看到一次这类事件，具体因仪器而异。",
+      "note": "depending on 引出限定条件；roughly 表示约数，不是固定的观测频次。",
+      "vocabs": [
+        {
+          "word": "depending on the instrument",
+          "meaning": "取决于所用仪器",
+          "example": "The colors may look different, depending on the instrument."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "startMs": 250000,
+      "endMs": 253000,
+      "en": "Distance is important for judging their effect.",
+      "zh": "判断它们的影响时，距离很重要。",
+      "note": "for 后接动名词 judging；their 回指所讨论的暴发事件。",
+      "vocabs": [
+        {
+          "word": "for judging their effect",
+          "meaning": "对于判断它们的影响",
+          "example": "The baseline readings are useful for judging their effect."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "startMs": 253000,
+      "endMs": 255000,
+      "en": "Most classical gamma-ray bursts in these surveys are extragalactic.",
+      "zh": "这些巡天观测中的经典伽马射线暴，大多来自银河系外。",
+      "note": "extragalactic 的 extra- 表示在……之外；most 指这批观测中的大多数。",
+      "vocabs": [
+        {
+          "word": "are extragalactic",
+          "meaning": "来自银河系外",
+          "example": "The chart marks which sources are extragalactic."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "startMs": 255000,
+      "endMs": 259000,
+      "en": "Their observed radiation at Earth is too weak to pose the scenario described next.",
+      "zh": "在地球上观测到的辐射太弱，不会出现接下来所说的情形。",
+      "note": "too … to … 表示程度不足以出现后面的结果；这里仅指先前提到的观测。",
+      "vocabs": [
+        {
+          "word": "too weak to pose",
+          "meaning": "太弱，不足以引发",
+          "example": "The breeze was too weak to pose a problem for the picnic."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "startMs": 259000,
+      "endMs": 262000,
+      "en": "[Hypothesis] Researchers have considered whether a nearby burst directed toward Earth could affect the atmosphere.",
+      "zh": "【假设】研究人员讨论过一种情形：如果近处的自然暴发恰好面向地球，会不会影响大气？",
+      "note": "could 表示假定前提下的可能性；whether 表明这是研究问题，不是预言。",
+      "vocabs": [
+        {
+          "word": "could affect the atmosphere",
+          "meaning": "是否可能影响大气",
+          "example": "The study asked whether a natural event could affect the atmosphere."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "startMs": 262000,
+      "endMs": 264000,
+      "en": "The answer would depend on the distance,",
+      "zh": "答案将取决于距离、",
+      "note": "would 说明是对上条假设作答；其他决定因素在下一条补全。",
+      "vocabs": [
+        {
+          "word": "would depend on the distance",
+          "meaning": "将取决于距离",
+          "example": "Walking time would depend on the distance."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 264000,
+      "endMs": 267000,
+      "en": "the emission and the direction.",
+      "zh": "辐射的性质以及传播方向。",
+      "note": "and 连接两个条件，承接上一条的距离；这里是模型考虑的因素。",
+      "vocabs": [
+        {
+          "word": "the emission and the direction",
+          "meaning": "辐射与传播方向",
+          "example": "The diagram labels the emission and the direction separately."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "startMs": 267000,
+      "endMs": 269000,
+      "en": "The video illustrates an extreme hypothetical case, not a forecast.",
+      "zh": "影片展示的是一种极端假想情形，并不是预报。",
+      "note": "hypothetical 表示基于假设；not a forecast 排除了把它读作预测。",
+      "vocabs": [
+        {
+          "word": "an extreme hypothetical case",
+          "meaning": "一种极端的假想情形",
+          "example": "The textbook opens with an extreme hypothetical case."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 269000,
+      "endMs": 274000,
+      "en": "One topic of research is whether a sufficiently intense event could change atmospheric chemistry.",
+      "zh": "研究议题之一是：如果这种事件足够强，是否会改变大气化学。",
+      "note": "whether 从句列出研究问题；sufficiently 指满足模型前提，未给具体条件。",
+      "vocabs": [
+        {
+          "word": "change atmospheric chemistry",
+          "meaning": "改变大气化学",
+          "example": "The exhibit introduces natural processes that can change atmospheric chemistry."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "startMs": 274000,
+      "endMs": 277000,
+      "en": "It is not enough to know only that a burst occurred.",
+      "zh": "只知道发生过一次暴发，还不足以下结论。",
+      "note": "only 限定所知信息；occurred 仅说明事件发生，不给出影响。",
+      "vocabs": [
+        {
+          "word": "only that a burst occurred",
+          "meaning": "仅仅知道发生了暴发",
+          "example": "The observer noted only that a burst occurred."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "startMs": 277000,
+      "endMs": 279000,
+      "en": "Details such as the spectrum and direction matter to the model.",
+      "zh": "辐射谱和传播方向等信息，对模型都很重要。",
+      "note": "spectrum 是按频率或波长等排列的分布；such as 引出模型所需信息的例子。",
+      "vocabs": [
+        {
+          "word": "the spectrum and direction",
+          "meaning": "辐射谱和传播方向",
+          "example": "The astronomer describes the spectrum and direction of the signal."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "startMs": 279000,
+      "endMs": 283000,
+      "en": "The radiation spreads through space,",
+      "zh": "辐射在太空中传播，",
+      "note": "through 强调传播经过的空间；与下一条描述行星当时的具体情形相接。",
+      "vocabs": [
+        {
+          "word": "spreads through space",
+          "meaning": "在太空中传播",
+          "example": "The animation shows how light spreads through space."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "startMs": 283000,
+      "endMs": 287000,
+      "en": "and the exposure at a planet depends on its particular geometry.",
+      "zh": "一颗行星受到多少辐射，取决于具体的空间关系。",
+      "note": "geometry 在这里指相对位置与方向形成的几何关系，而不只是行星外形。",
+      "vocabs": [
+        {
+          "word": "depends on its particular geometry",
+          "meaning": "取决于它的具体空间关系",
+          "example": "The apparent shadow depends on its particular geometry."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 287000,
+      "endMs": 289000,
+      "en": "Gamma rays can interact with the atmosphere above the ozone layer.",
+      "zh": "伽马射线可以与臭氧层上方的大气发生相互作用。",
+      "note": "above 指空间位置；can interact 说的是一般相互作用的可能，不等于每次都造成同样的变化。",
+      "vocabs": [
+        {
+          "word": "above the ozone layer",
+          "meaning": "在臭氧层上方",
+          "example": "The diagram labels the atmosphere above the ozone layer."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "startMs": 289000,
+      "endMs": 293000,
+      "en": "Ozone itself primarily absorbs ultraviolet light from the Sun.",
+      "zh": "臭氧本身主要吸收太阳发出的紫外线。",
+      "note": "primarily 表示主要功能；ultraviolet light 是紫外线，不是伽马射线。",
+      "vocabs": [
+        {
+          "word": "primarily absorbs ultraviolet light",
+          "meaning": "主要吸收紫外线",
+          "example": "The textbook notes that ozone primarily absorbs ultraviolet light."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "startMs": 293000,
+      "endMs": 295000,
+      "en": "Some models predict that a sufficiently intense nearby burst could deplete ozone.",
+      "zh": "有些模型预测，足够强的近处暴发可能消耗部分臭氧。",
+      "note": "deplete 强调使本来的量减少；Some models 与 could 都限定这不是观测结果。",
+      "vocabs": [
+        {
+          "word": "could deplete ozone",
+          "meaning": "可能消耗臭氧",
+          "example": "The discussion considers whether a natural event could deplete ozone."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "startMs": 295000,
+      "endMs": 298000,
+      "en": "That could temporarily increase harmful ultraviolet exposure at the surface.",
+      "zh": "这可能使地表暂时受到更多有害紫外线照射。",
+      "note": "temporarily 限定持续时间；could 保留因果链中这一步的条件性。",
+      "vocabs": [
+        {
+          "word": "temporarily increase",
+          "meaning": "暂时增加",
+          "example": "The new schedule might temporarily increase attendance."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "startMs": 298000,
+      "endMs": 301000,
+      "en": "The severity and recovery would depend on atmospheric conditions.",
+      "zh": "影响有多严重、恢复情况如何，要取决于当时的大气条件。",
+      "note": "depend on 引出使结果变化的条件；severity 和 recovery 分别说影响程度与后续恢复。",
+      "vocabs": [
+        {
+          "word": "depend on atmospheric conditions",
+          "meaning": "取决于大气条件",
+          "example": "Cloud formation can depend on atmospheric conditions."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "startMs": 301000,
+      "endMs": 305000,
+      "en": "These are modeled consequences, not an observed outcome on Earth.",
+      "zh": "这些是模型推演的后果，并不是地球上已观测到的结果。",
+      "note": "modeled 与 observed 对照，区分模型输出与观测证据。",
+      "vocabs": [
+        {
+          "word": "not an observed outcome on Earth",
+          "meaning": "并非地球上已观测到的结果",
+          "example": "The label says it is not an observed outcome on Earth."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "startMs": 305000,
+      "endMs": 308000,
+      "en": "They do not establish that complex life would necessarily disappear.",
+      "zh": "这不能证明复杂生命一定会消失。",
+      "note": "necessarily 在否定结构中被限制：不能从模型推出“必然如此”。",
+      "vocabs": [
+        {
+          "word": "would necessarily disappear",
+          "meaning": "必然会消失",
+          "example": "The authors do not claim that the lakes would necessarily disappear."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "startMs": 308000,
+      "endMs": 310000,
+      "en": "Astronomers have discussed possible connections to ancient events.",
+      "zh": "天文学家也讨论过，这类情景是否可能与远古事件有关。",
+      "note": "possible connections 只是可能关联，不能当作确证的历史归因。",
+      "vocabs": [
+        {
+          "word": "possible connections to ancient events",
+          "meaning": "与远古事件可能存在的联系",
+          "example": "The lecture considers possible connections to ancient events."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "startMs": 310000,
+      "endMs": 315000,
+      "en": "One proposal links a gamma-ray burst to the",
+      "zh": "有人提出，一次伽马射线暴可能与",
+      "note": "proposal 是一个供检验的解释；links 不意味着已经证明因果。",
+      "vocabs": [
+        {
+          "word": "One proposal links",
+          "meaning": "有一种假说把……联系起来",
+          "example": "One proposal links the change to a shift in demand."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 315000,
+      "endMs": 320700,
+      "en": "mass extinction at the end of the Ordovician period.",
+      "zh": "奥陶纪末期的大灭绝有关。",
+      "note": "at the end of 指一段时期的末尾；这里是地质年代。",
+      "vocabs": [
+        {
+          "word": "at the end of the Ordovician period",
+          "meaning": "在奥陶纪末期",
+          "example": "The exhibit describes several changes at the end of the Ordovician period."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 320700,
+      "endMs": 325280,
+      "en": "That link is speculative and has not been established.",
+      "zh": "这种联系仍属推测，尚未得到证实。",
+      "note": "现在完成时被动强调截至目前证据未确立。 NASA 的假说说明：https://science.nasa.gov/svs/gamma-ray-bursts-may-have-caused-ancient-extinctions/",
+      "vocabs": [
+        {
+          "word": "has not been established",
+          "meaning": "尚未得到证实",
+          "example": "A clear connection has not been established."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "startMs": 325280,
+      "endMs": 328679,
+      "en": "Researchers have also studied whether bursts could affect planetary habitability,",
+      "zh": "研究人员也考察过这种闪光是否会影响行星的宜居性，",
+      "note": "habitability 指能否支持生命的条件，而不是已经存在生命。",
+      "vocabs": [
+        {
+          "word": "affect planetary habitability",
+          "meaning": "影响行星宜居性",
+          "example": "The course explores which factors affect planetary habitability."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "startMs": 328679,
+      "endMs": 333719,
+      "en": "but no evidence shows that they explain why extraterrestrial life has not been detected.",
+      "zh": "但没有证据表明，它能解释为何至今没有探测到地外生命。",
+      "note": "detected 是发现信号或证据；没有探测到不等于断定不存在。",
+      "vocabs": [
+        {
+          "word": "extraterrestrial life has not been detected",
+          "meaning": "尚未探测到地外生命",
+          "example": "The exhibit notes that extraterrestrial life has not been detected."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "startMs": 333719,
+      "endMs": 339199,
+      "en": "Estimates of habitability depend on many poorly known assumptions.",
+      "zh": "宜居性估算取决于许多尚不确定的假设。",
+      "note": "poorly known 强调认识有限；结论会受到模型前提限制。",
+      "vocabs": [
+        {
+          "word": "poorly known assumptions",
+          "meaning": "尚不明确的假设",
+          "example": "The forecast rests on several poorly known assumptions."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "startMs": 339199,
+      "endMs": 345619,
+      "en": "For Earth, the most concerning combination of conditions is considered rare.",
+      "zh": "对地球而言，引发担忧的那组条件通常被认为很罕见。",
+      "note": "considered 是被动，说明这是根据证据作出的概括，而不是保证。",
+      "vocabs": [
+        {
+          "word": "is considered rare",
+          "meaning": "被认为很罕见",
+          "example": "A first edition in good condition is considered rare."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 345619,
+      "endMs": 351399,
+      "en": "The chance would depend on the local rate of such events",
+      "zh": "发生的可能性取决于附近这类事件的频率，",
+      "note": "rate 指给定时期或范围内的频率；结论还依赖下一条。",
+      "vocabs": [
+        {
+          "word": "the local rate of such events",
+          "meaning": "当地这类事件的发生率",
+          "example": "The report compares the local rate of such events over time."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "startMs": 351399,
+      "endMs": 356320,
+      "en": "and whether an unusually nearby burst pointed in our direction.",
+      "zh": "以及是否有一次异常近的射线暴恰好朝向我们。",
+      "note": "point in a direction 强调朝向；whether 引出一个条件。",
+      "vocabs": [
+        {
+          "word": "pointed in our direction",
+          "meaning": "朝向我们所在方向",
+          "example": "The arrow on the sign pointed in our direction."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "startMs": 356320,
+      "endMs": 360159,
+      "en": "Gamma rays travel at the speed of light, so detection requires the signal to reach an instrument.",
+      "zh": "伽马射线以光速传播，所以探测器必须接收到信号才能探测到它。",
+      "note": "require A to do B 表示 A 做 B 是必要条件，不代表充分条件。",
+      "vocabs": [
+        {
+          "word": "requires the signal to reach",
+          "meaning": "需要信号到达……",
+          "example": "The display requires the signal to reach the receiver."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "startMs": 360159,
+      "endMs": 363600,
+      "en": "That fact is not evidence that a harmful event is on its way.",
+      "zh": "这一事实不能证明有害事件正在朝我们而来。",
+      "note": "not 否定的是证据支持，不是在证明相反结论。",
+      "vocabs": [
+        {
+          "word": "not evidence that",
+          "meaning": "不是……的证据",
+          "example": "A late train is not evidence that the route is closed."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "startMs": 363600,
+      "endMs": 367679,
+      "en": "These bursts are primarily a way to learn about the lives and deaths of stars.",
+      "zh": "这些射线暴主要让我们更好地研究恒星的演化和终结。",
+      "note": "lives and deaths 是天体科普中的拟人说法，指形成、演化和终结。",
+      "vocabs": [
+        {
+          "word": "the lives and deaths of stars",
+          "meaning": "恒星的演化和终结",
+          "example": "The class is about the lives and deaths of stars."
+        }
+      ]
+    }
+  ],
+  "titleZh": "伽马射线暴：来自宇宙的高能闪光",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "宇宙与天文",
+  "publishedAt": "2016-07-31",
+  "importedAt": "2026-12-21T10:57:32+08:00"
+}
