@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3200,
+      "endMs": 3100,
       "en": "Fauna and flora on Earth are incredibly diverse.",
       "zh": "地球上的动植物丰富多样。",
       "note": "这两个集合词常用来统称一个地区的动物与植物。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3200,
-      "endMs": 7400,
+      "startMs": 3440,
+      "endMs": 7320,
       "en": "About 8.7 million eukaryotic species are estimated to live here.",
       "zh": "据估计，这里生活着大约 870 万种真核生物。",
       "note": "be estimated to 表示估算，不是逐一数出的结果；870 万来自 Mora 等人的模型估计（DOI 10.1371/journal.pbio.1001127）。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 7400,
-      "endMs": 9599,
+      "startMs": 7800,
+      "endMs": 9440,
       "en": "Then again, not that diverse.",
       "zh": "不过换个角度看，似乎又没那么多样。",
       "note": "用来引出不同角度，对刚才的话作补充或转折。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 9599,
-      "endMs": 13000,
+      "startMs": 9900,
+      "endMs": 12900,
       "en": "Around 1.5 million animals have been catalogued so far.",
       "zh": "到目前为止，大约 150 万种动物已被记录在册。",
       "note": "现在完成时的被动语态，强调截至当时已有的记录，而非动物物种总数。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 13000,
-      "endMs": 15200,
+      "startMs": 13400,
+      "endMs": 15020,
       "en": "Almost 1 million are insects.",
       "zh": "其中将近一百万种是昆虫。",
       "note": "almost 表示接近但通常未达到；这里仍指已编目物种。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 15200,
-      "endMs": 19800,
+      "startMs": 15680,
+      "endMs": 19700,
       "en": "So if you wanted to showcase a condensed selection with just 100 animals,",
       "zh": "所以，如果你只用一百种动物做一个缩小版展览，",
       "note": "condensed 表示缩小规模、压缩后的；这里是按已记录物种比例作示意。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 19800,
-      "endMs": 22400,
+      "startMs": 20140,
+      "endMs": 22260,
       "en": "65 spots would be taken by insects.",
       "zh": "昆虫就会占去六十五个名额。",
       "note": "would be 加过去分词，描述假设中的被动结果。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 22400,
-      "endMs": 25199,
+      "startMs": 22740,
+      "endMs": 24940,
       "en": "And mammals wouldn't even get a spot of their own.",
       "zh": "哺乳动物甚至分不到一个专属名额。",
       "note": "spot 在这里是“名额”，of their own 表示专属。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 26800,
-      "endMs": 28400,
+      "startMs": 26540,
+      "endMs": 28300,
       "en": "But numbers aren't everything.",
       "zh": "不过，数字不是全部。",
       "note": "aren't everything 并不否认数字有用，而是提醒它不能概括全部。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 28600,
-      "endMs": 30600,
+      "startMs": 28300,
+      "endMs": 30360,
       "en": "It's the junctions that life has taken,",
-      "zh": "真正令人惊叹的，是生命演化走过的一个个分岔口，",
+      "zh": "正是生命演化走过的这些分岔口，",
       "note": "junction 原指交汇处或路口，这里比喻演化树上的分岔。",
       "vocabs": [
         {
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 30600,
-      "endMs": 33600,
+      "startMs": 30360,
+      "endMs": 33360,
       "en": "and the different species that sprang from common ancestors",
-      "zh": "以及从共同祖先分化出来的各个物种。",
+      "zh": "以及从共同祖先分化出来的不同物种，",
       "note": "sprang 是 spring 的过去式；spring from 可指“起源于”，不一定表示突然发生。",
       "vocabs": [
         {
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 33600,
-      "endMs": 36000,
+      "startMs": 33360,
+      "endMs": 35660,
       "en": "that make evolution so astounding.",
-      "zh": "这些才让演化如此令人惊叹。",
+      "zh": "让演化如此令人惊叹。",
       "note": "make 加宾语和形容词，表示使其具有某种特点。",
       "vocabs": [
         {
