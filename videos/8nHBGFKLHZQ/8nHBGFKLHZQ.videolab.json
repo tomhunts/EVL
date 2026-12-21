@@ -1,0 +1,733 @@
+{
+  "format": "videolab/1",
+  "videoId": "8nHBGFKLHZQ",
+  "title": "What if there was a black hole in your pocket?",
+  "url": "https://www.youtube.com/watch?v=8nHBGFKLHZQ",
+  "cues": [
+    {
+      "id": 1,
+      "startMs": 0,
+      "endMs": 4879,
+      "en": "What if a black hole the size of a coin appeared nearby in a thought experiment?",
+      "zh": "【科学整理·思想实验】设想一个现实中不能这样实现的情景：如果附近突然出现一个硬币大小的黑洞，会怎样？",
+      "note": "What if 用来引出假设；thought experiment 表示用设想来澄清概念，不是提议实际操作。",
+      "vocabs": [
+        {
+          "word": "in a thought experiment",
+          "meaning": "在思想实验中",
+          "example": "We can compare the two rules in a thought experiment."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 4879,
+      "endMs": 8160,
+      "en": "The answer depends on what we mean by the size of a coin.",
+      "zh": "答案取决于我们说的「硬币大小」究竟是什么意思。",
+      "note": "what we mean by 是陈述语序的嵌入式问句，用来澄清对词语的理解。",
+      "vocabs": [
+        {
+          "word": "depends on what we mean by",
+          "meaning": "取决于我们所说的……是什么意思",
+          "example": "The total depends on what we mean by an active account."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 8160,
+      "endMs": 11919,
+      "en": "Do we mean the mass of a coin, or the width of its event horizon?",
+      "zh": "我们说的是硬币的质量，还是说黑洞事件视界像硬币那么宽？",
+      "note": "the width of 指几何宽度，和前面的 mass 不是同一个量；its 指黑洞。",
+      "vocabs": [
+        {
+          "word": "the width of its event horizon",
+          "meaning": "它的事件视界的宽度",
+          "example": "The caption describes the width of its event horizon."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "startMs": 11919,
+      "endMs": 17199,
+      "en": "First imagine a black hole with only about as much mass as a coin.",
+      "zh": "先设想一个质量只有一枚硬币那么大的黑洞。",
+      "note": "as much mass as 比较质量而非体积；about 表示近似。",
+      "vocabs": [
+        {
+          "word": "about as much mass as a coin",
+          "meaning": "质量大约相当于一枚硬币",
+          "example": "The small clip has about as much mass as a coin."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "startMs": 17199,
+      "endMs": 20879,
+      "en": "A simple model gives it a radius far smaller than an atom.",
+      "zh": "按一个简单模型算，它的视界半径比原子小得多。",
+      "note": "far 加强比较级 smaller；a simple model 表示这是模型给出的尺度比较。",
+      "vocabs": [
+        {
+          "word": "a radius far smaller than an atom",
+          "meaning": "比原子尺度小得多的半径",
+          "example": "The diagram labels a radius far smaller than an atom."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "startMs": 20879,
+      "endMs": 25519,
+      "en": "That is very different from having an event horizon as wide as the coin.",
+      "zh": "这和事件视界有硬币那么宽，完全是两回事。",
+      "note": "as wide as 比较宽度，不是重量或质量；这里与前面的「质量相同」相对照。",
+      "vocabs": [
+        {
+          "word": "an event horizon as wide as the coin",
+          "meaning": "和硬币一样宽的事件视界",
+          "example": "The example imagines an event horizon as wide as the coin."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "startMs": 25519,
+      "endMs": 30559,
+      "en": "The contrast illustrates how small the horizon would be for such a tiny mass.",
+      "zh": "这个对比说明，如果质量只有那么一点，事件视界就会非常小。",
+      "note": "such a 加形容词和名词，用来强调这里特定的质量情形。",
+      "vocabs": [
+        {
+          "word": "for such a tiny mass",
+          "meaning": "对于这么小的质量而言",
+          "example": "The scale is unusually precise for such a tiny mass."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 30559,
+      "endMs": 35679,
+      "en": "Standard calculations predict that a very low-mass black hole would be short-lived",
+      "zh": "标准计算预言，质量极小的黑洞寿命会很短，",
+      "note": "would 表示在假设下的预测；short-lived 是带连字符的形容词，本句接下一条。",
+      "vocabs": [
+        {
+          "word": "would be short-lived",
+          "meaning": "会很短命；寿命会很短",
+          "example": "The analyst predicted that the trend would be short-lived."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "startMs": 35679,
+      "endMs": 40960,
+      "en": "because of Hawking radiation, although its final behavior is uncertain.",
+      "zh": "原因是霍金辐射，不过最后阶段会怎样仍不确定。",
+      "note": "although 引出限制条件；前面的辐射是理论预测，不是已观测到这个假想黑洞的蒸发。",
+      "vocabs": [
+        {
+          "word": "its final behavior is uncertain",
+          "meaning": "它在最后阶段的表现仍不确定",
+          "example": "In this model, its final behavior is uncertain."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "startMs": 40960,
+      "endMs": 47519,
+      "en": "In this hypothetical case, the model predicts a rapid loss of mass as radiation.",
+      "zh": "在这个假设情形中，模型预言它会以辐射的形式迅速损失质量。",
+      "note": "predicts 标记这是模型给出的结果，不是实际观测报告。",
+      "vocabs": [
+        {
+          "word": "the model predicts",
+          "meaning": "模型预言",
+          "example": "The model predicts lower demand in winter."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "startMs": 47519,
+      "endMs": 51039,
+      "en": "The important contrast is that a small mass does not give it a coin-sized horizon.",
+      "zh": "关键区别是：只有硬币那么大一点质量，并不会得到硬币那么大的事件视界。",
+      "note": "coin-sized 作前置定语描述尺寸；它跟上文的 a small mass 不可互换。",
+      "vocabs": [
+        {
+          "word": "a coin-sized horizon",
+          "meaning": "硬币那么大的事件视界",
+          "example": "The drawing compares a coin-sized horizon with a much smaller one."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "startMs": 51039,
+      "endMs": 55519,
+      "en": "This is a theoretical comparison, not an object we know how to make.",
+      "zh": "这只是理论上的比较，并不是我们知道怎样制造出来的东西。",
+      "note": "theoretical 表明这是在理论设定下作比较，不是对实际物体的报告。",
+      "vocabs": [
+        {
+          "word": "a theoretical comparison",
+          "meaning": "理论上的比较",
+          "example": "The diagram offers a theoretical comparison rather than a measurement."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "startMs": 55519,
+      "endMs": 60240,
+      "en": "For the second case, imagine a black hole whose horizon is as wide as a common coin.",
+      "zh": "第二种情况，想象有个黑洞，它的事件视界和一枚普通硬币差不多宽。",
+      "note": "as wide as 用来比较宽度；这里比的是事件视界的尺度，不是物质表面的宽度。",
+      "vocabs": [
+        {
+          "word": "as wide as a common coin",
+          "meaning": "和一枚普通硬币一样宽",
+          "example": "The opening is only as wide as a common coin."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "startMs": 60240,
+      "endMs": 64879,
+      "en": "That would imply a vastly greater mass.",
+      "zh": "那就意味着它的质量要大得多。",
+      "note": "vastly 修饰比较级 greater，强调差距；would 表示结果依赖前一句的假设。",
+      "vocabs": [
+        {
+          "word": "a vastly greater mass",
+          "meaning": "大得多的质量",
+          "example": "In the simulation, the larger planet has a vastly greater mass."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 64879,
+      "endMs": 69359,
+      "en": "In the simple nonrotating model, a coin-wide horizon corresponds to roughly planetary mass.",
+      "zh": "在简单的非旋转模型里，硬币宽的事件视界对应的质量大致是行星量级。",
+      "note": "roughly 提醒读者这只是量级比较；nonrotating 限定了所用的模型。",
+      "vocabs": [
+        {
+          "word": "roughly planetary mass",
+          "meaning": "大致为行星量级的质量",
+          "example": "In the story, the astronomers estimate that the object has roughly planetary mass."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "startMs": 69359,
+      "endMs": 74560,
+      "en": "Very close to it, the difference in gravity from one point to another",
+      "zh": "离它很近时，不同位置之间的引力差异",
+      "note": "这里说的是空间各点之间的比较，不是在描述随时间发生的变化。",
+      "vocabs": [
+        {
+          "word": "from one point to another",
+          "meaning": "从一个位置到另一个位置",
+          "example": "The signal strength varies from one point to another."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 74560,
+      "endMs": 79519,
+      "en": "could produce extreme tidal effects.",
+      "zh": "可能引发极强的潮汐效应。",
+      "note": "物理语境中的 tidal effects 指不同位置受到的引力有差异所产生的效应，不只指海水涨落。",
+      "vocabs": [
+        {
+          "word": "tidal effects",
+          "meaning": "潮汐效应",
+          "example": "The exhibit uses the Moon to introduce tidal effects."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "startMs": 79519,
+      "endMs": 84079,
+      "en": "The relevant effect is the change in gravity over distance,",
+      "zh": "这里关键的是，引力会随距离发生变化，",
+      "note": "over distance 指在一段空间距离上比较变化，而非经过一段时间后变化。",
+      "vocabs": [
+        {
+          "word": "the change in gravity over distance",
+          "meaning": "引力随距离的变化",
+          "example": "The chart illustrates the change in gravity over distance."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "startMs": 84079,
+      "endMs": 88479,
+      "en": "rather than a different law of gravity.",
+      "zh": "并不是说引力换了一套规律。",
+      "note": "rather than 对照两种解释；这里否定的并不是引力变化，而是换用不同规律的说法。",
+      "vocabs": [
+        {
+          "word": "a different law of gravity",
+          "meaning": "另一套引力规律",
+          "example": "The story imagines a different law of gravity on a fictional world."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 88479,
+      "endMs": 93599,
+      "en": "Gravity weakens as you move farther away from a gravitating object.",
+      "zh": "离产生引力的物体越远，引力就越弱。",
+      "note": "farther away from 用于空间比较；as 在原句中表示两种变化相伴发生。",
+      "vocabs": [
+        {
+          "word": "farther away from",
+          "meaning": "离……更远",
+          "example": "The music grew quieter as we walked farther away from the square."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "startMs": 93599,
+      "endMs": 97599,
+      "en": "Close to a compact object, it can vary greatly over a short distance.",
+      "zh": "在致密天体附近，哪怕只隔很短的距离，引力也可能相差很大。",
+      "note": "vary greatly 描述差异幅度；over a short distance 限定比较的空间间隔。",
+      "vocabs": [
+        {
+          "word": "vary greatly over a short distance",
+          "meaning": "在很短的距离内变化很大",
+          "example": "Temperatures can vary greatly over a short distance in a mountain valley."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "startMs": 97599,
+      "endMs": 101920,
+      "en": "At Earth's surface, your head and feet are almost the same distance",
+      "zh": "在地球表面，你的头和脚几乎一样远，",
+      "note": "almost 表示接近但不完全相等；参照点在下一条给出。",
+      "vocabs": [
+        {
+          "word": "almost the same distance",
+          "meaning": "距离几乎相同",
+          "example": "The two libraries are almost the same distance from my house."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "startMs": 101920,
+      "endMs": 106640,
+      "en": "from the center of the planet. Near a much more compact mass,",
+      "zh": "这里说的是离地心的距离。但在一个致密得多的天体附近，",
+      "note": "mass 在这里可指具有质量的天体；much 加强比较级，这个对照句还要接下文。",
+      "vocabs": [
+        {
+          "word": "a much more compact mass",
+          "meaning": "一个致密得多的天体",
+          "example": "The illustration compares a diffuse cloud with a much more compact mass."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "startMs": 106640,
+      "endMs": 111359,
+      "en": "those two distances could differ substantially in relative terms,",
+      "zh": "那两段距离的相对差异就可能很明显，",
+      "note": "in relative terms 强调差异相对于所比较的尺度有多大，不只看差了多少米；此处接上文的紧致天体情境。",
+      "vocabs": [
+        {
+          "word": "in relative terms",
+          "meaning": "从相对差异来看",
+          "example": "In relative terms, the price change was small."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "startMs": 111359,
+      "endMs": 115840,
+      "en": "so different parts of an object would fall differently.",
+      "zh": "于是，物体的不同部位下落的方式就会不同。",
+      "note": "would 承接假设情境；differently 强调各部分的下落并不一致。",
+      "vocabs": [
+        {
+          "word": "would fall differently",
+          "meaning": "下落的方式会不同",
+          "example": "The loose sheets would fall differently if the window were open."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 115840,
+      "endMs": 121120,
+      "en": "An object with planetary mass would also change the motion",
+      "zh": "一个具有行星量级质量的天体，也会改变",
+      "note": "with 短语修饰 object；这里描述的是质量，不必然是行星的大小。",
+      "vocabs": [
+        {
+          "word": "with planetary mass",
+          "meaning": "具有行星量级的质量",
+          "example": "The next chapter considers an object with planetary mass."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "startMs": 121120,
+      "endMs": 125920,
+      "en": "of the surrounding Earth–Moon system in this hypothetical setup.",
+      "zh": "假想情境中周围地月系统的运动。",
+      "note": "hypothetical 标明情境是假设；setup 这里指讨论预先设定的条件，不是设备。",
+      "vocabs": [
+        {
+          "word": "in this hypothetical setup",
+          "meaning": "在这一假想情境中",
+          "example": "The two teams share one practice room in this hypothetical setup."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "startMs": 125920,
+      "endMs": 131120,
+      "en": "The black hole would not move through an otherwise stationary Earth.",
+      "zh": "不会是黑洞在移动、地球却保持静止。",
+      "note": "otherwise 在这里表示除所述的变动外；整句否定了只有黑洞移动、地球不动的简化画面。",
+      "vocabs": [
+        {
+          "word": "an otherwise stationary Earth",
+          "meaning": "除此之外假定不动的地球",
+          "example": "The diagram compares the moving satellite with an otherwise stationary Earth."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "startMs": 131120,
+      "endMs": 135360,
+      "en": "Both would respond to their mutual gravity,",
+      "zh": "两者都会在彼此的引力作用下改变运动，",
+      "note": "mutual 指双方彼此施加的，不是单向作用。",
+      "vocabs": [
+        {
+          "word": "their mutual gravity",
+          "meaning": "两者之间的相互引力",
+          "example": "Both objects move in response to their mutual gravity."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "startMs": 135360,
+      "endMs": 139280,
+      "en": "and some nearby material could be captured or thrown into orbit.",
+      "zh": "附近有些物质可能被黑洞捕获，也可能被带入轨道。",
+      "note": "some 限定为部分而非全部；material 是不可数名词，这里泛指周边物质。",
+      "vocabs": [
+        {
+          "word": "some nearby material",
+          "meaning": "附近的一些物质",
+          "example": "The restoration team reused some nearby material from an old shed."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "startMs": 139280,
+      "endMs": 143600,
+      "en": "The film imagines some of that disrupted material",
+      "zh": "影片设想，其中一部分被扰乱的物质",
+      "note": "imagine 加名词和下一条的 -ing 形式，引出假想画面，不表示已经观测到。",
+      "vocabs": [
+        {
+          "word": "The film imagines",
+          "meaning": "影片设想",
+          "example": "The film imagines a town built entirely from recycled materials."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "startMs": 143600,
+      "endMs": 148720,
+      "en": "forming a hot disk around the black hole.",
+      "zh": "会在黑洞周围形成一个高温盘。",
+      "note": "forming 承接前面的 imagines，-ing 短语说明影片设想物质会发生什么变化。",
+      "vocabs": [
+        {
+          "word": "forming a hot disk",
+          "meaning": "形成一个高温盘",
+          "example": "The animation depicts dust forming a hot disk in a fictional star system."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "startMs": 148720,
+      "endMs": 152400,
+      "en": "How much mass would be captured depends on the details of the scenario.",
+      "zh": "有多少物质会被捕获，要看这一情境的具体条件。",
+      "note": "depend on 后接影响结果的因素；句首 How much 引导的是作主语的从句。",
+      "vocabs": [
+        {
+          "word": "depends on the details",
+          "meaning": "取决于具体情况",
+          "example": "Whether we can finish by Friday depends on the details."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "startMs": 152400,
+      "endMs": 154880,
+      "en": "The Moon's path could also change.",
+      "zh": "月球的运行路径也可能改变。",
+      "note": "could 表示可能而非一定；also 把月球路径纳入前面讨论的潜在变化。",
+      "vocabs": [
+        {
+          "word": "could also change",
+          "meaning": "也可能改变",
+          "example": "If the room becomes unavailable, the starting time could also change."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "startMs": 155000,
+      "endMs": 161000,
+      "en": "The film also imagines effects elsewhere in the solar system.",
+      "zh": "影片还设想了太阳系其他地方可能受到的影响。",
+      "note": "elsewhere 指别处；imagines 表明接下来讨论的是假设情景。",
+      "vocabs": [
+        {
+          "word": "elsewhere in the solar system",
+          "meaning": "在太阳系的其他地方",
+          "example": "The map marks several objects elsewhere in the solar system."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "startMs": 161000,
+      "endMs": 165000,
+      "en": "The changed gravity could disturb the orbits of nearby small bodies.",
+      "zh": "引力发生变化，可能扰动附近小天体的轨道。",
+      "note": "disturb 指打破原有状态；could 表示可能，不等于一定偏离原轨道。",
+      "vocabs": [
+        {
+          "word": "disturb the orbits",
+          "meaning": "扰动轨道",
+          "example": "The model considers what might disturb the orbits."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "startMs": 165000,
+      "endMs": 170000,
+      "en": "How far those effects would extend depends on the assumed orbits and the mass distribution.",
+      "zh": "这些影响会延伸多远，取决于假定的轨道和质量分布。",
+      "note": "assumed 表示在模型中作为前提设定，而非已经测得。",
+      "vocabs": [
+        {
+          "word": "the assumed orbits",
+          "meaning": "假定的轨道",
+          "example": "The illustration marks the assumed orbits with dotted lines."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 170000,
+      "endMs": 174000,
+      "en": "Changes in impact rates would require a detailed model to assess.",
+      "zh": "撞击发生率会不会改变，需要借助详细模型来评估。",
+      "note": "require 指有某个必要条件；原句没有给出撞击次数或预测结果。",
+      "vocabs": [
+        {
+          "word": "require a detailed model",
+          "meaning": "需要详细模型",
+          "example": "A precise estimate would require a detailed model."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 174000,
+      "endMs": 178000,
+      "en": "The other planets could be perturbed without immediately leaving their orbits.",
+      "zh": "其他行星也可能受到摄动，但不一定会立即脱离各自的轨道。",
+      "note": "without 后接动名词；perturbed 意为轨道受到扰动，并不自动意味着脱轨。",
+      "vocabs": [
+        {
+          "word": "without immediately leaving their orbits",
+          "meaning": "而不会立刻脱离轨道",
+          "example": "The animation shows the objects moving without immediately leaving their orbits."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "startMs": 178000,
+      "endMs": 183000,
+      "en": "The resulting system could continue orbiting the Sun, but along paths set by the new conditions.",
+      "zh": "新形成的系统仍可能绕太阳运行，不过路径会由变化后的条件决定。",
+      "note": "continue 后可接动名词；could 表示在某些假设下可以继续。",
+      "vocabs": [
+        {
+          "word": "continue orbiting the Sun",
+          "meaning": "继续绕太阳运行",
+          "example": "The simulation asks which bodies could continue orbiting the Sun."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "startMs": 183000,
+      "endMs": 186000,
+      "en": "The point of the thought experiment is the contrast between mass and horizon size.",
+      "zh": "这个思想实验的重点，是区分质量和事件视界的大小。",
+      "note": "contrast between 表示比较不同方面；质量与尺度不能当作同一个量。",
+      "vocabs": [
+        {
+          "word": "the contrast between mass and horizon size",
+          "meaning": "质量和事件视界大小的差别",
+          "example": "The diagram highlights the contrast between mass and horizon size."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "startMs": 187000,
+      "endMs": 191000,
+      "en": "The original video credited support from viewers on Patreon.",
+      "zh": "原片在片尾鸣谢了当时通过 Patreon 提供支持的观众。",
+      "note": "credit 作动词可表示在署名或鸣谢中承认贡献；这里转述历史片尾。",
+      "vocabs": [
+        {
+          "word": "credited support from viewers",
+          "meaning": "鸣谢了观众提供的支持",
+          "example": "The archive notes that the film credited support from viewers."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "startMs": 191000,
+      "endMs": 193000,
+      "en": "It thanked viewers for that support.",
+      "zh": "制作团队感谢观众的这份支持。",
+      "note": "thank someone for something 指因某事感谢某人；that 回指上句。",
+      "vocabs": [
+        {
+          "word": "thanked viewers for that support",
+          "meaning": "感谢观众的这份支持",
+          "example": "The team thanked viewers for that support."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "startMs": 193000,
+      "endMs": 197000,
+      "en": "The idea came from a question on the AskScience forum,",
+      "zh": "这个点子来自 AskScience 论坛上的一个问题，",
+      "note": "come from 表示来源，而不一定指空间上的移动。",
+      "vocabs": [
+        {
+          "word": "came from a question",
+          "meaning": "来自一个问题",
+          "example": "The title came from a question asked at the workshop."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "startMs": 197000,
+      "endMs": 201000,
+      "en": "and the creators thanked Matt Kaplan for his answer and help.",
+      "zh": "创作者也感谢马特·卡普兰的解答和帮助。",
+      "note": "for 在 thank someone for 后说明感谢缘由；his 指该名答复者。",
+      "vocabs": [
+        {
+          "word": "for his answer and help",
+          "meaning": "感谢他的解答与帮助",
+          "example": "They thanked the guide for his answer and help."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "startMs": 201000,
+      "endMs": 205000,
+      "en": "The original credits also mentioned his astronomy blog.",
+      "zh": "原片的鸣谢也提到了他的天文学博客。",
+      "note": "astronomy 作名词定语，说明博客的主题；这里只记录原片内容。",
+      "vocabs": [
+        {
+          "word": "his astronomy blog",
+          "meaning": "他的天文学博客",
+          "example": "The archive notes a reference to his astronomy blog."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "startMs": 205000,
+      "endMs": 209000,
+      "en": "The film pointed viewers to a discussion forum at the time.",
+      "zh": "影片当时还向观众介绍了一个讨论论坛。",
+      "note": "forum 在此是交流讨论的平台；at the time 把指引限定在影片当时。",
+      "vocabs": [
+        {
+          "word": "a discussion forum",
+          "meaning": "一个讨论论坛",
+          "example": "The class used a discussion forum to exchange drafts."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "startMs": 209000,
+      "endMs": 213000,
+      "en": "It ended with references to related videos about black holes and neutron stars.",
+      "zh": "片尾还提到了其他关于黑洞和中子星的视频。",
+      "note": "related 表示同主题，about 引出题材；这里是原片片尾的历史记录。",
+      "vocabs": [
+        {
+          "word": "related videos about black holes and neutron stars",
+          "meaning": "有关黑洞和中子星的相关视频",
+          "example": "The archive groups related videos about black holes and neutron stars."
+        }
+      ]
+    }
+  ],
+  "titleZh": "如果口袋里出现一个黑洞，会怎样？",
+  "publisher": "Kurzgesagt – In a Nutshell",
+  "category": "天文学与宇宙学",
+  "publishedAt": "2015-07-16",
+  "importedAt": "2026-12-21T12:21:20+08:00"
+}
