@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 7400,
+      "startMs": 2100,
+      "endMs": 5620,
       "en": "The statement is linked in the description.",
       "zh": "声明的链接在视频简介里。",
       "note": "被动语态突出链接在哪里，不交代是谁放的。这里的 description 指 YouTube 的视频简介。",
@@ -26,8 +26,8 @@
     },
     {
       "id": 2,
-      "startMs": 7400,
-      "endMs": 10080,
+      "startMs": 7120,
+      "endMs": 9620,
       "en": "I'm sick of having people talk for me.",
       "zh": "我受够了别人替我发声。",
       "note": "be sick of 后接名词或动名词；having people talk for me 里的 talk 用原形。这里不是替她传话，而是由别人代她讲述。",
@@ -46,11 +46,11 @@
     },
     {
       "id": 3,
-      "startMs": 10080,
-      "endMs": 15320,
-      "en": "I'm sick of having my private messages leaked.",
-      "zh": "我受够了自己的私信被泄露。",
-      "note": "have + 宾语 + 过去分词不一定表示主动请别人做事；这里是当事人遭遇不希望发生的事。重复 I'm sick of 加强语气。",
+      "startMs": 9680,
+      "endMs": 13180,
+      "en": "I'm sick of having my messages, my private messages leaked.",
+      "zh": "我受够了我的消息，我的私信，被泄露。",
+      "note": "说话人先说 my messages，紧接着补成 my private messages。have + 宾语 + 过去分词在这里表示遭遇不愿发生的事。",
       "vocabs": [
         {
           "word": "private messages leaked",
@@ -61,8 +61,8 @@
     },
     {
       "id": 4,
-      "startMs": 15320,
-      "endMs": 16960,
+      "startMs": 14920,
+      "endMs": 16160,
       "en": "I'm not a streamer.",
       "zh": "我不是主播。",
       "note": "说话人用简短的否定句区分职业或身份与下一句所说的个别出镜经历。",
@@ -76,8 +76,8 @@
     },
     {
       "id": 5,
-      "startMs": 16960,
-      "endMs": 18480,
+      "startMs": 17020,
+      "endMs": 18280,
       "en": "I was on the H3 podcast.",
       "zh": "我上过 H3 的播客。",
       "note": "这里的 be on 是参加节目，不是指打开或收听节目。H3 是节目名称的一部分。",
@@ -91,8 +91,8 @@
     },
     {
       "id": 6,
-      "startMs": 18480,
-      "endMs": 21559,
+      "startMs": 18540,
+      "endMs": 19720,
       "en": "I did a few solo streams.",
       "zh": "我自己做过几次直播。",
       "note": "do a stream 是口语搭配。a few 表示有几次，呼应上一句：偶尔开播不等于以主播为身份。",
@@ -106,8 +106,8 @@
     },
     {
       "id": 7,
-      "startMs": 21559,
-      "endMs": 25719,
+      "startMs": 21040,
+      "endMs": 24040,
       "en": "It has been incredibly difficult for me to navigate this.",
       "zh": "这件事对我来说真的很难应对。",
       "note": "navigate 原指导航，这里把处理棘手的人际和舆论处境比作在复杂路线中找方向。it has been 把过去的经历连到现在。",
@@ -121,11 +121,11 @@
     },
     {
       "id": 8,
-      "startMs": 25719,
-      "endMs": 31039,
-      "en": "I've had so many people reach out to me and I've struggled to decipher who actually cares",
-      "zh": "有太多人来联系我，我很难分辨谁是真的关心……",
-      "note": "have had + 人 + 动词原形在这里表示经历过有人主动来联系，不代表她叫他们来；decipher 有从不明朗线索中辨别之意。",
+      "startMs": 25360,
+      "endMs": 29600,
+      "en": "I've had so many people reach out to me, and I've struggled to decipher",
+      "zh": "有太多人来联系我，我却很难分辨……",
+      "note": "have had + 人 + 动词原形表示经历过有人联系自己；decipher 有从不明朗的线索中辨别之意，宾语在下一条。",
       "vocabs": [
         {
           "word": "reach out to me",
@@ -141,11 +141,11 @@
     },
     {
       "id": 9,
-      "startMs": 31039,
-      "endMs": 34399,
-      "en": "about me, who was just looking for an inside scoop.",
-      "zh": "……我，又有谁只是想打听内幕。",
-      "note": "本句开头 about me 接上一句的 cares。两个 who 引出并列疑问：谁是真心，谁只是想挖消息。",
+      "startMs": 29600,
+      "endMs": 33280,
+      "en": "who actually cares about me, who was just looking for an inside scoop.",
+      "zh": "……谁是真的关心我，谁只是想打听内幕。",
+      "note": "两个 who 引出并列疑问：谁是真心，谁只是想挖消息。",
       "vocabs": [
         {
           "word": "an inside scoop",
@@ -156,10 +156,10 @@
     },
     {
       "id": 10,
-      "startMs": 34399,
-      "endMs": 43759,
-      "en": "I want to say the only people I have reached out to have been Denims and Kat Tenbarge.",
-      "zh": "我想说，我主动联系过的只有 Denims 和 Kat Tenbarge。",
+      "startMs": 34360,
+      "endMs": 40880,
+      "en": "And I want to say, the only people I have reached out to have been Denims and Kat Tenbarge.",
+      "zh": "而且我想说，我主动联系过的只有 Denims 和 Kat Tenbarge。",
       "note": "the only people 后面省略了关系代词。这里 I have reached out to 的方向和前面别人联系我相反。",
       "vocabs": [
         {
@@ -171,11 +171,11 @@
     },
     {
       "id": 11,
-      "startMs": 43759,
-      "endMs": 53079,
-      "en": "They both gave me the confidence to write down my story, especially Denims, who I",
-      "zh": "她们俩都给了我把自己的经历写下来的勇气，尤其是 Denims。我……",
-      "note": "who 的先行词是 Denims，关系从句在下条继续。write down 用于把口头或心里的内容实际写下来。",
+      "startMs": 41720,
+      "endMs": 52260,
+      "en": "And they both gave me the confidence to write down my story, especially Denims,",
+      "zh": "她们俩都给了我把自己的经历写下来的勇气，尤其是 Denims，",
+      "note": "write down 用于把口头或心里的内容实际写下来。especially 表示从前面提到的人中重点指出一位。",
       "vocabs": [
         {
           "word": "gave me the confidence",
@@ -191,11 +191,11 @@
     },
     {
       "id": 12,
-      "startMs": 53119,
-      "endMs": 59640,
-      "en": "initially got in contact with because I saw how much she was enjoying me shitting on AB.",
-      "zh": "……最初联系她，是因为我看她好像特别爱听我骂 AB。",
-      "note": "with 的宾语是上一条的 who，指 Denims。enjoy 后接动名词；me shitting on AB 指说话人骂 AB，是粗俗口语。",
+      "startMs": 52940,
+      "endMs": 58920,
+      "en": "who I initially got in contact with because I saw how much she was enjoying me shitting on AB.",
+      "zh": "我最初联系她，是因为我看到她有多喜欢听我骂 AB。",
+      "note": "who 指的是上一条的 Denims。enjoy 后接动名词；shitting on 表示狠骂或贬损，是粗俗口语。",
       "vocabs": [
         {
           "word": "got in contact with",
@@ -211,8 +211,8 @@
     },
     {
       "id": 13,
-      "startMs": 59640,
-      "endMs": 62399,
+      "startMs": 59480,
+      "endMs": 60320,
       "en": "Fuck you, AB.",
       "zh": "去你的，AB。",
       "note": "这是直接冲对方发泄愤怒，不是可用于正式交流的表达；AB 是呼语。",
@@ -226,10 +226,10 @@
     },
     {
       "id": 14,
-      "startMs": 62399,
-      "endMs": 66719,
-      "en": "And yeah, please, if you care to hear my side of the story, please take the time",
-      "zh": "然后，嗯，如果你愿意听听我这边的说法，请花点时间……",
+      "startMs": 62160,
+      "endMs": 65040,
+      "en": "And yeah, please, if you care to hear my side of the story,",
+      "zh": "然后，嗯，拜托，如果你愿意听听我这边的说法，",
       "note": "side 强调这是一方的视角，不把说话人的陈述当作独立核实的结论；care to 在这里相当于 be willing to。",
       "vocabs": [
         {
@@ -246,11 +246,11 @@
     },
     {
       "id": 15,
-      "startMs": 66719,
-      "endMs": 70359,
-      "en": "and read what I've written.",
-      "zh": "……读读我写的东西。",
-      "note": "这里的 and read 和上一句 take the time 一起构成请求。现在完成时强调文字已经写好，现在可读。",
+      "startMs": 65240,
+      "endMs": 67600,
+      "en": "please take the time and read what I've written.",
+      "zh": "请花点时间读读我写的东西。",
+      "note": "take the time 表示特地花时间做某事。what I've written 指我现在已经写好的内容。",
       "vocabs": [
         {
           "word": "what I've written",
@@ -261,16 +261,31 @@
     },
     {
       "id": 16,
-      "startMs": 70359,
-      "endMs": 78879,
-      "en": "If you've had the energy to send me or my family something vile, please at least",
-      "zh": "如果你有精力给我或我的家人发恶毒的话，那至少请……",
-      "note": "形容词 vile 通常放在不定代词 something 后。had the energy to 在此带讽刺意味，拿发恶意消息的劲头和读声明作对比。",
+      "startMs": 70120,
+      "endMs": 73960,
+      "en": "If you've had the energy to send me or my family something vile,",
+      "zh": "如果你有精力给我或我的家人发恶毒的话，",
+      "note": "形容词 vile 放在 something 后。had the energy to 在这里带一点讽刺意味。",
       "vocabs": [
         {
           "word": "something vile",
           "meaning": "恶毒或令人反感的话或东西",
           "example": "Someone posted something vile beneath the announcement."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "startMs": 77880,
+      "endMs": 79660,
+      "en": "please at least read what I've written.",
+      "zh": "那至少请读读我写的东西。",
+      "note": "at least 表示她希望对方做到的最低要求。",
+      "vocabs": [
+        {
+          "word": "read what I've written",
+          "meaning": "读一读我已经写下的内容",
+          "example": "Please read what I've written before commenting on the draft."
         },
         {
           "word": "at least",
@@ -280,27 +295,12 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 78879,
-      "endMs": 89439,
-      "en": "read what I've written.",
-      "zh": "……读读我写的东西。",
-      "note": "和上一句 please at least 接成完整请求。说话人再次用原话把重点拉回她自己的书面叙述。",
-      "vocabs": [
-        {
-          "word": "read what I've written",
-          "meaning": "读一读我已经写下的内容",
-          "example": "Please read what I've written before commenting on the draft."
-        }
-      ]
-    },
-    {
       "id": 18,
-      "startMs": 89439,
-      "endMs": 96399,
-      "en": "There's no perfect way for me to share all of this and I've been pushed in so many",
-      "zh": "要把这一切讲出来，没有什么十全十美的办法，而我又被……",
-      "note": "there's no way to 常可表示不可能；这里有 perfect 修饰，说的是没有完美方式，并非完全没法讲述。被动态 I've been pushed 延续到下一条。",
+      "startMs": 89000,
+      "endMs": 92980,
+      "en": "There's no perfect way for me to share all of this,",
+      "zh": "我没法以一种十全十美的方式讲出这一切，",
+      "note": "no perfect way 不是完全没法讲，而是说没有十全十美的办法。",
       "vocabs": [
         {
           "word": "no perfect way",
@@ -311,11 +311,11 @@
     },
     {
       "id": 19,
-      "startMs": 96400,
-      "endMs": 113640,
-      "en": "different directions by my family, by friends, and I'm not perfect.",
-      "zh": "……家人和朋友推着往不同方向走。我自己也不是完美的。",
-      "note": "different directions 接上句 so many；by my family, by friends 指压力来源。这里不是字面上的移动。",
+      "startMs": 93240,
+      "endMs": 106200,
+      "en": "and I've been pushed in so many different directions by my family, by friends, and I'm not perfect.",
+      "zh": "家人、朋友又把我推向许多不同的方向，我自己也并不完美。",
+      "note": "different directions 指互相拉扯的意见和压力。被动语态 I've been pushed 强调说话人的处境。",
       "vocabs": [
         {
           "word": "different directions",
@@ -331,8 +331,8 @@
     },
     {
       "id": 20,
-      "startMs": 113640,
-      "endMs": 115680,
+      "startMs": 112760,
+      "endMs": 115620,
       "en": "And thank you for reminding me that I'm ugly.",
       "zh": "还有，谢谢你们提醒我，说我长得丑。",
       "note": "这句紧接在谈恶意消息和自身不完美之后，字面是道谢，语境中带明显反讽。",
