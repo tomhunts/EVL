@@ -38,7 +38,7 @@
 
 ```text
 请按 EVL 的 README 发布刚生成的课程。频道 <频道名>，中文标题 <译名>，
-分类 <分类>，视频发布日期 <YYYY-MM-DD>。
+分类 <分类>，根据课程实际内容选择 build_site.py 的 GROUPS 中的一个专题写入 subject，视频发布日期 <YYYY-MM-DD>。
 基于 tomhunts/EVL 最新 main，把两个成品和 metadata.json 放进对应的
 videos/<视频ID>/，按视频 ID 更新 videos.json，保留其他课程。
 新课用当前上传时间，旧课保留首次上传时间。执行 python3 build_site.py 和 python3 check_site.py，检查后将 index.html、courses/、sitemap.xml 与课程文件一起提交并推送到 main。
@@ -84,3 +84,10 @@ python3 check_site.py
 编辑首页请修改 `templates/home.tmpl`，生成的 `index.html` 会被覆盖。课程可在资料对象中增加 summary、seoTitle、seoDescription。每门课以 YouTube ID 为固定地址，修改标题不会改变网址。下架时同时移除对应的 courses/<视频ID>/index.html，检查脚本会报告遗留页面。仅本地导入的课程不会公开。
 
 发布时同时包含生成文件、脚本、模板及对应的 JS、CSS。保持 .nojekyll。通过 Start.command 本地预览。线上核对 /EVL/sitemap.xml、/EVL/courses/ 及课程详情页后，在 Google Search Console 使用网址前缀 https://tomhunts.github.io/EVL/ 。模板已包含 Google 提供的 HTML 标记，发布后选择 HTML 标记完成验证，在站点地图中提交 sitemap.xml。
+
+
+## 公开课分类与检查
+
+历史课程以 topics.json 里的 YouTube ID 对应专题。新课将 subject 写入 videos.json 中的课程对象，若清单只登记链接则写入 metadata.json。保留 category 用于原分类名搜索。一级主题由专题自动确定。可选专题见 build_site.py 中的 GROUPS。未指定有效专题或存在未登记目录时，构建将报告具体课程并停止。不要把待发布素材放在公开 videos 目录。
+
+difficulty 可人工指定。缺少评级时，先采用已有编辑建议，否则按英文每分钟词数和长词比例估算 B1/B2/C1，仅作选课参考。dailyCue 缺省从第一句开始，设置 null 可排除非逐字稿等不适合试听的内容。课程变更后重新生成并检查所有页面。

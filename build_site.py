@@ -23,9 +23,14 @@ INTRO = {
 }
 
 
-TOPICS = {'生命科学': '科学与自然', '物理科普': '科学与自然', '科技访谈': 'AI 与科技',
-          '人工智能': 'AI 与科技', '社会与政治': '人文与社会', '历史文化': '人文与社会',
-          '游戏与科技': '游戏与文化', '电子游戏': '游戏与文化'}
+GROUPS = {
+    '科学与自然': ['人体与健康', '疾病与免疫', '生命与演化', '天文与宇宙', '地球与气候', '物理与数学'],
+    'AI 与科技': ['人工智能与数字技术', '航天与太空探索', '能源与工程'],
+    '人文与社会': ['心理与认知', '哲学与人生', '历史与文明', '社会与经济'],
+    '游戏与文化': ['游戏与直播', '媒体与创作', '语言与阅读'],
+}
+PARENT = {subject: group for group, subjects in GROUPS.items() for subject in subjects}
+SUBJECTS = json.loads((ROOT / 'topics.json').read_text(encoding='utf-8'))
 # Editorial estimates account for informal speech, density and specialist terms.
 LEVEL = {'fEjvSbI_PT4':'B2', 'q_53uA4ynno':'C1', '5_Fayfx2NUM':'B1',
          'dA7qMQp5jQg':'C1', 'tKg6ab54hhI':'B2', 'ZuK3-j45OYI':'C1',
@@ -37,30 +42,37 @@ DAILY = {'fEjvSbI_PT4':3, 'KfODG5REyss':3, 'EHLI2WZUtXs':3,
          'tKg6ab54hhI':8, 'JtqP8AufO64':7, 'drOg1MMECHI':4, 'ZuK3-j45OYI':3}
 
 
-def theme(category):
-    if category in TOPICS:
-        return TOPICS[category]
-    if re.search('游戏|文化|创作|频道|阅读|文学与哲思', category):
-        return '游戏与文化'
-    if re.search('科技|工程|航天|计算', category):
-        return 'AI 与科技'
-    if re.search('社会|心理|经济|政治|历史|哲学|媒体|媒介|国际|政策|人口', category):
-        return '人文与社会'
-    return '科学与自然'
+def listening_level(cues):
+    # A practice suggestion only. Estimate pace and density of longer words.
+    words = re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?", ' '.join(c['en'] for c in cues))
+    wpm = len(words) * 60000 / cues[-1]['endMs']
+    long_ratio = sum(len(w) >= 8 for w in words) / max(1, len(words))
+    score = wpm + 200 * (long_ratio - .12)
+    return 'B1' if score < 145 else 'B2' if score < 185 else 'C1'
+
+
+def subject_of(entry, vid):
+    subject = entry.get('subject') or SUBJECTS.get(vid) or entry['category']
+    if subject not in PARENT:
+        raise ValueError(f'{vid} 请设置有效的 subject 专题，当前值为 {subject}')
+    return subject
 
 
 def study_info(v, cues):
     vid = v['id']
     seconds = round(cues[-1]['endMs']/1000)
-    info = dict(topic=theme(v['category']), seconds=seconds,
-                level=v.get('difficulty') or LEVEL.get(vid, '待评估'),
-                pick=v.get('featured', vid in PICKS), summary=v['intro'])
-    first = v.get('dailyCue', DAILY.get(vid))
-    if first and 1 <= first <= len(cues) and cues[first-1]['startMs']/1000+30 <= seconds:
+    subject = subject_of(v, vid)
+    level = v.get('difficulty') or LEVEL.get(vid) or listening_level(cues)
+    if level not in ('A1','A2','B1','B2','C1','C2'):
+        raise ValueError(f'{vid} 难度无效')
+    info = dict(topic=PARENT[subject], subject=subject, seconds=seconds,
+                level=level, pick=v.get('featured', vid in PICKS))
+    # Original study examples are not a verbatim recording.
+    first = v.get('dailyCue', DAILY.get(vid, 1 if vid != '5_Fayfx2NUM' else None))
+    if first and 1 <= first <= len(cues):
         start = int(cues[first-1]['startMs']/1000)
-        info.update(first=first, start=start, sample=[
-            [r['en'], r['zh'], r['note']] for r in cues[first-1:]
-            if r['startMs'] < (start+30)*1000])
+        if start+30 <= seconds:
+            info.update(first=first, start=start)
     return info
 
 
@@ -100,7 +112,7 @@ def load(entry):
         if len(words) >= 4:
             break
     intro = entry.get('summary') or INTRO.get(vid) or (
-        f"通过 {entry['publisher']} 的《{entry['titleZh']}》练习{entry['category']}英语，结合双语对照和单句循环掌握 {next(iter(words))} 等表达。")
+        f"通过 {entry['publisher']} 的《{entry['titleZh']}》练习{subject_of(entry, vid)}主题的英语听力，结合双语对照和单句循环掌握 {next(iter(words))} 等表达。")
     v = dict(entry, id=vid, count=len(cues), words=words, intro=intro,
                 image=f'https://i.ytimg.com/vi/{vid}/hqdefault.jpg')
     v['info'] = study_info(v, cues)
@@ -132,7 +144,7 @@ def page(root, meta, content):
 def cards(items, prefix):
     return '\n'.join(f"""<a class="video-card" href="{prefix}{v['id']}/">
 <img loading="lazy" src="{v['image']}" alt="">
-<span class="category">{e(v['info']['topic'])} · {e(v['info']['level'])} · {clock(v['info']['seconds'])}</span>
+<span class="category">{e(v['info']['topic'])} / {e(v['info']['subject'])} · {e(v['info']['level'])} · {clock(v['info']['seconds'])}</span>
 <span class="card-title">{e(v['titleZh'])}</span>
 <span class="publisher">{e(v['publisher'])}</span></a>""" for v in items)
 
@@ -144,11 +156,14 @@ def detail(v, items):
     meta = head(f'courses/{vid}/', title, desc)
     terms = ''.join(f'<dt lang="en">{e(w)}</dt><dd>{e(m)}</dd>' for w, m in list(v['words'].items())[:4])
     others = sorted((x for x in items if x != v),
-                    key=lambda x: (x['category'] != v['category'], x['publisher'] != v['publisher']))
+                    key=lambda x: (x['info']['subject'] != v['info']['subject'],
+                                   x['info']['topic'] != v['info']['topic'],
+                                   x['info']['level'] != v['info']['level'],
+                                   abs(x['info']['seconds'] - v['info']['seconds'])))
     links = ''.join(f"""<a href="../{x['id']}/">{e(x['titleZh'])} →</a>""" for x in others[:3])
     return page('../../', meta, f"""
 <article><div>
-<span class="category">{e(v['info']['topic'])} · {e(v['info']['level'])} · {clock(v['info']['seconds'])} · {v['count']} 句双语精讲</span>
+<span class="category">{e(v['info']['topic'])} / {e(v['info']['subject'])} · {e(v['info']['level'])} · {clock(v['info']['seconds'])} · {v['count']} 句双语精讲</span>
 <h1>{e(v['titleZh'])}</h1>
 <p class="original" lang="en">{e(v['titleEn'])}</p>
 <a class="publisher" href="https://www.youtube.com/watch?v={vid}">{e(v['publisher'])} · {e(v['publishedAt'])} · YouTube ↗</a>
@@ -156,7 +171,7 @@ def detail(v, items):
 <a class="play" href="../../#study={vid}">▶　开始精听</a>
 </div><img src="{v['image']}" alt=""></article>
 <section><h2>本课重点表达</h2><dl>{terms}</dl></section>
-<section><h2>接着听</h2>{links}</section>""")
+<section><h2>接着听</h2><a href="../../#subject={vid}">浏览「{e(v['info']['subject'])}」全部课程 →</a>{links}</section>""")
 
 
 def build():
@@ -164,6 +179,9 @@ def build():
                    key=lambda v: datetime.fromisoformat(v['uploadedAt'].replace('Z', '+00:00')), reverse=True)
     if len({v['id'] for v in items}) != len(items):
         raise ValueError('课程 ID 重复')
+    folders = {p.name for p in (ROOT / 'videos').iterdir() if p.is_dir() and not p.name.startswith('.')}
+    if folders != {v['id'] for v in items}:
+        raise ValueError(f"课程目录与清单不一致 {folders ^ {v['id'] for v in items}}")
     home = (ROOT / 'templates/home.tmpl').read_text()
     data = json.dumps({v['id']:v['info'] for v in items},ensure_ascii=False).replace('<', r'\u003c')
     home = home.replace('<!-- INFO -->', data)

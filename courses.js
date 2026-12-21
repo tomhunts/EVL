@@ -78,7 +78,7 @@ async function studyCourse(v,preview=false,from=0){
     if(token!==selection)return;
     lessons.set(v.id,rows);
     el('notice').textContent='';
-    el('byline').textContent=v.publisher+'　 /　 '+v.category;
+    el('byline').textContent=v.publisher+'　 /　 '+[v.topic||v.category,v.subject].filter(Boolean).join(' / ');
     session={v,from};
     openStudy(v.id,v.shortTitle||v.titleZh||v.titleEn,preview);
   } catch(error) {
@@ -88,7 +88,7 @@ async function studyCourse(v,preview=false,from=0){
 
 const info=JSON.parse(document.getElementById('courseInfo').textContent);
 let view='home',shelf='recent',daily;
-const filterIds=['category','level','length','year','sort'];
+const filterIds=['category','subject','level','length','year','sort'];
 const playIcon='<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path d="M6 3v18l15-9z" fill="currentColor"/></svg>';
 function setupLibrary(){
   for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>navigate(b.dataset.view);
@@ -101,6 +101,7 @@ function setupLibrary(){
     else renderHomeGrid(1);
   };
   filterIds.forEach(id=>el(id).onchange=()=>renderHomeGrid(1));
+  el('category').onchange=()=>{refreshSubjects();renderHomeGrid(1)};
   el('clear').onclick=()=>navigate(view,shelf);
   el('prev').onclick=()=>{renderHomeGrid(libraryPage-1);el('listing').scrollIntoView()};
   el('next').onclick=()=>{renderHomeGrid(libraryPage+1);el('listing').scrollIntoView()};
@@ -110,6 +111,15 @@ function items(){
   if(shelf==='local')return [...localCourses.values()];
   return Object.keys(memory[shelf]).sort((a,b)=>shelf==='recent'?
     memory.recent[b].time-memory.recent[a].time:memory.saved[b]-memory.saved[a]).map(lookup).filter(Boolean);
+}
+function refreshSubjects(){
+  const topic=el('category').value;
+  const available=items().filter(v=>v.subject&&(!topic||v.topic===topic));
+  const counts=new Map();
+  for(const v of available)counts.set(v.subject,(counts.get(v.subject)||0)+1);
+  const select=el('subject');
+  select.hidden=!counts.size;
+  select.replaceChildren(new Option('全部专题',''),...[...counts].sort(([a],[b])=>a.localeCompare(b,'zh')).map(([name,count])=>new Option(name+' ('+count+')',name)));
 }
 function navigate(next,tab='recent',keep=false){
   stopSample();
@@ -122,6 +132,7 @@ function navigate(next,tab='recent',keep=false){
     el(id).replaceChildren(new Option(label,''),...[...new Set(values.filter(Boolean))].sort().map(k=>new Option(k,k)));
   }
   filterIds.forEach(id=>el(id).value='');
+  refreshSubjects();
   libraryPage=1;
   paintLibrary();
   el('homeView').scrollTop=0;
@@ -155,14 +166,14 @@ function paintLibrary(){
 function renderHomeGrid(page){
   selection++;
   if(el('notice').textContent==='正在加载字幕和精讲…')el('notice').textContent='';
-  const [topic,level,length,year,sort]=filterIds.map(id=>el(id).value);
+  const [topic,subject,level,length,year,sort]=filterIds.map(id=>el(id).value);
   const q=el('search').value.trim().toLowerCase();
-  const filtered=!!(q||topic||level||length||year||sort);
+  const filtered=!!(q||topic||subject||level||length||year||sort);
   const source=items();
   const featured=view==='home'&&!filtered?source.filter(v=>v.pick).slice(0,4):[];
-  const matches=source.filter(v=>!featured.includes(v)&&(!topic||topic===(v.topic||v.category))&&(!level||v.level===level)&&
-    (!length||Number(length)===(v.seconds<=900?1:v.seconds<=1800?2:v.seconds<=3600?3:4))&&
-    v.publishedAt.startsWith(year)&&[v.titleEn,v.titleZh,v.shortTitle,v.publisher,v.topic,v.category].join(' ').toLowerCase().includes(q));
+  const matches=source.filter(v=>!featured.includes(v)&&(!topic||topic===(v.topic||v.category))&&(!subject||subject===v.subject)&&(!level||v.level===level)&&
+    (!length||Number(length)===(v.seconds<=180?5:v.seconds<=900?1:v.seconds<=1800?2:v.seconds<=3600?3:4))&&
+    v.publishedAt.startsWith(year)&&[v.titleEn,v.titleZh,v.shortTitle,v.publisher,v.topic,v.subject,v.category].join(' ').toLowerCase().includes(q));
   if(sort==='short')matches.sort((a,b)=>a.seconds-b.seconds);
   else if(sort==='pick')matches.sort((a,b)=>Number(b.pick)-Number(a.pick));
   else if(view!=='mine'||shelf==='local')matches.sort((a,b)=>Date.parse(b.uploadedAt)-Date.parse(a.uploadedAt));
@@ -185,7 +196,7 @@ function card(v){
   const title=esc(v.shortTitle||v.titleZh||v.titleEn);
   root.className='lesson';
   root.innerHTML=`<div class="art"><img loading="lazy" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt=""><small>${clock(v.seconds||0)}</small></div>
-    <div class="meta"><span>${esc(v.topic||v.category)}　·　${esc(v.level||'待评估')}</span>
+    <div class="meta"><span>${esc(v.subject||v.topic||v.category)}　·　${esc(v.level||'待评估')}</span>
     <button class="mark" aria-label="收藏课程 ${title}" aria-pressed="${!!memory.saved[key]}"><svg width="18" height="21" viewBox="0 0 20 24"><path d="M3 2h14v19l-7-5-7 5Z" stroke="currentColor" stroke-width="1.8" fill="none"/></svg></button></div>
     <h3>${v.rows?'<button>'+title+'</button>':'<a href="./courses/'+v.id+'/">'+title+'</a>'}</h3>
     <div class="subtitle" lang="en">${esc(v.titleEn)}</div>
@@ -206,7 +217,7 @@ function card(v){
 }
 
 function renderDaily(){
-  const options=items().filter(v=>v.sample?.length);
+  const options=items().filter(v=>Number.isFinite(v.start));
   const date=new Date();
   daily=options[Math.floor(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000)%options.length];
   el('daily').hidden=el('start').hidden=!daily;
@@ -224,7 +235,7 @@ function stopSample(){
   el('practice').replaceChildren();
   el('practice').hidden=true;
 }
-function sample(){
+async function sample(){
   const v=daily,box=el('practice');
   if(!v)return;
   box.hidden=false;
@@ -232,11 +243,23 @@ function sample(){
     <a class="originalLink" href="https://www.youtube.com/watch?v=${v.id}&amp;t=${v.start}s" target="_blank" rel="noopener">原视频 ↗</a>
     <button id="again">重听 30 秒</button>　<button id="full">进入本课精听 →</button></div>
     <div class="excerpt"><button id="closeSample">收起试听</button><h2>先听原声，再核对</h2>
-    ${v.sample.map(([en,zh,note],i)=>`<details><summary>第 ${i+1} 句 · 显示原文和讲解</summary>
-      <p lang="en">${esc(en)}</p><p>${esc(zh)}</p><p class="publisher">${esc(note)}</p><button data-say="${i}">朗读原句</button></details>`).join('')}</div>`;
+    <div id="sampleLines">正在加载双语精讲…</div></div>`;
   el('again').onclick=sample;
   el('closeSample').onclick=()=>{stopSample();el('start').focus()};
   el('full').onclick=()=>studyCourse(v,false,v.first);
-  box.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speakText(v.sample[b.dataset.say][0]));
+  const target=el('sampleLines');
   box.scrollIntoView({block:'start'});
+  try{
+    if(!v.sample){
+      const {cues}=await fetchLesson(v.id);
+      v.sample=cues.slice(v.first-1).filter(c=>c.startMs<(v.start+30)*1000).map(c=>[c.en,c.zh,c.note]);
+    }
+    if(!target.isConnected)return;
+    target.innerHTML=`${v.sample.map(([en,zh,note],i)=>`<details><summary>第 ${i+1} 句 · 显示原文和讲解</summary>
+      <p lang="en">${esc(en)}</p><p>${esc(zh)}</p><p class="publisher">${esc(note)}</p><button data-say="${i}">朗读原句</button></details>`).join('')}`;
+  }catch{
+    target.textContent='字幕暂时无法加载，请点击重听再试。';
+    return;
+  }
+  box.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>speakText(v.sample[b.dataset.say][0]));
 }

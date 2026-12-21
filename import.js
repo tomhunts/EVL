@@ -46,6 +46,15 @@ async function initCourses(){
  try{for(const p of await records())addCourse(p)}catch(e){el('notice').textContent='本地课程库读取失败'}
  await ready;
  navigate(location.hash==="#library"?"library":"home");
- const id=new URLSearchParams(location.hash.slice(1)).get('study');
+ const params=new URLSearchParams(location.hash.slice(1));
+ const related=catalog.get(params.get('subject'));
+ if(related?.subject){
+   navigate('library');
+   el('category').value=related.topic;
+   refreshSubjects();
+   el('subject').value=related.subject;
+   renderHomeGrid(1);
+ }
+ const id=params.get('study');
  if(id && catalog.has(id)) studyCourse(catalog.get(id));
 }
