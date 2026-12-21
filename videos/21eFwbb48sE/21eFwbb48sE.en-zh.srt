@@ -1,0 +1,444 @@
+1
+00:00:00,000 --> 00:00:05,440
+So, have you ever wondered who actually invented the Internet?
+【历史整理】你有没有好奇过：互联网究竟是谁发明的？
+
+2
+00:00:05,440 --> 00:00:09,880
+Many people have built successful businesses on the Internet,
+很多人借助互联网创办了成功的企业，
+
+3
+00:00:09,880 --> 00:00:12,359
+but using it in new ways is different from inventing it.
+但用新方式利用互联网，与发明互联网本身并不是一回事。
+
+4
+00:00:12,359 --> 00:00:17,600
+So is there one person
+那么，有没有一个人
+
+5
+00:00:17,600 --> 00:00:18,600
+who should get all the credit?
+应该独享所有功劳？
+
+6
+00:00:18,600 --> 00:00:21,039
+Who should get the credit then?
+那么，功劳该算在谁身上？
+
+7
+00:00:21,039 --> 00:00:23,679
+Was it a British researcher working at CERN in Switzerland?
+是当时在瑞士欧洲核子研究中心工作的那位英国研究员吗？
+
+8
+00:00:23,679 --> 00:00:24,679
+That story is about the World Wide Web.
+那讲的是万维网的故事。
+
+9
+00:00:24,679 --> 00:00:28,000
+Did one U.S. government project invent the whole Internet?
+那么，整个互联网是一个美国政府项目独自发明的吗？
+
+10
+00:00:28,000 --> 00:00:29,679
+That is only part of the story.
+那只是整个故事的一部分。
+
+11
+00:00:29,679 --> 00:00:35,200
+Researchers in France and elsewhere also developed important network ideas.
+法国以及其他地方的研究人员也提出了重要的网络构想。
+
+12
+00:00:35,200 --> 00:00:36,200
+There were contributions from many groups.
+许多团队都作出了贡献。
+
+13
+00:00:36,200 --> 00:00:41,560
+Researchers often pursued a specific problem,
+研究者往往是着手解决某个具体问题，
+
+14
+00:00:41,560 --> 00:00:44,519
+without knowing how widely the resulting ideas would be used.
+却不知道由此产生的想法后来会应用得有多广。
+
+15
+00:00:51,519 --> 00:00:54,039
+Let's separate some of those contributions.
+我们把其中几项贡献分开来看。
+
+16
+00:00:54,039 --> 00:00:58,240
+There's the Internet, a whole bunch of computer networks connected to each other,
+一方面是互联网，也就是许许多多彼此连通的计算机网络；
+
+17
+00:00:58,240 --> 00:01:02,920
+and then there's the World Wide Web, a way of making it easier to share information
+另一方面是万维网，它让人更容易共享信息，
+
+18
+00:01:02,920 --> 00:01:06,280
+using all those interconnected computers.
+靠的就是这些相互连接的计算机。
+
+19
+00:01:06,280 --> 00:01:11,000
+The Internet grew through several decades of research.
+互联网经过几十年的研究逐渐发展起来。
+
+20
+00:01:11,000 --> 00:01:15,719
+One common story says the ARPANET was designed
+一种流传很广的说法是，设计阿帕网的目的，
+
+21
+00:01:15,719 --> 00:01:20,000
+to survive a nuclear war, but that is a misleading account of the project.
+是为了在核战争中存续，但这种说法误述了项目的目的。
+
+22
+00:01:20,000 --> 00:01:24,240
+ARPANET was a U.S. research network that began in the 1960s.
+阿帕网是美国在 20 世纪 60 年代启动的研究网络。
+
+23
+00:01:24,239 --> 00:01:29,319
+One goal was to share computing resources across locations.
+它的一个目标，是让不同地点可以共享计算资源。
+
+24
+00:01:29,319 --> 00:01:34,439
+Time-sharing was a related idea, allowing more than one user
+分时也是一个相关的概念，它允许多个用户
+
+25
+00:01:34,439 --> 00:01:35,959
+to use the same computer interactively.
+交互式地使用同一台计算机。
+
+26
+00:01:35,959 --> 00:01:40,639
+Many research institutions worked with large machines
+许多研究机构使用的是大型计算机，
+
+27
+00:01:40,639 --> 00:01:46,419
+called mainframes.
+也就是所谓的「大型机」。
+
+28
+00:01:46,419 --> 00:01:50,379
+Time-sharing could make a machine available to several users,
+分时让一台机器可以供多个用户使用，
+
+29
+00:01:50,379 --> 00:01:54,659
+without giving each user a separate computer.
+不用给每个用户单独配一台电脑。
+
+30
+00:01:54,659 --> 00:01:59,379
+Connecting computers raised another question:
+把计算机连起来，又带来了另一个问题：
+
+31
+00:01:59,379 --> 00:02:04,259
+how could they send information to one another reliably?
+它们怎样才能可靠地互相传递信息？
+
+32
+00:02:04,259 --> 00:02:07,819
+Researchers in several countries worked on that question.
+好几个国家的研究人员都在研究这个问题。
+
+33
+00:02:07,819 --> 00:02:11,960
+One of their ideas was
+他们提出的想法之一是
+
+34
+00:02:11,960 --> 00:02:13,699
+packet switching.
+分组交换。
+
+35
+00:02:13,699 --> 00:02:18,019
+At Britain's National Physical Laboratory, Donald Davies led work on a packet network.
+在英国国家物理实验室，唐纳德·戴维斯主持了一个分组网络的研究工作。
+
+36
+00:02:18,180 --> 00:02:21,939
+Other researchers independently developed related ideas.
+其他研究人员也独立提出了相近的想法。
+
+37
+00:02:21,939 --> 00:02:25,860
+Packet switching divides data into smaller units, called packets,
+分组交换把数据划分为较小的单元，称为分组。
+
+38
+00:02:25,860 --> 00:02:30,140
+which can share network links with other traffic
+这些分组可以和其他网络流量共用网络链路，
+
+39
+00:02:30,140 --> 00:02:31,620
+and be reassembled at the destination.
+并在目的端重新组装。
+
+40
+00:02:31,620 --> 00:02:33,700
+French researchers made another contribution.
+法国研究人员也作出了另一项贡献。
+
+41
+00:02:33,700 --> 00:02:37,780
+Their experimental network was called CYCLADES.
+他们的实验性网络叫作 CYCLADES。
+
+42
+00:02:37,780 --> 00:02:42,980
+Its design placed more responsibility for reliable delivery
+它的设计把保障可靠传送的更多责任，
+
+43
+00:02:42,980 --> 00:02:46,020
+on the computers at the ends of the network.
+交给了网络两端的计算机。
+
+44
+00:02:46,020 --> 00:02:51,460
+That distinction helped clarify what the network would do
+这一区分有助于明确，哪些事情由网络处理，
+
+45
+00:02:51,460 --> 00:02:55,660
+and what the computers using it would do.
+哪些事情由使用网络的计算机处理。
+
+46
+00:02:55,660 --> 00:02:57,420
+It was one of several influences on later Internet design.
+这是后来互联网设计受到的多项影响之一。
+
+47
+00:02:57,612 --> 00:03:02,652
+So now it's the early 1970s. There's quite a lot of computer infrastructure,
+时间来到 20 世纪 70 年代初，那时已经有了不少计算机基础设施，
+
+48
+00:03:02,652 --> 00:03:07,051
+but communication is awkward and patchy because different networks can't talk to
+但通信仍不方便，也不连贯，因为各个网络不能彼此
+
+49
+00:03:07,051 --> 00:03:13,872
+each other. The Internet Protocol Suite, known as TCP/IP, helped solve this problem.
+互通。互联网协议套件，也就是 TCP/IP，帮助解决了这个问题。
+
+50
+00:03:13,872 --> 00:03:17,651
+IP addresses and routes packets of data.
+IP 为数据包寻址并选择传送路径。
+
+51
+00:03:17,651 --> 00:03:20,852
+Packets can take different routes. Where applications use TCP,
+数据包可以沿不同的路径传送。在应用使用 TCP 时，
+
+52
+00:03:20,852 --> 00:03:24,192
+it can retransmit missing data and deliver bytes in order.
+TCP 可以重传缺失的数据，并按顺序交付字节。
+
+53
+00:03:25,192 --> 00:03:30,552
+During the 1970s, researchers tested ways to connect separate networks.
+20 世纪 70 年代，研究人员试验了连接不同网络的办法。
+
+54
+00:03:30,552 --> 00:03:34,992
+ARPANET switched to TCP/IP in 1983. Email was also very important.
+ARPANET 于 1983 年改用 TCP/IP。电子邮件也很重要。
+
+55
+00:03:34,992 --> 00:03:41,592
+Network email appeared on ARPANET in the early 1970s and quickly became popular.
+网络电子邮件在 20 世纪 70 年代初出现于 ARPANET，很快流行起来。
+
+56
+00:03:41,592 --> 00:03:46,252
+Think of it as sending electronic notes. With
+可以把它想成发送电子便条。有了
+
+57
+00:03:46,252 --> 00:03:49,992
+networks that could talk to each other, communication was becoming easier,
+能彼此互通的网络，交流越来越方便，
+
+58
+00:03:50,791 --> 00:03:55,392
+but all this communication was just text-based and it was pretty ugly to look at.
+但当时的交流只使用纯文本，界面看起来也不怎么好看。
+
+59
+00:03:55,392 --> 00:04:00,632
+In 1989, a Brit called Tim Berners-Lee proposed the Web at CERN, the
+1989 年，英国人蒂姆·伯纳斯-李在 CERN 提出了万维网的构想。CERN 是
+
+60
+00:04:00,632 --> 00:04:04,672
+European Organization for Nuclear Research, where physicists are trying to
+欧洲核子研究中心，那里的物理学家正试图……
+
+61
+00:04:04,672 --> 00:04:09,352
+work out what the universe is made of. He wanted to manage the scientists
+弄清宇宙由什么构成。他想把科学家们的
+
+62
+00:04:09,352 --> 00:04:12,792
+information and make it possible for them to share and interconnect their
+信息管理起来，让他们能轻松共享
+
+63
+00:04:12,792 --> 00:04:17,872
+work easily. He used HTTP, HTML and URLs to build the Web,
+各自的研究成果，并把它们相互关联起来。他使用 HTTP、HTML 和网址来构建万维网，
+
+64
+00:04:17,872 --> 00:04:24,352
+including its first browser and server.
+其中包括最早的浏览器和服务器。
+
+65
+00:04:24,352 --> 00:04:29,831
+He called the browser WorldWideWeb. He didn't invent the Internet,
+他把这款浏览器叫作 WorldWideWeb。他没有发明互联网，
+
+66
+00:04:29,831 --> 00:04:34,872
+but he did invent the Web. The first website ran at CERN
+但万维网确实是他发明的。第一个网站在欧洲核子研究中心运行，
+
+67
+00:04:34,872 --> 00:04:40,272
+by the end of 1990 and he announced the project publicly in 1991.
+到 1990 年底已经上线，他在 1991 年公开宣布了这项计划。
+
+68
+00:04:40,272 --> 00:04:44,352
+Online bulletin boards also grew in popularity.
+在线电子公告板也越来越流行。
+
+69
+00:04:44,352 --> 00:04:47,992
+Telecommunications companies saw commercial potential in digital
+电信公司看到了数字通信的商业潜力，
+
+70
+00:04:47,992 --> 00:04:52,072
+communication, Web browsers spread in the 1990s, and
+20 世纪 90 年代，网页浏览器日渐普及，
+
+71
+00:04:52,072 --> 00:04:57,032
+ordinary people discovered email. Then, the Internet expanded rapidly and
+普通人也开始用上电子邮件。随后，互联网迅速
+
+72
+00:04:57,032 --> 00:05:01,112
+steadily and reached a wider public in the mid-1990s.
+而稳定地扩展，并在 20 世纪 90 年代中期走向更广泛的公众。
+
+73
+00:05:01,112 --> 00:05:07,672
+Hold on, didn't US Vice President Al Gore invent the Internet? Ah no, and if
+等等，美国副总统阿尔·戈尔不是发明了互联网吗？呃，并没有，只要
+
+74
+00:05:07,672 --> 00:05:11,392
+you read what he said exactly, you'd know he never claimed to have done.
+看看他的原话，就知道他从来没有这么说过。
+
+75
+00:05:12,151 --> 00:05:15,871
+But many people credit him with energetically pushing legislation that
+不过，许多人认为，他确实大力推动了相关立法，
+
+76
+00:05:15,871 --> 00:05:21,311
+encouraged the spread of the Internet. The Internet exists because we need to
+……推动了互联网的普及。互联网之所以存在，是因为我们需要
+
+77
+00:05:21,311 --> 00:05:26,792
+communicate, and most of us like doing it.
+交流，而且我们大多数人也喜欢交流。
+
+78
+00:05:26,792 --> 00:05:31,472
+One way to think about the Internet is
+理解互联网的一种方式，
+
+79
+00:05:31,472 --> 00:05:34,392
+as an extension of human communication
+是把它看作人类交流的延伸，
+
+80
+00:05:32,612 --> 00:05:35,612
+and a manifestation of that need.
+也是这种需求的一种体现。
+
+81
+00:05:35,612 --> 00:05:38,612
+It wasn't invented by anyone in particular,
+它并不是由某一个人发明的。
+
+82
+00:05:38,612 --> 00:05:43,612
+but when the building blocks were put together by all those cool scientists from all over the place,
+但当来自各地的那些很酷的科学家把各项基础成果组合在一起后，
+
+83
+00:05:43,612 --> 00:05:49,612
+the internet became a communication tool, a retail tool, a research tool, a propaganda tool,
+互联网就成了交流、零售、研究和宣传的工具，
+
+84
+00:05:49,612 --> 00:05:54,612
+a spying tool, a shopping tool, a dating tool, an entertainment tool,
+也能用于监视、购物、约会和娱乐，
+
+85
+00:05:54,612 --> 00:05:58,612
+and a way of skiving off work while making it look like you're working or studying,
+甚至还能让人工作时摸鱼，看起来却像在上班或学习，
+
+86
+00:05:58,612 --> 00:06:00,612
+which is what you may be doing now.
+说不定你现在就在这么干。
+
+87
+00:06:00,612 --> 00:06:04,612
+Ultimately though, you're communicating, especially if you leave a comment,
+不过说到底，你还是在和人交流，尤其是如果你留了评论，
+
+88
+00:06:04,612 --> 00:06:07,612
+and that might make you a better human being.
+说不定还能让你变成更好的人。
+
+89
+00:06:30,612 --> 00:06:35,612
+Thanks for watching!
+感谢收看！
