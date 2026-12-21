@@ -2,7 +2,9 @@
 
 [打开网站](https://tomhunts.github.io/EVL/)
 
-首页只列出 videos.json 登记的课程，按 uploadedAt 从新到旧排列，每页最多 9 条。年份筛选使用 publishedAt。本地导入的课程只在对应浏览器的「本地课程」中显示。
+首页提供每日 30 秒精听、编辑精选和最新收录。课程库按主题、建议难度、时长和年份筛选，每页最多 12 条。时长取最后一条字幕结束时间，年份取 publishedAt。新课可在资料对象中指定 difficulty（建议难度）、featured（是否精选）和 dailyCue（每日试听的起始字幕序号，从 1 开始）。每日片段按本地日期轮换，建议选择完整的自然段。
+
+「我的学习」包含最近学习、收藏课程、收藏句子、生词本及本地课程。当前句、收藏及字幕语言选择保存在当前站点的浏览器本地存储中，清除站点数据后不会保留。长课按字幕停顿和句末标点自动分成约 5 分钟的练习单元，菜单可以直接跳转。手机竖屏可切换逐字稿、逐句精讲、理解自测。
 
 ## 在 Dot 中生成逐句精讲
 
@@ -39,11 +41,11 @@
 分类 <分类>，视频发布日期 <YYYY-MM-DD>。
 基于 tomhunts/EVL 最新 main，把两个成品和 metadata.json 放进对应的
 videos/<视频ID>/，按视频 ID 更新 videos.json，保留其他课程。
-新课用当前上传时间，旧课保留首次上传时间。检查后提交并推送到 main。
+新课用当前上传时间，旧课保留首次上传时间。执行 python3 build_site.py 和 python3 check_site.py，检查后将 index.html、courses/、sitemap.xml 与课程文件一起提交并推送到 main。
 请返回提交链接，并说明网站是否已验证。
 ```
 
-**发布检查**　原技能第 5 步针对旧版 VideoLab 2。EVL 使用下方的文件目录和课程索引。若 Dot 没有仓库写入权限，可按下节手动上传。Pages 更新后，打开[网站](https://tomhunts.github.io/EVL/)，在「公开课程」找到新课，点击逐字稿中的不同句子，检查「逐句精讲」和播放时间是否对应。
+**发布检查**　原技能第 5 步针对旧版 VideoLab 2。EVL 使用下方的文件目录和课程索引。若 Dot 没有仓库写入权限，可按下节手动上传。Pages 更新后，打开[网站](https://tomhunts.github.io/EVL/)，在「课程库」找到新课，点击逐字稿中的不同句子，检查「逐句精讲」和播放时间是否对应。
 
 ## 从另一台电脑上传
 
@@ -52,7 +54,7 @@ videos/<视频ID>/，按视频 ID 更新 videos.json，保留其他课程。
    - fEjvSbI_PT4.videolab.json 精讲课程包，使用 videolab/1 格式，条数及英文与字幕一致
    - metadata.json 视频资料，复制下方示例后修改
 2. 在根目录 videos.json 数组中加入同一个资料对象，以英文逗号分隔。也可以只加入带双引号的视频链接，网站将读取该目录下的 metadata.json。完整对象优先，避免两处资料不一致时请仅维护链接或同步修改。
-3. 提交到 main，等待 Pages 发布。更新字幕不需要改变首次上传时间。仅上传文件而不登记链接不会出现在首页。
+3. 按下方说明生成并检查静态页面，连同课程文件一起提交到 main，等待 Pages 发布。更新字幕不需要改变首次上传时间。仅上传文件而不登记链接不会出现在首页。
 
 ## metadata.json 示例
 
@@ -69,3 +71,16 @@ videos/<视频ID>/，按视频 ID 更新 videos.json，保留其他课程。
 ```
 
 titleEn 和 titleZh 为英文原题及中文译名。publisher 为频道名，category 为视频类型，如生命科学、科技访谈、历史文化。publishedAt 为原视频发布日期，uploadedAt 为课程首次上传时间，请填写含时区的日期时间。仓库公开，请只上传可公开的内容。
+
+## 生成和检查 SEO 页面
+
+在项目根目录运行以下命令（Python 3.9+，无需安装依赖）。
+
+```sh
+python3 build_site.py
+python3 check_site.py
+```
+
+编辑首页请修改 `templates/home.tmpl`，生成的 `index.html` 会被覆盖。课程可在资料对象中增加 summary、seoTitle、seoDescription。每门课以 YouTube ID 为固定地址，修改标题不会改变网址。下架时同时移除对应的 courses/<视频ID>/index.html，检查脚本会报告遗留页面。仅本地导入的课程不会公开。
+
+发布时同时包含生成文件、脚本、模板及对应的 JS、CSS。保持 .nojekyll。通过 Start.command 本地预览。线上核对 /EVL/sitemap.xml、/EVL/courses/ 及课程详情页后，在 Google Search Console 使用网址前缀 https://tomhunts.github.io/EVL/ 。模板已包含 Google 提供的 HTML 标记，发布后选择 HTML 标记完成验证，在站点地图中提交 sitemap.xml。

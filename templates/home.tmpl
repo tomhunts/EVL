@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- SEO -->
+  <meta name="google-site-verification" content="32TyHyUj8wxiSCUj2w7XBF0LM36RsXBBn2qRkP7Cib0" />
+  <link rel="stylesheet" href="./journal.css?v=3">
+  <style>
+    #stage.expanded {
+      position:fixed; inset:0; z-index:9999; background:black; color:white;
+      display:flex; flex-direction:column; --sub-base:clamp(20px,2vw,38px);
+    }
+    #stage.expanded .video-iframe-wrap { flex:1; min-height:0; margin:0; border-radius:0; aspect-ratio:auto; }
+    #stage.expanded .video-sub-overlay { bottom:8%; }
+    #stage.expanded .sub-tools { flex:none; }
+    .display-controls { display:flex; gap:inherit; white-space:nowrap; }
+    .video-iframe-wrap {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #0f172a;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 12px;
+      position: relative;
+    }
+    .video-iframe-wrap iframe { width: 100%; height: 100%; border: none; }
+    .video-sub-overlay {
+      position: absolute;
+      bottom: 42px;
+      left: 16px;
+      right: 16px;
+      background: transparent;
+      text-shadow: 0 1px 3px black, 0 0 5px black, 1px 1px 1px black, -1px -1px 1px black;
+      overflow-wrap: anywhere;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      text-align: center;
+      font-size: calc(var(--sub-base, 16px) * var(--sub-scale, 1));
+      line-height: 1.45;
+      pointer-events: none;
+      z-index: 10;
+    }
+    .video-sub-overlay .zh { color: #fde68a; font-size: .9em; margin-top: 2px; }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <button class="brand" onclick="if(studying)goHome();navigate('home')" aria-label="EVL 首页"><svg width="34" height="32" viewBox="0 0 34 32" fill="currentColor" aria-hidden="true"><path d="M1 3h7v26H1zM12 3l21 13-21 13v-8l9-5-9-5z"/></svg>EVL</button>
+    <nav id="libraryNav" aria-label="主导航">
+      <button data-view="home" aria-pressed="true">首页</button>
+      <button data-view="library">课程库</button>
+      <button data-view="mine">我的学习</button>
+    </nav>
+    <input id="search" type="search" placeholder="搜索课程或频道" aria-label="搜索课程或频道">
+    <button id="back" onclick="goHome()" hidden>← 返回课程库</button>
+    <span id="byline" hidden></span>
+  </header>
+  <main id="homeView" class="view active">
+    <div class="container">
+      <p id="notice" role="alert"></p>
+      <section id="resume" hidden></section>
+      <section id="lead">
+        <div class="manifesto">
+          <span class="kicker">EVL　/　原版视频英语精听</span>
+          <h1>用你感兴趣的内容，<br>听懂<span>真正的英语。</span></h1>
+          <p>从科普、访谈到游戏，挑一段原声反复听。<br>配合双语字幕和逐句精讲，把没听清的地方听明白。</p>
+          <div class="actions"><button id="start">试听 30 秒</button><a id="browse" href="./courses/">浏览课程库 →</a></div>
+        </div>
+        <div id="daily"></div>
+      </section>
+      <section id="practice" hidden></section>
+      <section id="mine" hidden>
+        <h2>我的学习</h2><p class="publisher">学习记录、收藏和生词仅保存在当前浏览器。</p>
+        <nav id="shelf" aria-label="学习记录">
+          <button data-tab="recent">最近学习</button><button data-tab="saved">收藏课程</button>
+          <button data-tab="sentences">收藏句子</button><button data-tab="words">生词本</button>
+          <button data-tab="local">本地课程</button>
+        </nav>
+        <div id="notes"></div>
+      </section>
+      <section id="editors" hidden><div class="section-head"><h2>编辑精选</h2><button data-view="library">全部课程 →</button></div><div id="picks" class="cards"></div></section>
+      <section id="listing">
+      <div class="filters">
+        <h2 id="listTitle">全部课程</h2>
+        <select id="category" aria-label="主题"></select>
+        <select id="level" aria-label="建议难度"></select>
+        <select id="length" aria-label="视频时长"><option value="">全部时长</option><option value="1">15 分钟以内</option><option value="2">15–30 分钟</option><option value="3">30–60 分钟</option><option value="4">60 分钟以上</option></select>
+        <select id="year" aria-label="发布年份"></select>
+        <select id="sort" aria-label="排序"><option value="">最新收录</option><option value="short">时长优先 · 从短到长</option><option value="pick">编辑推荐</option></select>
+        <button id="clear" hidden>清除筛选</button><span id="status" role="status"></span>
+      </div>
+      <p class="hint">难度为学习建议，时长按字幕结束时间估算。</p>
+      <div id="homeVideoGrid"><!-- CARDS --></div>
+      <nav id="pager" aria-label="视频分页" hidden>
+        <button id="prev">上一页</button><span id="pageNum"></span><button id="next">下一页</button>
+      </nav>
+      </section>
+    </div>
+  </main>
+
+  <!-- 精学页 -->
+  <div id="studyView" class="view">
+    <div class="study-subbar">
+      <strong>双语精学</strong>
+      <select id="chapter" aria-label="练习单元"></select>
+      <span id="progress"></span>
+      <button id="saveCourse"></button>
+      <div class="restore">
+        <button id="restoreTranscriptBtn" style="display:none;" onclick="togglePanel('transcript', true)">+ 打开逐字稿</button>
+        <button id="restoreTeacherBtn" style="display:none;" onclick="togglePanel('teacher', true)">+ 打开精讲/自测</button>
+      </div>
+    </div>
+
+    <div class="study-workspace">
+      <section id="videoPanel">
+          <div id="stage">
+          <div class="video-iframe-wrap">
+            <iframe title="YouTube 视频" id="ytPlayer" src="https://www.youtube.com/embed/fEjvSbI_PT4?enablejsapi=1&amp;fs=0&amp;playsinline=1" allow="fullscreen 'none'"></iframe>
+            <div class="video-sub-overlay" id="videoSubOverlay" hidden>
+              <div id="overlayEn"></div>
+              <div class="zh" id="overlayZh"></div>
+            </div>
+          </div>
+          <div class="sub-tools">
+            <label>字幕大小 <input id="subSize" type="range" min="70" max="200" step="5" value="100"></label>
+            <output id="subValue" for="subSize"></output>
+            <div class="display-controls">
+              <button id="toggleZhBtn">仅显示英文</button>
+              <button id="expandVideo">全屏</button>
+            </div>
+          </div>
+          </div>
+          <div class="transport">
+            <button id="previousCue">上一句</button>
+            <button id="repeat" aria-pressed="false">↻ 单句循环</button>
+            <button id="nextCue">下一句</button><button id="saveLine"></button>
+            <button onclick="speakText(cues[activeId-1]?.enPlain||'')">朗读原句</button>
+          </div>
+          <div class="playerStatus"><small id="seekStatus" role="status"></small><a id="originalVideo" target="_blank" rel="noopener">原视频 ↗</a></div>
+      </section>
+      <nav id="mobileTabs" aria-label="学习内容">
+        <button data-panel="lines">逐字稿</button><button data-panel="explain">逐句精讲</button><button data-panel="quiz">理解自测</button>
+      </nav>
+      <div class="resizer" id="resizer1" title="拖动调整栏宽"></div>
+
+      <section class="panel" id="transcriptPanel">
+        <div class="panel-header">
+          <span>双语逐字稿</span>
+          <div style="display:flex;gap:6px;">
+            <button class="icon-btn" aria-label="关闭逐字稿" onclick="togglePanel('transcript', false)">✕</button>
+          </div>
+        </div>
+        <div class="panel-body" id="transcriptList"></div>
+      </section>
+
+
+
+      <section class="panel" id="teacherPanel">
+        <div class="panel-header">
+          <div class="tab-switch">
+            <button class="tab-btn active" id="tabExplain" onclick="switchRightTab('explain')">逐句精讲</button>
+            <button class="tab-btn" id="tabQuiz" onclick="switchRightTab('quiz')">理解自测</button>
+          </div>
+          <button class="icon-btn" aria-label="关闭精讲" onclick="togglePanel('teacher', false)">✕</button>
+        </div>
+        <div class="panel-body" id="teacherBody"></div>
+      </section>
+    </div>
+  </div>
+
+  <script type="application/json" id="courseInfo"><!-- INFO --></script>
+  <script src="./learning.js?v=1"></script>
+  <script src="./courses.js?v=6"></script><script src="./import.js?v=5"></script>
+  <script>
+    const el=id=>document.getElementById(id);
+    let ytPlayer = null;
+    let currentVideoId = "fEjvSbI_PT4";
+    let pendingVideoId = null, previewOnly=false;
+
+    let studying = false;
+    let pendingSeek = null;
+    let seekTimer;
+    function clearSeek() {
+      clearTimeout(seekTimer);
+      pendingSeek = null;
+      el('seekStatus').textContent = '';
+    }
+
+    function selectCue(id,center=false) {
+      const cue = cues.find(c => c.id === id);
+      if (!cue || !studying) return;
+      clearSeek();
+      suspendCaptions();
+      activeId = id;
+      renderStudy(center);
+      pendingSeek = {start:cue.start, end:cue.end, sent:0, attempts:0};
+      el('seekStatus').textContent = '等待跳转 · ' + cue.time.slice(0,8);
+      // Coalesce rapid clicks without delaying the transcript or notes.
+      seekTimer = setTimeout(sendLatestSeek, 160);
+      const request=pendingSeek;
+      setTimeout(()=>{
+        if(pendingSeek===request)el('seekStatus').textContent='若未播放，请点播放器或打开原视频';
+      },6000);
+    }
+
+    function sendLatestSeek() {
+      clearTimeout(seekTimer);
+      if (!ready || !studying) return;
+      if (pendingVideoId) {
+        if(previewOnly && !pendingSeek) ytPlayer.cueVideoById(pendingVideoId);
+        else ytPlayer.loadVideoById({videoId:pendingVideoId, startSeconds:pendingSeek?.start ?? 0});
+        pendingVideoId = null;
+      } else if (pendingSeek) {
+        ytPlayer.seekTo(pendingSeek.start, true);
+        ytPlayer.playVideo();
+      }
+      if (pendingSeek) {
+        pendingSeek.sent = Date.now();
+        pendingSeek.attempts++;
+      }
+    }
+
+    let repeating = false;
+    function setRepeat(value) {
+      repeating = value;
+      el('repeat').setAttribute('aria-pressed', String(value));
+    }
+    el('repeat').onclick = () => setRepeat(!repeating);
+    el('previousCue').onclick = () => selectCue(activeId-1,true);
+    el('nextCue').onclick = () => selectCue(activeId+1,true);
+
+    // The iframe API has no dedicated ad state. Only follow a clock that
+    // belongs to this lesson. Never use an ad clock for seeks or repeats.
+    let contentDuration = 0, clockSample = null;
+    function suspendCaptions() {
+      el('videoSubOverlay').hidden = true;
+      clockSample = null;
+    }
+
+    function lessonClock(now, state) {
+      if (!Number.isFinite(now) || now < 0 || !cues.length ||
+          (state !== 1 && state !== 2)) return false;
+      const duration = ytPlayer.getDuration();
+      const url = ytPlayer.getVideoUrl();
+      if (!Number.isFinite(duration) || duration <= 0 || now > duration + 1) return false;
+      try {
+        if (catalogId(url) !== currentVideoId) return false;
+      } catch { return false; }
+
+      // A pre-roll may report its own duration before we know the runtime.
+      // Allow small timing differences and silent credits after the last cue.
+      const lastEnd = cues[cues.length-1].end;
+      if (duration + Math.max(3,lastEnd*0.005) < lastEnd) return false;
+      if (contentDuration && Math.abs(contentDuration-duration)>2) return false;
+      return true;
+    }
+
+    function followPlayer() {
+      if (!studying || !ready) return;
+      const now = ytPlayer.getCurrentTime();
+      const state = ytPlayer.getPlayerState();
+      if (!lessonClock(now,state)) {
+        suspendCaptions();
+        return;
+      }
+      // A frozen content clock can persist behind an ad. Require movement
+      // on first play, after interruption, or after a backward seek.
+      const stamp = performance.now();
+      if (state === 1) {
+        if (!clockSample || now < clockSample.time - 0.35) {
+          clockSample = {time:now, stamp, moving:false};
+        }
+        if (now > clockSample.time) {
+          clockSample = {time:now, stamp, moving:true};
+          contentDuration = ytPlayer.getDuration();
+        }
+        if (!clockSample.moving || stamp-clockSample.stamp > 850) {
+          el('videoSubOverlay').hidden = true;
+          return;
+        }
+      } else if (!contentDuration && !pendingSeek) {
+        suspendCaptions();
+        return;
+      }
+      const target = pendingSeek;
+      if (target) {
+        if (!target.sent) return;
+        const elapsed = Date.now() - target.sent;
+        // Wait for the requested position before displaying its captions.
+        if (now < target.start || now >= Math.max(target.end,target.start+0.8)) {
+          if (elapsed < 1800) return;
+          if (target.attempts < 3) return sendLatestSeek();
+          clearSeek();
+          el('seekStatus').textContent = '未能定位，请重新点选';
+          return;
+        }
+        clearSeek();
+      }
+      const cue = cues[activeId-1];
+      if (repeating && cue && now >= cue.end && ytPlayer.getPlayerState() === 1) {
+        selectCue(activeId);
+        return;
+      }
+      syncAt(now);
+    }
+
+    window.onYouTubeIframeAPIReady = function() {
+      ytPlayer = new YT.Player('ytPlayer', {
+        playerVars: {
+          origin: window.location.origin,
+          rel: 0, fs: 0, playsinline: 1,
+          modestbranding: 1
+        },
+        events: {
+          onStateChange: ({data}) => {
+            if (data !== 1 && data !== 2) suspendCaptions();
+          },
+          onError: suspendCaptions,
+          onReady: () => {
+            ready = true;
+            sendLatestSeek();
+            setInterval(followPlayer, 80);
+          }
+        }
+      });
+    };
+    function speakText(text) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "en-US";
+      u.rate = 0.95;
+      window.speechSynthesis.speak(u);
+    }
+
+    function loadVideoSafe(vid,preview) {
+      if (!vid) return;
+      previewOnly=preview;
+      currentVideoId = vid;
+      if (ready && ytPlayer && typeof ytPlayer.loadVideoById === 'function') {
+        if(preview) ytPlayer.cueVideoById(vid);
+        else ytPlayer.loadVideoById({videoId:vid,startSeconds:cues[activeId-1]?.start||0});
+      } else {
+        pendingVideoId = vid;
+      }
+    }
+
+    function openStudy(vid = "fEjvSbI_PT4", title = "双语精学", preview=false) {
+      document.querySelector(".study-subbar strong").textContent = title;
+      clearSeek();
+      suspendCaptions();
+      contentDuration = 0;
+      studying = true;
+      setRepeat(false);
+      setHeader(true);
+      togglePanel('teacher',true);
+      togglePanel('transcript',true);
+      document.querySelector('.study-workspace').scrollTop=0;
+      stopSample();
+      cues=lessons.get(vid)||[];activeId=cues[0]?.id||0;transcriptRendered=false;
+      prepareSession();
+      choosePanel('lines');
+      switchRightTab('explain');
+      document.getElementById("homeView").classList.remove("active");
+      document.getElementById("studyView").classList.add("active");
+      el('transcriptList').scrollTop=0;
+      workspace.scrollTop=0;
+      loadVideoSafe(vid,preview);
+      if(activeId>1 && !preview) selectCue(activeId,true);
+      if(preview) renderStudy(true);
+    }
+    function setHeader(study) {
+      el('libraryNav').hidden = el('search').hidden = study;
+      el('back').hidden = el('byline').hidden = !study;
+    }
+    function goHome() {
+      if (location.hash.startsWith('#study=')) history.replaceState(null,'',location.pathname+location.search);
+      if(!studying){navigate('home');return}
+      setHeader(false);
+      suspendCaptions();
+      studying = false;
+      clearSeek();
+      if (pendingVideoId) {
+        currentVideoId = null;
+        pendingVideoId = null;
+      }
+      ytPlayer?.pauseVideo?.();
+      window.speechSynthesis?.cancel();
+      document.getElementById("studyView").classList.remove("active");
+      document.getElementById("homeView").classList.add("active");
+      paintLibrary();
+    }
+
+    function togglePanel(name, show) {
+      el(name+'Panel').classList.toggle('hidden', !show);
+      el(name==='transcript'?'restoreTranscriptBtn':'restoreTeacherBtn').style.display=show?'none':'inline-flex';
+    }
+
+    const workspace = document.querySelector('.study-workspace');
+    el('resizer1').onpointerdown = event => {
+      const handle = event.currentTarget;
+      handle.setPointerCapture(event.pointerId);
+      handle.onpointermove = e => {
+        const box = workspace.getBoundingClientRect();
+        const fraction = (e.clientX-box.left)/box.width;
+        workspace.style.setProperty('--split', Math.max(36,Math.min(64,100*fraction))+'%');
+      };
+      handle.onlostpointercapture = () => handle.onpointermove=null;
+    };
+
+    let cues = [];
+const lessons=new Map();
+let ready=false;
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const stage = el('stage'), sizeControl = el('subSize');
+function applySize() {
+  stage.style.setProperty('--sub-scale', sizeControl.value / 100);
+  el('subValue').textContent = sizeControl.value + '%';
+}
+try { sizeControl.value = localStorage.getItem('videolab.subSize') || '100'; } catch {}
+applySize();
+sizeControl.oninput = () => {
+  applySize();
+  try { localStorage.setItem('videolab.subSize', sizeControl.value); } catch {}
+};
+function setExpanded(on) {
+  stage.classList.toggle('expanded', on);
+  el('expandVideo').textContent = on ? '退出全屏' : '全屏';
+}
+el('expandVideo').onclick = async () => {
+  if (document.fullscreenElement === stage) return document.exitFullscreen();
+  if (stage.classList.contains('expanded')) return setExpanded(false);
+  setExpanded(true);
+  try { await stage.requestFullscreen(); } catch { /* 保留窗口内最大化 */ }
+};
+document.addEventListener('fullscreenchange', () => setExpanded(document.fullscreenElement === stage));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !document.fullscreenElement) setExpanded(false);
+});
+function syncAt(now){
+ const m=cues.findLast(c=>(c.start)<=now);
+ if(m&&m.id!==activeId){activeId=m.id;renderStudy(true)}
+ el('videoSubOverlay').hidden=!m||now>=m.end;
+}
+function parseSubtitleText(text){
+ let out=[];
+ for(const block of text.replace(/\r/g,'').split(/\n\s*\n/)){
+ let lines=block.split('\n'),k=lines.findIndex(l=>l.includes('-->'));
+ if(k<0)continue;
+ let ts=lines[k].match(/(?:\d+:)?\d\d:\d\d(?:[.,]\d+)?/g);
+ if(!ts||ts.length<2)continue;
+ let [start,end]=ts.map(t=>t.replace(',','.').split(':').reduce((a,b)=>60*a+Number(b),0));
+ if(!(end>start))continue;
+ let en=[],cn=[];
+ for(let l of lines.slice(k+1)){
+ l=l.replace(/<[^>]*>/g,'').trim();
+ if(l)(/\p{Script=Han}/u.test(l)?cn:en).push(l)
+ }
+ let enPlain=en.join(' '),zh=cn.join('');
+ if(!enPlain&&!zh)continue;
+ out.push({start,end,enPlain,zh})
+ }
+ return out.sort((a,b)=>a.start-b.start).map((c,i)=>({...c,id:i+1}))
+}
+let activeId = 1, showZh = true, rightTab = 'explain';
+
+    function choosePanel(tab){
+      workspace.dataset.panel=tab;
+      for(const b of el('mobileTabs').children)b.setAttribute('aria-pressed',b.dataset.panel===tab);
+      if(tab==='lines')renderStudy(true);
+      else switchRightTab(tab);
+    }
+    for(const b of el('mobileTabs').children)b.onclick=()=>choosePanel(b.dataset.panel);
+    function switchRightTab(tab) {
+      rightTab = tab;
+      document.getElementById('tabExplain').classList.toggle('active', tab === 'explain');
+      document.getElementById('tabQuiz').classList.toggle('active', tab === 'quiz');
+      renderStudy();
+    }
+
+    let transcriptRendered = false;
+    function renderTranscriptOnce() {
+      document.getElementById("transcriptList").innerHTML = cues.map(c => `
+        <div id="cue-${c.id}" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click()}" class="cue-item ${c.id === activeId ? 'active' : ''}" onclick="selectCue(${c.id})">
+          <div class="cue-time">${c.time.slice(c.start<3600?3:0,8)}</div>
+          <div class="cue-en">${c.en}</div>
+          <div class="cue-zh">${esc(c.zh)}</div>
+        </div>
+      `).join("");
+      transcriptRendered = true;
+    }
+
+    function renderStudy(autoScroll = false) {
+      if (!transcriptRendered) renderTranscriptOnce();
+      document.querySelectorAll('.cue-item.active').forEach(el => el.classList.remove('active'));
+      const activeEl = document.getElementById(`cue-${activeId}`);
+      if (activeEl) {
+        activeEl.classList.add('active');
+        if (autoScroll) {
+          const box = document.getElementById("transcriptList");
+          box.scrollTo({ top: activeEl.offsetTop - box.clientHeight / 2 + activeEl.clientHeight / 2, behavior: 'smooth' });
+        }
+      }
+
+      const c = cues.find(x => x.id === activeId);
+      el('progress').textContent = '第 '+activeId+' 句 / 共 '+cues.length.toLocaleString()+' 句';
+      el('previousCue').disabled = activeId<=1;
+      el('nextCue').disabled = activeId>=cues.length;
+      el('teacherBody').scrollTop=0;
+      // Only syncAt may reveal captions, including after a tab change.
+      if(!c) suspendCaptions();
+      if(!c){el('teacherBody').textContent='请加载本视频对应的字幕。';el('overlayEn').textContent=el('overlayZh').textContent='';return}
+      if (c) {
+        document.getElementById("overlayEn").textContent = c.enPlain || "";
+        document.getElementById("overlayZh").textContent = c.zh || "";
+      }
+      if(studying) trackCue(c);
+      if (rightTab === 'explain') {
+        document.getElementById("teacherBody").innerHTML = `
+          <div style="background:var(--bg);border-left:3px solid var(--primary);padding:10px 12px;border-radius:0 8px 8px 0;font-size:13.5px;line-height:1.6;margin-bottom:14px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+              <strong>语境点拨</strong>
+              <button class="speak-btn" onclick="speakText(cues.find(x=>x.id===activeId).enPlain)">▷ 朗读原句</button>
+            </div>
+            ${c.note.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>')}
+          </div>
+          ${c.vocabs.map((v,i) => `
+            <div class="vocab-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+                <div>
+                  <strong style="color:var(--primary);font-size:15px;">${v.word}</strong>
+                  <button class="speak-btn" data-word="${i}" onclick="saveVocabulary(${i},this)">${wordLabel(i)}</button>
+                  <span style="font-size:12px;color:var(--muted);margin-left:6px;">${v.phonetic}</span>
+                  <button class="speak-btn" style="margin-left:4px;" onclick="speakText(this.parentElement.querySelector('strong').textContent)">▷ 发音</button>
+                </div>
+              </div>
+              <div style="font-size:13.5px;margin-bottom:6px;">${v.meaning}</div>
+              <div style="font-size:12.5px;color:var(--muted);background:var(--bg);padding:6px 10px;border-radius:6px;display:flex;justify-content:space-between;align-items:center;">
+                <span>例：${esc(v.example)}</span>
+                <button class="speak-btn" onclick="speakText(this.previousElementSibling.textContent.slice(2))">朗读</button>
+              </div>
+            </div>
+          `).join("")}
+        `;
+      } else {
+        document.getElementById("teacherBody").innerHTML = `
+          <div class="quiz-card">试着说出下方表达在原句中的意思。<h3>${c.vocabs[0]?.word||"请复述原句"}</h3><details><summary>查看答案</summary>${c.vocabs[0]?.meaning||esc(c.zh)}</details></div>`;
+}}
+ document.getElementById("toggleZhBtn").onclick = function() {
+      showZh = !showZh;
+      document.body.classList.toggle('english',!showZh);
+      memory.zh=showZh;persist();
+      this.textContent = showZh ? "仅显示英文" : "显示双字幕";
+    };
+
+    if(memory.zh===false) el('toggleZhBtn').click();
+    renderStudy();initCourses();
+  </script>
+<script async src="https://www.youtube.com/iframe_api"></script></body>
+</html>

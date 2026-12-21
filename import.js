@@ -24,7 +24,7 @@ function addCourse(p){
  const rows=prepareCourse(p);
  localCourses.set(p.videoId,{id:p.videoId,titleEn:p.title,titleZh:p.titleZh||'',
    publisher:p.publisher||'本地导入',category:p.category||'未分类',publishedAt:p.publishedAt||'',
-   uploadedAt:p.importedAt||'',rows});
+   uploadedAt:p.importedAt||'',seconds:rows.at(-1).end,topic:p.category||'未分类',level:'待评估',rows});
 }
 function dbOpen(){
  return new Promise((resolve,reject)=>{
@@ -42,7 +42,10 @@ async function records(p){
 }
 async function initCourses(){
  setupLibrary();
- loadCatalog();
+ const ready=loadCatalog();
  try{for(const p of await records())addCourse(p)}catch(e){el('notice').textContent='本地课程库读取失败'}
- refreshFilters();
+ await ready;
+ navigate(location.hash==="#library"?"library":"home");
+ const id=new URLSearchParams(location.hash.slice(1)).get('study');
+ if(id && catalog.has(id)) studyCourse(catalog.get(id));
 }
