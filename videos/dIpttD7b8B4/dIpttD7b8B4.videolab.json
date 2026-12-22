@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3640,
+      "endMs": 2800,
       "en": "Why do puddles disappear, but lakes don't?",
       "zh": "为什么水坑会干，湖泊却往往不会？",
       "note": "lakes don't 省略了 disappear；问题讲的是通常情形，不是说湖泊永远不会干涸。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3640,
-      "endMs": 5179,
+      "startMs": 3360,
+      "endMs": 4800,
       "en": "Lakes are like giant puddles.",
       "zh": "湖泊就像特别大的水坑。",
       "note": "like 表示类比，只是先抓住两者都是积水这个共同点。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 5179,
-      "endMs": 8839,
+      "startMs": 5200,
+      "endMs": 8420,
       "en": "They both drain and evaporate, but lakes take much longer to do so.",
       "zh": "两者都会排水、蒸发，只是湖泊的这个过程慢得多。",
       "note": "drain 说的是水流到别处，evaporate 是液态水变成水蒸气；do so 回指前面的过程。",
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 8839,
-      "endMs": 12519,
-      "en": "If they stopped being refilled by rain and rivers, it'd take around 30 years for all",
-      "zh": "假如没有降雨和河流继续补给，那得大约30年，",
+      "startMs": 8780,
+      "endMs": 12220,
+      "en": "If they stopped being refilled by rain and rivers, it'd take around 30 years",
+      "zh": "如果雨水和河流不再补给湖泊，大约需要 30 年，",
       "note": "stopped being refilled 是被动的动名词结构，强调进水停止；30年是这个假设下的示意估算。",
       "vocabs": [
         {
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 12519,
-      "endMs": 15040,
-      "en": "the water in the Great Lakes to evaporate.",
-      "zh": "北美五大湖里的水才会全部蒸发。",
+      "startMs": 12220,
+      "endMs": 14400,
+      "en": "for all the water in the Great Lakes to evaporate.",
+      "zh": "北美五大湖里的所有水才会蒸发。",
       "note": "这里是专名，Great 和 Lakes 都要大写。",
       "vocabs": [
         {
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 15040,
-      "endMs": 18800,
+      "startMs": 14820,
+      "endMs": 18480,
       "en": "Most lakes lose water to the ground, but how much depends on the type of lake bottom.",
       "zh": "绝大多数湖泊都会往地下渗水，但渗多少要看湖底是什么。",
       "note": "but how much 省略了前面已经说过的 water they lose，避免重复。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 18800,
-      "endMs": 21800,
+      "startMs": 18820,
+      "endMs": 21520,
       "en": "A solid rock bottom can keep water sealed inside like a bowl.",
       "zh": "如果湖底是坚实的岩石，就可以像碗一样把水留住。",
       "note": "can 表可能，不表示所有岩石湖底都完全不透水。",
@@ -111,9 +111,9 @@
     },
     {
       "id": 8,
-      "startMs": 21800,
-      "endMs": 24500,
-      "en": "A soil bottom will lose more, but there's a catch.",
+      "startMs": 21820,
+      "endMs": 24080,
+      "en": "The soil bottom will lose more, but there's a catch.",
       "zh": "如果湖底是土，它会漏掉更多水，不过还有个关键条件。",
       "note": "这里的 catch 不是捕捉，而是说事情没那么简单。",
       "vocabs": [
@@ -126,11 +126,11 @@
     },
     {
       "id": 9,
-      "startMs": 24500,
-      "endMs": 28280,
-      "en": "At some point, the soil reaches its saturation point, where it can't absorb any more",
-      "zh": "到一定时候，土壤达到饱和，不能再吸收更多的",
-      "note": "where 引出对这种状态的解释；这里说的是土壤的孔隙已充分被水填充。",
+      "startMs": 24440,
+      "endMs": 26880,
+      "en": "At some point, the soil reaches its saturation point,",
+      "zh": "到一定时候，土壤会达到饱和点，",
+      "note": "saturation point 指饱和点；土壤孔隙中的水已充分填充。",
       "vocabs": [
         {
           "word": "saturation point",
@@ -141,11 +141,11 @@
     },
     {
       "id": 10,
-      "startMs": 28280,
-      "endMs": 30640,
-      "en": "water and seepage slows down.",
-      "zh": "水，渗漏就会慢下来。",
-      "note": "seepage 指液体慢慢从孔隙渗透，不等于可见的明水流动。",
+      "startMs": 26880,
+      "endMs": 29920,
+      "en": "where it can't absorb any more water and seepage slows down.",
+      "zh": "此时它不能吸收更多水，渗漏也就会减慢。",
+      "note": "where 接前一条，引出土壤达到饱和后的情况。Seepage 指液体慢慢从孔隙渗透。",
       "vocabs": [
         {
           "word": "seepage slows down",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 30640,
-      "endMs": 34760,
+      "startMs": 29920,
+      "endMs": 34200,
       "en": "Some actually refill from groundwater, aquifers and underground streams.",
       "zh": "有些湖泊还会得到地下水补给，来源包括含水层和地下水流。",
       "note": "aquifer 是能储存并传输地下水的地层，不一定是一条地下河。",
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 34760,
-      "endMs": 38880,
-      "en": "Though lakes constantly lose and gain water, it can take a long time for it all to be",
-      "zh": "虽然湖水不断流失、不断得到补充，要让原有的水全部",
+      "startMs": 34680,
+      "endMs": 36900,
+      "en": "Though lakes constantly lose and gain water,",
+      "zh": "虽然湖泊不断失去水，也不断获得水，",
       "note": "though 引出让步；这里区分有进出水与把全部湖水更换一遍。",
       "vocabs": [
         {
@@ -186,11 +186,11 @@
     },
     {
       "id": 13,
-      "startMs": 38880,
-      "endMs": 39960,
-      "en": "replaced.",
-      "zh": "被取代，可能还是要很久。",
-      "note": "to be 在上一条，连起来是被动不定式 to be replaced。",
+      "startMs": 37200,
+      "endMs": 39240,
+      "en": "it can take a long time for it all to be replaced.",
+      "zh": "但要把水全部更换一遍，可能需要很久。",
+      "note": "to be replaced 是被动不定式，指湖水被新的水替换。",
       "vocabs": [
         {
           "word": "replaced",
@@ -201,11 +201,11 @@
     },
     {
       "id": 14,
-      "startMs": 39960,
-      "endMs": 43840,
-      "en": "Water flowing out of Lake Superior today might have first arrived almost 200 years",
-      "zh": "今天从苏必利尔湖流出去的水，最早可能是将近200年",
-      "note": "might have 加过去分词表示对过去的推测，下一条补上 ago。",
+      "startMs": 39760,
+      "endMs": 44100,
+      "en": "Water flowing out of Lake Superior today might have first arrived almost 200 years ago,",
+      "zh": "今天从苏必利尔湖流出去的水，最早可能在近 200 年前就流进来了。",
+      "note": "might have 加过去分词表示对过去的推测；ago 表示距今的时间。",
       "vocabs": [
         {
           "word": "might have first arrived",
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 43840,
-      "endMs": 49359,
-      "en": "ago, which is nothing compared to Antarctica's Lake Vostok, where water takes over 13,000",
-      "zh": "前流进去的。这与南极洲的沃斯托克湖相比不算什么，那里的一些水要经过超过一万三千",
+      "startMs": 44400,
+      "endMs": 47080,
+      "en": "which is nothing compared to Antarctica's Lake Vostok,",
+      "zh": "这与南极洲的沃斯托克湖相比根本不算什么。",
       "note": "用夸张的 nothing 来比较两个时间尺度；不是说前一段时间真等于零。",
       "vocabs": [
         {
@@ -231,11 +231,11 @@
     },
     {
       "id": 16,
-      "startMs": 49359,
-      "endMs": 50359,
-      "en": "years to leave.",
-      "zh": "年才流出去。",
-      "note": "上一条的 takes over 13,000 和这条组成完整的时间结构。",
+      "startMs": 47080,
+      "endMs": 50040,
+      "en": "where water takes over 13,000 years to leave.",
+      "zh": "那里的水需要超过 13,000 年才能流出去。",
+      "note": "where 引出关于前面湖泊的补充说明，takes over 表示需要超过某时间。",
       "vocabs": [
         {
           "word": "years to leave",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 50359,
-      "endMs": 55159,
+      "startMs": 50420,
+      "endMs": 55060,
       "en": "After drilling through 4 km of ice, you could enjoy a cocktail from the Ice Age.",
       "zh": "钻穿四公里冰层后，说不定还能喝上一杯来自冰河时代的鸡尾酒。",
       "note": "这是把古老湖水比作饮品的幽默结尾，不表示湖水适合饮用或应该钻取。",
