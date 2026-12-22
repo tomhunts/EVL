@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2000,
+      "endMs": 1880,
       "en": "What's the smallest possible black hole?",
       "zh": "最小的黑洞能有多小？",
       "note": "最高级 smallest 加 possible，问的是理论极限，不是目前观测到的最小值。",
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 2000,
-      "endMs": 6000,
+      "startMs": 2360,
+      "endMs": 5980,
       "en": "Well, anything can be turned into a black hole if you squeeze hard enough, even Duck.",
-      "zh": "按这个想象，只要压缩得足够厉害，任何东西都可能变成黑洞，就连小鸭也不例外。",
+      "zh": "只要压缩得足够厉害，任何东西都能变成黑洞，连小鸭也不例外。",
       "note": "被动形式把注意力放在被转变的东西上；这里是经典引力的思想实验。",
       "vocabs": [
         {
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 6000,
-      "endMs": 11000,
+      "startMs": 6520,
+      "endMs": 10800,
       "en": "All matter has some gravity, and that gravity depends on the mass of the object and how far away it is.",
       "zh": "所有物质都有引力，引力取决于物体的质量以及你离它有多远。",
       "note": "depend on 后接决定某个结果的条件；物体表面的重力还和质量分布有关。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 11000,
-      "endMs": 12000,
+      "startMs": 11100,
+      "endMs": 11980,
       "en": "The further, the weaker.",
       "zh": "离得越远，引力就越弱。",
       "note": "the 加比较级、再接 the 加比较级；这里省掉了前后两部分的主语和动词。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 12000,
-      "endMs": 17000,
+      "startMs": 12400,
+      "endMs": 16580,
       "en": "For example, when you feel Earth's gravity, you're really feeling the gravity of all the planet's atoms.",
-      "zh": "比如说，你感受到地球引力，其实是在感受整个地球的物质产生的引力。",
+      "zh": "比如当你感受到地球引力时，你实际感受到的是地球上所有原子产生的引力。",
       "note": "feel 在这里是“感受到”；旁白借全体原子说明引力不是只由脚下那块地面造成。",
       "vocabs": [
         {
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 17000,
-      "endMs": 21000,
+      "startMs": 16660,
+      "endMs": 20600,
       "en": "The ones close to you under your feet, and the ones far away on the other side of the planet.",
       "zh": "既包括脚下近处的原子，也包括地球另一端远处的原子。",
       "note": "the ones 指代上文提过的 atoms。",
@@ -97,7 +97,7 @@
     {
       "id": 7,
       "startMs": 21000,
-      "endMs": 26000,
+      "endMs": 25920,
       "en": "But if you squeezed Earth, making it smaller, all those atoms would be closer together, meaning they're closer to you,",
       "zh": "但如果把地球压小，这些原子会更集中，也就更靠近你，",
       "note": "这里假定质量不变、站的位置仍在表面；更小的半径让表面更靠近中心。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 26000,
-      "endMs": 29000,
+      "startMs": 26240,
+      "endMs": 28280,
       "en": "so you'd feel stronger gravity on Earth's surface.",
       "zh": "于是你站在表面时，会感受到更强的引力。",
       "note": "on 表示在表面，而 at 通常强调位置点。",
@@ -126,10 +126,10 @@
     },
     {
       "id": 9,
-      "startMs": 29000,
-      "endMs": 32000,
-      "en": "The trick to making a black hole is getting a lot of mass close enough together.",
-      "zh": "这个思想实验的关键，是把足够多的质量集中到极小的范围。",
+      "startMs": 28280,
+      "endMs": 31940,
+      "en": "So the trick to making a black hole is getting a lot of mass close enough together.",
+      "zh": "所以，形成黑洞的关键在于让大量的物质充分聚集在一起。",
       "note": "enough 副词放在 close 后；这里指质量和半径的理论条件，并非现实中的制作步骤。",
       "vocabs": [
         {
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 32000,
-      "endMs": 35000,
+      "startMs": 32460,
+      "endMs": 35080,
       "en": "When duck is regular-sized, you don't notice its gravity.",
-      "zh": "小鸭保持正常大小时，你几乎感觉不到它的引力。",
+      "zh": "小鸭是正常大小的时候，你感觉不到它的引力。",
       "note": "notice 强调感知到，不等于这个引力不存在。",
       "vocabs": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 35000,
-      "endMs": 41000,
+      "startMs": 35560,
+      "endMs": 41120,
       "en": "But if you squeeze it to the size of one micron, a bacteria standing on it experiences gravity comparable to Earth's.",
       "zh": "但如果把它压到一微米大，一只站在上面的细菌会感受到可与地球表面相比的引力。",
       "note": "comparable to 表示量级或性质相近，不是严格相等。细菌单数规范写法为 a bacterium。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 41000,
-      "endMs": 45000,
+      "startMs": 41120,
+      "endMs": 44800,
       "en": "Keep squeezing until duck is a trillion times smaller than a proton.",
       "zh": "假如还继续压缩，直到小鸭比质子小一万亿倍，",
       "note": "口语里的 times smaller 指缩到原尺寸的相应分之一；这里具体数值依赖小鸭质量和理想模型。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 45000,
-      "endMs": 50000,
+      "startMs": 45280,
+      "endMs": 49500,
       "en": "Its gravity will become so strong not even light can escape, collapsing duck into a black hole.",
       "zh": "那它的引力强到连光也逃不出，小鸭就会成为黑洞。",
       "note": "not even 强调极端例子；严格说是越过事件视界的光不能逃到外部。",
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 50000,
-      "endMs": 54000,
+      "startMs": 50040,
+      "endMs": 53860,
       "en": "So, black holes can be any size, but good luck squeezing hard enough to make one.",
-      "zh": "所以在经典模型里，黑洞可以有各种大小，可真要压到那么小就难了。",
+      "zh": "所以，黑洞可以有任何大小，不过要压缩到足以形成黑洞的程度可就难了。",
       "note": "good luck 在这里带一点打趣；极小尺度还涉及经典理论之外的物理，不代表现实能造出来。",
       "vocabs": [
         {
