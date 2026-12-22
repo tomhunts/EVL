@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2839,
+      "endMs": 2640,
       "en": "Uh-oh, your space suit is malfunctioning.",
       "zh": "糟了，你的航天服出故障了。",
       "note": "现在进行时描述眼下情况；这是虚构情境开场，不是对现实设备的诊断。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 2839,
-      "endMs": 4000,
+      "startMs": 2800,
+      "endMs": 3500,
       "en": "How bad is it?",
       "zh": "有多严重？",
       "note": "it 指上条故障；how bad 问程度，而不是问故障类型。",
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 4000,
-      "endMs": 5600,
+      "startMs": 3880,
+      "endMs": 5120,
       "en": "First, check for tears.",
-      "zh": "情景中的旁白先让你检查有没有破口。",
+      "zh": "首先，检查有没有破口。",
       "note": "tear 在这里是撕裂处，不是眼泪；这是剧情台词而非设备操作规范。",
       "vocabs": [
         {
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 5600,
-      "endMs": 8359,
+      "startMs": 5500,
+      "endMs": 7960,
       "en": "Your suit pressure is capped at around 30 kilopascals.",
-      "zh": "按片中航天服的设定，服内压力上限约为 30 千帕。",
+      "zh": "你的航天服压力上限约为30千帕。",
       "note": "cap 作动词表示设上限；压力数值按虚构设备口径，不能套给所有型号。",
       "vocabs": [
         {
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 8359,
-      "endMs": 11599,
+      "startMs": 8240,
+      "endMs": 11600,
       "en": "Any rip deep enough to puncture it is enough to expose you to the vacuum of space and",
-      "zh": "如果裂口深到穿透航天服，你就可能暴露在太空真空中……",
+      "zh": "任何深到足以刺穿航天服的裂口，都足以让你暴露在太空真空中，并",
       "note": "deep enough to 表达到某程度才产生结果；这里不是说表面每一道刮痕都漏气。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 11599,
-      "endMs": 13439,
+      "startMs": 11600,
+      "endMs": 12800,
       "en": "kill you horribly.",
-      "zh": "面临致命的后果。",
+      "zh": "以可怕的方式夺走你的生命。",
       "note": "horribly 渲染情节，不提供伤害发生的时间或诊断依据。",
       "vocabs": [
         {
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 13439,
-      "endMs": 16760,
+      "startMs": 13340,
+      "endMs": 16400,
       "en": "As the pressure drops, so does the boiling point of your body fluids.",
-      "zh": "压力越低，暴露在这种低压环境里的体液，沸点也越低。",
+      "zh": "随着压力下降，体液的沸点也会下降。",
       "note": "as ... so does ... 连起两种变化；此处重点是低压下暴露液体的现象，不是全身的血液立即沸腾。",
       "vocabs": [
         {
@@ -111,10 +111,10 @@
     },
     {
       "id": 8,
-      "startMs": 16760,
-      "endMs": 21480,
+      "startMs": 16700,
+      "endMs": 20880,
       "en": "The last thing you feel as you lose consciousness is the saliva bubbling on your tongue.",
-      "zh": "按片中的想象，在失去意识前，最后的感觉是舌头上的唾液在冒泡。",
+      "zh": "当你失去意识时，最后感受到的是舌头上的唾液在冒泡。",
       "note": "as 表两件事同时发生；「最后感到」属剧情安排，不能预测真实体验。",
       "vocabs": [
         {
@@ -126,10 +126,10 @@
     },
     {
       "id": 9,
-      "startMs": 21480,
-      "endMs": 25480,
+      "startMs": 21360,
+      "endMs": 25500,
       "en": "If you're lucky, your lungs rupture and you're too dead to experience your fluids",
-      "zh": "照旁白的黑色幽默说法，要是「走运」，肺部的严重损伤会先致命……",
+      "zh": "如果你走运，肺部会破裂，你会死去，来不及体验体液",
       "note": "这里故意用「走运」反说，并非现实预后判断。",
       "vocabs": [
         {
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 25480,
-      "endMs": 27920,
+      "startMs": 25500,
+      "endMs": 27620,
       "en": "stretching your body to twice its normal size.",
-      "zh": "于是就不会经历后面旁白夸张描写的身体剧烈肿胀。",
+      "zh": "让身体膨胀到原本大小的两倍。",
       "note": "原片用倍数增强惊悚感，不是人体遇真空时的通用定量结论。",
       "vocabs": [
         {
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 27920,
-      "endMs": 30160,
+      "startMs": 27940,
+      "endMs": 29600,
       "en": "Gruesome, but at least it's quick.",
-      "zh": "很可怕，但旁白打趣说，至少很快。",
+      "zh": "很可怕，但至少很快。",
       "note": "at least 强调唯一能给出的「安慰」；本条用的是黑色幽默，不是计时结论。",
       "vocabs": [
         {
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 30160,
-      "endMs": 33679,
+      "startMs": 30000,
+      "endMs": 33220,
       "en": "If the problem is with your cooling system, things are about to get hot.",
       "zh": "要是出问题的是冷却系统，那接下来就要热起来了。",
       "note": "be about to 表即将；这里承接特定设备故障的虚构场景。",
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 33679,
-      "endMs": 37400,
+      "startMs": 33560,
+      "endMs": 37420,
       "en": "You're wrapped in 90 meters of tubes filled with coolant to help you survive extreme",
-      "zh": "按这套航天服的设定，你身上绕着约 90 米长、装有冷却液的管路，用来应付极端的……",
+      "zh": "你身上缠绕着90米长、装有冷却液的管路，以帮助你承受极端的",
       "note": "过去分词修饰 tubes；管路长度和材料取决于设备型号，不是统一设计。",
       "vocabs": [
         {
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 37400,
-      "endMs": 38980,
+      "startMs": 37420,
+      "endMs": 38420,
       "en": "temperature fluctuations.",
       "zh": "温度变化。",
       "note": "接上条的 extreme；fluctuation 指变化起伏，不必只指升温。",
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 38980,
-      "endMs": 42540,
+      "startMs": 38900,
+      "endMs": 42560,
       "en": "If it fails, your body temperature will skyrocket as your metabolism turns your",
-      "zh": "如果冷却失效，体温可能会猛升，因为代谢产生的热量会把……",
+      "zh": "如果它失效，你的体温会急剧升高，因为你的新陈代谢会让",
       "note": "skyrocket 比喻急剧上升；速率取决于工况，不是可直接套用的生理时间表。",
       "vocabs": [
         {
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 42540,
-      "endMs": 44280,
+      "startMs": 42560,
+      "endMs": 43920,
       "en": "suit into a floating oven.",
       "zh": "航天服变得像一只漂浮在太空中的烤箱。",
       "note": "这里是隔热衣内散热受限的比喻，航天服不会真的变成烤箱。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 44280,
-      "endMs": 46180,
+      "startMs": 44240,
+      "endMs": 45740,
       "en": "A leak can be just as lethal.",
       "zh": "冷却系统泄漏也可能同样致命。",
       "note": "as 引出与前述失效情景的比较；说的是潜在风险，不表示所有泄漏的后果相同。",
@@ -261,10 +261,10 @@
     },
     {
       "id": 18,
-      "startMs": 46180,
-      "endMs": 50460,
+      "startMs": 46060,
+      "endMs": 49920,
       "en": "Get enough coolant trapped in your helmet and you can drown in big blobs of death.",
-      "zh": "按片中设定，头盔里若积了足够多的冷却液，漂浮的液团可能使人窒息。",
+      "zh": "如果足够多的冷却液困在头盔中，你就可能被那些致命的液团淹没。",
       "note": "开头用口语压缩假设；big blobs of death 是剧情夸张，并非处置建议。",
       "vocabs": [
         {
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 50460,
-      "endMs": 52000,
+      "startMs": 50220,
+      "endMs": 51440,
       "en": "Not how you want to die?",
       "zh": "不想这么死吧？",
       "note": "口语省去 Is this；是虚构情景里的反问和黑色幽默。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 52000,
-      "endMs": 53920,
+      "startMs": 51720,
+      "endMs": 53340,
       "en": "Your buddy Eric agrees.",
       "zh": "你的搭档埃里克也这么想。",
       "note": "buddy 是亲切的非正式称呼；Eric 是虚构场景中的角色。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 53920,
-      "endMs": 55160,
+      "startMs": 53720,
+      "endMs": 54580,
       "en": "What's that noise?",
       "zh": "那是什么声音？",
       "note": "that 指刚注意到的声音；问句带出剧情里的误判。",
@@ -321,10 +321,10 @@
     },
     {
       "id": 22,
-      "startMs": 55160,
-      "endMs": 58520,
+      "startMs": 54960,
+      "endMs": 58120,
       "en": "Your CO2 scrubber may be broken, or it could be a gas leak.",
-      "zh": "片中猜测：可能是二氧化碳去除装置坏了，也可能是气体泄漏。",
+      "zh": "你的二氧化碳去除装置可能坏了，或者可能是气体泄漏。",
       "note": "may 和 could 都提出可能性，不能只凭某个声音确认真实航天故障。",
       "vocabs": [
         {
@@ -336,11 +336,11 @@
     },
     {
       "id": 23,
-      "startMs": 58520,
-      "endMs": 60360,
+      "startMs": 58120,
+      "endMs": 59920,
       "en": "Quick, purge your suit.",
-      "zh": "这时，片中有人喊了一句：「快，给航天服排气。」",
-      "note": "这是虚构人物的台词，不是可照做的通用指令；实际故障须遵循对应设备的专业规程。",
+      "zh": "「快，给航天服排气。」",
+      "note": "这是虚构人物的台词，不是可照做的通用指令；NASA 指出排除二氧化碳时仍须保持可呼吸氧气平衡。真实故障必须遵循专业规程。参考：https://www.nasa.gov/ochmo-tb-004-carbon-dioxide-2/ 。",
       "vocabs": [
         {
           "word": "purge your suit",
@@ -351,10 +351,10 @@
     },
     {
       "id": 24,
-      "startMs": 60360,
-      "endMs": 63680,
+      "startMs": 60340,
+      "endMs": 63320,
       "en": "This also means getting rid of breathable air and you may not have much left.",
-      "zh": "旁白接着说，这也会排走能呼吸的空气，而剩下的空气可能本来就不多。",
+      "zh": "这也意味着排掉可以呼吸的空气，而你可能本来就没剩多少了。",
       "note": "getting rid of 是排除、去掉；may 表未确认剩余状况，这仍是对剧情代价的说明。",
       "vocabs": [
         {
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 63680,
-      "endMs": 66240,
+      "startMs": 63760,
+      "endMs": 65800,
       "en": "Oh, the problem was with the comms system.",
       "zh": "哦，原来出问题的是通信系统。",
       "note": "comms 是 communications 的非正式缩写；Oh 标示剧情里的突然明白。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 66240,
-      "endMs": 67680,
+      "startMs": 66220,
+      "endMs": 67320,
       "en": "Let me guide you back inside.",
       "zh": "我来引导你回到舱里。",
       "note": "guide 表指引，不一定亲自护送；inside 指虚构航天场景中的舱内。",
@@ -396,8 +396,8 @@
     },
     {
       "id": 27,
-      "startMs": 67680,
-      "endMs": 68960,
+      "startMs": 67620,
+      "endMs": 69040,
       "en": "Wouldn't want you to die out here.",
       "zh": "可不想让你死在外头。",
       "note": "out here 指说话情境的外部空间；Wouldn't want 省略第一人称，语气随意。",
