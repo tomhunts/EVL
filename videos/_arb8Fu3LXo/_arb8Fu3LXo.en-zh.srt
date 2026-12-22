@@ -1,99 +1,99 @@
 1
-00:00:00,000 --> 00:00:02,800
+00:00:00,000 --> 00:00:02,420
 Are your friends more popular than you are?
 你的朋友比你更受欢迎吗？
 
 2
-00:00:02,800 --> 00:00:03,800
+00:00:02,760 --> 00:00:03,160
 They are.
 是的。
 
 3
-00:00:03,800 --> 00:00:04,799
+00:00:03,560 --> 00:00:04,380
 At least, on average.
 至少平均而言是这样。
 
 4
-00:00:04,799 --> 00:00:06,120
+00:00:04,860 --> 00:00:05,660
 That's what science says.
 研究发现是这样。
 
 5
-00:00:06,120 --> 00:00:09,040
+00:00:06,180 --> 00:00:08,560
 The weird thing is that the same applies to most of your friends.
 奇怪的是，你的大多数朋友往往也有同样的体验。
 
 6
-00:00:09,040 --> 00:00:10,419
+00:00:08,940 --> 00:00:09,860
 But how can that be?
 可怎么会这样呢？
 
 7
-00:00:10,419 --> 00:00:14,640
-It takes some maths to prove this paradox, but simply put, it's just very likely that
-严格证明这个悖论需要一点数学，不过简单来说，很有可能——
+00:00:10,080 --> 00:00:13,200
+It takes some maths to prove this paradox, but simply put,
+证明这个悖论需要用到一点数学，不过简单来说，
 
 8
-00:00:14,640 --> 00:00:17,260
-you're friends with someone who has a lot of friends.
-你跟一个朋友很多的人交了朋友。
+00:00:13,520 --> 00:00:16,700
+it's just very likely that you're friends with someone who has a lot of friends.
+你很可能和一个朋友很多的人成了朋友。
 
 9
-00:00:17,260 --> 00:00:20,160
+00:00:17,220 --> 00:00:19,540
 For this example, let's say Duck is that friend.
 举个例子，我们假设小鸭就是那位朋友。
 
 10
-00:00:20,160 --> 00:00:23,280
-Although people like Duck are rare, they have so many friends that they change the
-虽然像小鸭这样的人不多，但他们朋友多到足以改变——
+00:00:20,040 --> 00:00:21,360
+Although people like Duck are rare,
+虽然像小鸭这样的人不多，
 
 11
-00:00:23,280 --> 00:00:24,600
-expected average.
-我们预期的平均值。
+00:00:21,620 --> 00:00:24,120
+they have so many friends that they change the expected average.
+但他们的朋友太多，以至于改变了预期的平均值。
 
 12
-00:00:24,600 --> 00:00:27,800
-Pick a random person in your friend group and ask them how many friends their friends
-在朋友圈里随机找个人，问一问他每个朋友各有多少——
+00:00:24,520 --> 00:00:26,100
+Pick a random person in your friend group
+在你的朋友圈里随机找一个人，
 
 13
-00:00:27,800 --> 00:00:28,800
-have.
-朋友。
+00:00:26,100 --> 00:00:28,060
+and ask them how many friends their friends have.
+问问对方，他的朋友们各有多少朋友。
 
 14
-00:00:28,800 --> 00:00:31,600
+00:00:28,300 --> 00:00:31,000
 Chances are high that those friends are friends with the popular Duck.
 这些朋友很可能也认识受欢迎的小鸭。
 
 15
-00:00:31,600 --> 00:00:36,160
+00:00:31,520 --> 00:00:35,900
 That way, the many friends of Duck contribute to the average more often, nudging it up slightly.
 这样一来，小鸭的众多朋友会更频繁地在统计里产生影响，把平均值稍稍往上推。
 
 16
-00:00:36,160 --> 00:00:39,920
+00:00:36,420 --> 00:00:39,400
 You'll find this in your maths books as weighted average.
 数学书把这种算法叫作加权平均。
 
 17
-00:00:39,920 --> 00:00:40,920
+00:00:39,880 --> 00:00:40,340
 The result?
 结果呢？
 
 18
-00:00:40,920 --> 00:00:44,240
+00:00:40,740 --> 00:00:43,680
 Most people in your group have fewer friends than their typical friend.
 在你这个群体里，大多数人的朋友数比他们朋友的典型水平少。
 
 19
-00:00:44,240 --> 00:00:47,439
+00:00:44,180 --> 00:00:46,960
 So you might feel weird about this, but the same will happen to most people.
 所以你可能觉得很奇怪，但大多数人也会有类似的体验。
 
 20
-00:00:47,439 --> 00:00:50,640
+00:00:47,420 --> 00:00:50,500
 The only question left is, are you the popular friend, or...
 只剩一个问题：你是那个受欢迎的朋友，还是……

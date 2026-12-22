@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2800,
+      "endMs": 2420,
       "en": "Are your friends more popular than you are?",
       "zh": "你的朋友比你更受欢迎吗？",
       "note": "比较级后 than you are 补出比较对象；本片用朋友数量近似“受欢迎程度”。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 2800,
-      "endMs": 3800,
+      "startMs": 2760,
+      "endMs": 3160,
       "en": "They are.",
       "zh": "是的。",
       "note": "are 代替前面提到的比较内容，是简短肯定答复。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 3800,
-      "endMs": 4799,
+      "startMs": 3560,
+      "endMs": 4380,
       "en": "At least, on average.",
       "zh": "至少平均而言是这样。",
       "note": "on average 给概括加上条件，并非说每个人都这样。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 4799,
-      "endMs": 6120,
+      "startMs": 4860,
+      "endMs": 5660,
       "en": "That's what science says.",
       "zh": "研究发现是这样。",
       "note": "what 在这里把后面的内容变成一个名词性从句。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 6120,
-      "endMs": 9040,
+      "startMs": 6180,
+      "endMs": 8560,
       "en": "The weird thing is that the same applies to most of your friends.",
       "zh": "奇怪的是，你的大多数朋友往往也有同样的体验。",
       "note": "applies to 指某规律或说法也适用于别人；“多数”不是所有网络都必然满足的结论。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 9040,
-      "endMs": 10419,
+      "startMs": 8940,
+      "endMs": 9860,
       "en": "But how can that be?",
       "zh": "可怎么会这样呢？",
       "note": "can 在反问中表达不解，而不是询问能否完成某项动作。",
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 10419,
-      "endMs": 14640,
-      "en": "It takes some maths to prove this paradox, but simply put, it's just very likely that",
-      "zh": "严格证明这个悖论需要一点数学，不过简单来说，很有可能——",
+      "startMs": 10080,
+      "endMs": 13200,
+      "en": "It takes some maths to prove this paradox, but simply put,",
+      "zh": "证明这个悖论需要用到一点数学，不过简单来说，",
       "note": "用于把前面的复杂内容改用简明的说法表达。",
       "vocabs": [
         {
@@ -111,10 +111,10 @@
     },
     {
       "id": 8,
-      "startMs": 14640,
-      "endMs": 17260,
-      "en": "you're friends with someone who has a lot of friends.",
-      "zh": "你跟一个朋友很多的人交了朋友。",
+      "startMs": 13520,
+      "endMs": 16700,
+      "en": "it's just very likely that you're friends with someone who has a lot of friends.",
+      "zh": "你很可能和一个朋友很多的人成了朋友。",
       "note": "who 从句修饰 someone，补充“这个人有什么特点”。",
       "vocabs": [
         {
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 17260,
-      "endMs": 20160,
+      "startMs": 17220,
+      "endMs": 19540,
       "en": "For this example, let's say Duck is that friend.",
       "zh": "举个例子，我们假设小鸭就是那位朋友。",
       "note": "用来设置一个便于解释的假设，不表示真实发生过。",
@@ -141,27 +141,26 @@
     },
     {
       "id": 10,
-      "startMs": 20160,
-      "endMs": 23280,
-      "en": "Although people like Duck are rare, they have so many friends that they change the",
-      "zh": "虽然像小鸭这样的人不多，但他们朋友多到足以改变——",
-      "note": "so many 加可数名词复数，再接 that 说明结果。",
+      "startMs": 20040,
+      "endMs": 21360,
+      "en": "Although people like Duck are rare,",
+      "zh": "虽然像小鸭这样的人不多，",
+      "note": "Although 提出让步条件，引出后一句与之形成反差的结果。",
+      "vocabs": []
+    },
+    {
+      "id": 11,
+      "startMs": 21620,
+      "endMs": 24120,
+      "en": "they have so many friends that they change the expected average.",
+      "zh": "但他们的朋友太多，以至于改变了预期的平均值。",
+      "note": "so many 加可数名词复数，再接 that 说明结果。expected average 是按此取样方法预期得到的平均值。",
       "vocabs": [
         {
           "word": "so many friends that",
           "meaning": "朋友多到……",
           "example": "He has so many friends that he needed a bigger table."
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "startMs": 23280,
-      "endMs": 24600,
-      "en": "expected average.",
-      "zh": "我们预期的平均值。",
-      "note": "expected 表示按模型或样本来估算；这里指按好友关系观察时的平均值。",
-      "vocabs": [
+        },
         {
           "word": "expected average",
           "meaning": "预期平均值",
@@ -171,10 +170,10 @@
     },
     {
       "id": 12,
-      "startMs": 24600,
-      "endMs": 27800,
-      "en": "Pick a random person in your friend group and ask them how many friends their friends",
-      "zh": "在朋友圈里随机找个人，问一问他每个朋友各有多少——",
+      "startMs": 24520,
+      "endMs": 26100,
+      "en": "Pick a random person in your friend group",
+      "zh": "在你的朋友圈里随机找一个人，",
       "note": "祈使句给出思想实验的起点；random 指不特意挑选。",
       "vocabs": [
         {
@@ -186,10 +185,10 @@
     },
     {
       "id": 13,
-      "startMs": 27800,
-      "endMs": 28800,
-      "en": "have.",
-      "zh": "朋友。",
+      "startMs": 26100,
+      "endMs": 28060,
+      "en": "and ask them how many friends their friends have.",
+      "zh": "问问对方，他的朋友们各有多少朋友。",
       "note": "这一条接续上一条；have 的主语是 their friends，不是被询问的这个人。",
       "vocabs": [
         {
@@ -201,8 +200,8 @@
     },
     {
       "id": 14,
-      "startMs": 28800,
-      "endMs": 31600,
+      "startMs": 28300,
+      "endMs": 31000,
       "en": "Chances are high that those friends are friends with the popular Duck.",
       "zh": "这些朋友很可能也认识受欢迎的小鸭。",
       "note": "复数 chances 表示可能性，后面的 that 从句说明可能发生什么。",
@@ -216,8 +215,8 @@
     },
     {
       "id": 15,
-      "startMs": 31600,
-      "endMs": 36160,
+      "startMs": 31520,
+      "endMs": 35900,
       "en": "That way, the many friends of Duck contribute to the average more often, nudging it up slightly.",
       "zh": "这样一来，小鸭的众多朋友会更频繁地在统计里产生影响，把平均值稍稍往上推。",
       "note": "nudge 描写小幅推动；更严格地说，是高连接度个体会被更多友谊关系选中。",
@@ -231,8 +230,8 @@
     },
     {
       "id": 16,
-      "startMs": 36160,
-      "endMs": 39920,
+      "startMs": 36420,
+      "endMs": 39400,
       "en": "You'll find this in your maths books as weighted average.",
       "zh": "数学书把这种算法叫作加权平均。",
       "note": "weighted 指数据按不同的权重计入，而不是各算一次且分量相同。",
@@ -246,8 +245,8 @@
     },
     {
       "id": 17,
-      "startMs": 39920,
-      "endMs": 40920,
+      "startMs": 39880,
+      "endMs": 40340,
       "en": "The result?",
       "zh": "结果呢？",
       "note": "简短名词短语和问号一起形成承上启下的设问。",
@@ -261,8 +260,8 @@
     },
     {
       "id": 18,
-      "startMs": 40920,
-      "endMs": 44240,
+      "startMs": 40740,
+      "endMs": 43680,
       "en": "Most people in your group have fewer friends than their typical friend.",
       "zh": "在你这个群体里，大多数人的朋友数比他们朋友的典型水平少。",
       "note": "friends 可数，用 fewer；总体平均差异不必然意味着任意网络中的多数个人都如此。",
@@ -276,8 +275,8 @@
     },
     {
       "id": 19,
-      "startMs": 44240,
-      "endMs": 47439,
+      "startMs": 44180,
+      "endMs": 46960,
       "en": "So you might feel weird about this, but the same will happen to most people.",
       "zh": "所以你可能觉得很奇怪，但大多数人也会有类似的体验。",
       "note": "强调体验并不罕见；这不是衡量个人价值或友情质量的方法。",
@@ -291,8 +290,8 @@
     },
     {
       "id": 20,
-      "startMs": 47439,
-      "endMs": 50640,
+      "startMs": 47420,
+      "endMs": 50500,
       "en": "The only question left is, are you the popular friend, or...",
       "zh": "只剩一个问题：你是那个受欢迎的朋友，还是……",
       "note": "left 在这里表示“剩下的”；or 后留白回接开头。",
