@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 5000,
+      "endMs": 5040,
       "en": "How lasers work? Laser beams are high-energy light beams that can be focused very tightly.",
       "zh": "激光是怎么工作的？激光束是一种可以高度聚焦的高能光束。",
       "note": "tightly 是副词，修饰 focused；激光功率有高有低，并非所有激光都属于高功率。",
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 11000,
+      "startMs": 5500,
+      "endMs": 11360,
       "en": "But what's cool is that all photons in a laser beam have the exact same frequency or tone much like a choir of light.",
-      "zh": "有趣的是，理想情况下，激光束里的光子有相同的频率，就像一个用光合唱的合唱团都唱同一个音。",
+      "zh": "不过有趣的是，激光束内所有光子的频率或音调完全相同，就像一个光的合唱团。",
       "note": "tone 是声音类比；实际激光通常有很窄但非零的频谱宽度。",
       "vocabs": [
         {
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 11000,
-      "endMs": 15000,
+      "startMs": 11760,
+      "endMs": 14760,
       "en": "But who are the singers? Atoms can have different levels of energy.",
       "zh": "可谁在唱呢？原子可以处于不同能级。",
       "note": "can have 表示能够具备；原子有离散能级，不是连续任取能量。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 15000,
-      "endMs": 18000,
+      "startMs": 15120,
+      "endMs": 18060,
       "en": "In their lowest energy state, they can absorb energy to get excited.",
       "zh": "处于最低能态时，原子可以吸收能量，进入激发态。",
       "note": "excited 在物理语境中表示处于较高能态，不是情绪兴奋。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 18000,
-      "endMs": 21000,
+      "startMs": 18460,
+      "endMs": 21080,
       "en": "If a photon with the right frequency bumps into an excited atom,",
-      "zh": "如果一个频率合适的光子与激发态原子相互作用，",
+      "zh": "如果一个频率合适的光子碰到一个激发态原子，",
       "note": "right 指符合能级跃迁条件，bump into 是把相互作用说成“碰上”。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 21000,
-      "endMs": 27000,
+      "startMs": 21340,
+      "endMs": 27380,
       "en": "the atom will release a perfect copy of the first photon before relaxing again like a singer that sings along to the tune of the photon.",
-      "zh": "原子回到较低能态前，会发出一个与原光子相匹配的光子，就像另一位歌手跟上同一段旋律。",
+      "zh": "原子再次回到较低能态之前，会释放一个与第一个光子完全相同的副本，就像一位歌手跟着光子的曲调一起唱。",
       "note": "这里比喻受激发射；“复制”指新产生的光子与入射光的模式相匹配。",
       "vocabs": [
         {
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 27000,
-      "endMs": 31000,
+      "startMs": 27380,
+      "endMs": 31500,
       "en": "Now, to create a choir of cloned photons, we only need three things.",
-      "zh": "为了让这些光子组成一支合唱团，可以把这个原理简化成三个要素。",
+      "zh": "现在，要创造一个由复制的光子组成的合唱团，我们只需要三样东西。",
       "note": "only 用于简化模型；这句话不是对所有激光器构造的完整描述。",
       "vocabs": [
         {
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 31000,
-      "endMs": 33000,
+      "startMs": 31920,
+      "endMs": 33540,
       "en": "One, a box of excited atoms.",
       "zh": "第一，一个装着激发态原子的盒子。",
       "note": "a box of 是便于想象的说法，盒中的物质相当于提供增益的介质。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 33000,
-      "endMs": 35000,
+      "startMs": 33920,
+      "endMs": 34720,
       "en": "Two, mirrors.",
       "zh": "第二，反射镜。",
       "note": "mirror 在光学语境下可译为“反射镜”，不只指生活中照人的镜子。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 35000,
-      "endMs": 37000,
+      "startMs": 35060,
+      "endMs": 36940,
       "en": "Three, and one photon to begin with.",
       "zh": "第三，先有一个光子。",
       "note": "这里指让过程开始的光子；并非每个现实系统都需要人工放入一个光子。",
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 37000,
-      "endMs": 42000,
+      "startMs": 37380,
+      "endMs": 42040,
       "en": "The photon enters the box, gets cloned, the mirrors send them back at the atoms over and over again.",
-      "zh": "光子进入盒子，引发相同模式的光发射，反射镜让光一次又一次返回原子所在的区域。",
+      "zh": "光子进入盒子，被复制，反射镜一次又一次将它们送回原子那里。",
       "note": "这里描述反馈；gets cloned 是通俗比喻，而不是原来的光子自身变成多个。",
       "vocabs": [
         {
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 42000,
-      "endMs": 47000,
+      "startMs": 42420,
+      "endMs": 46740,
       "en": "The original photon gets multiplied that way until the beam is released through a hole in the box.",
-      "zh": "这样光就被放大了，最后有一部分以光束的形式从盒子的小孔射出。",
+      "zh": "原来的光子就这样成倍增加，直到光束通过盒子里的一个孔释放出来。",
       "note": "被动语态强调光束的输出；“孔”是动画示意，常见光学腔可用部分透射的反射镜。",
       "vocabs": [
         {
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 47000,
-      "endMs": 54000,
+      "startMs": 47080,
+      "endMs": 53940,
       "en": "When the first light choir, sorry, laser was built in 1960, it was jokingly coined a solution in search of a problem.",
       "zh": "1960 年，第一个“光合唱团”，抱歉，是第一台激光器问世。人们开玩笑说，它是个还在寻找问题的解决办法。",
       "note": "指方案先出现、实际应用尚不明确。NIST 将首台激光器的演示记为 1960 年。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 54000,
-      "endMs": 56000,
+      "startMs": 54320,
+      "endMs": 56140,
       "en": "But nowadays, lasers are used everywhere.",
       "zh": "但如今，激光无处不在。",
       "note": "are used 是被动语态；everywhere 是强调普及程度，不是字面上的每处都有。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 56000,
-      "endMs": 59000,
+      "startMs": 56140,
+      "endMs": 59460,
       "en": "A choir that sings with light. That's basically.",
       "zh": "一支用光歌唱的合唱团。基本上，这就是……",
       "note": "with 表示所用媒介；尾句留白并衔接开头。",
