@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2399,
+      "endMs": 2480,
       "en": "Why is the ocean salty and rivers aren't?",
-      "zh": "为什么海水是咸的，河水却没那么咸？",
+      "zh": "为什么海水是咸的，而河水不是呢？",
       "note": "后半句 aren't 省掉 salty；河水也含溶解盐类，只是浓度通常低得多。",
       "vocabs": [
         {
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 2399,
-      "endMs": 5200,
+      "startMs": 2680,
+      "endMs": 5000,
       "en": "In fact, most of the salt in the sea comes from rivers.",
       "zh": "其实，大部分盐是经河流带入海洋的。",
       "note": "comes from 可以指运输来源；NOAA 还指出海底热液也是海洋盐类来源。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 5200,
-      "endMs": 6400,
+      "startMs": 5500,
+      "endMs": 6180,
       "en": "But how can that be?",
       "zh": "这怎么可能呢？",
       "note": "常用来承接一个让人意外的说法，请求解释。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 6400,
-      "endMs": 9200,
+      "startMs": 6640,
+      "endMs": 9080,
       "en": "It all starts with ocean water heading out on a journey.",
       "zh": "故事要从海水开始一趟旅程说起。",
       "note": "head out 表示出发；水的旅程是对水循环的拟人。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 9200,
-      "endMs": 11200,
+      "startMs": 9440,
+      "endMs": 10980,
       "en": "Warm surface water evaporates.",
       "zh": "海面上较温暖的水会蒸发。",
       "note": "evaporate 指从液体变成气体；普遍情况下盐离子不会跟着水一起蒸发。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 11200,
-      "endMs": 13800,
+      "startMs": 11460,
+      "endMs": 13760,
       "en": "The water vapor then rises to condense into clouds",
       "zh": "随后水蒸气上升、凝结成云，",
       "note": "condense into 指凝结成某物；水蒸气遇冷后可形成小液滴或冰晶。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 13800,
-      "endMs": 16600,
+      "startMs": 13760,
+      "endMs": 16460,
       "en": "that sometimes get carried over land where they rain down again.",
       "zh": "云有时被带到陆地上，再降下雨来。",
       "note": "get carried 是口语的被动式；where 引出降雨发生的地方。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 16600,
-      "endMs": 20800,
+      "startMs": 16900,
+      "endMs": 20380,
       "en": "On their way down, the water droplets absorb CO2 and become slightly acidic.",
       "zh": "雨滴下落时吸收二氧化碳，变得略带酸性。",
       "note": "slightly 表示幅度小；这里是普通水循环中形成的弱酸性。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 20800,
-      "endMs": 22800,
+      "startMs": 21160,
+      "endMs": 22780,
       "en": "When they splash onto stones and soil,",
       "zh": "当雨滴溅落到岩石和土壤上，",
       "note": "onto 强调向表面移动，与单纯表示位置的 on 不同。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 22800,
-      "endMs": 26400,
+      "startMs": 23020,
+      "endMs": 26140,
       "en": "they wash out salts and minerals as ions and feed them into rivers.",
-      "zh": "水会把盐分和矿物中的物质以离子形式带进河里。",
+      "zh": "它们会以离子的形式冲刷出盐分和矿物质，并将它们带进河流。",
       "note": "as 表示形式；水可通过风化和溶解携带离子。",
       "vocabs": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 26400,
-      "endMs": 28800,
+      "startMs": 26680,
+      "endMs": 28780,
       "en": "From there, the salts travel to some lake or the ocean",
       "zh": "接下来，盐分会流到某个湖泊或海洋里，",
       "note": "从上一处转到下一处；这里指水中的离子随着河流移动。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 29000,
-      "endMs": 30800,
+      "startMs": 28780,
+      "endMs": 30460,
       "en": "where they can accumulate over time.",
       "zh": "并且可能随着时间不断积累。",
       "note": "accumulate 表示逐渐累积；盐度取决于补给、排出和蒸发等条件。",
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 30800,
-      "endMs": 33600,
+      "startMs": 31020,
+      "endMs": 33400,
       "en": "After animals and plants feast on this mineral buffet,",
-      "zh": "水生动植物享用过这顿“矿物质大餐”后，",
+      "zh": "动植物享用过这顿矿物质大餐后，",
       "note": "这里把生物吸收矿物质比喻成赴宴，不同元素的去留机制并不相同。",
       "vocabs": [
         {
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 33600,
-      "endMs": 36000,
+      "startMs": 33720,
+      "endMs": 35840,
       "en": "sodium and chloride ions remain as leftovers.",
-      "zh": "留下的是钠离子和氯离子。",
+      "zh": "剩下的是钠离子和氯离子。",
       "note": "leftovers 原指剩饭；这是通俗比喻，海水里还有其他多种离子。",
       "vocabs": [
         {
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 36000,
-      "endMs": 37399,
+      "startMs": 36220,
+      "endMs": 36860,
       "en": "You know them as salt.",
       "zh": "这就是你熟悉的盐。",
       "note": "know A as B 表示以 B 这个名称认识 A；食盐的主要成分是氯化钠。",
@@ -231,10 +231,10 @@
     },
     {
       "id": 16,
-      "startMs": 37399,
-      "endMs": 40399,
+      "startMs": 37300,
+      "endMs": 40080,
       "en": "It's responsible for the salinity of ocean water.",
-      "zh": "海水的咸味主要就来自这些盐分。",
+      "zh": "这些盐分造成了海水的盐度。",
       "note": "salinity 是“盐度”，指溶解盐类的浓度，不仅是味觉。",
       "vocabs": [
         {
@@ -246,10 +246,10 @@
     },
     {
       "id": 17,
-      "startMs": 40399,
-      "endMs": 43399,
+      "startMs": 40500,
+      "endMs": 43400,
       "en": "Because the ocean deposits as much salt sediment on the seafloor",
-      "zh": "由于海洋在海底沉积的盐分，",
+      "zh": "由于海洋在海底沉积的盐分",
       "note": "as much...as 的比较延续到下一条；片中简化了海洋长期的输入输出平衡。",
       "vocabs": [
         {
@@ -261,10 +261,10 @@
     },
     {
       "id": 18,
-      "startMs": 43399,
-      "endMs": 44600,
+      "startMs": 43400,
+      "endMs": 44480,
       "en": "as rivers feed into it,",
-      "zh": "与河流带来的量大致相当，",
+      "zh": "与河流输送进来的量相等，",
       "note": "feed into 在这里表示向某个池、湖或系统补给。",
       "vocabs": [
         {
@@ -276,10 +276,10 @@
     },
     {
       "id": 19,
-      "startMs": 44600,
-      "endMs": 48600,
+      "startMs": 44740,
+      "endMs": 48180,
       "en": "the salt level stays at a stable 35 grams per liter on average.",
-      "zh": "所以海洋的平均盐度维持在约每升三十五克。",
+      "zh": "盐度稳定保持在平均每升35克。",
       "note": "旁白用体积给粗略值；海洋学常写每千克海水约三十五克，地区和深度都有差异。",
       "vocabs": [
         {
@@ -291,10 +291,10 @@
     },
     {
       "id": 20,
-      "startMs": 48600,
-      "endMs": 51000,
+      "startMs": 48700,
+      "endMs": 50700,
       "en": "Rivers, in turn, do not accumulate salt.",
-      "zh": "而河流一般不会持续积攒盐分。",
+      "zh": "而河流则不积累盐分。",
       "note": "常用作有顺序或对照的衔接；河流盐度也受岩石、补水和蒸发等影响。",
       "vocabs": [
         {
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 51000,
-      "endMs": 53600,
+      "startMs": 51080,
+      "endMs": 53540,
       "en": "They simply deliver the minerals and the little traces of salt",
       "zh": "它们只是把矿物质和少量盐分运送——",
       "note": "trace 指很小的量；不是说河水完全无盐。",
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 53600,
-      "endMs": 55000,
+      "startMs": 53540,
+      "endMs": 54740,
       "en": "to the oceans and lakes.",
       "zh": "到海洋和湖泊。",
       "note": "这一条接上一句 deliver ... to，to 后给出送达的地点。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 55000,
-      "endMs": 57400,
+      "startMs": 55040,
+      "endMs": 56780,
       "en": "What goes in, comes out.",
       "zh": "进来多少，便流走多少。",
       "note": "平行句式概括河水的输送作用，不是严格的即时数量等式。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 58800,
-      "endMs": 59800,
+      "startMs": 58780,
+      "endMs": 59060,
       "en": "Quack.",
       "zh": "嘎。",
       "note": "quack 是鸭叫拟声词，这里是动画收尾。",
