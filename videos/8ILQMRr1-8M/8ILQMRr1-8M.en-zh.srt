@@ -1,94 +1,94 @@
 1
-00:00:00,000 --> 00:00:04,740
+00:00:00,000 --> 00:00:04,220
 AI can literally lend you a hand, but hands are complicated.
 AI 真的能「借」你一只手，不过，手可没那么简单。
 
 2
-00:00:04,740 --> 00:00:09,179
+00:00:04,720 --> 00:00:08,800
 If your hand were a video game character, you'd need 27 buttons to control it.
 如果你的手是个游戏角色，你得用二十七个按键来控制它。
 
 3
-00:00:09,179 --> 00:00:12,700
-Millions of possible button combinations need to be translated to a robotic hand in real
-数百万种可能的按键组合，需要实时转换成机器手能执行的动作，
+00:00:09,140 --> 00:00:12,500
+Millions of possible button combinations need to be translated to a robotic hand
+数百万种可能的按键组合，需要转换成机器手能执行的动作，
 
 4
-00:00:12,700 --> 00:00:15,060
-time with as little delay as possible.
-而且延迟要尽可能小。
+00:00:12,500 --> 00:00:14,520
+in real time with as little delay as possible.
+并实时完成，延迟尽可能小。
 
 5
-00:00:15,060 --> 00:00:18,800
-So for the past 60 years, researchers have basically been working through one combination
-过去六十年，按片中的说法，研究人员基本上都在一次处理一种动作组合，
+00:00:15,000 --> 00:00:18,000
+So for the past 60 years, researchers have basically been working through
+所以过去六十年，研究人员基本上都在逐步处理
 
 6
-00:00:18,800 --> 00:00:19,800
-at a time.
-一种一种地推进。
+00:00:18,000 --> 00:00:19,280
+one combination at a time.
+每一种动作组合，一次一种。
 
 7
-00:00:19,800 --> 00:00:22,379
+00:00:19,640 --> 00:00:21,780
 AI comes in handy by speeding up the process.
 AI 这时候就派上用场了，它可以加快这个过程。
 
 8
-00:00:22,379 --> 00:00:25,800
-Learning the move set from a healthy hand and adapting it to a robotic hand is much
+00:00:22,260 --> 00:00:25,420
+Learning the move set from a healthy hand and adapting it to a robotic hand
 从健侧手上学习一组动作，再把这些动作适配到机器手上，
 
 9
-00:00:25,800 --> 00:00:27,000
-faster now.
+00:00:25,420 --> 00:00:26,480
+is much faster now.
 现在快得多了。
 
 10
-00:00:27,000 --> 00:00:28,620
+00:00:26,900 --> 00:00:28,020
 So how does it work?
 它是怎么运作的？
 
 11
-00:00:28,620 --> 00:00:32,140
+00:00:28,460 --> 00:00:32,180
 What you need is one healthy hand to wear a data glove, and a microchip riddled with
-片中的研究方案让健侧手戴上数据手套，并用一枚配有多个
+你需要一只健康的手戴上数据手套，以及一枚布满
 
 12
-00:00:32,140 --> 00:00:35,140
+00:00:32,180 --> 00:00:34,540
 a bunch of electrical sensors in your residual limb.
-电传感器的微型芯片，在残肢处采集信号。
+大量电子传感器、位于你残肢中的微型芯片。
 
 13
-00:00:35,140 --> 00:00:38,200
-Many of the movements of your hand are made in tandem with muscles in the rest of your
-手的很多动作都会与手臂其他部位的肌肉活动同步，
+00:00:35,060 --> 00:00:37,160
+Many of the movements of your hand are made in tandem with
+你的手做出许多动作时，会与
 
 14
-00:00:38,200 --> 00:00:39,200
-arm.
-也就是说，动作不只涉及手本身。
+00:00:37,160 --> 00:00:38,480
+muscles in the rest of your arm.
+你手臂其他部位的肌肉活动相配合。
 
 15
-00:00:39,200 --> 00:00:42,700
+00:00:39,000 --> 00:00:42,440
 When you try to move your missing hand, the sensors on the chip read these movements
 当你试着活动已经缺失的手时，芯片上的传感器会读取相关信号，
 
 16
-00:00:42,700 --> 00:00:44,820
+00:00:42,440 --> 00:00:44,420
 and send them to a machine learning algorithm.
 再把它们传给机器学习算法。
 
 17
-00:00:44,820 --> 00:00:49,179
-After an initial training phase, it can translate these signals into moving a robotic
-经过初步训练后，算法就能把这些信号转换为动作，驱动一只机器
+00:00:44,840 --> 00:00:48,620
+After an initial training phase, it can translate these signals into moving
+经过初步训练阶段，它就能把这些信号转化为动作，
 
 18
-00:00:49,179 --> 00:00:51,859
-hand that's connected via Bluetooth.
-手，片中这只手通过蓝牙连接。
+00:00:48,620 --> 00:00:51,160
+a robotic hand that's connected via Bluetooth.
+驱动一只通过蓝牙连接的机器手。
 
 19
-00:00:51,859 --> 00:00:52,939
+00:00:51,760 --> 00:00:52,840
 And just like that...
 就这么一来……

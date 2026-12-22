@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 4740,
+      "endMs": 4220,
       "en": "AI can literally lend you a hand, but hands are complicated.",
       "zh": "AI 真的能「借」你一只手，不过，手可没那么简单。",
       "note": "lend someone a hand 通常表示帮忙。literally 把习语还原成字面义，呼应机器人假手。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 4740,
-      "endMs": 9179,
+      "startMs": 4720,
+      "endMs": 8800,
       "en": "If your hand were a video game character, you'd need 27 buttons to control it.",
       "zh": "如果你的手是个游戏角色，你得用二十七个按键来控制它。",
       "note": "if your hand were 搭配 you'd 构成反事实比喻；按键不是假肢的真实接口。",
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 9179,
-      "endMs": 12700,
-      "en": "Millions of possible button combinations need to be translated to a robotic hand in real",
-      "zh": "数百万种可能的按键组合，需要实时转换成机器手能执行的动作，",
+      "startMs": 9140,
+      "endMs": 12500,
+      "en": "Millions of possible button combinations need to be translated to a robotic hand",
+      "zh": "数百万种可能的按键组合，需要转换成机器手能执行的动作，",
       "note": "button combinations 延续游戏比喻，指手部动作的许多可能组合。",
       "vocabs": [
         {
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 12700,
-      "endMs": 15060,
-      "en": "time with as little delay as possible.",
-      "zh": "而且延迟要尽可能小。",
+      "startMs": 12500,
+      "endMs": 14520,
+      "en": "in real time with as little delay as possible.",
+      "zh": "并实时完成，延迟尽可能小。",
       "note": "as little…as possible 用来尽量减少不可数的量，比如 delay。",
       "vocabs": [
         {
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 15060,
-      "endMs": 18800,
-      "en": "So for the past 60 years, researchers have basically been working through one combination",
-      "zh": "过去六十年，按片中的说法，研究人员基本上都在一次处理一种动作组合，",
+      "startMs": 15000,
+      "endMs": 18000,
+      "en": "So for the past 60 years, researchers have basically been working through",
+      "zh": "所以过去六十年，研究人员基本上都在逐步处理",
       "note": "work through 表示按步骤处理；时长是旁白对研究历史的概括。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 18800,
-      "endMs": 19800,
-      "en": "at a time.",
-      "zh": "一种一种地推进。",
+      "startMs": 18000,
+      "endMs": 19280,
+      "en": "one combination at a time.",
+      "zh": "每一种动作组合，一次一种。",
       "note": "one…at a time 表示逐一完成，而不是同时进行。",
       "vocabs": [
         {
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 19800,
-      "endMs": 22379,
+      "startMs": 19640,
+      "endMs": 21780,
       "en": "AI comes in handy by speeding up the process.",
       "zh": "AI 这时候就派上用场了，它可以加快这个过程。",
       "note": "这是口语习语，也巧妙呼应片中的 hand。",
@@ -111,9 +111,9 @@
     },
     {
       "id": 8,
-      "startMs": 22379,
-      "endMs": 25800,
-      "en": "Learning the move set from a healthy hand and adapting it to a robotic hand is much",
+      "startMs": 22260,
+      "endMs": 25420,
+      "en": "Learning the move set from a healthy hand and adapting it to a robotic hand",
       "zh": "从健侧手上学习一组动作，再把这些动作适配到机器手上，",
       "note": "adapt A to B 表示调整 A 来适应 B；it 指动作模式。",
       "vocabs": [
@@ -126,11 +126,11 @@
     },
     {
       "id": 9,
-      "startMs": 25800,
-      "endMs": 27000,
-      "en": "faster now.",
+      "startMs": 25420,
+      "endMs": 26480,
+      "en": "is much faster now.",
       "zh": "现在快得多了。",
-      "note": "faster 接上条的 much，组成 much faster now，强调比较结果。",
+      "note": "much faster now 是比较级，强调现在速度明显更快。",
       "vocabs": [
         {
           "word": "faster now",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 27000,
-      "endMs": 28620,
+      "startMs": 26900,
+      "endMs": 28020,
       "en": "So how does it work?",
       "zh": "它是怎么运作的？",
       "note": "how 引出机制，不是询问如何进行医疗操作。",
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 28620,
-      "endMs": 32140,
+      "startMs": 28460,
+      "endMs": 32180,
       "en": "What you need is one healthy hand to wear a data glove, and a microchip riddled with",
-      "zh": "片中的研究方案让健侧手戴上数据手套，并用一枚配有多个",
+      "zh": "你需要一只健康的手戴上数据手套，以及一枚布满",
       "note": "data glove 指用于采集手部动作数据的手套；视频在概括一个研究方案。",
       "vocabs": [
         {
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 32140,
-      "endMs": 35140,
+      "startMs": 32180,
+      "endMs": 34540,
       "en": "a bunch of electrical sensors in your residual limb.",
-      "zh": "电传感器的微型芯片，在残肢处采集信号。",
+      "zh": "大量电子传感器、位于你残肢中的微型芯片。",
       "note": "residual limb 指残肢；这里是研究原理，不是植入步骤或使用建议。",
       "vocabs": [
         {
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 35140,
-      "endMs": 38200,
-      "en": "Many of the movements of your hand are made in tandem with muscles in the rest of your",
-      "zh": "手的很多动作都会与手臂其他部位的肌肉活动同步，",
+      "startMs": 35060,
+      "endMs": 37160,
+      "en": "Many of the movements of your hand are made in tandem with",
+      "zh": "你的手做出许多动作时，会与",
       "note": "in tandem with 表示两个过程配合发生，不一定指完全同一时刻。",
       "vocabs": [
         {
@@ -201,11 +201,11 @@
     },
     {
       "id": 14,
-      "startMs": 38200,
-      "endMs": 39200,
-      "en": "arm.",
-      "zh": "也就是说，动作不只涉及手本身。",
-      "note": "arm 位于前一条句末的 your 之后；本条承接同一句。",
+      "startMs": 37160,
+      "endMs": 38480,
+      "en": "muscles in the rest of your arm.",
+      "zh": "你手臂其他部位的肌肉活动相配合。",
+      "note": "in tandem with 在前条引出配合发生的肌肉活动。",
       "vocabs": [
         {
           "word": "arm",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 39200,
-      "endMs": 42700,
+      "startMs": 39000,
+      "endMs": 42440,
       "en": "When you try to move your missing hand, the sensors on the chip read these movements",
       "zh": "当你试着活动已经缺失的手时，芯片上的传感器会读取相关信号，",
       "note": "read 对传感器而言是读取信号；不表示芯片直接看见了缺失的手。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 42700,
-      "endMs": 44820,
+      "startMs": 42440,
+      "endMs": 44420,
       "en": "and send them to a machine learning algorithm.",
       "zh": "再把它们传给机器学习算法。",
       "note": "send A to B 把信息传给一个系统；them 在这里指传感器读出的信号。",
@@ -246,10 +246,10 @@
     },
     {
       "id": 17,
-      "startMs": 44820,
-      "endMs": 49179,
-      "en": "After an initial training phase, it can translate these signals into moving a robotic",
-      "zh": "经过初步训练后，算法就能把这些信号转换为动作，驱动一只机器",
+      "startMs": 44840,
+      "endMs": 48620,
+      "en": "After an initial training phase, it can translate these signals into moving",
+      "zh": "经过初步训练阶段，它就能把这些信号转化为动作，",
       "note": "phase 指一段阶段；initial 表示这是开始时的校准或学习阶段。",
       "vocabs": [
         {
@@ -261,10 +261,10 @@
     },
     {
       "id": 18,
-      "startMs": 49179,
-      "endMs": 51859,
-      "en": "hand that's connected via Bluetooth.",
-      "zh": "手，片中这只手通过蓝牙连接。",
+      "startMs": 48620,
+      "endMs": 51160,
+      "en": "a robotic hand that's connected via Bluetooth.",
+      "zh": "驱动一只通过蓝牙连接的机器手。",
       "note": "via 表示通过某种途径。这里只描述片中演示方案，不代表所有假肢。",
       "vocabs": [
         {
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 51859,
-      "endMs": 52939,
+      "startMs": 51760,
+      "endMs": 52840,
       "en": "And just like that...",
       "zh": "就这么一来……",
       "note": "常用来承接一个出人意料或显得轻松的结果；省略号把叙述接回片头。",
