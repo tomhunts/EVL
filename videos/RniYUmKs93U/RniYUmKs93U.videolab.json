@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 9000,
+      "endMs": 8740,
       "en": "This is the world's oldest GPS drone. Pigeons can pinpoint their location hundreds of kilometers from their roosts and navigate home autonomously.",
-      "zh": "这大概是世界上最早的“GPS 无人机”。鸽子在离栖息地数百公里的地方也能定位，并自己飞回家。",
+      "zh": "这是世界上最古老的“GPS无人机”。鸽子可以在距离栖息地数百公里外确定自己的位置，并自主导航回家。",
       "note": "autonomously 强调不靠外部直接操控；GPS drone 是比喻，鸽子并不接收 GPS 卫星信号。",
       "vocabs": [
         {
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 9000,
-      "endMs": 16000,
+      "startMs": 9220,
+      "endMs": 16180,
       "en": "Humans selectively bred them to supercharge this natural homing ability until they functioned as a wireless communication network.",
-      "zh": "人类通过选择性繁育，增强了鸽子天生的归巢能力，最后把它们用成了一套无线通信网络。",
+      "zh": "人类选择性地繁育它们，大幅增强这种天生的归巢能力，直到它们像无线通信网络一样发挥作用。",
       "note": "homing 指朝家或熟悉地点返回；supercharge 在此比喻显著增强。",
       "vocabs": [
         {
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 16000,
-      "endMs": 21000,
+      "startMs": 16720,
+      "endMs": 20960,
       "en": "They announced the winner of the Olympic Games and carried life-saving messages in war zones.",
-      "zh": "它们曾传递奥运获胜者的消息，也在战区送过救命的信息。",
+      "zh": "它们公布奥运会获胜者的消息，并在战区传递过救命的信息。",
       "note": "life-saving 作复合形容词；carried messages 指传递消息，未描述具体作战或通信操作。",
       "vocabs": [
         {
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 21000,
-      "endMs": 27000,
+      "startMs": 21520,
+      "endMs": 26680,
       "en": "But how do they do it? Pigeons build up a map of their environment from sights and especially smells.",
       "zh": "那它们怎么做到的？鸽子利用看到的景物，尤其是闻到的气味，建立周围环境的地图。",
       "note": "build up 强调通过积累逐渐形成；map 在此是脑中的环境线索，不是实际地图。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 27000,
-      "endMs": 34000,
+      "startMs": 26680,
+      "endMs": 34020,
       "en": "They begin to learn wind-borne odors around their loft as chicks, so even if they're blown off course, they can still sniff their way home.",
-      "zh": "还是幼鸟时，它们就开始认识随风飘到鸽舍周围的气味。即使被风吹离路线，也能靠气味找到回家的路。",
+      "zh": "它们在幼鸟时期就开始了解鸽舍周围随风而来的气味，所以即使被风吹离航线，仍能循着气味回家。",
       "note": "off course 指偏离既定路线；sniff their way home 的 their way 表依靠某种方法一路找回去。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 34000,
-      "endMs": 39000,
+      "startMs": 34340,
+      "endMs": 38540,
       "en": "Cross-checking the sun's position with their internal clock gives them an onboard compass.",
-      "zh": "把太阳的位置和自己的生物钟对照，它们就像有了一只随身指南针。",
+      "zh": "将太阳的位置与它们的生物钟相互核对，就给了它们一个随身指南针。",
       "note": "cross-check A with B 表示把两个独立线索放在一起核对；onboard 是延续飞行器比喻。",
       "vocabs": [
         {
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 39000,
-      "endMs": 47000,
+      "startMs": 39120,
+      "endMs": 46920,
       "en": "But that's not their only trick. As a pigeon travels through Earth's magnetic field, the motion induces electric currents in fluid-filled loops in their inner ears.",
-      "zh": "但它们的本领不止这些。有一种假说认为，鸽子飞过地球磁场时，运动可能在内耳充满液体的环形结构中感应出电流。",
+      "zh": "但这不是它们唯一的本领。当鸽子穿过地球磁场时，这种运动会在其内耳充满液体的环形结构中感应出电流。",
       "note": "induce 在这里是物理术语；内耳电磁感应是研究提出的一种机制，后续工作质疑信号是否足够强，不是定论。",
       "vocabs": [
         {
@@ -111,10 +111,10 @@
     },
     {
       "id": 8,
-      "startMs": 47000,
-      "endMs": 55000,
+      "startMs": 47540,
+      "endMs": 54820,
       "en": "Proteins sensitive enough to detect the signals can give them coordinates and directional cues similar to how sharks sense their prey.",
-      "zh": "按这种设想，足够敏感的蛋白质或许能感知信号，为鸽子提供位置和方向线索；片中把它类比成鲨鱼感知猎物的能力。",
+      "zh": "足够敏感、能够检测这些信号的蛋白质可以为它们提供坐标和方向线索，类似于鲨鱼感知猎物的方式。",
       "note": "can 给出可能的作用；比较的是利用感知信号的思路，并不表示两类动物用的是同一器官。",
       "vocabs": [
         {
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 55000,
-      "endMs": 59000,
+      "startMs": 54820,
+      "endMs": 58780,
       "en": "Though we slowly replaced pigeons with wires, they didn't disappear.",
       "zh": "尽管人类慢慢用有线通信取代了信鸽，它们却没有消失。",
       "note": "replace A with B 表用 B 替代 A；wires 代指有线通信。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 59000,
-      "endMs": 66000,
+      "startMs": 59360,
+      "endMs": 66320,
       "en": "The birds cleaning up crumbs in cities today are descendants of a living network whose story is inseparable from our own.",
-      "zh": "如今在城里啄食面包屑的鸽子，是这张活生生的通信网络的后代；它们的故事和人类自己的历史密不可分。",
+      "zh": "今天在城市里清理食物碎屑的鸟，是一个活生生的通信网络的后代，而这个网络的故事与我们自己的历史密不可分。",
       "note": "our own 省略 story；inseparable from 表强调两个事物关系紧密。",
       "vocabs": [
         {
