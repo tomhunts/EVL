@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 5520,
-      "en": "A solar storm could destroy us all. The Sun is a violent ball of churning plasma covered in magnetic",
-      "zh": "一场太阳风暴可能给人类带来灾难。太阳是个剧烈翻涌的等离子体球，遍布磁暴。",
+      "endMs": 6080,
+      "en": "A solar storm could destroy us all. The Sun is a violent ball of churning plasma covered in magnetic storms.",
+      "zh": "一场太阳风暴可能毁灭我们所有人。太阳是一个猛烈翻涌的等离子体球，遍布磁暴。",
       "note": "churn 原本可以指搅动液体，这里强调剧烈涌动。",
       "vocabs": [
         {
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 5520,
-      "endMs": 10640,
-      "en": "storms. Sometimes these storms vomit enormous coronal mass ejections of high-energy charged",
-      "zh": "这些磁暴有时会引发巨大的日冕物质抛射，",
+      "startMs": 6560,
+      "endMs": 10700,
+      "en": "Sometimes these storms vomit enormous coronal mass ejections of high-energy charged",
+      "zh": "有时这些磁暴会喷出巨大的日冕物质抛射，",
       "note": "简称 CME，指来自太阳日冕的大规模物质抛出。",
       "vocabs": [
         {
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 10640,
-      "endMs": 15120,
+      "startMs": 10700,
+      "endMs": 14960,
       "en": "particles out into the solar system. While harmless small storms happen regularly,",
       "zh": "把高能带电粒子喷向太阳系。无害的小风暴经常发生，",
       "note": "regularly 可以表示反复发生，不一定是严格等间隔。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 15120,
-      "endMs": 19199,
+      "startMs": 15480,
+      "endMs": 19280,
       "en": "about once every few thousand years the Sun can spit out a super flare which would rush",
       "zh": "但每隔几千年左右，太阳也可能爆发一次超级耀斑，向",
       "note": "spit out 本义是“吐出”，这里使太阳活动更有画面感。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 19199,
-      "endMs": 22719,
+      "startMs": 19280,
+      "endMs": 22640,
       "en": "over the Earth and wreak havoc on the planet. While it wouldn't burn the surface,",
-      "zh": "地球席卷而来，造成严重破坏。它不会烧焦地球表面，",
+      "zh": "地球席卷而来，给地球造成严重破坏。虽然它不会烧焦地表，",
       "note": "wreak 常与 havoc 搭配，语气比 cause problems 强得多。",
       "vocabs": [
         {
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 22719,
-      "endMs": 27440,
+      "startMs": 22980,
+      "endMs": 27260,
       "en": "it would violently shake the Earth's magnetic field and damage our global electric grids.",
       "zh": "但会猛烈扰动地球磁场，破坏世界各地的电网。",
       "note": "grid 在这里指输电与配电的互联网络。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 27440,
-      "endMs": 31679,
+      "startMs": 27260,
+      "endMs": 31700,
       "en": "It's hard to overstate just how much we depend on electricity. Not just lights and computers,",
       "zh": "我们对电的依赖程度，怎么强调都不为过。受影响的不只是灯和电脑，",
       "note": "overstate 是“夸大”；说很难夸大就是强调影响非常大。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 31679,
-      "endMs": 36880,
+      "startMs": 31920,
+      "endMs": 36900,
       "en": "but also communication, navigation, healthcare, transportation, and food storage all rely on",
       "zh": "通信、导航、医疗、交通和食品储存也全都离不开",
       "note": "上一条用 Not just 铺垫，这一条用 but also 把范围扩大。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 36880,
-      "endMs": 40640,
+      "startMs": 36900,
+      "endMs": 40560,
       "en": "electricity. Worldwide blackouts would cause trillions of dollars in damage,",
       "zh": "电。全球性停电会造成数万亿美元的损失，",
       "note": "blackout 也可指断片或新闻封锁；这里由上下文确定是电力中断。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 40640,
-      "endMs": 45040,
+      "startMs": 40840,
+      "endMs": 44640,
       "en": "millions of lives would be lost, and it could take decades to rebuild damaged infrastructure.",
-      "zh": "可能有数百万人丧生，重建受损的基础设施也可能要几十年。",
+      "zh": "将有数百万人丧生，重建受损的基础设施也可能要几十年。",
       "note": "这里的损失、伤亡与恢复年限，都是原片对极端情景的推演。",
       "vocabs": [
         {
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 45040,
-      "endMs": 48960,
+      "startMs": 45180,
+      "endMs": 49020,
       "en": "Luckily for us, if we see one coming and power things down, we can prevent most of the",
-      "zh": "幸好，如果能提前发现并关停相关设备，就有机会避免大部分",
+      "zh": "幸好，如果我们能提前发现它正在逼近并关停设备，就能避免大部分",
       "note": "提前关停指由电网和相关设施运营方采取防护措施，不是对个人的操作指导。",
       "vocabs": [
         {
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 48960,
-      "endMs": 53600,
-      "en": "damage. But we must be prepared. Solar storms like this are not common, so most of the",
-      "zh": "损失。但我们必须做好准备。这类太阳风暴并不常见，所以",
+      "startMs": 49020,
+      "endMs": 52680,
+      "en": "damage. But we must be prepared. Solar storms like this are not common,",
+      "zh": "损害。但我们必须做好准备。这种太阳风暴并不常见，",
       "note": "must 表示必要性，比 should 的语气更强。",
       "vocabs": [
         {
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 53600,
-      "endMs": 55600,
-      "en": "time we'll be fine. But...",
-      "zh": "大多数时候我们不会有事。但……",
+      "startMs": 52940,
+      "endMs": 55640,
+      "en": "so most of the time we'll be fine. But...",
+      "zh": "所以大多数时候我们会没事。但……",
       "note": "常用来宽慰对方；这里的 But... 又把悬念留给观众。",
       "vocabs": [
         {
