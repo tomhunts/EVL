@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3700,
+      "endMs": 3440,
       "en": "Jupiter has dramatically shaped our solar system.",
       "zh": "木星深刻影响了太阳系的格局。",
       "note": "dramatically 在这里强调程度大，不是说过程像戏剧。本片采用的是早期太阳系演化的一种模型。",
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 3700,
-      "endMs": 8599,
+      "startMs": 3940,
+      "endMs": 8420,
       "en": "Four and a half billion years ago, a huge amount of gas that still swirled around the sun",
-      "zh": "约 45 亿年前，大量气体还在太阳周围旋转，",
+      "zh": "45 亿年前，大量仍在太阳周围旋转的气体，",
       "note": "swirl 描写盘旋流动；a huge amount of 后接不可数名词 gas。",
       "vocabs": [
         {
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 8599,
-      "endMs": 13200,
+      "startMs": 9000,
+      "endMs": 12900,
       "en": "pulled Jupiter towards the inner solar system before it migrated back again.",
       "zh": "把木星带向内太阳系，后来它又迁移了回去。",
       "note": "migrate 在天文学中表示轨道逐步改变，而不是行星主动移动。",
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 13200,
-      "endMs": 18600,
+      "startMs": 13440,
+      "endMs": 18400,
       "en": "During this hundreds of millions of years long journey, Jupiter crossed the primordial asteroid belt twice,",
-      "zh": "在影片所说绵延数亿年的旅程中，木星两次穿越原始小行星带，",
+      "zh": "在这段长达数亿年的旅程中，木星两次穿越原始小行星带，",
       "note": "primordial 指形成早期。应区分整个行星成形期与木星气体驱动迁移；大转向模型论文讨论的迁移时标可远短于旁白的表述。",
       "vocabs": [
         {
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 18600,
-      "endMs": 23300,
+      "startMs": 18800,
+      "endMs": 23140,
       "en": "mixing the rocky objects from the inner and icy objects from the outer solar system.",
       "zh": "把内太阳系的岩质小天体和外太阳系富含冰的小天体混在一起。",
       "note": "icy 在此表示含冰成分，不只是表面很冷；from the outer solar system 说明来源。",
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 23300,
-      "endMs": 28000,
+      "startMs": 23520,
+      "endMs": 27920,
       "en": "Jupiter's massive gravity shattered any larger objects before they could form planets,",
-      "zh": "木星的强大引力使较大的天体碰撞破碎，来不及长成行星；",
+      "zh": "木星巨大的引力在较大的天体能够形成行星之前就将它们击碎，",
       "note": "before ... could 带有本来可能做到、但遭到打断的意味。原片是对复杂散射与碰撞过程的概括。",
       "vocabs": [
         {
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 28100,
-      "endMs": 31699,
+      "startMs": 27920,
+      "endMs": 31500,
       "en": "while simultaneously pushing many of the water-bringing asteroids",
-      "zh": "与此同时，它还把许多带着水的小行星往里推，",
+      "zh": "同时把许多带来水的小行星……",
       "note": "water-bringing 是复合定语；小天体供水是研究中的可能来源之一，不等同于地球水全由它们提供。",
       "vocabs": [
         {
@@ -111,10 +111,10 @@
     },
     {
       "id": 8,
-      "startMs": 31699,
-      "endMs": 36100,
+      "startMs": 31500,
+      "endMs": 35840,
       "en": "that will eventually also crash onto Earth towards the inner solar system.",
-      "zh": "这些小行星后来也会撞上地球，而木星先把它们推向了内太阳系。",
+      "zh": "……这些最终也会撞上地球的小行星，推向了内太阳系。",
       "note": "onto 突出撞向表面的方向；原句插入较长的关系从句，所以方向放到最后。",
       "vocabs": [
         {
@@ -126,10 +126,10 @@
     },
     {
       "id": 9,
-      "startMs": 36100,
-      "endMs": 39600,
+      "startMs": 36160,
+      "endMs": 39500,
       "en": "Once Jupiter arrived at the distance where Mars is now,",
-      "zh": "木星来到如今火星轨道与太阳相近的距离时，",
+      "zh": "当木星来到如今火星所在的距离时，",
       "note": "where 引出位置从句。这里是轨道半径相近，不是说木星在固定位置遇到了今天的火星。",
       "vocabs": [
         {
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 39600,
-      "endMs": 44399,
+      "startMs": 39720,
+      "endMs": 44260,
       "en": "it had already redistributed a lot of dust and particles into a concentrated band,",
       "zh": "它已把大量尘埃和颗粒重新分布到一条较集中的带里，",
       "note": "concentrated 表在较小范围内聚集；band 在这里是条带，不是乐队。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 44399,
-      "endMs": 47799,
+      "startMs": 44520,
+      "endMs": 47400,
       "en": "which was just the ideal area for Earth to be formed.",
       "zh": "而这条带正好适合地球形成。",
       "note": "ideal 属于模型里的解释；不是唯一已知途径，也不是能够反证其他模型的结论。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 47799,
-      "endMs": 50900,
+      "startMs": 47800,
+      "endMs": 50660,
       "en": "At the same time, it left the Mars region quite empty,",
       "zh": "与此同时，火星所在的区域反而没剩下多少物质，",
       "note": "leave 后接宾语和形容词，说明事物经历变化后的状态。",
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 50900,
-      "endMs": 54200,
+      "startMs": 50980,
+      "endMs": 53800,
       "en": "which is why Mars is smaller than it could have been without Jupiter.",
-      "zh": "所以在这个模型里，火星比没有木星影响时可能达到的大小更小。",
+      "zh": "这就是为什么火星比没有木星时可能形成的体积更小。",
       "note": "could have 加过去分词，能用于回看一个并未实现的可能情况。",
       "vocabs": [
         {
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 54200,
-      "endMs": 57500,
+      "startMs": 54240,
+      "endMs": 57200,
       "en": "Eventually, another gas giant, Saturn, caught up.",
       "zh": "后来，另一颗气态巨行星土星赶了上来。",
       "note": "catch up 在这里是拉近差距；不是说两颗行星需要彼此接触。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 57500,
-      "endMs": 59700,
+      "startMs": 57200,
+      "endMs": 59500,
       "en": "Locked together with Jupiter in resonance,",
       "zh": "它与木星形成了轨道共振，",
       "note": "轨道共振是两个天体的运动周期之间形成有规律的比例关系，不是声波震动。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 59700,
-      "endMs": 62600,
+      "startMs": 59880,
+      "endMs": 62420,
       "en": "they changed the balance of forces in the gas around them",
       "zh": "两颗行星改变了周围气体对它们作用力的平衡，",
       "note": "balance 指不同作用的相对大小；这里说原行星盘和行星之间的相互作用。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 62600,
-      "endMs": 66299,
+      "startMs": 62420,
+      "endMs": 66020,
       "en": "and began to drift outwards again to where we find them today.",
       "zh": "开始再次向外迁移，到了我们今天看到它们的位置。",
       "note": "drift 比 move 更强调逐渐漂移；outwards 表相对太阳向外。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 66299,
-      "endMs": 71400,
+      "startMs": 66500,
+      "endMs": 70920,
       "en": "So, for the solar system as a whole and life on Earth, thanks Jupiter.",
       "zh": "所以，无论是为了整个太阳系，还是为了地球上的生命，都得说一句：谢谢你，木星。",
       "note": "as a whole 把关注点从单颗行星扩大到整个太阳系。感谢木星是幽默收尾，不能理解成已证明生命必须依赖木星。",
