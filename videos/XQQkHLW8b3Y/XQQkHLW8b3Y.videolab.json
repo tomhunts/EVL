@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 6000,
+      "endMs": 6140,
       "en": "Three must-haves for space cleanup. Earth's lower orbits are polluted with 9,300 tons of space junk,",
-      "zh": "太空清洁的三件必备好物。按影片当时的估算，地球较低的轨道上有 9300 吨太空垃圾……",
+      "zh": "太空清洁的三件必备好物。地球较低的轨道被 9300 吨太空垃圾污染，",
       "note": "must-haves 模仿商品推荐语；吨数是片中估计，不是现行官方总量。",
       "vocabs": [
         {
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 9000,
+      "startMs": 6360,
+      "endMs": 8820,
       "en": "traveling at the speed of over 25,000 kilometers an hour.",
       "zh": "它们的速度超过每小时 25000 公里。",
       "note": "an hour 表每小时；这是影片用于说明风险的速度量级，不表示每块碎片速度相同。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 12000,
+      "startMs": 9060,
+      "endMs": 11580,
       "en": "But don't worry, we've got three creative solutions for you.",
       "zh": "别担心，我们为你准备了三个有创意的解决方案。",
       "note": "we've got 带推销口吻，下面的产品名是虚构包装。",
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 12000,
-      "endMs": 19000,
-      "en": "The Laser Broom 3000. It's precise, pulsed laser technology rids you of small satellite debris ranging from 1 to 10 centimeters.",
-      "zh": "第一件，「激光扫帚 3000」。按这则假广告的说法，它用脉冲激光清理一到十厘米的小型卫星碎片。",
+      "startMs": 12020,
+      "endMs": 18660,
+      "en": "The Laser Broom 3000. Its precise, pulsed laser technology rids you of small satellite debris ranging from 1 to 10 centimeters.",
+      "zh": "激光扫帚 3000。它的精确脉冲激光技术能清理一到十厘米的小型卫星碎片。",
       "note": "debris 是不可数名词；尺寸为影片设定，不是可直接套用的设备规格。",
       "vocabs": [
         {
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 19000,
-      "endMs": 22000,
+      "startMs": 19060,
+      "endMs": 21600,
       "en": "Just point the broom's beam at it to vaporize parts of the junk.",
-      "zh": "这个设想是用光束让碎片的一部分汽化。",
+      "zh": "扫帚的光束对准碎片，使垃圾的一部分汽化。",
       "note": "junk 泛指废弃物；此处概述拟议物理效应，不把原片广告式措辞当作使用指南。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 22000,
-      "endMs": 25000,
+      "startMs": 21820,
+      "endMs": 25060,
       "en": "This gives it a directional thrust, lowering its orbit until it burns up in the atmosphere.",
-      "zh": "这样一来，碎片会受到一个有方向的推力。按设想，它的轨道会降低，最终在大气层里烧毁。",
+      "zh": "这会产生具有一定方向的推力，降低它的轨道，直到它在大气层中烧毁。",
       "note": "burn up 表烧尽；是否按设想返回和解体取决于物体与轨道条件。",
       "vocabs": [
         {
@@ -96,7 +96,7 @@
     },
     {
       "id": 7,
-      "startMs": 25000,
+      "startMs": 25480,
       "endMs": 28000,
       "en": "Need more force for bigger chunks? Try the Space Harpoon.",
       "zh": "更大的碎片需要更大的作用力？那就看看这件「太空鱼叉」。",
@@ -112,9 +112,9 @@
     {
       "id": 8,
       "startMs": 28000,
-      "endMs": 32000,
+      "endMs": 32240,
       "en": "Once in range, this little cleanup wizard launches a tethered harpoon at cosmic trash to reel it in.",
-      "zh": "按广告里的设想，这件「清洁小能手」靠系缆的鱼叉捕捉太空垃圾，再把它拉回来。",
+      "zh": "进入范围后，这个清洁小能手会用系缆鱼叉捕捉太空垃圾，把它拉回来。",
       "note": "reel 是收线，it 指被捕捉的废弃物；这里只概括动画中的清理原理。",
       "vocabs": [
         {
@@ -126,10 +126,10 @@
     },
     {
       "id": 9,
-      "startMs": 32000,
-      "endMs": 37000,
+      "startMs": 32500,
+      "endMs": 36680,
       "en": "The sail is then attached to increase drag and pull the satellite into the atmosphere, free of charge.",
-      "zh": "接下来，阻力帆有望增大阻力，让废弃物逐渐进入大气层。广告还打趣说：免费。",
+      "zh": "然后装上阻力帆，增大阻力，让这颗卫星进入大气层，而且完全免费。",
       "note": "这句模拟商品推销；increase drag 描述阻力增加，具体效果因情景而异。",
       "vocabs": [
         {
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 37000,
-      "endMs": 40000,
+      "startMs": 37280,
+      "endMs": 39860,
       "en": "Now for the persistent small specks of dirt. The Sponge.",
       "zh": "然后是那些顽固的小碎屑：「海绵」登场。",
       "note": "speck 表微小的一点；这里用家务词汇形容空间碎片。",
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 40000,
-      "endMs": 45000,
+      "startMs": 40600,
+      "endMs": 45280,
       "en": "Foam released from the included deorbiter platform absorbs smaller debris and drags it back to Earth.",
-      "zh": "影片设想，由离轨平台释放的泡沫能收集小碎片，带着它们离开轨道、返回地球大气层。",
+      "zh": "配套离轨平台释放的泡沫会吸收更小的碎片，并将它们带回地球。",
       "note": "debris 通常不可数；这里是拟议清理机制，不表示产品已经投入使用。",
       "vocabs": [
         {
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 45000,
-      "endMs": 48000,
+      "startMs": 45760,
+      "endMs": 48260,
       "en": "Just like running a sponge through dirt. Easy as that.",
       "zh": "就好比拿海绵擦过一片脏东西。就这么「简单」。",
       "note": "口语省略了 It's；把复杂的太空清理类比家务，故意制造反差。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 48000,
-      "endMs": 51000,
+      "startMs": 48720,
+      "endMs": 50940,
       "en": "The use of all the above products is limited to outer space only.",
       "zh": "以上产品仅限在外太空使用。",
       "note": "被动式说明适用范围；这里模仿产品免责声明，不是真实安全认证。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 51000,
-      "endMs": 54000,
+      "startMs": 51320,
+      "endMs": 53420,
       "en": "Any use for household cleanup duty is strongly discouraged.",
       "zh": "强烈不建议拿它们做家务清洁。",
       "note": "strongly 加强劝阻；把虚构设备和日常家务对照，是广告模仿的收尾笑点。",
