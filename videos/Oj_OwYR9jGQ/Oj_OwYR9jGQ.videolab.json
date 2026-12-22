@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3000,
+      "endMs": 2900,
       "en": "What does the moon smell like? And how do we know that?",
       "zh": "月球闻起来是什么味道？我们又是怎么知道的？",
       "note": "what does A smell like? 问的是气味给人的感觉，不是在问怎么闻。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 5500,
+      "startMs": 3300,
+      "endMs": 5400,
       "en": "Certainly not by smelling samples from the moon.",
       "zh": "当然不是拿月球样本来闻。",
       "note": "by 后接动名词，说明得知信息所用的方法。",
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 5500,
-      "endMs": 7500,
+      "startMs": 5800,
+      "endMs": 7240,
       "en": "That would be extremely stupid.",
-      "zh": "那可太不明智了。",
+      "zh": "那么做简直太蠢了。",
       "note": "extremely 加强语气；这里是旁白直接吐槽一个不安全的想法。",
       "vocabs": [
         {
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 7500,
-      "endMs": 9500,
+      "startMs": 7640,
+      "endMs": 9160,
       "en": "Lunar dust is toxic.",
-      "zh": "月尘会危害健康。",
+      "zh": "月尘有毒。",
       "note": "lunar 是“月球的”；本条是在提醒不要主动吸入月尘。",
       "vocabs": [
         {
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 9500,
-      "endMs": 14000,
+      "startMs": 9540,
+      "endMs": 13860,
       "en": "Inhaled, it can be swallowed up by immune cells, such as macrophages, and trigger further immune reactions.",
       "zh": "如果吸进肺里，月尘可能被巨噬细胞等免疫细胞吞入，进一步触发免疫反应。",
       "note": "句首 Inhaled 省略了 if it is，意思是“如果被吸入”。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 14000,
-      "endMs": 18000,
+      "startMs": 14300,
+      "endMs": 17720,
       "en": "This can lead to chronic inflammation, which in turn can lead to severe lung diseases.",
       "zh": "这可能引发慢性炎症，进而导致严重的肺部疾病。",
       "note": "in turn 在此表示因果链的下一环，不是“轮流”。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 18000,
-      "endMs": 21500,
+      "startMs": 18340,
+      "endMs": 21380,
       "en": "Nanoparticles could even enter other parts of the body through the lungs via the blood.",
       "zh": "纳米颗粒甚至可能经由肺部和血液进入身体其他部位。",
       "note": "via 强调经过的途径；could even 是可能性措辞，而非确定结果。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 21500,
-      "endMs": 26000,
+      "startMs": 21740,
+      "endMs": 26020,
       "en": "In addition, researchers assume that damage to the cardiovascular system, eye irritation,",
       "zh": "此外，研究人员推测，还可能出现心血管损伤、眼睛受刺激、",
       "note": "assume 在这里标明列举的是风险推测，不是每种影响都已在人类月球任务中证实。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 26000,
-      "endMs": 31000,
+      "startMs": 26280,
+      "endMs": 30920,
       "en": "a disruption of the digestive microbiome, and even abrasion of the skin and tooth enamel might happen.",
       "zh": "肠道微生物群失调，甚至皮肤和牙釉质磨损。",
       "note": "enamel 在这里指牙的坚硬外层；might happen 覆盖整个并列清单。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 31000,
-      "endMs": 33000,
+      "startMs": 31380,
+      "endMs": 33200,
       "en": "So, how do we know what the moon smells like?",
       "zh": "那我们是怎么知道月球闻起来是什么味道的呢？",
       "note": "know 后的 what 从句保留陈述语序，不用再次倒装。",
@@ -156,9 +156,9 @@
     },
     {
       "id": 11,
-      "startMs": 33000,
-      "endMs": 35000,
-      "en": "Thanks to inspector coincidence.",
+      "startMs": 33580,
+      "endMs": 35120,
+      "en": "Thanks to Inspector Coincidence.",
       "zh": "多亏了「巧合探长」。",
       "note": "Inspector Coincidence 是把巧合拟人成探长，轻松引出意外发现。",
       "vocabs": [
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 35000,
-      "endMs": 38000,
+      "startMs": 35720,
+      "endMs": 37780,
       "en": "Lunar dust is different from terrestrial dust.",
       "zh": "月尘和地球上的灰尘不一样。",
       "note": "terrestrial 在这里与 lunar 对照，指地球上的，而非别的天体。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 38000,
-      "endMs": 45000,
+      "startMs": 38080,
+      "endMs": 44940,
       "en": "It's extremely fine, electrostatically charged, and sharp-edged since it hasn't been rounded off by the process of weathering as it would be on Earth.",
       "zh": "它极细、带静电、边缘锋利，因为它没有像地球上的尘粒那样经过风化磨圆。",
       "note": "round off 在这里说边角逐渐变钝，不是在给数字四舍五入。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 45000,
-      "endMs": 46000,
+      "startMs": 45220,
+      "endMs": 46260,
       "en": "It sticks everywhere.",
       "zh": "它哪儿都能粘上。",
       "note": "stick 在这里是不及物动词，表示黏住而不是棍子。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 46000,
-      "endMs": 49000,
+      "startMs": 46620,
+      "endMs": 48920,
       "en": "Equipment, spacesuits, even in the cabin.",
       "zh": "设备、宇航服，甚至舱内，也都能粘到。",
       "note": "even 引出比较出人意料的地点；这句话承接上句的 sticks。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 49000,
-      "endMs": 51000,
+      "startMs": 49340,
+      "endMs": 50940,
       "en": "Astronauts who were on the moon reported,",
       "zh": "去过月球的宇航员说，",
       "note": "who 引出定语从句，限定这里说的是亲历者的报告。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 51000,
-      "endMs": 54000,
+      "startMs": 51260,
+      "endMs": 53620,
       "en": "Moon dust smells like burnt gunpowder.",
       "zh": "月尘闻起来像烧过的火药。",
       "note": "like 引出气味比喻；这是宇航员在舱内闻到的气味，不是说月面有可呼吸的空气。",
@@ -261,10 +261,10 @@
     },
     {
       "id": 18,
-      "startMs": 54000,
-      "endMs": 59000,
+      "startMs": 53940,
+      "endMs": 58760,
       "en": "Sure, they accidentally put their health at risk, but at least now they know what to say if someone asks them.",
-      "zh": "他们确实是无意中冒了健康风险，但以后再有人问，他们至少知道怎么回答。",
+      "zh": "当然，他们无意中让自己的健康面临风险，但至少现在有人问起时，他们知道该怎么回答。",
       "note": "put A at risk 表示让 A 处于风险中，强调行为后果，不表示必然受伤。",
       "vocabs": [
         {
