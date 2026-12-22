@@ -6,10 +6,10 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6919,
+      "startMs": 1740,
+      "endMs": 5440,
       "en": "Around 1 in 3 of you could suffer from a panic attack at least once in your life.",
-      "zh": "原片估计，大约每三个人中，就有一人一生中可能至少经历一次惊恐发作。",
+      "zh": "你们当中大约三分之一的人，可能一生中至少经历一次惊恐发作。",
       "note": "at least 给出最低次数；这里说的是可能经历一次发作，不等同于患有惊恐障碍。",
       "vocabs": [
         {
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 6919,
-      "endMs": 9800,
+      "startMs": 6500,
+      "endMs": 9340,
       "en": "This tsunami of horrible feelings can hit you out of the blue.",
       "zh": "一股像海啸般强烈的可怕感受，可能毫无预兆地袭来。",
       "note": "固定习语，形容原本没有明显示警的突发事件。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 9800,
-      "endMs": 13240,
+      "startMs": 9720,
+      "endMs": 13160,
       "en": "Your brain and body suddenly decide you're in danger, even though you felt okay a minute",
       "zh": "你的大脑和身体突然认定你正身处危险，尽管就在一分钟",
       "note": "decide 是拟人说法，形容身体的警报反应，不表示你有意作出这个判断。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 13240,
-      "endMs": 14240,
+      "startMs": 13160,
+      "endMs": 13440,
       "en": "ago.",
       "zh": "前，你还觉得一切正常。",
       "note": "ago 放在时间长度后面，指从当前时刻倒推。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 14240,
-      "endMs": 17440,
+      "startMs": 13820,
+      "endMs": 17420,
       "en": "Your amygdala sounds the alarm, prompting the release of adrenaline, which causes",
       "zh": "杏仁核仿佛拉响警报，促使身体释放肾上腺素，接着出现",
       "note": "也可比喻提醒人们注意危险；片中用警报来简化大脑和身体的应激过程。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 17440,
-      "endMs": 22199,
+      "startMs": 17420,
+      "endMs": 21540,
       "en": "symptoms like a racing heart, shortness of breath, and even a deep sense of dread.",
       "zh": "心跳加快、呼吸急促，甚至深深的恐惧。",
       "note": "dread 比普通的 worry 更强，常指对坏事即将发生的恐惧；这些感受不是自行诊断的依据。",
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 22199,
-      "endMs": 26839,
+      "startMs": 22020,
+      "endMs": 26520,
       "en": "Panic attacks can be triggered by stress, a shocking life event, or even too much nicotine,",
-      "zh": "压力、突发的人生变故，甚至摄入过多尼古丁，",
+      "zh": "压力、令人震惊的人生事件，甚至摄入过多尼古丁，",
       "note": "can 表示可能，不是必然，也不表示每次都找得到触发因素。",
       "vocabs": [
         {
@@ -111,11 +111,11 @@
     },
     {
       "id": 8,
-      "startMs": 27600,
-      "endMs": 30600,
-      "en": "or alcohol.",
-      "zh": "或饮酒过量，都可能诱发惊恐发作。",
-      "note": "前一条的 too much 在这里也可理解为修饰 alcohol。",
+      "startMs": 26820,
+      "endMs": 28040,
+      "en": "caffeine or alcohol.",
+      "zh": "咖啡因或酒精，都可能诱发惊恐发作。",
+      "note": "too much 同时修饰 nicotine、caffeine 和 alcohol，表示摄入过多。",
       "vocabs": [
         {
           "word": "or alcohol",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 30600,
-      "endMs": 32200,
+      "startMs": 30140,
+      "endMs": 31640,
       "en": "So what can you do?",
       "zh": "那么，可以做什么呢？",
       "note": "承接问题转入可行方法；比 What should you do? 更强调能做什么。",
@@ -141,11 +141,11 @@
     },
     {
       "id": 10,
-      "startMs": 32200,
-      "endMs": 35980,
+      "startMs": 32080,
+      "endMs": 36020,
       "en": "Even if it feels awful, know that the panic won't physically hurt you and that the attack",
-      "zh": "即便感觉很糟，也可以提醒自己：如果确定这是惊恐发作，它本身通常不会造成身体伤害，",
-      "note": "这不是排除其他急症的依据。首次、异常的胸痛或严重呼吸困难不能自行当成惊恐发作，需及时求医。参见 NHS 的惊恐障碍与呼吸困难说明。",
+      "zh": "即便感觉很糟，也要知道，惊恐本身不会给你的身体造成伤害，而且这次发作",
+      "note": "这仅指惊恐发作本身。类似症状也可能来自其他疾病；持续胸痛、胸痛伴气短等情况需立即就医，不要自行当作惊恐发作。参考 NHS：https://www.nhs.uk/mental-health/conditions/panic-disorder/ 及 https://www.nhs.uk/symptoms/chest-pain/ 。",
       "vocabs": [
         {
           "word": "physically hurt you",
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 35980,
-      "endMs": 37159,
+      "startMs": 36020,
+      "endMs": 36720,
       "en": "will pass.",
-      "zh": "而且这阵惊恐会过去。",
+      "zh": "会过去。",
       "note": "pass 可指一段经历或状态消退，不是通过测验的意思。",
       "vocabs": [
         {
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 37159,
-      "endMs": 41079,
+      "startMs": 37020,
+      "endMs": 40920,
       "en": "Try not to fight it, and if you can, slow your breathing and focus on what's around",
       "zh": "尽量不要和它硬抗。如果做得到，试着放慢呼吸，把注意力转到",
       "note": "if you can 让这句成为可选的安定方法，而不是必须做好的任务。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 41079,
-      "endMs": 42079,
+      "startMs": 40920,
+      "endMs": 41160,
       "en": "you.",
       "zh": "周围的事物上。",
       "note": "接在上一条 what's around 后，指你身边的人和事物。",
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 42079,
-      "endMs": 45200,
+      "startMs": 41720,
+      "endMs": 44740,
       "en": "The adrenaline you've produced will soon be metabolized and absorbed.",
-      "zh": "身体刚释放的肾上腺素会逐渐被代谢。",
+      "zh": "你体内产生的肾上腺素很快会被代谢和吸收。",
       "note": "metabolize 指身体通过化学过程处理物质；影片简化了应激反应逐渐消退的过程。",
       "vocabs": [
         {
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 45200,
-      "endMs": 47960,
+      "startMs": 45160,
+      "endMs": 47320,
       "en": "As soon as this happens, you'll start to feel better.",
-      "zh": "随着这阵应激反应退去，你会开始好受些。",
+      "zh": "一旦这个过程发生，你就会开始感觉好一些。",
       "note": "start to 表示刚有好转，不要求立刻完全恢复。",
       "vocabs": [
         {
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 47960,
-      "endMs": 51039,
+      "startMs": 47740,
+      "endMs": 51060,
       "en": "After an attack, try doing things that put you more at ease, like talking with",
       "zh": "发作过去后，可以做点让自己放松的事，比如和",
       "note": "at ease 是不紧张的状态，put somebody at ease 表示使人安心。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 51039,
-      "endMs": 55079,
+      "startMs": 51060,
+      "endMs": 54440,
       "en": "a friend, taking a walk, and you may consider professional help.",
       "zh": "朋友聊聊，或者出去走一走。也可以考虑寻求专业帮助。",
       "note": "consider 是把某个选择纳入考虑，不是命令。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 55079,
-      "endMs": 57719,
+      "startMs": 54840,
+      "endMs": 57160,
       "en": "Most importantly, be kind to yourself.",
       "zh": "最重要的是，对自己温柔一点。",
       "note": "kind to 的对象可以是别人，也可以是自己。",
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 57719,
-      "endMs": 59879,
+      "startMs": 57640,
+      "endMs": 59740,
       "en": "It's okay to be scared, and you're not alone.",
       "zh": "害怕并没有错，你也不是一个人。",
       "note": "既可指有人陪伴，也可意指有别人经历过类似的事。",
