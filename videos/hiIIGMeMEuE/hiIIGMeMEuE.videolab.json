@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3000,
+      "endMs": 2880,
       "en": "Can we evolve so that we never have to sleep?",
       "zh": "我们能不能进化到完全不需要睡觉？",
       "note": "have to 表示有必要；never 否定的是睡觉的必要性。后文把它作为思想实验。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 6000,
+      "startMs": 3340,
+      "endMs": 6020,
       "en": "First, we need to upgrade your body's reset system.",
       "zh": "首先，得升级身体的“重置系统”。",
       "note": "reset 原本常指重启或复位；这里把睡眠相关的恢复过程比作设备功能。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 6000,
-      "endMs": 9000,
+      "startMs": 6480,
+      "endMs": 8940,
       "en": "When you sleep, your neurons pulse in a slow rhythm,",
       "zh": "睡着时，神经元会按缓慢的节律活动，",
       "note": "pulse 形象地描述周期性活动；这里不是说所有睡眠阶段的神经活动都一样。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 9000,
-      "endMs": 12000,
+      "startMs": 9560,
+      "endMs": 12460,
       "en": "reducing the noise in your brain and preserving what you learned.",
       "zh": "减少大脑里的“噪声”，并巩固已经学到的东西。",
       "note": "reducing 与 preserving 并列，说明相关作用；noise 是不必要脑活动的比喻，不是环境声音。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 12000,
-      "endMs": 16000,
+      "startMs": 12900,
+      "endMs": 16400,
       "en": "We need to fix that reset program so it runs while you're still awake",
-      "zh": "设想改一改这个“重置程序”，让它在你清醒时也能运行。",
+      "zh": "我们需要改造这个重置程序，让它在你还清醒时也能运行，",
       "note": "while 表示两个状态同时存在；fix 在此是改造现有过程，不是已有的治疗办法。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 16000,
-      "endMs": 21000,
+      "startMs": 16400,
+      "endMs": 21480,
       "en": "by implanting electrodes across the entire brain cortex to reset one region at a time.",
-      "zh": "影片设想用遍布大脑皮层的植入电极，一次重置一个区域。",
+      "zh": "通过在整个大脑皮层植入电极，一次重置一个区域。",
       "note": "at a time 表示按次分开；这里是科幻假设，不是现实中替代睡眠的办法。",
       "vocabs": [
         {
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 21000,
-      "endMs": 24000,
+      "startMs": 21980,
+      "endMs": 24440,
       "en": "Next, we need to get rid of your brain's toxic waste.",
-      "zh": "接下来，还得清理大脑里的代谢废物。",
+      "zh": "接下来，我们需要清除你大脑里的有毒废物。",
       "note": "get rid of 比 remove 更口语；本句用 toxic waste 形象地说某些废物积累。",
       "vocabs": [
         {
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 24000,
-      "endMs": 28000,
+      "startMs": 24900,
+      "endMs": 28040,
       "en": "Protein byproducts that build up through the day are flushed out when you sleep.",
       "zh": "白天积累的蛋白质副产物，会在睡眠时被清除。",
       "note": "build up 是渐渐积累；flush out 指冲走或清除，并非所有副产物都会完全排净。",
@@ -126,10 +126,10 @@
     },
     {
       "id": 9,
-      "startMs": 28000,
-      "endMs": 32000,
+      "startMs": 28040,
+      "endMs": 32280,
       "en": "The spaces between brain cells open up and fluid carries the toxins away.",
-      "zh": "脑细胞之间的空隙会变大，液体会把这些废物带走。",
+      "zh": "脑细胞之间的空隙会张开，液体将这些毒素带走。",
       "note": "carry ... away 用 away 标出移动方向；这里是对睡眠与脑内废物清除研究的简化。",
       "vocabs": [
         {
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 32000,
-      "endMs": 36000,
+      "startMs": 32820,
+      "endMs": 36720,
       "en": "Without this, the proteins accumulate and you may get Alzheimer's.",
-      "zh": "如果缺了这个过程，蛋白质可能累积，阿尔茨海默病风险也可能增加。",
+      "zh": "没有这个过程，蛋白质就会积累，你可能会患上阿尔茨海默病。",
       "note": "may 表示可能；不能把影片的简化说法理解为一次没睡好就会导致阿尔茨海默病。",
       "vocabs": [
         {
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 36000,
-      "endMs": 42000,
+      "startMs": 36720,
+      "endMs": 41660,
       "en": "So each half of your brain will need to take it in turns to be cleaned while the other stays awake.",
-      "zh": "所以，设想中两个大脑半球要轮流接受清理，一个在清理时，另一个保持清醒。",
+      "zh": "所以，大脑的两半需要轮流接受清理，同时另一半保持清醒。",
       "note": "英式英语常用 take it in turns；美式也常说 take turns。while 对照两个半球同时处于不同状态。",
       "vocabs": [
         {
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 42000,
-      "endMs": 47000,
+      "startMs": 42340,
+      "endMs": 46940,
       "en": "But all this comes at a cost. Your brain already burns around 20% of your body's energy.",
       "zh": "但这一切都有代价：大脑本来就消耗身体约五分之一的能量。",
       "note": "at a cost 的代价可以是资源，不一定是钱；burns 在此是消耗能量。",
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 47000,
-      "endMs": 51000,
+      "startMs": 47280,
+      "endMs": 51220,
       "en": "Keeping your brain running 24-7 would require around three times as much.",
-      "zh": "如果大脑昼夜不停地以这种方式运行，影片估计得消耗约三倍的能量。",
+      "zh": "让你的大脑全天候运行，需要大约三倍的能量。",
       "note": "three times as much 省略可由上文补出的 energy；数字是影片思想实验中的估算。",
       "vocabs": [
         {
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 51000,
-      "endMs": 54000,
+      "startMs": 51640,
+      "endMs": 53920,
       "en": "And biologically, you're not human anymore.",
-      "zh": "而且从生物学特征来看，这时的你已经不像普通人类了。",
+      "zh": "而且，从生物学角度看，你已经不再是人类了。",
       "note": "副词放在句首标出判断角度；not human anymore 是夸张表达，不是分类学判断。",
       "vocabs": [
         {
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 54000,
-      "endMs": 59000,
+      "startMs": 54300,
+      "endMs": 59320,
       "en": "You're closer to a bottlenose dolphin that can put half of its brain to sleep while the other half stays conscious.",
-      "zh": "你反倒更像宽吻海豚：它们能让半边大脑休息，另一半仍保持清醒。",
+      "zh": "你更像一只宽吻海豚，它能让半边大脑睡觉，而另一半保持清醒。",
       "note": "stay 在这里是系动词，后接 conscious；while 用来对照两个半球的状态。",
       "vocabs": [
         {
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 59000,
-      "endMs": 62000,
+      "startMs": 59960,
+      "endMs": 62380,
       "en": "Nature hasn't found the perfect hack for zero sleep,",
       "zh": "自然界还没找到能完全不睡觉的完美捷径，",
       "note": "hack 在这里是解决问题的巧办法，不是入侵电脑。zero sleep 是完全不睡觉。",
@@ -246,10 +246,10 @@
     },
     {
       "id": 17,
-      "startMs": 62000,
-      "endMs": 65000,
+      "startMs": 62640,
+      "endMs": 65300,
       "en": "but if we cram these fixes into a wearable sleep suit,",
-      "zh": "但如果把这些设想都装进一套可穿戴的“睡眠服”，",
+      "zh": "但如果把这些改造塞进一套可穿戴的睡眠服里，",
       "note": "cram 强调勉强装下很多东西；这件睡眠服是科幻构想，不是现有产品。",
       "vocabs": [
         {
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 65000,
-      "endMs": 69000,
+      "startMs": 65580,
+      "endMs": 69240,
       "en": "you might be very hungry, but otherwise truly unstoppable.",
       "zh": "你可能会饿得厉害，但除此之外，简直势不可挡。",
       "note": "otherwise 回指除了很饿这一点以外；结尾是夸张笑点，不是鼓励熬夜。",
