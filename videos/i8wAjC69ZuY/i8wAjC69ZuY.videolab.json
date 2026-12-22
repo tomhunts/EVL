@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2439,
+      "endMs": 2140,
       "en": "Why is the night sky black?",
       "zh": "夜空为什么是黑的？",
       "note": "sky 在这里指从地面看到的天空，the night sky 是常用搭配。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 2439,
-      "endMs": 6259,
+      "startMs": 2580,
+      "endMs": 6260,
       "en": "Assuming the universe is infinite and filled with an infinite number of stars, the night",
       "zh": "假如宇宙无限大，而且有无穷多颗恒星，那么夜空",
       "note": "assuming 引入假设，而不是断言这个假设已经证实。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 6259,
-      "endMs": 9040,
+      "startMs": 6260,
+      "endMs": 8420,
       "en": "sky should be bright and not dark.",
       "zh": "本该是亮的，而不是黑的。",
       "note": "should be 在这里表示按假设推断出的结果，而非给建议。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 9040,
-      "endMs": 13820,
+      "startMs": 8920,
+      "endMs": 13320,
       "en": "This phenomenon, also known as Olbers' paradox, kept astronomers confused for a long time.",
       "zh": "这个现象也叫奥尔伯斯佯谬，曾困扰天文学家很长时间。",
       "note": "paradox 指看似矛盾的说法或现象，这里是理论预期和实际看到的夜空之间的冲突。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 13820,
-      "endMs": 17800,
+      "startMs": 13720,
+      "endMs": 17360,
       "en": "While the universe might be infinite in size, it's not infinitely old.",
       "zh": "宇宙的空间范围也许是无限的，但它的年龄并不是无限的。",
       "note": "while 在这里表示让步，突出空间大小和时间年龄是两回事。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 17800,
-      "endMs": 21839,
+      "startMs": 17720,
+      "endMs": 21320,
       "en": "The Big Bang Theory says our universe formed 13.8 billion years ago.",
       "zh": "按大爆炸理论，宇宙形成于约 138 亿年前。",
       "note": "13.8 billion 是 138 亿，英语的 billion 对应中文的十亿。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 21839,
-      "endMs": 24719,
+      "startMs": 21680,
+      "endMs": 24260,
       "en": "Since then, far distant stars have been emitting light.",
       "zh": "从那时起，遥远的恒星便一直在发光。",
       "note": "现在完成进行时把过去开始的过程和现在联系起来；旁白在概括漫长的宇宙时间。",
@@ -111,11 +111,11 @@
     },
     {
       "id": 8,
-      "startMs": 24719,
-      "endMs": 27839,
-      "en": "Their light has been traveling through space this entire time at the speed of",
-      "zh": "这段时间里，它们的光一直在太空中传播，速度是",
-      "note": "entire 强调整段时间。下一条接上 at the speed of 的速度单位。",
+      "startMs": 24620,
+      "endMs": 27000,
+      "en": "Their light has been traveling through space this entire time",
+      "zh": "这段时间里，它们的光一直在太空中传播，",
+      "note": "entire 强调整段时间；下一条说明光的传播速度。",
       "vocabs": [
         {
           "word": "this entire time",
@@ -126,25 +126,25 @@
     },
     {
       "id": 9,
-      "startMs": 27839,
-      "endMs": 28839,
-      "en": "light.",
-      "zh": "光速。",
-      "note": "和上一条组合成 at the speed of light，意思是“以光速”。",
+      "startMs": 27000,
+      "endMs": 28120,
+      "en": "at the speed of light.",
+      "zh": "以光速传播。",
+      "note": "at the speed of light 是固定搭配，表示以光速传播。",
       "vocabs": [
         {
-          "word": "light",
-          "meaning": "光",
-          "example": "In a vacuum, light travels at a constant speed."
+          "word": "at the speed of light",
+          "meaning": "以光速",
+          "example": "Light travels in a vacuum at the speed of light."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 29199,
-      "endMs": 31640,
-      "en": "Not enough time has passed for that light to reach us.",
-      "zh": "其中一些光还没有足够的时间抵达我们这里。",
+      "startMs": 28120,
+      "endMs": 31240,
+      "en": "Still, not enough time has passed for that light to reach us.",
+      "zh": "不过，时间仍不足以让那些光到达我们这里。",
       "note": "enough time for A to do B 说的是 A 完成某事所需的时间够不够。",
       "vocabs": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 31640,
-      "endMs": 34460,
+      "startMs": 31580,
+      "endMs": 33780,
       "en": "On top of that, our universe is expanding.",
       "zh": "除此之外，宇宙还在膨胀。",
       "note": "用于在前一个理由上再加一个理由，语气比 furthermore 随意。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 34460,
-      "endMs": 38219,
+      "startMs": 34160,
+      "endMs": 37680,
       "en": "Emitted light travels through expanding space and therefore is stretched.",
       "zh": "恒星发出的光穿过不断膨胀的空间，波长也随之被拉长。",
       "note": "is stretched 是被动形式；被拉长的是光的波长。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 38219,
-      "endMs": 42480,
+      "startMs": 38080,
+      "endMs": 41820,
       "en": "This reduces its energy and light that reaches Earth appears less bright.",
       "zh": "光的能量因此降低，到达地球时看起来也更暗。",
       "note": "appear 加形容词表示看起来怎样，less bright 是较不明亮。",
@@ -201,25 +201,25 @@
     },
     {
       "id": 14,
-      "startMs": 42480,
-      "endMs": 46320,
-      "en": "Most stars, like our sun, emit light for a few billion years before their nuclear",
-      "zh": "包括太阳在内，大多数恒星会发光数十亿年，直到核",
-      "note": "本条在 nuclear 后切开，下一条的 fuel 把 nuclear fuel 补全。",
+      "startMs": 42240,
+      "endMs": 45380,
+      "en": "Most stars, like our sun, emit light for a few billion years",
+      "zh": "大多数恒星，包括我们的太阳，会发光数十亿年，",
+      "note": "a few 后接复数名词，表示少数几项；此处 billion 是十亿。",
       "vocabs": [
         {
-          "word": "nuclear",
-          "meaning": "核的；与原子核有关的",
-          "example": "The course explains how nuclear fusion powers stars."
+          "word": "a few billion years",
+          "meaning": "数十亿年",
+          "example": "The process could take a few billion years."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 46320,
-      "endMs": 48640,
-      "en": "fuel has been consumed and they grow dark.",
-      "zh": "燃料耗尽，然后逐渐暗下去。",
+      "startMs": 45720,
+      "endMs": 48220,
+      "en": "before their nuclear fuel has been consumed and they grow dark.",
+      "zh": "之后核燃料耗尽，它们就会变暗。",
       "note": "完成时加被动，强调燃料被用完后的状态，而不是谁消耗了它。",
       "vocabs": [
         {
@@ -231,10 +231,10 @@
     },
     {
       "id": 16,
-      "startMs": 48640,
-      "endMs": 52280,
-      "en": "That means even if there's an infinite number of stars, they don't emit light",
-      "zh": "也就是说，即使有无穷多颗恒星，它们也不会",
+      "startMs": 48440,
+      "endMs": 50940,
+      "en": "That means even if there's an infinite number of stars,",
+      "zh": "这意味着即使有无穷多颗恒星，",
       "note": "even if 引入让步条件；这个条件成立也不改变后面的结论。",
       "vocabs": [
         {
@@ -246,11 +246,11 @@
     },
     {
       "id": 17,
-      "startMs": 52280,
-      "endMs": 53280,
-      "en": "forever.",
-      "zh": "永远发光。",
-      "note": "接上条的 don't emit light；否定还延续到本条。",
+      "startMs": 51300,
+      "endMs": 52500,
+      "en": "they don't emit light forever.",
+      "zh": "它们也不会永远发光。",
+      "note": "forever 与否定结构搭配，表示不会永远持续。",
       "vocabs": [
         {
           "word": "forever",
@@ -261,26 +261,26 @@
     },
     {
       "id": 18,
-      "startMs": 53280,
-      "endMs": 57000,
-      "en": "So even with more time passing by, the night sky won't appear much brighter than",
-      "zh": "因此，即使再过很久，夜空也不会比",
-      "note": "much 修饰比较级，强调变化幅度；than 后面的比较对象见下一条。",
+      "startMs": 52640,
+      "endMs": 54640,
+      "en": "So even with more time passing by,",
+      "zh": "所以，即使再过更长的时间，",
+      "note": "with + 名词 + 现在分词表示随时间推移的伴随情况。",
       "vocabs": [
         {
-          "word": "much brighter than",
-          "meaning": "比……亮得多",
-          "example": "The new lamp is much brighter than the old one."
+          "word": "with more time passing by",
+          "meaning": "随着更多时间流逝",
+          "example": "With more time passing by, the memory grew less vivid."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 57000,
-      "endMs": 58000,
-      "en": "it already is.",
-      "zh": "现在亮多少。",
-      "note": "这里的 is 后省略了 bright，跟上条合起来比较现在和未来的亮度。",
+      "startMs": 54940,
+      "endMs": 57780,
+      "en": "the night sky won't appear much brighter than it already is.",
+      "zh": "夜空也不会比现在看起来亮多少。",
+      "note": "much 修饰比较级 brighter；than 后的 is 省略了 bright。",
       "vocabs": [
         {
           "word": "it already is",
