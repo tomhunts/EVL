@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3660,
+      "endMs": 3060,
       "en": "You're lucky you don't remember your early childhood.",
       "zh": "不记得自己很小的时候，其实是件幸运的事。",
       "note": "You're lucky 后直接跟一件事，意思是“幸好是这样”。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3660,
-      "endMs": 7440,
+      "startMs": 3540,
+      "endMs": 6880,
       "en": "Your earliest memories will typically be from around the age of three.",
       "zh": "你最早的记忆通常来自三岁左右。",
       "note": "around 修饰年龄，说明三岁只是大致范围。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 7440,
-      "endMs": 11439,
+      "startMs": 7300,
+      "endMs": 10920,
       "en": "Even though you likely formed memories before then, you can't access them.",
       "zh": "虽然在那之前你很可能已经形成了记忆，但现在却无法把它们调出来。",
       "note": "even though 引出让步；access 原本可指读取资料，这里指提取记忆。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 11439,
-      "endMs": 12439,
+      "startMs": 11380,
+      "endMs": 11580,
       "en": "Why?",
       "zh": "为什么呢？",
       "note": "单独用 Why 可以把上一句的现象变成接下来要回答的问题。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 12439,
-      "endMs": 16839,
+      "startMs": 12260,
+      "endMs": 16760,
       "en": "Long-term memories are like paths in a forest, created by repeated footsteps that strengthen",
-      "zh": "长期记忆就像森林里的小路，反复走过的脚步把它踩得",
+      "zh": "长期记忆就像森林里的小路，由反复走过的脚步形成，不断加固",
       "note": "created by 引出比喻中小路是怎么形成的。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 16839,
-      "endMs": 17980,
+      "startMs": 16760,
+      "endMs": 17320,
       "en": "the trail.",
-      "zh": "越来越清晰。",
+      "zh": "这条路径。",
       "note": "the trail 是上一句 strengthen 的宾语；两条字幕合起来才是完整意思。",
       "vocabs": [
         {
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 17980,
-      "endMs": 22199,
+      "startMs": 17820,
+      "endMs": 21760,
       "en": "These paths are formed by nerve cells and accessed via the hippocampus.",
-      "zh": "这些路径由神经细胞形成，要经由海马体才能调取。",
+      "zh": "这些路径由神经细胞形成，并通过海马体来调取。",
       "note": "via 表示经由；formed 和 accessed 都承接同一个 are。",
       "vocabs": [
         {
@@ -111,7 +111,7 @@
     },
     {
       "id": 8,
-      "startMs": 22199,
+      "startMs": 22100,
       "endMs": 25400,
       "en": "One theory is that in early childhood, you have the highest learning rate of your",
       "zh": "有一种理论认为，童年早期是你一生中学习最快的",
@@ -127,7 +127,7 @@
     {
       "id": 9,
       "startMs": 25400,
-      "endMs": 27820,
+      "endMs": 27320,
       "en": "life but your brain is still developing.",
       "zh": "阶段，但这时候大脑还在发育。",
       "note": "still 表示这个过程尚未结束，与前面学得快形成对照。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 27820,
-      "endMs": 34299,
+      "startMs": 27740,
+      "endMs": 33800,
       "en": "New neurons are created and to prevent information overload, brain cells prune excess connections.",
       "zh": "新的神经元不断产生。为了避免信息过载，脑细胞会修剪掉多余的连接。",
       "note": "prune 原指修剪树枝，在这里比喻减少部分神经连接。",
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 34299,
-      "endMs": 38500,
+      "startMs": 34300,
+      "endMs": 37900,
       "en": "The paths are totally redrawn, compromising your earliest memories.",
-      "zh": "这些路径被彻底改画，最早的记忆也就变得难以提取。",
+      "zh": "这些路径被彻底重新绘制，影响了你最早的记忆。",
       "note": "compromising 在这里指影响或损害，并非“作出妥协”。",
       "vocabs": [
         {
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 38500,
-      "endMs": 42380,
+      "startMs": 38360,
+      "endMs": 42080,
       "en": "But losing them is an essential part of rewiring your brain.",
       "zh": "不过，忘掉它们也是大脑重组连接不可缺少的一环。",
       "note": "rewiring 原指重新布线，这里把神经连接比作线路。",
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 42380,
-      "endMs": 47340,
+      "startMs": 42520,
+      "endMs": 46780,
       "en": "However, your new paths grow strong as your hippocampus becomes fully operational.",
-      "zh": "而随着海马体逐渐成熟并发挥作用，新的记忆路径也变得稳固。",
+      "zh": "不过，新的路径逐渐变得牢固，因为你的海马体开始充分发挥功能。",
       "note": "operational 常用于设备或系统，这里借用来讲大脑发育。",
       "vocabs": [
         {
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 47340,
-      "endMs": 50780,
+      "startMs": 47200,
+      "endMs": 50420,
       "en": "And around preschool age, something eventually clicks.",
-      "zh": "到了大约学龄前的阶段，某个变化终于发生了。",
+      "zh": "到了学龄前左右，某些事情终于豁然开朗。",
       "note": "clicks 常指“突然想通”，这里用来比喻几个发展条件逐渐具备后出现变化。",
       "vocabs": [
         {
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 50780,
-      "endMs": 55100,
+      "startMs": 50800,
+      "endMs": 55080,
       "en": "Together with a growing vocabulary and stronger sense of self, you're ready to start making",
-      "zh": "词汇量变大，自我意识也更强了，你开始能够形成",
+      "zh": "随着词汇量增长、自我意识增强，你已经准备好开始形成",
       "note": "growing 和 stronger 分别描述词汇与自我意识的变化。",
       "vocabs": [
         {
@@ -231,10 +231,10 @@
     },
     {
       "id": 16,
-      "startMs": 55100,
-      "endMs": 59460,
+      "startMs": 55080,
+      "endMs": 59520,
       "en": "the memories you'll remember forever, like spending time with family or making your",
-      "zh": "那些可能记一辈子的回忆，比如和家人共度的时光，或交到",
+      "zh": "你会永远记住的回忆，比如与家人共度时光，或交到你的",
       "note": "like 引出例子，making 要接下一条字幕的 first friend。",
       "vocabs": [
         {
@@ -246,10 +246,10 @@
     },
     {
       "id": 17,
-      "startMs": 59460,
-      "endMs": 60460,
+      "startMs": 59520,
+      "endMs": 60280,
       "en": "first friend.",
-      "zh": "人生中的第一个朋友。",
+      "zh": "第一个朋友。",
       "note": "making your first friend 连起来指“交到第一个朋友”，不按 make 的字面意思翻。",
       "vocabs": [
         {
