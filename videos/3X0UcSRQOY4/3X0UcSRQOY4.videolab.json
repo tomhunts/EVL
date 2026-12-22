@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 4000,
+      "startMs": 560,
+      "endMs": 3700,
       "en": "Something in your kitchen could save millions of lives.",
       "zh": "你厨房里的某样东西，可能救下数百万人的性命。",
       "note": "could 表示潜在效果，并非已经挽救了这么多人。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 4100,
-      "endMs": 8760,
+      "startMs": 4160,
+      "endMs": 8480,
       "en": "Take stock cubes. These are found in over 90% of homes in many West African countries,",
       "zh": "拿浓汤块来说。在西非许多国家，超过九成的家庭都有这种调味块。",
       "note": "Take X 是提出例子的口语用法；stock 在这里指用于烹调的高汤，不是股票。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 8780,
-      "endMs": 13240,
+      "startMs": 8860,
+      "endMs": 13000,
       "en": "and some are already fortified with micronutrients to give a boost to simple meals.",
       "zh": "有些浓汤块已经添加了微量营养素，能让家常饭菜更有营养。",
       "note": "be fortified with 强调用何种营养素做强化；give a boost to 指给某物带来提升。",
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 13340,
-      "endMs": 17140,
+      "startMs": 13400,
+      "endMs": 16800,
       "en": "But fortifying them with more would save tens of thousands of lives.",
-      "zh": "如果再给浓汤块补充更多微量营养素，就可能挽救数万人的生命。",
+      "zh": "但添加更多这样的微量营养素，就能挽救数万人的生命。",
       "note": "them 指浓汤块，more 省略了前文已提过的 micronutrients；这是影片给出的潜在估计。",
       "vocabs": [
         {
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 17340,
-      "endMs": 20180,
+      "startMs": 17440,
+      "endMs": 19920,
       "en": "And while most of the planet already eats fortified salt,",
-      "zh": "如今，世界上大多数人已经在食用营养强化盐；",
+      "zh": "而且，虽然世界上大多数人已经在食用营养强化盐，",
       "note": "while 在这里先交代已有的普及基础，并非单纯表示两个动作同时发生。",
       "vocabs": [
         {
@@ -81,7 +81,7 @@
     },
     {
       "id": 6,
-      "startMs": 20300,
+      "startMs": 20200,
       "endMs": 23620,
       "en": "adding folic acid could prevent hundreds of thousands of birth defects.",
       "zh": "如果再加入叶酸，可能预防数十万例出生缺陷。",
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 23620,
-      "endMs": 29820,
+      "startMs": 23940,
+      "endMs": 29580,
       "en": "But there are challenges. We're already adding iron to food, which helps to fight anemia-related maternal deaths,",
-      "zh": "但这并不容易。我们已经在一些食品中添加铁，有助于减少孕产妇因贫血相关原因死亡。",
+      "zh": "但也存在挑战。我们已经在食品中添加铁，有助于减少贫血相关的孕产妇死亡，",
       "note": "anemia-related 是复合形容词，强调相关，并不把所有相关病例都归为单一病因。",
       "vocabs": [
         {
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 29880,
-      "endMs": 32800,
+      "startMs": 29580,
+      "endMs": 32540,
       "en": "but we need innovations to help the body absorb it better,",
       "zh": "但还需要新办法，让身体更好地吸收铁，",
       "note": "it 指上句的铁；help 后接不带 to 的动词原形 absorb。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 32860,
-      "endMs": 36600,
+      "startMs": 32840,
+      "endMs": 36340,
       "en": "like letting the iron hitch a ride to your gut on tiny protein fibers.",
       "zh": "比如让铁搭上微小的蛋白质纤维，顺路进入肠道。",
       "note": "把铁写成搭便车的乘客，on 后写载体，to 后写目的地；这是示例技术，并非家庭操作建议。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 36740,
-      "endMs": 42140,
+      "startMs": 36820,
+      "endMs": 41860,
       "en": "And despite progress, some nutrient deficiencies are making a comeback, even in wealthy countries.",
       "zh": "尽管已有进展，一些营养素缺乏问题正在卷土重来，连富裕国家也不例外。",
       "note": "这个搭配常用于流行事物回归，这里描述坏问题再现，意思并不是好转。",
@@ -157,9 +157,9 @@
     {
       "id": 11,
       "startMs": 42340,
-      "endMs": 46640,
+      "endMs": 46580,
       "en": "With rising CO2 levels projected to lower the nutritional value of staple foods",
-      "zh": "据预测，二氧化碳浓度持续升高，会降低主食的营养价值；",
+      "zh": "随着二氧化碳水平升高，预计主食营养价值会下降，",
       "note": "projected 是过去分词，与 with 搭出背景；这表示预测，不是对所有主食的已观察结论。",
       "vocabs": [
         {
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 46640,
-      "endMs": 49340,
+      "startMs": 46580,
+      "endMs": 49080,
       "en": "and conflict leaving millions dependent on aid,",
-      "zh": "而冲突让数以百万计的人不得不依赖援助。",
+      "zh": "而冲突使数以百万计的人依赖援助，",
       "note": "leave + 人 + 形容词写出了某事造成的结果，dependent 后接介词 on。",
       "vocabs": [
         {
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 49400,
-      "endMs": 52340,
+      "startMs": 49340,
+      "endMs": 52240,
       "en": "a nutritional safety net has never been more important.",
-      "zh": "在这样的背景下，保障基本营养的机制从未如此重要。",
+      "zh": "营养安全网从未如此重要。",
       "note": "safety net 比喻人遇到困难时能够兜底的支持；has never been more important 是强调现在特别重要。",
       "vocabs": [
         {
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 52340,
-      "endMs": 57400,
+      "startMs": 52820,
+      "endMs": 57340,
       "en": "For all of this to work, we'll also need to start rolling out technology like rapid test kits",
       "zh": "要让这些措施奏效，还得开始推广快速检测试剂盒等技术，",
       "note": "roll out 强调从试点或准备走向部署，不等于刚发明出来。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 57400,
-      "endMs": 61020,
+      "startMs": 57340,
+      "endMs": 60740,
       "en": "that makes checking micronutrient levels cheaper and easier.",
       "zh": "让检测微量营养素含量变得更便宜、更方便。",
       "note": "make + 宾语 + 比较级：把 checking ... 这项检测工作变得更便宜、更容易。",
@@ -232,9 +232,9 @@
     {
       "id": 16,
       "startMs": 61260,
-      "endMs": 65700,
+      "endMs": 65480,
       "en": "If we improve what we're already doing at every step, while expanding to more foods,",
-      "zh": "如果我们把目前已有的措施逐步做好，同时把营养强化推广到更多食物，",
+      "zh": "如果我们在每一步都改进已经在做的工作，同时将其推广到更多食品，",
       "note": "while expanding 与 improve 平行发生，这里的 while 表示同时推进，并非转折。",
       "vocabs": [
         {
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 65780,
-      "endMs": 69600,
+      "startMs": 65800,
+      "endMs": 69300,
       "en": "we can give more people the chance to live healthier, fuller lives.",
       "zh": "就能让更多人有机会活得更健康、过得更充实。",
       "note": "fuller 在此指生活更充实，不是吃得更饱；give someone the chance to do 表示让人获得做某事的机会。",
