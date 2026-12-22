@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3000,
+      "endMs": 3020,
       "en": "There are zombie proteins in your brain.",
-      "zh": "大脑里有会把其他蛋白带偏的“僵尸蛋白”。",
+      "zh": "你的大脑里有僵尸蛋白。",
       "note": "zombie 在这里是比喻，指特定蛋白的异常构象，不表示每个人的大脑里都有致病朊病毒。",
       "vocabs": [
         {
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 6000,
+      "startMs": 3560,
+      "endMs": 5840,
       "en": "Every prion starts as a normal protein,",
-      "zh": "朊病毒源于一种原本正常的蛋白质，",
+      "zh": "每一个朊病毒一开始都是正常的蛋白质，",
       "note": "prion 中文通称朊病毒，但它不是通常所说的、带有核酸的病毒。",
       "vocabs": [
         {
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 6000,
-      "endMs": 9000,
+      "startMs": 6140,
+      "endMs": 9320,
       "en": "folded into a neat 3D shape and quietly doing its job.",
       "zh": "它折叠成规整的三维结构，静静地执行自己的工作。",
       "note": "fold into 描述形成某种构象；neat 在这里是规整，不是酷。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 9000,
-      "endMs": 13000,
+      "startMs": 9720,
+      "endMs": 13060,
       "en": "But sometimes it can misfold and become a tiny zombie,",
       "zh": "但有时它会折叠出错，变成一个微小的“僵尸”，",
       "note": "前缀 mis- 表错误；这里仅描述分子构象变化。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 13000,
-      "endMs": 16000,
+      "startMs": 13380,
+      "endMs": 16160,
       "en": "recruiting other healthy proteins by bumping into them",
-      "zh": "碰到其他正常蛋白，就像把它们也招入了自己的队伍，",
+      "zh": "通过与其他健康蛋白相碰，把它们招入自己的队伍，",
       "note": "bump into 字面是碰到，口语也指偶遇。recruit 是原片延续的拟人化。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 16000,
-      "endMs": 18000,
+      "startMs": 16160,
+      "endMs": 18240,
       "en": "and forcing them to copy its twisted shape.",
-      "zh": "还让它们照着自己的异常形状变过去。",
+      "zh": "并迫使它们复制自身扭曲的形状。",
       "note": "copy 在这里是模仿构象，不是复制一段基因。",
       "vocabs": [
         {
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 18000,
-      "endMs": 22000,
+      "startMs": 18720,
+      "endMs": 22260,
       "en": "This infectious chain reaction creates clumps of junk proteins",
-      "zh": "这种能让错误折叠继续下去的连锁反应，会使异常蛋白聚成一团团，",
+      "zh": "这种具有传染性的连锁反应产生一团团垃圾蛋白，",
       "note": "每一步都可能带动下一步。这里讲蛋白之间的构象变化，不是在描述人际接触中的传播。",
       "vocabs": [
         {
@@ -111,10 +111,10 @@
     },
     {
       "id": 8,
-      "startMs": 22000,
-      "endMs": 25000,
+      "startMs": 22260,
+      "endMs": 25340,
       "en": "that kill healthy cells and cause various diseases.",
-      "zh": "继而损伤甚至杀死健康细胞，引起不同疾病。",
+      "zh": "杀死健康细胞并引起各种疾病。",
       "note": "that 指上一条的蛋白团块，补充说明它们可能造成的伤害。",
       "vocabs": [
         {
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 25000,
-      "endMs": 29000,
+      "startMs": 25880,
+      "endMs": 29620,
       "en": "Although prion diseases are rare, they are extremely hard to treat.",
       "zh": "朊病毒病虽然罕见，却极难治疗。",
       "note": "Although 先承认罕见，再转向难治。hard to treat 不代表可以从科普片推导出治疗办法。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 29000,
-      "endMs": 34000,
+      "startMs": 29620,
+      "endMs": 34380,
       "en": "To deactivate and kill prions, you need to break the bonds inside of them,",
-      "zh": "要让朊病毒失去活性，得破坏维持其结构的相互作用，",
+      "zh": "要使朊病毒失去活性并杀死它们，就需要打断它们内部的键，",
       "note": "deactivate 是让它不再保持相应活性；原片的 kill 是口语，不表示蛋白本身是活物。",
       "vocabs": [
         {
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 34000,
-      "endMs": 38000,
+      "startMs": 34580,
+      "endMs": 38140,
       "en": "for example, by exposing them to extreme conditions like high temperatures",
-      "zh": "比如让它经历高温之类的极端条件，",
+      "zh": "例如让它们暴露于高温等极端条件下，",
       "note": "这里只是在说明其结构难以破坏，不是消毒或处置指南。",
       "vocabs": [
         {
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 38000,
-      "endMs": 40000,
+      "startMs": 38140,
+      "endMs": 39760,
       "en": "and for a long time.",
       "zh": "而且要持续很长时间。",
       "note": "for 加时长。这个笼统描述不能用来判断特定温度或时间是否有效。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 40000,
-      "endMs": 44000,
+      "startMs": 40220,
+      "endMs": 43880,
       "en": "But because good proteins and bad prions are chemically the same,",
       "zh": "但由于正常蛋白和异常朊蛋白在化学组成上相同，",
       "note": "重点是同一种蛋白的构象不同，而不是说所有正常蛋白和所有异常蛋白的组成相同。",
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 44000,
-      "endMs": 48000,
+      "startMs": 44200,
+      "endMs": 48140,
       "en": "any treatment that targets bad prions will also hit good proteins,",
-      "zh": "针对异常朊蛋白的处理，也可能伤及正常蛋白，",
+      "zh": "任何针对异常朊病毒的治疗都会同时影响正常蛋白，",
       "note": "target 作动词表示以某一目标为对象。这里讲治疗难在选择性，不能当作所有未来方法必然失败的结论。",
       "vocabs": [
         {
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 48000,
-      "endMs": 51000,
+      "startMs": 48580,
+      "endMs": 51180,
       "en": "as well as innocent healthy cells in the surrounding tissue.",
       "zh": "以及周围组织里原本健康的细胞。",
       "note": "surrounding 指邻近区域；原片用 innocent 拟人化地强调细胞受到波及。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 51000,
-      "endMs": 57000,
+      "startMs": 51640,
+      "endMs": 57060,
       "en": "Yet, as scary as they are, prions show us that information can be stored in shape alone.",
       "zh": "不过它们虽然可怕，却也让我们看到，光是形状就能承载信息。",
       "note": "alone 表仅凭构象；这里的“信息”指蛋白形状能影响与之接触的蛋白。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 57000,
-      "endMs": 60000,
+      "startMs": 57060,
+      "endMs": 60140,
       "en": "This could help us better understand other brain diseases",
       "zh": "这或许能帮助我们更深入地理解其他脑部疾病，",
       "note": "could 留出可能性；better 放在 understand 前修饰理解的程度。",
@@ -261,10 +261,10 @@
     },
     {
       "id": 18,
-      "startMs": 60000,
-      "endMs": 63000,
+      "startMs": 60140,
+      "endMs": 63520,
       "en": "where proteins misfold and spread just like prions,",
-      "zh": "在那些疾病中，有些蛋白也会出错，并呈现出类似朊蛋白的传播现象，",
+      "zh": "在这些疾病中，蛋白质会像朊病毒一样错误折叠并传播，",
       "note": "类朊蛋白现象是研究中的比较，不等于患者会通过日常接触传染他人。",
       "vocabs": [
         {
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 63000,
-      "endMs": 66000,
+      "startMs": 63960,
+      "endMs": 65800,
       "en": "like Alzheimer's or Parkinson's.",
       "zh": "例如阿尔茨海默病和帕金森病。",
       "note": "两种病名的口语说法常省略 disease；影片是在作机理类比，不是把两者等同于朊病毒病。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 66000,
-      "endMs": 71000,
+      "startMs": 66200,
+      "endMs": 71020,
       "en": "So these zombie proteins might just be what reshapes the future of neuroscience.",
       "zh": "所以，这些“僵尸蛋白”说不定会重塑神经科学的未来。",
       "note": "reshape 呼应整部短片的 shape；might just be 保留推测意味。",
