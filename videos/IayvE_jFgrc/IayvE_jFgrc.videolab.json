@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3000,
+      "endMs": 2820,
       "en": "Earth's magnetic field is definitely going to flip.",
-      "zh": "地球的磁场将来还会发生反转。",
+      "zh": "地球的磁场一定会发生反转。",
       "note": "flip 指极性反转，不是地球转轴翻转；历史上发生过，并不表示近期必然会发生。",
       "vocabs": [
         {
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 7000,
+      "startMs": 3040,
+      "endMs": 7260,
       "en": "In Earth's 4.5 billion year history, the magnetic field has flipped many times.",
       "zh": "在地球约 45 亿年的历史中，磁场已经多次反转。",
       "note": "现在完成时把过去多次发生的事情和现在联系起来。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 7000,
-      "endMs": 10000,
+      "startMs": 7700,
+      "endMs": 9580,
       "en": "So, how do we know a flip is going to happen?",
       "zh": "那么，我们怎么知道反转会发生呢？",
       "note": "going to 引出预期；古地磁记录能说明反转曾发生，但不能为下一次确定日期。",
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 10000,
-      "endMs": 13000,
+      "startMs": 10120,
+      "endMs": 12620,
       "en": "First, the magnetic field weakens by about 90%.",
-      "zh": "首先，磁场强度可能降到原来的约一成。",
+      "zh": "首先，磁场强度会减弱约百分之九十。",
       "note": "by 引出变化幅度，不是剩余比例；不同反转时的强度变化不完全相同。",
       "vocabs": [
         {
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 13000,
-      "endMs": 16000,
+      "startMs": 12620,
+      "endMs": 15980,
       "en": "For us humans, this phase is much more dramatic than the actual flip.",
-      "zh": "对人类来说，磁场减弱的阶段可能比反转本身更显著。",
+      "zh": "对我们人类而言，这一阶段比实际反转本身更为剧烈。",
       "note": "形容词比较级引出对比；这是对潜在影响的侧重，不是灾害预测。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 16000,
-      "endMs": 20000,
+      "startMs": 16320,
+      "endMs": 19800,
       "en": "A weaker magnetic field means less protection from harmful space radiation.",
-      "zh": "磁场减弱，就意味着它挡住的部分有害太空辐射会减少。",
+      "zh": "磁场更弱意味着针对有害太空辐射的防护更少。",
       "note": "protection from 表示抵御某物；地磁场和大气发挥的防护作用不同。",
       "vocabs": [
         {
@@ -96,68 +96,68 @@
     },
     {
       "id": 7,
-      "startMs": 20000,
-      "endMs": 23000,
-      "en": "[Science clarification] Weaker shielding can affect satellites.",
-      "zh": "【科学说明】屏蔽减弱可能影响卫星。",
-      "note": "can 介绍可能性，并不保证每一颗卫星都会出问题。",
+      "startMs": 20320,
+      "endMs": 22860,
+      "en": "Communication satellites in higher orbits start to fail.",
+      "zh": "在较高轨道上的通信卫星开始失灵。",
+      "note": "in higher orbits 表示在更高的轨道。此句是片中推演，不等于真实反转会让所有卫星失灵；NASA 指出磁场减弱并非消失。",
       "vocabs": [
         {
-          "word": "can affect satellites",
-          "meaning": "可能影响卫星",
-          "example": "Space weather can affect satellites."
+          "word": "in higher orbits",
+          "meaning": "位于较高的轨道",
+          "example": "Some satellites operate in higher orbits."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 23000,
-      "endMs": 28000,
-      "en": "It would not automatically shut down GPS, banking or the internet.",
-      "zh": "但这不会自动意味着 GPS、银行业务或互联网停摆。",
-      "note": "automatically 在此否定必然的因果关系；系统影响还取决于具体暴露和防护。",
+      "startMs": 23360,
+      "endMs": 27700,
+      "en": "GPS, banking and the stock exchange won't work anymore and the internet would be disrupted.",
+      "zh": "GPS、银行业务和证券交易所将无法正常运作，互联网也会受到干扰。",
+      "note": "would be disrupted 表示将受到干扰。原片在这里作了强断言；地磁反转并不能必然推出所有这些系统停摆，实际影响取决于空间天气、系统暴露和防护措施。",
       "vocabs": [
         {
-          "word": "would not automatically shut down",
-          "meaning": "不会自动导致……停摆",
-          "example": "A local outage would not automatically shut down the whole network."
+          "word": "would be disrupted",
+          "meaning": "将受到干扰",
+          "example": "The service would be disrupted by a long outage."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 28000,
-      "endMs": 32000,
-      "en": "[Health clarification] The atmosphere still protects us; a rise in skin cancer isn't established.",
-      "zh": "【健康说明】大气仍能提供防护；没有证实磁场反转会提高皮肤癌风险。",
-      "note": "established 在此指有证据支持，而不是创立或设立。NASA 资料区分地磁和大气的防护作用。",
+      "startMs": 28400,
+      "endMs": 30500,
+      "en": "On Earth, the probability of skin cancer increases",
+      "zh": "在地球上，患皮肤癌的概率会上升，",
+      "note": "probability of 指某事发生的概率。此句忠实记录原片的说法，并不代表医学事实：NASA 指出反转期间大气和磁层仍发挥防护作用，尚无证据确认地磁反转会提高皮肤癌风险；参见 https://science.nasa.gov/earth/climate-change/flip-flop-why-variations-in-earths-magnetic-field-arent-causing-todays-climate-change/ 。",
       "vocabs": [
         {
-          "word": "isn't established",
-          "meaning": "尚未证实",
-          "example": "That connection isn't established by the available data."
+          "word": "the probability of",
+          "meaning": "……的概率",
+          "example": "The probability of rain increases in the afternoon."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 32000,
-      "endMs": 35000,
-      "en": "Animals that use magnetic cues may have trouble navigating.",
-      "zh": "借磁场线索定位的动物，可能会更难辨认方向。",
-      "note": "have trouble 后通常接动名词；影响因物种等条件而异。",
+      "startMs": 30500,
+      "endMs": 35180,
+      "en": "and the internal compass of animals whose navigation depends on the magnetic field is impaired.",
+      "zh": "而依靠磁场导航的动物，它们的内在指南针也会受损。",
+      "note": "whose 引导定语从句，修饰 animals；be impaired 表示能力受到损害。不同物种的实际影响各异。",
       "vocabs": [
         {
-          "word": "may have trouble navigating",
-          "meaning": "可能难以辨认方向",
-          "example": "New drivers may have trouble navigating the city centre."
+          "word": "is impaired",
+          "meaning": "受到损害；功能受影响",
+          "example": "The device's performance is impaired by extreme temperatures."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 35000,
-      "endMs": 40000,
+      "startMs": 35720,
+      "endMs": 40220,
       "en": "This process can last several thousand years until magnetic north has become south and vice versa.",
       "zh": "过程可能持续数千年，直到磁北变成磁南、磁南变成磁北。",
       "note": "用来简洁表达相反方向的同一关系；反转时长依事件而异。",
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 40000,
-      "endMs": 44000,
+      "startMs": 40640,
+      "endMs": 44560,
       "en": "It's not a doomsday scenario, but it's certainly a possibility that we need to be aware of.",
-      "zh": "这不是世界末日，但确实值得了解。",
+      "zh": "这并非世界末日的情景，但确实是一种我们需要关注的可能性。",
       "note": "scenario 指设想的情景；USGS 未发现大灭绝和地磁反转相关。",
       "vocabs": [
         {
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 44000,
-      "endMs": 48000,
+      "startMs": 44880,
+      "endMs": 48500,
       "en": "The good news, after every flip, the magnetic field stabilizes again.",
       "zh": "好消息是，每次反转之后，磁场会重新稳定下来。",
       "note": "stabilize 是动词，again 指恢复一个之前的状态。",
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 48000,
-      "endMs": 52000,
+      "startMs": 49020,
+      "endMs": 52280,
       "en": "In the past, there was a magnetic pole flip about every 300,000 years,",
-      "zh": "按片中的说法，过去平均约每三十万年出现一次磁极反转，",
+      "zh": "过去，磁极约每三十万年发生一次反转，",
       "note": "这是平均量级，不是固定周期；不同地质阶段相差很大。",
       "vocabs": [
         {
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 52000,
-      "endMs": 55000,
+      "startMs": 52280,
+      "endMs": 55380,
       "en": "and the last flip occurred 780,000 years ago.",
       "zh": "最近一次大约在七十八万年前。",
       "note": "occur 是“发生”而不是“导致”，可直接接事件发生的时间。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 55000,
-      "endMs": 58000,
+      "startMs": 55680,
+      "endMs": 58680,
       "en": "Although we don't know exactly when it will happen, we know that.",
       "zh": "我们虽然不知道它究竟什么时候发生，但我们知道……",
       "note": "exactly 修饰 when，引出具体时间尚不确定；末句回接短片开头。",
