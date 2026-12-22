@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 5280,
+      "endMs": 5140,
       "en": "Do we all see the same colors? It depends. Do we mean color before or after we see it?",
-      "zh": "我们看到的颜色都一样吗？这得看情况：你说的是光进入眼睛之前，还是我们看见之后的颜色？",
+      "zh": "我们看到的颜色都一样吗？这得看情况。我们指的是看到之前，还是看到之后的颜色？",
       "note": "这里先不急着给是或否，而是把“颜色”分成外在的光和主观感知。",
       "vocabs": [
         {
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 5280,
-      "endMs": 10000,
+      "startMs": 5440,
+      "endMs": 9860,
       "en": "Before we see it, color is basically light, a bunch of photons with different wavelengths.",
       "zh": "在被我们看见以前，颜色说到底是光，也就是许多波长不同的光子。",
       "note": "a bunch of 是口语里的“一大堆”；后面的内容解释这里的 light 指什么。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 10000,
-      "endMs": 13359,
+      "startMs": 10220,
+      "endMs": 13440,
       "en": "When light shines on an object, the photons bump into its atoms and,",
       "zh": "光照到物体上时，光子会遇到物体里的原子，并且",
       "note": "its 指的是物体，下一条接着说光子可能发生的变化。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 13359,
-      "endMs": 17359,
+      "startMs": 13560,
+      "endMs": 17260,
       "en": "depending on their wavelengths, either get absorbed, transmitted, or bounce off.",
       "zh": "根据波长不同被吸收、穿过物体，或者被反射。",
       "note": "either … or 在这里列出三种结果；get absorbed 是口语中常见的被动表达。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 17359,
-      "endMs": 22320,
+      "startMs": 17620,
+      "endMs": 22380,
       "en": "The wavelengths we receive are the same, but how we perceive them is different and starts",
       "zh": "我们接收到的波长相同，但对它们的感受不同。这个感知过程从",
       "note": "how we perceive them 强调大脑如何处理同样的输入。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 22320,
-      "endMs": 27199,
+      "startMs": 22380,
+      "endMs": 27040,
       "en": "in the back of your eyeballs. A thin layer of light-sensitive cells act like radio antennas.",
       "zh": "眼球后部开始。那里有一薄层感光细胞，作用就像无线电天线。",
       "note": "light 和 sensitive 用连字符连成复合形容词，共同修饰 cells。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 27199,
-      "endMs": 31119,
+      "startMs": 27400,
+      "endMs": 31120,
       "en": "Roughly speaking, there are three types of these cells, which are tuned into the stations for red,",
       "zh": "粗略来说，这些细胞有三种，像是分别调到了接收红色、",
       "note": "把视锥细胞比作调到不同电台的接收器，帮助理解它们对不同范围的光有偏好。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 31119,
-      "endMs": 35519,
+      "startMs": 31280,
+      "endMs": 35440,
       "en": "green, and blue. When they detect a photon in their bandwidth, they send a signal to the brain,",
       "zh": "绿色和蓝色的频道。它们探测到自己波段内的光子时，就会向大脑发出信号，",
       "note": "三类视锥细胞的敏感范围相互重叠；红绿蓝是视频用来打比方的近似说法。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 35519,
-      "endMs": 38719,
+      "startMs": 35800,
+      "endMs": 38480,
       "en": "where it's translated into your very own version of that color.",
       "zh": "大脑再把信号解读成你自己感受到的那种颜色。",
       "note": "very 放在 own 前加强“独有”，这里说的是个人的感受。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 38719,
-      "endMs": 42079,
+      "startMs": 38900,
+      "endMs": 42060,
       "en": "Every brain has to come up independently with how it renders each of the roughly",
-      "zh": "对于人类能看到的大约",
+      "zh": "每个大脑都必须独立决定如何呈现人类能看到的大约",
       "note": "come up with 可加方法、解释或办法；independently 插在短语中间。",
       "vocabs": [
         {
@@ -156,11 +156,11 @@
     },
     {
       "id": 11,
-      "startMs": 42079,
-      "endMs": 46320,
+      "startMs": 42060,
+      "endMs": 46280,
       "en": "one million colors humans can see. As soon as we try to describe how they look, feel,",
-      "zh": "一百万种颜色，每个大脑都得独立决定怎么呈现。一旦我们试着描述它们在自己看来是什么样、有什么感觉、",
-      "note": "roughly 修饰下一条的 one million，表明给出的是估计而非精确数量。",
+      "zh": "一百万种颜色中的每一种。一旦我们试着描述它们看起来怎么样、感觉如何，",
+      "note": "前一条的 roughly 修饰这里的 one million，说明是估计数。As soon as 引出后面的情况。",
       "vocabs": [
         {
           "word": "As soon as",
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 46320,
-      "endMs": 50480,
+      "startMs": 46620,
+      "endMs": 50500,
       "en": "or taste to us, the results are pretty different. So even though we have names",
-      "zh": "甚至像什么味道，大家的描述就很不一样。于是，即便我们给",
+      "zh": "或尝起来是什么味道，结果就会大不相同。所以即使我们给",
       "note": "even though 引出让步：有共同的名字，并不代表能够验证有同样的感受。",
       "vocabs": [
         {
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 50480,
-      "endMs": 54399,
+      "startMs": 50500,
+      "endMs": 54320,
       "en": "for some of them, it's unlikely that we all see the exact same set of colors.",
-      "zh": "有些颜色起了同样的名字，也不太可能所有人看到的颜色都一模一样。",
+      "zh": "其中一些颜色起了名字，我们看到的整套颜色也不太可能完全相同。",
       "note": "unlikely 表明说话者在推断，并不是宣称已经直接比较过不同人的主观体验。",
       "vocabs": [
         {
