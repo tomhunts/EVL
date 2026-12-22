@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2480,
+      "endMs": 2420,
       "en": "How does lightning work? Let's slow down time.",
       "zh": "闪电是怎么形成的？我们把时间放慢来看。",
       "note": "slow down time 是叙事说法，意思是像看慢镜头一样观察。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 2480,
-      "endMs": 5560,
+      "startMs": 2700,
+      "endMs": 5360,
       "en": "Inside a thunder cloud, soft hail bumps into snowflakes",
       "zh": "在雷暴云里，软雹会撞上雪花，",
       "note": "bump into 也能指偶遇某人，这里说的是实际碰撞。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 5560,
-      "endMs": 9120,
+      "startMs": 5360,
+      "endMs": 9020,
       "en": "and gets negatively charged by snatching an electron from a snowflake.",
       "zh": "从雪花那里夺走一个电子，自己就带上了负电。",
       "note": "gets charged 表示状态发生变化；by 后说明变化是怎么来的。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 9120,
-      "endMs": 12960,
+      "startMs": 9240,
+      "endMs": 12780,
       "en": "Turbulent winds carry the light snowflakes upwards, leaving the heavier hail below.",
       "zh": "湍急的气流把较轻的雪花带到上方，较重的软雹则留在下面。",
       "note": "leaving 引出前面那件事产生的结果。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 12960,
-      "endMs": 15919,
+      "startMs": 13080,
+      "endMs": 15760,
       "en": "Now the bottom of the cloud has many more electrons than it needs",
-      "zh": "这样，云底就聚集了多余的电子，",
+      "zh": "现在，云层底部的电子远远超过它所需要的数量，",
       "note": "many 修饰可数名词的比较级；needs 是把云拟人化的说法。",
       "vocabs": [
         {
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 15919,
-      "endMs": 17440,
+      "startMs": 16040,
+      "endMs": 17300,
       "en": "and it really wants to get rid of them.",
       "zh": "它很想把这些电子甩掉。",
       "note": "them 回指电子；整句仍把云比作有意图的人。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 17440,
-      "endMs": 19920,
+      "startMs": 17600,
+      "endMs": 19740,
       "en": "An invisible street extends towards the ground.",
       "zh": "一条看不见的路向地面延伸。",
       "note": "towards 表示方向，不保证已经到达。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 19920,
-      "endMs": 22440,
+      "startMs": 20100,
+      "endMs": 22220,
       "en": "A channel of conductive air, called a leader,",
       "zh": "这是一条由可导电空气形成的通道，叫作先导，",
       "note": "conductive 指能够导电；这里说的是放电过程中形成的通道，而非普通空气。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 22440,
-      "endMs": 26839,
+      "startMs": 22720,
+      "endMs": 26520,
       "en": "that scouts for an electron disposal site in small steps, branching occasionally.",
       "zh": "它一小步一小步地前进，寻找可以释放电子的地方，偶尔还会分叉。",
       "note": "branching occasionally 补充前进过程中偶尔发生的事。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 26879,
-      "endMs": 30600,
+      "startMs": 27020,
+      "endMs": 30380,
       "en": "Meanwhile, small electric arms sprout from the positively charged ground,",
-      "zh": "与此同时，带正电的地面伸出一道道小小的放电通道，",
+      "zh": "与此同时，带正电的地面伸出一些小小的电流触手，",
       "note": "sprout 原指植物发芽，视频用它让放电通道的画面更生动。",
       "vocabs": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 30600,
-      "endMs": 31719,
+      "startMs": 30380,
+      "endMs": 31540,
       "en": "reaching for the leader.",
       "zh": "朝先导伸过去。",
       "note": "reaching for 继续解释前一条里的放电通道向哪里伸展。",
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 31719,
-      "endMs": 33480,
+      "startMs": 31980,
+      "endMs": 33300,
       "en": "Their handshake is brutal.",
-      "zh": "它们的这次“握手”可一点也不温柔。",
+      "zh": "它们的这次“握手”非常猛烈。",
       "note": "brutal 强调接触的猛烈程度，在这里不是说有人残暴。",
       "vocabs": [
         {
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 33480,
-      "endMs": 35600,
+      "startMs": 33660,
+      "endMs": 35440,
       "en": "Electrons rush towards the contact point,",
       "zh": "电子冲向接触点，",
       "note": "rush 强调移动快，contact point 指两条通道接触的地方。",
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 35600,
-      "endMs": 38719,
+      "startMs": 35800,
+      "endMs": 38460,
       "en": "creating a plasma highway of 50,000 degrees Celsius",
-      "zh": "形成一条温度达5万摄氏度的等离子体通道，",
+      "zh": "形成一条温度达5万摄氏度的等离子体高速通道，",
       "note": "highway 是比喻；这个温度是视频给出的描述，不代表每一次闪电。",
       "vocabs": [
         {
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 38719,
-      "endMs": 42480,
-      "en": "that runs up the leader into the cloud with one third of the speed of light.",
-      "zh": "它以约三分之一光速沿先导向上，进入云层。",
+      "startMs": 38460,
+      "endMs": 42320,
+      "en": "that runs up the leader into the cloud with one-third of the speed of light.",
+      "zh": "它以三分之一光速沿先导向上，进入云层。",
       "note": "one third 表示分数；runs up 表示沿已经存在的通道向上传播。",
       "vocabs": [
         {
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 42480,
-      "endMs": 45039,
+      "startMs": 42680,
+      "endMs": 44800,
       "en": "This is what we see as a lightning bolt.",
       "zh": "这就是我们看到的那道闪电。",
       "note": "bolt 用来指一次闪电显现出来的那道强光。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 45039,
-      "endMs": 49679,
+      "startMs": 45260,
+      "endMs": 49440,
       "en": "The sudden heat generates a shockwave that we can hear as thunder.",
       "zh": "骤然升高的温度产生冲击波，我们听到的就是雷声。",
       "note": "hear as 表示听到某种现象呈现为哪种声音。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 49679,
-      "endMs": 54439,
+      "startMs": 49820,
+      "endMs": 54180,
       "en": "In a matter of milliseconds, up to five gigajoules of energy are transferred to the ground,",
       "zh": "短短几毫秒内，传到地面的能量可达50亿焦耳，",
       "note": "up to 表示可达的上限，不是每次都达到这个值。",
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 54479,
-      "endMs": 57679,
+      "startMs": 54640,
+      "endMs": 57400,
       "en": "enough to power an average American household for over a month.",
       "zh": "够一个普通美国家庭用一个多月。",
       "note": "enough to power 承上表示这些能量足以为家庭供电。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 57679,
-      "endMs": 59920,
+      "startMs": 57840,
+      "endMs": 59780,
       "en": "And all of this in just the blink of an eye.",
       "zh": "这一切都只发生在眨眼之间。",
       "note": "这个习语用来强调事情发生得极快。",
