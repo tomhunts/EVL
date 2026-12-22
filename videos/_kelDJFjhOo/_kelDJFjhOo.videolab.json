@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3240,
+      "endMs": 3000,
       "en": "This could be the perfect sofa, according to science.",
-      "zh": "按科学家的说法，这可能就是完美的沙发。",
+      "zh": "从科学角度来说，这可能是完美的沙发。",
       "note": "could be 表示“有可能”，并不是一上来就宣布已经证明。",
       "vocabs": [
         {
@@ -21,7 +21,7 @@
     },
     {
       "id": 2,
-      "startMs": 3240,
+      "startMs": 3540,
       "endMs": 7700,
       "en": "Mathematicians have spent over 50 years trying to find the magic formula for the sofa with",
       "zh": "数学家花了五十多年，试图找出那个神奇的公式：怎样设计一张沙发，",
@@ -37,7 +37,7 @@
     {
       "id": 3,
       "startMs": 7700,
-      "endMs": 11880,
+      "endMs": 11820,
       "en": "the largest sitting area that can be moved along an L-shaped corridor in one piece without",
       "zh": "让它的坐面尽可能大，而且能整张通过一条 L 形走廊，",
       "note": "that can be moved 引出对沙发的限制；这道题把沙发抽象成平面形状来比面积。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 11880,
-      "endMs": 12880,
+      "startMs": 11820,
+      "endMs": 12400,
       "en": "lifting it.",
       "zh": "还不用把它抬起来。",
       "note": "上一条末尾的 without 介词，后接本条的动名词。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 12880,
-      "endMs": 17839,
+      "startMs": 12660,
+      "endMs": 17080,
       "en": "At first, it sounds like an easily solvable puzzle, but in reality, it's quite complicated.",
       "zh": "一开始好像是道轻松就能解开的题，实际却相当复杂。",
       "note": "solvable 加 -able 表示“能解”；in reality 用来反转开头给人的印象。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 17839,
-      "endMs": 21519,
+      "startMs": 17500,
+      "endMs": 21520,
       "en": "Square or semi-circular sofas can get through the corridor, but they have barely any space",
       "zh": "正方形或半圆形的沙发能通过走廊，但它们几乎没多少",
       "note": "get through 不只是通过考试，这里字面指穿过一段空间。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 21519,
-      "endMs": 22519,
+      "startMs": 21520,
+      "endMs": 21960,
       "en": "to sit.",
       "zh": "能坐的空间。",
       "note": "前面的 space 和这一条的不定式连在一起，意思是可以坐的空间。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 22519,
-      "endMs": 26320,
+      "startMs": 22220,
+      "endMs": 25860,
       "en": "A big rectangular couch has a large sitting area, but it may not fit.",
       "zh": "大号长方形沙发的坐面够大，却不一定能搬过去。",
       "note": "fit 在这里指尺寸和形状能不能通过拐角。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 26320,
-      "endMs": 28839,
+      "startMs": 26180,
+      "endMs": 28580,
       "en": "What about this couch shaped like an old-timey telephone?",
       "zh": "那这张长得像老式电话听筒的沙发呢？",
       "note": "这是非正式的形容词，比 antique 更随意。",
@@ -141,9 +141,9 @@
     },
     {
       "id": 10,
-      "startMs": 28839,
-      "endMs": 32719,
-      "en": "It has a nice big sitting area and can be moved around a right angle corner.",
+      "startMs": 28580,
+      "endMs": 32340,
+      "en": "It has a nice big seating area and can be moved around a right angle corner.",
       "zh": "它有相当大的坐面，还能搬过一个直角拐角。",
       "note": "right angle 是 90 度角；right 不是方向，这里不特指右转。",
       "vocabs": [
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 32719,
-      "endMs": 36799,
+      "startMs": 32740,
+      "endMs": 36800,
       "en": "If you sand off some parts and stretch others, you get an even bigger couch that still fits",
       "zh": "磨掉一些部分，再把另一些部分拉长，就能得到一张更大、但仍能",
       "note": "sand 在这里作动词；sand off 与 stretch 构成一减一增的对比。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 36799,
-      "endMs": 37859,
+      "startMs": 36800,
+      "endMs": 37360,
       "en": "through the corridor.",
       "zh": "通过走廊的沙发。",
       "note": "这段接在 still fits 后，补全“还能从哪儿通过”。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 37859,
-      "endMs": 39719,
+      "startMs": 37780,
+      "endMs": 39460,
       "en": "But is this the very best option?",
       "zh": "但这真是最好的选择吗？",
       "note": "very 放在最高级 best 前，加强“真正最优”的意思。",
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 39719,
-      "endMs": 43600,
+      "startMs": 39900,
+      "endMs": 43620,
       "en": "Well, the sofa problem is one of the unsolved problems of mathematics, and the",
-      "zh": "在影片发布时，搬沙发问题还是一道未解决的数学题，",
+      "zh": "嗯，沙发问题是数学中尚未解决的问题之一，",
       "note": "这里记录的是影片在2024年9月的说法。同年11月，Jineon Baek 的预印本《Optimality of Gerver's Sofa》（arXiv:2411.19826）给出了最优性证明的主张。",
       "vocabs": [
         {
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 43600,
-      "endMs": 47100,
+      "startMs": 43620,
+      "endMs": 46480,
       "en": "exact value of the maximum sitting area is unknown.",
-      "zh": "最大的坐面面积到底是多少，当时还没有定论。",
+      "zh": "最大坐面面积的确切数值尚不清楚。",
       "note": "exact 指严格的值；数学中数值接近与证明最优不是一回事。",
       "vocabs": [
         {
@@ -231,7 +231,7 @@
     },
     {
       "id": 16,
-      "startMs": 47100,
+      "startMs": 47020,
       "endMs": 51200,
       "en": "New computer simulations do suggest this sofa model is very close to having the",
       "zh": "新的计算机模拟确实显示，这种沙发的面积很可能已经接近",
@@ -247,7 +247,7 @@
     {
       "id": 17,
       "startMs": 51200,
-      "endMs": 54400,
+      "endMs": 54140,
       "en": "biggest possible area, but is it the most comfortable?",
       "zh": "理论上的最大值，但它坐起来最舒服吗？",
       "note": "用实际乘坐感反问：面积最大与坐着最舒服是不同的评价目标。",
