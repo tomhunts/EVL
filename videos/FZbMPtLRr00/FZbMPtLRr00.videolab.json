@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 3680,
+      "startMs": 480,
+      "endMs": 3220,
       "en": "Would you fast-forward your life with the push of a button?",
       "zh": "如果按一下按钮就能快进你的人生，你会按吗？",
       "note": "先用 Would you 提出假设选择，再用 with 短语点出条件，适合设计吸引人的开场。",
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 3680,
-      "endMs": 8320,
+      "startMs": 3600,
+      "endMs": 8380,
       "en": "You could skip all the bad and boring stuff, 24 hours to get over a hangover, several days",
-      "zh": "你可以跳过所有糟心又无聊的事，比如熬过一天宿醉，或略过每年好几天的……",
+      "zh": "你可以跳过所有糟心又无聊的事：熬过宿醉的二十四小时，每年好几天的",
       "note": "get over 强调恢复过程结束，宾语还可以是感冒、恐惧或一次挫折。",
       "vocabs": [
         {
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 8320,
-      "endMs": 12080,
+      "startMs": 8380,
+      "endMs": 11600,
       "en": "a year of commuting time, or three years of an entry-level job.",
-      "zh": "……通勤时间，甚至跳过三年的入门级工作。",
+      "zh": "通勤时间，或是三年的初级岗位工作。",
       "note": "entry-level 作前置定语，表示职位适合刚进入某行业的人，不等同于实习。",
       "vocabs": [
         {
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 12080,
-      "endMs": 15780,
+      "startMs": 12000,
+      "endMs": 15660,
       "en": "You also wouldn't have to live through difficult exams or periods of burnout, and",
       "zh": "你也不用硬熬那些难考的考试或身心耗竭的日子，",
       "note": "live through 强调一段经历从开始到结束，常带艰难感；burnout 在这里指持续压力造成的耗竭。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 15780,
-      "endMs": 19559,
+      "startMs": 15660,
+      "endMs": 19360,
       "en": "you could even travel decades into the future to get your hands on new technology",
       "zh": "甚至可以一下跳到几十年后，亲手试试新技术，",
       "note": "get your hands on 比 obtain 更口语，常暗示某物难得、受期待或暂时拿不到。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 19559,
-      "endMs": 21960,
+      "startMs": 19360,
+      "endMs": 21320,
       "en": "and witness groundbreaking discoveries.",
       "zh": "亲眼见证开创性的发现。",
       "note": "groundbreaking 形容开辟新方向的成果，不只是 ordinary 的反义词，而是强调改变了原来的做法或认识。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 21960,
-      "endMs": 25879,
+      "startMs": 21800,
+      "endMs": 25680,
       "en": "But the world still keeps running, and every time you fast-forward, you disconnect",
       "zh": "但世界还在照常运转，你每快进一次，",
       "note": "keep 加动词 -ing 表示动作延续，running 在此不是跑步，而是照常运行。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 25879,
-      "endMs": 27160,
+      "startMs": 25680,
+      "endMs": 26560,
       "en": "from what's happening.",
       "zh": "就会与正在发生的事脱节。",
       "note": "what's happening 是 what is happening 的缩写，整段作 from 的宾语，指当下正在发生的事情。",
@@ -126,10 +126,10 @@
     },
     {
       "id": 9,
-      "startMs": 27160,
-      "endMs": 31960,
-      "en": "Close friends change a lot every seven years, and even faster if you don't maintain them.",
-      "zh": "亲近的朋友每隔七年就会有不少变化；不维系关系的话，变化还会更快。",
+      "startMs": 26840,
+      "endMs": 31860,
+      "en": "Your close friends change a lot every seven years, and even faster if you don't maintain them.",
+      "zh": "你亲近的朋友每七年就会发生很大变化，如果不维系这些关系，变化甚至更快。",
       "note": "这里的 maintain 涉及持续投入，而不是只恢复联系一次。七年是视频里的概括，不宜当成预测个人友情的固定周期。",
       "vocabs": [
         {
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 31960,
-      "endMs": 33280,
+      "startMs": 31900,
+      "endMs": 32800,
       "en": "Habits change too.",
       "zh": "习惯也会变。",
       "note": "too 放在肯定句末，自然把前一句的变化扩展到另一个主语。",
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 33280,
-      "endMs": 37480,
+      "startMs": 33300,
+      "endMs": 37260,
       "en": "It took humans only a few short years to start ordering food by scanning strange symbols",
-      "zh": "短短几年，人们就开始扫着奇怪的符号来点餐，",
+      "zh": "人类只用了短短几年，就开始通过扫描奇怪的符号来点餐，",
       "note": "It took someone only a few years to do something 强调适应之快；奇怪的符号是对二维码的幽默说法。",
       "vocabs": [
         {
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 37480,
-      "endMs": 40079,
+      "startMs": 37260,
+      "endMs": 39320,
       "en": "and doing their best work in their pajamas.",
-      "zh": "穿着睡衣也能拿出最好的工作表现。",
+      "zh": "也开始穿着睡衣完成自己表现最好的工作。",
       "note": "in 加衣着表示穿戴状态；与 working 的反差暗指居家办公，而不是说在家必然效率更高。",
       "vocabs": [
         {
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 40079,
-      "endMs": 43799,
+      "startMs": 39780,
+      "endMs": 42960,
       "en": "Skip far enough ahead, and your job might not even exist.",
       "zh": "跳得够远，你原来的工作可能都不存在了。",
       "note": "句首祈使结构加 and 可领出假设结果。even 落在否定意义上，让结果显得更出人意料。",
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 43799,
-      "endMs": 49079,
+      "startMs": 43460,
+      "endMs": 49040,
       "en": "Around 40% of essential skills will have completely changed by 2030, so skipping",
-      "zh": "到 2030 年，约四成关键技能可能已大变样，所以快进掉……",
+      "zh": "到2030年，约40%的关键技能将已彻底改变，所以跳过",
       "note": "这里是预测，不是已发生的事实。世界经济论坛《2025 年未来就业报告》调查给出的口径是现有技能组合平均约 39% 将改变或过时。",
       "vocabs": [
         {
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 49079,
-      "endMs": 52500,
+      "startMs": 49040,
+      "endMs": 51780,
       "en": "time and training could leave you unemployed.",
-      "zh": "……用来积累经验和接受培训的时间，可能会让你失业。",
+      "zh": "时间和培训可能会让你失业。",
       "note": "leave 加宾语与形容词，表示使某人处在某种状态。unemployed 描述就业状态，不是在评判个人能力。",
       "vocabs": [
         {
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 52500,
-      "endMs": 55840,
+      "startMs": 52340,
+      "endMs": 55300,
       "en": "But you don't need to worry about any of this if you're already very rich.",
       "zh": "不过，如果你已经很有钱，这些事就都不用操心了。",
       "note": "any of this 把前面一串忧虑一起指回来；这是思想实验里的反讽，不是对财富风险的判断。",
@@ -246,10 +246,10 @@
     },
     {
       "id": 17,
-      "startMs": 55840,
-      "endMs": 59960,
+      "startMs": 55460,
+      "endMs": 59900,
       "en": "Having your money managed in stocks and shares can mean each skip forwards grows",
-      "zh": "如果把钱交给别人投资管理，持有股票等资产，那么每快进一次，",
+      "zh": "让资金通过股票和股份进行管理，可能意味着每一次快进都会让",
       "note": "英式口语常把 stocks and shares 连在一起。句中的 can 表示可能性，投资回报不是保证。",
       "vocabs": [
         {
@@ -261,10 +261,10 @@
     },
     {
       "id": 18,
-      "startMs": 59960,
-      "endMs": 63240,
+      "startMs": 59900,
+      "endMs": 62840,
       "en": "your enormous pile while playing your favorite video game.",
-      "zh": "你一边玩最喜欢的游戏，那一大堆钱也可能一边变多。",
+      "zh": "你那一大笔财富增长，而你正在玩自己最喜欢的电子游戏。",
       "note": "pile 本来指一堆实物，这里把财富形容成看得见的钱堆，语气夸张而轻松。",
       "vocabs": [
         {
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 63240,
-      "endMs": 64000,
+      "startMs": 63120,
+      "endMs": 63920,
       "en": "So the question is…",
       "zh": "所以，问题来了……",
       "note": "在口语中常用来引到真正的两难。这里没有把问题说完，呼应影片开头的选择，保留原音的悬念。",
