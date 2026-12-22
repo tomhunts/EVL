@@ -6,10 +6,10 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 400,
-      "endMs": 5839,
+      "startMs": 0,
+      "endMs": 5860,
       "en": "Let's turn up Earth's gravity. Even with a 10% increase, the first thing you notice is that blood",
-      "zh": "假设我们把地球的重力调强。即使只增强 10%，你最先察觉到的也是血液",
+      "zh": "我们把地球的重力调强吧。即使只增强10%，你首先注意到的也是血液",
       "note": "turn up 常说调大音量，这里把重力想象成可调旋钮。注意是突变的思想实验。",
       "vocabs": [
         {
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 5839,
-      "endMs": 10480,
+      "startMs": 5860,
+      "endMs": 10520,
       "en": "gets pulled to your feet, making you dizzy, and for people with weak hearts, the extra strain",
       "zh": "向脚部聚集，让你头晕。对心脏功能较弱的人来说，额外负担",
       "note": "strain 在这里指生理负担；making you dizzy 用现在分词交代后果。",
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 10480,
-      "endMs": 16399,
+      "startMs": 10520,
+      "endMs": 16120,
       "en": "could be fatal. Around the world, full elevator cabins carry 10% more weight and begin falling.",
-      "zh": "甚至可能致命。世界各地满载的电梯轿厢承受的重量会增加 10%，片中设想一些会坠落。",
+      "zh": "可能致命。世界各地，满载的电梯轿厢承受的重量增加10%，开始坠落。",
       "note": "weight 在这里指重力产生的重量，不是质量变多。实际电梯有额定载荷和安全装置，这里不是实际预测。",
       "vocabs": [
         {
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 16399,
-      "endMs": 21199,
+      "startMs": 16580,
+      "endMs": 21220,
       "en": "Old balconies and suspension bridges collapse too, while 12,000 satellites would be dragged",
-      "zh": "老旧的阳台和悬索桥也可能坍塌；影片想象约 1.2 万颗卫星会被拉",
+      "zh": "老旧的阳台和悬索桥也会坍塌，而一万两千颗卫星会被拉",
       "note": "suspension 指用缆索悬吊桥面；while 并列另一场景。卫星数量和后果是影片设定。",
       "vocabs": [
         {
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 21199,
-      "endMs": 26480,
+      "startMs": 21220,
+      "endMs": 26160,
       "en": "into the atmosphere and catch fire. Anyone already in the sky is about to have a bad day.",
       "zh": "进大气层并燃烧。此刻还在空中的人，接下来可不好过。",
       "note": "be about to do 表示马上发生；have a bad day 用轻描淡写的口吻讲严重后果。",
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 26480,
-      "endMs": 31199,
+      "startMs": 26660,
+      "endMs": 31140,
       "en": "Parachutes will open at the wrong time, while high-altitude planes are suddenly overweight",
-      "zh": "降落伞可能在不合适的时机打开；高空飞行的飞机则突然变得太重，",
+      "zh": "降落伞会在错误的时间打开，而高空飞行的飞机突然超重，",
       "note": "while 对照两种飞行场景；overweight 此处说重量超过当时飞行所能承受的范围。",
       "vocabs": [
         {
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 31199,
-      "endMs": 36240,
+      "startMs": 31140,
+      "endMs": 36140,
       "en": "and can't stay airborne. Gravity also pulls the whole atmosphere down on top of us. At sea level,",
-      "zh": "难以继续留在空中。重力也会把整层大气向下压。海平面附近，",
+      "zh": "无法继续留在空中。重力也会把整个大气层压向我们。在海平面处，",
       "note": "stay 后接形容词；at sea level 给下一句的空气状态限定高度。",
       "vocabs": [
         {
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 36240,
-      "endMs": 40799,
+      "startMs": 36520,
+      "endMs": 40660,
       "en": "this means more oxygen to ignite forest fires, and even though you get more in every breath,",
       "zh": "密集的空气能提供更多助燃的氧气；尽管每口气里的氧量变多，",
       "note": "even though 先承认一点，再引出相反的体验；氧气助燃，并非本身替代点火源。",
@@ -126,10 +126,10 @@
     },
     {
       "id": 9,
-      "startMs": 40799,
-      "endMs": 45840,
+      "startMs": 41040,
+      "endMs": 45740,
       "en": "the denser air is harder to breathe. For submarines at 500 meters below sea level,",
-      "zh": "呼吸却会更费力。至于海平面下 500 米处的潜艇，",
+      "zh": "更密集的空气却更难呼吸。对于位于海平面下500米的潜艇，",
       "note": "denser 是 dense 的比较级；harder to breathe 描述示意性的后果，并不是单靠气体密度就能下定论。",
       "vocabs": [
         {
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 45840,
-      "endMs": 52000,
+      "startMs": 46060,
+      "endMs": 51700,
       "en": "the extra pressure is like diving another 50 meters down, making some implode. But wait,",
-      "zh": "额外水压相当于再潜 50 米，片中设想有些潜艇会被向内压瘪。但等等，",
+      "zh": "额外的压力就像再下潜50米，使一些潜艇向内压瘪。但等等，",
       "note": "another 加数量表示额外增加；implode 与 explode 方向相反。50 米是简化等效估计。",
       "vocabs": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 52000,
-      "endMs": 55840,
+      "startMs": 52160,
+      "endMs": 55680,
       "en": "there's more. Catastrophic earthquakes begin to ripple across the Earth,",
       "zh": "还没完。剧烈地震开始在地球各处接连发生，",
       "note": "ripple 原先描述水面波纹，也可比喻冲击扩散；这句仍是影片的情景推演。",
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 55840,
-      "endMs": 60399,
+      "startMs": 56060,
+      "endMs": 60380,
       "en": "as brittle fault lines in the half-molten sandwich of our planet are squeezed a little",
-      "zh": "因为这颗星球被比作半熔融的“三明治”，其中脆性的断层受到更紧的挤压，",
+      "zh": "因为我们星球这个半熔融的“三明治”里的脆性断层被挤压得",
       "note": "fault 是岩体发生相对位移的地质构造；sandwich 是影片对分层结构的比喻，不是严谨结构模型。",
       "vocabs": [
         {
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 60399,
-      "endMs": 65359,
+      "startMs": 60380,
+      "endMs": 65400,
       "en": "tighter and slip. But at least the stronger gravity would put pressure on carbon minerals",
-      "zh": "随后发生滑动。不过，重力增强至少会挤压含碳矿物，",
+      "zh": "更紧一些，随后滑动。但更强的重力至少会给碳矿物施加压力，",
       "note": "at least 在叙述上转向一点好处；put pressure on 既可指物理压力，也可比喻给某人施压。",
       "vocabs": [
         {
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 65359,
-      "endMs": 69125,
+      "startMs": 65400,
+      "endMs": 68420,
       "en": "at shallower depths underground to give us a few more diamonds.",
-      "zh": "在较浅的地下也能达到这种压力，让我们说不定多得到几颗钻石。",
+      "zh": "在更浅的地下施加这种压力，让我们多得到几颗钻石。",
       "note": "a few more 故意用小收益收尾，与前面灾难形成反差。形成钻石还取决于温度、压力和物质条件。",
       "vocabs": [
         {
