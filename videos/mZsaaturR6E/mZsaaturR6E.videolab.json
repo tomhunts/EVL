@@ -6,961 +6,871 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 10000,
-      "en": "The fundamental currency of our universe is energy. It lights our homes, grows our food, powers our computers.",
-      "zh": "能量是宇宙的基本「货币」。它照亮我们的家，让粮食生长，也给电脑供电。",
-      "note": "currency 在此借用交易用语作比喻，强调能量是很多过程共同需要的东西。",
+      "startMs": 800,
+      "endMs": 4400,
+      "en": "The fundamental currency of our universe is energy.",
+      "zh": "我们宇宙的基本通货是能量。",
+      "note": "currency 在这里是比喻，指支撑物理过程的共同量。",
       "vocabs": [
         {
-          "word": "The fundamental currency",
-          "meaning": "最基本的「货币」",
-          "example": "The writer calls trust the fundamental currency of a good partnership."
+          "word": "fundamental",
+          "meaning": "基本的；根本的",
+          "example": "Energy is fundamental to physical processes."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 10000,
-      "endMs": 17000,
-      "en": "We can get it lots of ways, burning fossil fuels, splitting atoms, or sunlight-striking photovoltaics.",
-      "zh": "获取能量有很多途径，比如燃烧化石燃料、原子裂变，或者利用阳光照射光伏装置。",
-      "note": "lots of ways 是口语表达；it 回指 energy，后面列出例子。",
+      "startMs": 5160,
+      "endMs": 9720,
+      "en": "It lights our homes, grows our food, powers our computers.",
+      "zh": "它照亮我们的家，促使食物生长，为计算机供电。",
+      "note": "三个动词并列展示能量的用途。",
       "vocabs": [
         {
-          "word": "We can get it lots of ways",
-          "meaning": "我们可以通过许多方式获得它",
-          "example": "We can get it lots of ways, including through the library's online catalog."
+          "word": "powers",
+          "meaning": "为……供电或提供动力",
+          "example": "The battery powers the device."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 17000,
-      "endMs": 25000,
-      "en": "Different energy sources have different costs and impacts, including air pollution, waste and land use.",
-      "zh": "不同能源的成本和影响各不相同，包括空气污染、废弃物和土地使用。",
-      "note": "costs 与 impacts 并列，前者指代价，后者泛指带来的影响。",
+      "startMs": 10900,
+      "endMs": 17120,
+      "en": "We can get it lots of ways, burning fossil fuels, splitting atoms, or sunlight striking photovoltaics.",
+      "zh": "我们能通过许多方式获得它，例如燃烧化石燃料、原子核裂变，或者阳光照射光伏装置。",
+      "note": "photovoltaics 指光伏技术；原片列举民用发电方式。",
       "vocabs": [
         {
-          "word": "different costs and impacts",
-          "meaning": "不同的成本和影响",
-          "example": "The two layouts have different costs and impacts."
+          "word": "photovoltaics",
+          "meaning": "光伏技术",
+          "example": "Photovoltaics convert sunlight into electricity."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 25000,
-      "endMs": 29000,
-      "en": "Solar power varies with daylight and weather; storage and other sources can help balance supply.",
-      "zh": "太阳能发电随日照和天气而变，储能和其他能源可以帮助平衡供应。",
-      "note": "help 后可直接接动词原形；此处说可以协助平衡，并非保证供应恒定。",
+      "startMs": 17780,
+      "endMs": 19340,
+      "en": "But there's a downside to everything.",
+      "zh": "但一切都有弊端。",
+      "note": "downside 是缺点或不利之处。",
       "vocabs": [
         {
-          "word": "help balance supply",
-          "meaning": "帮助平衡供应",
-          "example": "Regular deliveries help balance supply throughout the week."
+          "word": "downside",
+          "meaning": "弊端；缺点",
+          "example": "Every option has a downside."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 29000,
-      "endMs": 37000,
-      "en": "The Sun is an example of a large natural source of fusion energy.",
-      "zh": "太阳是一处大型的天然聚变能量来源。",
-      "note": "source of 后接产生或提供的东西；natural 在这里与人为控制的情形相区别。",
+      "startMs": 20160,
+      "endMs": 28680,
+      "en": "Fossil fuels are extremely toxic, nuclear waste is, well, nuclear waste, and there are not enough batteries to store sunlight for cloudy days yet.",
+      "zh": "化石燃料毒害极大，核废料嘛，就是核废料，而我们还没有足够的电池来为阴天储存阳光带来的能量。",
+      "note": "原片概括各能源局限；电池储存的是电能转化后的能量而不是阳光，储能发展也早已随时间变化。",
       "vocabs": [
         {
-          "word": "a large natural source",
-          "meaning": "一个大型的天然来源",
-          "example": "The lake is a large natural source of freshwater."
+          "word": "fossil fuels",
+          "meaning": "化石燃料",
+          "example": "Many systems once relied on fossil fuels."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 37000,
-      "endMs": 39000,
-      "en": "Could controlled fusion someday provide electricity on Earth?",
-      "zh": "有朝一日，受控聚变能在地球上提供电力吗？",
-      "note": "someday 是未指定的未来时点；Could 用来询问可能性，不是作出承诺。",
+      "startMs": 28680,
+      "endMs": 33500,
+      "en": "And yet, the Sun seems to have virtually limitless free energy.",
+      "zh": "然而，太阳似乎拥有几乎无限的免费能量。",
+      "note": "virtually 相当于 almost；太阳能仍有寿命、采集成本及定向利用等限制。",
       "vocabs": [
         {
-          "word": "someday provide electricity",
-          "meaning": "有朝一日提供电力",
-          "example": "Could the proposed solar park someday provide electricity for the community center?"
+          "word": "virtually",
+          "meaning": "几乎",
+          "example": "The room was virtually empty."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 49000,
-      "endMs": 55000,
-      "en": "The Sun shines because light atomic nuclei combine, releasing energy.",
-      "zh": "太阳发光，是因为较轻的原子核结合时释放了能量。",
-      "note": "light 此处是「轻的」，不是光；nuclei 是 nucleus 的复数。",
+      "startMs": 34080,
+      "endMs": 38680,
+      "en": "Is there a way we could build a sun on Earth? Can we bottle a star?",
+      "zh": "有没有办法在地球上造出一颗太阳？我们能把一颗恒星装进瓶子吗？",
+      "note": "bottle a star 是对可控民用聚变能源的比喻，不是字面制造恒星。",
       "vocabs": [
         {
-          "word": "light atomic nuclei",
-          "meaning": "较轻的原子核",
-          "example": "The textbook defines light atomic nuclei in its opening chapter."
+          "word": "bottle",
+          "meaning": "把……装入瓶中",
+          "example": "We bottle the drink at the factory."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 55000,
-      "endMs": 61000,
-      "en": "The material inside stars is largely ionized,",
-      "zh": "恒星内部的物质多半已经电离，",
-      "note": "largely 限定比例；这里不表示其中所有物质都处于同一状态。",
+      "startMs": 48640,
+      "endMs": 51460,
+      "en": "The Sun shines because of nuclear fusion.",
+      "zh": "太阳之所以发光，是因为核聚变。",
+      "note": "because of 引出原因；太阳能量主要来自核心核聚变。",
       "vocabs": [
         {
-          "word": "is largely ionized",
-          "meaning": "大部分处于电离状态",
-          "example": "The glossary explains what it means to say that a gas is largely ionized."
+          "word": "nuclear fusion",
+          "meaning": "核聚变",
+          "example": "Nuclear fusion powers the Sun."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 61000,
-      "endMs": 66000,
-      "en": "forming a plasma containing charged nuclei and electrons.",
-      "zh": "形成含有带电原子核和电子的等离子体。",
-      "note": "containing 是分词短语，后置修饰 plasma；forming 则承接上一条，交代结果。",
+      "startMs": 51980,
+      "endMs": 57600,
+      "en": "In a nutshell, fusion is a thermonuclear process, meaning that the ingredients have to be incredibly hot,",
+      "zh": "简而言之，聚变是一个热核过程，也就是说，参与反应的物质必须非常热，",
+      "note": "in a nutshell 表示简而言之；科普讨论恒星和民用聚变过程。",
       "vocabs": [
         {
-          "word": "a plasma containing",
-          "meaning": "含有……的等离子体",
-          "example": "The animation depicts a plasma containing charged particles."
+          "word": "thermonuclear",
+          "meaning": "热核的",
+          "example": "Stars undergo thermonuclear reactions."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 66000,
-      "endMs": 70000,
-      "en": "Since nuclei are all positively charged, they repel each other.",
-      "zh": "由于原子核都带正电，它们会相互排斥。",
-      "note": "repel 是「排斥」，each other 表示相互；这与上一条泛称带电粒子是不同的指代范围。",
+      "startMs": 58020,
+      "endMs": 64960,
+      "en": "so hot that the atoms are stripped of their electrons, making a plasma where nuclei and electrons bounce around freely.",
+      "zh": "热到原子的电子被剥离，形成原子核与电子自由运动的等离子体。",
+      "note": "so...that 表程度与结果；等离子体是包含自由电荷的物质状态。",
       "vocabs": [
         {
-          "word": "they repel each other",
-          "meaning": "它们相互排斥",
-          "example": "The diagram shows that the two magnets repel each other in this arrangement."
+          "word": "plasma",
+          "meaning": "等离子体",
+          "example": "Stars contain hot plasma."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 70000,
-      "endMs": 75000,
-      "en": "Conditions in stars allow some nuclei to get close enough to fuse.",
-      "zh": "恒星里的条件让部分原子核能靠得足够近，从而发生聚变。",
-      "note": "enough 放在 close 后，to fuse 说明达到这一程度时可能发生的结果。",
+      "startMs": 66060,
+      "endMs": 69440,
+      "en": "Since nuclei are all positively charged, they repel each other.",
+      "zh": "由于原子核都带正电，它们彼此排斥。",
+      "note": "repel 指相斥；这是同号电荷的基本物理。",
       "vocabs": [
         {
-          "word": "get close enough to fuse",
-          "meaning": "靠得足够近而发生聚变",
-          "example": "The branches get close enough to touch."
+          "word": "repel",
+          "meaning": "排斥",
+          "example": "Like charges repel each other."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 75000,
-      "endMs": 81000,
-      "en": "Heat and compression both affect how often fusion occurs.",
-      "zh": "热和压缩都会影响聚变发生的频率。",
-      "note": "how often 引导宾语从句，问的是频率，不是持续多久。",
+      "startMs": 70160,
+      "endMs": 74500,
+      "en": "In order to overcome this repulsion, the particles have to be going very, very fast.",
+      "zh": "为了克服这种排斥，粒子必须运动得非常非常快。",
+      "note": "repulsion 指排斥作用；核反应还与量子隧穿等因素有关。",
       "vocabs": [
         {
-          "word": "affect how often",
-          "meaning": "影响……发生的频率",
-          "example": "Class schedules affect how often the room is used."
+          "word": "repulsion",
+          "meaning": "排斥作用",
+          "example": "The model includes electrical repulsion."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 81000,
-      "endMs": 87000,
-      "en": "The Sun's gravity holds its interior at high pressure.",
-      "zh": "太阳自身的引力让它的内部保持高压。",
-      "note": "hold A at B 表示让 A 保持某种状态；its 指太阳。",
+      "startMs": 75060,
+      "endMs": 79800,
+      "en": "In this context, very fast means very hot, millions of degrees.",
+      "zh": "在这里，非常快意味着非常热，达到数百万度。",
+      "note": "in this context 表示在此语境中；温度与粒子热运动相关，实际条件因过程而异。",
       "vocabs": [
         {
-          "word": "holds its interior at high pressure",
-          "meaning": "使其内部维持高压",
-          "example": "The thermostat holds the room at a steady temperature."
+          "word": "in this context",
+          "meaning": "在这种情况下",
+          "example": "In this context, the term has a special meaning."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 87000,
-      "endMs": 95000,
-      "en": "Fusion makes new nuclei and releases energy.",
-      "zh": "聚变会形成新的原子核，并释放能量。",
-      "note": "makes 和 releases 共享主语 Fusion；release 在这里是「释放」，不是发布消息。",
+      "startMs": 81000,
+      "endMs": 82860,
+      "en": "Stars cheat to reach these temperatures.",
+      "zh": "恒星通过一种“作弊”的方式达到这样的温度。",
+      "note": "cheat 为拟人化比喻，非真正违规。",
       "vocabs": [
         {
-          "word": "makes new nuclei and releases energy",
-          "meaning": "形成新的原子核并释放能量",
-          "example": "The paragraph explains how fusion makes new nuclei and releases energy."
+          "word": "cheat",
+          "meaning": "作弊；取巧",
+          "example": "The metaphor suggests stars cheat."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 95000,
-      "endMs": 103000,
-      "en": "Civilian fusion research asks whether that process can one day supply useful energy on Earth.",
-      "zh": "民用聚变研究所问的是：这一过程将来能否在地球上提供可用的能量？",
-      "note": "one day 此处指未来的某一天；whether 引出的句子仍是研究问题。",
+      "startMs": 83440,
+      "endMs": 94040,
+      "en": "They are so massive that the pressure in their cores generates the heat to squeeze the nuclei together until they merge and fuse, creating heavier nuclei and releasing energy in the process.",
+      "zh": "它们的质量如此巨大，核心中的压力产生热量并将原子核挤在一起，直到原子核结合聚变，形成较重的原子核，同时释放能量。",
+      "note": "原片通俗解释恒星内重力、压力及温度；注意是恒星自然过程而非工程操作指南。",
       "vocabs": [
         {
-          "word": "can one day supply useful energy",
-          "meaning": "有朝一日能提供可用能量",
-          "example": "The team asks whether the project can one day supply useful energy."
+          "word": "merge",
+          "meaning": "结合；合并",
+          "example": "The streams merge into a larger flow."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 103000,
-      "endMs": 108000,
-      "en": "A laboratory cannot reproduce the whole environment of a star.",
-      "zh": "实验室无法复制一整颗恒星的环境。",
-      "note": "reproduce 在此意为重现，并不是繁殖；whole 对比完全重现与只研究部分条件。",
+      "startMs": 95060,
+      "endMs": 102100,
+      "en": "It is this energy release that scientists hope to harness in a new generation of power plant, the fusion reactor.",
+      "zh": "科学家希望在新一代发电站，也就是聚变反应堆中利用的，正是这一能量释放。",
+      "note": "it is...that 强调 energy release；harness 指利用某能量。",
       "vocabs": [
         {
-          "word": "reproduce the whole environment",
-          "meaning": "复制整个环境",
-          "example": "A photograph cannot reproduce the whole environment of the gallery."
+          "word": "harness",
+          "meaning": "利用",
+          "example": "We can harness sunlight for electricity."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 108000,
-      "endMs": 113000,
-      "en": "So researchers study controlled conditions in experimental facilities.",
-      "zh": "所以，研究人员会在实验设施里研究受控条件下的情况。",
-      "note": "controlled 作过去分词定语，说明所讨论的条件受控制；本句不涉及实现方式。",
+      "startMs": 102460,
+      "endMs": 112700,
+      "en": "On Earth, it's not feasible to use this brute force method to create fusion, so if we wanted to build a reactor that generates energy from fusion, we have to get clever.",
+      "zh": "在地球上，用这种蛮力方式产生聚变是不现实的，因此如果想建造一个利用聚变发电的反应堆，就必须想更聪明的办法。",
+      "note": "brute force 指恒星重力条件的自然类比；这里讨论民用科研概念，而非反应堆施工步骤。",
       "vocabs": [
         {
-          "word": "study controlled conditions",
-          "meaning": "研究受控条件",
-          "example": "The course explains why researchers study controlled conditions."
+          "word": "feasible",
+          "meaning": "可行的",
+          "example": "The approach may not be feasible."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 113000,
-      "endMs": 119000,
-      "en": "The video describes two broad approaches to confinement.",
-      "zh": "本片介绍了两类主要的约束思路。",
-      "note": "approach to 引出针对某事物的思路；broad 表示是大类而非具体操作。",
+      "startMs": 113500,
+      "endMs": 118020,
+      "en": "To date, scientists have invented two ways of making plasmas hot enough to fuse.",
+      "zh": "截至当时，科学家发明了两种使等离子体足够热、能发生聚变的方法。",
+      "note": "to date 指 2016 年视频发表时期；原片概括两种主要研究路线。",
       "vocabs": [
         {
-          "word": "two broad approaches",
-          "meaning": "两类大体的做法",
-          "example": "The guide outlines two broad approaches to organizing a collection."
+          "word": "to date",
+          "meaning": "截至当时；迄今",
+          "example": "The results to date are promising."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 119000,
-      "endMs": 126000,
-      "en": "One uses magnetic fields to keep hot plasma away from most material surfaces.",
-      "zh": "其中一种利用磁场，让高温等离子体远离大部分材料表面。",
-      "note": "keep A away from B 表示让 A 与 B 保持距离；most 并非 all。",
+      "startMs": 119140,
+      "endMs": 125480,
+      "en": "The first type of reactor uses a magnetic field to squeeze a plasma in a donut-shaped chamber where the reactions take place.",
+      "zh": "第一种反应堆利用磁场约束环状腔室内的等离子体，反应发生在其中。",
+      "note": "donut-shaped 指环形；原片为民用磁约束聚变概念说明，非建造、参数或调试指南。",
       "vocabs": [
         {
-          "word": "away from most material surfaces",
-          "meaning": "远离大部分材料表面",
-          "example": "Keep the labels away from the wet surface."
+          "word": "magnetic field",
+          "meaning": "磁场",
+          "example": "A compass responds to a magnetic field."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 126000,
-      "endMs": 131000,
-      "en": "ITER in France is an international example of a magnetic confinement experiment.",
-      "zh": "位于法国的 ITER，是一个国际合作的磁约束实验例子。",
-      "note": "example of 用来举例；此处说实验的性质，不是在谈电网供电。",
+      "startMs": 126240,
+      "endMs": 137180,
+      "en": "These magnetic confinement reactors, such as the ITER reactor in France, use superconducting electromagnets cooled with liquid helium to within a few degrees of absolute zero,",
+      "zh": "这些磁约束反应堆，例如法国的 ITER 反应堆，采用以液氦冷却到距绝对零度仅数度的超导电磁铁，",
+      "note": "magnetic confinement 为民用聚变研究类别。这里是原片对设施的高层次描述，并非实际建造或运行参数说明。",
       "vocabs": [
         {
-          "word": "an international example",
-          "meaning": "一个国际合作的例子",
-          "example": "The exhibition offers an international example of museum collaboration."
+          "word": "magnetic confinement",
+          "meaning": "磁约束",
+          "example": "Magnetic confinement is a fusion research concept."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 131000,
-      "endMs": 137000,
-      "en": "Its purpose is to study fusion physics and engineering for peaceful energy use.",
-      "zh": "它的目标是研究面向和平能源用途的聚变物理和工程。",
-      "note": "for 在这里指出研究的预期用途，不表示用途已经实现。",
+      "startMs": 137540,
+      "endMs": 141220,
+      "en": "meaning they host some of the biggest temperature gradients in the known universe.",
+      "zh": "也就是说，那里存在已知宇宙中一些最大的温度梯度。",
+      "note": "temperature gradient 指温度随位置变化的程度；原片以极端冷热对比形象说明技术挑战。",
       "vocabs": [
         {
-          "word": "for peaceful energy use",
-          "meaning": "用于和平能源用途",
-          "example": "The report describes a research partnership for peaceful energy use."
+          "word": "temperature gradients",
+          "meaning": "温度梯度",
+          "example": "Temperature gradients drive heat transfer."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 137000,
-      "endMs": 142000,
-      "en": "It is not designed to supply electricity to a grid.",
-      "zh": "它并不是为了向电网供电而设计的。",
-      "note": "be designed to 后接预期功能；否定结构说的是用途，而非整个研究方向的前景。 ITER 项目公开说明：https://www.iter.org/fusion-energy/what-will-iter-do",
+      "startMs": 141560,
+      "endMs": 152640,
+      "en": "The second type, called inertial confinement, uses pulses from superpowered lasers to heat the surface of a pellet of fuel, imploding it, briefly making the fuel hot and dense enough to fuse.",
+      "zh": "第二种称为惯性约束，利用超强激光脉冲加热一个燃料小球的表面，使其内爆，短暂达到足以发生聚变的高温和高密度。",
+      "note": "inertial confinement 是聚变研究路线的名称；原片只作民用能源研究的高层次科普，不扩展任何敏感结构、参数、设计或实验操作。",
       "vocabs": [
         {
-          "word": "is not designed to",
-          "meaning": "不是为了……而设计",
-          "example": "This notebook is not designed to withstand heavy rain."
+          "word": "inertial confinement",
+          "meaning": "惯性约束",
+          "example": "Inertial confinement is studied in fusion research."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 142000,
-      "endMs": 149000,
-      "en": "Another approach is known as inertial confinement.",
-      "zh": "另一类思路叫作惯性约束。",
-      "note": "be known as 引出正式名称，与 be known for 引出出名的原因不同。",
+      "startMs": 153600,
+      "endMs": 160840,
+      "en": "In fact, one of the most powerful lasers in the world is used for fusion experiments at the National Ignition Facility in the US.",
+      "zh": "事实上，美国国家点火装置使用世界上最强大的激光之一进行聚变实验。",
+      "note": "设施名称及排名为 2016 年原片背景描述，不视作当前排名。",
       "vocabs": [
         {
-          "word": "is known as inertial confinement",
-          "meaning": "被称为惯性约束",
-          "example": "The next topic is known as inertial confinement."
+          "word": "fusion experiments",
+          "meaning": "聚变实验",
+          "example": "Fusion experiments investigate physical phenomena."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 149000,
-      "endMs": 153000,
-      "en": "[Scope note] The lesson covers the research goal, not the design or operation of a facility.",
-      "zh": "【范围说明】本课讨论研究目标，不介绍设施的设计或运行。",
-      "note": "cover 在此表示内容涵盖；not 后面列出了本课不涉及的范围。 仅民用能源与进展背景，非逐字字幕。",
+      "startMs": 161620,
+      "endMs": 169080,
+      "en": "These experiments and others like them around the world are today just experiments. Scientists are still developing the technology.",
+      "zh": "这些实验和世界各地类似的实验，在当时都还只是实验。科学家仍在研发这项技术。",
+      "note": "today 指 2016 年发表时；该句描述原片时代的研究状况。",
       "vocabs": [
         {
-          "word": "covers the research goal",
-          "meaning": "讨论研究目标",
-          "example": "The opening paragraph covers the research goal."
+          "word": "developing",
+          "meaning": "研发；发展",
+          "example": "The team is developing new methods."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 153000,
-      "endMs": 155000,
-      "en": "In 2016, the film pointed to an experimental research program",
-      "zh": "2016 年，本片举了一个实验性研究项目的例子，",
-      "note": "point to 在这里表示举出实例，2016 年限定叙述的时间；本条仍可接后文。",
+      "startMs": 170780,
+      "endMs": 177400,
+      "en": "And although they can achieve fusion, right now it costs more energy to do the experiments than they produce in fusion.",
+      "zh": "虽然它们能够实现聚变，但当时做实验消耗的能量仍然比聚变产生的更多。",
+      "note": "although 引导让步；不同研究里程碑中靶丸、装置整体和电站能量收支口径不同，本句为 2016 年历史描述。",
       "vocabs": [
         {
-          "word": "pointed to an experimental research program",
-          "meaning": "提到一个实验性研究项目",
-          "example": "The article pointed to an experimental research program in education."
+          "word": "achieve",
+          "meaning": "实现",
+          "example": "The project aims to achieve its goal."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 155000,
-      "endMs": 162000,
-      "en": "in the United States as an example of experimental fusion research.",
-      "zh": "在美国开展的项目，就是实验性聚变研究的一例。",
-      "note": "an example of 引出例子而非代表全部；本条接续上一条谈到的项目。",
+      "startMs": 177400,
+      "endMs": 181700,
+      "en": "The technology has a long way to go before it's commercially viable.",
+      "zh": "这项技术距离商业可行还很遥远。",
+      "note": "have a long way to go 表示仍需很长过程；commercially viable 指在商业上行得通。",
       "vocabs": [
         {
-          "word": "an example of experimental fusion research",
-          "meaning": "实验性聚变研究的一个例子",
-          "example": "The exhibition includes an example of experimental fusion research."
+          "word": "commercially viable",
+          "meaning": "具有商业可行性",
+          "example": "The design may become commercially viable."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 162000,
-      "endMs": 167000,
-      "en": "Those demonstrations are not electricity-generating power plants.",
-      "zh": "这些验证实验并不是发电厂。",
-      "note": "electricity-generating 是复合定语，强调实际发电；实验成功和电站运行是两回事。",
+      "startMs": 182520,
+      "endMs": 188560,
+      "en": "And maybe it never will be. It might just be impossible to make a viable fusion reactor on Earth.",
+      "zh": "而且也许它永远都不会实现。可能根本不可能在地球上造出可行的聚变反应堆。",
+      "note": "maybe、might 表示原片当时的疑虑，并非结论或现在的技术进展判断。",
       "vocabs": [
         {
-          "word": "electricity-generating power plants",
-          "meaning": "用来发电的电站",
-          "example": "The report distinguishes laboratories from electricity-generating power plants."
+          "word": "viable",
+          "meaning": "可行的",
+          "example": "The researchers considered several viable alternatives."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 167000,
-      "endMs": 171000,
-      "en": "Researchers continue to work on energy gain, reliability and other engineering challenges.",
-      "zh": "研究人员还在攻关能量增益、可靠性等工程问题。",
-      "note": "gain 指增益；这里把它和可靠性并列，提示不能凭一个指标衡量整体。",
+      "startMs": 189260,
+      "endMs": 199420,
+      "en": "But if it gets there, it would be so efficient that a single glass of seawater could be used to produce as much energy as burning a barrel of oil with no waste to speak of.",
+      "zh": "但如果它能走到那一步，效率就会高到一杯海水能够产生与燃烧一桶石油相当的能量，而且几乎没有什么废物可言。",
+      "note": "to speak of 表示值得一提；原片量级示例为假设，不意味着整套聚变系统无废弃物、无成本。",
       "vocabs": [
         {
-          "word": "energy gain, reliability and other engineering challenges",
-          "meaning": "能量增益、可靠性和其他工程难题",
-          "example": "The overview lists energy gain, reliability and other engineering challenges."
+          "word": "to speak of",
+          "meaning": "值得一提的",
+          "example": "There was no delay to speak of."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 171000,
-      "endMs": 178000,
-      "en": "[Research update] A U.S. experiment in 2022 released more fusion energy than the energy delivered to the experimental target.",
-      "zh": "【研究更新】美国一项实验在2022年实现了聚变释能超过输入实验靶的能量。",
-      "note": "delivered to 是后置分词短语；这里对比的是送到实验靶的能量，不是整个设施用电。美国能源部公开研究里程碑说明：https://arpa-e.energy.gov/news-and-events/news-and-insights/significance-achievement-scientific-energy-gain-national-ignition-facility",
+      "startMs": 200120,
+      "endMs": 206280,
+      "en": "This is because fusion reactors would use hydrogen or helium as fuel, and seawater is loaded with hydrogen.",
+      "zh": "这是因为聚变反应堆会用氢或氦作为燃料，而海水富含氢。",
+      "note": "be loaded with 指含有大量；原片说明民用燃料概念，非供应或制备方法。",
       "vocabs": [
         {
-          "word": "the energy delivered to the experimental target",
-          "meaning": "输入实验靶的能量",
-          "example": "The review distinguishes facility consumption from the energy delivered to the experimental target."
+          "word": "loaded with",
+          "meaning": "富含；充满",
+          "example": "The report is loaded with examples."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 178000,
-      "endMs": 182000,
-      "en": "That did not account for all electricity used by the facility or put net power on a grid.",
-      "zh": "这并没有计入设施消耗的全部电力，也没有向电网净供电。",
-      "note": "used by 明确指出用电主体；全部设施耗电与靶上能量输入是不同口径。",
+      "startMs": 206280,
+      "endMs": 216060,
+      "en": "But not just any hydrogen will do. Specific isotopes with extra neutrons, called deuterium and tritium, are needed to make the right reactions.",
+      "zh": "但并不是随便哪种氢都可以。要发生所说的反应，需要具有额外中子的特定同位素，叫作氘和氚。",
+      "note": "will do 表示适用；isotope 指同种元素质子数相同、中子数不同的核素。",
       "vocabs": [
         {
-          "word": "all electricity used by the facility",
-          "meaning": "设施消耗的全部电力",
-          "example": "The worksheet includes all electricity used by the facility."
+          "word": "isotopes",
+          "meaning": "同位素",
+          "example": "Isotopes of an element differ in neutron number."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 182000,
-      "endMs": 184000,
-      "en": "Commercial viability is a separate question,",
-      "zh": "而能不能商业化，是另一个问题，",
-      "note": "viability 指能否实际维持运行；加上 commercial 后是从商业层面评估。",
+      "startMs": 216920,
+      "endMs": 222440,
+      "en": "Deuterium is stable and can be found in abundance in seawater, though tritium is a bit trickier.",
+      "zh": "氘是稳定的，在海水中相当丰富，不过氚的情况要棘手一些。",
+      "note": "in abundance 指大量存在；tricky 指复杂、难处理。",
       "vocabs": [
         {
-          "word": "Commercial viability",
-          "meaning": "商业可行性",
-          "example": "Commercial viability depends on more than technical success."
+          "word": "in abundance",
+          "meaning": "大量；丰富地",
+          "example": "Water exists in abundance in some regions."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 184000,
-      "endMs": 189000,
-      "en": "and it is not established by a single successful experiment.",
-      "zh": "不是凭一次成功实验就能证实的。",
-      "note": "by 引出判断的依据；single 强调只有一次，而不是已经反复验证。",
+      "startMs": 222820,
+      "endMs": 231020,
+      "en": "It's radioactive, and there may only be 20 kilograms of it in the world, mostly in nuclear warheads, which makes it incredibly expensive.",
+      "zh": "它有放射性，世界上或许只有二十千克，大多处于核弹头中，这让它极其昂贵。",
+      "note": "原片 2016 年作者给出的历史性、估计性库存说法，并非可验证的当前储量、获取渠道或武器技术。",
       "vocabs": [
         {
-          "word": "by a single successful experiment",
-          "meaning": "凭一次成功实验",
-          "example": "The claim cannot be established by a single successful experiment."
+          "word": "radioactive",
+          "meaning": "具有放射性的",
+          "example": "Some isotopes are radioactive."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 189000,
-      "endMs": 200000,
-      "en": "Fusion could offer low-carbon electricity, but claims of free energy from seawater are misleading.",
-      "zh": "聚变有望提供低碳电力，但说海水能带来免费能源，会误导人。",
-      "note": "could 标出潜力，而不是实际普及或成本已定；low-carbon 也不表示完全没有影响。",
+      "startMs": 231320,
+      "endMs": 235360,
+      "en": "So we may need another fusion buddy for deuterium instead of tritium.",
+      "zh": "所以我们可能需要给氘找另一个聚变伙伴，代替氚。",
+      "note": "buddy 是非正式伙伴说法；原片讨论民用能源研究的潜在燃料。",
       "vocabs": [
         {
-          "word": "could offer low-carbon electricity",
-          "meaning": "有望提供低碳电力",
-          "example": "The report asks whether the proposed system could offer low-carbon electricity."
+          "word": "instead of",
+          "meaning": "而不是；代替",
+          "example": "We used light instead of sound."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 200000,
-      "endMs": 207000,
-      "en": "Availability of an element is not the same as availability of usable fusion fuel.",
-      "zh": "一种元素容易获得，并不等于可用的聚变燃料也容易获得。",
-      "note": "availability 表示能否取得；原句区分元素存在与燃料实际可用。",
+      "startMs": 236280,
+      "endMs": 240100,
+      "en": "Helium-3, an isotope of helium, might be a great substitute.",
+      "zh": "氦-3 是氦的一种同位素，可能是个很好的替代选择。",
+      "note": "might 表示假想研究方向；氦-3 路线仍有重要物理及工程挑战。",
       "vocabs": [
         {
-          "word": "Availability of an element",
-          "meaning": "某种元素的可获得性",
-          "example": "Availability of an element is only one part of the discussion."
+          "word": "substitute",
+          "meaning": "替代品",
+          "example": "The team tested an alternative substitute."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 207000,
-      "endMs": 209000,
-      "en": "Different reactions require different materials.",
-      "zh": "不同反应对材料的要求不同。",
-      "note": "require 是“需要”，后面直接接宾语；这里不涉及具体材料或使用方式。",
+      "startMs": 240720,
+      "endMs": 243860,
+      "en": "Unfortunately, it's also incredibly rare on Earth.",
+      "zh": "不幸的是，它在地球上也极其稀有。",
+      "note": "unfortunately 引出困难；rare 表示稀有。",
       "vocabs": [
         {
-          "word": "require different materials",
-          "meaning": "需要不同材料",
-          "example": "The two art projects require different materials."
+          "word": "rare",
+          "meaning": "稀有的",
+          "example": "Some minerals are rare."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 209000,
-      "endMs": 216000,
-      "en": "Here the video discusses potential civilian fuel cycles in general.",
-      "zh": "接下来，影片只概括介绍民用聚变燃料循环的几种设想。",
-      "note": "potential 指尚在考虑的可能方向；in general 表明只做概述。",
+      "startMs": 244660,
+      "endMs": 247060,
+      "en": "But here, the Moon might have the answer.",
+      "zh": "但在这个问题上，月球或许有答案。",
+      "note": "might have the answer 是拟人化地引出潜在资源来源，并非实际开发计划。",
       "vocabs": [
         {
-          "word": "potential civilian fuel cycles",
-          "meaning": "可能的民用燃料循环",
-          "example": "The panel discusses potential civilian fuel cycles at a high level."
+          "word": "answer",
+          "meaning": "答案",
+          "example": "The answer is not yet known."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 216000,
-      "endMs": 223000,
-      "en": "Some materials are abundant; others are harder to supply and manage.",
-      "zh": "有些材料很丰富，有些在供应和管理上则更困难。",
-      "note": "harder 同时修饰后面的两项工作；others 对照上一分句的 some。",
+      "startMs": 248640,
+      "endMs": 254140,
+      "en": "Over billions of years, the solar wind may have built up huge deposits of helium-3 on the Moon.",
+      "zh": "数十亿年间，太阳风可能使氦-3 在月球上积累成大量沉积。",
+      "note": "may have built up 表示对过去累积的推测；月壤资源潜力与可获得性存在不确定性。",
       "vocabs": [
         {
-          "word": "harder to supply and manage",
-          "meaning": "更难供应和管理",
-          "example": "The new inventory is harder to supply and manage."
+          "word": "solar wind",
+          "meaning": "太阳风",
+          "example": "The solar wind interacts with planetary environments."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 223000,
-      "endMs": 231000,
-      "en": "Some require strict radiation protection and monitoring.",
-      "zh": "其中一些还需要严格的辐射防护和监测。",
-      "note": "strict 强调要求严谨；protection 和 monitoring 指两个不同的安全环节。",
+      "startMs": 254980,
+      "endMs": 257900,
+      "en": "Instead of making helium-3, we can mine it.",
+      "zh": "我们可以通过开采而不是制造氦-3 来获取它。",
+      "note": "原片设想月球资源利用，未建立现实可行的资源开采过程。",
       "vocabs": [
         {
-          "word": "strict radiation protection and monitoring",
-          "meaning": "严格的辐射防护和监测",
-          "example": "The report discusses strict radiation protection and monitoring."
+          "word": "mine",
+          "meaning": "开采",
+          "example": "People mine mineral resources."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 231000,
-      "endMs": 236000,
-      "en": "Alternative reactions have been proposed,",
-      "zh": "研究人员也提出过其他反应方向，",
-      "note": "现在完成时被动说明已有设想，不等于方案已经可用。",
+      "startMs": 258760,
+      "endMs": 264880,
+      "en": "If we could sift the lunar dust for helium, we'd have enough fuel to power the entire world for thousands of years.",
+      "zh": "如果能从月尘中过滤出氦，就会有足够的燃料为全世界提供数千年的能源。",
+      "note": "if + could 与 would 构成假设，能源储量与经济性都是原片推测，不是采矿方法或产能承诺。",
       "vocabs": [
         {
-          "word": "Alternative reactions have been proposed",
-          "meaning": "已提出过替代反应方案",
-          "example": "Alternative reactions have been proposed, the chapter notes."
+          "word": "lunar dust",
+          "meaning": "月尘",
+          "example": "Lunar dust covers the Moon's surface."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 236000,
-      "endMs": 240000,
-      "en": "including possibilities that would involve different fuel resources.",
-      "zh": "其中有些设想会涉及不同的燃料资源。",
-      "note": "would 留在假设语境中；involve 表示涉及，并非在介绍获取或使用的方法。",
+      "startMs": 264880,
+      "endMs": 269660,
+      "en": "One more argument for establishing a Moon base, if you weren't convinced already.",
+      "zh": "如果你此前还没有被说服，这便是支持建立月球基地的另一个理由。",
+      "note": "argument for 表示支持某主张的理由。",
       "vocabs": [
         {
-          "word": "would involve different fuel resources",
-          "meaning": "会涉及不同的燃料资源",
-          "example": "The fictional system would involve different fuel resources."
+          "word": "establishing",
+          "meaning": "建立",
+          "example": "Establishing a laboratory takes planning."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 240000,
-      "endMs": 244000,
-      "en": "They are not currently proven replacements for conventional experimental approaches.",
-      "zh": "目前，没有证据表明这些设想能取代常规的实验路线。",
-      "note": "currently 限定证据时点；proven replacement 指已经过验证、可以替代的方案。",
+      "startMs": 270900,
+      "endMs": 275440,
+      "en": "Okay, maybe you think building a mini-Sun still sounds kind of dangerous.",
+      "zh": "好吧，也许你觉得建造一颗迷你太阳听起来还是有点危险。",
+      "note": "kind of 为口语弱化修饰；mini-Sun 指民用聚变装置的比喻。",
       "vocabs": [
         {
-          "word": "not currently proven replacements",
-          "meaning": "目前未被验证的替代方案",
-          "example": "The proposed tools are not currently proven replacements."
+          "word": "kind of",
+          "meaning": "有点；某种程度上",
+          "example": "That sounds kind of complicated."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 244000,
-      "endMs": 248000,
-      "en": "The Moon has been mentioned as a possible resource in long-term speculation.",
-      "zh": "在一些长远的设想里，月球曾被提到可能提供资源。",
-      "note": "speculation 指还不确定的推想，不能当作现有供应来源。",
+      "startMs": 276980,
+      "endMs": 280460,
+      "en": "But they'd actually be much safer than most other types of power plant.",
+      "zh": "但它们实际上会比大多数其他类型的发电站安全得多。",
+      "note": "much 修饰比较级；是原片对假设聚变电站的安全展望，不代表所有风险已消除。",
       "vocabs": [
         {
-          "word": "in long-term speculation",
-          "meaning": "在长远的推测里",
-          "example": "The concept appears only in long-term speculation."
+          "word": "safer",
+          "meaning": "更安全的",
+          "example": "The new design may be safer."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 248000,
-      "endMs": 255000,
-      "en": "This does not establish that the resource is economical to recover",
-      "zh": "但这不能证明开采这些资源在经济上划算，",
-      "note": "economical 侧重节省成本或合算，不等于已经具备开采能力。",
+      "startMs": 282140,
+      "endMs": 286880,
+      "en": "A fusion reactor is not like a nuclear plant, which can melt down catastrophically.",
+      "zh": "聚变反应堆不像一种可能发生灾难性堆芯熔毁的核电站。",
+      "note": "原片以 nuclear plant 指裂变电站作对比；聚变不是没有辐射、材料和系统风险。",
       "vocabs": [
         {
-          "word": "economical to recover",
-          "meaning": "回收或开采起来经济划算",
-          "example": "The report asks whether the materials are economical to recover."
+          "word": "melt down",
+          "meaning": "熔毁",
+          "example": "Severe overheating can damage materials."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 255000,
-      "endMs": 259000,
-      "en": "or that a technology exists to turn it into affordable electricity.",
-      "zh": "更不能证明已经有办法用它发出价格可负担的电。",
-      "note": "affordable 指成本或价格对使用者可接受，不表示免费。",
+      "startMs": 287740,
+      "endMs": 292540,
+      "en": "If the confinement failed, then the plasma would expand and cool, and the reaction would stop.",
+      "zh": "如果约束失效，等离子体会膨胀并冷却，反应就会停止。",
+      "note": "条件句说明原片民用聚变安全性的高层次比喻；不提供工程安全测试或操作步骤。",
       "vocabs": [
         {
-          "word": "affordable electricity",
-          "meaning": "负担得起的电力",
-          "example": "The plan aims to provide affordable electricity."
+          "word": "confinement",
+          "meaning": "约束",
+          "example": "Confinement is a concept in plasma physics."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 259000,
-      "endMs": 265000,
-      "en": "Claims about thousands of years of power rely on uncertain assumptions.",
-      "zh": "能供电几千年的说法，依赖尚不确定的假设。",
-      "note": "rely on 指有赖于；uncertain 提醒结论会随假设变化。",
+      "startMs": 293100,
+      "endMs": 295620,
+      "en": "Put simply, it's not a bomb.",
+      "zh": "简单说，它不是炸弹。",
+      "note": "put simply 意为简单来说；原片区别民用聚变装置与武器，不等同于无风险。",
       "vocabs": [
         {
-          "word": "rely on uncertain assumptions",
-          "meaning": "依赖不确定的假设",
-          "example": "The early forecasts rely on uncertain assumptions."
+          "word": "put simply",
+          "meaning": "简单地说",
+          "example": "Put simply, the two systems differ."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 265000,
-      "endMs": 270000,
-      "en": "The video's lunar example is a thought experiment rather than a forecast.",
-      "zh": "影片里的月球例子是思想实验，而不是预报。",
-      "note": "rather than 明确两者不同；想象情景不能直接当作未来结果。",
+      "startMs": 297460,
+      "endMs": 301640,
+      "en": "The release of radioactive fuel like tritium could pose a threat to the environment.",
+      "zh": "氚一类放射性燃料如果释放，可能会给环境带来威胁。",
+      "note": "pose a threat to 表示构成威胁，指环境安全风险。",
       "vocabs": [
         {
-          "word": "a thought experiment rather than a forecast",
-          "meaning": "是思想实验，而非预报",
-          "example": "The example is a thought experiment rather than a forecast."
+          "word": "pose a threat",
+          "meaning": "构成威胁",
+          "example": "Pollution can pose a threat to wildlife."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 270000,
-      "endMs": 277000,
-      "en": "What about public and environmental safety?",
-      "zh": "那么，公众与环境的安全又该怎么看？",
-      "note": "public 与 environmental 并列，说明这里兼顾人群和环境。",
+      "startMs": 302140,
+      "endMs": 307780,
+      "en": "Tritium could bond with oxygen, making radioactive water, which could be dangerous as it seeps into the environment.",
+      "zh": "氚可能与氧结合，形成放射性水，而这在渗入环境时可能是危险的。",
+      "note": "原片描述放射性核素在环境中的潜在安全问题，不提供制备或释放方法。",
       "vocabs": [
         {
-          "word": "public and environmental safety",
-          "meaning": "公众和环境安全",
-          "example": "The review addresses public and environmental safety."
+          "word": "seeps",
+          "meaning": "渗入",
+          "example": "Water seeps through porous rock."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 277000,
-      "endMs": 282000,
-      "en": "Fusion has a different risk profile from fission.",
-      "zh": "聚变面临的风险，与裂变并不相同。",
-      "note": "risk profile 指风险由哪些方面构成，不等于按一个指标评定绝对安全。",
+      "startMs": 308940,
+      "endMs": 315220,
+      "en": "Fortunately, there's no more than a few grams of tritium in use at a given time, so a leak would be quickly diluted.",
+      "zh": "幸运的是，据这种设想，在某个时刻使用的氚不超过几克，因此泄漏会很快被稀释。",
+      "note": "原片对反应堆安全的简化估计，实际库存、暴露和后果依具体设计与管理而定，不能用此句代替专业安全评估。",
       "vocabs": [
         {
-          "word": "a different risk profile",
-          "meaning": "不同的风险特征",
-          "example": "The second option has a different risk profile."
+          "word": "diluted",
+          "meaning": "被稀释的",
+          "example": "The concentration was diluted."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 282000,
-      "endMs": 287000,
-      "en": "It does not sustain itself through the same type of chain reaction as a fission reactor.",
-      "zh": "聚变并不靠与裂变反应堆相同类型的链式反应维持。",
-      "note": "原句否定的是维持方式相同，不能据此推出设施没有其他风险。",
+      "startMs": 316280,
+      "endMs": 325540,
+      "en": "So we've just told you that there's nearly unlimited energy to be had, at no expense to the environment, in something as simple as water. So what's the catch?",
+      "zh": "所以，我们刚刚告诉你，像水那么简单的东西里似乎有近乎无限的能量可获得，而且无需以环境为代价。那么，有什么隐情呢？",
+      "note": "what's the catch 为口语，问看似有利的方案隐藏的限制；原片随后讨论成本及不确定。",
       "vocabs": [
         {
-          "word": "the same type of chain reaction",
-          "meaning": "同一类型的链式反应",
-          "example": "The comparison does not assume the same type of chain reaction."
+          "word": "what's the catch",
+          "meaning": "有什么隐情；有什么条件",
+          "example": "The offer sounds good, but what's the catch?"
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 287000,
-      "endMs": 293000,
-      "en": "If the required conditions fail, fusion reactions fall off.",
-      "zh": "一旦所需条件不能维持，聚变反应就会减弱。",
-      "note": "fall off 在这里表示活动水平下降；if 引出这一变化的条件。",
+      "startMs": 326340,
+      "endMs": 330540,
+      "en": "Cost. We simply don't know if fusion power will ever be commercially viable.",
+      "zh": "成本。我们完全不知道聚变发电是否终有一天具有商业可行性。",
+      "note": "if 在此意为是否；原片讨论 2016 年的商业化不确定性。",
       "vocabs": [
         {
-          "word": "fusion reactions fall off",
-          "meaning": "聚变反应减弱",
-          "example": "The lesson describes what happens when fusion reactions fall off."
+          "word": "cost",
+          "meaning": "成本",
+          "example": "The main constraint is cost."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 293000,
-      "endMs": 297000,
-      "en": "That does not make a facility risk-free.",
-      "zh": "不过，这并不意味着整座设施没有风险。",
-      "note": "make 加宾语和形容词表示使其达到一种状态；does not 否定绝对无风险。",
+      "startMs": 331160,
+      "endMs": 334480,
+      "en": "Even if they work, they might be too expensive to ever build.",
+      "zh": "即使它们能够运作，也可能因成本太高而永远无法建造。",
+      "note": "even if 表示让步，too...to 表示太……以至于不能。",
       "vocabs": [
         {
-          "word": "make a facility risk-free",
-          "meaning": "让一座设施毫无风险",
-          "example": "A single safety check cannot make a facility risk-free."
+          "word": "too expensive",
+          "meaning": "成本过高的",
+          "example": "The proposal may be too expensive."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 297000,
-      "endMs": 302000,
-      "en": "Civilian designs must manage radiation and radioactive materials,",
-      "zh": "民用设计仍须管理辐射与放射性材料，",
-      "note": "两项并列，说明需要考虑的是设施层面的不同问题；这里不涉及操作规程。",
+      "startMs": 335100,
+      "endMs": 337860,
+      "en": "The main drawback is that it's unproven technology.",
+      "zh": "主要缺点是它尚未被验证为可行技术。",
+      "note": "drawback 是不利因素；unproven 在此指原片时期商用前景仍未验证，而非没有任何实验。",
       "vocabs": [
         {
-          "word": "manage radiation and radioactive materials",
-          "meaning": "管理辐射与放射性材料",
-          "example": "The overview explains why facilities must manage radiation and radioactive materials."
+          "word": "drawback",
+          "meaning": "缺点",
+          "example": "One drawback is maintenance cost."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 302000,
-      "endMs": 309000,
-      "en": "as well as equipment and components that could become activated.",
-      "zh": "以及可能经辐照后具有放射性的设备和部件。",
-      "note": "activated 在这一语境指受到辐照后可能具有放射性，不是简单地把设备打开。",
+      "startMs": 338560,
+      "endMs": 345760,
+      "en": "It's a $10 billion gamble, and that money might be better spent on other clean energy that's already proven itself.",
+      "zh": "这是一场一百亿美元的冒险，而这笔钱也许更适合投入已经证明自身可行性的其他清洁能源。",
+      "note": "gamble 在此比喻不确定的科研投资；数额与政策判断均为原片 2016 年语境。",
       "vocabs": [
         {
-          "word": "could become activated",
-          "meaning": "可能发生活化",
-          "example": "The glossary explains what could become activated means in that context."
+          "word": "gamble",
+          "meaning": "冒险；赌注",
+          "example": "The proposal represents a financial gamble."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 309000,
-      "endMs": 316000,
-      "en": "Environmental protection and oversight are still necessary.",
-      "zh": "环境保护和监管仍然必不可少。",
-      "note": "still 强调即便风险特点不同，防护与监管的要求也不会消失。",
+      "startMs": 346320,
+      "endMs": 348160,
+      "en": "Maybe we should cut our losses.",
+      "zh": "也许我们应该及时止损。",
+      "note": "cut one's losses 表示停止继续投入以减少损失；原片提出一种可能选择。",
       "vocabs": [
         {
-          "word": "are still necessary",
-          "meaning": "仍然有必要",
-          "example": "Independent checks are still necessary."
+          "word": "cut our losses",
+          "meaning": "及时止损",
+          "example": "We decided to cut our losses."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 316000,
-      "endMs": 323643,
-      "en": "The prospect is an additional low-carbon energy source, not unlimited free energy with no impact.",
-      "zh": "聚变的前景是多提供一种低碳能源，而不是带来无限、免费且毫无影响的能源。",
-      "note": "additional 强调补充现有选择；not 后排除了无限、免费、无影响的说法。",
+      "startMs": 348760,
+      "endMs": 355260,
+      "en": "Or maybe, when the payoff is unlimited clean energy for everyone, it might be worth the risk.",
+      "zh": "或者也许，当回报是人人可享有的无限清洁能源时，这种风险值得承担。",
+      "note": "payoff 指最终回报；unlimited clean energy 是原片未来展望，不是保证。",
       "vocabs": [
         {
-          "word": "an additional low-carbon energy source",
-          "meaning": "一种额外的低碳能源",
-          "example": "The report considers whether the concept could provide an additional low-carbon energy source."
+          "word": "payoff",
+          "meaning": "回报",
+          "example": "The payoff could be substantial."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 323643,
-      "endMs": 330643,
-      "en": "A major question is cost. Commercial viability for fusion power is not yet established.",
-      "zh": "一个主要问题是成本。核聚变发电在商业上是否可行，仍未得到证实。",
-      "note": "viability 指在给定条件下可行、能持续；commercial 限定为商业条件。",
+      "startMs": 357000,
+      "endMs": 362020,
+      "en": "Videos like this one take hundreds of hours to make and are made possible by your contributions on Patreon.com.",
+      "zh": "像这样的影片需要数百小时制作，多亏你们在 Patreon.com 上的支持才得以完成。",
+      "note": "原片历史宣传口播；contributions 此处指支持，不是当前付款指令。",
       "vocabs": [
         {
-          "word": "Commercial viability",
-          "meaning": "商业可行性",
-          "example": "The study examines the commercial viability of a new railway service."
+          "word": "contributions",
+          "meaning": "贡献；支持",
+          "example": "The work benefited from many contributions."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 330643,
-      "endMs": 334643,
-      "en": "A scientific result does not show a power plant can be built and operated at an acceptable cost.",
-      "zh": "取得科学成果，并不说明电站能以可接受的成本建成并运行。",
-      "note": "at 加成本用于表示完成一件事的代价；acceptable 指可接受，不等于便宜。",
+      "startMs": 362020,
+      "endMs": 367580,
+      "en": "If you want to learn more about global energy, here's a playlist about nuclear energy, fracking and solar power.",
+      "zh": "如果你想多了解全球能源，这里有一个关于核能、压裂开采和太阳能的播放列表。",
+      "note": "fracking 指水力压裂开采这一类别；此处为原片节目介绍。",
       "vocabs": [
         {
-          "word": "at an acceptable cost",
-          "meaning": "以可接受的成本",
-          "example": "The team found a way to repair the roof at an acceptable cost."
+          "word": "playlist",
+          "meaning": "播放列表",
+          "example": "The course has a video playlist."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 334643,
-      "endMs": 337643,
-      "en": "A usable plant also needs to produce reliable electricity over time.",
-      "zh": "可投入使用的电站还要能够长期稳定供电。",
-      "note": "over time 是持续一段时间，不是只在某一刻达到指标。",
+      "startMs": 368040,
+      "endMs": 371060,
+      "en": "Let us know in the comments if there are other technologies you want us to explain.",
+      "zh": "如果还有其他希望我们解释的技术，请在评论区告诉我们。",
+      "note": "let us know 表示请告知；原片给当时观众的邀请。",
       "vocabs": [
         {
-          "word": "reliable electricity over time",
-          "meaning": "长期可靠的电力",
-          "example": "The library needs reliable electricity over time."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 337643,
-      "endMs": 345643,
-      "en": "People disagree about how to balance long-term research with investment in proven low-carbon technologies.",
-      "zh": "对于如何在长期研究与投资已有实证支持的低碳技术之间取得平衡，人们有不同看法。",
-      "note": "balance A with B 表示在 A 与 B 之间协调，没规定二者必须等量。",
-      "vocabs": [
-        {
-          "word": "balance long-term research with",
-          "meaning": "在长期研究与……之间取得平衡",
-          "example": "The institute tries to balance long-term research with immediate needs."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 346643,
-      "endMs": 348643,
-      "en": "The original video presents the trade-off as a question.",
-      "zh": "原片把这个取舍作为一道开放问题。",
-      "note": "trade-off 表示兼顾两项目标时需要权衡；as 说明以何种方式呈现。",
-      "vocabs": [
-        {
-          "word": "presents the trade-off as a question",
-          "meaning": "把这个取舍作为一个问题提出",
-          "example": "The teacher presents the trade-off as a question for discussion."
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "startMs": 348643,
-      "endMs": 355643,
-      "en": "The potential gain is another low-carbon option, if the remaining scientific and economic problems can be solved.",
-      "zh": "如果剩下的科学和经济问题能够解决，潜在收益是多一种低碳能源选择。",
-      "note": "another 是增加一个选项，不等于所有问题都能靠它解决；if 保留前提。",
-      "vocabs": [
-        {
-          "word": "another low-carbon option",
-          "meaning": "另一种低碳选择",
-          "example": "The report identifies another low-carbon option for the city."
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "startMs": 356643,
-      "endMs": 362643,
-      "en": "The creators thanked their audience for supporting the production at the time.",
-      "zh": "创作者感谢观众当时对视频制作的支持。",
-      "note": "at the time 把支持限定为原片所述时期，是历史致谢。",
-      "vocabs": [
-        {
-          "word": "supporting the production at the time",
-          "meaning": "当时支持视频制作",
-          "example": "The credits thank volunteers for supporting the production at the time."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 362643,
-      "endMs": 367643,
-      "en": "The original closing referred viewers to videos on several energy sources.",
-      "zh": "原片结尾提到一组介绍不同能源来源的视频。",
-      "note": "on 在这里表示主题，类似 about。",
-      "vocabs": [
-        {
-          "word": "videos on several energy sources",
-          "meaning": "关于几种能源来源的视频",
-          "example": "The course contains videos on several energy sources."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 367643,
-      "endMs": 371643,
-      "en": "It also invited suggestions for future topics.",
-      "zh": "片尾也邀请观众提供今后的选题建议。",
-      "note": "for 表示建议面向哪些内容；这里回顾原片，不是新的邀请。",
-      "vocabs": [
-        {
-          "word": "suggestions for future topics",
-          "meaning": "对未来选题的建议",
-          "example": "The archive includes suggestions for future topics."
+          "word": "let us know",
+          "meaning": "请告诉我们",
+          "example": "Let us know what you think."
         }
       ]
     }
