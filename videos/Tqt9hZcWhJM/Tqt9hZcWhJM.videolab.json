@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2000,
+      "endMs": 1720,
       "en": "How big is the moon?",
-      "zh": "【科学整理】月球到底有多大？",
+      "zh": "月球有多大？",
       "note": "big 可以泛问大小，具体是在比直径、面积还是质量，需要看下文。",
       "vocabs": [
         {
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 2000,
-      "endMs": 5000,
+      "startMs": 2540,
+      "endMs": 5220,
       "en": "In the night sky, the moon seems rather small.",
-      "zh": "挂在夜空中的月亮，看起来挺小。",
+      "zh": "在夜空中，月亮看起来相当小。",
       "note": "seem 描述观感；rather 是程度副词，表面看起来小不等于实际尺寸小。",
       "vocabs": [
         {
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 5000,
-      "endMs": 8000,
+      "startMs": 5600,
+      "endMs": 7420,
       "en": "But in reality, it really isn't.",
-      "zh": "但实际上，它一点也不小。",
+      "zh": "但实际上，它真的不小。",
       "note": "isn't 后省略了上一条的 small，really 强调实际情况与观感的反差。",
       "vocabs": [
         {
@@ -51,25 +51,25 @@
     },
     {
       "id": 4,
-      "startMs": 8000,
-      "endMs": 10000,
-      "en": "In diameter, the Moon is roughly 3,475 kilometers across.",
-      "zh": "月球的直径大约是 3475 公里。",
-      "note": "数值加 across 表示横跨尺寸；In diameter 明确指直径，roughly 表示近似。参见 NASA 月球资料：https://science.nasa.gov/moon/facts/。",
+      "startMs": 8040,
+      "endMs": 10120,
+      "en": "Central Europe would easily fit under it.",
+      "zh": "整个中欧地区可以轻松放在它下面。",
+      "note": "这里用地图投影的视觉比例类比。月球直径约 3475 公里，可参见 NASA 月球资料：https://science.nasa.gov/moon/facts/。",
       "vocabs": [
         {
-          "word": "roughly 3,475 kilometers across",
-          "meaning": "直径约 3475 公里",
-          "example": "The pond is roughly 100 meters across."
+          "word": "would easily fit under it",
+          "meaning": "能够轻松放在它的下方",
+          "example": "The island would easily fit inside the outline."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 10000,
-      "endMs": 13000,
+      "startMs": 10620,
+      "endMs": 13100,
       "en": "The surface area of the moon is huge.",
-      "zh": "月球的表面积相当大。",
+      "zh": "月球的表面积很大。",
       "note": "surface area 指整个外表面的面积，不是直径或质量。",
       "vocabs": [
         {
@@ -81,56 +81,56 @@
     },
     {
       "id": 6,
-      "startMs": 13000,
-      "endMs": 17000,
-      "en": "For scale, its total surface area is roughly comparable to the combined land areas",
-      "zh": "为了有个尺度概念，它的总表面积大致相当于以下各地的陆地面积之和：",
-      "note": "roughly comparable 表示粗略可比；这里用月球总表面积和多地陆地面积之和进行类比。",
+      "startMs": 13660,
+      "endMs": 17280,
+      "en": "To give you some perspective, it's as big as the whole European continent,",
+      "zh": "为了让你有个概念，它的大小相当于整个欧洲大陆、",
+      "note": "该句用地面区域面积作为大致参照，不是精确等式。",
       "vocabs": [
         {
-          "word": "roughly comparable to the combined land areas",
-          "meaning": "大致与陆地面积总和相当",
-          "example": "The region is roughly comparable to the combined land areas of the two districts."
+          "word": "to give you some perspective",
+          "meaning": "为了让你有个直观概念",
+          "example": "To give you some perspective, the room is the size of a gym."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 17000,
-      "endMs": 21000,
-      "en": "of Europe, China, the United States, Brazil, and South Africa.",
-      "zh": "欧洲、中国、美国、巴西和南非。",
-      "note": "这串地名是上一条 of 的宾语；这里罗列的是用来比较的陆地面积，而不是说这些地方都是同类行政单位。",
+      "startMs": 17540,
+      "endMs": 20620,
+      "en": "China, the USA, Brazil and South Africa together.",
+      "zh": "中国、美国、巴西和南非加在一起。",
+      "note": "列出五个区域并以 together 表示合计。",
       "vocabs": [
         {
-          "word": "Europe, China, the United States, Brazil, and South Africa",
-          "meaning": "欧洲、中国、美国、巴西和南非",
-          "example": "The map labels Europe, China, the United States, Brazil, and South Africa."
+          "word": "together",
+          "meaning": "加在一起；合在一起",
+          "example": "The two parks together cover a large area."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 21000,
-      "endMs": 26000,
-      "en": "Its mass is about one eighty-first that of Earth.",
-      "zh": "月球的质量约是地球的八十一分之一。",
-      "note": "that 替代 mass；one eighty-first 是分数，比较的是质量而不是体积。",
+      "startMs": 21400,
+      "endMs": 25520,
+      "en": "Weight-wise, the moon is only about 1/81 of the mass of Earth.",
+      "zh": "就重量而言，月球的质量只有地球的约八十一分之一。",
+      "note": "原音用分数，书写 1/81；标准英语读法 one eighty-first，原音读法略显不规则。科学语境应区分质量与重量。",
       "vocabs": [
         {
-          "word": "about one eighty-first that of Earth",
-          "meaning": "大约是地球相应数值的八十一分之一",
-          "example": "The figure was about one eighty-first that of the original estimate."
+          "word": "weight-wise",
+          "meaning": "就重量（这里指质量）而言",
+          "example": "Weight-wise, the smaller model is much lighter."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 26000,
-      "endMs": 28000,
+      "startMs": 26080,
+      "endMs": 27880,
       "en": "But how big is it in relation to Earth?",
-      "zh": "那和地球相比，月球算多大呢？",
-      "note": "in relation to 引出比较参照；下文会明确这里谈的是直径。",
+      "zh": "但和地球相比，它有多大呢？",
+      "note": "in relation to 引出比较参照；这里问的是月球相对于地球的大小。",
       "vocabs": [
         {
           "word": "in relation to Earth",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 28000,
-      "endMs": 30000,
+      "startMs": 28340,
+      "endMs": 29420,
       "en": "Quite big, actually.",
       "zh": "其实，相当大。",
       "note": "这是省略主语和谓语的口语回答；actually 用来打破听众的预期。",
@@ -156,38 +156,38 @@
     },
     {
       "id": 11,
-      "startMs": 30000,
-      "endMs": 34000,
-      "en": "Its diameter is a little over one quarter of Earth's.",
-      "zh": "月球直径略大于地球直径的四分之一。",
-      "note": "Earth's 后省略 diameter；a little over 指稍微超过。",
+      "startMs": 29420,
+      "endMs": 33480,
+      "en": "Our moon is the biggest in the solar system in relation to its planet.",
+      "zh": "相对于自己的行星而言，我们的月球是太阳系中最大的卫星。",
+      "note": "这里比较月球与母行星的相对尺寸；月球直径略大于地球直径的四分之一，不将矮行星算作普通行星。",
       "vocabs": [
         {
-          "word": "a little over one quarter of Earth's",
-          "meaning": "略超过地球相应尺寸的四分之一",
-          "example": "The Moon's diameter is a little over one quarter of Earth's."
+          "word": "in relation to its planet",
+          "meaning": "相对于它所绕行的行星",
+          "example": "The moon is large in relation to its planet."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 34000,
-      "endMs": 37000,
-      "en": "It is the fifth-largest moon in the solar system,",
-      "zh": "它是太阳系中第五大的卫星，",
-      "note": "fifth-largest 把序数词和最高级连用，表示按大小排列的第五位；这里的集合是卫星。",
+      "startMs": 33940,
+      "endMs": 37040,
+      "en": "And it's the fifth-largest moon in the solar system,",
+      "zh": "而且它是太阳系中第五大的卫星，",
+      "note": "序数词与最高级连用，按大小排名。",
       "vocabs": [
         {
           "word": "the fifth-largest moon",
           "meaning": "第五大的卫星",
-          "example": "The chart identifies the fifth-largest moon."
+          "example": "This is the fifth-largest lake in the region."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 37000,
-      "endMs": 40000,
+      "startMs": 37520,
+      "endMs": 39480,
       "en": "quite a bit bigger than the dwarf planet Pluto.",
       "zh": "比矮行星冥王星大不少。",
       "note": "quite a bit 加强比较级；冥王星是矮行星，不属于上一条的卫星排名。",
@@ -201,25 +201,25 @@
     },
     {
       "id": 14,
-      "startMs": 40000,
-      "endMs": 43000,
-      "en": "If the Moon is large,",
-      "zh": "既然月球这么大，",
-      "note": "If 在这里承接已经讨论的前提，引出关于表观大小的问题。",
+      "startMs": 40280,
+      "endMs": 42480,
+      "en": "Now, if the moon is really that huge,",
+      "zh": "那么，如果月球真的这么大，",
+      "note": "if 引出假设或承接前提，that 修饰程度。",
       "vocabs": [
         {
-          "word": "If the Moon is large",
-          "meaning": "如果月球很大；既然月球很大",
-          "example": "If the Moon is large, a scale model needs to show its distance as well."
+          "word": "really that huge",
+          "meaning": "真的那么巨大",
+          "example": "If the building is really that huge, why does it look small?"
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 43000,
-      "endMs": 47000,
+      "startMs": 42980,
+      "endMs": 46640,
       "en": "how far away is it from us to seem this small in the night sky?",
-      "zh": "它离我们得有多远，才会在夜空中显得这么小呢？",
+      "zh": "它距离我们多远，才会在夜空中显得这么小呢？",
       "note": "this 修饰 small，意思是「小到这个程度」；seem 区分表观和实际大小。",
       "vocabs": [
         {
@@ -231,130 +231,130 @@
     },
     {
       "id": 16,
-      "startMs": 47000,
-      "endMs": 51000,
-      "en": "The International Space Station is only a few hundred kilometers above Earth.",
-      "zh": "国际空间站距地面只有几百公里。",
-      "note": "above Earth 在这里说的是离地高度；only 用来突出相对尺度。",
+      "startMs": 47680,
+      "endMs": 50580,
+      "en": "370 kilometers, as far as the ISS maybe?",
+      "zh": "370 公里，或许和国际空间站一样远？",
+      "note": "这里是原片发布年代的示意距离；空间站实际高度会变化。",
       "vocabs": [
         {
-          "word": "only a few hundred kilometers above Earth",
-          "meaning": "距地面只有几百公里",
-          "example": "The satellite appears only a few hundred kilometers above Earth in the model."
+          "word": "as far as the ISS",
+          "meaning": "和国际空间站一样远",
+          "example": "The satellite is nearly as far away as the ISS."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 51000,
-      "endMs": 56000,
-      "en": "The Moon is vastly farther away.",
-      "zh": "月球可就远得多了。",
-      "note": "vastly 加强比较级 farther，强调这一距离和上句差异很大。",
+      "startMs": 51140,
+      "endMs": 55520,
+      "en": "No, at that distance, gravitational forces would rip the moon apart.",
+      "zh": "不，在这个距离，引力会把月球撕碎。",
+      "note": "rip apart 表撕裂；这里指潮汐力的概念性说明，非某一固定轨道的精确计算。",
       "vocabs": [
         {
-          "word": "vastly farther away",
-          "meaning": "远得多",
-          "example": "The second station is vastly farther away than the first."
+          "word": "rip the moon apart",
+          "meaning": "把月球撕裂",
+          "example": "Tidal forces can rip a fragile body apart."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 56000,
-      "endMs": 61000,
-      "en": "Geostationary satellites are about 36,000 kilometers above Earth's surface.",
-      "zh": "地球静止轨道上的卫星，距地表约 3.6 万公里。",
-      "note": "above Earth's surface 以地表为基准，不是从地心开始量。",
+      "startMs": 56180,
+      "endMs": 60800,
+      "en": "At 36,000 kilometers, it would be as far away as our most distant satellites.",
+      "zh": "在 36,000 公里处，它会和我们最遥远的卫星一样远。",
+      "note": "原片的 36,000 公里接近地球静止轨道高度，但并非所有人造卫星中最远的；区分高度与地心距离。",
       "vocabs": [
         {
-          "word": "above Earth's surface",
-          "meaning": "在地球表面上方",
-          "example": "The chart gives the spacecraft's altitude above Earth's surface."
+          "word": "as far away as",
+          "meaning": "和……一样远",
+          "example": "The station is as far away as the airport."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 61000,
-      "endMs": 64000,
-      "en": "The Moon, by contrast, averages about 384,400 kilometers from Earth's center.",
-      "zh": "相比之下，月球到地心的平均距离约为 38.44 万公里。",
-      "note": "from 引出测量起点；NASA 的月球资料给出这一近似平均距离，此处不是离地高度。",
+      "startMs": 61680,
+      "endMs": 63600,
+      "en": "Let's adjust the distance to reality.",
+      "zh": "让我们把距离调整到实际的数值。",
+      "note": "月球到地心的平均距离约 384,400 公里，具体随轨道位置变化；参见 NASA 月球资料。",
       "vocabs": [
         {
-          "word": "from Earth's center",
-          "meaning": "距地球中心",
-          "example": "Measure the distance from Earth's center, not from the edge of the drawing."
+          "word": "adjust the distance to reality",
+          "meaning": "调整到实际距离",
+          "example": "Let's adjust the scale to match reality."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 64000,
-      "endMs": 66000,
-      "en": "The exact distance varies along its orbit.",
-      "zh": "具体距离会随着月球在轨道上的位置而变化。",
-      "note": "along its orbit 指在轨道不同位置进行比较；varies 说明平均值不能代替每一时刻的实际值。",
+      "startMs": 64620,
+      "endMs": 65660,
+      "en": "Pretty far away, right?",
+      "zh": "相当远，对吧？",
+      "note": "pretty 在这里作程度副词；right? 征求听者认同。",
       "vocabs": [
         {
-          "word": "varies along its orbit",
-          "meaning": "沿轨道变化",
-          "example": "The probe's speed varies along its orbit."
+          "word": "Pretty far away, right?",
+          "meaning": "相当远，对吧？",
+          "example": "That's pretty far away, right?"
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 66000,
-      "endMs": 70000,
-      "en": "Comparing that distance to an airliner's speed gives almost a month,",
-      "zh": "如果拿这个距离按客机的速度来算，差不多要一个月，",
-      "note": "这是按客机速度做的假设性换算，并不是说客机能飞到月球。",
+      "startMs": 66140,
+      "endMs": 69580,
+      "en": "A 747 would need 28 straight days to fly to the moon.",
+      "zh": "一架波音 747 需要连续飞 28 天才能到达月球。",
+      "note": "straight 表连续。这是速度换算的比喻，并不表示客机真能飞到月球。",
       "vocabs": [
         {
-          "word": "an airliner's speed",
-          "meaning": "一架客机的速度",
-          "example": "The exercise uses an airliner's speed as a point of comparison."
+          "word": "28 straight days",
+          "meaning": "连续 28 天",
+          "example": "They worked for three straight days."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 70000,
-      "endMs": 74000,
-      "en": "but real spacecraft trajectories and travel times depend on the mission.",
-      "zh": "不过，真正的航天器走什么轨迹、花多长时间，要看具体任务。",
-      "note": "depend on 后接决定条件；实际飞行不能仅用前面的类比速度和距离推断。",
+      "startMs": 69920,
+      "endMs": 73920,
+      "en": "And even with our current technology, we'd need two full days.",
+      "zh": "即使以我们现在的技术，也需要整整两天。",
+      "note": "原片描述当时技术的简化类比；实际航天器轨迹和飞行时间因任务而异。",
       "vocabs": [
         {
-          "word": "depend on the mission",
-          "meaning": "取决于任务",
-          "example": "The equipment and schedule depend on the mission."
+          "word": "two full days",
+          "meaning": "整整两天",
+          "example": "The journey took two full days."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 74000,
-      "endMs": 77000,
-      "en": "A car journey is just an analogy, of course.",
-      "zh": "当然，开车去也只是个比方。",
-      "note": "just 限定用途，说明这里借熟悉情境帮助理解，而非提出真实行程。",
+      "startMs": 74440,
+      "endMs": 76900,
+      "en": "And in a car, a lot of time.",
+      "zh": "而如果开车，就需要很长很长时间。",
+      "note": "开车是尺度比喻，并非真实可行的交通方式。",
       "vocabs": [
         {
-          "word": "just an analogy",
-          "meaning": "只是个类比",
-          "example": "The comparison with a library is just an analogy."
+          "word": "a lot of time",
+          "meaning": "很长时间",
+          "example": "That would take a lot of time."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 77000,
-      "endMs": 80000,
+      "startMs": 77680,
+      "endMs": 79180,
       "en": "So, how big is the moon?",
-      "zh": "那么，月球到底有多大？",
+      "zh": "所以，月球有多大？",
       "note": "how big 问大小，不指定用直径、体积还是其他指标来回答。",
       "vocabs": [
         {
@@ -366,10 +366,10 @@
     },
     {
       "id": 25,
-      "startMs": 80000,
-      "endMs": 84000,
+      "startMs": 79900,
+      "endMs": 83100,
       "en": "Well, it kind of depends how you define big.",
-      "zh": "嗯，这得看你说的「大」是怎么定义的。",
+      "zh": "嗯，这得看你怎么定义大。",
       "note": "kind of 是口语中的缓和说法；depends 后接间接疑问 how you define big。",
       "vocabs": [
         {
@@ -381,10 +381,10 @@
     },
     {
       "id": 26,
-      "startMs": 85000,
-      "endMs": 88000,
+      "startMs": 84640,
+      "endMs": 87600,
       "en": "But seriously, though, it's pretty big.",
-      "zh": "不过说真的，它确实挺大的。",
+      "zh": "不过，说真的，它确实相当大。",
       "note": "pretty 修饰形容词时可表示“相当、挺”；seriously 和 though 让语气回到半开玩笑的强调。",
       "vocabs": [
         {
@@ -396,61 +396,61 @@
     },
     {
       "id": 27,
-      "startMs": 89000,
-      "endMs": 92000,
-      "en": "The original video introduced a series about moons.",
-      "zh": "原版视频还介绍了一个关于卫星的系列。",
-      "note": "moons 用复数时可泛指不同天体的天然卫星，不专指地球的月球。",
+      "startMs": 89300,
+      "endMs": 91580,
+      "en": "Hey, YouTube, we'll try something new this month.",
+      "zh": "嘿，YouTube，这个月我们要尝试一点新东西。",
+      "note": "原片用 we'll 向观众宣布当月计划，不是当前频道安排。",
       "vocabs": [
         {
-          "word": "a series about moons",
-          "meaning": "一套关于卫星的系列内容",
-          "example": "The planetarium screened a series about moons."
+          "word": "try something new",
+          "meaning": "尝试新东西",
+          "example": "Let's try something new this weekend."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 92000,
-      "endMs": 93000,
-      "en": "It was called Moon May.",
-      "zh": "这个系列叫「五月卫星专题」（Moon May）。",
-      "note": "was called 用过去时交代当时使用的名称；Moon May 用两个 M 开头的词形成醒目的专题名。",
+      "startMs": 92180,
+      "endMs": 92720,
+      "en": "Moon May.",
+      "zh": "五月卫星专题（Moon May）。",
+      "note": "两个 M 开头的词构成头韵；专题名称。",
       "vocabs": [
         {
-          "word": "It was called Moon May",
-          "meaning": "它当时叫 Moon May",
-          "example": "In the studio archive, it was called Moon May."
+          "word": "Moon May",
+          "meaning": "五月卫星专题",
+          "example": "The channel called its series Moon May."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 93000,
-      "endMs": 96000,
-      "en": "It announced weekly videos in May of that year.",
-      "zh": "原片宣布，当年五月每周会有一期视频。",
-      "note": "weekly 可作形容词；of that year 指原片当年，并非现在的更新安排。",
+      "startMs": 92900,
+      "endMs": 95800,
+      "en": "One video about cool moon stuff each Monday in May.",
+      "zh": "五月的每个星期一都会推出一期有关卫星的有趣视频。",
+      "note": "each 指每一个；这是原发布时的更新计划。",
       "vocabs": [
         {
-          "word": "weekly videos",
-          "meaning": "每周一期的视频",
-          "example": "The archive includes weekly videos from the festival."
+          "word": "each Monday in May",
+          "meaning": "五月的每个星期一",
+          "example": "The club meets each Monday in May."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 96000,
-      "endMs": 98000,
-      "en": "That was the sign-off in the original release.",
-      "zh": "这就是原版发布时的结束语。",
-      "note": "sign-off 在节目语境中指临结束时的告别，不是行政审批。",
+      "startMs": 96320,
+      "endMs": 97480,
+      "en": "So, see you next week.",
+      "zh": "那么，下周见。",
+      "note": "口语化节目结束语。",
       "vocabs": [
         {
-          "word": "the sign-off",
-          "meaning": "结束语；告别语",
-          "example": "The sign-off thanked everyone who had helped with the program."
+          "word": "see you next week",
+          "meaning": "下周见",
+          "example": "Thanks for watching. See you next week!"
         }
       ]
     }
