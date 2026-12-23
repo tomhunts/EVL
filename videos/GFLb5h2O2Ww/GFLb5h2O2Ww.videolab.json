@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 6000,
+      "endMs": 5680,
       "en": "Hi, Steve here. Today, I'm moving over as the voice of Kurzgesagt for something really special.",
       "zh": "大家好，我是史蒂夫。今天我要暂时让出 Kurzgesagt 的旁白位置，给一个特别节目。",
       "note": "voice 在这里指为频道讲述的人；moving over 表暂时让位，不是离开频道。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 11439,
+      "startMs": 6160,
+      "endMs": 10980,
       "en": "Our dearest friend John Green would like to tell you a story that's very close to his heart.",
       "zh": "我们的好友约翰·格林，想给你们讲一个对他特别重要的故事。",
       "note": "close 是情感上的接近，不是物理距离；that 从句修饰 story。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 11439,
-      "endMs": 15359,
+      "startMs": 11580,
+      "endMs": 15020,
       "en": "So, let's hear it from him directly. Hey John.",
       "zh": "所以，就让他亲自来讲吧。嗨，约翰。",
       "note": "it 回指那个故事；directly 强调不经别人转述。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 15359,
-      "endMs": 18559,
+      "startMs": 15460,
+      "endMs": 18680,
       "en": "Hey Steve, thanks so much. Let's dive right in.",
       "zh": "嗨，史蒂夫，非常感谢。我们直接进入正题吧。",
       "note": "直接开始的语气由 dive 表现；right 加强「马上」，并非真的跳水。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 20400,
-      "endMs": 26320,
+      "startMs": 20140,
+      "endMs": 26080,
       "en": "The White Death has haunted humanity like no other disease, following us for thousands,",
       "zh": "「白色死神」像没有其他疾病那样，长久地纠缠着人类，伴我们走过数千……",
       "note": "haunt 用幽灵纠缠作比喻；现在完成时把长期影响连到片中叙述时点。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 26399,
-      "endMs": 31600,
+      "startMs": 26560,
+      "endMs": 31420,
       "en": "maybe millions of years. It was there when we tamed fire, invented culture,",
       "zh": "也许甚至数百万年。人类学会用火、创立文化时，按旁白的叙述，它就已经存在……",
       "note": "tame 原指驯服，借来突出控制与利用；maybe 表年代的不确定，不是明确测年。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 31600,
-      "endMs": 38880,
+      "startMs": 31880,
+      "endMs": 38600,
       "en": "and ventured out of Africa to conquer the world. In 1815, it caused one in four deaths in Britain.",
       "zh": "在走出非洲、扩散到世界各地时也是如此。影片称，1815 年英国约每四例死亡中，就有一例由它造成。",
       "note": "in 在此用于表达比例；统计限于影片所指地区与历史年份。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 38880,
-      "endMs": 45280,
+      "startMs": 39080,
+      "endMs": 45300,
       "en": "In the last 200 years, it killed a billion people, way more than all wars and natural",
       "zh": "按片中估计，过去两百年，它夺去约十亿人的生命，比战争和自然灾害……",
       "note": "时间窗口以影片叙述为参照；死亡人数是历史负担估算，不是精确统计。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 45280,
-      "endMs": 50960,
+      "startMs": 45300,
+      "endMs": 50860,
       "en": "disasters combined. Even today, it's the infectious disease with the highest kill count,",
       "zh": "合计还多。即使在影片制作时，旁白也把它称为致死人数最高的传染病。",
       "note": "combined 后置表加总；最高排名依时点和统计口径而定。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 50960,
-      "endMs": 58480,
+      "startMs": 51100,
+      "endMs": 57960,
       "en": "But do you even know what we are talking about? We're talking about Mycobacterium tuberculosis,",
       "zh": "可你知道我们说的是谁吗？是结核分枝杆菌……",
       "note": "what 引导嵌入疑问，使用陈述语序；学名在下一句与疾病名区分。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 58480,
-      "endMs": 67599,
+      "startMs": 58600,
+      "endMs": 67500,
       "en": "which causes tuberculosis, or TB, our original archenemy. Right now, one in four humans alive",
       "zh": "它会引发结核病，也就是 TB，是人类自古以来的老对手。按影片采用的估算，当时每四个人中约有一人……",
       "note": "archenemy 是极强的拟人称呼；这里是说疾病与人类长期共存，不是实指有意图的敌人。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 67599,
-      "endMs": 73359,
+      "startMs": 67500,
+      "endMs": 73300,
       "en": "are infected with the bacterium. You may be one of them. So, how is it possible that we",
       "zh": "感染了这种细菌。你也可能是其中之一。那为什么我们……",
       "note": "这表示感染状态，不等同于已经发病；群体估计不能用来判断个人是否感染。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 73359,
-      "endMs": 79920,
+      "startMs": 73300,
+      "endMs": 79460,
       "en": "never hear about TB? Well, the White Death is the perfect human predator. Very infectious,",
       "zh": "好像很少听人谈结核病呢？旁白把「白色死神」形容成人类的危险老对手：传播性强……",
       "note": "never 是加强反问语气，不是在统计媒体是否有报道。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 79920,
-      "endMs": 86480,
+      "startMs": 80140,
+      "endMs": 86380,
       "en": "but very quiet most of the time, careful not to murder recklessly, perfectly adapted",
       "zh": "却往往长时间不显山露水。影片把这种与免疫系统的长期互动写成一种拟人的「适应」……",
       "note": "限定叙事中的普遍倾向；careful 等动词使疾病拟人化，并非说病菌有意识作决定。",
@@ -216,11 +216,11 @@
     },
     {
       "id": 15,
-      "startMs": 86480,
-      "endMs": 93359,
-      "en": "to your immune system, and just physically incredibly hard to kill. What exactly makes",
-      "zh": "而且人体很难彻底清除它。究竟是什么让……",
-      "note": "hard to 接不定式；这里说明整体挑战，不推导个体感染结局。",
+      "startMs": 86380,
+      "endMs": 91700,
+      "en": "to your immune system, and just physically incredibly hard to kill.",
+      "zh": "而且人体很难彻底清除它。",
+      "note": "physically 用来强调细菌本身的自然性质；这里是旁白形象说明。",
       "vocabs": [
         {
           "word": "incredibly hard to kill",
@@ -231,173 +231,173 @@
     },
     {
       "id": 16,
-      "startMs": 93359,
-      "endMs": 100400,
-      "en": "[Safety summary] What helps explain why tuberculosis remains a public-health challenge?",
-      "zh": "【安全概述】为什么结核病至今仍是一个公共卫生难题？",
-      "note": "public-health 作前置修饰，强调人群层面的处境，不是个人诊断问题。",
+      "startMs": 92460,
+      "endMs": 94320,
+      "en": "What exactly makes it so powerful?",
+      "zh": "究竟是什么让它如此强大？",
+      "note": "what 引出疑问；原片将病原与捕食者作比喻，用于公共卫生科普。",
       "vocabs": [
         {
-          "word": "a public-health challenge",
-          "meaning": "一项公共卫生挑战",
-          "example": "The city treated safe drinking water as a public-health challenge."
+          "word": "What exactly",
+          "meaning": "究竟是什么",
+          "example": "What exactly explains the difference?"
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 100400,
-      "endMs": 106799,
-      "en": "[Safety summary] Tuberculosis usually affects the lungs, where the immune system works to protect the body.",
-      "zh": "【安全概述】结核病通常影响肺部；免疫系统会在这里发挥保护作用。",
-      "note": "usually 表常见情况，不是只可能累及肺部；where 从句承接该部位。",
+      "startMs": 94940,
+      "endMs": 97080,
+      "en": "The perfect human predator.",
+      "zh": "完美的人类捕食者。",
+      "note": "predator 在标题中是对病原体的比喻，不是严格的生物分类。",
       "vocabs": [
         {
-          "word": "usually affects the lungs",
-          "meaning": "通常影响肺部",
-          "example": "The overview explains why the condition usually affects the lungs."
+          "word": "human predator",
+          "meaning": "人类的捕食者",
+          "example": "The documentary uses the metaphor of a human predator."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 106799,
-      "endMs": 113920,
-      "en": "[Safety summary] Immune cells play an important role in that defense.",
-      "zh": "【安全概述】在这个防御过程中，免疫细胞起着重要作用。",
-      "note": "role 用来描述某一部分的贡献，不意味着它独自决定结果。",
+      "startMs": 97900,
+      "endMs": 103020,
+      "en": "Usually, the bacterium enters your body through the airways and sets up home in the lungs,",
+      "zh": "通常，这种细菌从呼吸道进入身体，在肺部安家，",
+      "note": "sets up home 指安家、建立栖息处；原片谈自然感染机制，注意感染风险并非个体诊断。",
       "vocabs": [
         {
-          "word": "play an important role",
-          "meaning": "起重要作用",
-          "example": "Local volunteers play an important role in keeping the library open."
+          "word": "sets up home",
+          "meaning": "安家",
+          "example": "The bird sets up home in a tree."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 113920,
-      "endMs": 120799,
-      "en": "[Safety summary] But the encounter does not always clear the infection.",
-      "zh": "【安全概述】但这次相遇并不总能清除感染。",
-      "note": "是部分否定，既不保证一定清除，也不是说从来不能清除。",
+      "startMs": 103380,
+      "endMs": 111580,
+      "en": "a giant living cave system, defended by billions of macrophages, powerful guard cells that hunt and kill intruders.",
+      "zh": "肺就像一个巨大的活洞穴系统，由数十亿巨噬细胞守卫，它们是搜寻并清除入侵者的强大守卫细胞。",
+      "note": "defended by 是过去分词后置修饰；guard cells 是免疫细胞的拟人化比喻。",
       "vocabs": [
         {
-          "word": "does not always",
-          "meaning": "并不总是；并非每次都",
-          "example": "The shortest route does not always save time."
+          "word": "defended by",
+          "meaning": "由……守卫",
+          "example": "The system is defended by its barriers."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 120799,
-      "endMs": 128400,
-      "en": "[Safety summary] The immune response and the infection can persist together.",
-      "zh": "【安全概述】免疫反应可能持续，感染也可能同时存在。",
-      "note": "can 表可能，persist 强调长期不消失；together 说并存。",
+      "startMs": 112140,
+      "endMs": 117860,
+      "en": "The TB bug is quickly attacked and devoured alive. Unfortunately, this is its plan.",
+      "zh": "结核菌很快受到攻击，被活活吞噬。不幸的是，这正是它的“计划”。",
+      "note": "bug 在此指微生物；plan 是对病原体性质的拟人化，并非有意识地制定计划。",
       "vocabs": [
         {
-          "word": "can persist together",
-          "meaning": "可能共同持续",
-          "example": "The two patterns can persist together in the same dataset."
+          "word": "devoured alive",
+          "meaning": "被活活吞噬",
+          "example": "The animation shows microbes being devoured."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 128400,
-      "endMs": 134879,
-      "en": "[Safety summary] The infection can be difficult for the body to eliminate.",
-      "zh": "【安全概述】这种感染可能难以被人体彻底清除。",
-      "note": "for the body 说明执行 eliminate 的一方；can 保留个体差异与结果上的不确定。",
+      "startMs": 117880,
+      "endMs": 123660,
+      "en": "The White Death is the worst kind of parasite, an immune system parasite.",
+      "zh": "“白色死神”是最糟糕的一类寄生者，一种免疫系统中的寄生者。",
+      "note": "parasite 是寄生者，旁白用来比喻结核菌可在免疫细胞中存活；不是分类学上通常说的寄生虫。",
       "vocabs": [
         {
-          "word": "difficult for the body to eliminate",
-          "meaning": "人体难以清除",
-          "example": "The lesson compares conditions that are difficult for the body to eliminate."
+          "word": "an immune system parasite",
+          "meaning": "免疫系统中的寄生者",
+          "example": "The documentary uses the phrase an immune system parasite."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 134879,
-      "endMs": 141919,
-      "en": "[Safety summary] It can persist even while the immune system responds.",
-      "zh": "【安全概述】哪怕免疫系统在反应，感染也仍有可能持续。",
-      "note": "even 加强让步；while 连接同时可能发生的过程。",
+      "startMs": 124700,
+      "endMs": 131660,
+      "en": "Macrophages grab their victims, trap them inside a phagosome, and flood it with acid that rips them to pieces.",
+      "zh": "巨噬细胞抓住目标，把它困在吞噬体里，并用酸性环境分解它。",
+      "note": "phagosome 指吞噬细胞形成的囊泡；rips them to pieces 是原片对细胞内降解的夸张描述。",
       "vocabs": [
         {
-          "word": "even while",
-          "meaning": "即使在……的同时",
-          "example": "The clock kept running even while we changed the display."
+          "word": "inside a phagosome",
+          "meaning": "在吞噬体内部",
+          "example": "The illustration shows a particle inside a phagosome."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 141919,
-      "endMs": 149840,
-      "en": "[Safety summary] This helps explain why infection does not always cause immediate illness.",
-      "zh": "【安全概述】这有助于解释，为什么感染并不一定立刻引起疾病。",
-      "note": "明确区分感染与立即发病；not always 不等于永远不会。",
+      "startMs": 132120,
+      "endMs": 138100,
+      "en": "But TB evolved a thick, waxy coat that makes it completely immune to those acids.",
+      "zh": "但结核菌演化出厚厚的蜡质外层，令它对这些酸具有很强的抵抗力，原片称完全免疫。",
+      "note": "waxy coat 指蜡质外层；completely immune 是原片的戏剧化概括，不代表所有条件下绝对耐受。",
       "vocabs": [
         {
-          "word": "does not always cause immediate illness",
-          "meaning": "不一定立刻引起疾病",
-          "example": "The report explains why exposure does not always cause immediate illness."
+          "word": "a thick, waxy coat",
+          "meaning": "厚厚的蜡质外层",
+          "example": "A leaf may have a thick, waxy coat."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 149840,
-      "endMs": 152800,
-      "en": "[Safety summary] The course of the infection can be slow.",
-      "zh": "【安全概述】感染进程可能很缓慢。",
-      "note": "course 指随时间发展的过程，不是课程或疗程；can 表可能，不预测某人病情。",
+      "startMs": 138620,
+      "endMs": 143980,
+      "en": "Worse, it captures and modifies the macrophage to be a perfect host.",
+      "zh": "更糟糕的是，它占据并改变巨噬细胞，使后者成为适合它生存的宿主。",
+      "note": "perfect host 是原片的形象说法；指天然感染过程中病原和宿主细胞的相互作用。",
       "vocabs": [
         {
-          "word": "the course of the infection",
-          "meaning": "感染的进程",
-          "example": "The clinician's notes describe the course of the infection."
+          "word": "a perfect host",
+          "meaning": "理想的宿主",
+          "example": "The documentary uses the expression a perfect host."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 155000,
-      "endMs": 160240,
-      "en": "[Safety summary] The video contrasts tuberculosis with infections that progress more quickly.",
-      "zh": "【安全概述】影片把结核病与病程进展较快的感染作对比。",
-      "note": "that 引导定语从句；比较的是病程进展速度，并非给出时间表。",
+      "startMs": 144400,
+      "endMs": 152660,
+      "en": "Like a tiny vampire, the parasite slowly consumes the cell. TB then replicates extremely slowly.",
+      "zh": "像一个微小的吸血鬼一样，这个寄生者慢慢消耗细胞，随后结核菌极缓慢地增殖。",
+      "note": "vampire 是比喻；replicates 指增殖。这里谈自然病程而非实验操作。",
       "vocabs": [
         {
-          "word": "infections that progress more quickly",
-          "meaning": "进展较快的感染",
-          "example": "The lecture discusses infections that progress more quickly than others."
+          "word": "replicates extremely slowly",
+          "meaning": "增殖极为缓慢",
+          "example": "Some organisms reproduce slowly under natural conditions."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 160240,
-      "endMs": 161679,
-      "en": "[Safety summary] Different infections can put different demands on the body's defenses.",
-      "zh": "【安全概述】不同的感染，会给身体防御系统带来不同的负担。",
-      "note": "put demands on 常用来描写某事占用资源或提出要求。",
+      "startMs": 153180,
+      "endMs": 161080,
+      "en": "Other microbes that make you sick multiply up to 60 times faster, exploding their numbers before the immune system can eradicate them.",
+      "zh": "其他致病微生物增殖速度最多可快60倍，在免疫系统清除它们之前数量急剧增长。",
+      "note": "up to 表上限，原片是宽泛的病程对比；不同微生物与自然条件存在差异。",
       "vocabs": [
         {
-          "word": "put different demands on",
-          "meaning": "对……提出不同的要求；带来不同负担",
-          "example": "Long and short projects put different demands on the team."
+          "word": "up to 60 times faster",
+          "meaning": "最多快60倍",
+          "example": "The updated device can process data up to 60 times faster."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 161679,
-      "endMs": 167259,
+      "startMs": 161440,
+      "endMs": 166540,
       "en": "But the White Death is so well adapted to you, it has already won by being here.",
       "zh": "但这种被称作「白色死神」的病原体适应人体的程度很高，旁白说，它一到这里就已经占了上风。",
       "note": "well 修饰 adapted；「赢了」是叙事比喻，不是对个体病程的断言。",
@@ -411,8 +411,8 @@
     },
     {
       "id": 28,
-      "startMs": 167259,
-      "endMs": 169259,
+      "startMs": 167120,
+      "endMs": 168500,
       "en": "No need to rush things.",
       "zh": "它根本不必着急。",
       "note": "相当于省略开头的 there's；这里继续借人的态度来描述病程。",
@@ -426,158 +426,113 @@
     },
     {
       "id": 29,
-      "startMs": 169259,
-      "endMs": 174679,
-      "en": "[Safety summary] The infection can persist as affected cells die.",
-      "zh": "【安全概述】受影响的细胞死亡后，感染仍可能持续。",
-      "note": "persist 强调继续存在；can 表可能性，不是每次都会这样。",
+      "startMs": 169100,
+      "endMs": 174040,
+      "en": "When its host cell is sucked dry and dies, the bacteria infect new macrophages.",
+      "zh": "当宿主细胞被消耗殆尽而死亡，这些细菌会感染新的巨噬细胞。",
+      "note": "sucked dry 是原片的夸张比喻，描述宿主细胞受损。",
       "vocabs": [
         {
-          "word": "the infection can persist",
-          "meaning": "感染可能持续存在",
-          "example": "The article explains why the infection can persist in some cases."
+          "word": "its host cell",
+          "meaning": "它的宿主细胞",
+          "example": "The study examines interactions with its host cell."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 174679,
-      "endMs": 180039,
-      "en": "[Safety summary] Cell damage can in time draw the attention of the immune system.",
-      "zh": "【安全概述】细胞损伤最终可能引起免疫系统的注意。",
-      "note": "这里表示终会或日后，不是 arrive in time 的「及时」。",
+      "startMs": 174680,
+      "endMs": 181560,
+      "en": "Although these bacteria are stealthy, the decaying corpses they leave behind do activate a proper immune response.",
+      "zh": "虽然这些细菌很隐蔽，但它们留下的死亡细胞确实会激发免疫反应。",
+      "note": "although 引出让步；do 强调谓语 activate，尸体是细胞死亡的拟人描述。",
       "vocabs": [
         {
-          "word": "in time",
-          "meaning": "到后来；随着时间推移",
-          "example": "In time, the new route became familiar."
+          "word": "activate a proper immune response",
+          "meaning": "激发免疫反应",
+          "example": "The diagram explains how the body can activate an immune response."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 180039,
-      "endMs": 182000,
-      "en": "[Safety summary] That can bring about a broader immune response.",
-      "zh": "【安全概述】这可能引发范围更广的免疫反应。",
-      "note": "bring about 表导致一项变化，不是把物体带到某处。",
+      "startMs": 181940,
+      "endMs": 185040,
+      "en": "Your body knows something is up and mobilizes its forces.",
+      "zh": "你的身体意识到不对劲，于是调动它的力量。",
+      "note": "something is up 是口语，表示事情不正常；mobilize 在这里是免疫反应的比喻。",
       "vocabs": [
         {
-          "word": "bring about",
-          "meaning": "造成；引发",
-          "example": "The new timetable may bring about a change in demand."
+          "word": "something is up",
+          "meaning": "情况不对劲",
+          "example": "She noticed something is up."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 182000,
-      "endMs": 185600,
-      "en": "The body knows something is up and mobilizes its forces.",
-      "zh": "用旁白的比方，身体察觉到不对劲，便调动防御力量。",
-      "note": "口语里指事情不寻常；身体察觉和调动都带拟人色彩。",
+      "startMs": 185600,
+      "endMs": 188180,
+      "en": "But once again, this is part of the plan.",
+      "zh": "但同样地，这在旁白的比喻中也是“计划”的一部分。",
+      "note": "once again 表再次；plan 是拟人的叙述方式，不意指病菌具有计划意识。",
       "vocabs": [
         {
-          "word": "something is up",
-          "meaning": "有情况；有点不对劲",
-          "example": "When the hallway goes silent, I know something is up."
+          "word": "part of the plan",
+          "meaning": "计划的一部分",
+          "example": "The delay was part of the plan."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 185600,
-      "endMs": 189520,
-      "en": "[Safety summary] Even after this response, the infection can continue.",
-      "zh": "【安全概述】即使发生了这种反应，感染仍可能继续。",
-      "note": "even 加强反差；this response 回指前面的免疫反应。",
+      "startMs": 188860,
+      "endMs": 198460,
+      "en": "Macrophages and many other immune cells try to kill the bacteria, but that thick cell wall makes them a formidable fortress and resistant to many attacks.",
+      "zh": "巨噬细胞和许多其他免疫细胞试图消灭细菌，但厚厚的细胞壁使它们宛如坚固堡垒，能抵御许多攻击。",
+      "note": "formidable 表强大；fortress 是对天然病原结构的科普比喻。",
       "vocabs": [
         {
-          "word": "even after this response",
-          "meaning": "即使在这种反应之后",
-          "example": "Even after this response, the committee asked for written records."
+          "word": "a formidable fortress",
+          "meaning": "强大的堡垒",
+          "example": "The castle was a formidable fortress."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 189520,
-      "endMs": 193960,
-      "en": "[Safety summary] The immune system tries to clear the infection.",
-      "zh": "【安全概述】免疫系统会试图清除感染。",
-      "note": "try to 表尝试，不能推出一定成功。",
+      "startMs": 198780,
+      "endMs": 201420,
+      "en": "And it infects its attackers in the process.",
+      "zh": "在这个过程中，它又感染了那些对它发起攻击的免疫细胞。",
+      "note": "in the process 表在过程中；attackers 回指免疫细胞。",
       "vocabs": [
         {
-          "word": "tries to clear",
-          "meaning": "试图清除",
-          "example": "The crew tries to clear the path before dawn."
+          "word": "in the process",
+          "meaning": "在这个过程中",
+          "example": "New problems emerged in the process."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 193960,
-      "endMs": 198920,
-      "en": "[Safety summary] But the body's defenses do not always eliminate it.",
-      "zh": "【安全概述】但身体的防御系统并不总能消除感染。",
-      "note": "not always 表并非每次都如此，而非从不；it 指感染。",
+      "startMs": 201780,
+      "endMs": 207340,
+      "en": "So when your cells can't kill them, they do the next best thing: keep the parasites from escaping.",
+      "zh": "所以当细胞无法消灭它们时，就退而求其次：防止这些寄生者逃逸。",
+      "note": "the next best thing 表退而求其次；这里描述机体对自然感染的免疫反应。",
       "vocabs": [
         {
-          "word": "do not always eliminate it",
-          "meaning": "并不总能消除它",
-          "example": "Filters reduce glare, but they do not always eliminate it."
+          "word": "the next best thing",
+          "meaning": "次优办法",
+          "example": "We chose the next best thing."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 198920,
-      "endMs": 201920,
-      "en": "[Safety summary] More cells can be affected over time.",
-      "zh": "【安全概述】随着时间推移，可能有更多细胞受到影响。",
-      "note": "can 加被动表达可能受到影响，没有指定速度。",
-      "vocabs": [
-        {
-          "word": "more cells can be affected",
-          "meaning": "可能有更多细胞受到影响",
-          "example": "The chart asks whether more cells can be affected as conditions change."
-        }
-      ]
-    },
-    {
-      "id": 37,
-      "startMs": 201920,
-      "endMs": 206640,
-      "en": "[Safety summary] When the body cannot clear the infection, it may try to contain it.",
-      "zh": "【安全概述】如果身体没能清除感染，也可能试着把它限制在一定范围里。",
-      "note": "contain 在此强调不让范围继续扩展，不等同于 clear 的彻底清除。",
-      "vocabs": [
-        {
-          "word": "try to contain it",
-          "meaning": "试着遏制或限制它",
-          "example": "The staff noticed the spill and tried to contain it."
-        }
-      ]
-    },
-    {
-      "id": 38,
-      "startMs": 206640,
-      "endMs": 207640,
-      "en": "[Safety summary] In this way, it can limit the infection's spread within the body.",
-      "zh": "【安全概述】用这种方式，身体可能限制感染在体内扩散。",
-      "note": "spread 在这里作名词；limit 说的是限制，而不是完全消除。",
-      "vocabs": [
-        {
-          "word": "limit the infection's spread",
-          "meaning": "限制感染的扩散",
-          "example": "The article distinguishes efforts to limit the infection's spread from claims of elimination."
-        }
-      ]
-    },
-    {
-      "id": 39,
-      "startMs": 208079,
-      "endMs": 211920,
+      "startMs": 207860,
+      "endMs": 211540,
       "en": "A granuloma is formed, a sort of white blob.",
       "zh": "于是形成一个肉芽肿，看起来像个白色的小团块。",
       "note": "被动句突出形成的结构；「团块」是片中的外观比方。",
@@ -590,99 +545,54 @@
       ]
     },
     {
+      "id": 37,
+      "startMs": 211880,
+      "endMs": 218480,
+      "en": "In the center is a core of infected and dead macrophages, a pleasant home and food for the bacterium.",
+      "zh": "中央是由受感染和死亡巨噬细胞组成的核心，被原片比喻为细菌的家园和食物。",
+      "note": "in the center 是地点状语前置的倒装；pleasant home 是拟人的自然感染描述。",
+      "vocabs": [
+        {
+          "word": "In the center",
+          "meaning": "在中央",
+          "example": "In the center is a small circle."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "startMs": 218800,
+      "endMs": 225720,
+      "en": "Other immune cells surround this sphere of death to contain it, creating a safe space where TB can sit for years.",
+      "zh": "其他免疫细胞围住这个所谓的“死亡球”以控制它，形成原片所称结核菌可留存多年的空间。",
+      "note": "contain 指限制、控制；原片用形象语言描述肉芽肿及潜伏感染。",
+      "vocabs": [
+        {
+          "word": "to contain it",
+          "meaning": "将其控制住",
+          "example": "The wall was built to contain it."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "startMs": 226220,
+      "endMs": 233780,
+      "en": "Worse, it is perfectly protected from medication and releases chemicals that make it hard for your heavy immune weapons to be activated.",
+      "zh": "更糟糕的是，旁白称它受到保护、难以被药物作用，并释放使强力免疫反应不易启动的化学物质。",
+      "note": "perfectly protected 是原片的夸张；抗结核治疗经专业诊断和合适方案可有效，不能从此推断药物无效。heavy weapons 指免疫机制。",
+      "vocabs": [
+        {
+          "word": "make it hard",
+          "meaning": "使之困难",
+          "example": "The noise can make it hard to concentrate."
+        }
+      ]
+    },
+    {
       "id": 40,
-      "startMs": 211920,
-      "endMs": 217600,
-      "en": "[Safety summary] This structure forms as part of the body's response to the infection.",
-      "zh": "【安全概述】这种结构是身体应对感染时形成的一部分。",
-      "note": "as part of 表从属关系；不表示该结构就是全部免疫反应。",
-      "vocabs": [
-        {
-          "word": "as part of",
-          "meaning": "作为……的一部分",
-          "example": "The class read a short letter as part of the exercise."
-        }
-      ]
-    },
-    {
-      "id": 41,
-      "startMs": 217600,
-      "endMs": 218960,
-      "en": "[Safety summary] Containment does not necessarily remove the infection.",
-      "zh": "【安全概述】把感染限制在一定范围，并不一定能消除它。",
-      "note": "not necessarily 否定的是必然性，不是断言一定不能消除。",
-      "vocabs": [
-        {
-          "word": "does not necessarily remove",
-          "meaning": "并不一定能消除",
-          "example": "Opening the file again does not necessarily remove the error."
-        }
-      ]
-    },
-    {
-      "id": 42,
-      "startMs": 218960,
-      "endMs": 222960,
-      "en": "[Safety summary] The immune system can keep the infection contained for a long time.",
-      "zh": "【安全概述】免疫系统有时能在很长一段时间内控制感染。",
-      "note": "for 加一段时长，描述状态能够维持多久。",
-      "vocabs": [
-        {
-          "word": "for a long time",
-          "meaning": "长时间；很久",
-          "example": "The shop was closed for a long time."
-        }
-      ]
-    },
-    {
-      "id": 43,
-      "startMs": 222960,
-      "endMs": 226040,
-      "en": "[Safety summary] In some people, this can go on for years.",
-      "zh": "【安全概述】对有些人来说，这种状态可以持续许多年。",
-      "note": "go on 表继续；some 限定人群，不能套用给每个人。",
-      "vocabs": [
-        {
-          "word": "go on for years",
-          "meaning": "持续多年",
-          "example": "The discussion could go on for years."
-        }
-      ]
-    },
-    {
-      "id": 44,
-      "startMs": 226040,
-      "endMs": 230960,
-      "en": "[Safety summary] The infection can also be difficult to treat.",
-      "zh": "【安全概述】这种感染也可能难以治疗。",
-      "note": "difficult to 后接不定式；can 说明可能性，不是在建议治疗方案。",
-      "vocabs": [
-        {
-          "word": "difficult to treat",
-          "meaning": "难以治疗",
-          "example": "The lecture describes why some old stains are difficult to treat."
-        }
-      ]
-    },
-    {
-      "id": 45,
-      "startMs": 230960,
-      "endMs": 234480,
-      "en": "[Safety summary] The video describes a standstill between the infection and the body's defenses.",
-      "zh": "【安全概述】影片把这描述成感染和身体防御之间的僵持。",
-      "note": "standstill 在这里强调双方没有明显推进，接下条的 stalemate。",
-      "vocabs": [
-        {
-          "word": "a standstill",
-          "meaning": "停滞；僵持",
-          "example": "The negotiations came to a standstill."
-        }
-      ]
-    },
-    {
-      "id": 46,
-      "startMs": 234480,
-      "endMs": 237760,
+      "startMs": 234220,
+      "endMs": 237220,
       "en": "This is the stalemate version of tuberculosis.",
       "zh": "这就是影片所说的结核感染「僵持」状态。",
       "note": "stalemate 原用于棋局或谈判；在这里是病程叙事的比喻。",
@@ -695,9 +605,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 237760,
-      "endMs": 242359,
+      "id": 41,
+      "startMs": 237220,
+      "endMs": 241540,
       "en": "The infection is sleeping and the bacteria is doing its thing.",
       "zh": "按旁白的比方，感染仿佛在沉睡，细菌仍在做自己的事。",
       "note": "非正式表达，刻意不说明具体机制；sleeping 不是在描述字面睡眠。",
@@ -710,9 +620,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 242359,
-      "endMs": 246420,
+      "id": 42,
+      "startMs": 242240,
+      "endMs": 245800,
       "en": "This is going on right now in up to 2 billion people.",
       "zh": "按视频引用的估计，最多约有二十亿人正处于这种状态。",
       "note": "up to 指节目估计中的上限；right now 以原片的讲述时点为准。",
@@ -725,9 +635,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 246420,
-      "endMs": 250840,
+      "id": 43,
+      "startMs": 246340,
+      "endMs": 249840,
       "en": "But in 1 in 10 of them, the disease will become active.",
       "zh": "但在这些人中，按节目概括，约每十人有一人会发展为活动性结核病。",
       "note": "分母回指上一条所说的人群；不是对任一观众作个体预测。",
@@ -740,9 +650,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 250840,
-      "endMs": 256240,
+      "id": 44,
+      "startMs": 250520,
+      "endMs": 255660,
       "en": "Active tuberculosis is an emergency, but again, a slow one.",
       "zh": "活动性结核病是严重情况，但旁白强调，病程仍可逐步发展。",
       "note": "one 替代前面的 emergency；慢并不意味着不严重，也不是分诊建议。",
@@ -755,9 +665,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 256240,
-      "endMs": 260840,
+      "id": 45,
+      "startMs": 256160,
+      "endMs": 260280,
       "en": "If your immune system can't contain the infection anymore, granulomas burst.",
       "zh": "按视频的示意，如果免疫系统不再能把感染限制住，肉芽肿就可能破裂。",
       "note": "anymore 用于否定句表示「不再」；这里沿用影片概述，不说明具体条件。",
@@ -770,9 +680,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 260840,
-      "endMs": 265840,
+      "id": 46,
+      "startMs": 260760,
+      "endMs": 265100,
       "en": "Suddenly, your lungs are filled with macrophage corpses and fresh bacteria.",
       "zh": "于是肺部一下子出现大量巨噬细胞残骸和新的细菌。",
       "note": "filled 的宾语分别是片中描述的细胞残骸和细菌；戏剧化说明过程，不是个案必然表现。",
@@ -785,9 +695,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 265840,
-      "endMs": 268920,
+      "id": 47,
+      "startMs": 265100,
+      "endMs": 268640,
       "en": "Your immune system panics and overreacts.",
       "zh": "用旁白的话说，免疫系统仿佛慌了神，反应过度。",
       "note": "两个动词把系统拟人化；不是说它具有意识或情绪。",
@@ -800,9 +710,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 268920,
-      "endMs": 273240,
+      "id": 48,
+      "startMs": 268980,
+      "endMs": 272840,
       "en": "Hordes of soldiers leave your blood and rush to the infected areas.",
       "zh": "旁白把大量从血液中赶往感染部位的免疫细胞，比作蜂拥而至的士兵。",
       "note": "rush to 强调速度；士兵是对免疫细胞的比喻。",
@@ -815,11 +725,11 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 273240,
-      "endMs": 278439,
-      "en": "They order inflammation and fluids flood into your lungs, but unfortunately, your lungs",
-      "zh": "它们引发炎症，液体大量进入肺部。可遗憾的是，你的肺……",
+      "id": 49,
+      "startMs": 273160,
+      "endMs": 280460,
+      "en": "They order inflammation and fluids flood into your lungs, but unfortunately, your lungs are not made to be a battlefield.",
+      "zh": "它们引发炎症，液体大量进入肺部。可遗憾的是，你的肺不是为当「战场」而生的。",
       "note": "flood 本指发洪水，这里用来强调体内液体聚集。",
       "vocabs": [
         {
@@ -830,26 +740,11 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 278439,
-      "endMs": 281159,
-      "en": "are not made to be a battlefield.",
-      "zh": "不是为当「战场」而生的。",
-      "note": "接上条的 lungs；战场是说明组织可能受累的比喻。",
-      "vocabs": [
-        {
-          "word": "are not made to be",
-          "meaning": "并不是为充当……而构造的",
-          "example": "These shelves are not made to be ladders."
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "startMs": 281159,
-      "endMs": 285539,
-      "en": "In their panic, your immune cells don't care, they're running around with flamethrowers",
-      "zh": "用片中的夸张画面来说，免疫细胞仿佛一慌就拿着「喷火器」到处跑，",
+      "id": 50,
+      "startMs": 281060,
+      "endMs": 289680,
+      "en": "In their panic, your immune cells don't care, they're running around with flamethrowers trying to purge the infection, but causing terrible damage.",
+      "zh": "用片中的夸张画面来说，免疫细胞仿佛一慌就拿着「喷火器」到处跑，试图清除感染，却也造成严重损伤。",
       "note": "是片中渲染炎症的虚构画面，不是字面武器或实际情绪。",
       "vocabs": [
         {
@@ -860,26 +755,11 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 285539,
-      "endMs": 290439,
-      "en": "trying to purge the infection, but causing terrible damage.",
-      "zh": "试图清除感染，却也造成严重损伤。",
-      "note": "but 对照目的与副作用；terrible 强化损伤程度。",
-      "vocabs": [
-        {
-          "word": "causing terrible damage",
-          "meaning": "造成严重损伤",
-          "example": "The flood moved through the empty warehouse, causing terrible damage."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 290439,
-      "endMs": 295599,
-      "en": "As fluids and dead tissue amass, it becomes difficult to breathe and you begin coughing",
-      "zh": "随着液体和坏死组织积聚，呼吸变得困难，也会开始……",
+      "id": 51,
+      "startMs": 290320,
+      "endMs": 298060,
+      "en": "As fluids and dead tissue amass, it becomes difficult to breathe and you begin coughing hard, sometimes even coughing up blood.",
+      "zh": "随着液体和坏死组织积聚，呼吸变得困难，也会开始剧烈咳嗽，有时甚至咳血。",
       "note": "it 是形式主语，to breathe 说明困难在哪里；节目并不是凭这些表现单独下诊断。",
       "vocabs": [
         {
@@ -890,69 +770,39 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 295599,
-      "endMs": 298680,
-      "en": "hard, sometimes even coughing up blood.",
-      "zh": "剧烈咳嗽，有时甚至咳血。",
-      "note": "cough up 指咳出；sometimes 限定为有时发生，非人人都会出现。",
-      "vocabs": [
-        {
-          "word": "coughing up blood",
-          "meaning": "咳血；咳出血来",
-          "example": "The phrase “coughing up blood” appears in the transcript as an example of a symptom."
-        }
-      ]
-    },
-    {
-      "id": 61,
+      "id": 52,
       "startMs": 298680,
-      "endMs": 303680,
-      "en": "[Safety summary] People with active tuberculosis in the lungs can spread it to others.",
-      "zh": "【安全概述】患有活动性肺结核的人可能把它传给别人。",
-      "note": "can 表这种可能性，不是说每次接触都会发生；it 回指结核病。",
+      "endMs": 305940,
+      "en": "And again, this is part of the plan because now you spread millions of bacteria catching rides in tiny droplets.",
+      "zh": "旁白再次用“计划”作比喻：此时大量细菌可随微小呼吸飞沫传播。",
+      "note": "catch a ride 比喻搭车；原片是解释自然空气传播的公共卫生背景，具体传染风险需专业评估。",
       "vocabs": [
         {
-          "word": "can spread it to others",
-          "meaning": "可能把它传给其他人",
-          "example": "The article explains the phrase “can spread it to others” without giving extra details."
+          "word": "catching rides",
+          "meaning": "搭便车",
+          "example": "The seeds travel by catching rides on animals."
         }
       ]
     },
     {
-      "id": 62,
-      "startMs": 303680,
-      "endMs": 306520,
-      "en": "[Safety summary] Tuberculosis can spread through the air.",
-      "zh": "【安全概述】结核病可以经空气传播。",
-      "note": "through 表途径；此处只保留一般性描述，不添加传播条件。",
-      "vocabs": [
-        {
-          "word": "through the air",
-          "meaning": "通过空气；经空气",
-          "example": "The sound carried through the air."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 306520,
-      "endMs": 310000,
-      "en": "You burn a high fever and lose weight as your body is severely affected.",
-      "zh": "身体受到严重影响，你可能会发高烧、体重下降。",
+      "id": 53,
+      "startMs": 306460,
+      "endMs": 310800,
+      "en": "You burn a high fever and lose weight as your body is severely stressed.",
+      "zh": "你发高烧并且体重减轻，身体承受着严重压力。",
       "note": "as 引出伴随情况；列举症状不能用于自行判断病情。",
       "vocabs": [
         {
-          "word": "as your body is severely affected",
-          "meaning": "身体受到严重影响时",
-          "example": "The lesson explains what “as your body is severely affected” refers to in the story."
+          "word": "as your body is severely stressed",
+          "meaning": "因为你的身体承受严重压力",
+          "example": "You may feel tired as your body is severely stressed."
         }
       ]
     },
     {
-      "id": 64,
-      "startMs": 310000,
-      "endMs": 315639,
+      "id": 54,
+      "startMs": 311280,
+      "endMs": 315700,
       "en": "You turn into a ghost version of yourself. Even if you are treated, this",
       "zh": "你可能虚弱得仿佛成了自己的影子。就算接受治疗，这个",
       "note": "用幽灵比喻虚弱和消瘦，不是每位患者都会有相同表现。",
@@ -965,9 +815,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 315639,
-      "endMs": 321519,
+      "id": 55,
+      "startMs": 315700,
+      "endMs": 321460,
       "en": "phase can last weeks to months and is very serious. Insufficiently treated, TB",
       "zh": "阶段仍可能持续数周至数月，而且病情可能很严重。如果结核病未得到充分治疗，",
       "note": "to 划出片中描述的范围，不代表个人病程一定落在其中。",
@@ -980,9 +830,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 321519,
-      "endMs": 327879,
+      "id": 56,
+      "startMs": 321460,
+      "endMs": 327880,
       "en": "will over months, years or even decades slowly overtake your body. Especially for",
       "zh": "它可能在数月、数年甚至更久的时间里逐渐损害身体。尤其对",
       "note": "用 overtake 比喻疾病发展，片中时间跨度不是个体预测。",
@@ -995,9 +845,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 327879,
-      "endMs": 332359,
+      "id": 57,
+      "startMs": 327880,
+      "endMs": 332480,
       "en": "children or those already weakened, this can be too much and the disease",
       "zh": "儿童或身体本已衰弱的人，病情可能超过身体能承受的程度，",
       "note": "those 代指 people，weakened 是缩略后的后置修饰。",
@@ -1010,9 +860,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 332359,
-      "endMs": 337800,
+      "id": 58,
+      "startMs": 332480,
+      "endMs": 337980,
       "en": "wins the war. The bacterium spreads to other organs, lung function breaks down",
       "zh": "最终导致重症。按影片描述，细菌可能累及其他器官，肺功能也可能严重衰退，",
       "note": "break down 本可指机器失灵，这里指生理功能衰退；不是所有病例都会如此。",
@@ -1025,9 +875,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 338240,
-      "endMs": 347159,
+      "id": 59,
+      "startMs": 338460,
+      "endMs": 347180,
       "en": "and the patient dies. 1.3 million people died this way in 2023 alone. The worst",
       "zh": "甚至死亡。影片援引的估算是，仅二〇二三年就有约一百三十万人死于结核病。",
       "note": "alone 放在年份后强调单年；这是原片采用的群体死亡估算。",
@@ -1040,9 +890,9 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 347159,
-      "endMs": 353960,
+      "id": 60,
+      "startMs": 347180,
+      "endMs": 353920,
       "en": "kind of problem. Tuberculosis is the worst kind of problem, a slow one. Instead",
       "zh": "影片说，结核病属于最棘手的一类问题，因为它往往发展缓慢。",
       "note": "是作者的修辞评价，不是给疾病作严格排名。",
@@ -1055,9 +905,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 353960,
-      "endMs": 359159,
+      "id": 61,
+      "startMs": 353920,
+      "endMs": 359140,
       "en": "of killing millions quickly, like COVID, scaring a panicked humanity into frantic",
       "zh": "与影片所说容易引起高度警觉、促使公众迅速",
       "note": "是对公共反应的夸张概括，不指全人类反应一致。",
@@ -1070,9 +920,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 359159,
-      "endMs": 364799,
+      "id": 62,
+      "startMs": 359140,
+      "endMs": 364820,
       "en": "action, TB is a smoldering fire, killing too slowly for our short",
       "zh": "行动的疫情不同，结核病像一团闷烧的火，病程发展缓慢，容易超出公众的",
       "note": "smolder 指缓慢阴燃；这里比喻长期不显眼的公共卫生问题。",
@@ -1085,11 +935,11 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 364880,
-      "endMs": 369920,
-      "en": "attention span. The symptoms are often mild for many months, so you don't feel",
-      "zh": "注意力范围。症状可能在数月内都不明显，使人不觉得自己",
+      "id": 63,
+      "startMs": 364820,
+      "endMs": 370780,
+      "en": "attention span. The symptoms are often mild for many months, so you don't feel in danger.",
+      "zh": "注意力范围。症状通常数月内都不严重，所以你不会感觉处于危险之中。",
       "note": "often 描述影片说的可能趋势，不表示所有病例都轻微。",
       "vocabs": [
         {
@@ -1100,129 +950,114 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 369920,
-      "endMs": 375180,
-      "en": "in danger. Tuberculosis doesn't want to kill you, of course. It wants to stay",
-      "zh": "身处危险。旁白把结核病拟人化，说它不像是在追求立刻造成严重后果。",
-      "note": "其意思接上条的 don't feel；疾病没有主观需要或意图。",
+      "id": 64,
+      "startMs": 371220,
+      "endMs": 376420,
+      "en": "Tuberculosis doesn't want to kill you, of course. It wants to stay alive and spread.",
+      "zh": "当然，结核病并非想杀死你。旁白把它拟人为想继续生存并传播。",
+      "note": "want 是拟人化叙述，不意味着病原体有意图。",
       "vocabs": [
         {
-          "word": "in danger",
-          "meaning": "处于危险中",
-          "example": "The guide checked whether any hikers were in danger."
+          "word": "stay alive",
+          "meaning": "维持生存",
+          "example": "Living organisms need resources to stay alive."
         }
       ]
     },
     {
-      "id": 75,
-      "startMs": 375180,
-      "endMs": 380800,
-      "en": "[Safety summary] The narrator turns to how everyday contact affects public health.",
-      "zh": "【安全概述】旁白接下来谈日常接触怎样影响公共卫生。",
-      "note": "安全概述：everyday 作形容词，指普通生活中的事，与 every day「每天」不同。",
+      "id": 65,
+      "startMs": 376980,
+      "endMs": 379660,
+      "en": "And to do this, it exploits human behavior.",
+      "zh": "原片说，它借助了人类的行为来做到这一点。",
+      "note": "exploit 在此指利用；接下来讨论的是疾病传播及公共卫生。",
       "vocabs": [
         {
-          "word": "everyday contact",
-          "meaning": "日常接触",
-          "example": "Everyday contact with neighbors helped her settle in."
+          "word": "human behavior",
+          "meaning": "人类行为",
+          "example": "Public health research studies human behavior."
         }
       ]
     },
     {
-      "id": 76,
-      "startMs": 380800,
-      "endMs": 384800,
-      "en": "[Safety summary] People who spend a lot of time together may be exposed.",
-      "zh": "【安全概述】经常长时间相处的人，可能接触到感染来源。",
-      "note": "安全概述：may 表可能接触，不等于一定感染。",
+      "id": 66,
+      "startMs": 380240,
+      "endMs": 388020,
+      "en": "The people you are most likely to infect are your family and friends, co-workers, or neighbors, the people you spend a lot of time with.",
+      "zh": "最有可能被传染的是家人朋友、同事或邻居，也就是与你相处时间较长的人。",
+      "note": "most likely 表较高可能性；这是接触者保护的公共卫生背景，不是个体风险的确定值。",
       "vocabs": [
         {
-          "word": "spend a lot of time together",
-          "meaning": "长时间相处",
-          "example": "The students spend a lot of time together during rehearsals."
+          "word": "the people you spend a lot of time with",
+          "meaning": "与你长时间相处的人",
+          "example": "The people you spend a lot of time with often know you well."
         }
       ]
     },
     {
-      "id": 77,
-      "startMs": 384800,
-      "endMs": 389480,
-      "en": "[Safety summary] Early diagnosis and support can help protect people around a patient.",
-      "zh": "【安全概述】尽早诊断并获得支持，有助于保护患者周围的人。",
-      "note": "安全概述：can help 表可能有助益，不是保证或个人诊疗指示。",
+      "id": 67,
+      "startMs": 388460,
+      "endMs": 393300,
+      "en": "When COVID brought the world to a halt, the average patient infected two to three people.",
+      "zh": "COVID让世界停摆时，旁白称平均每名患者感染了两到三个人。",
+      "note": "bring to a halt 表使停止；数值是影片对疫情的历史概括，实际传播因时期与环境而异。",
       "vocabs": [
         {
-          "word": "Early diagnosis and support",
-          "meaning": "尽早诊断并提供支持",
-          "example": "Early diagnosis and support are themes in the novel."
+          "word": "brought the world to a halt",
+          "meaning": "让世界停摆",
+          "example": "The severe storm brought the town to a halt."
         }
       ]
     },
     {
-      "id": 78,
-      "startMs": 389480,
-      "endMs": 394280,
-      "en": "[Safety summary] Tuberculosis control calls for sustained public-health efforts.",
-      "zh": "【安全概述】控制结核病需要持续的公共卫生努力。",
-      "note": "安全概述：sustained 指长期维持，而不是仅开展一次。",
+      "id": 68,
+      "startMs": 393800,
+      "endMs": 398640,
+      "en": "An active TB patient infects five to 15 people in a year.",
+      "zh": "原片称，活动性结核病患者一年可能感染5到15个人。",
+      "note": "这是影片的群体传播估算，不适用于每一名患者；治疗和防控可降低传染风险。",
       "vocabs": [
         {
-          "word": "sustained public-health efforts",
-          "meaning": "持续的公共卫生努力",
-          "example": "The museum highlights sustained public-health efforts over several decades."
+          "word": "in a year",
+          "meaning": "在一年里",
+          "example": "The project completed several studies in a year."
         }
       ]
     },
     {
-      "id": 79,
-      "startMs": 394320,
-      "endMs": 400840,
-      "en": "[Safety summary] Active lung tuberculosis can be contagious.",
-      "zh": "【安全概述】活动性肺结核可能具有传染性。",
-      "note": "安全概述：can 表可能性；不据此判断某个人是否会传播。",
+      "id": 69,
+      "startMs": 399620,
+      "endMs": 403560,
+      "en": "Most people catch it via breathing tiny droplets from a cough or sneeze.",
+      "zh": "多数人在吸入咳嗽或打喷嚏所产生的微小飞沫时感染。",
+      "note": "via 表经由；结核病可通过空气传播，此为一般公共卫生知识。",
       "vocabs": [
         {
-          "word": "can be contagious",
-          "meaning": "可能有传染性",
-          "example": "The guide explains what it means when an infection can be contagious."
+          "word": "via breathing",
+          "meaning": "通过吸入",
+          "example": "Particles may enter via breathing."
         }
       ]
     },
     {
-      "id": 80,
-      "startMs": 400840,
-      "endMs": 405159,
-      "en": "[Safety summary] The infection can spread through the air.",
-      "zh": "【安全概述】这种感染可经空气传播。",
-      "note": "安全概述：through 表经由的媒介；只保留一般性的公共卫生信息。",
+      "id": 70,
+      "startMs": 403940,
+      "endMs": 410740,
+      "en": "This is especially common in crowded, poorly ventilated housing or workplaces, which is why TB exploded",
+      "zh": "原片称，这在拥挤且通风不良的住房或工作场所尤其常见，这也是结核病大量流行的原因，",
+      "note": "poorly ventilated 指通风不良；公共卫生中应重视通风、诊断治疗和接触者保护。",
       "vocabs": [
         {
-          "word": "spread through the air",
-          "meaning": "通过空气传播",
-          "example": "The smell of fresh bread began to spread through the air."
+          "word": "poorly ventilated",
+          "meaning": "通风不良的",
+          "example": "The organization advises avoiding poorly ventilated spaces."
         }
       ]
     },
     {
-      "id": 81,
-      "startMs": 405159,
-      "endMs": 410840,
-      "en": "[Safety summary] Good ventilation is one way to reduce exposure indoors.",
-      "zh": "【安全概述】良好的通风是减少室内接触风险的一种方式。",
-      "note": "安全概述：one way 指有帮助的方法之一，不是消除风险的保证。",
-      "vocabs": [
-        {
-          "word": "Good ventilation",
-          "meaning": "良好的通风",
-          "example": "Good ventilation made the studio more comfortable."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 410840,
-      "endMs": 415560,
+      "id": 71,
+      "startMs": 410740,
+      "endMs": 415500,
       "en": "during the Industrial Revolution. And indeed, wherever we see new unplanned",
       "zh": "视频把这一公共卫生问题与工业革命时期联系起来；随后指出，缺少规划的",
       "note": "开头承接历史转场；during 强调某个时期之内。",
@@ -1235,9 +1070,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 415560,
-      "endMs": 420000,
+      "id": 72,
+      "startMs": 415500,
+      "endMs": 420040,
       "en": "and overcrowded urbanization from Lagos to St. Petersburg, we tend to",
       "zh": "城市扩张若又十分拥挤，从拉各斯到圣彼得堡，影片认为往往也能看到",
       "note": "原片进行跨地域的历史概括，并非对每个城市的当前风险评估。",
@@ -1250,9 +1085,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 420000,
-      "endMs": 425319,
+      "id": 73,
+      "startMs": 420040,
+      "endMs": 425300,
       "en": "see a rise of the white death alongside it. Today, most cases of active",
       "zh": "结核病这一「白色死神」随之增多。如今，按影片介绍，大多数活动性",
       "note": "white death 是结核病的历史称号；alongside 表伴随，不足以单独证明因果。",
@@ -1265,9 +1100,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 425319,
-      "endMs": 429879,
+      "id": 74,
+      "startMs": 425300,
+      "endMs": 429700,
       "en": "tuberculosis, the version that spreads the disease further, can be cured",
       "zh": "结核病可以治愈；片中特别关注其中具有传染性的情况。",
       "note": "can 指有治愈的可能，不是对个人结局的保证；传染性也需按病情判断。",
@@ -1280,9 +1115,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 429879,
-      "endMs": 434319,
+      "id": 75,
+      "startMs": 429700,
+      "endMs": 434320,
       "en": "with a four-month regimen of four different antibiotics. But if that's",
       "zh": "影片举的是一种标准疗程，涉及四种抗生素，为期四个月。不过如果真是",
       "note": "four-month 作定语，month 用单数；这里描述某项标准方案，并非适用于每个病例或建议自行用药。",
@@ -1295,9 +1130,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 434319,
-      "endMs": 439159,
+      "id": 76,
+      "startMs": 434320,
+      "endMs": 438900,
       "en": "the case, how is this still the deadliest infectious disease on Earth?",
       "zh": "这样，怎么按影片当时的比较，它仍是造成死亡最多的传染病之一呢？",
       "note": "if that's the case 跨条承接上条，转入治疗存在与现实可及之间的反差。",
@@ -1310,9 +1145,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 440280,
-      "endMs": 445599,
+      "id": 77,
+      "startMs": 440080,
+      "endMs": 445420,
       "en": "Between 1940 and 1965, humans developed several drugs to fight TB,",
       "zh": "一九四〇到一九六五年间，人类研发出了几种应对结核病的药物，",
       "note": "between A and B 标明历史范围；这里是影片对药物史的概括。",
@@ -1325,9 +1160,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 445599,
-      "endMs": 450960,
+      "id": 78,
+      "startMs": 445760,
+      "endMs": 450820,
       "en": "finally making it curable. It was a true achievement of human ingenuity,",
       "zh": "终于让结核病成为可以治愈的疾病。这是人类创造力的一项真正成就，",
       "note": "ingenuity 指发明和解决难题的才智，不指道德品质。",
@@ -1340,11 +1175,11 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 451280,
-      "endMs": 455799,
-      "en": "but we didn't do a great job of distributing the cure. While tuberculosis",
-      "zh": "但让治疗真正到达有需要的人，做得没有那么好。影片表示，结核病",
+      "id": 79,
+      "startMs": 451360,
+      "endMs": 459920,
+      "en": "but we didn't do a great job of distributing the cure. While tuberculosis is almost extinct in much of Europe, the US and the Middle East, it is",
+      "zh": "但让治疗真正到达有需要的人，做得没有那么好。影片表示，结核病在欧洲、美国和中东的一些地区已明显少见，但",
       "note": "distribute 强调可及和分配；存在疗法并不等于所有人都能获得。",
       "vocabs": [
         {
@@ -1355,27 +1190,12 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 455799,
-      "endMs": 459919,
-      "en": "is almost extinct in much of Europe, the US and the Middle East, it is",
-      "zh": "在欧洲、美国和中东的一些地区已明显少见，但",
-      "note": "原片用语夸张，不能理解为相关地区没有病例或疾病已被根除。",
-      "vocabs": [
-        {
-          "word": "almost extinct",
-          "meaning": "几乎消失",
-          "example": "The old craft almost became extinct before the workshop reopened."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 459919,
-      "endMs": 465000,
-      "en": "still a very real threat in most of the world. TB kills people primarily",
-      "zh": "在全球许多地方，它仍是实实在在的威胁。影片接下来要说，哪些人最容易承受这种疾病的沉重后果……",
-      "note": "real 在此加强严重性；mostly 或 primarily 所指的人群要由后句补足。",
+      "id": 80,
+      "startMs": 459920,
+      "endMs": 467600,
+      "en": "still a very real threat in most of the world. TB kills people primarily in Africa, South America, and Asia.",
+      "zh": "在全球许多地方，它仍是实实在在的威胁。影片接下来要说，哪些人最容易承受这种疾病的沉重后果在非洲、南美洲和亚洲。",
+      "note": "real 在此加强严重性；mostly 或 primarily 所指的人群要由后句补足。 in 引出所在地；本条承接前一句，不另补具体对象。",
       "vocabs": [
         {
           "word": "a very real threat",
@@ -1385,24 +1205,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 465000,
-      "endMs": 468040,
-      "en": "in Africa, South America, and Asia.",
-      "zh": "……在非洲、南美洲和亚洲。",
-      "note": "in 引出所在地；本条承接前一句，不另补具体对象。",
-      "vocabs": [
-        {
-          "word": "in Africa, South America, and Asia",
-          "meaning": "在非洲、南美洲和亚洲",
-          "example": "The exhibit compares weaving traditions in Africa, South America, and Asia."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 468040,
-      "endMs": 473400,
+      "id": 81,
+      "startMs": 467600,
+      "endMs": 473140,
       "en": "In 2022, two-thirds of all TB cases were in just six countries.",
       "zh": "2022 年，全球三分之二的结核病病例集中在六个国家。",
       "note": "two-thirds 是分数表达；这是影片所引的 2022 年数据。",
@@ -1415,9 +1220,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 473400,
-      "endMs": 478599,
+      "id": 82,
+      "startMs": 473540,
+      "endMs": 478460,
       "en": "India, China, Indonesia, the Philippines, Pakistan, and Nigeria.",
       "zh": "印度、中国、印度尼西亚、菲律宾、巴基斯坦和尼日利亚。",
       "note": "英语国名 Philippines 一般带定冠词 the，Indonesia 则不带。",
@@ -1430,9 +1235,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 479240,
-      "endMs": 483320,
+      "id": 83,
+      "startMs": 479460,
+      "endMs": 483380,
       "en": "Almost half of all tuberculosis deaths happened in Southeast Asia.",
       "zh": "片中说，近半数结核病死亡病例发生在东南亚。",
       "note": "almost 表接近但未达到；统计范围按影片引用口径。",
@@ -1445,11 +1250,11 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 484280,
-      "endMs": 487400,
-      "en": "But as it is a slow problem like climate change,",
-      "zh": "但它就像气候变化一样，是一个慢慢发展的难题，",
+      "id": 84,
+      "startMs": 484120,
+      "endMs": 489980,
+      "en": "But as it is a slow problem like climate change, it was ignored instead of fought aggressively,",
+      "zh": "但它就像气候变化一样，是一个慢慢发展的难题，人们没有积极应对，反而任其被忽视。",
       "note": "slow 形容问题变化不易即时察觉，不表示它不紧迫。",
       "vocabs": [
         {
@@ -1460,24 +1265,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 487400,
-      "endMs": 490039,
-      "en": "it was ignored instead of fought aggressively,",
-      "zh": "人们没有积极应对，反而任其被忽视。",
-      "note": "连接两种相互对照的做法；这里保留旁白的评价。",
-      "vocabs": [
-        {
-          "word": "instead of",
-          "meaning": "而不是；没有……反而……",
-          "example": "We took the stairs instead of waiting for the lift."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 490039,
-      "endMs": 494920,
+      "id": 85,
+      "startMs": 490320,
+      "endMs": 494740,
       "en": "which enabled more and more strains of TB to develop antibiotic resistance,",
       "zh": "旁白认为，这使越来越多的结核菌菌株产生了抗生素耐药性，",
       "note": "develop 表逐渐形成；此处仅概括公共卫生问题，不解释如何诱导或检测耐药。",
@@ -1490,9 +1280,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 495320,
-      "endMs": 500280,
+      "id": 86,
+      "startMs": 494960,
+      "endMs": 500040,
       "en": "which is a problem because we kinda stopped making new drugs.",
       "zh": "而问题在于，那时新药研发几乎停滞了。",
       "note": "kinda 是 kind of 的口语拼写，缓和了 stopped 的绝对语气。",
@@ -1505,12 +1295,12 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 500280,
-      "endMs": 503160,
-      "en": "In the first 25 years of the antibiotic era,",
-      "zh": "在抗生素时代的最初二十五年里，",
-      "note": "era 指可用某项发展来划分的历史时期。",
+      "id": 87,
+      "startMs": 500500,
+      "endMs": 506820,
+      "en": "In the first 25 years of the antibiotic era, we developed eight different classes of drugs to treat TB.",
+      "zh": "在抗生素时代的最初二十五年里，人们开发出了八类用于治疗结核病的药物。",
+      "note": "era 指可用某项发展来划分的历史时期。 class 指药物类别，不是八种单独的药品；数量按原片历史叙述。",
       "vocabs": [
         {
           "word": "the antibiotic era",
@@ -1520,24 +1310,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 503160,
-      "endMs": 506679,
-      "en": "we developed eight different classes of drugs to treat TB.",
-      "zh": "人们开发出了八类用于治疗结核病的药物。",
-      "note": "class 指药物类别，不是八种单独的药品；数量按原片历史叙述。",
-      "vocabs": [
-        {
-          "word": "eight different classes of drugs",
-          "meaning": "八个不同类别的药物",
-          "example": "The lecture compares eight different classes of drugs at a general level."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 507400,
-      "endMs": 514600,
+      "id": 88,
+      "startMs": 507520,
+      "endMs": 514140,
       "en": "And then, in the 47 years between 1965 and 2012, we developed none.",
       "zh": "随后，从 1965 年到 2012 年的四十七年间，旁白说，人们没研发出一类新药。",
       "note": "none 回指上一条所说的药物类别；日期原样保留。",
@@ -1550,11 +1325,11 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 514600,
-      "endMs": 517160,
-      "en": "Developing new drugs is extremely expensive,",
-      "zh": "开发新药的成本极高，",
+      "id": 89,
+      "startMs": 514620,
+      "endMs": 523340,
+      "en": "Developing new drugs is extremely expensive, and there was no concentrated effort to eradicate TB, and there simply wasn't enough profit incentive.",
+      "zh": "开发新药的成本极高，当时也没有集中力量消除结核病，而且商业利润提供的动力也实在不足。",
       "note": "extremely 修饰形容词，强调程度。",
       "vocabs": [
         {
@@ -1565,39 +1340,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 517160,
-      "endMs": 520680,
-      "en": "and there was no concentrated effort to eradicate TB,",
-      "zh": "当时也没有集中力量消除结核病，",
-      "note": "concentrated 表资源和行动聚焦；这是影片对研发背景的概括。",
-      "vocabs": [
-        {
-          "word": "concentrated effort",
-          "meaning": "一次集中力量的努力",
-          "example": "The library reopened after a concentrated effort by its volunteers."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 520680,
-      "endMs": 523719,
-      "en": "and there simply wasn't enough profit incentive.",
-      "zh": "而且商业利润提供的动力也实在不足。",
-      "note": "incentive 指促使某行为发生的动力；此处是旁白的解释。",
-      "vocabs": [
-        {
-          "word": "profit incentive",
-          "meaning": "利润激励；盈利动力",
-          "example": "The interview asks how the profit incentive influences product design."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 523719,
-      "endMs": 528839,
+      "id": 90,
+      "startMs": 523540,
+      "endMs": 528980,
       "en": "There is a vaccine, but it's over 100 years old and not particularly effective.",
       "zh": "疫苗是有的，但按旁白的概括，它已有一百多年历史，效果也不是特别理想。",
       "note": "particularly 在否定句里缓和评价；不同接种人群与保护结局不能凭本句一概而论。",
@@ -1610,9 +1355,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 529480,
-      "endMs": 535799,
+      "id": 91,
+      "startMs": 529660,
+      "endMs": 535440,
       "en": "But beginning in 2012, we did finally develop two new classes of drugs that treat TB.",
       "zh": "不过从 2012 年起，终于有了两个新的结核病治疗药物类别。",
       "note": "beginning in 引出开始的年份，不表示所有研发在同一天完成。",
@@ -1625,12 +1370,12 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 535799,
-      "endMs": 539000,
-      "en": "And we may finally be at an inflection point again,",
-      "zh": "我们或许终于又到了一个转折点，",
-      "note": "借数学术语比喻趋势可能改变；may 表示希望，并不是确定结果。",
+      "id": 92,
+      "startMs": 536040,
+      "endMs": 541460,
+      "en": "And we may finally be at an inflection point again, as better vaccines are on the horizon.",
+      "zh": "我们或许终于又到了一个转折点，因为旁白认为，更好的疫苗已经有望出现。",
+      "note": "借数学术语比喻趋势可能改变；may 表示希望，并不是确定结果。 用地平线比喻将来的变化；此处是影片当时的展望，并非产品已获批准。",
       "vocabs": [
         {
           "word": "be at an inflection point",
@@ -1640,24 +1385,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 539000,
-      "endMs": 541879,
-      "en": "as better vaccines are on the horizon.",
-      "zh": "因为旁白认为，更好的疫苗已经有望出现。",
-      "note": "用地平线比喻将来的变化；此处是影片当时的展望，并非产品已获批准。",
-      "vocabs": [
-        {
-          "word": "on the horizon",
-          "meaning": "有望出现；或将到来",
-          "example": "With more builders available, a replacement bridge may be on the horizon."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 541879,
-      "endMs": 545640,
+      "id": 93,
+      "startMs": 542080,
+      "endMs": 545760,
       "en": "Companies that made COVID tests also developed a quick test for TB.",
       "zh": "原片还说，开发新冠检测的公司也研发了快速结核病检测。",
       "note": "quick 指检测所需时间较短；这里只复述影片所述进展，没有操作步骤。",
@@ -1670,9 +1400,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 546280,
-      "endMs": 552200,
+      "id": 94,
+      "startMs": 546440,
+      "endMs": 551820,
       "en": "So we now have a real opportunity to push this disease back until it dies forever.",
       "zh": "所以，旁白认为，我们现在真有机会遏制这种疾病，直到它不再流行。",
       "note": "push back 将控制疾病比作把它击退；永久消失是片中的目标，并非结果保证。",
@@ -1685,11 +1415,11 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 552200,
-      "endMs": 555799,
-      "en": "But only if we get enough people to know about TB,",
-      "zh": "但前提是，要让足够多的人知道结核病这回事，",
+      "id": 95,
+      "startMs": 552140,
+      "endMs": 558580,
+      "en": "But only if we get enough people to know about TB, like you do now, and to care about it.",
+      "zh": "但前提是，要让足够多的人知道结核病这回事，像现在的你一样了解它，也愿意关心它。",
       "note": "比单独的 if 更明确地指出必要条件；后面接倡导的目标。",
       "vocabs": [
         {
@@ -1700,26 +1430,11 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 555799,
-      "endMs": 558920,
-      "en": "like you do now, and to care about it.",
-      "zh": "像现在的你一样了解它，也愿意关心它。",
-      "note": "care about 强调重视；it 指结核病问题。",
-      "vocabs": [
-        {
-          "word": "care about it",
-          "meaning": "关心它；把它放在心上",
-          "example": "The neighbors want others to care about it, too."
-        }
-      ]
-    },
-    {
-      "id": 115,
-      "startMs": 558920,
-      "endMs": 561320,
-      "en": "A century ago, in the United States,",
-      "zh": "一百年前，在美国，",
+      "id": 96,
+      "startMs": 559040,
+      "endMs": 564760,
+      "en": "A century ago, in the United States, there were almost as many hospital beds for TB patients",
+      "zh": "一百年前，在美国，留给结核病患者的医院床位，",
       "note": "century 指一百年；以影片叙述时间为参照，不是固定年份。",
       "vocabs": [
         {
@@ -1730,24 +1445,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 561320,
-      "endMs": 564920,
-      "en": "there were almost as many hospital beds for TB patients",
-      "zh": "留给结核病患者的医院床位，",
-      "note": "这里的 beds 指收治容量，并不只是实物床具。",
-      "vocabs": [
-        {
-          "word": "hospital beds",
-          "meaning": "医院床位",
-          "example": "The city discussed how many hospital beds it would need."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 564920,
-      "endMs": 569560,
+      "id": 97,
+      "startMs": 564760,
+      "endMs": 569120,
       "en": "as for treating all other illnesses and injuries combined.",
       "zh": "几乎和供其他疾病及伤害患者使用的床位总和一样多。",
       "note": "combined 放在所列对象后表示合计；是影片援引的历史比较。",
@@ -1760,12 +1460,12 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 569560,
-      "endMs": 572760,
-      "en": "The white death was a leading cause of death in the U.S.,",
-      "zh": "这种被称为“白色死神”的疾病，曾是美国人死亡的主要原因之一，",
-      "note": "a leading 不是 the leading；避免把它译成唯一或第一位死因。",
+      "id": 98,
+      "startMs": 569740,
+      "endMs": 575860,
+      "en": "The white death was a leading cause of death in the U.S., and then one day, it just wasn't anymore.",
+      "zh": "这种被称为“白色死神”的疾病，曾是美国人死亡的主要原因之一，后来有一天，它不再是了。",
+      "note": "a leading 不是 the leading；避免把它译成唯一或第一位死因。 wasn't 省略重复的表语；“有一天”是叙事简写，不是说转变发生在单独某一天。",
       "vocabs": [
         {
           "word": "a leading cause of death",
@@ -1775,24 +1475,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 572760,
-      "endMs": 575800,
-      "en": "and then one day, it just wasn't anymore.",
-      "zh": "后来有一天，它不再是了。",
-      "note": "wasn't 省略重复的表语；“有一天”是叙事简写，不是说转变发生在单独某一天。",
-      "vocabs": [
-        {
-          "word": "just wasn't anymore",
-          "meaning": "就不再是了",
-          "example": "It had been our busiest stop, and then it just wasn't anymore."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 576600,
-      "endMs": 578200,
+      "id": 99,
+      "startMs": 576420,
+      "endMs": 578300,
       "en": "And we can do this again.",
       "zh": "我们还能再做到一次。",
       "note": "this 回指过去控制结核病的进展；是发出的呼吁，不是承诺。",
@@ -1805,9 +1490,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 579159,
-      "endMs": 583079,
+      "id": 100,
+      "startMs": 579060,
+      "endMs": 582940,
       "en": "4,000 people died of tuberculosis yesterday.",
       "zh": "按照原片引用的估算，仅昨天就有四千人死于结核病。",
       "note": "die of 后接死因；昨天是影片叙述中的一天，数字为估算，不是今日实时统计。",
@@ -1820,11 +1505,11 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 583640,
-      "endMs": 586359,
-      "en": "And we simply don't have to accept a world",
-      "zh": "但我们并不必接受这样一个世界：",
+      "id": 101,
+      "startMs": 583580,
+      "endMs": 591100,
+      "en": "And we simply don't have to accept a world where so many of us still die of a disease we know how to cure.",
+      "zh": "但我们并不必接受这样一个世界：仍有这么多人死于一种我们已经知道如何治疗的疾病。",
       "note": "don't have to 表没有必要，不是 must not 所表达的禁止。",
       "vocabs": [
         {
@@ -1835,24 +1520,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 586359,
-      "endMs": 591000,
-      "en": "where so many of us still die of a disease we know how to cure.",
-      "zh": "仍有这么多人死于一种我们已经知道如何治疗的疾病。",
-      "note": "we know how to cure 修饰 disease；是公共卫生概括，不表示人人都有同等治疗机会或疗效。",
-      "vocabs": [
-        {
-          "word": "a disease we know how to cure",
-          "meaning": "一种我们知道如何治愈的疾病",
-          "example": "The novel contrasts a disease we know how to cure with an unfamiliar illness."
-        }
-      ]
-    },
-    {
-      "id": 124,
-      "startMs": 591560,
-      "endMs": 594599,
+      "id": 102,
+      "startMs": 591760,
+      "endMs": 594660,
       "en": "The white death has been with us for millions of years.",
       "zh": "“白色死神”已经与人类相伴数百万年，按影片的说法。",
       "note": "现在完成时表示从过去延续到叙述时点；原片用拟人说法概括历史。",
@@ -1865,9 +1535,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 595319,
-      "endMs": 598680,
+      "id": 103,
+      "startMs": 595360,
+      "endMs": 598860,
       "en": "It is time to continue our journey without it.",
       "zh": "是时候在没有它陪伴的情况下继续我们的旅程了。",
       "note": "journey 比喻人类共同的历程；it 指结核病。",
@@ -1880,11 +1550,11 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 598920,
-      "endMs": 602840,
-      "en": "If you want to learn more about tuberculosis and the folks working to fight it through",
-      "zh": "如果想进一步了解结核病，以及那些通过",
+      "id": 104,
+      "startMs": 605180,
+      "endMs": 612580,
+      "en": "If you want to learn more about tuberculosis and the folks working to fight it through clinical trials and care delivery, and also learn how you can help,",
+      "zh": "如果想进一步了解结核病，以及那些通过临床试验和提供照护来对抗它的人，也想了解自己能怎样帮忙，",
       "note": "folks 是较亲切的口语；it 指结核病，through 引出工作方式。",
       "vocabs": [
         {
@@ -1895,24 +1565,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 602840,
-      "endMs": 606520,
-      "en": "clinical trials and care delivery, and also learn how you can help,",
-      "zh": "临床试验和提供照护来对抗它的人，也想了解自己能怎样帮忙，",
-      "note": "delivery 这里指把照护落实给需要的人，而非邮寄物品。",
-      "vocabs": [
-        {
-          "word": "care delivery",
-          "meaning": "照护服务的提供",
-          "example": "The report examined obstacles to care delivery in remote towns."
-        }
-      ]
-    },
-    {
-      "id": 128,
-      "startMs": 613000,
-      "endMs": 619480,
+      "id": 105,
+      "startMs": 612920,
+      "endMs": 619020,
       "en": "check out the organization Partners in Health at pih.org slash programs slash tuberculosis.",
       "zh": "原片推荐了解 Partners In Health 组织的结核病项目，并念出了其项目页面。",
       "note": "组织名沿用原片说法；本条仅转述所推荐的资料，不附新入口。",
@@ -1925,9 +1580,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 619480,
-      "endMs": 621439,
+      "id": 106,
+      "startMs": 619440,
+      "endMs": 621040,
       "en": "We've put a link in the description for you.",
       "zh": "我们把链接放在了视频简介里。",
       "note": "description 是原视频附带的文字说明。",
@@ -1940,12 +1595,12 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 621439,
-      "endMs": 624280,
-      "en": "Also, if this wasn't enough TB for you,",
-      "zh": "另外，如果这些关于结核病的内容你还没听够，",
-      "note": "带轻松语气的转场，具体后文留到下一条。",
+      "id": 107,
+      "startMs": 621180,
+      "endMs": 628320,
+      "en": "Also, if this wasn't enough TB for you, there's a crash course lecture on the history and presence of tuberculosis.",
+      "zh": "另外，如果这些关于结核病的内容你还没听够，Crash Course 还有一期讲座，介绍结核病的历史和现状。",
+      "note": "带轻松语气的转场，具体后文留到接下来的话。",
       "vocabs": [
         {
           "word": "if this wasn't enough",
@@ -1955,24 +1610,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 624280,
-      "endMs": 628919,
-      "en": "there's a crash course lecture on the history and presence of tuberculosis.",
-      "zh": "Crash Course 还有一期讲座，介绍结核病的历史和现状。",
-      "note": "presence 在这里不只是指某人到场，而是说一个问题在当今依然存在。",
-      "vocabs": [
-        {
-          "word": "the history and presence",
-          "meaning": "历史和如今的存在状况",
-          "example": "The exhibit traces the history and presence of several languages in the city."
-        }
-      ]
-    },
-    {
-      "id": 132,
-      "startMs": 628919,
-      "endMs": 631000,
+      "id": 108,
+      "startMs": 628820,
+      "endMs": 630700,
       "en": "we'll include a link to that as well.",
       "zh": "那一期的链接我们也会放上。",
       "note": "as well 放在句末，表示这个链接也会和前一个一起提供。",
@@ -1985,12 +1625,12 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 631000,
-      "endMs": 632759,
-      "en": "Steve, I'll see you on fr-",
-      "zh": "史蒂夫，周五见……",
-      "note": "I'll see you on… 是约定再见时间的常见说法，后面的星期几在这里还没说完。",
+      "id": 109,
+      "startMs": 631200,
+      "endMs": 633080,
+      "en": "Steve, I'll see you on fr- No!",
+      "zh": "史蒂夫，周五见不！",
+      "note": "I'll see you on… 是约定再见时间的常见说法，后面的星期几在这里还没说完。 短促的 No! 在这里是马上打断对方，不是在回答一个一般疑问句。",
       "vocabs": [
         {
           "word": "I'll see you",
@@ -2000,24 +1640,9 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 632759,
-      "endMs": 633620,
-      "en": "No!",
-      "zh": "不！",
-      "note": "短促的 No! 在这里是马上打断对方，不是在回答一个一般疑问句。",
-      "vocabs": [
-        {
-          "word": "No",
-          "meaning": "不；别",
-          "example": "No! That's the wrong button."
-        }
-      ]
-    },
-    {
-      "id": 135,
-      "startMs": 633620,
-      "endMs": 634620,
+      "id": 110,
+      "startMs": 633560,
+      "endMs": 634440,
       "en": "This isn't Vlogbrothers.",
       "zh": "这不是 Vlogbrothers 啊。",
       "note": "isn't 是 is not 的缩写。这里用 This 指当前节目的录制场合。",
@@ -2030,9 +1655,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 634620,
-      "endMs": 635620,
+      "id": 111,
+      "startMs": 635060,
+      "endMs": 635300,
       "en": "Soon.",
       "zh": "回头见。",
       "note": "单独说 Soon 是省略式回应，听众可以从前后文补出见面的意思。",
@@ -2045,9 +1670,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 635620,
-      "endMs": 636839,
+      "id": 112,
+      "startMs": 635720,
+      "endMs": 636760,
       "en": "I'll see you soon, Steve.",
       "zh": "回头见，史蒂夫。",
       "note": "see you soon 是自然的告别方式，放在人名之前用逗号隔开。",
