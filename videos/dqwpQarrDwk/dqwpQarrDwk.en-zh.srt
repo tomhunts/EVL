@@ -1,519 +1,334 @@
 1
-00:00:01,000 --> 00:00:03,000
+00:00:01,020 --> 00:00:02,860
 Getting to space is hard.
-去太空很难。
+进入太空很困难。
 
 2
-00:00:03,000 --> 00:00:09,000
+00:00:03,300 --> 00:00:08,600
 Right now it's like going up a mountain on a unicycle with a backpack full of explosives.
-打个夸张的比方，现在这样，就像背着一背包爆炸物，骑独轮车上山。
+目前，这就像骑着独轮车上山，背包里还装满了爆炸物一样。
 
 3
-00:00:09,000 --> 00:00:13,000
-Incredibly slow, you can't transport a lot of stuff, and you might die.
-速度慢得惊人，能带的东西不多，还可能有生命危险。
+00:00:09,120 --> 00:00:13,020
+Incredibly slow, you can't transport a lot of stuff and you might die.
+极其缓慢，无法运送很多东西，而且可能丧命。
 
 4
-00:00:13,000 --> 00:00:19,000
-[Science clarification] Near Earth’s surface, the ideal escape speed is about 40,000 kilometres an hour. That is not the speed a rocket must reach at liftoff.
-【科学说明】在地球近地表，理想逃逸速度约为每小时四万公里。这不是火箭离地时必须达到的速度。
+00:00:13,440 --> 00:00:19,120
+A rocket needs to reach a velocity of about 40,000 kilometers an hour to escape from Earth.
+一枚火箭要逃离地球，需要达到约每小时4万公里的速度。
 
 5
-00:00:19,000 --> 00:00:25,000
-On many launches, most of the vehicle’s initial mass is propellant, and its payload is a much smaller share.
-不少任务发射时，飞行器的初始质量大部分是推进剂，有效载荷只占小得多的一部分。
+00:00:19,840 --> 00:00:25,180
+To get to that speed, rockets are mostly containers for fuel with a tiny tip of payload.
+为了达到那个速度，火箭基本上是装燃料的大容器，只有顶端一小部分是有效载荷。
 
 6
-00:00:26,000 --> 00:00:34,000
+00:00:25,740 --> 00:00:33,720
 This is bad if you want to go to other planets, because you need a lot of heavy stuff if you want to survive and maybe even come back.
-要去别的行星，这就很麻烦了：要在那里活下去，甚至还有可能返回，就得带上许多沉重的物资。
+如果想去其他行星，这很不利，因为要生存下来甚至可能返回，你需要带很多沉重的东西。
 
 7
-00:00:34,000 --> 00:00:39,000
+00:00:34,520 --> 00:00:38,440
 So is there a way to get to space with less fuel and more payload?
-那么，有没有办法用更少的燃料去太空，同时带去更多有效载荷？
+那么，有没有办法用更少的燃料、运送更多有效载荷进入太空？
 
 8
-00:00:49,000 --> 00:00:54,000
-Infrastructure makes a lot of transport on Earth easier.
-在地球上，基础设施让很多运输变得更容易。
+00:00:48,380 --> 00:00:53,840
+A nice thing that solved most of our transport problems on Earth is what you call infrastructure.
+一个解决了地球上大部分运输问题的好东西，就是我们所说的基础设施。
 
 9
-00:00:54,000 --> 00:01:01,000
+00:00:54,660 --> 00:01:00,700
 Whether it's roads for cars, ports for ships or rails for trains, we've made it easier to get to places.
-不管是让汽车走的公路、让船靠的港口，还是让火车跑的铁轨，都让我们去各地更方便了。
+无论是汽车的道路、船舶的港口，还是火车的铁路，我们都让抵达目的地变得更容易。
 
 10
-00:01:01,000 --> 00:01:04,000
-Some of the same thinking can be applied to space travel.
-这些思路，有些也可以用来考虑太空旅行。
+00:01:01,580 --> 00:01:04,240
+We can apply the same solution to space travel.
+我们可以把同样的解决思路应用到太空旅行中。
 
 11
-00:01:04,000 --> 00:01:12,000
-Space infrastructure might make some journeys to orbit, the Moon, Mars and beyond easier or cheaper if it could be built and operated reliably.
-如果真能建成并可靠运行，太空基础设施或许能让某些前往轨道、月球、火星和更远地方的行程更容易或更便宜。
+00:01:04,900 --> 00:01:11,400
+Space infrastructure will make getting into orbit and out to the Moon, Mars and beyond easier and cheaper.
+太空基础设施会让进入轨道，以及前往月球、火星和更远处变得更容易、更便宜。
 
 12
-00:01:12,000 --> 00:01:16,000
+00:01:12,040 --> 00:01:15,380
 Great, but what exactly is space infrastructure?
-好啊，可太空基础设施到底是什么？
+很好，但太空基础设施究竟是什么？
 
 13
-00:01:16,000 --> 00:01:25,000
-Unlike an Earth space elevator, some basic functions of shorter space tethers have been tested in orbit.
-地球太空电梯尚未实现，但较短的太空缆索，已有一些基本功能在轨道上得到过测试。
+00:01:16,240 --> 00:01:30,340
+Unlike an Earth space elevator, which is currently science fiction, there is a simple yet promising technology that does not require new science, magic materials or huge investments and that has been tested successfully in orbit already.
+不像当时仍属于科幻的地球太空电梯，我们有一种简单却充满希望的技术，无须新的科学原理、神奇材料或巨额投资，而且已经在轨道中成功测试过。
 
 14
-00:01:25,000 --> 00:01:31,000
-Those experiments did not demonstrate an operational thousand-kilometre rotating transport system.
-那些实验并没有验证一套长达千公里、实际运行的旋转运输系统。
+00:01:30,700 --> 00:01:34,000
+A cable and a weight, known as a tether.
+一根缆索和一个配重，这就是所谓的系绳。
 
 15
-00:01:31,000 --> 00:01:35,000
-A cable and a weight, known as a tether.
-基本构想是一根缆索加一个重物，合起来称作系缆装置。
+00:01:34,780 --> 00:01:37,340
+The concept is so simple, it's surprising.
+这个概念简单得令人惊讶。
 
 16
-00:01:35,000 --> 00:01:38,000
-The concept is so simple it's surprising.
-这个概念简单得让人意外。
+00:01:38,140 --> 00:01:47,340
+What if we put tethers hundreds or thousands of kilometers long into space and had spacecraft use them as ladders to climb to higher altitudes and gain speed?
+如果我们把长达数百或数千公里的系绳放进太空，让航天器把它们当作梯子爬向更高高度并获得速度，会怎样呢？
 
 17
-00:01:38,000 --> 00:01:43,000
-What if we put tethers hundreds or thousands of kilometers long into space
-如果设想在太空里放置长达数百或数千公里的缆索，
+00:01:48,400 --> 00:01:53,740
+This concept is known as the skyhook. It works even better if we make it spin.
+这个概念被称为天钩。如果让它旋转，效果会更好。
 
 18
-00:01:43,000 --> 00:01:48,000
-and spacecraft used them to exchange momentum or reach a different orbit?
-让航天器用它们交换动量，或者转入另一条轨道，会怎样？
+00:01:54,100 --> 00:01:57,920
+The counterweight holds a long cable in place while it rotates around a circle.
+配重让长缆索保持在位，同时缆索沿圆周旋转。
 
 19
-00:01:48,000 --> 00:01:51,000
-This concept is known as the skyhook.
-这就是被称为“天钩”的构想。
+00:01:58,320 --> 00:02:04,660
+A rotating tether slows down its tip relative to the ground at the bottom and speeds it up at the top like a catapult.
+旋转系绳使下端相对于地面的速度减慢，并像弹射器一样让上端加速。
 
 20
-00:01:51,000 --> 00:01:54,000
-It works even better if we make it spin.
-按这个构想，如果让它旋转，效果还可以更好。
+00:02:05,240 --> 00:02:14,000
+This means that you can transfer energy from the tether and get a massive boost when released, more or less for free, equal to twice the tether's rotation velocity.
+这意味着可以从系绳转移能量，并在释放时获得巨大加速，几乎是免费的，相当于系绳旋转速度的两倍。
 
 21
-00:01:54,000 --> 00:01:58,000
-In this concept, the cable rotates about the system’s centre of mass, with a counterweight balancing the long cable.
-在这个模型中，缆索绕系统的质心转动，配重用来平衡较长的缆索。
+00:02:14,860 --> 00:02:20,680
+Specialized fibers already exist that can survive the extraordinary stresses a skyhook would be faced with.
+能够承受天钩所面临巨大应力的专用纤维已经存在。
 
 22
-00:01:58,000 --> 00:02:05,000
-In the illustrated geometry, the low tip moves more slowly along its path and the high tip moves faster, a little like a catapult.
-在图示的构型里，较低的一端沿其路径运动得更慢，较高的一端则更快，有点像弹射装置的效果。
+00:02:20,680 --> 00:02:27,760
+To protect against cuts and collisions from debris and meteorites, we can thread our tether into a web of redundant fibers.
+为了防止碎片和陨石造成的切断与撞击，我们可以把系绳编织成由冗余纤维组成的网。
 
 23
-00:02:05,000 --> 00:02:10,000
-A vehicle could gain speed by taking up some of the tether system’s energy and momentum before release,
-飞行器释放前，有可能从缆索系统取得一部分能量和动量，从而加快速度，
+00:02:28,520 --> 00:02:35,620
+Since our skyhook would pass over the same spot many times a day, this would allow small reusable shuttles to catch up with it.
+由于天钩一天中会多次经过同一地点，小型可重复使用的航天飞机就有机会追上它。
 
 24
-00:02:10,000 --> 00:02:14,000
-but that energy and momentum are not free: the tether’s motion changes in the exchange.
-但这些能量和动量不是凭空来的：交换会改变缆索自身的运动。
+00:02:35,920 --> 00:02:37,520
+Of course, it's not that easy.
+当然，这并没有那么容易。
 
 25
-00:02:14,000 --> 00:02:21,000
-Strong fibres are candidates for a skyhook, but the strength and lifetime of a full-size system have not been demonstrated.
-高强度纤维可能适用于天钩，但完整尺度系统的强度和使用寿命还没有验证。
+00:02:38,260 --> 00:02:43,500
+At its lowest point, the tether's tip is dashing through the atmosphere at around 12,000 kilometers per hour.
+在最低点，系绳尖端正以约每小时12000公里的速度掠过大气层。
 
 26
-00:02:21,000 --> 00:02:28,000
-A redundant tether could keep carrying a load after local damage, but debris and meteoroids would still be hazards.
-有冗余设计的缆索在局部受损后或许还能承载，但空间碎片和流星体仍会构成风险。
+00:02:44,000 --> 00:02:49,160
+Because of Earth's atmosphere, we can't lower the skyhook too much, or it will get too hot from air friction.
+因为地球有大气层，我们不能把天钩降得太低，否则空气摩擦会让它过热。
 
 27
-00:02:28,000 --> 00:02:35,000
-The concept would require launch opportunities that let a reusable shuttle meet the moving tether at the right place and time.
-这个构想还需要合适的发射机会，让可重复使用的航天器在恰当的地点和时间与移动中的缆索会合。
+00:02:49,160 --> 00:02:53,960
+So it will dip to a height of 80 to 150 kilometers and no lower.
+所以它会下降到80至150公里的高度，不能再低。
 
 28
-00:02:35,000 --> 00:02:40,520
-Of course, it is not that easy. Even at the low point in its swing, the tether tip would still be moving quickly.
-当然，事情没那么简单。即便摆到最低点，系绳的末端仍然移动得很快。
+00:02:54,740 --> 00:02:58,420
+To match this, we'll need specialized spacecraft that can get to the tether.
+为了配合它，我们需要能抵达系绳的专用航天器。
 
 29
-00:02:40,520 --> 00:02:45,339
-At a low enough altitude, the tip encounters Earth’s upper atmosphere,
-如果高度足够低，系绳末端就会进入地球高层大气，
+00:02:59,180 --> 00:03:06,760
+While this isn't exactly easy, it's still much cheaper than getting a big tin can filled with rocket fuel to go 40,000 kilometers an hour.
+虽然这也不算容易，但仍比让一个装满火箭燃料的大铁罐达到每小时4万公里便宜得多。
 
 30
-00:02:45,339 --> 00:02:50,099
-where drag and heating place limits on how low it could pass.
-大气阻力和加热效应会限制它能降到多低。
+00:03:07,660 --> 00:03:09,380
+Catching the tip will be a challenge too.
+抓住系绳的尖端也会是一项挑战。
 
 31
-00:02:50,099 --> 00:02:56,679
-The possible capture altitude would depend on the design and operating conditions.
-能在哪个高度接驳，要看系统设计和运行条件。
+00:03:10,120 --> 00:03:16,560
+There's only a short time window of 60 to 90 seconds to find a tiny thing in the sky moving at Mach 12.
+只有60至90秒的短暂时间窗口，去找到天空中以12马赫移动的小东西。
 
 32
-00:02:56,679 --> 00:03:01,400
-A specially designed spacecraft would still need to reach that altitude and rendezvous with the tether.
-专门设计的航天器仍得先到达那个高度，再与系绳会合。
+00:03:16,560 --> 00:03:24,740
+To make this easier, the tip could have a sort of fishing line, a kilometer long, with a navigation drone that helps the spacecraft connect.
+为了让这更容易，尖端可以带上一种长达一公里的钓线式缆绳，以及帮助航天器连接的导航无人机。
 
 33
-00:03:01,400 --> 00:03:06,640
-Using a tether could reduce the propellant a vehicle needs, but lower total costs have not been demonstrated.
-系绳可能减少航天器需要携带的推进剂，但还没有证据表明总成本会更低。
+00:03:25,640 --> 00:03:27,920
+Another challenge is keeping our skyhook in orbit.
+另一个挑战是让天钩保持在轨道中。
 
 34
-00:03:06,640 --> 00:03:12,840
-Capturing the tip would be a challenge too. An approaching vehicle would have a limited time
-接住系绳末端本身也不容易。接近中的航天器只有有限的时间，
+00:03:28,580 --> 00:03:33,860
+As more and more ships latch onto it and pull themselves up, they use up the momentum that keeps it in place.
+随着越来越多的航天器搭住它并将自己拉升，它们会消耗维持其轨道的动量。
 
 35
-00:03:12,840 --> 00:03:18,520
-to meet a small target with the required relative position and speed.
-要在这段时间里抵达一个很小的接驳点，并达到所需的相对位置和速度。
+00:03:34,180 --> 00:03:38,300
+If we don't do anything, it will slow down and crash into the atmosphere.
+如果我们什么也不做，它就会减速并坠入大气层。
 
 36
-00:03:18,520 --> 00:03:23,180
-Some proposals consider a separate capture device
-有些方案设想另加一套接驳装置，
+00:03:39,300 --> 00:03:45,580
+And here we can cheat the universe a bit. The skyhook is a battery of orbital energy.
+而在这里，我们可以稍微跟宇宙耍个巧。天钩就像一块轨道能量电池。
 
 37
-00:03:23,180 --> 00:03:29,160
-to help make the connection. Another challenge is keeping the skyhook in orbit.
-来帮助接上系绳。另一个难题，是让天钩维持在轨道上。
+00:03:45,580 --> 00:03:49,820
+It's possible to balance the payloads coming in and being sent off.
+可以让进入和送出的有效载荷相互平衡。
 
 38
-00:03:29,320 --> 00:03:33,520
-Vehicles sent to higher-energy trajectories would take momentum and energy from the tether system.
-航天器进入能量更高的轨道时，会从系绳系统带走一部分动量和能量。
+00:03:50,260 --> 00:03:57,840
+Arriving ships bringing humans and materials home to Earth add energy to the tether, which it can give to other ships departing into space.
+把人员和物资带回地球的抵达航天器向系绳补充能量，系绳可以将这份能量给予其他飞往太空的航天器。
 
 39
-00:03:33,520 --> 00:03:40,120
-Without replacing them in some way, repeated launches would alter the tether’s orbit.
-如果没有办法补回这些损失，反复发射就会改变系绳的轨道。
+00:03:58,480 --> 00:04:03,180
+This way, the tether doesn't lose any energy. The more we use it, the cheaper it gets.
+这样，系绳就不会损失能量。我们使用得越多，成本就越低。
 
 40
-00:03:40,120 --> 00:03:46,320
-The skyhook can be thought of as a store of orbital energy.
-可以把天钩想象成一个储存轨道能量的地方。
+00:04:03,820 --> 00:04:11,400
+If we're still losing energy with each boost, we can recover it with small electric or chemical engines that regularly correct the tether's position.
+如果每次加速仍有能量损失，可以用小型电推进或化学推进发动机定期校正系绳位置，从而弥补能量。
 
 41
-00:03:46,320 --> 00:03:51,600
-One possibility is to balance the transfer of energy from incoming and outgoing payloads.
-一种设想是，让进入和离开的有效载荷之间的能量转移尽量平衡。
+00:04:11,680 --> 00:04:19,820
+A set of tethers, one around Earth and one around Mars, could make trips between the planets fast, straightforward and low cost compared to rockets.
+一套系绳，一根围绕地球、一根围绕火星，可能让行星间的旅行比使用火箭更快捷、更简单且低成本。
 
 42
-00:03:51,600 --> 00:03:56,320
-In principle, an arriving vehicle could transfer energy and momentum to the tether,
-原则上，到达的航天器可以把能量和动量转给系绳，
+00:04:20,220 --> 00:04:25,340
+The Earth tether would sit in low Earth orbit to grab people and payloads and fling them off to Mars.
+地球系绳会位于近地轨道，接住人员和有效载荷，将它们送向火星。
 
 43
-00:03:56,320 --> 00:04:02,000
-which could pass some of it to a departing vehicle. Exact balance is not guaranteed.
-系绳再把其中一部分转给离开的航天器。不过，能否刚好平衡并无保证。
+00:04:25,520 --> 00:04:29,980
+The Mars tether catches them and slows them down for a landing on the surface.
+火星系绳接住它们并使其减速，以便在表面着陆。
 
 44
-00:04:02,000 --> 00:04:07,840
-Any losses or imbalance would have to be made up in other ways,
-如果有损失，或者出现不平衡，就得用别的办法弥补，
+00:04:30,420 --> 00:04:43,320
+In the opposite direction, the tether could pick up a vehicle traveling through Mars' thin atmosphere at only about 1,000 kilometers an hour, not much faster than our airliners on Earth, and fling it back to Earth to be caught and lowered down.
+反过来，系绳可以接住在火星稀薄大气中仅以约每小时1000公里速度飞行的航天器，比地球上的客机快不了多少，把它送回地球，让它被接住并降下去。
 
 45
-00:04:07,840 --> 00:04:13,000
-such as a system to restore the tether’s orbit. Now imagine two tethers:
-比如设法让系绳恢复原来的轨道。现在想象有两条系绳：
+00:04:43,320 --> 00:04:54,560
+The tethers could shorten trips between both planets from nine months down to five or even three, and reduce the scale of the rockets required by between 84 and 96 percent.
+系绳可能把两颗行星之间的旅程从九个月缩短到五个月甚至三个月，并将所需火箭规模减少84%至96%。
 
 46
-00:04:13,000 --> 00:04:16,840
-one around Earth and one around Mars, to assist travel between the planets.
-一条绕地球，另一条绕火星，帮助在两颗行星之间往返。
+00:04:54,560 --> 00:05:01,460
+Even better, people may be able to travel in relative luxury, as we could afford to invest in passenger comfort.
+更妙的是，人们或许能相对奢华地旅行，因为我们可以负担改善乘客舒适度的投资。
 
 47
-00:04:16,840 --> 00:04:22,240
-In this concept, the Earth tether would start in low Earth orbit
-按这个构想，地球这边的系绳从近地轨道起步，
+00:05:02,040 --> 00:05:04,740
+Tether travel would be first-class seats to Mars.
+系绳旅行就会成为飞往火星的头等舱座位。
 
 48
-00:04:22,240 --> 00:04:27,280
-and give a spacecraft carrying people or payloads a boost toward Mars.
-给载人或载货的航天器助力，让它飞向火星。
+00:05:05,500 --> 00:05:12,940
+Together, tethers around Earth and Mars could provide the rapid and cost-efficient transportation backbone that would make space travel affordable.
+地球和火星周围的系绳合起来，可以提供快速且具有成本效益的运输骨干系统，使太空旅行变得负担得起。
 
 49
-00:04:27,280 --> 00:04:31,640
-At Mars, a second tether could slow it before a separate descent to the surface.
-到了火星，第二条系绳可以先帮助它减速，再另行下降到地表。
+00:05:13,900 --> 00:05:14,720
+But let's go further.
+但我们再往前想一步。
 
 50
-00:04:31,640 --> 00:04:36,120
-In reverse, a vehicle leaving Mars could meet the Mars tether
-返程的话，从火星出发的航天器可以与火星系绳会合，
+00:05:15,400 --> 00:05:19,320
+Starting from low Mars orbit, a tether could boost ships to the asteroid belt.
+从火星低轨道出发，系绳可以把航天器送往小行星带。
 
 51
-00:04:36,120 --> 00:04:40,000
-after climbing through the atmosphere and matching the tip’s motion.
-前提是先爬升穿过大气，并且与系绳末端的运动相匹配。
+00:05:20,040 --> 00:05:24,220
+The first craft sent to a new asteroid would need rockets to slow down at its destination.
+最初前往一颗新小行星的航天器，需要在目的地用火箭减速。
 
 52
-00:04:40,000 --> 00:04:45,480
-The tether could boost it toward Earth, where a different system would slow it down.
-系绳能助它飞回地球，再由另一个系统帮它减速。
+00:05:24,920 --> 00:05:29,200
+Subsequent arrivals might find a tether waiting to catch them and send them back for free.
+后续到达的航天器可能会发现已经有一根系绳等着接住它们，然后免费把它们送回去。
 
 53
-00:04:45,480 --> 00:04:50,319
-Some modelled trajectories are faster than a conventional transfer,
-有些模型里的航行轨迹，比常规转移轨道用时更短，
+00:05:30,180 --> 00:05:35,320
+Getting to asteroids cheaply is a major factor in opening up the resources of the solar system.
+低成本地抵达小行星，是开发太阳系资源的一项重要因素。
 
 54
-00:04:50,319 --> 00:04:57,280
-and some reduce the amount of onboard propulsion required. Actual savings depend on the mission and design.
-有些则能减少航天器自身的推进需求。实际能省多少，要看任务和设计。
+00:05:35,840 --> 00:05:41,480
+Precious metals and valuable minerals could be delivered to Mars just weeks after they were cut out of their asteroid.
+贵金属和珍贵矿物从原小行星开采出来后，仅几周就可能被运到火星。
 
 55
-00:04:57,280 --> 00:05:02,719
-Greater payload capacity might make space for more comfortable cabins.
-如果能运更多载荷，也许就能腾出地方，设置更舒适的乘员舱。
+00:05:42,240 --> 00:05:46,060
+They would be the perfect building blocks for our interplanetary civilization.
+它们将成为我们行星际文明的理想基础材料。
 
 56
-00:05:02,719 --> 00:05:08,280
-“First-class seats to Mars” is the film’s playful picture of that possibility.
-影片开玩笑说，那就能坐“头等舱去火星”了。
+00:05:46,880 --> 00:05:50,380
+But why stop here? Mars' moons are very convenient.
+但为何止步于此？火星的卫星非常便利。
 
 57
-00:05:08,280 --> 00:05:10,000
-A tether network might make some interplanetary missions easier, but it remains a proposal.
-系绳网络或许会让有些行星际任务更容易，但目前这还是个设想。
+00:05:50,920 --> 00:05:54,120
+No other moons in the solar system orbit that close to their planet.
+太阳系里没有其他卫星绕其行星运行得那么近。
 
 58
-00:05:10,000 --> 00:05:13,000
-Its effect on total mission costs would have to be demonstrated.
-它对任务总成本会有什么影响，还得实际验证。
+00:05:54,920 --> 00:06:03,800
+Phobos is so heavy that we don't need to worry about slowing it down, making it the perfect attachment point for supertethers just under 6,000 kilometers long.
+火卫一如此重，以至于我们不必担心使它减速，因此它是长度略低于6000公里的超级系绳的理想附着点。
 
 59
-00:05:13,000 --> 00:05:15,000
-But let's go further.
-不过，我们还可以把这个设想往前推一步。
+00:06:04,220 --> 00:06:08,580
+The lower tip would fly just over the surface of Mars and be very easy to catch.
+下端会飞过火星表面上方很近的地方，很容易抓住。
 
 60
-00:05:15,000 --> 00:05:17,000
-Starting from low Mars orbit,
-从火星低轨道出发，
+00:06:09,040 --> 00:06:12,720
+The upper tip can fling ships all the way to Jupiter and Saturn.
+上端可以把航天器一直送到木星和土星。
 
 61
-00:05:17,000 --> 00:05:20,000
-a tether could in principle boost some spacecraft toward the asteroid belt.
-从理论上说，系绳或许能帮助部分航天器加速，朝小行星带前进。
+00:06:13,660 --> 00:06:17,140
+The same supertether can also bring the inner solar system closer.
+同一根超级系绳还可以让太阳系内侧区域变得更近。
 
 62
-00:05:20,000 --> 00:05:22,000
-The first craft sent to a new asteroid
-第一艘飞往一颗新目标小行星的航天器，
+00:06:18,420 --> 00:06:20,700
+Venus and Mercury are a single swing away.
+金星和水星只隔着一次摆动的距离。
 
 63
-00:05:22,000 --> 00:05:25,000
-would need rockets to slow down at its destination.
-抵达目的地时仍得依靠火箭减速。
+00:06:21,460 --> 00:06:25,940
+Unlike Mars, they're bursting with solar energy and are rich in minerals.
+不同于火星，它们拥有大量太阳能，也富含矿物。
 
 64
-00:05:25,000 --> 00:05:27,000
-If a destination already had a tether, later arrivals might use it for a momentum exchange.
-要是目的地已经有系绳，后来抵达的航天器或许可以通过它进行动量交换。
+00:06:26,860 --> 00:06:35,220
+In the long term, nothing is stopping humanity from constructing a zero-propellant transport network for the terrestrial planets centered on the Martian moons.
+从长远来看，没有什么能阻止人类以火星卫星为中心，为类地行星建造一个不使用推进剂的运输网络。
 
 65
-00:05:27,000 --> 00:05:30,000
-The system would still need a way to maintain its orbit and replace energy losses.
-不过，这套系统仍需解决怎样维持轨道、补回损失的能量。
+00:06:35,940 --> 00:06:46,320
+Tethers are a comparably cheap and sustainable solution to making space travel affordable and the rest of the solar system accessible for exploitation and exploration.
+系绳是一种相对廉价且可持续的解决方案，让太空旅行可以负担得起，让太阳系其他区域可供开发和探索。
 
 66
-00:05:30,000 --> 00:05:33,000
-Lower transport costs could make it easier
-如果运输成本能降下来，就可能更容易
+00:06:47,440 --> 00:06:52,860
+Considering that we have the technology to build them today, there's really no good excuse to wait any longer.
+考虑到现在我们已经具备建造它们的技术，真的没有充分的理由再等下去了。
 
 67
-00:05:33,000 --> 00:05:36,000
-to explore resources in the solar system.
-探索太阳系中的资源。
-
-68
-00:05:36,000 --> 00:05:38,000
-Asteroids contain metals and minerals that might be useful in space.
-小行星含有一些金属和矿物，未来在太空也许用得上。
-
-69
-00:05:38,000 --> 00:05:40,000
-But extracting and delivering them to Mars
-但要开采这些材料、再运到火星，
-
-70
-00:05:40,000 --> 00:05:42,000
-would require technologies and infrastructure that have not been demonstrated on that scale.
-需要在相应规模上尚未验证的技术和基础设施。
-
-71
-00:05:42,000 --> 00:05:44,000
-If those capabilities were developed, the materials could be useful
-要是将来具备这些能力，这些材料也许可以
-
-72
-00:05:44,000 --> 00:05:46,000
-for building infrastructure beyond Earth.
-用于建设地球以外的基础设施。
-
-73
-00:05:46,000 --> 00:05:48,000
-But why stop here?
-不过，为什么要到此为止呢？
-
-74
-00:05:48,000 --> 00:05:50,000
-Mars’s moons are another possible place to study such concepts.
-火星的卫星也是研究这些概念的另一处潜在场所。
-
-75
-00:05:50,000 --> 00:05:52,000
-Phobos orbits especially close to Mars,
-火卫一绕行得离火星特别近，
-
-76
-00:05:52,000 --> 00:05:54,000
-and that makes its orbital environment interesting for tether proposals.
-所以它的轨道环境值得在系绳提案中研究。
-
-77
-00:05:54,000 --> 00:05:56,000
-Phobos has far more mass than any individual spacecraft envisaged here,
-火卫一的质量比这里设想的任何单艘航天器都大得多，
-
-78
-00:05:56,000 --> 00:05:59,000
-but that does not mean momentum exchange or long-term orbital changes can be ignored.
-但这不代表动量交换和长期轨道变化可以忽略。
-
-79
-00:05:59,000 --> 00:06:01,000
-Some studies have considered it as a possible attachment point
-有些研究考虑过，是否能把火卫一作为一个潜在的连接点，
-
-80
-00:06:01,000 --> 00:06:04,000
-for a very long tether. That remains an engineering proposal.
-连接一条很长的系绳。这仍只是一项工程提案。
-
-81
-00:06:04,000 --> 00:06:07,000
-In some concepts, the lower tip would pass close to Mars,
-在一些设想中，系绳的下端会从火星附近经过，
-
-82
-00:06:07,000 --> 00:06:09,000
-but safely meeting it would still be a major challenge.
-但要和它安全交会，仍是一大难题。
-
-83
-00:06:09,000 --> 00:06:11,000
-The upper tip could in principle help boost spacecraft
-原则上，系绳的上端或许能帮助航天器加速，
-
-84
-00:06:11,000 --> 00:06:13,000
-onto trajectories for more distant destinations.
-让它们进入通往更远目的地的轨道。
-
-85
-00:06:13,000 --> 00:06:15,000
-Tether proposals also explore whether momentum exchange could assist trips
-还有一些系绳方案探索，交换动量能否帮助航天器
-
-86
-00:06:15,000 --> 00:06:18,000
-toward destinations in the inner solar system.
-飞往太阳系内侧的目的地。
-
-87
-00:06:18,000 --> 00:06:21,000
-Actual trips toward Venus or Mercury would still depend on orbital geometry and the rest of the mission.
-真正飞往金星或水星，仍取决于轨道的相对位置和任务的其他环节。
-
-88
-00:06:21,000 --> 00:06:24,000
-Venus and Mercury receive more sunlight than Mars,
-金星和水星接收的阳光比火星多，
-
-89
-00:06:24,000 --> 00:06:26,000
-but resources and operating conditions differ greatly between the two planets.
-但这两颗行星的资源和运行条件有很大差别。
-
-90
-00:06:26,000 --> 00:06:29,000
-In the long term, these ideas suggest the possibility
-从长远看，这些想法提出了一种可能：
-
-91
-00:06:29,000 --> 00:06:31,000
-of reducing the onboard propellant needed for some trips
-在部分行程中，减少航天器需要随身携带的推进剂，
-
-92
-00:06:31,000 --> 00:06:33,000
-between the rocky planets,
-例如岩质行星之间的一些旅程，
-
-93
-00:06:33,000 --> 00:06:35,000
-perhaps with facilities associated with the Martian moons.
-或许还能借助与火星卫星有关的设施。
-
-94
-00:06:35,000 --> 00:06:37,000
-Tethers are worth studying as a potential way
-作为一种潜在的空间运输辅助方式，
-
-95
-00:06:37,000 --> 00:06:39,000
-to support some kinds of transport in space.
-系绳可能帮助实现某些类型的运输。
-
-96
-00:06:39,000 --> 00:06:41,000
-Their costs and environmental effects would depend on the full system,
-成本和环境影响要看整个系统，
-
-97
-00:06:41,000 --> 00:06:43,000
-and accessing other parts of the solar system
-要到达太阳系的其他地方，
-
-98
-00:06:43,000 --> 00:06:46,000
-would still require many other technologies.
-仍需要许多其他技术。
-
-99
-00:06:46,000 --> 00:06:48,000
-Experiments have demonstrated some components of tether technology,
-一些系绳技术组件已通过实验展示，
-
-100
-00:06:48,000 --> 00:06:49,000
-but rendezvous, scaling and long-term operation remain major challenges.
-但交会、扩大规模和长期运行，仍是重大难题。
-
-101
-00:06:49,000 --> 00:06:51,000
-A working full-scale system
-真正能工作的全尺寸系统，
-
-102
-00:06:51,000 --> 00:06:53,000
-has yet to be demonstrated.
-至今还没有得到验证。
-
-103
-00:06:53,000 --> 00:06:56,000
-Parts of the solar system are far away,
-太阳系有些地方遥不可及，
-
-104
-00:06:56,000 --> 00:06:58,000
-but they could be very close.
-但换一种方式，它们也许能离我们很近。
+00:06:53,560 --> 00:06:57,700
+Parts of the solar system are far away, but they could be very close.
+太阳系的一些地方十分遥远，但其实它们也可能非常接近。

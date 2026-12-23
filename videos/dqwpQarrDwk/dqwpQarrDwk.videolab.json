@@ -6,1561 +6,1006 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 1000,
-      "endMs": 3000,
+      "startMs": 1020,
+      "endMs": 2860,
       "en": "Getting to space is hard.",
-      "zh": "去太空很难。",
-      "note": "动名词短语作主语；get to 在这里强调到达某地。",
+      "zh": "进入太空很困难。",
+      "note": "动名词 Getting to space 作主语；引入视频的太空运输主题。",
       "vocabs": [
         {
-          "word": "Getting to space",
-          "meaning": "到达太空",
-          "example": "Getting to space is a recurring theme in the exhibition."
+          "word": "space",
+          "meaning": "太空",
+          "example": "Humans have traveled to space."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 9000,
+      "startMs": 3300,
+      "endMs": 8600,
       "en": "Right now it's like going up a mountain on a unicycle with a backpack full of explosives.",
-      "zh": "打个夸张的比方，现在这样，就像背着一背包爆炸物，骑独轮车上山。",
-      "note": "on a unicycle 说明交通方式；整个画面只比喻太空运输既难又有风险。",
+      "zh": "目前，这就像骑着独轮车上山，背包里还装满了爆炸物一样。",
+      "note": "it's like 引入形象化的风险比喻，并非实际活动建议；right now 指原片发布时。",
       "vocabs": [
         {
-          "word": "going up a mountain on a unicycle",
-          "meaning": "骑着独轮车上山",
-          "example": "The cartoon imagines someone going up a mountain on a unicycle."
+          "word": "unicycle",
+          "meaning": "独轮车",
+          "example": "Riding a unicycle requires balance."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 13000,
-      "en": "Incredibly slow, you can't transport a lot of stuff, and you might die.",
-      "zh": "速度慢得惊人，能带的东西不多，还可能有生命危险。",
-      "note": "transport 指运送；stuff 是不可数口语名词，泛指物品。",
+      "startMs": 9120,
+      "endMs": 13020,
+      "en": "Incredibly slow, you can't transport a lot of stuff and you might die.",
+      "zh": "极其缓慢，无法运送很多东西，而且可能丧命。",
+      "note": "incredibly 修饰 slow；作者用简短口语概括太空运输困难和风险。",
       "vocabs": [
         {
-          "word": "you can't transport a lot of stuff",
-          "meaning": "你运不了太多东西",
-          "example": "With a basket this small, you can't transport a lot of stuff."
+          "word": "transport",
+          "meaning": "运送；运输",
+          "example": "Ships transport goods across the ocean."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 13000,
-      "endMs": 19000,
-      "en": "[Science clarification] Near Earth’s surface, the ideal escape speed is about 40,000 kilometres an hour. That is not the speed a rocket must reach at liftoff.",
-      "zh": "【科学说明】在地球近地表，理想逃逸速度约为每小时四万公里。这不是火箭离地时必须达到的速度。",
-      "note": "ideal 指简化条件下的理论值；逃逸速度的概念与火箭起飞瞬间的速度要求不同。",
+      "startMs": 13440,
+      "endMs": 19120,
+      "en": "A rocket needs to reach a velocity of about 40,000 kilometers an hour to escape from Earth.",
+      "zh": "一枚火箭要逃离地球，需要达到约每小时4万公里的速度。",
+      "note": "velocity 可指方向和大小兼具的速度；数值为原片对地球逃逸速度的近似说明。",
       "vocabs": [
         {
-          "word": "the ideal escape speed",
-          "meaning": "理想逃逸速度",
-          "example": "The chart distinguishes the ideal escape speed from other speeds shown in the model."
+          "word": "velocity",
+          "meaning": "速度",
+          "example": "Velocity includes direction as well as speed."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 19000,
-      "endMs": 25000,
-      "en": "On many launches, most of the vehicle’s initial mass is propellant, and its payload is a much smaller share.",
-      "zh": "不少任务发射时，飞行器的初始质量大部分是推进剂，有效载荷只占小得多的一部分。",
-      "note": "payload 指任务所运送的有效载荷；much 修饰比较级 smaller，强调比例差距。",
+      "startMs": 19840,
+      "endMs": 25180,
+      "en": "To get to that speed, rockets are mostly containers for fuel with a tiny tip of payload.",
+      "zh": "为了达到那个速度，火箭基本上是装燃料的大容器，只有顶端一小部分是有效载荷。",
+      "note": "payload 指运输的实际载荷；原片用容器比喻描述民用航天发射的质量负担。",
       "vocabs": [
         {
-          "word": "its payload is a much smaller share",
-          "meaning": "它的有效载荷所占比例小得多",
-          "example": "The comparison shows that its payload is a much smaller share of the total weight."
+          "word": "payload",
+          "meaning": "有效载荷",
+          "example": "The satellite was the main payload."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 26000,
-      "endMs": 34000,
+      "startMs": 25740,
+      "endMs": 33720,
       "en": "This is bad if you want to go to other planets, because you need a lot of heavy stuff if you want to survive and maybe even come back.",
-      "zh": "要去别的行星，这就很麻烦了：要在那里活下去，甚至还有可能返回，就得带上许多沉重的物资。",
-      "note": "maybe 和 even 合用，表示回来是比到达更进一步的可能。",
+      "zh": "如果想去其他行星，这很不利，因为要生存下来甚至可能返回，你需要带很多沉重的东西。",
+      "note": "stuff 是口语泛指物品；if 引出假设目标。",
       "vocabs": [
         {
-          "word": "maybe even come back",
-          "meaning": "也许甚至还能回来",
-          "example": "The characters hope to make the journey and maybe even come back before winter."
+          "word": "survive",
+          "meaning": "存活",
+          "example": "Plants need light and water to survive."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 34000,
-      "endMs": 39000,
+      "startMs": 34520,
+      "endMs": 38440,
       "en": "So is there a way to get to space with less fuel and more payload?",
-      "zh": "那么，有没有办法用更少的燃料去太空，同时带去更多有效载荷？",
-      "note": "less 修饰不可数的 fuel，more 引出希望增加的有效载荷；with 说明运输条件。",
+      "zh": "那么，有没有办法用更少的燃料、运送更多有效载荷进入太空？",
+      "note": "is there a way to ... 用来探索替代方案。",
       "vocabs": [
         {
-          "word": "with less fuel and more payload",
-          "meaning": "用更少的燃料、运送更多有效载荷",
-          "example": "The review asks whether a future system could operate with less fuel and more payload."
+          "word": "less fuel",
+          "meaning": "更少燃料",
+          "example": "The vehicle uses less fuel on short journeys."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 49000,
-      "endMs": 54000,
-      "en": "Infrastructure makes a lot of transport on Earth easier.",
-      "zh": "在地球上，基础设施让很多运输变得更容易。",
-      "note": "make 后接宾语和形容词，表示使某事物变得怎样。",
+      "startMs": 48380,
+      "endMs": 53840,
+      "en": "A nice thing that solved most of our transport problems on Earth is what you call infrastructure.",
+      "zh": "一个解决了地球上大部分运输问题的好东西，就是我们所说的基础设施。",
+      "note": "what you call 是名词性从句；infrastructure 表示支撑活动运行的基础系统。",
       "vocabs": [
         {
-          "word": "makes a lot of transport on Earth easier",
-          "meaning": "让地球上很多运输更容易",
-          "example": "A better timetable makes a lot of transport on Earth easier to plan."
+          "word": "infrastructure",
+          "meaning": "基础设施",
+          "example": "The city invested in transport infrastructure."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 54000,
-      "endMs": 61000,
+      "startMs": 54660,
+      "endMs": 60700,
       "en": "Whether it's roads for cars, ports for ships or rails for trains, we've made it easier to get to places.",
-      "zh": "不管是让汽车走的公路、让船靠的港口，还是让火车跑的铁轨，都让我们去各地更方便了。",
-      "note": "whether 引出几个并列选项；roads for cars 中的 for 表用途。",
+      "zh": "无论是汽车的道路、船舶的港口，还是火车的铁路，我们都让抵达目的地变得更容易。",
+      "note": "whether ... or ... 列举不同情况，make it easier to ... 表使某行动更容易。",
       "vocabs": [
         {
-          "word": "Whether it's roads for cars",
-          "meaning": "不管是供汽车通行的道路",
-          "example": "Whether it's roads for cars or paths for bicycles, each route needs clear signs."
+          "word": "ports",
+          "meaning": "港口",
+          "example": "Cargo ships arrive at large ports."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 61000,
-      "endMs": 64000,
-      "en": "Some of the same thinking can be applied to space travel.",
-      "zh": "这些思路，有些也可以用来考虑太空旅行。",
-      "note": "apply A to B 是把 A 用于 B；这里用被动语态，强调共享思路。",
+      "startMs": 61580,
+      "endMs": 64240,
+      "en": "We can apply the same solution to space travel.",
+      "zh": "我们可以把同样的解决思路应用到太空旅行中。",
+      "note": "apply ... to ... 表将某种方法应用到领域或对象。",
       "vocabs": [
         {
-          "word": "can be applied to space travel",
-          "meaning": "可以应用于太空旅行",
-          "example": "The lecture asks which ideas can be applied to space travel."
+          "word": "apply",
+          "meaning": "应用",
+          "example": "Apply the same principle to this problem."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 64000,
-      "endMs": 72000,
-      "en": "Space infrastructure might make some journeys to orbit, the Moon, Mars and beyond easier or cheaper if it could be built and operated reliably.",
-      "zh": "如果真能建成并可靠运行，太空基础设施或许能让某些前往轨道、月球、火星和更远地方的行程更容易或更便宜。",
-      "note": "built 与 operated 共享前面的 could be；if 明确效果是有条件的。",
+      "startMs": 64900,
+      "endMs": 71400,
+      "en": "Space infrastructure will make getting into orbit and out to the Moon, Mars and beyond easier and cheaper.",
+      "zh": "太空基础设施会让进入轨道，以及前往月球、火星和更远处变得更容易、更便宜。",
+      "note": "and beyond 表以及更远的范围；will 是原片设想中的未来判断。",
       "vocabs": [
         {
-          "word": "built and operated reliably",
-          "meaning": "建成并可靠运行",
-          "example": "The report asks whether the system can be built and operated reliably."
+          "word": "and beyond",
+          "meaning": "及更远处",
+          "example": "The trail goes to the river and beyond."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 72000,
-      "endMs": 76000,
+      "startMs": 72040,
+      "endMs": 75380,
       "en": "Great, but what exactly is space infrastructure?",
-      "zh": "好啊，可太空基础设施到底是什么？",
-      "note": "exactly 在疑问词后加强追问，常用于要求说清定义。",
+      "zh": "很好，但太空基础设施究竟是什么？",
+      "note": "exactly 用于追问定义或更具体的含义。",
       "vocabs": [
         {
-          "word": "what exactly is space infrastructure",
-          "meaning": "太空基础设施到底是什么",
-          "example": "Before we compare the proposals, what exactly is space infrastructure?"
+          "word": "exactly",
+          "meaning": "究竟；准确地",
+          "example": "What exactly does this term mean?"
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 76000,
-      "endMs": 85000,
-      "en": "Unlike an Earth space elevator, some basic functions of shorter space tethers have been tested in orbit.",
-      "zh": "地球太空电梯尚未实现，但较短的太空缆索，已有一些基本功能在轨道上得到过测试。",
-      "note": "现在完成时被动表示以往已有测试；some basic functions 限定其范围，不是整套系统的验证。",
+      "startMs": 76240,
+      "endMs": 90340,
+      "en": "Unlike an Earth space elevator, which is currently science fiction, there is a simple yet promising technology that does not require new science, magic materials or huge investments and that has been tested successfully in orbit already.",
+      "zh": "不像当时仍属于科幻的地球太空电梯，我们有一种简单却充满希望的技术，无须新的科学原理、神奇材料或巨额投资，而且已经在轨道中成功测试过。",
+      "note": "unlike 引出对比；yet 表却，promising 指有前景。原片指相关系绳技术的早期验证，不代表完整天钩系统已经部署。",
       "vocabs": [
         {
-          "word": "have been tested in orbit",
-          "meaning": "已在轨道上测试过",
-          "example": "Some functions of the device have been tested in orbit."
+          "word": "promising",
+          "meaning": "有前景的",
+          "example": "The early results look promising."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 85000,
-      "endMs": 91000,
-      "en": "Those experiments did not demonstrate an operational thousand-kilometre rotating transport system.",
-      "zh": "那些实验并没有验证一套长达千公里、实际运行的旋转运输系统。",
-      "note": "demonstrate 在试验语境可指用实际结果证实能力；did not 限定以往实验未达到所述范围。",
+      "startMs": 90700,
+      "endMs": 94000,
+      "en": "A cable and a weight, known as a tether.",
+      "zh": "一根缆索和一个配重，这就是所谓的系绳。",
+      "note": "known as 表被称为，tether 指连接物体的绳索或缆索；名词片段承接前文。",
       "vocabs": [
         {
-          "word": "did not demonstrate",
-          "meaning": "没有验证；没有实际展示",
-          "example": "The early tests did not demonstrate that the prototype could run all day."
+          "word": "tether",
+          "meaning": "系绳；缆索",
+          "example": "The instrument was attached by a tether."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 91000,
-      "endMs": 95000,
-      "en": "A cable and a weight, known as a tether.",
-      "zh": "基本构想是一根缆索加一个重物，合起来称作系缆装置。",
-      "note": "known as 是省略了 which is 的后置说明；后文的 tether 多指缆索或这一整套系缆构想。",
+      "startMs": 94780,
+      "endMs": 97340,
+      "en": "The concept is so simple, it's surprising.",
+      "zh": "这个概念简单得令人惊讶。",
+      "note": "so simple 强调程度；concept 指概念而非完整实施方案。",
       "vocabs": [
         {
-          "word": "known as a tether",
-          "meaning": "被称为缆索装置",
-          "example": "The display labels the cable assembly as a system known as a tether."
+          "word": "concept",
+          "meaning": "概念",
+          "example": "Let's discuss the basic concept."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 95000,
-      "endMs": 98000,
-      "en": "The concept is so simple it's surprising.",
-      "zh": "这个概念简单得让人意外。",
-      "note": "so + 形容词 + 结果从句；口语省略了结果从句前的 that。",
+      "startMs": 98140,
+      "endMs": 107340,
+      "en": "What if we put tethers hundreds or thousands of kilometers long into space and had spacecraft use them as ladders to climb to higher altitudes and gain speed?",
+      "zh": "如果我们把长达数百或数千公里的系绳放进太空，让航天器把它们当作梯子爬向更高高度并获得速度，会怎样呢？",
+      "note": "what if 提出假设；have + 宾语 + 动词原形 表让某对象执行动作，为民用航天的概念设想。",
       "vocabs": [
         {
-          "word": "so simple it's surprising",
-          "meaning": "简单到出人意料",
-          "example": "The solution is so simple it's surprising."
+          "word": "altitudes",
+          "meaning": "高度",
+          "example": "The aircraft flies at different altitudes."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 98000,
-      "endMs": 103000,
-      "en": "What if we put tethers hundreds or thousands of kilometers long into space",
-      "zh": "如果设想在太空里放置长达数百或数千公里的缆索，",
-      "note": "长度表达常用“数量＋单位＋long”；What if 的假想问题要接下一条读完整。",
+      "startMs": 108400,
+      "endMs": 113740,
+      "en": "This concept is known as the skyhook. It works even better if we make it spin.",
+      "zh": "这个概念被称为天钩。如果让它旋转，效果会更好。",
+      "note": "skyhook 是作者介绍的轨道系绳运输概念；if 为假设条件。",
       "vocabs": [
         {
-          "word": "hundreds or thousands of kilometers long",
-          "meaning": "长达数百或数千公里",
-          "example": "The documentary describes fault systems hundreds or thousands of kilometers long."
+          "word": "skyhook",
+          "meaning": "天钩（轨道系绳概念）",
+          "example": "The video introduces the idea of a skyhook."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 103000,
-      "endMs": 108000,
-      "en": "and spacecraft used them to exchange momentum or reach a different orbit?",
-      "zh": "让航天器用它们交换动量，或者转入另一条轨道，会怎样？",
-      "note": "to 不定式说明用途；exchange 强调系统之间发生转移，而不是凭空产生动量。",
+      "startMs": 114100,
+      "endMs": 117920,
+      "en": "The counterweight holds a long cable in place while it rotates around a circle.",
+      "zh": "配重让长缆索保持在位，同时缆索沿圆周旋转。",
+      "note": "counterweight 表配重；in place 表处在预定位置。原片作概念说明。",
       "vocabs": [
         {
-          "word": "to exchange momentum",
-          "meaning": "为了交换动量",
-          "example": "The diagram shows two objects interacting to exchange momentum."
+          "word": "counterweight",
+          "meaning": "配重",
+          "example": "The sculpture uses a counterweight."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 108000,
-      "endMs": 111000,
-      "en": "This concept is known as the skyhook.",
-      "zh": "这就是被称为“天钩”的构想。",
-      "note": "known as 后接名称；skyhook 字面是“空中的钩子”，这里特指假想的缆索运输概念。",
+      "startMs": 118320,
+      "endMs": 124660,
+      "en": "A rotating tether slows down its tip relative to the ground at the bottom and speeds it up at the top like a catapult.",
+      "zh": "旋转系绳使下端相对于地面的速度减慢，并像弹射器一样让上端加速。",
+      "note": "relative to 表相对于某参考对象；catapult 是原片的比喻。",
       "vocabs": [
         {
-          "word": "known as the skyhook",
-          "meaning": "被称为“天钩”",
-          "example": "The chapter introduces a proposal known as the skyhook."
+          "word": "relative to",
+          "meaning": "相对于",
+          "example": "Motion is measured relative to a reference frame."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 111000,
-      "endMs": 114000,
-      "en": "It works even better if we make it spin.",
-      "zh": "按这个构想，如果让它旋转，效果还可以更好。",
-      "note": "make + 宾语 + 动词原形表示使其做某事；it 指缆索系统。",
+      "startMs": 125240,
+      "endMs": 134000,
+      "en": "This means that you can transfer energy from the tether and get a massive boost when released, more or less for free, equal to twice the tether's rotation velocity.",
+      "zh": "这意味着可以从系绳转移能量，并在释放时获得巨大加速，几乎是免费的，相当于系绳旋转速度的两倍。",
+      "note": "more or less 表大致；原片讨论理想化能量交换，实际系统不是无代价产生能量。",
       "vocabs": [
         {
-          "word": "make it spin",
-          "meaning": "让它旋转",
-          "example": "A quick twist can make it spin."
+          "word": "transfer energy",
+          "meaning": "转移能量",
+          "example": "Heat can transfer energy between objects."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 114000,
-      "endMs": 118000,
-      "en": "In this concept, the cable rotates about the system’s centre of mass, with a counterweight balancing the long cable.",
-      "zh": "在这个模型中，缆索绕系统的质心转动，配重用来平衡较长的缆索。",
-      "note": "centre 是英式拼法；质心由质量分布决定，不一定等于缆索的几何中心。",
+      "startMs": 134860,
+      "endMs": 140680,
+      "en": "Specialized fibers already exist that can survive the extraordinary stresses a skyhook would be faced with.",
+      "zh": "能够承受天钩所面临巨大应力的专用纤维已经存在。",
+      "note": "be faced with 表面临；stress 在工程语境指应力。材料性能与完整系统可行性不是同一件事。",
       "vocabs": [
         {
-          "word": "the system’s centre of mass",
-          "meaning": "系统的质心",
-          "example": "The diagram marks the system’s centre of mass."
+          "word": "extraordinary",
+          "meaning": "非同寻常的",
+          "example": "It was an extraordinary achievement."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 118000,
-      "endMs": 125000,
-      "en": "In the illustrated geometry, the low tip moves more slowly along its path and the high tip moves faster, a little like a catapult.",
-      "zh": "在图示的构型里，较低的一端沿其路径运动得更慢，较高的一端则更快，有点像弹射装置的效果。",
-      "note": "more slowly 是副词比较级，along 指沿路径；这里的快慢只描述示意图的情形。",
+      "startMs": 140680,
+      "endMs": 147760,
+      "en": "To protect against cuts and collisions from debris and meteorites, we can thread our tether into a web of redundant fibers.",
+      "zh": "为了防止碎片和陨石造成的切断与撞击，我们可以把系绳编织成由冗余纤维组成的网。",
+      "note": "redundant 指有备用路径或冗余；这里是原片民用航天的概念描述，并非制作指南。",
       "vocabs": [
         {
-          "word": "moves more slowly along its path",
-          "meaning": "沿自身路径运动得更慢",
-          "example": "The blue dot moves more slowly along its path."
+          "word": "debris",
+          "meaning": "碎片；残骸",
+          "example": "The street was covered with debris after the storm."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 125000,
-      "endMs": 130000,
-      "en": "A vehicle could gain speed by taking up some of the tether system’s energy and momentum before release,",
-      "zh": "飞行器释放前，有可能从缆索系统取得一部分能量和动量，从而加快速度，",
-      "note": "by taking up 指明速度增加来自何处；some of 表只是系统能量和动量的一部分。",
+      "startMs": 148520,
+      "endMs": 155620,
+      "en": "Since our skyhook would pass over the same spot many times a day, this would allow small reusable shuttles to catch up with it.",
+      "zh": "由于天钩一天中会多次经过同一地点，小型可重复使用的航天飞机就有机会追上它。",
+      "note": "since 引出原因；catch up with 表追上。此处为理想化轨道运输构想。",
       "vocabs": [
         {
-          "word": "taking up some of",
-          "meaning": "获得其中一部分",
-          "example": "The soft layer cushions the box by taking up some of the impact energy."
+          "word": "catch up with",
+          "meaning": "追上",
+          "example": "I walked faster to catch up with them."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 130000,
-      "endMs": 134000,
-      "en": "but that energy and momentum are not free: the tether’s motion changes in the exchange.",
-      "zh": "但这些能量和动量不是凭空来的：交换会改变缆索自身的运动。",
-      "note": "in the exchange 指发生交换的过程中；not free 强调有物理代价，不只是价格。",
+      "startMs": 155920,
+      "endMs": 157520,
+      "en": "Of course, it's not that easy.",
+      "zh": "当然，这并没有那么容易。",
+      "note": "not that easy 指不像先前描述那么容易。",
       "vocabs": [
         {
-          "word": "the tether’s motion changes in the exchange",
-          "meaning": "缆索的运动会在交换中改变",
-          "example": "The animation makes clear that the tether’s motion changes in the exchange."
+          "word": "of course",
+          "meaning": "当然",
+          "example": "Of course, the details matter."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 134000,
-      "endMs": 141000,
-      "en": "Strong fibres are candidates for a skyhook, but the strength and lifetime of a full-size system have not been demonstrated.",
-      "zh": "高强度纤维可能适用于天钩，但完整尺度系统的强度和使用寿命还没有验证。",
-      "note": "现在完成时被动否定强调目前仍缺少实际验证；候选材料不等于整套系统已可运行。",
+      "startMs": 158260,
+      "endMs": 163500,
+      "en": "At its lowest point, the tether's tip is dashing through the atmosphere at around 12,000 kilometers per hour.",
+      "zh": "在最低点，系绳尖端正以约每小时12000公里的速度掠过大气层。",
+      "note": "dash 表快速行进；数值为原片假想民用系统的示例，并非已验证性能。",
       "vocabs": [
         {
-          "word": "have not been demonstrated",
-          "meaning": "尚未得到验证",
-          "example": "The expected gains have not been demonstrated outside the classroom model."
+          "word": "dashing",
+          "meaning": "疾速行进",
+          "example": "He was dashing to catch the train."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 141000,
-      "endMs": 148000,
-      "en": "A redundant tether could keep carrying a load after local damage, but debris and meteoroids would still be hazards.",
-      "zh": "有冗余设计的缆索在局部受损后或许还能承载，但空间碎片和流星体仍会构成风险。",
-      "note": "local 在此指限于一小部分，不是“当地的”；could 和 would still 对照可能的容错与仍然存在的风险。",
+      "startMs": 164000,
+      "endMs": 169160,
+      "en": "Because of Earth's atmosphere, we can't lower the skyhook too much, or it will get too hot from air friction.",
+      "zh": "因为地球有大气层，我们不能把天钩降得太低，否则空气摩擦会让它过热。",
+      "note": "because of 后接名词；or 在此表示否则。原片概括轨道环境限制。",
       "vocabs": [
         {
-          "word": "after local damage",
-          "meaning": "在局部受损之后",
-          "example": "The model kept working after local damage to one panel."
+          "word": "friction",
+          "meaning": "摩擦",
+          "example": "Friction can produce heat."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 148000,
-      "endMs": 155000,
-      "en": "The concept would require launch opportunities that let a reusable shuttle meet the moving tether at the right place and time.",
-      "zh": "这个构想还需要合适的发射机会，让可重复使用的航天器在恰当的地点和时间与移动中的缆索会合。",
-      "note": "right 表合适而非右边；require 引出概念要成立所需的条件，不表示已经做到。",
+      "startMs": 169160,
+      "endMs": 173960,
+      "en": "So it will dip to a height of 80 to 150 kilometers and no lower.",
+      "zh": "所以它会下降到80至150公里的高度，不能再低。",
+      "note": "dip 表向下移动；原片是概念设计举例，具体高度需结合系统和环境条件。",
       "vocabs": [
         {
-          "word": "at the right place and time",
-          "meaning": "在恰当的地点和时间",
-          "example": "The two groups agreed to meet at the right place and time for the performance."
+          "word": "dip",
+          "meaning": "下降；下探",
+          "example": "The temperature began to dip."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 155000,
-      "endMs": 160520,
-      "en": "Of course, it is not that easy. Even at the low point in its swing, the tether tip would still be moving quickly.",
-      "zh": "当然，事情没那么简单。即便摆到最低点，系绳的末端仍然移动得很快。",
-      "note": "swing 在这里是摆动过程，at 指其中一个位置。",
+      "startMs": 174740,
+      "endMs": 178420,
+      "en": "To match this, we'll need specialized spacecraft that can get to the tether.",
+      "zh": "为了配合它，我们需要能抵达系绳的专用航天器。",
+      "note": "specialized 指专门用途的，match 表与前述条件配合。",
       "vocabs": [
         {
-          "word": "at the low point in its swing",
-          "meaning": "在摆动的最低点",
-          "example": "The pendulum passed a marker at the low point in its swing."
+          "word": "specialized",
+          "meaning": "专用的；专业化的",
+          "example": "The researchers use specialized equipment."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 160520,
-      "endMs": 165339,
-      "en": "At a low enough altitude, the tip encounters Earth’s upper atmosphere,",
-      "zh": "如果高度足够低，系绳末端就会进入地球高层大气，",
-      "note": "enough 放在形容词后，表示达到能发生某事的程度。",
+      "startMs": 179180,
+      "endMs": 186760,
+      "en": "While this isn't exactly easy, it's still much cheaper than getting a big tin can filled with rocket fuel to go 40,000 kilometers an hour.",
+      "zh": "虽然这也不算容易，但仍比让一个装满火箭燃料的大铁罐达到每小时4万公里便宜得多。",
+      "note": "while 表让步；tin can 是作者对传统民用运载器的幽默比喻，比较为设想。",
       "vocabs": [
         {
-          "word": "At a low enough altitude",
-          "meaning": "在足够低的高度",
-          "example": "At a low enough altitude, the ground is easier to see."
+          "word": "cheaper",
+          "meaning": "更便宜的",
+          "example": "The train is usually cheaper than a flight."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 165339,
-      "endMs": 170099,
-      "en": "where drag and heating place limits on how low it could pass.",
-      "zh": "大气阻力和加热效应会限制它能降到多低。",
-      "note": "limit 在这里是可数名词；on 引出被限制的事物。",
+      "startMs": 187660,
+      "endMs": 189380,
+      "en": "Catching the tip will be a challenge too.",
+      "zh": "抓住系绳的尖端也会是一项挑战。",
+      "note": "challenge 指难题，catching 动名词作主语。",
       "vocabs": [
         {
-          "word": "place limits on",
-          "meaning": "对……设限",
-          "example": "Room capacity may place limits on attendance."
+          "word": "challenge",
+          "meaning": "挑战",
+          "example": "Learning a new language is a challenge."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 170099,
-      "endMs": 176679,
-      "en": "The possible capture altitude would depend on the design and operating conditions.",
-      "zh": "能在哪个高度接驳，要看系统设计和运行条件。",
-      "note": "depend on 表示结果会随条件变化，而非有统一答案。",
+      "startMs": 190120,
+      "endMs": 196560,
+      "en": "There's only a short time window of 60 to 90 seconds to find a tiny thing in the sky moving at Mach 12.",
+      "zh": "只有60至90秒的短暂时间窗口，去找到天空中以12马赫移动的小东西。",
+      "note": "time window 指时间窗口；原片用理想化数值表现民用系绳接合的难度，非实操指导。",
       "vocabs": [
         {
-          "word": "depend on the design and operating conditions",
-          "meaning": "取决于设计和运行条件",
-          "example": "The repair costs depend on the design and operating conditions."
+          "word": "time window",
+          "meaning": "时间窗口",
+          "example": "There is a limited time window for applications."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 176679,
-      "endMs": 181400,
-      "en": "A specially designed spacecraft would still need to reach that altitude and rendezvous with the tether.",
-      "zh": "专门设计的航天器仍得先到达那个高度，再与系绳会合。",
-      "note": "would 承接假设，still 表示即使采用新方案，这项要求也不会消失。",
+      "startMs": 196560,
+      "endMs": 204740,
+      "en": "To make this easier, the tip could have a sort of fishing line, a kilometer long, with a navigation drone that helps the spacecraft connect.",
+      "zh": "为了让这更容易，尖端可以带上一种长达一公里的钓线式缆绳，以及帮助航天器连接的导航无人机。",
+      "note": "a sort of 表某种类型；fishing line 是比喻，这里仍是民用轨道连接构想。",
       "vocabs": [
         {
-          "word": "would still need to",
-          "meaning": "仍然需要……",
-          "example": "We would still need to check the opening hours."
+          "word": "a sort of",
+          "meaning": "某种；一种",
+          "example": "It is a sort of musical instrument."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 181400,
-      "endMs": 186640,
-      "en": "Using a tether could reduce the propellant a vehicle needs, but lower total costs have not been demonstrated.",
-      "zh": "系绳可能减少航天器需要携带的推进剂，但还没有证据表明总成本会更低。",
-      "note": "现在完成时的被动形式强调截至讨论时点缺少证实，不表示一定不可能。",
+      "startMs": 205640,
+      "endMs": 207920,
+      "en": "Another challenge is keeping our skyhook in orbit.",
+      "zh": "另一个挑战是让天钩保持在轨道中。",
+      "note": "keeping ... in orbit 作表语，指出第二个难题。",
       "vocabs": [
         {
-          "word": "have not been demonstrated",
-          "meaning": "尚未得到验证",
-          "example": "The claimed benefits have not been demonstrated."
+          "word": "in orbit",
+          "meaning": "在轨道中",
+          "example": "The satellite remains in orbit."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 186640,
-      "endMs": 192840,
-      "en": "Capturing the tip would be a challenge too. An approaching vehicle would have a limited time",
-      "zh": "接住系绳末端本身也不容易。接近中的航天器只有有限的时间，",
-      "note": "limited 修饰 time，表示可用时段受到限制，不说明具体多长。",
+      "startMs": 208580,
+      "endMs": 213860,
+      "en": "As more and more ships latch onto it and pull themselves up, they use up the momentum that keeps it in place.",
+      "zh": "随着越来越多的航天器搭住它并将自己拉升，它们会消耗维持其轨道的动量。",
+      "note": "latch onto 表搭住、扣住；use up 表耗用。此处是守恒关系的简化说明。",
       "vocabs": [
         {
-          "word": "a limited time",
-          "meaning": "有限的时间",
-          "example": "Visitors have a limited time to view the exhibit."
+          "word": "latch onto",
+          "meaning": "扣住；抓住",
+          "example": "The hook can latch onto the ring."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 192840,
-      "endMs": 198520,
-      "en": "to meet a small target with the required relative position and speed.",
-      "zh": "要在这段时间里抵达一个很小的接驳点，并达到所需的相对位置和速度。",
-      "note": "relative 指相对于另一个物体；不是只看各自的位置和速度。",
+      "startMs": 214180,
+      "endMs": 218300,
+      "en": "If we don't do anything, it will slow down and crash into the atmosphere.",
+      "zh": "如果我们什么也不做，它就会减速并坠入大气层。",
+      "note": "slow down 表减速；if 引出设想条件。",
       "vocabs": [
         {
-          "word": "relative position and speed",
-          "meaning": "相对位置和速度",
-          "example": "The diagram compares the relative position and speed of two runners."
+          "word": "slow down",
+          "meaning": "减速",
+          "example": "Cars should slow down near schools."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 198520,
-      "endMs": 203180,
-      "en": "Some proposals consider a separate capture device",
-      "zh": "有些方案设想另加一套接驳装置，",
-      "note": "some 限定并非所有方案，consider 表示仍在构想或评估。",
+      "startMs": 219300,
+      "endMs": 225580,
+      "en": "And here we can cheat the universe a bit. The skyhook is a battery of orbital energy.",
+      "zh": "而在这里，我们可以稍微跟宇宙耍个巧。天钩就像一块轨道能量电池。",
+      "note": "cheat 为原片幽默表达；battery 是能量储存、交换的比喻。",
       "vocabs": [
         {
-          "word": "Some proposals consider",
-          "meaning": "有些方案考虑采用……",
-          "example": "Some proposals consider using the old hall again."
+          "word": "orbital energy",
+          "meaning": "轨道能量",
+          "example": "The lesson introduces orbital energy."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 203180,
-      "endMs": 209160,
-      "en": "to help make the connection. Another challenge is keeping the skyhook in orbit.",
-      "zh": "来帮助接上系绳。另一个难题，是让天钩维持在轨道上。",
-      "note": "another 引出前一个问题之外的新问题。",
+      "startMs": 225580,
+      "endMs": 229820,
+      "en": "It's possible to balance the payloads coming in and being sent off.",
+      "zh": "可以让进入和送出的有效载荷相互平衡。",
+      "note": "balance 在此指达到一种收支平衡；coming in 与 being sent off 形成对照。",
       "vocabs": [
         {
-          "word": "Another challenge",
-          "meaning": "另一个难题",
-          "example": "Another challenge was finding space for the volunteers."
+          "word": "balance",
+          "meaning": "使平衡",
+          "example": "We need to balance work and rest."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 209320,
-      "endMs": 213520,
-      "en": "Vehicles sent to higher-energy trajectories would take momentum and energy from the tether system.",
-      "zh": "航天器进入能量更高的轨道时，会从系绳系统带走一部分动量和能量。",
-      "note": "这两个量不一样；这里说的是系统间转移，而不是凭空产生。",
+      "startMs": 230260,
+      "endMs": 237840,
+      "en": "Arriving ships bringing humans and materials home to Earth add energy to the tether, which it can give to other ships departing into space.",
+      "zh": "把人员和物资带回地球的抵达航天器向系绳补充能量，系绳可以将这份能量给予其他飞往太空的航天器。",
+      "note": "departing 为分词修饰 ships；which 指代能量。原片描述理想化动量交换。",
       "vocabs": [
         {
-          "word": "momentum and energy",
-          "meaning": "动量和能量",
-          "example": "The lesson treats momentum and energy as separate quantities."
+          "word": "departing",
+          "meaning": "离开的；出发的",
+          "example": "Departing passengers waited at the gate."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 213520,
-      "endMs": 220120,
-      "en": "Without replacing them in some way, repeated launches would alter the tether’s orbit.",
-      "zh": "如果没有办法补回这些损失，反复发射就会改变系绳的轨道。",
-      "note": "repeated 修饰名词，强调不是只发生一次；这里谈的是影响的累积。",
+      "startMs": 238480,
+      "endMs": 243180,
+      "en": "This way, the tether doesn't lose any energy. The more we use it, the cheaper it gets.",
+      "zh": "这样，系绳就不会损失能量。我们使用得越多，成本就越低。",
+      "note": "the more ... the cheaper ... 表两种变化关联；无损耗是理想化假设，而非真实保证。",
       "vocabs": [
         {
-          "word": "repeated launches",
-          "meaning": "多次发射",
-          "example": "The documentary covers repeated launches over several years."
+          "word": "this way",
+          "meaning": "以这种方式",
+          "example": "This way, we can save time."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 220120,
-      "endMs": 226320,
-      "en": "The skyhook can be thought of as a store of orbital energy.",
-      "zh": "可以把天钩想象成一个储存轨道能量的地方。",
-      "note": "这是引出类比的固定结构；store 是比喻，不代表系绳能制造能量。",
+      "startMs": 243820,
+      "endMs": 251400,
+      "en": "If we're still losing energy with each boost, we can recover it with small electric or chemical engines that regularly correct the tether's position.",
+      "zh": "如果每次加速仍有能量损失，可以用小型电推进或化学推进发动机定期校正系绳位置，从而弥补能量。",
+      "note": "recover 表恢复或弥补；regularly 表定期。保持原片的民用基础设施概念。",
       "vocabs": [
         {
-          "word": "can be thought of as",
-          "meaning": "可以被看作……",
-          "example": "A good index can be thought of as a map of the book."
+          "word": "recover",
+          "meaning": "恢复；弥补",
+          "example": "The system needs time to recover."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 226320,
-      "endMs": 231600,
-      "en": "One possibility is to balance the transfer of energy from incoming and outgoing payloads.",
-      "zh": "一种设想是，让进入和离开的有效载荷之间的能量转移尽量平衡。",
-      "note": "incoming 和 outgoing 是相对方向，payload 指运输的载荷。",
+      "startMs": 251680,
+      "endMs": 259820,
+      "en": "A set of tethers, one around Earth and one around Mars, could make trips between the planets fast, straightforward and low cost compared to rockets.",
+      "zh": "一套系绳，一根围绕地球、一根围绕火星，可能让行星间的旅行比使用火箭更快捷、更简单且低成本。",
+      "note": "could 表示可能性；compared to 引出比较对象。",
       "vocabs": [
         {
-          "word": "incoming and outgoing payloads",
-          "meaning": "进入和离开的有效载荷",
-          "example": "The logistics team tracks incoming and outgoing payloads separately."
+          "word": "straightforward",
+          "meaning": "简单直接的",
+          "example": "The instructions were straightforward."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 231600,
-      "endMs": 236320,
-      "en": "In principle, an arriving vehicle could transfer energy and momentum to the tether,",
-      "zh": "原则上，到达的航天器可以把能量和动量转给系绳，",
-      "note": "arriving 是前置的现在分词，说的是航天器正在到达。",
+      "startMs": 260220,
+      "endMs": 265340,
+      "en": "The Earth tether would sit in low Earth orbit to grab people and payloads and fling them off to Mars.",
+      "zh": "地球系绳会位于近地轨道，接住人员和有效载荷，将它们送向火星。",
+      "note": "would 是假想方案语气；fling 表快速甩送，在这里描述民用轨道运输概念。",
       "vocabs": [
         {
-          "word": "an arriving vehicle",
-          "meaning": "一艘正在抵达的航天器",
-          "example": "An arriving vehicle stopped next to the platform."
+          "word": "low Earth orbit",
+          "meaning": "近地轨道",
+          "example": "The station travels in low Earth orbit."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 236320,
-      "endMs": 242000,
-      "en": "which could pass some of it to a departing vehicle. Exact balance is not guaranteed.",
-      "zh": "系绳再把其中一部分转给离开的航天器。不过，能否刚好平衡并无保证。",
-      "note": "not guaranteed 强调条件成立也不保证有特定结果。",
+      "startMs": 265520,
+      "endMs": 269980,
+      "en": "The Mars tether catches them and slows them down for a landing on the surface.",
+      "zh": "火星系绳接住它们并使其减速，以便在表面着陆。",
+      "note": "landing 表着陆；现在时是对假想流程的叙事性描述。",
       "vocabs": [
         {
-          "word": "Exact balance is not guaranteed",
-          "meaning": "不能保证恰好平衡",
-          "example": "Exact balance is not guaranteed when the two sides are measured separately."
+          "word": "landing",
+          "meaning": "着陆",
+          "example": "The passengers prepared for landing."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 242000,
-      "endMs": 247840,
-      "en": "Any losses or imbalance would have to be made up in other ways,",
-      "zh": "如果有损失，或者出现不平衡，就得用别的办法弥补，",
-      "note": "make up 在这里表示弥补缺口，用被动强调需要补上的部分。",
+      "startMs": 270420,
+      "endMs": 283320,
+      "en": "In the opposite direction, the tether could pick up a vehicle traveling through Mars' thin atmosphere at only about 1,000 kilometers an hour, not much faster than our airliners on Earth, and fling it back to Earth to be caught and lowered down.",
+      "zh": "反过来，系绳可以接住在火星稀薄大气中仅以约每小时1000公里速度飞行的航天器，比地球上的客机快不了多少，把它送回地球，让它被接住并降下去。",
+      "note": "in the opposite direction 表反方向；原片所用速度是民用运输假设值，不是实际运营参数。",
       "vocabs": [
         {
-          "word": "have to be made up",
-          "meaning": "必须补回来",
-          "example": "Any lost hours have to be made up later."
+          "word": "airliners",
+          "meaning": "客机",
+          "example": "Airliners carry passengers between cities."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 247840,
-      "endMs": 253000,
-      "en": "such as a system to restore the tether’s orbit. Now imagine two tethers:",
-      "zh": "比如设法让系绳恢复原来的轨道。现在想象有两条系绳：",
-      "note": "restore 是让事物恢复到先前状态；这里没有给出实际装置方案。",
+      "startMs": 283320,
+      "endMs": 294560,
+      "en": "The tethers could shorten trips between both planets from nine months down to five or even three, and reduce the scale of the rockets required by between 84 and 96 percent.",
+      "zh": "系绳可能把两颗行星之间的旅程从九个月缩短到五个月甚至三个月，并将所需火箭规模减少84%至96%。",
+      "note": "shorten ... from ... to ... 表从某长度缩短到另一长度；数值是2019年原片模型设想。",
       "vocabs": [
         {
-          "word": "restore the tether’s orbit",
-          "meaning": "恢复系绳的轨道",
-          "example": "The story leaves open how the crew would restore the tether’s orbit."
+          "word": "shorten",
+          "meaning": "缩短",
+          "example": "The new route can shorten the journey."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 253000,
-      "endMs": 256840,
-      "en": "one around Earth and one around Mars, to assist travel between the planets.",
-      "zh": "一条绕地球，另一条绕火星，帮助在两颗行星之间往返。",
-      "note": "between 引出旅行连接的两端；assist 表示提供帮助，不等于包办全程。",
+      "startMs": 294560,
+      "endMs": 301460,
+      "en": "Even better, people may be able to travel in relative luxury, as we could afford to invest in passenger comfort.",
+      "zh": "更妙的是，人们或许能相对奢华地旅行，因为我们可以负担改善乘客舒适度的投资。",
+      "note": "afford to 表有能力负担；relative 指相对而言的。",
       "vocabs": [
         {
-          "word": "assist travel between the planets",
-          "meaning": "帮助在行星之间往返",
-          "example": "The novel imagines a station built to assist travel between the planets."
+          "word": "relative luxury",
+          "meaning": "相对奢华",
+          "example": "The travelers enjoyed relative luxury."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 256840,
-      "endMs": 262240,
-      "en": "In this concept, the Earth tether would start in low Earth orbit",
-      "zh": "按这个构想，地球这边的系绳从近地轨道起步，",
-      "note": "句首交代接下来的条件，让听众知道说的是方案而非已建成的系统。",
+      "startMs": 302040,
+      "endMs": 304740,
+      "en": "Tether travel would be first-class seats to Mars.",
+      "zh": "系绳旅行就会成为飞往火星的头等舱座位。",
+      "note": "first-class 为头等舱或高等级的，原片借民航旅行作幽默比喻。",
       "vocabs": [
         {
-          "word": "In this concept",
-          "meaning": "在这一构想中",
-          "example": "In this concept, the reading room opens onto a courtyard."
+          "word": "first-class",
+          "meaning": "头等的；一流的",
+          "example": "The hotel offers first-class service."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 262240,
-      "endMs": 267280,
-      "en": "and give a spacecraft carrying people or payloads a boost toward Mars.",
-      "zh": "给载人或载货的航天器助力，让它飞向火星。",
-      "note": "give A a boost 指为 A 提供额外助力；carrying 短语修饰 spacecraft。",
+      "startMs": 305500,
+      "endMs": 312940,
+      "en": "Together, tethers around Earth and Mars could provide the rapid and cost-efficient transportation backbone that would make space travel affordable.",
+      "zh": "地球和火星周围的系绳合起来，可以提供快速且具有成本效益的运输骨干系统，使太空旅行变得负担得起。",
+      "note": "backbone 比喻关键支撑；cost-efficient 表成本效率高。",
       "vocabs": [
         {
-          "word": "give a spacecraft carrying people or payloads a boost",
-          "meaning": "给载人或载货的航天器助力",
-          "example": "The animation shows how the tether might give a spacecraft carrying people or payloads a boost."
+          "word": "backbone",
+          "meaning": "骨干；支柱",
+          "example": "Reliable infrastructure forms the backbone of the economy."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 267280,
-      "endMs": 271640,
-      "en": "At Mars, a second tether could slow it before a separate descent to the surface.",
-      "zh": "到了火星，第二条系绳可以先帮助它减速，再另行下降到地表。",
-      "note": "separate 表示这是另一个阶段，不能和前面的减速合为同一过程。",
+      "startMs": 313900,
+      "endMs": 314720,
+      "en": "But let's go further.",
+      "zh": "但我们再往前想一步。",
+      "note": "go further 指进一步讨论。",
       "vocabs": [
         {
-          "word": "a separate descent to the surface",
-          "meaning": "一次单独的下降至地表过程",
-          "example": "The mission illustration shows a separate descent to the surface."
+          "word": "go further",
+          "meaning": "进一步",
+          "example": "We can go further with this idea."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 271640,
-      "endMs": 276120,
-      "en": "In reverse, a vehicle leaving Mars could meet the Mars tether",
-      "zh": "返程的话，从火星出发的航天器可以与火星系绳会合，",
-      "note": "leaving Mars 是后置分词短语，说明是哪一艘航天器。",
+      "startMs": 315400,
+      "endMs": 319320,
+      "en": "Starting from low Mars orbit, a tether could boost ships to the asteroid belt.",
+      "zh": "从火星低轨道出发，系绳可以把航天器送往小行星带。",
+      "note": "starting from 表以某地为起点；原片继续构想民用太阳系运输网。",
       "vocabs": [
         {
-          "word": "a vehicle leaving Mars",
-          "meaning": "一艘离开火星的航天器",
-          "example": "The novel follows a vehicle leaving Mars on a long journey."
+          "word": "asteroid belt",
+          "meaning": "小行星带",
+          "example": "Ceres is in the asteroid belt."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 276120,
-      "endMs": 280000,
-      "en": "after climbing through the atmosphere and matching the tip’s motion.",
-      "zh": "前提是先爬升穿过大气，并且与系绳末端的运动相匹配。",
-      "note": "after 加动名词表示先完成的动作；这里只是交代设想中的阶段。",
+      "startMs": 320040,
+      "endMs": 324220,
+      "en": "The first craft sent to a new asteroid would need rockets to slow down at its destination.",
+      "zh": "最初前往一颗新小行星的航天器，需要在目的地用火箭减速。",
+      "note": "sent to 是过去分词修饰 craft；destination 指目的地。",
       "vocabs": [
         {
-          "word": "after climbing through the atmosphere",
-          "meaning": "爬升穿过大气之后",
-          "example": "After climbing through the atmosphere, the spacecraft reached open space in the animation."
+          "word": "destination",
+          "meaning": "目的地",
+          "example": "We finally reached our destination."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 280000,
-      "endMs": 285480,
-      "en": "The tether could boost it toward Earth, where a different system would slow it down.",
-      "zh": "系绳能助它飞回地球，再由另一个系统帮它减速。",
-      "note": "slow down 可以带宾语，代词 it 放在 slow 与 down 之间。",
+      "startMs": 324920,
+      "endMs": 329200,
+      "en": "Subsequent arrivals might find a tether waiting to catch them and send them back for free.",
+      "zh": "后续到达的航天器可能会发现已经有一根系绳等着接住它们，然后免费把它们送回去。",
+      "note": "subsequent 表后续的；might 表假设可能性。",
       "vocabs": [
         {
-          "word": "would slow it down",
-          "meaning": "会让它减速",
-          "example": "The extra weight would slow it down on the hill."
+          "word": "subsequent",
+          "meaning": "随后的",
+          "example": "Subsequent studies examined the result."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 285480,
-      "endMs": 290319,
-      "en": "Some modelled trajectories are faster than a conventional transfer,",
-      "zh": "有些模型里的航行轨迹，比常规转移轨道用时更短，",
-      "note": "than 引出比较基准；这里只说部分模型，不保证所有飞行都更快。",
+      "startMs": 330180,
+      "endMs": 335320,
+      "en": "Getting to asteroids cheaply is a major factor in opening up the resources of the solar system.",
+      "zh": "低成本地抵达小行星，是开发太阳系资源的一项重要因素。",
+      "note": "opening up 表打开、使某事物变得可以利用。",
       "vocabs": [
         {
-          "word": "faster than a conventional transfer",
-          "meaning": "比常规转移更快",
-          "example": "The model presents one scenario faster than a conventional transfer."
+          "word": "major factor",
+          "meaning": "重要因素",
+          "example": "Time is a major factor in the decision."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 290319,
-      "endMs": 297280,
-      "en": "and some reduce the amount of onboard propulsion required. Actual savings depend on the mission and design.",
-      "zh": "有些则能减少航天器自身的推进需求。实际能省多少，要看任务和设计。",
-      "note": "actual 把现实结果与模型估计区分开；savings 在这里不限于金钱。",
+      "startMs": 335840,
+      "endMs": 341480,
+      "en": "Precious metals and valuable minerals could be delivered to Mars just weeks after they were cut out of their asteroid.",
+      "zh": "贵金属和珍贵矿物从原小行星开采出来后，仅几周就可能被运到火星。",
+      "note": "could be delivered 为假设性的被动结构；just weeks 强调时间很短。",
       "vocabs": [
         {
-          "word": "Actual savings depend on the mission and design",
-          "meaning": "实际能省多少取决于任务和设计",
-          "example": "Actual savings depend on the mission and design, the report notes."
+          "word": "valuable minerals",
+          "meaning": "珍贵矿物",
+          "example": "The region is rich in valuable minerals."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 297280,
-      "endMs": 302719,
-      "en": "Greater payload capacity might make space for more comfortable cabins.",
-      "zh": "如果能运更多载荷，也许就能腾出地方，设置更舒适的乘员舱。",
-      "note": "make space for 表示在有限空间里留出位置，也可用于抽象优先事项。",
+      "startMs": 342240,
+      "endMs": 346060,
+      "en": "They would be the perfect building blocks for our interplanetary civilization.",
+      "zh": "它们将成为我们行星际文明的理想基础材料。",
+      "note": "building blocks 是基本组成或基础；interplanetary 表行星之间的。",
       "vocabs": [
         {
-          "word": "make space for",
-          "meaning": "为……腾出空间",
-          "example": "Let's move the chairs to make space for the display."
+          "word": "interplanetary",
+          "meaning": "行星间的",
+          "example": "The book imagines interplanetary travel."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 302719,
-      "endMs": 308280,
-      "en": "“First-class seats to Mars” is the film’s playful picture of that possibility.",
-      "zh": "影片开玩笑说，那就能坐“头等舱去火星”了。",
-      "note": "playful 强调说法带玩笑意味，不是对服务的承诺。",
+      "startMs": 346880,
+      "endMs": 350380,
+      "en": "But why stop here? Mars' moons are very convenient.",
+      "zh": "但为何止步于此？火星的卫星非常便利。",
+      "note": "why stop here 表为何不再进一步；便利指原片讨论中的轨道位置优势。",
       "vocabs": [
         {
-          "word": "the film’s playful picture",
-          "meaning": "影片的俏皮想象",
-          "example": "The review praised the film’s playful picture of city life."
+          "word": "convenient",
+          "meaning": "便利的",
+          "example": "The location is convenient."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 308280,
-      "endMs": 310000,
-      "en": "A tether network might make some interplanetary missions easier, but it remains a proposal.",
-      "zh": "系绳网络或许会让有些行星际任务更容易，但目前这还是个设想。",
-      "note": "remain 表示状态没有改变；这里区分可能的用途和已验证的系统。",
+      "startMs": 350920,
+      "endMs": 354120,
+      "en": "No other moons in the solar system orbit that close to their planet.",
+      "zh": "太阳系里没有其他卫星绕其行星运行得那么近。",
+      "note": "that 修饰 close 表达到那种程度；此为原片的概括性比较。",
       "vocabs": [
         {
-          "word": "it remains a proposal",
-          "meaning": "这仍是一项提案或设想",
-          "example": "The design has been discussed for years, but it remains a proposal."
+          "word": "orbit",
+          "meaning": "绕轨道运行",
+          "example": "Many moons orbit larger planets."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 310000,
-      "endMs": 313000,
-      "en": "Its effect on total mission costs would have to be demonstrated.",
-      "zh": "它对任务总成本会有什么影响，还得实际验证。",
-      "note": "total 指完整任务的合计开支，不是单一环节；would have to be demonstrated 表示尚需验证，而非一定会省钱。",
+      "startMs": 354920,
+      "endMs": 363800,
+      "en": "Phobos is so heavy that we don't need to worry about slowing it down, making it the perfect attachment point for supertethers just under 6,000 kilometers long.",
+      "zh": "火卫一如此重，以至于我们不必担心使它减速，因此它是长度略低于6000公里的超级系绳的理想附着点。",
+      "note": "Phobos 为火卫一；making 引出作者假想结论。数字属于原片设想，不是现实工程建议。",
       "vocabs": [
         {
-          "word": "total mission costs",
-          "meaning": "任务总成本",
-          "example": "The planning exercise compares total mission costs under several assumptions."
+          "word": "attachment point",
+          "meaning": "附着点",
+          "example": "The drawing marks each attachment point."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 313000,
-      "endMs": 315000,
-      "en": "But let's go further.",
-      "zh": "不过，我们还可以把这个设想往前推一步。",
-      "note": "go further 可指走得更远，也可表示把讨论推进一步；此处是影片转入下一个思想实验的过渡。",
+      "startMs": 364220,
+      "endMs": 368580,
+      "en": "The lower tip would fly just over the surface of Mars and be very easy to catch.",
+      "zh": "下端会飞过火星表面上方很近的地方，很容易抓住。",
+      "note": "lower tip 指较低的末端；would 保留设想语气。",
       "vocabs": [
         {
-          "word": "let's go further",
-          "meaning": "让我们再往前想一步；再往下讨论",
-          "example": "We've sketched the entrance, so let's go further and think about the courtyard."
+          "word": "lower tip",
+          "meaning": "下端；下方尖端",
+          "example": "The lower tip of the sign was damaged."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 315000,
-      "endMs": 317000,
-      "en": "Starting from low Mars orbit,",
-      "zh": "从火星低轨道出发，",
-      "note": "Starting from 是分词短语，交代设想的起点；low orbit 按相对火星的轨道高度来讲。",
+      "startMs": 369040,
+      "endMs": 372720,
+      "en": "The upper tip can fling ships all the way to Jupiter and Saturn.",
+      "zh": "上端可以把航天器一直送到木星和土星。",
+      "note": "all the way 表一路到达；原片继续阐述假想的深空运输。",
       "vocabs": [
         {
-          "word": "Starting from low Mars orbit",
-          "meaning": "从火星低轨道出发",
-          "example": "The animation opens with the caption “Starting from low Mars orbit.”"
+          "word": "all the way",
+          "meaning": "一路；一直",
+          "example": "They walked all the way home."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 317000,
-      "endMs": 320000,
-      "en": "a tether could in principle boost some spacecraft toward the asteroid belt.",
-      "zh": "从理论上说，系绳或许能帮助部分航天器加速，朝小行星带前进。",
-      "note": "in principle 限定为理论上的可能性；还不能据此判断对所有航天器都适用或已经实现。",
+      "startMs": 373660,
+      "endMs": 377140,
+      "en": "The same supertether can also bring the inner solar system closer.",
+      "zh": "同一根超级系绳还可以让太阳系内侧区域变得更近。",
+      "note": "inner solar system 指太阳系内侧区域；closer 是降低运输难度的比喻。",
       "vocabs": [
         {
-          "word": "could in principle",
-          "meaning": "从原理上说或许可以",
-          "example": "The existing hall could in principle hold a larger audience."
+          "word": "inner solar system",
+          "meaning": "太阳系内侧区域",
+          "example": "Mercury is in the inner solar system."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 320000,
-      "endMs": 322000,
-      "en": "The first craft sent to a new asteroid",
-      "zh": "第一艘飞往一颗新目标小行星的航天器，",
-      "note": "craft 在航天语境是飞行器的简写，sent 是过去分词作后置修饰；本条主句接下一条。",
+      "startMs": 378420,
+      "endMs": 380700,
+      "en": "Venus and Mercury are a single swing away.",
+      "zh": "金星和水星只隔着一次摆动的距离。",
+      "note": "a single swing away 生动表达原片设想的方便程度。",
       "vocabs": [
         {
-          "word": "The first craft sent",
-          "meaning": "第一艘被派出的航天器",
-          "example": "The first craft sent in the fictional mission carried no passengers."
+          "word": "swing",
+          "meaning": "摆动",
+          "example": "The pendulum began to swing."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 322000,
-      "endMs": 325000,
-      "en": "would need rockets to slow down at its destination.",
-      "zh": "抵达目的地时仍得依靠火箭减速。",
-      "note": "slow down 表示速度下降；at its destination 指设想中的目的地附近，而非给出可执行的航行或操作步骤。",
+      "startMs": 381460,
+      "endMs": 385940,
+      "en": "Unlike Mars, they're bursting with solar energy and are rich in minerals.",
+      "zh": "不同于火星，它们拥有大量太阳能，也富含矿物。",
+      "note": "bursting with 表充满；这里的资源比较为原片通俗描述。",
       "vocabs": [
         {
-          "word": "slow down at its destination",
-          "meaning": "在目的地减速",
-          "example": "In the illustration, the vehicle begins to slow down at its destination."
+          "word": "rich in",
+          "meaning": "富含",
+          "example": "The soil is rich in nutrients."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 325000,
-      "endMs": 327000,
-      "en": "If a destination already had a tether, later arrivals might use it for a momentum exchange.",
-      "zh": "要是目的地已经有系绳，后来抵达的航天器或许可以通过它进行动量交换。",
-      "note": "arrival 可指到达这一事件，也可代指到的人或物；might 表明这仍取决于假设条件。",
+      "startMs": 386860,
+      "endMs": 395220,
+      "en": "In the long term, nothing is stopping humanity from constructing a zero-propellant transport network for the terrestrial planets centered on the Martian moons.",
+      "zh": "从长远来看，没有什么能阻止人类以火星卫星为中心，为类地行星建造一个不使用推进剂的运输网络。",
+      "note": "terrestrial planets 指类地行星；zero-propellant 是原片未来运输愿景，非确立的工程事实。",
       "vocabs": [
         {
-          "word": "later arrivals",
-          "meaning": "后来抵达者；后续抵达的航天器",
-          "example": "The later arrivals used the side entrance."
+          "word": "in the long term",
+          "meaning": "从长远来看",
+          "example": "The investment may pay off in the long term."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 327000,
-      "endMs": 330000,
-      "en": "The system would still need a way to maintain its orbit and replace energy losses.",
-      "zh": "不过，这套系统仍需解决怎样维持轨道、补回损失的能量。",
-      "note": "maintain 强调保持某状态；需要补偿能量损失是概念上的约束，不是已验证的工程办法。",
+      "startMs": 395940,
+      "endMs": 406320,
+      "en": "Tethers are a comparably cheap and sustainable solution to making space travel affordable and the rest of the solar system accessible for exploitation and exploration.",
+      "zh": "系绳是一种相对廉价且可持续的解决方案，让太空旅行可以负担得起，让太阳系其他区域可供开发和探索。",
+      "note": "accessible 表可以到达或利用；exploitation 在此指资源开发，原句评价是作者的未来设想。",
       "vocabs": [
         {
-          "word": "maintain its orbit",
-          "meaning": "维持自身轨道",
-          "example": "The museum model asks what a satellite needs to maintain its orbit."
+          "word": "sustainable",
+          "meaning": "可持续的",
+          "example": "The city is exploring sustainable transport."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 330000,
-      "endMs": 333000,
-      "en": "Lower transport costs could make it easier",
-      "zh": "如果运输成本能降下来，就可能更容易",
-      "note": "lower 形成比较，暗含与其他情形相比较；could 表示后面的便利尚属可能，降低运输成本也不等于项目可以盈利。",
+      "startMs": 407440,
+      "endMs": 412860,
+      "en": "Considering that we have the technology to build them today, there's really no good excuse to wait any longer.",
+      "zh": "考虑到现在我们已经具备建造它们的技术，真的没有充分的理由再等下去了。",
+      "note": "considering that 表考虑到；today 指2019年原片当时，观点不代表完整技术已实际部署。",
       "vocabs": [
         {
-          "word": "Lower transport costs",
-          "meaning": "较低的运输成本",
-          "example": "Lower transport costs helped the bookshop reach readers in more towns."
+          "word": "considering",
+          "meaning": "考虑到",
+          "example": "Considering the weather, we stayed indoors."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 333000,
-      "endMs": 336000,
-      "en": "to explore resources in the solar system.",
-      "zh": "探索太阳系中的资源。",
-      "note": "explore 在这里偏“了解、调查”，还不表示一定能开采或能商业利用。",
+      "startMs": 413560,
+      "endMs": 417700,
+      "en": "Parts of the solar system are far away, but they could be very close.",
+      "zh": "太阳系的一些地方十分遥远，但其实它们也可能非常接近。",
+      "note": "could 表可能；作者以距离的反差比喻改善未来运输。",
       "vocabs": [
         {
-          "word": "explore resources",
-          "meaning": "探索资源；调查可能利用的资源",
-          "example": "The students used the map to explore resources in the fictional world."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 336000,
-      "endMs": 338000,
-      "en": "Asteroids contain metals and minerals that might be useful in space.",
-      "zh": "小行星含有一些金属和矿物，未来在太空也许用得上。",
-      "note": "might 保留假设；有这些材料并不能推出容易获得、运送或使用。",
-      "vocabs": [
-        {
-          "word": "might be useful in space",
-          "meaning": "在太空中也许有用",
-          "example": "The designers asked whether the smaller tool might be useful in space."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 338000,
-      "endMs": 340000,
-      "en": "But extracting and delivering them to Mars",
-      "zh": "但要开采这些材料、再运到火星，",
-      "note": "两个动名词并列作后续主句的主语；them 指上一条的材料，句子未谈实际开采与运输操作。",
-      "vocabs": [
-        {
-          "word": "extracting and delivering",
-          "meaning": "开采并运送",
-          "example": "The story discusses the difficulty of extracting and delivering materials from a distant site."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 340000,
-      "endMs": 342000,
-      "en": "would require technologies and infrastructure that have not been demonstrated on that scale.",
-      "zh": "需要在相应规模上尚未验证的技术和基础设施。",
-      "note": "现在完成时的被动说明截至叙述时仍缺乏相关验证；小规模验证如果存在，也不能直接外推。",
-      "vocabs": [
-        {
-          "word": "have not been demonstrated on that scale",
-          "meaning": "尚未在那个规模上得到验证",
-          "example": "The benefits have not been demonstrated on that scale."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 342000,
-      "endMs": 344000,
-      "en": "If those capabilities were developed, the materials could be useful",
-      "zh": "要是将来具备这些能力，这些材料也许可以",
-      "note": "if 加 were 表示假设条件；those capabilities 回指上一条所说的相关技术和基础设施。",
-      "vocabs": [
-        {
-          "word": "If those capabilities were developed",
-          "meaning": "如果这些能力得到发展",
-          "example": "If those capabilities were developed, the archive could serve more readers."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 344000,
-      "endMs": 346000,
-      "en": "for building infrastructure beyond Earth.",
-      "zh": "用于建设地球以外的基础设施。",
-      "note": "beyond Earth 表示地球之外的空间范围；for 后接动名词描述设想用途，而非建造承诺。",
-      "vocabs": [
-        {
-          "word": "building infrastructure beyond Earth",
-          "meaning": "在地球以外建设基础设施",
-          "example": "The exhibition ends with a section on building infrastructure beyond Earth."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 346000,
-      "endMs": 348000,
-      "en": "But why stop here?",
-      "zh": "不过，为什么要到此为止呢？",
-      "note": "这是反问式转场，不一定真的询问停止的原因；here 是讨论进度，不是物理地点。",
-      "vocabs": [
-        {
-          "word": "why stop here",
-          "meaning": "为什么到这里就停下；为什么到此为止",
-          "example": "We have mapped the main room, but why stop here?"
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 348000,
-      "endMs": 350000,
-      "en": "Mars’s moons are another possible place to study such concepts.",
-      "zh": "火星的卫星也是研究这些概念的另一处潜在场所。",
-      "note": "possible 限定为候选地点，表示可以讨论或研究，不代表能够部署。",
-      "vocabs": [
-        {
-          "word": "another possible place",
-          "meaning": "另一个可能的地方；另一处潜在场所",
-          "example": "The old station is another possible place for the exhibition."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 350000,
-      "endMs": 352000,
-      "en": "Phobos orbits especially close to Mars,",
-      "zh": "火卫一绕行得离火星特别近，",
-      "note": "orbit 作动词描述轨道运动；close to 修饰距离；Phobos 的通行中文名是火卫一。",
-      "vocabs": [
-        {
-          "word": "orbits especially close to Mars",
-          "meaning": "绕火星运行得特别近",
-          "example": "The model shows an inner moon that orbits especially close to Mars."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 352000,
-      "endMs": 354000,
-      "en": "and that makes its orbital environment interesting for tether proposals.",
-      "zh": "所以它的轨道环境值得在系绳提案中研究。",
-      "note": "orbital 是 orbit 的形容词；interesting for 表示对研究有意思，而不是工程一定容易可行。",
-      "vocabs": [
-        {
-          "word": "its orbital environment",
-          "meaning": "它的轨道环境",
-          "example": "The astronomy club compared the satellite with its orbital environment."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 354000,
-      "endMs": 356000,
-      "en": "Phobos has far more mass than any individual spacecraft envisaged here,",
-      "zh": "火卫一的质量比这里设想的任何单艘航天器都大得多，",
-      "note": "far 加强比较词 more；mass 指质量而非大小或体积；envisaged 表明对照的航天器是概念设定。",
-      "vocabs": [
-        {
-          "word": "far more mass than",
-          "meaning": "质量远大于……",
-          "example": "The finished sculpture has far more mass than the paper model."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 356000,
-      "endMs": 359000,
-      "en": "but that does not mean momentum exchange or long-term orbital changes can be ignored.",
-      "zh": "但这不代表动量交换和长期轨道变化可以忽略。",
-      "note": "long-term 放在名词前作复合形容词；cannot be ignored 的意思是仍需计入分析，并未说明实际会变化多少。",
-      "vocabs": [
-        {
-          "word": "long-term orbital changes",
-          "meaning": "长期轨道变化",
-          "example": "The course discusses long-term orbital changes in simplified models."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 359000,
-      "endMs": 361000,
-      "en": "Some studies have considered it as a possible attachment point",
-      "zh": "有些研究考虑过，是否能把火卫一作为一个潜在的连接点，",
-      "note": "possible 表明仅是研究所讨论的选项；point 是抽象位置，并非说明如何固定。",
-      "vocabs": [
-        {
-          "word": "a possible attachment point",
-          "meaning": "一个潜在的连接点；可能的固定位置",
-          "example": "The designer marked a possible attachment point on the cardboard model."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 361000,
-      "endMs": 364000,
-      "en": "for a very long tether. That remains an engineering proposal.",
-      "zh": "连接一条很长的系绳。这仍只是一项工程提案。",
-      "note": "remain 表示继续处于同一状态；engineering proposal 不是已测试、获批或投入运行的系统。",
-      "vocabs": [
-        {
-          "word": "remains an engineering proposal",
-          "meaning": "仍是一项工程提案",
-          "example": "The bridge crossing remains an engineering proposal."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 364000,
-      "endMs": 367000,
-      "en": "In some concepts, the lower tip would pass close to Mars,",
-      "zh": "在一些设想中，系绳的下端会从火星附近经过，",
-      "note": "tip 可指细长物体的末端；lower 指设想中更靠近火星的一端。",
-      "vocabs": [
-        {
-          "word": "the lower tip",
-          "meaning": "下端",
-          "example": "The diagram marks the lower tip with a dot."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 367000,
-      "endMs": 369000,
-      "en": "but safely meeting it would still be a major challenge.",
-      "zh": "但要和它安全交会，仍是一大难题。",
-      "note": "major 强调问题重要或难度高；still 表示即使靠近了，难题也没有消失。",
-      "vocabs": [
-        {
-          "word": "a major challenge",
-          "meaning": "一个重大难题",
-          "example": "Finding enough rehearsal space is still a major challenge."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 369000,
-      "endMs": 371000,
-      "en": "The upper tip could in principle help boost spacecraft",
-      "zh": "原则上，系绳的上端或许能帮助航天器加速，",
-      "note": "in principle 表示理论上可行，显然不同于实际已有可靠方案。",
-      "vocabs": [
-        {
-          "word": "could in principle",
-          "meaning": "从原理上说或许能够",
-          "example": "The archive could in principle reopen on weekends."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 371000,
-      "endMs": 373000,
-      "en": "onto trajectories for more distant destinations.",
-      "zh": "让它们进入通往更远目的地的轨道。",
-      "note": "distant 用作前置形容词，more 表示比较；此处强调目标更远，而不是承诺能够抵达。",
-      "vocabs": [
-        {
-          "word": "for more distant destinations",
-          "meaning": "通往更远的目的地",
-          "example": "The travel guide sets aside a chapter for more distant destinations."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 373000,
-      "endMs": 375000,
-      "en": "Tether proposals also explore whether momentum exchange could assist trips",
-      "zh": "还有一些系绳方案探索，交换动量能否帮助航天器",
-      "note": "assist 表示提供帮助，不等于单独完成；whether 引出方案正在考察的问题。",
-      "vocabs": [
-        {
-          "word": "could assist trips",
-          "meaning": "或许有助于一些旅程",
-          "example": "The team asked whether a new route could assist trips to remote villages."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 375000,
-      "endMs": 378000,
-      "en": "toward destinations in the inner solar system.",
-      "zh": "飞往太阳系内侧的目的地。",
-      "note": "inner 修饰整体区域，指较靠近太阳的部分；toward 说明运动方向。",
-      "vocabs": [
-        {
-          "word": "the inner solar system",
-          "meaning": "太阳系内侧",
-          "example": "The poster introduces the four planets of the inner solar system."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 378000,
-      "endMs": 381000,
-      "en": "Actual trips toward Venus or Mercury would still depend on orbital geometry and the rest of the mission.",
-      "zh": "真正飞往金星或水星，仍取决于轨道的相对位置和任务的其他环节。",
-      "note": "still 强调所提新方案并未消除这些条件；depend on 后接决定结果的因素。",
-      "vocabs": [
-        {
-          "word": "would still depend on",
-          "meaning": "仍将取决于",
-          "example": "The opening date would still depend on the weather."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 381000,
-      "endMs": 384000,
-      "en": "Venus and Mercury receive more sunlight than Mars,",
-      "zh": "金星和水星接收的阳光比火星多，",
-      "note": "more…than 直接比较数量；这里比较的是接收的阳光，不是说更容易开展任务。",
-      "vocabs": [
-        {
-          "word": "receive more sunlight than Mars",
-          "meaning": "接收的阳光比火星多",
-          "example": "The graphic shows why these planets receive more sunlight than Mars."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 384000,
-      "endMs": 386000,
-      "en": "but resources and operating conditions differ greatly between the two planets.",
-      "zh": "但这两颗行星的资源和运行条件有很大差别。",
-      "note": "greatly 修饰动词 differ，between 引出比较对象，提醒不能用一个地点的情况套另一个。",
-      "vocabs": [
-        {
-          "word": "differ greatly between",
-          "meaning": "在……之间差别很大",
-          "example": "Opening hours differ greatly between the two museums."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 386000,
-      "endMs": 389000,
-      "en": "In the long term, these ideas suggest the possibility",
-      "zh": "从长远看，这些想法提出了一种可能：",
-      "note": "in the long term 关注较远的时间范围，常用于区别眼下结果和未来可能性。",
-      "vocabs": [
-        {
-          "word": "In the long term",
-          "meaning": "从长远看",
-          "example": "In the long term, the town hopes to keep both libraries open."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 389000,
-      "endMs": 391000,
-      "en": "of reducing the onboard propellant needed for some trips",
-      "zh": "在部分行程中，减少航天器需要随身携带的推进剂，",
-      "note": "onboard 作定语表示在飞行器上；reducing 是减少用量，不是完全不需要推进剂。",
-      "vocabs": [
-        {
-          "word": "the onboard propellant",
-          "meaning": "随航天器携带的推进剂",
-          "example": "The exhibit labels the onboard propellant separately from the payload."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 391000,
-      "endMs": 393000,
-      "en": "between the rocky planets,",
-      "zh": "例如岩质行星之间的一些旅程，",
-      "note": "between 不只限于两个对象；这里指从几个明确的行星中选取不同起点和终点。",
-      "vocabs": [
-        {
-          "word": "between the rocky planets",
-          "meaning": "在岩质行星之间",
-          "example": "The book contrasts the gaps between the rocky planets."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 393000,
-      "endMs": 395000,
-      "en": "perhaps with facilities associated with the Martian moons.",
-      "zh": "或许还能借助与火星卫星有关的设施。",
-      "note": "associated with 表示有关联，不说明具体设施已经建成；Martian 是 Mars 的形容词。",
-      "vocabs": [
-        {
-          "word": "associated with the Martian moons",
-          "meaning": "与火星卫星有关",
-          "example": "The lecture discusses myths associated with the Martian moons."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 395000,
-      "endMs": 397000,
-      "en": "Tethers are worth studying as a potential way",
-      "zh": "作为一种潜在的空间运输辅助方式，",
-      "note": "worth 后接动名词；该说法表达研究价值，而非已证实实用。",
-      "vocabs": [
-        {
-          "word": "worth studying",
-          "meaning": "值得研究",
-          "example": "The early drawings are worth studying for their unusual perspective."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 397000,
-      "endMs": 399000,
-      "en": "to support some kinds of transport in space.",
-      "zh": "系绳可能帮助实现某些类型的运输。",
-      "note": "some kinds of 说明只涵盖部分类型；原句不把系绳视为普遍替代方案。",
-      "vocabs": [
-        {
-          "word": "some kinds of transport",
-          "meaning": "某些类型的运输",
-          "example": "The waterfront can support some kinds of transport better than others."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 399000,
-      "endMs": 401000,
-      "en": "Their costs and environmental effects would depend on the full system,",
-      "zh": "成本和环境影响要看整个系统，",
-      "note": "full 强调整体，而不是只比较一个组件；would depend on 指结果有条件，不保证更便宜。",
-      "vocabs": [
-        {
-          "word": "the full system",
-          "meaning": "整个系统",
-          "example": "The reviewers tested the full system rather than judging one part alone."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 401000,
-      "endMs": 403000,
-      "en": "and accessing other parts of the solar system",
-      "zh": "要到达太阳系的其他地方，",
-      "note": "access 在这里作动词，表示能够到达；-ing 形式构成下一句的主语。",
-      "vocabs": [
-        {
-          "word": "accessing other parts",
-          "meaning": "抵达其他部分",
-          "example": "The guide outlines options for accessing other parts of the park."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 403000,
-      "endMs": 406000,
-      "en": "would still require many other technologies.",
-      "zh": "仍需要许多其他技术。",
-      "note": "require 表示必要条件；still 强调提出新概念后仍缺少别的能力。",
-      "vocabs": [
-        {
-          "word": "would still require",
-          "meaning": "仍然需要",
-          "example": "The simpler plan would still require additional staff."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 406000,
-      "endMs": 408000,
-      "en": "Experiments have demonstrated some components of tether technology,",
-      "zh": "一些系绳技术组件已通过实验展示，",
-      "note": "some components 说的是部分环节而非全系统，demonstrated 也不自动等于长期可靠。",
-      "vocabs": [
-        {
-          "word": "some components of tether technology",
-          "meaning": "系绳技术的部分组件",
-          "example": "The display illustrates some components of tether technology with simple models."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 408000,
-      "endMs": 409000,
-      "en": "but rendezvous, scaling and long-term operation remain major challenges.",
-      "zh": "但交会、扩大规模和长期运行，仍是重大难题。",
-      "note": "remain 表示某种状态持续，后接名词；这里把已有进展与未解决的问题并列。",
-      "vocabs": [
-        {
-          "word": "remain major challenges",
-          "meaning": "仍是重大难题",
-          "example": "Training and retention remain major challenges."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 409000,
-      "endMs": 411000,
-      "en": "A working full-scale system",
-      "zh": "真正能工作的全尺寸系统，",
-      "note": "working 意为能正常运行；full-scale 与缩小模型或个别组件相对。",
-      "vocabs": [
-        {
-          "word": "A working full-scale system",
-          "meaning": "一套能运作的全尺寸系统",
-          "example": "The group hoped eventually to demonstrate a working full-scale system."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 411000,
-      "endMs": 413000,
-      "en": "has yet to be demonstrated.",
-      "zh": "至今还没有得到验证。",
-      "note": "have yet to do 等于 not yet；to be demonstrated 是被动不定式。",
-      "vocabs": [
-        {
-          "word": "has yet to be demonstrated",
-          "meaning": "仍未得到验证",
-          "example": "The proposed improvement has yet to be demonstrated."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 413000,
-      "endMs": 416000,
-      "en": "Parts of the solar system are far away,",
-      "zh": "太阳系有些地方遥不可及，",
-      "note": "parts of 表示整体中的一部分，并不意味着各区域到我们的距离都一样。",
-      "vocabs": [
-        {
-          "word": "Parts of the solar system",
-          "meaning": "太阳系的一些区域",
-          "example": "Parts of the solar system appear only as tiny dots in the illustration."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 416000,
-      "endMs": 418000,
-      "en": "but they could be very close.",
-      "zh": "但换一种方式，它们也许能离我们很近。",
-      "note": "could 表示假想可能性；close 与前一条的 far away 形成修辞对照，不是距离真的改变。",
-      "vocabs": [
-        {
-          "word": "they could be very close",
-          "meaning": "它们也许能很近",
-          "example": "The clues suggest they could be very close, but the explorers are not sure."
+          "word": "far away",
+          "meaning": "遥远的",
+          "example": "The mountains look far away."
         }
       ]
     }
