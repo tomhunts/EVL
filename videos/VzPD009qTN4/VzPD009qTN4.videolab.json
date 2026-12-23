@@ -6,1426 +6,1156 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 14000,
-      "en": "Microbes are everywhere. On your phone, in your water bottle, on your hands before you wash them, on your hands after you wash them and literally everywhere else on top of you too.",
-      "zh": "微生物无处不在。手机上、水瓶里，洗手前的手上、洗手后的手上，身上几乎哪儿都有。",
-      "note": "everywhere 放在 be 后表示分布很广；后面的 literally 带口语强调。",
+      "startMs": 1600,
+      "endMs": 2700,
+      "en": "Microbes are everywhere.",
+      "zh": "微生物无处不在。",
+      "note": "everywhere 为地点副词；简洁的开场概括主题。",
       "vocabs": [
         {
-          "word": "Microbes are everywhere",
-          "meaning": "微生物无处不在",
-          "example": "Microbes are everywhere, but not all are harmful."
+          "word": "microbes",
+          "meaning": "微生物",
+          "example": "Microbes are found in soil."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 14000,
-      "endMs": 20000,
-      "en": "Microbes are part of everyday environments. Hygiene can reduce the spread of harmful microbes without removing them all.",
-      "zh": "微生物是日常环境的一部分。良好的卫生习惯能减少有害微生物的传播，但不会把微生物全部清除。",
-      "note": "without 后接动名词，说明前面的作用并不要求或意味着后面的结果。",
+      "startMs": 3840,
+      "endMs": 10920,
+      "en": "On your phone, in your water bottle, on your hands before you wash them, on your hands after you wash them,",
+      "zh": "在你的手机上、水瓶里、洗手之前的手上、洗手之后的手上，",
+      "note": "一连串介词短语承接上一句，列举地点。",
       "vocabs": [
         {
-          "word": "without removing them all",
-          "meaning": "而不把它们全部清除",
-          "example": "We reorganized the shelves without removing them all."
+          "word": "water bottle",
+          "meaning": "水瓶",
+          "example": "I brought a water bottle."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 20000,
-      "endMs": 28000,
-      "en": "The video describes our relationship with microbes as a long-running exchange.",
-      "zh": "本片把我们与微生物的关系描述为一种长期的交流。",
-      "note": "long-running 是加连字符的前置形容词，表示延续很久。",
+      "startMs": 11540,
+      "endMs": 14040,
+      "en": "and literally everywhere else on top of you too.",
+      "zh": "以及你身体表面几乎所有其他地方。",
+      "note": "literally 加强语气，表述原片的广泛分布观点。",
       "vocabs": [
         {
-          "word": "a long-running exchange",
-          "meaning": "长期持续的交流",
-          "example": "The two libraries have a long-running exchange of books."
+          "word": "literally",
+          "meaning": "确实；字面上",
+          "example": "The room was literally full."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 28000,
-      "endMs": 33000,
-      "en": "In reality, it ranges from beneficial to neutral to harmful, depending on the context.",
-      "zh": "实际上，这种关系可能有益、中性或有害，要看具体情形。",
-      "note": "depending on 表示变化取决于后面的因素；context 这里不是狭义的语言上下文。",
+      "startMs": 14960,
+      "endMs": 19640,
+      "en": "Microbes are omnipresent at any moment and there is nothing we can do about it.",
+      "zh": "微生物无时无刻不在我们周围，我们无法改变这一点。",
+      "note": "omnipresent 表示普遍存在；不能由此推断卫生措施无用。",
       "vocabs": [
         {
-          "word": "depending on the context",
-          "meaning": "视具体情形而定",
-          "example": "The same phrase can sound formal or casual depending on the context."
+          "word": "omnipresent",
+          "meaning": "无所不在的",
+          "example": "Technology can seem omnipresent."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 44000,
-      "endMs": 48000,
-      "en": "[Science note] Evidence does not establish a stable microbiome in a healthy fetus.",
-      "zh": "【科学说明】现有证据不足以证明健康胎儿体内有稳定的微生物组。",
-      "note": "establish 在论证中指用证据确立结论；未证实不同于断言绝对不存在。 为有科学和健康标注的学习版，非逐字字幕。胎儿微生物组证据综述：https://pubmed.ncbi.nlm.nih.gov/36697862/",
+      "startMs": 20140,
+      "endMs": 22780,
+      "en": "So millions of years ago we made a pact.",
+      "zh": "所以在数百万年前，我们缔结了一个约定。",
+      "note": "pact 是对宿主与微生物共同演化关系的拟人化表达。",
       "vocabs": [
         {
-          "word": "Evidence does not establish",
-          "meaning": "证据未能证实",
-          "example": "Evidence does not establish when the building changed hands."
+          "word": "pact",
+          "meaning": "协议；约定",
+          "example": "They made a pact to share resources."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 48000,
-      "endMs": 55000,
-      "en": "Microbial communities develop rapidly early in life, influenced by many exposures.",
-      "zh": "微生物群落在生命早期发育很快，受多种接触因素影响。",
-      "note": "early in 加时间段表示处于这一阶段的早期，不给出固定年龄。",
+      "startMs": 23500,
+      "endMs": 27340,
+      "en": "We give them shelter and food and in turn they work for us.",
+      "zh": "我们为它们提供庇护和食物，作为回报，它们也为我们工作。",
+      "note": "in turn 表示作为回报或相应地。",
       "vocabs": [
         {
-          "word": "early in life",
-          "meaning": "在生命早期",
-          "example": "She became interested in drawing early in life."
+          "word": "in turn",
+          "meaning": "作为回报；反过来",
+          "example": "We helped them, and in turn they helped us."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 55000,
-      "endMs": 58000,
-      "en": "Birth is only one of several influences on later microbiome development.",
-      "zh": "出生只是影响微生物组后续发育的因素之一。",
-      "note": "one of 后用复数；only 强调不能把结果全归于这一个因素。",
+      "startMs": 27980,
+      "endMs": 33060,
+      "en": "But the more we learn about this partnership, the more it looks like a cold war.",
+      "zh": "但我们越了解这种伙伴关系，就越觉得它像一场冷战。",
+      "note": "the more...the more... 表示两个程度相关；冷战是比喻。",
       "vocabs": [
         {
-          "word": "only one of several influences",
-          "meaning": "只是多个影响因素之一",
-          "example": "Location is only one of several influences on attendance."
+          "word": "partnership",
+          "meaning": "伙伴关系",
+          "example": "The partnership lasted for years."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 58000,
-      "endMs": 64000,
-      "en": "Studies of delivery mode and later health can find associations. These do not prove that delivery mode causes a particular disease.",
-      "zh": "分娩方式与后续健康的研究可以发现关联，但这并不能证明某种分娩方式导致某一种疾病。",
-      "note": "association 指观察到的关联；和 cause 对比时，要保留相关不等于因果的区别。",
+      "startMs": 43920,
+      "endMs": 47580,
+      "en": "Inside our mother's womb, humans start out sterile.",
+      "zh": "在人类生命开始时，我们在母亲子宫内处于无菌状态。",
+      "note": "保留 2017 年原片的概括性表述，不能作个体医疗或产科判断。",
       "vocabs": [
         {
-          "word": "find associations",
-          "meaning": "发现关联",
-          "example": "The analysis can find associations without explaining why they exist."
+          "word": "sterile",
+          "meaning": "无菌的",
+          "example": "The equipment must be sterile."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 64000,
-      "endMs": 70000,
-      "en": "There is no single ideal early microbiome for every child.",
-      "zh": "并不存在对每个孩子都理想的单一种类的早期微生物组。",
-      "note": "no single 否定唯一的普遍答案，不是否认可以对不同情形作比较。",
+      "startMs": 48520,
+      "endMs": 54560,
+      "en": "When we're born and travelling through the birth canal, billions of our mother's bacteria cover every single part of our bodies.",
+      "zh": "当我们出生并通过产道时，来自母亲的数十亿个细菌会覆盖身体的各个部位。",
+      "note": "birth canal 指产道；原片用 every single 加强范围。",
       "vocabs": [
         {
-          "word": "no single ideal",
-          "meaning": "没有唯一理想的……",
-          "example": "There is no single ideal layout for every classroom."
+          "word": "birth canal",
+          "meaning": "产道",
+          "example": "The birth canal is discussed in anatomy."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 71000,
-      "endMs": 76000,
-      "en": "Humans and many of the microbes associated with us have a long shared history.",
-      "zh": "人类与许多同我们相关的微生物有着悠久的共同历史。",
-      "note": "shared 作形容词表示双方共有；原句的 many 并不涵盖所有微生物。",
+      "startMs": 55420,
+      "endMs": 57460,
+      "en": "This is an essential part of human health.",
+      "zh": "这是人类健康的重要组成部分。",
+      "note": "essential 表示必要或极重要。",
       "vocabs": [
         {
-          "word": "a long shared history",
-          "meaning": "悠久的共同历史",
-          "example": "The neighboring towns have a long shared history."
+          "word": "essential",
+          "meaning": "必要的",
+          "example": "Water is essential for life."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 76000,
-      "endMs": 82000,
-      "en": "Human milk contains complex sugars that certain microbes can use.",
-      "zh": "人乳含有一些特定微生物能够利用的复杂糖类。",
-      "note": "that 引导定语从句；certain 在这里指某些特定的，而非表示肯定。",
+      "startMs": 57460,
+      "endMs": 63340,
+      "en": "Children born via C-section have a higher rate of asthma, immune diseases and even leukemia.",
+      "zh": "通过剖宫产出生的孩子，哮喘、免疫性疾病甚至白血病的发生率较高。",
+      "note": "此为原片历史研究概括，群体统计关联不等于因果，更不应作为个人分娩方式的决定依据。",
       "vocabs": [
         {
-          "word": "that certain microbes can use",
-          "meaning": "某些微生物能够利用的",
-          "example": "The library has materials that certain visitors can use with a reader card."
+          "word": "C-section",
+          "meaning": "剖宫产",
+          "example": "The article discussed C-section outcomes."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 82000,
-      "endMs": 86000,
-      "en": "These are one part of a wider set of influences on early development.",
-      "zh": "这些糖类只是诸多早期发育影响因素中的一部分。",
-      "note": "wider 强调范围不限于眼前的例子；one part 不能理解为主因。",
+      "startMs": 64200,
+      "endMs": 69220,
+      "en": "So our bodies do not only accept the invasion of microorganisms, they welcome it.",
+      "zh": "因此我们的身体不仅接受微生物的进入，甚至欢迎它们。",
+      "note": "do not only... 强调后面的递进；invasion 是拟人化比喻。",
       "vocabs": [
         {
-          "word": "one part of a wider set of influences",
-          "meaning": "更广泛的一组影响因素中的一部分",
-          "example": "Travel is one part of a wider set of influences on the artist's work."
+          "word": "microorganisms",
+          "meaning": "微生物",
+          "example": "Many microorganisms live in water."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 86000,
-      "endMs": 91000,
-      "en": "Early microbial communities change over the first years of life. There is no single age when a healthy microbiome is complete.",
-      "zh": "微生物群落在生命最初几年会变化。健康的微生物组并不会在人到某个统一年龄时就发育完成。",
-      "note": "over 指一个持续的时间段；下一句说明没有所有人通用的完成时间。",
+      "startMs": 70660,
+      "endMs": 75380,
+      "en": "Over millions of years, we co-evolved to make the best of our relationship.",
+      "zh": "经过数百万年的时间，我们共同演化，充分利用了彼此的关系。",
+      "note": "co-evolve 表示相互影响下共同演化。",
       "vocabs": [
         {
-          "word": "over the first years of life",
-          "meaning": "在生命最初的几年里",
-          "example": "The photos show how the child's expressions changed over the first years of life."
+          "word": "co-evolved",
+          "meaning": "共同演化",
+          "example": "Some plants and insects co-evolved."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 91000,
-      "endMs": 98000,
-      "en": "People host different communities of bacteria, fungi, viruses and other microbes.",
-      "zh": "不同人体内外的微生物群落不同，其中包括细菌、真菌、病毒等。",
-      "note": "host 作动词可表示为某物提供所在环境；此处是生物语境，不是举办活动。",
+      "startMs": 76340,
+      "endMs": 81820,
+      "en": "Mother's milk, for example, contains special sugars that are meant to feed and support certain groups of microbes,",
+      "zh": "例如，母乳含有特殊的糖类，用以滋养和支持某些微生物群体，",
+      "note": "be meant to 表示用途；解释原片描述的生物作用。",
       "vocabs": [
         {
-          "word": "People host different communities",
-          "meaning": "人们容纳着不同的群落",
-          "example": "Different ponds host different communities of aquatic plants."
+          "word": "certain groups",
+          "meaning": "某些群体",
+          "example": "The survey included certain groups of workers."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 98000,
-      "endMs": 103000,
-      "en": "One rough way to think about resident microbes is by their relationship with their host.",
-      "zh": "粗略来看，可以按常驻微生物与宿主的关系来分类。",
-      "note": "rough 在这里指近似或简化，提示后面的分类不是唯一标准。",
+      "startMs": 82240,
+      "endMs": 85880,
+      "en": "work as a decoy for others, and help to modulate the immune system.",
+      "zh": "对其他微生物充当诱饵，并帮助调节免疫系统。",
+      "note": "decoy 在此表示引开部分微生物的生物机制比喻。",
       "vocabs": [
         {
-          "word": "One rough way to think about",
-          "meaning": "一种粗略看待……的方式",
-          "example": "One rough way to think about the options is by cost."
+          "word": "modulate",
+          "meaning": "调节",
+          "example": "The device can modulate the light."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 103000,
-      "endMs": 108000,
-      "en": "One, quiet passengers that do their own thing and are politely ignored.",
-      "zh": "第一类，是安安静静的「乘客」：各干各的，我们也礼貌地不打扰。",
-      "note": "口语习语，指照自己的方式做事；本句用拟人表达微生物与宿主的关系。",
+      "startMs": 85880,
+      "endMs": 90520,
+      "en": "It takes up to two years until a healthy microbe community has formed.",
+      "zh": "一个健康的微生物群落需要长达两年才能形成。",
+      "note": "up to 表示最多或可达到的上限；原片时间为概括，不是个体指标。",
       "vocabs": [
         {
-          "word": "do their own thing",
-          "meaning": "各干各的；做自己的事",
-          "example": "The musicians like to do their own thing before rehearsals."
+          "word": "takes up to",
+          "meaning": "需要长达",
+          "example": "The process takes up to an hour."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 108000,
-      "endMs": 113000,
-      "en": "In some settings, they can compete with other microbes for space and resources.",
-      "zh": "在某些情形下，它们会与其他微生物争夺空间和资源。",
-      "note": "compete with 引出竞争对象，for 则引出所争取的东西。",
+      "startMs": 91320,
+      "endMs": 97640,
+      "en": "Every human has their own unique microbiome made up of bacteria, viruses, fungi and other organisms.",
+      "zh": "每个人都有自己独特的微生物组，由细菌、病毒、真菌及其他生物组成。",
+      "note": "made up of 为过去分词短语，说明组成。",
       "vocabs": [
         {
-          "word": "compete with other microbes",
-          "meaning": "与其他微生物竞争",
-          "example": "Small publishers compete with larger firms for shelf space."
+          "word": "microbiome",
+          "meaning": "微生物组",
+          "example": "The microbiome varies between people."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 113000,
-      "endMs": 117000,
-      "en": "Two, guests that harm us but with whom we've learned to live.",
-      "zh": "第二类，是会给我们带来伤害、我们却已经学会与之共存的「客人」。",
-      "note": "with whom 是偏正式的定语从句结构；口语里常把 with 放到从句末尾。",
+      "startMs": 98360,
+      "endMs": 102440,
+      "en": "We have three categories of guests on and in our bodies.",
+      "zh": "在我们的体表和体内，有三类客人。",
+      "note": "guests 是借用客人的身份描述共存微生物。",
       "vocabs": [
         {
-          "word": "with whom we've learned to live",
-          "meaning": "我们已经学会与之共存的",
-          "example": "The neighbors, with whom we've learned to live, have very different schedules."
+          "word": "categories",
+          "meaning": "类别",
+          "example": "The books are sorted into categories."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 117000,
-      "endMs": 122000,
-      "en": "Some bacteria in dental plaque produce acids that contribute to tooth decay.",
-      "zh": "牙菌斑中的一些细菌会产生酸，促使龋齿形成。",
-      "note": "contribute to 表示因素之一，并不是说一类细菌本身决定所有龋齿。",
+      "startMs": 103260,
+      "endMs": 107540,
+      "en": "One, quiet passengers that do their own thing and are politely ignored.",
+      "zh": "第一类是安静的乘客，它们各做各的事，也被我们礼貌地忽视。",
+      "note": "do their own thing 是口语表达，不干涉彼此。",
       "vocabs": [
         {
-          "word": "contribute to tooth decay",
-          "meaning": "促成龋齿",
-          "example": "The exhibit explains how several factors can contribute to tooth decay."
+          "word": "passengers",
+          "meaning": "乘客",
+          "example": "The passengers waited quietly."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 122000,
-      "endMs": 129000,
-      "en": "Their effects depend on the local conditions and the rest of the community.",
-      "zh": "它们的影响取决于所在位置的环境，以及群落中的其他成员。",
-      "note": "the rest of 表示除前面提到的对象外，其余部分或成员。",
+      "startMs": 108280,
+      "endMs": 112500,
+      "en": "By being there they take up space and keep more aggressive intruders in check.",
+      "zh": "它们的存在占据了一定空间，从而抑制更具侵略性的入侵者。",
+      "note": "keep ... in check 表示使某事受到限制；此处为微生物竞争。",
       "vocabs": [
         {
-          "word": "the rest of the community",
-          "meaning": "群落中的其他成员",
-          "example": "The rest of the community joined the neighborhood meeting."
+          "word": "in check",
+          "meaning": "受控制",
+          "example": "Regular inspection keeps problems in check."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 129000,
-      "endMs": 134000,
-      "en": "Three, friendly fellows that our bodies want to have around.",
-      "zh": "第三类，是我们的身体「乐意留下」的友好伙伴。",
-      "note": "have someone around 表示希望对方在场或常在身边；身体的「意愿」在这里是拟人。",
+      "startMs": 113360,
+      "endMs": 117100,
+      "en": "Two, guests that harm us, but with whom we've learned to live.",
+      "zh": "第二类是会伤害我们，但我们已学会与之共存的客人。",
+      "note": "with whom 引导介词前置的定语从句。",
       "vocabs": [
         {
-          "word": "want to have around",
-          "meaning": "希望留在身边",
-          "example": "They're the kind of people you want to have around on a busy day."
+          "word": "learned to live",
+          "meaning": "学会共存",
+          "example": "They learned to live with uncertainty."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 134000,
-      "endMs": 139000,
-      "en": "[Data note] A widely cited estimate puts the number of bacteria in a reference adult in the tens of trillions,",
-      "zh": "【数据说明】一项被广泛引用的估计认为，一名作为参考的成年人有数十万亿个细菌，",
-      "note": "cited 表示受引用，estimate 表示估算；被广泛引用不代表每个人都有同一数值。 成人参考估计：https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533",
+      "startMs": 117860,
+      "endMs": 122240,
+      "en": "For example, bacteria that literally create acid that melts our teeth if we don't brush enough.",
+      "zh": "例如，如果刷牙不足，某些细菌会产生酸，侵蚀我们的牙齿。",
+      "note": "melts 是原片形象用词，描写牙齿相关组织受酸作用。",
       "vocabs": [
         {
-          "word": "A widely cited estimate",
-          "meaning": "一项被广泛引用的估计",
-          "example": "A widely cited estimate put the collection at around ten thousand items."
+          "word": "acid",
+          "meaning": "酸",
+          "example": "Lemon juice contains acid."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 139000,
-      "endMs": 143000,
-      "en": "with most in the colon. The number and the mix vary from person to person.",
-      "zh": "其中大多在结肠。数量和组成因人而异。",
-      "note": "from … to … 的同名词结构强调不同个体之间存在差异。",
+      "startMs": 122620,
+      "endMs": 128700,
+      "en": "They want to take up as much space as they can, and we don't want them to, but we can't get rid of them entirely.",
+      "zh": "它们想尽可能多地占据空间，我们却不希望如此，但也无法完全消除它们。",
+      "note": "get rid of 意为去除；want 是对微生物竞争的拟人表达。",
       "vocabs": [
         {
-          "word": "vary from person to person",
-          "meaning": "因人而异",
-          "example": "Reading preferences vary from person to person."
+          "word": "get rid of",
+          "meaning": "去除",
+          "example": "We need to get rid of the clutter."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 143000,
-      "endMs": 150000,
-      "en": "Some gut microbes help break down food components that human enzymes cannot digest alone.",
-      "zh": "某些肠道微生物能帮助分解仅靠人体酶无法消化的食物成分。",
-      "note": "break down 在这里指分解，不是设备故障；some 限定参与者的范围。",
+      "startMs": 129940,
+      "endMs": 133420,
+      "en": "Three, friendly fellows that our bodies want to have around.",
+      "zh": "第三类是我们的身体希望留在身边的友好伙伴。",
+      "note": "have somebody around 表示让某人留在身边；此处为拟人。",
       "vocabs": [
         {
-          "word": "break down food components",
-          "meaning": "分解食物成分",
-          "example": "The animation shows what it means to break down food components."
+          "word": "friendly fellows",
+          "meaning": "友好伙伴",
+          "example": "The characters are friendly fellows."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 150000,
-      "endMs": 154000,
-      "en": "The gut is also exposed to microbes that can cause disease,",
-      "zh": "肠道也会接触到可能致病的微生物，",
-      "note": "be exposed to 指处于会接触某事物的环境；句中不表示每次接触都会致病。",
+      "startMs": 134140,
+      "endMs": 142340,
+      "en": "Most of them are a community of 380,000 billion bacteria from up to 5,000 different species that live in our gut.",
+      "zh": "其中大部分是生活在我们肠道里的约三百八十万亿细菌，来自多达五千种不同的物种。",
+      "note": "数字与物种数是 2017 年视频中的估计口径，勿当作个人检测标准。",
       "vocabs": [
         {
-          "word": "is also exposed to",
-          "meaning": "也会接触到……",
-          "example": "The front wall is also exposed to the afternoon sun."
+          "word": "species",
+          "meaning": "物种",
+          "example": "Different species inhabit the forest."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 154000,
-      "endMs": 155000,
-      "en": "so it needs effective defenses.",
-      "zh": "因此需要有效的防御。",
-      "note": "it 回指肠道；defenses 泛指防护机制，不是说某种机制能阻止所有问题。",
+      "startMs": 143000,
+      "endMs": 149500,
+      "en": "These gut microorganisms help us digest food and pull additional calories from things we can't digest ourselves.",
+      "zh": "这些肠道微生物帮助我们消化食物，并从我们自身无法消化的东西中获取额外的热量。",
+      "note": "digest 为消化；pull 在此引申为提取。",
       "vocabs": [
         {
-          "word": "it needs effective defenses",
-          "meaning": "它需要有效的防御",
-          "example": "The garden extends onto an open slope, so it needs effective defenses against the wind."
+          "word": "digest",
+          "meaning": "消化",
+          "example": "The body digests food."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 155000,
-      "endMs": 158000,
-      "en": "Our immune system is one part of that protection.",
-      "zh": "免疫系统就是这套保护机制的一部分。",
-      "note": "one part of 表示整体中的一个部分；that 回指上一段所说的保护。",
+      "startMs": 150480,
+      "endMs": 157680,
+      "en": "Unfortunately, our gut is also the perfect point of attack for intruders, so it's guarded by an aggressive army, our immune system.",
+      "zh": "不幸的是，肠道也是入侵者理想的进攻点，所以有一支强悍的军队守卫它，那就是我们的免疫系统。",
+      "note": "军队与进攻是免疫防御机制的科普比喻。",
       "vocabs": [
         {
-          "word": "one part of that protection",
-          "meaning": "这种保护的一部分",
-          "example": "Regular maintenance is one part of that protection."
+          "word": "guarded by",
+          "meaning": "由……守护",
+          "example": "The entrance is guarded by a security team."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 158000,
-      "endMs": 164000,
-      "en": "The immune system, the gut lining and microbes can influence one another.",
-      "zh": "免疫系统、肠道内壁和微生物可以相互影响。",
-      "note": "one another 表示相互；can 不意味着这些作用在所有情况中都一样。",
+      "startMs": 158700,
+      "endMs": 163500,
+      "en": "To survive here, our microbiome co-evolved with us to be able to communicate with our body.",
+      "zh": "为了在这里生存，我们的微生物组与我们共同演化，从而能够与身体进行交流。",
+      "note": "communicate with 在此是细胞与微生物信号交互的比喻。",
       "vocabs": [
         {
-          "word": "can influence one another",
-          "meaning": "可以相互影响",
-          "example": "The two habits can influence one another."
+          "word": "communicate with",
+          "meaning": "与……交流",
+          "example": "We communicate with one another."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 164000,
-      "endMs": 169000,
-      "en": "This helps maintain tolerance of many resident microbes while responding to some threats.",
-      "zh": "这有助于身体容纳许多常驻微生物，同时仍能应对某些威胁。",
-      "note": "tolerance 在免疫语境指对一定对象维持耐受；while 表示两类作用可以同时存在。",
+      "startMs": 164460,
+      "endMs": 168300,
+      "en": "The most important part of that is to ask the immune system to not kill them.",
+      "zh": "其中最重要的一部分，是让免疫系统不要杀死它们。",
+      "note": "ask 为拟人化表达，指免疫识别与相互作用。",
       "vocabs": [
         {
-          "word": "maintain tolerance",
-          "meaning": "维持耐受",
-          "example": "The lecture explains what it means to maintain tolerance."
+          "word": "immune system",
+          "meaning": "免疫系统",
+          "example": "The immune system protects the body."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 169000,
-      "endMs": 172000,
-      "en": "The relationship is not a matter of microbes consciously helping us.",
-      "zh": "这种关系并不是微生物在有意识地帮助我们。",
-      "note": "consciously 强调带着明确意图，而自然相互作用本身不代表有意图。",
+      "startMs": 168300,
+      "endMs": 172020,
+      "en": "But they also have a real motivation to keep our gut healthy,",
+      "zh": "但它们也确实有动力维持我们的肠道健康，",
+      "note": "motivation 是对共存关系的比喻，不指微生物具备人类意图。",
       "vocabs": [
         {
-          "word": "consciously helping us",
-          "meaning": "有意识地帮助我们",
-          "example": "In the story, the dog behaves as if it is consciously helping us."
+          "word": "motivation",
+          "meaning": "动力；动机",
+          "example": "Curiosity is a strong motivation."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 172000,
-      "endMs": 177000,
-      "en": "Some microbial products can influence normal immune functions,",
-      "zh": "某些微生物产生的物质会影响正常的免疫功能，",
-      "note": "functions 用复数，表示免疫系统的多种作用；some 限定了这些产物的范围。",
+      "startMs": 172500,
+      "endMs": 177440,
+      "en": "so some of them produce messenger substances that help to educate the immune system,",
+      "zh": "所以其中一些会产生信号物质，帮助训练免疫系统，",
+      "note": "messenger substances 指传递信息的物质；educate 是比喻。",
       "vocabs": [
         {
-          "word": "normal immune functions",
-          "meaning": "正常免疫功能",
-          "example": "The diagram introduces several normal immune functions."
+          "word": "messenger substances",
+          "meaning": "信号物质",
+          "example": "The lecture described messenger substances."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 177000,
-      "endMs": 182000,
-      "en": "and microbes can also affect the environment of the gut lining.",
-      "zh": "微生物也可能改变肠道内壁周围的环境。",
-      "note": "lining 指覆盖内侧的一层组织；can affect 不等于能决定所有变化。",
+      "startMs": 177440,
+      "endMs": 181160,
+      "en": "and others stimulate the gut cells to regenerate faster.",
+      "zh": "而另一些则刺激肠道细胞更快更新。",
+      "note": "stimulate + 宾语 + to do 表示刺激其做某事。",
       "vocabs": [
         {
-          "word": "the environment of the gut lining",
-          "meaning": "肠道内壁的环境",
-          "example": "The chapter discusses the environment of the gut lining."
+          "word": "regenerate",
+          "meaning": "再生；更新",
+          "example": "Some tissues can regenerate."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 182000,
-      "endMs": 189000,
-      "en": "Researchers are studying how these effects might be linked to other systems in the body.",
-      "zh": "研究人员正在探讨，这些影响可能与人体其他系统有什么联系。",
-      "note": "might 保留不确定性；linked to 表示关联或联系，不等于已确定因果方向。",
+      "startMs": 181820,
+      "endMs": 188500,
+      "en": "But over the last few years, evidence has emerged that the influence of our gut microbiome goes much, much further.",
+      "zh": "但在过去几年，已有证据显示，肠道微生物组的影响远远超出这一范围。",
+      "note": "evidence has emerged 表示研究证据逐渐出现；时间指原视频发表前。",
       "vocabs": [
         {
-          "word": "might be linked to",
-          "meaning": "也许与……有联系",
-          "example": "The delay might be linked to the road closure."
+          "word": "emerged",
+          "meaning": "出现",
+          "example": "New evidence emerged."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 189000,
-      "endMs": 192000,
-      "en": "One example is communication between the gut and the brain.",
-      "zh": "一个例子，就是肠道与大脑之间的交流。",
-      "note": "between A and B 明确交流的双方，不说明只从一边流向另一边。",
+      "startMs": 189060,
+      "endMs": 191820,
+      "en": "It might even talk directly to our brain.",
+      "zh": "它甚至可能直接与我们的大脑对话。",
+      "note": "might 表示尚有不确定性；talk 是信号交互的拟人。",
       "vocabs": [
         {
-          "word": "communication between the gut and the brain",
-          "meaning": "肠道和大脑之间的交流",
-          "example": "The talk introduces communication between the gut and the brain."
+          "word": "directly",
+          "meaning": "直接地",
+          "example": "She spoke directly to us."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 192000,
-      "endMs": 195000,
-      "en": "Several signaling pathways have been proposed.",
-      "zh": "研究人员已提出几种可能的信号通路。",
-      "note": "pathway 表示信号可能经过的通路；have been proposed 说明这是提出的解释。",
+      "startMs": 192600,
+      "endMs": 194900,
+      "en": "We've observed a few curious things.",
+      "zh": "我们观察到了一些有趣的现象。",
+      "note": "curious 在此表示引人注意或奇特。",
       "vocabs": [
         {
-          "word": "Several signaling pathways",
-          "meaning": "几种信号通路",
-          "example": "Several signaling pathways appear in the textbook diagram."
+          "word": "curious",
+          "meaning": "奇特的",
+          "example": "A curious pattern appeared."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 195000,
-      "endMs": 202000,
-      "en": "Much of the body's serotonin is made in the digestive system.",
-      "zh": "人体内很大一部分血清素是在消化系统里产生的。",
-      "note": "is made 是被动形式；in 引出产生的地方，不表示这种物质会直接去往大脑。",
+      "startMs": 194900,
+      "endMs": 201360,
+      "en": "90% of our body's serotonin, an important messenger substance for nerve cells, is produced in the gut.",
+      "zh": "我们体内九成的血清素，一种对神经细胞重要的信号物质，产生于肠道。",
+      "note": "同位语解释 serotonin；原片说的是全身产生量，不等同于脑内血清素来源或疾病机制。",
       "vocabs": [
         {
-          "word": "is made in the digestive system",
-          "meaning": "在消化系统里产生",
-          "example": "The diagram shows what is made in the digestive system."
+          "word": "serotonin",
+          "meaning": "血清素",
+          "example": "Serotonin is a signaling molecule."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 202000,
-      "endMs": 206000,
-      "en": "[Science note] Serotonin made in the gut is not the same as serotonin made in the brain.",
-      "zh": "【科学说明】肠道产生的血清素和大脑产生的血清素不是同一处的来源，不能混为一谈。",
-      "note": "made in 是后置修饰，限定产生位置；这里区分来源和作用环境，并不是说分子名称不同。",
+      "startMs": 202280,
+      "endMs": 208860,
+      "en": "Some scientists think the microbiome does this to communicate with the vagus nerve, the information highway of our nervous system.",
+      "zh": "一些科学家认为，微生物组这样做是为了与迷走神经交流，它是我们神经系统的信息高速公路。",
+      "note": "some scientists think 明确是部分科学家的解释。",
       "vocabs": [
         {
-          "word": "Serotonin made in the gut",
-          "meaning": "在肠道中产生的血清素",
-          "example": "Serotonin made in the gut is discussed separately in the lecture."
+          "word": "vagus nerve",
+          "meaning": "迷走神经",
+          "example": "The vagus nerve connects several organs with the brain."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 206000,
-      "endMs": 209000,
-      "en": "The vagus nerve is one possible route of gut–brain signaling, alongside immune and chemical pathways.",
-      "zh": "迷走神经可能是肠道和大脑之间传递信号的途径之一，另外还有免疫和化学通路。",
-      "note": "one 和 possible 都限定范围；alongside 补充还有其他可能通路。",
+      "startMs": 209720,
+      "endMs": 215700,
+      "en": "Other examples are bacteria that stimulate immune cells in the gut, so they send a kind of alarm signal to the brain.",
+      "zh": "其他例子是某些细菌会刺激肠道中的免疫细胞，使其向大脑发送类似警报的信号。",
+      "note": "a kind of 用来限定比喻。",
       "vocabs": [
         {
-          "word": "one possible route",
-          "meaning": "一种可能的途径",
-          "example": "The map shows one possible route to the coast."
+          "word": "alarm signal",
+          "meaning": "警报信号",
+          "example": "The sensor sent an alarm signal."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 209000,
-      "endMs": 213000,
-      "en": "Gut microbes can interact with local immune cells.",
-      "zh": "肠道微生物可以同局部的免疫细胞相互作用。",
-      "note": "interact with 表示彼此产生影响，不是说微生物有意指挥免疫细胞。",
+      "startMs": 216240,
+      "endMs": 219820,
+      "en": "Here it activates immune cells that help the brain recover from injuries.",
+      "zh": "在大脑这里，该信号会激活有助于脑部损伤恢复的免疫细胞。",
+      "note": "recover from 表示从损伤中恢复；不能推断为可自行采取的治疗措施。",
       "vocabs": [
         {
-          "word": "interact with local immune cells",
-          "meaning": "与局部免疫细胞相互作用",
-          "example": "The diagram shows how microbes can interact with local immune cells."
+          "word": "recover from",
+          "meaning": "从……恢复",
+          "example": "The town recovered from the storm."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 213000,
-      "endMs": 216000,
-      "en": "Researchers are studying whether and how immune signals influence the brain.",
-      "zh": "研究人员正在探讨，免疫信号是否会影响大脑，以及可能通过什么方式影响。",
-      "note": "whether 问会不会发生，how 问若发生会怎样进行；两者目前都是研究问题。",
+      "startMs": 220480,
+      "endMs": 226240,
+      "en": "Since the brain decides when we eat, the microbiome is interested in a healthy brain.",
+      "zh": "由于大脑决定我们何时进食，微生物组也希望大脑保持健康。",
+      "note": "since 表示原因，interested 是原片拟人化的进化解释。",
       "vocabs": [
         {
-          "word": "whether and how",
-          "meaning": "是否，以及如何",
-          "example": "The team asked whether and how the schedule should change."
+          "word": "interested in",
+          "meaning": "关注；对……感兴趣",
+          "example": "She is interested in biology."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 216000,
-      "endMs": 220000,
-      "en": "These findings do not establish a general way to treat brain injuries.",
-      "zh": "这些发现不足以证明有一种通用的方法能治疗脑损伤。",
-      "note": "establish 指用证据确立；否定的是能够从这些发现推出普遍疗法。",
+      "startMs": 227220,
+      "endMs": 234580,
+      "en": "A new field of science is opening up here, and we're just on the verge of understanding how these complex systems inside our bodies interact.",
+      "zh": "这里一个新的科学领域正在开辟，而我们刚刚接近理解体内这些复杂系统是如何相互作用的。",
+      "note": "on the verge of 表示接近某事；原片的研究展望。",
       "vocabs": [
         {
-          "word": "do not establish a general way",
-          "meaning": "不足以证实一种通用办法",
-          "example": "The trial results do not establish a general way to solve the scheduling problem."
+          "word": "on the verge of",
+          "meaning": "即将；濒临",
+          "example": "They were on the verge of a discovery."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 220000,
-      "endMs": 226000,
-      "en": "Communication can go both ways. What we eat and how the gut functions also affect microbes.",
-      "zh": "这种交流可以是双向的。我们吃什么、肠道怎样运作，也会影响微生物。",
-      "note": "both ways 表示两个方向；上文的肠道影响与下文的反向影响需要区分。",
+      "startMs": 235300,
+      "endMs": 240520,
+      "en": "But we are starting to see how much our microbiome actually influences us and our behavior.",
+      "zh": "但我们开始认识到，我们的微生物组实际上对自身和行为有多大的影响。",
+      "note": "how much 引导间接疑问，表示影响程度。",
       "vocabs": [
         {
-          "word": "can go both ways",
-          "meaning": "可以双向进行",
-          "example": "The exchange of ideas can go both ways."
+          "word": "influences",
+          "meaning": "影响",
+          "example": "Weather influences travel plans."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 226000,
-      "endMs": 229000,
-      "en": "Gut–brain research is a developing field.",
-      "zh": "肠道和大脑之间关系的研究，还在不断发展。",
-      "note": "developing 强调仍在积累证据，不意味着某个具体解释已经成为定论。",
+      "startMs": 241020,
+      "endMs": 242740,
+      "en": "Take depression, for example.",
+      "zh": "以抑郁症为例。",
+      "note": "take ... for example 表示举例。",
       "vocabs": [
         {
-          "word": "a developing field",
-          "meaning": "一个正在发展的研究领域",
-          "example": "The speaker described the subject as a developing field."
+          "word": "for example",
+          "meaning": "例如",
+          "example": "Take music, for example."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 229000,
-      "endMs": 235000,
-      "en": "Much is still unknown about how these systems interact in people.",
-      "zh": "这些系统在人身上如何相互作用，还有很多事情没有弄清。",
-      "note": "much 在此作主语，泛指尚不清楚的许多内容；still 表示这种不确定性延续至今。",
+      "startMs": 243600,
+      "endMs": 251280,
+      "en": "Healthy rats fed microbes from the guts of depressed people began showing anxiety-like behavior and symptoms that look like depression.",
+      "zh": "被喂食来自抑郁症患者肠道微生物的健康大鼠，开始表现出类似焦虑的行为以及看起来像抑郁的症状。",
+      "note": "anxiety-like 指相似行为；动物模型不能等同于人的临床诊断或治疗效果。",
       "vocabs": [
         {
-          "word": "Much is still unknown",
-          "meaning": "仍有许多未知",
-          "example": "Much is still unknown about the town's earliest buildings."
+          "word": "anxiety-like",
+          "meaning": "类似焦虑的",
+          "example": "The study described anxiety-like behavior."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 235000,
-      "endMs": 241000,
-      "en": "So it is important to separate changes in a model from clinical outcomes.",
-      "zh": "所以，得把模型中观察到的变化和临床结局区分开。",
-      "note": "clinical 指与患者相关的临床情境；separate A from B 强调模型里的结果不能直接当作人体结局。",
+      "startMs": 251800,
+      "endMs": 261560,
+      "en": "And in early 2017, a study linked the microbiome to intelligence by connecting a certain setup of bacteria in newborns with better motor and language skills.",
+      "zh": "2017 年初，一项研究通过把新生儿的某种细菌组成与较好的运动和语言技能关联起来，将微生物组与智力联系起来。",
+      "note": "link 表示相关性；单项研究不能据此判断婴儿智力或证明因果。",
       "vocabs": [
         {
-          "word": "clinical outcomes",
-          "meaning": "临床结局；临床中的实际结果",
-          "example": "The review distinguishes laboratory measures from clinical outcomes."
+          "word": "motor",
+          "meaning": "运动的",
+          "example": "The child practiced motor skills."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 241000,
-      "endMs": 243000,
-      "en": "Consider research on depression.",
-      "zh": "比如，看看关于抑郁症的研究。",
-      "note": "research on 后接研究对象；Consider 在这里是引出一个例子，并非要求听者对个人症状作判断。",
+      "startMs": 262480,
+      "endMs": 264760,
+      "en": "But it might also influence our daily lives.",
+      "zh": "但它也可能影响我们的日常生活。",
+      "note": "might 保留推测语气。",
       "vocabs": [
         {
-          "word": "research on depression",
-          "meaning": "关于抑郁症的研究",
-          "example": "The seminar included a discussion of research on depression."
+          "word": "daily lives",
+          "meaning": "日常生活",
+          "example": "Technology shapes our daily lives."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 243000,
-      "endMs": 249000,
-      "en": "Some animal studies have reported changes in behavior that researchers use as models,",
-      "zh": "有些动物研究报告了某些行为变化，研究人员把这些行为用作模型，",
-      "note": "behavior 可作不可数名词；这些变化作为研究模型的观测指标，不等于动物具有同样的人类临床诊断。",
+      "startMs": 265460,
+      "endMs": 270200,
+      "en": "Tests with fruit flies showed that their microbiome influenced what kinds of food they craved.",
+      "zh": "果蝇实验表明，它们的微生物组影响了它们渴望哪些食物。",
+      "note": "fruit flies 是动物实验对象，不能直接外推至人类饮食行为。",
       "vocabs": [
         {
-          "word": "changes in behavior",
-          "meaning": "行为变化",
-          "example": "The report describes changes in behavior over time."
+          "word": "craved",
+          "meaning": "渴望",
+          "example": "He craved a quiet afternoon."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 249000,
-      "endMs": 252000,
-      "en": "but those observations do not establish that microbes cause or cure depression in humans.",
-      "zh": "但这些观察并不能证明，微生物会导致或治愈人类的抑郁症。",
-      "note": "establish 在此指用证据确立结论；否定同时限制了有关致病和治愈的两种因果解读。",
+      "startMs": 270800,
+      "endMs": 278340,
+      "en": "This could mean your microbes are able to tell your brain which food it should get them, although this is not a one-way street.",
+      "zh": "这可能意味着你的微生物能够告诉大脑应该为它们获取什么食物，尽管这并不是单向关系。",
+      "note": "a one-way street 比喻单方面的影响。",
       "vocabs": [
         {
-          "word": "those observations do not establish",
-          "meaning": "这些观察不能证明；不足以确立",
-          "example": "Those observations do not establish why the building was abandoned."
+          "word": "one-way street",
+          "meaning": "单向关系",
+          "example": "Communication is not a one-way street."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 252000,
-      "endMs": 256000,
-      "en": "A 2017 study discussed in the video reported associations between some infant microbiome patterns",
-      "zh": "影片提到一项 2017 年的研究，它报告了婴儿某些微生物群特征",
-      "note": "patterns 指所观察到的组成或分布特征；some 不代表所有婴儿，相关指标接下一条。",
+      "startMs": 279140,
+      "endMs": 285440,
+      "en": "The seed for our microbiome comes from our mother, but how it develops and changes is determined by what we eat.",
+      "zh": "我们的微生物组最初的种子来自母亲，但它如何发展和改变取决于我们吃什么。",
+      "note": "seed 是早期微生物组成的比喻；饮食只是多种影响因素之一，字幕保留原片。",
       "vocabs": [
         {
-          "word": "some infant microbiome patterns",
-          "meaning": "婴儿微生物群的某些特征",
-          "example": "The review describes some infant microbiome patterns."
+          "word": "determined by",
+          "meaning": "由……决定",
+          "example": "The schedule is determined by demand."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 256000,
-      "endMs": 262000,
-      "en": "and developmental measures. This is not proof that microbes determine a child's intelligence.",
-      "zh": "与发育指标之间的关联。这不能证明微生物决定了孩子的智力。",
-      "note": "proof 比 association 强得多；本句明确，统计关联不够用来判断因果或个体发展。",
+      "startMs": 286540,
+      "endMs": 289040,
+      "en": "The organisms in our gut feed on different things.",
+      "zh": "肠道中的不同生物以不同东西为食。",
+      "note": "feed on 表示以某物为食。",
       "vocabs": [
         {
-          "word": "This is not proof",
-          "meaning": "这不是证明；不能由此证实",
-          "example": "This is not proof that the new route is faster."
+          "word": "feed on",
+          "meaning": "以……为食",
+          "example": "Some birds feed on insects."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 262000,
-      "endMs": 265000,
-      "en": "Researchers also ask whether microbes and food choices influence one another.",
-      "zh": "研究人员也在问，微生物和食物选择会不会彼此影响。",
-      "note": "one another 表示双向关系；whether 引出研究问题，尚不是定向控制的结论。",
+      "startMs": 289540,
+      "endMs": 296200,
+      "en": "Some like fibers and leafy greens, others go for sugars and starches, and some love greasy fries and butter.",
+      "zh": "有些喜欢纤维和绿叶蔬菜，有些偏好糖和淀粉，还有些喜欢油腻的薯条与黄油。",
+      "note": "some...others... 构成分类列举；喜好是原片拟人化描述。",
       "vocabs": [
         {
-          "word": "influence one another",
-          "meaning": "相互影响",
-          "example": "Music and mood may influence one another."
+          "word": "leafy greens",
+          "meaning": "绿叶蔬菜",
+          "example": "Leafy greens are sold at the market."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 265000,
-      "endMs": 271000,
-      "en": "Fruit fly experiments have reported shifts in feeding preferences in some conditions.",
-      "zh": "在某些条件下，果蝇研究报告了进食偏好的变化。",
-      "note": "shift 指倾向发生变化；in some conditions 说明观察对象和情境有限，并不必然适用于人。",
+      "startMs": 297240,
+      "endMs": 302300,
+      "en": "Our gut is like a garden in which we constantly decide what will grow and blossom.",
+      "zh": "我们的肠道就像一座花园，我们不断决定里面什么会生长、开花。",
+      "note": "garden 是比喻，解释微生物环境可改变。",
       "vocabs": [
         {
-          "word": "shifts in feeding preferences",
-          "meaning": "进食偏好的变化",
-          "example": "The animal-behavior review compares shifts in feeding preferences."
+          "word": "blossom",
+          "meaning": "开花；繁盛",
+          "example": "The trees blossom in spring."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 271000,
-      "endMs": 276000,
-      "en": "That is not evidence that human gut microbes control what a person craves.",
-      "zh": "这不能证明，人类肠道微生物控制了一个人想吃什么。",
-      "note": "that 从句补出所否定的主张；what a person craves 表示人特别想吃的东西。",
+      "startMs": 303280,
+      "endMs": 307220,
+      "en": "If we eat healthily, we breed bacteria that like healthy food.",
+      "zh": "如果我们饮食健康，就会培养偏好健康食物的细菌。",
+      "note": "breed 在这里表示促进繁殖；不是具体的医疗干预。",
       "vocabs": [
         {
-          "word": "not evidence that",
-          "meaning": "不是……的证据",
-          "example": "A single late train is not evidence that the entire schedule has changed."
+          "word": "breed",
+          "meaning": "繁殖；培育",
+          "example": "The pond provides a place to breed."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 276000,
-      "endMs": 279000,
-      "en": "Diet and the microbiome can affect each other, and both are influenced by other factors.",
-      "zh": "饮食和微生物群可以相互影响，两者也都会受到其他因素影响。",
-      "note": "are influenced by 用被动强调还有别的影响来源；both 回指饮食和微生物群。",
+      "startMs": 307900,
+      "endMs": 312320,
+      "en": "If we eat a lot of fast food, then we breed fast food-loving bacteria.",
+      "zh": "如果我们吃大量快餐，就会培养偏好快餐的细菌。",
+      "note": "if...then... 表示条件与结果；是原片简化模型。",
       "vocabs": [
         {
-          "word": "are influenced by other factors",
-          "meaning": "受到其他因素影响",
-          "example": "Survey answers are influenced by other factors as well."
+          "word": "fast food",
+          "meaning": "快餐",
+          "example": "The restaurant serves fast food."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 279000,
-      "endMs": 282000,
-      "en": "Microbial exposure begins early and comes from many sources.",
-      "zh": "人对微生物的接触开始得很早，而且有多种来源。",
-      "note": "come from 表示来源；many sources 保留多因素影响，不能把早期接触都归到一条途径。",
+      "startMs": 313260,
+      "endMs": 316820,
+      "en": "Life is hard, so we can get trapped in a vicious circle.",
+      "zh": "生活不易，所以我们可能陷入恶性循环。",
+      "note": "vicious circle 是相互强化的不利循环。",
       "vocabs": [
         {
-          "word": "comes from many sources",
-          "meaning": "来自多种来源",
-          "example": "The information in the archive comes from many sources."
+          "word": "vicious circle",
+          "meaning": "恶性循环",
+          "example": "Debt can create a vicious circle."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 282000,
-      "endMs": 286000,
-      "en": "Diet can affect community composition, along with medication, environment, age and health.",
-      "zh": "饮食可能影响微生物群的组成；药物、环境、年龄和健康状况也会起作用。",
-      "note": "composition 指群体由哪些成员组成及其比例；along with 表示饮食只是多种相关因素之一。",
+      "startMs": 317620,
+      "endMs": 321440,
+      "en": "You have a stressful time and eat lots of burgers and fries and pizza.",
+      "zh": "你生活压力大，于是吃了很多汉堡、薯条和披萨。",
+      "note": "a stressful time 指压力较大的时期。",
       "vocabs": [
         {
-          "word": "community composition",
-          "meaning": "群落组成",
-          "example": "The researchers described community composition in the survey."
+          "word": "stressful",
+          "meaning": "有压力的",
+          "example": "It was a stressful week."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 286000,
-      "endMs": 289000,
-      "en": "Different gut organisms can use different food components.",
-      "zh": "不同的肠道微生物能利用不同的食物成分。",
-      "note": "component 表示组成整体的一部分；前后两个 different 强调不同生物所能利用的成分不完全相同。",
+      "startMs": 322040,
+      "endMs": 324480,
+      "en": "This is awesome for fast food bacteria.",
+      "zh": "这对喜欢快餐的细菌来说实在太好了。",
+      "note": "awesome 在口语中表示非常好；此处为拟人化表达。",
       "vocabs": [
         {
-          "word": "different food components",
-          "meaning": "不同的食物成分",
-          "example": "The chart lists different food components."
+          "word": "awesome",
+          "meaning": "很棒的",
+          "example": "That was an awesome performance."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 289000,
-      "endMs": 294000,
-      "en": "Some can use components of dietary fiber,",
-      "zh": "有些微生物能利用膳食纤维中的某些成分，",
-      "note": "dietary 指来自饮食的；some 修饰某一部分微生物，不是个人饮食建议。",
+      "startMs": 324920,
+      "endMs": 328960,
+      "en": "They multiply and multiply and take up space from vegetable-loving bacteria.",
+      "zh": "它们不断繁殖，并占据原本由偏好蔬菜的细菌占据的空间。",
+      "note": "重复 multiply 强调持续增长。",
       "vocabs": [
         {
-          "word": "components of dietary fiber",
-          "meaning": "膳食纤维中的一些成分",
-          "example": "The glossary explains the phrase “components of dietary fiber.”"
+          "word": "multiply",
+          "meaning": "繁殖；倍增",
+          "example": "Cells multiply under suitable conditions."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 294000,
-      "endMs": 297000,
-      "en": "but food categories do not map neatly onto good and bad bacteria.",
-      "zh": "但不能把食物种类简单对应到所谓的“好菌”和“坏菌”。",
-      "note": "map onto 表示一组概念和另一组如何对应；neatly 在此表示清楚、整齐而近似一对一。",
+      "startMs": 329960,
+      "endMs": 334000,
+      "en": "But even worse, they send signals to the brain to continue what it's doing.",
+      "zh": "但更糟糕的是，它们向大脑发送信号，让它继续正在做的事。",
+      "note": "此处为原片的假设性反馈描述，并非已确定的个人食欲机制。",
       "vocabs": [
         {
-          "word": "do not map neatly onto",
-          "meaning": "不能整齐地对应到；无法简单一一对应",
-          "example": "The original names do not map neatly onto the new categories."
+          "word": "signals",
+          "meaning": "信号",
+          "example": "The antenna receives signals."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 297000,
-      "endMs": 303000,
-      "en": "The video uses a garden metaphor to describe the community.",
-      "zh": "影片用花园作比喻，来形容这个微生物群落。",
-      "note": "metaphor 指借另一个形象来帮助理解；花园不是微生物群落的字面结构或操作说明。",
+      "startMs": 334720,
+      "endMs": 341500,
+      "en": "This makes you want more fast food, which breeds more fast food bacteria, which makes you crave fast food, and so on.",
+      "zh": "这让你想吃更多快餐，于是培养出更多偏好快餐的细菌，又让你渴望快餐，周而复始。",
+      "note": "连续 which 从句呈现反馈循环。",
       "vocabs": [
         {
-          "word": "a garden metaphor",
-          "meaning": "一个花园的比喻",
-          "example": "The writer uses a garden metaphor to describe the library."
+          "word": "and so on",
+          "meaning": "如此继续",
+          "example": "We packed books, clothes, and so on."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 303000,
-      "endMs": 308000,
-      "en": "Changes in diet can change which microbes are more abundant,",
-      "zh": "饮食改变时，哪些微生物相对更多，也可能发生变化，",
-      "note": "which 引出被 change 作用的内容；abundant 描述丰度，不代表数量更多就一定更有利。",
+      "startMs": 342780,
+      "endMs": 346820,
+      "en": "This kind of self-reinforcing cycle could play a huge role in obesity.",
+      "zh": "这类自我强化的循环可能在肥胖中起很大作用。",
+      "note": "could 表示推测；肥胖的成因复杂，不能归结于单一机制。",
       "vocabs": [
         {
-          "word": "which microbes are more abundant",
-          "meaning": "哪些微生物更为丰富；哪些微生物相对较多",
-          "example": "The chart shows which microbes are more abundant in the samples."
+          "word": "self-reinforcing",
+          "meaning": "自我强化的",
+          "example": "Success can become self-reinforcing."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 308000,
-      "endMs": 310000,
-      "en": "but the response is variable and is not the same for every person.",
-      "zh": "但反应并不一致，每个人的情况也可能不同。",
-      "note": "not … every 是否定普遍性，不是否定存在某些共同趋势；variable 呼应反应存在差异。",
+      "startMs": 347560,
+      "endMs": 354580,
+      "en": "But it's important to stress that you can fight this process and reverse it by eating healthily and breeding more good bacteria.",
+      "zh": "但值得强调的是，你可以通过健康饮食、培养更多有益细菌来对抗并逆转这一过程。",
+      "note": "stress 在此为强调；保留原片论述，不将其解释为有保证的减重或治疗方法。",
       "vocabs": [
         {
-          "word": "not the same for every person",
-          "meaning": "并非每个人都一样",
-          "example": "The experience is not the same for every person."
+          "word": "reverse",
+          "meaning": "逆转",
+          "example": "Can we reverse the trend?"
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 310000,
-      "endMs": 313000,
-      "en": "There is no single class of microbes defined by a preference for fast food.",
-      "zh": "并没有哪一类微生物，可以用“偏爱快餐”来定义。",
-      "note": "preference 通常接 for 引出偏好对象；这里否定把微生物按这种拟人偏好分类的说法。",
+      "startMs": 355300,
+      "endMs": 362380,
+      "en": "Beyond weight gain, our microbiome has also been linked to other serious diseases like autism, schizophrenia and cancer.",
+      "zh": "除了体重增加，微生物组还被发现与其他严重疾病有关，比如自闭症、精神分裂症和癌症。",
+      "note": "此为 2017 年原片用语；研究中的关联不能表明微生物组导致这些状况，也不能据此作诊断或治疗。",
       "vocabs": [
         {
-          "word": "a preference for fast food",
-          "meaning": "对快餐的偏好",
-          "example": "The survey found a preference for fast food near the station."
+          "word": "been linked to",
+          "meaning": "被发现与……相关",
+          "example": "The change has been linked to several factors."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 313000,
-      "endMs": 317000,
-      "en": "Stress, food choices and gut microbes can influence one another in complex ways.",
-      "zh": "压力、饮食选择和肠道微生物，可能以复杂方式相互影响。",
-      "note": "one another 表示彼此；这个说法不指定只有一个方向的因果作用。",
+      "startMs": 363120,
+      "endMs": 366640,
+      "en": "One of the earliest symptoms of Parkinson's is actually gut problems.",
+      "zh": "帕金森病最早出现的症状之一实际上是肠道问题。",
+      "note": "症状可能有多种原因，原片说法不是个体诊断规则。",
       "vocabs": [
         {
-          "word": "influence one another",
-          "meaning": "相互影响",
-          "example": "Music and dance can influence one another."
+          "word": "symptoms",
+          "meaning": "症状",
+          "example": "The report lists several symptoms."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 317000,
-      "endMs": 322000,
-      "en": "A change in eating patterns can change which nutrients reach the gut.",
-      "zh": "饮食模式改变后，到达肠道的营养物质也可能不同。",
-      "note": "pattern 指一段时间内反复出现的行为，不只是某一顿饭。",
+      "startMs": 367300,
+      "endMs": 372620,
+      "en": "If your body is overrun with bacteria that harm you, there is often only one solution.",
+      "zh": "如果你的身体被有害细菌大量占据，往往只有一种解决办法。",
+      "note": "be overrun with 表示被某物大量占据；后文是原片的简化医疗叙述，不是医疗判断。",
       "vocabs": [
         {
-          "word": "A change in eating patterns",
-          "meaning": "饮食模式的一种改变",
-          "example": "The diary records a change in eating patterns during the holidays."
+          "word": "overrun with",
+          "meaning": "被……大量占据",
+          "example": "The garden was overrun with weeds."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 322000,
-      "endMs": 325000,
-      "en": "That can favor certain microbes over others, depending on the person.",
-      "zh": "这可能让某些微生物比其他微生物更占优势，具体因人而异。",
-      "note": "favor A over B 表示更有利于 A；depending on 限定个人差异。",
+      "startMs": 372620,
+      "endMs": 374700,
+      "en": "You bring in an army of good guys.",
+      "zh": "你引入一支由好人组成的军队。",
+      "note": "army of good guys 为微生物组干预的拟人比喻。",
       "vocabs": [
         {
-          "word": "favor certain microbes over others",
-          "meaning": "使某些微生物比其他微生物更占优势",
-          "example": "The review asks whether these conditions favor certain microbes over others."
+          "word": "bring in",
+          "meaning": "引入",
+          "example": "The team decided to bring in an expert."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 325000,
-      "endMs": 330000,
-      "en": "But researchers have not established the simple two-team model pictured in the video.",
-      "zh": "但影片画出的“两支队伍”模型过于简单，研究人员并没有证实它。",
-      "note": "two-team 是带连字符的前置定语；pictured 表示画面中的示意，而非验证结果。",
+      "startMs": 374700,
+      "endMs": 379440,
+      "en": "That's very easy. You just transplant some healthy poop.",
+      "zh": "这很简单。只要移植一些健康的粪便就行。",
+      "note": "原片用俏皮语言描述粪菌移植。它并不是普通或可自行操作的处理方式，应由专业医疗人员评估和实施，字幕不是操作指南。",
       "vocabs": [
         {
-          "word": "the simple two-team model",
-          "meaning": "简单的两队模型",
-          "example": "The instructor replaced the simple two-team model with a fuller picture."
+          "word": "transplant",
+          "meaning": "移植",
+          "example": "The article discussed a transplant."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 330000,
-      "endMs": 335000,
-      "en": "Signals from the gut can be involved in appetite.",
-      "zh": "来自肠道的信号可能参与调节食欲。",
-      "note": "be involved in 表示参与某过程，不等同于完全控制。",
+      "startMs": 380280,
+      "endMs": 384800,
+      "en": "You do that by literally transferring poop from a healthy person into your gut.",
+      "zh": "也就是把健康人的粪便转移到你的肠道中。",
+      "note": "这是对一种医疗概念的粗略描述，不是操作步骤，不应自行尝试。",
       "vocabs": [
         {
-          "word": "be involved in appetite",
-          "meaning": "参与调节食欲",
-          "example": "The lecture discusses processes that may be involved in appetite."
+          "word": "transferring",
+          "meaning": "转移",
+          "example": "The system is transferring files."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 335000,
-      "endMs": 339000,
-      "en": "That does not show that particular bacteria direct a person's choices",
-      "zh": "这并不能证明某种细菌会左右一个人的选择，",
-      "note": "direct 作动词可指引导或控制；does not show 限制从上一条得出的推论。",
+      "startMs": 385580,
+      "endMs": 392540,
+      "en": "This method is already used to cure diarrhea that's caused when C. difficile bacteria take over a gut microbiome.",
+      "zh": "这种方法已经用于治疗艰难梭菌大量占据肠道微生物组时所引起的腹泻。",
+      "note": "C. difficile 为艰难梭菌的缩写名称；具体临床适应症与诊疗应由医生判断。",
       "vocabs": [
         {
-          "word": "direct a person's choices",
-          "meaning": "左右某人的选择",
-          "example": "The narrator asks what might direct a person's choices."
+          "word": "diarrhea",
+          "meaning": "腹泻",
+          "example": "The article mentioned diarrhea."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 339000,
-      "endMs": 342000,
-      "en": "or cause an inevitable cycle of cravings.",
-      "zh": "或必然让人陷入反复渴望某种食物的循环。",
-      "note": "inevitable 表示不可避免；该短语在本句仍属于前条未获证实的推论。",
+      "startMs": 392860,
+      "endMs": 396680,
+      "en": "But we just don't know enough about the complex interplay at work here yet.",
+      "zh": "但我们尚未充分了解这里发生的复杂相互作用。",
+      "note": "interplay 描述不同因素之间的交互关系。",
       "vocabs": [
         {
-          "word": "an inevitable cycle",
-          "meaning": "一个不可避免的循环",
-          "example": "The novel portrays the rivalry as an inevitable cycle."
+          "word": "interplay",
+          "meaning": "相互作用",
+          "example": "The book explores the interplay of art and science."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 343000,
-      "endMs": 347000,
-      "en": "Body weight has many influences, and microbiome associations are not the same as causes.",
-      "zh": "体重受许多因素影响，微生物组与体重有关，不等于它就是成因。",
-      "note": "not the same as 用来区分易混的概念；在这里明确区分相关性与因果性。",
+      "startMs": 397440,
+      "endMs": 404080,
+      "en": "For example, a transplant from an overweight donor cured a woman's diarrhea but contributed to her obesity down the line.",
+      "zh": "例如，一次来自超重捐献者的移植治好了某位女性的腹泻，却促成了她后来出现肥胖。",
+      "note": "down the line 指往后某个时间；原片单个病例不能证明因果。",
       "vocabs": [
         {
-          "word": "not the same as causes",
-          "meaning": "不等于成因",
-          "example": "Coincidences are not the same as causes."
+          "word": "down the line",
+          "meaning": "日后；之后",
+          "example": "The issue may matter down the line."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 347000,
-      "endMs": 350000,
-      "en": "Evidence about diet and health comes from many kinds of research,",
-      "zh": "饮食和健康的证据来自多种研究，",
-      "note": "kinds 为可数复数，research 此处不可数；来自多种研究并不表示每项研究结论一致。",
+      "startMs": 405240,
+      "endMs": 408600,
+      "en": "This caused some waves, and another study tried to reverse the effect.",
+      "zh": "这引起了一些反响，另一项研究试图逆转该效应。",
+      "note": "cause waves 表示引起关注；研究探索不是实际方案。",
       "vocabs": [
         {
-          "word": "many kinds of research",
-          "meaning": "多种研究",
-          "example": "The museum uses many kinds of research to tell local stories."
+          "word": "reverse the effect",
+          "meaning": "逆转效应",
+          "example": "The experiment tried to reverse the effect."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 350000,
-      "endMs": 355000,
-      "en": "not from the idea that foods simply grow good or bad bacteria.",
-      "zh": "而不是来自“吃什么就会简单地养出好菌或坏菌”这种想法。",
-      "note": "good or bad 是简化的二分说法，放在否定范围内；此句并非按这两类给细菌下结论。",
+      "startMs": 409400,
+      "endMs": 416520,
+      "en": "Poop transplants from slim people to obese ones gave them a more diverse microbiome and made them less sensitive to insulin.",
+      "zh": "来自瘦体型人群的粪便移植使肥胖人群的微生物组更加多样，并使他们对胰岛素的敏感性降低。",
+      "note": "less sensitive 按 2017 年原片真实措辞保留；不应据此解读临床效果，更不是减重手段推荐。",
       "vocabs": [
         {
-          "word": "good or bad bacteria",
-          "meaning": "好菌或坏菌",
-          "example": "The textbook avoids dividing everything into good or bad bacteria."
+          "word": "insulin",
+          "meaning": "胰岛素",
+          "example": "Insulin is involved in glucose regulation."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 355000,
-      "endMs": 359000,
-      "en": "Researchers have observed microbiome differences in several health conditions,",
-      "zh": "研究人员在一些健康状况下观察到了微生物组的差异，",
-      "note": "have observed 是现在完成时；observe 描述获得的观察，不等于指出其原因。",
+      "startMs": 417040,
+      "endMs": 419540,
+      "en": "Both things that also happen when people lose weight.",
+      "zh": "这两种现象也是人们体重下降时会出现的。",
+      "note": "本句承接上句，是原视频论述，并非临床结论。",
       "vocabs": [
         {
-          "word": "have observed microbiome differences",
-          "meaning": "观察到微生物组差异",
-          "example": "The researchers have observed microbiome differences across the samples."
+          "word": "lose weight",
+          "meaning": "减重",
+          "example": "The study discussed people who lose weight."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 359000,
-      "endMs": 363000,
-      "en": "but a difference does not by itself prove cause, diagnosis or a treatment.",
-      "zh": "但仅凭有差异，不能证明病因、作出诊断，或确定某种治疗有效。",
-      "note": "by itself 指不结合其他证据；prove 比提示或相关更强。",
+      "startMs": 420300,
+      "endMs": 426000,
+      "en": "We need to do a lot more science to really understand how our microbes make us healthy or sick.",
+      "zh": "我们还需要做大量科学研究，才能真正理解微生物如何使我们健康或患病。",
+      "note": "a lot more 强调研究尚不充分。",
       "vocabs": [
         {
-          "word": "does not by itself prove",
-          "meaning": "仅凭这一点不能证明",
-          "example": "One old map does not by itself prove where the road ended."
+          "word": "understand",
+          "meaning": "理解",
+          "example": "We need more time to understand the problem."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 363000,
-      "endMs": 367000,
-      "en": "Gut symptoms can occur in Parkinson's disease, but such symptoms alone do not identify it.",
-      "zh": "帕金森病可能伴随肠道症状，但不能单凭这些症状判定是帕金森病。",
-      "note": "such 回指前面提到的症状；alone 限制证据范围，不是测试或诊断建议。",
+      "startMs": 426500,
+      "endMs": 431180,
+      "en": "But whether we like it or not, we need our microbiome, and it needs us.",
+      "zh": "但不管我们喜不喜欢，我们需要微生物组，它也需要我们。",
+      "note": "whether...or not 表示不论是否。",
       "vocabs": [
         {
-          "word": "such symptoms alone",
-          "meaning": "仅凭这类症状",
-          "example": "Such symptoms alone do not explain the entire pattern."
+          "word": "whether we like it or not",
+          "meaning": "不论我们喜不喜欢",
+          "example": "Change happens whether we like it or not."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 367000,
-      "endMs": 370000,
-      "en": "Some conditions associated with disrupted gut microbiota have evidence-based treatments.",
-      "zh": "有些与肠道菌群失调相关的病症，已有循证的治疗方式。",
-      "note": "evidence-based 带连字符作前置定语；some 表明并非所有相关病症。",
+      "startMs": 431660,
+      "endMs": 438600,
+      "en": "We'll never have our bodies to ourselves, but we have gained a powerful ally if we can just keep the peace.",
+      "zh": "我们的身体永远不会只属于自己，但如果能维持和平，我们已经获得了一位强有力的盟友。",
+      "note": "keep the peace 延续前文伙伴和冷战的拟人化比喻。",
       "vocabs": [
         {
-          "word": "evidence-based treatments",
-          "meaning": "有证据支持的治疗方式",
-          "example": "The textbook gives an overview of evidence-based treatments."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 370000,
-      "endMs": 373000,
-      "en": "The appropriate response depends on the condition.",
-      "zh": "怎么应对才合适，要看具体病症。",
-      "note": "depend on 引出影响判断的条件；condition 此处是健康状况而非一般设定。",
-      "vocabs": [
-        {
-          "word": "depends on the condition",
-          "meaning": "取决于具体病症",
-          "example": "The repair depends on the condition of the roof."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 373000,
-      "endMs": 375000,
-      "en": "One specialized clinical option is a fecal microbiota-based therapy.",
-      "zh": "一种专门的临床选择是基于粪便微生物群的疗法。",
-      "note": "specialized 和 clinical 共同限定使用范围；option 不是常规做法或个人建议。",
-      "vocabs": [
-        {
-          "word": "specialized clinical option",
-          "meaning": "一种专门的临床选择",
-          "example": "The guide explains what it means by a specialized clinical option."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 375000,
-      "endMs": 380000,
-      "en": "[Health note] This is not a home procedure; inappropriate use can transmit infections or cause other harm.",
-      "zh": "【健康说明】这不是可以在家自行进行的操作；使用不当可能传播感染或造成其他伤害。",
-      "note": "home 在这里作前置定语；not 划清临床选项和家庭自行操作的区别。",
-      "vocabs": [
-        {
-          "word": "not a home procedure",
-          "meaning": "不是可以在家操作的项目",
-          "example": "The leaflet states that this is not a home procedure."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 380000,
-      "endMs": 385000,
-      "en": "Clinical use requires regulated or appropriately supervised care.",
-      "zh": "临床使用须在受监管或受到适当监督的医疗照护中进行。",
-      "note": "appropriately 修饰 supervised，说明监督必须合适；句子没有提供操作方法。",
-      "vocabs": [
-        {
-          "word": "appropriately supervised care",
-          "meaning": "受到适当监督的照护",
-          "example": "The centre provides appropriately supervised care."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 385000,
-      "endMs": 388000,
-      "en": "In the United States, some microbiota-based products are approved to reduce recurrences",
-      "zh": "在美国，一些微生物群相关产品获批用于降低复发风险，",
-      "note": "approved to 后接获批用途；some 与下一条的限定条件都不能省略。",
-      "vocabs": [
-        {
-          "word": "approved to reduce recurrences",
-          "meaning": "获批用于降低复发风险",
-          "example": "The notice lists which products were approved to reduce recurrences."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 388000,
-      "endMs": 393000,
-      "en": "of Clostridioides difficile infection in certain adults after antibiotic treatment for recurrent infection.",
-      "zh": "仅适用于部分成年人：他们的艰难梭菌感染曾复发，且已接受抗生素治疗。",
-      "note": "certain 在这里指符合特定条件的部分人；后面的 after 指抗生素治疗之后，适用范围很窄。 美国 FDA 适应证示例：https://www.fda.gov/vaccines-blood-biologics/vaccines/rebyota",
-      "vocabs": [
-        {
-          "word": "in certain adults",
-          "meaning": "适用于部分成年人",
-          "example": "The report clearly identifies a finding observed in certain adults."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 393000,
-      "endMs": 397000,
-      "en": "That narrow indication does not establish a treatment for other conditions.",
-      "zh": "这一狭窄适应证并不能证明同一种办法能治疗其他病症。",
-      "note": "indication 在医疗语境指认可的使用情形；narrow 强调不能扩展到其他用途。",
-      "vocabs": [
-        {
-          "word": "That narrow indication",
-          "meaning": "那一狭窄的适应证",
-          "example": "That narrow indication is described separately in the document."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 397000,
-      "endMs": 401000,
-      "en": "An individual report of weight change after a transplant",
-      "zh": "一份关于某人移植后体重变化的报告，",
-      "note": "individual 强调单个情况；after 只说明时间关系，不先判定原因。",
-      "vocabs": [
-        {
-          "word": "An individual report",
-          "meaning": "一份个案报告",
-          "example": "An individual report can help raise a question for further study."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 401000,
-      "endMs": 405000,
-      "en": "cannot show that the transplant caused the change.",
-      "zh": "不能证明变化是由移植造成的。",
-      "note": "cause 是因果用词；前面的 cannot show 明确表示该报告无法证明这一点。",
-      "vocabs": [
-        {
-          "word": "caused the change",
-          "meaning": "造成了这一变化",
-          "example": "The records do not reveal what caused the change."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 405000,
-      "endMs": 409000,
-      "en": "Researchers have also tested whether microbiota changes affect metabolic measures.",
-      "zh": "研究人员也曾检验，微生物群变化是否会影响代谢指标。",
-      "note": "measures 指衡量用的指标；whether 引出待检验的问题，不先给肯定答案。",
-      "vocabs": [
-        {
-          "word": "affect metabolic measures",
-          "meaning": "影响代谢指标",
-          "example": "The paper asks whether these changes affect metabolic measures."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 409000,
-      "endMs": 414000,
-      "en": "Some studies reported changes in markers in selected participants.",
-      "zh": "有些研究报告，一些筛选出的参与者出现了指标变化。",
-      "note": "selected 限定结果来自特定样本；不能直接推广到所有人。",
-      "vocabs": [
-        {
-          "word": "in selected participants",
-          "meaning": "在筛选出的参与者中",
-          "example": "The change was observed in selected participants."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 414000,
-      "endMs": 417000,
-      "en": "Those results do not establish a safe or effective approach to weight loss,",
-      "zh": "这些结果不能证明存在一种安全有效的减重办法，",
-      "note": "safe 和 effective 是不同判断维度；do not establish 不表示已证明安全或有效。",
-      "vocabs": [
-        {
-          "word": "a safe or effective approach",
-          "meaning": "一种安全或有效的办法",
-          "example": "The report asks whether this is a safe or effective approach."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 417000,
-      "endMs": 420000,
-      "en": "or a consistent improvement in insulin sensitivity.",
-      "zh": "也不能证明胰岛素敏感性会持续、一致地改善。",
-      "note": "consistent 强调结果在重复观察中一致；这里仍在上条否定范围内。",
-      "vocabs": [
-        {
-          "word": "a consistent improvement",
-          "meaning": "一致的改善",
-          "example": "The second survey did not find a consistent improvement."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 420000,
-      "endMs": 423000,
-      "en": "More clinical research is needed to work out",
-      "zh": "还需要更多临床研究，才能弄清",
-      "note": "is needed 用被动表达尚有研究缺口；to work out 的宾语接下条。",
-      "vocabs": [
-        {
-          "word": "More clinical research is needed",
-          "meaning": "需要更多临床研究",
-          "example": "More clinical research is needed before anyone draws a firm conclusion."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 423000,
-      "endMs": 426000,
-      "en": "when changes to the microbiome matter for health and when they do not.",
-      "zh": "微生物组的变化什么时候会影响健康，什么时候又不会。",
-      "note": "matter for 表示和某个结果有关或重要；when…when… 强调要区分适用情景。",
-      "vocabs": [
-        {
-          "word": "matter for health",
-          "meaning": "对健康产生影响",
-          "example": "The lecture discusses factors that matter for health."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 426000,
-      "endMs": 431000,
-      "en": "Human bodies and the microbes they host interact throughout life.",
-      "zh": "人体和它所容纳的微生物，一生都在相互作用。",
-      "note": "host 在此作动词，指为其他生物提供生存环境；they 指人体。",
-      "vocabs": [
-        {
-          "word": "the microbes they host",
-          "meaning": "人体所容纳的微生物",
-          "example": "The illustration shows plants and the microbes they host."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 431000,
-      "endMs": 434000,
-      "en": "Those relationships vary across tissues and over time,",
-      "zh": "这些关系在不同组织之间会有差异，也会随时间改变。",
-      "note": "across 强调差异分布在不同对象之间；over time 表示一段时间内发生变化。",
-      "vocabs": [
-        {
-          "word": "across tissues and over time",
-          "meaning": "在不同组织间并随时间",
-          "example": "The study compares observations across tissues and over time."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 434000,
-      "endMs": 439000,
-      "en": "and they can be helpful, neutral, or harmful depending on the context.",
-      "zh": "视具体情境而定，它们可能有益、无明显影响，也可能有害。",
-      "note": "depending on 作补充说明，限定前面的多种可能，并不固定给关系定性。",
-      "vocabs": [
-        {
-          "word": "depending on the context",
-          "meaning": "取决于具体情境",
-          "example": "The same phrase can sound polite or distant depending on the context."
+          "word": "ally",
+          "meaning": "盟友",
+          "example": "The neighboring country became an ally."
         }
       ]
     }
