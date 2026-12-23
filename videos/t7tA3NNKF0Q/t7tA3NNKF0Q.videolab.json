@@ -7,1050 +7,840 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 4799,
-      "en": "In November 2015, Facebook reported about eight billion video views a day.",
-      "zh": "【2015 年历史评论·整理版字幕】2015 年 11 月，Facebook 报告称，其视频每天约有 80 亿次观看。",
-      "note": "reported 标明数字由平台公布；about 表示近似，a day 是当时的日统计口径。",
+      "endMs": 4840,
+      "en": "A few days ago, Facebook proudly announced that they'd achieved 8 billion video views a day.",
+      "zh": "几天前，Facebook 自豪地宣布，他们实现了每天 80 亿次视频观看。",
+      "note": "2015 年创作者历史评论。下文数字、指控和平台机制均按原视频转录，不是当前平台数据或独立核实的事实。",
       "vocabs": [
         {
-          "word": "reported about eight billion video views a day",
-          "meaning": "报告称每天约有 80 亿次视频观看",
-          "example": "The channel reported about eight million video views a day."
+          "word": "proudly announced",
+          "meaning": "自豪地宣布",
+          "example": "The team proudly announced its result."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 5600,
-      "endMs": 9919,
-      "en": "The authors questioned what that number meant and cited a study from earlier that year.",
-      "zh": "影片作者质疑这个数字究竟意味着什么，并引用了当年早些时候的一项研究。",
-      "note": "cite 是注明所援引的资料；earlier that year 指 2015 年早些时候。",
+      "startMs": 5740,
+      "endMs": 17260,
+      "en": "That's really impressive, until you learn that in the first quarter of 2015, 725 of the thousand most viewed videos on Facebook were stolen, amassing a total of 17 billion views.",
+      "zh": "这确实令人印象深刻，直到你得知，2015 年第一季度 Facebook 上观看最多的一千支视频中，有 725 支是被盗用的，共积累了 170 亿次观看。",
+      "note": "until 引出反转；数字是影片援引的当年研究，不代表今天的数据。",
       "vocabs": [
         {
-          "word": "cited a study",
-          "meaning": "引用了一项研究",
-          "example": "The author cited a study in the opening paragraph."
+          "word": "amassing a total of",
+          "meaning": "累计达到",
+          "example": "The collection ended up amassing a total of one hundred items."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 9919,
-      "endMs": 17199,
-      "en": "The cited analysis reported substantial unauthorized reposting in its sample of highly viewed videos.",
-      "zh": "被引用的分析称，在所抽取的高观看量视频中，有相当一部分存在未经授权转载的情况。",
-      "note": "sample 限定了观测范围，不能把样本结果直接套到所有视频。",
+      "startMs": 18040,
+      "endMs": 22820,
+      "en": "Sites and content aggregators steal videos from YouTube to go viral on Facebook.",
+      "zh": "网站和内容聚合者从 YouTube 盗用视频，在 Facebook 上走红。",
+      "note": "go viral 指快速广泛传播；这里是创作者的指控。",
       "vocabs": [
         {
-          "word": "in its sample of highly viewed videos",
-          "meaning": "在其高观看量视频样本中",
-          "example": "The report found a recurring pattern in its sample of highly viewed videos."
+          "word": "go viral",
+          "meaning": "走红；疯传",
+          "example": "The short clip began to go viral."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 18160,
-      "endMs": 23199,
-      "en": "Creators said their YouTube videos were sometimes reposted elsewhere without permission.",
-      "zh": "创作者说，他们在 YouTube 发布的视频有时会未经许可被转载到别处。",
-      "note": "elsewhere 只表示在别处；sometimes 限定为部分情况，也保留了创作者的说法归属。",
+      "startMs": 23400,
+      "endMs": 26000,
+      "en": "These videos go viral because Facebook is cheating.",
+      "zh": "这些视频之所以走红，是因为 Facebook 在作弊。",
+      "note": "because 引出原因；cheating 是影片当年的批评性主张，并非独立认定。",
       "vocabs": [
         {
-          "word": "reposted elsewhere without permission",
-          "meaning": "未经许可被转载到别处",
-          "example": "She discovered that her drawings had been reposted elsewhere without permission."
+          "word": "is cheating",
+          "meaning": "在作弊；在欺骗",
+          "example": "The referee suspected that a player was cheating."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 23199,
-      "endMs": 26000,
-      "en": "The film argues that Facebook's design helped such reposts spread.",
-      "zh": "本片认为，Facebook 的设计有助于这类转载传播。",
-      "note": "help 可直接带动词原形；The film argues 标明这属于影片的论点，并不是现在的平台规则。",
+      "startMs": 27060,
+      "endMs": 34640,
+      "en": "They rigged their algorithm so that videos uploaded into their player are preferred to YouTube links, because users should be kept as long as possible on the site,",
+      "zh": "他们操纵了算法，使上传到自身播放器的视频比 YouTube 链接更受青睐，因为用户应该尽可能久地留在网站上，",
+      "note": "rig 表操纵；影片指控 2015 年的算法偏向，并非当前算法内幕。",
       "vocabs": [
         {
-          "word": "helped such reposts spread",
-          "meaning": "助长了这类转载的传播",
-          "example": "The new layout helped such announcements spread."
+          "word": "as long as possible",
+          "meaning": "尽可能久",
+          "example": "Stay as long as possible."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 26960,
-      "endMs": 31920,
-      "en": "It says that videos uploaded directly could be more visible in the feed than external links.",
-      "zh": "影片称，直接上传的视频在动态消息中可能比站外链接更显眼。",
-      "note": "feed 在社交平台里指连续展示的动态内容；could 表示当时所讨论的可能情况。",
+      "startMs": 35080,
+      "endMs": 39540,
+      "en": "so Facebook can show them as many ads as possible. This is, after all, their business model.",
+      "zh": "这样 Facebook 就能向他们展示尽可能多的广告。毕竟，这就是它的商业模式。",
+      "note": "so 表目的；after all 总结解释。",
       "vocabs": [
         {
-          "word": "more visible in the feed",
-          "meaning": "在动态消息中更显眼",
-          "example": "Announcements with a clear title were more visible in the feed."
+          "word": "business model",
+          "meaning": "商业模式",
+          "example": "The company changed its business model."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 31920,
-      "endMs": 34799,
-      "en": "The creators interpreted that as an incentive to keep viewers on the platform,",
-      "zh": "创作者认为，这给了平台把观众留在站内的动力，",
-      "note": "incentive to 后接动词原形；interpreted 表明这是创作者对平台动机的解读。",
+      "startMs": 40600,
+      "endMs": 42460,
+      "en": "But it also cheats when it comes to views.",
+      "zh": "但在观看次数方面，它也作弊。",
+      "note": "when it comes to 表谈及某方面；这是原片的批评措辞。",
       "vocabs": [
         {
-          "word": "an incentive to keep viewers on the platform",
-          "meaning": "把观众留在平台上的动力",
-          "example": "Longer visits provided an incentive to keep viewers on the platform."
+          "word": "when it comes to",
+          "meaning": "说到；在……方面",
+          "example": "When it comes to quality, details matter."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 34799,
-      "endMs": 39439,
-      "en": "where the platform could show ads. This was their account of the business incentive.",
-      "zh": "因为平台可以在那里展示广告。这是他们对这一商业动机的解释。",
-      "note": "account 在此指解释或叙述，不是账号；their 明确了观点归属。",
+      "startMs": 42920,
+      "endMs": 46660,
+      "en": "A view is counted after 3 seconds, even if the video is muted.",
+      "zh": "三秒之后就算一次观看，即使视频是静音的。",
+      "note": "even if 表让步；描述当时统计口径，当前规定可能不同。",
       "vocabs": [
         {
-          "word": "their account of the business incentive",
-          "meaning": "他们对商业动机的解释",
-          "example": "The article presents their account of the business incentive."
+          "word": "is muted",
+          "meaning": "被静音",
+          "example": "The microphone is muted."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 40320,
-      "endMs": 44960,
-      "en": "They also criticized a short viewing threshold used for a Facebook video metric.",
-      "zh": "他们也批评了 Facebook 当时某项视频指标所采用的短时观看门槛。",
-      "note": "threshold 是达到某项统计条件的最低门槛；本条是历史批评，不说明现在如何统计。",
+      "startMs": 47540,
+      "endMs": 52780,
+      "en": "Which means that because of autoplay, if you scroll through your timeline slowly enough, you count as a viewer.",
+      "zh": "也就是说，由于自动播放，如果你浏览时间线时滚动得足够慢，你就被算作一名观众。",
+      "note": "count as 表被计入或视为。",
       "vocabs": [
         {
-          "word": "a short viewing threshold",
-          "meaning": "一个较短的观看门槛",
-          "example": "The pilot study used a short viewing threshold."
+          "word": "scroll through",
+          "meaning": "滚动浏览",
+          "example": "I scroll through the notes before class."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 44960,
-      "endMs": 49439,
-      "en": "The film noted that some videos could start automatically and without sound.",
-      "zh": "本片指出，当时有些视频可以自动开始播放，并且没有声音。",
-      "note": "automatically 和 without sound 分别说明开始方式与声音状态；some 不指全部。",
+      "startMs": 53400,
+      "endMs": 55600,
+      "en": "That means engagement is terrible.",
+      "zh": "这意味着互动度很糟糕。",
+      "note": "engagement 指受众参与或互动程度；terrible 为作者评价。",
       "vocabs": [
         {
-          "word": "start automatically and without sound",
-          "meaning": "自动开始且没有声音",
-          "example": "The preview may start automatically and without sound."
+          "word": "engagement",
+          "meaning": "参与度；互动度",
+          "example": "The survey measures user engagement."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 49439,
-      "endMs": 52719,
-      "en": "As a result, the metric could include brief attention while scrolling.",
-      "zh": "因此，用户滑动浏览时短暂看了一眼，也可能被计入这项指标。",
-      "note": "while scrolling 省略了可从语境推出的主语，描述两个动作同时发生。",
+      "startMs": 56160,
+      "endMs": 61480,
+      "en": "Compared to YouTube views, Facebook views plummet after a few seconds, because most views are not real.",
+      "zh": "与 YouTube 的观看相比，Facebook 的观看在几秒后骤降，因为大多数观看并不真实。",
+      "note": "plummet 指急剧下降；原片批评统计含义，不是当前数据结论。",
       "vocabs": [
         {
-          "word": "brief attention while scrolling",
-          "meaning": "滑动浏览时的短暂关注",
-          "example": "The study distinguished brief attention while scrolling from deliberate reading."
+          "word": "plummet",
+          "meaning": "骤降",
+          "example": "Temperatures can plummet at night."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 53600,
-      "endMs": 57519,
-      "en": "A view count and a measure of sustained attention are not the same thing.",
-      "zh": "观看次数与持续关注程度，不是同一回事。",
-      "note": "measure 在这里是衡量指标；sustained 强调关注持续了一段时间。",
+      "startMs": 62500,
+      "endMs": 65660,
+      "en": "But large numbers are impressive, so Facebook keeps pretending.",
+      "zh": "但庞大的数字令人印象深刻，所以 Facebook 不断装作如此。",
+      "note": "keep 后接动名词；这是作者当年的批评。",
       "vocabs": [
         {
-          "word": "a measure of sustained attention",
-          "meaning": "对持续关注程度的衡量",
-          "example": "The survey was designed as a measure of sustained attention."
+          "word": "keeps pretending",
+          "meaning": "继续假装",
+          "example": "He keeps pretending nothing changed."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 57519,
-      "endMs": 61359,
-      "en": "The two platforms' figures could not be compared without considering what each one counted.",
-      "zh": "要比较两家平台的数字，就必须考虑各自把什么算在里面。",
-      "note": "without 加动名词说明不能忽略的条件；each one 回指两个平台中的每一个。",
+      "startMs": 66720,
+      "endMs": 72300,
+      "en": "While this force to virality is weird, the real problem is the so-called freebooting, the stealing of videos.",
+      "zh": "虽然这种迫使内容疯传的做法很古怪，但真正的问题是所谓的 freebooting，即盗用视频。",
+      "note": "while 在此表让步；freebooting 为未经授权转载视频的用语。",
       "vocabs": [
         {
-          "word": "without considering what each one counted",
-          "meaning": "如果不考虑各自统计了什么",
-          "example": "You can't compare the totals without considering what each one counted."
+          "word": "freebooting",
+          "meaning": "盗用并转载他人视频",
+          "example": "The creator spoke out against freebooting."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 62239,
-      "endMs": 65680,
-      "en": "The film urged viewers to look beyond the headline numbers.",
-      "zh": "影片呼吁观众不要只看标题里的数字。",
-      "note": "look beyond 表示把目光放到更广的背景；headline numbers 指被着重展示的数字。",
+      "startMs": 73200,
+      "endMs": 77500,
+      "en": "Since Facebook prefers its own player, stolen videos reach way more people than the original.",
+      "zh": "由于 Facebook 更偏向自身播放器，盗用的视频能触及比原作多得多的人。",
+      "note": "since 引出原因，way more 强调差距；这是当年作者的说法。",
       "vocabs": [
         {
-          "word": "look beyond the headline numbers",
-          "meaning": "不要只看醒目的标题数字",
-          "example": "The analyst advised readers to look beyond the headline numbers."
+          "word": "way more",
+          "meaning": "多得多",
+          "example": "The second version reached way more readers."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 66480,
-      "endMs": 70319,
-      "en": "Its main concern was what creators often call",
-      "zh": "影片关注的重点，是创作者们常说的",
-      "note": "its 回指影片；what creators often call 的具体名称在下一条。",
+      "startMs": 78260,
+      "endMs": 80640,
+      "en": "Lately, this has happened to us more and more often.",
+      "zh": "最近，这种事越来越频繁地发生在我们身上。",
+      "note": "more and more often 表频率增加；lately 是原片当时。",
       "vocabs": [
         {
-          "word": "Its main concern",
-          "meaning": "它主要关注的问题",
-          "example": "Its main concern was the accuracy of the captions."
+          "word": "more and more often",
+          "meaning": "越来越频繁",
+          "example": "We meet more and more often."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 70319,
-      "endMs": 74960,
-      "en": "freebooting, or reposting a video without the creator's permission.",
-      "zh": "「盗搬」，也就是未经创作者许可转载视频。",
-      "note": "or 在这里引出对 freebooting 的释义，并非给出第二个不同选项。",
+      "startMs": 80980,
+      "endMs": 86420,
+      "en": "The most recent example amassed 3.2 million views and 140,000 shares in two days,",
+      "zh": "最近的一个例子在两天内积累了 320 万次观看和 14 万次分享，",
+      "note": "amass 强调累计数量；是原片中团队介绍的案例。",
       "vocabs": [
         {
-          "word": "reposting a video without the creator's permission",
-          "meaning": "未经创作者许可转载视频",
-          "example": "The policy distinguishes linking from reposting a video without the creator's permission."
+          "word": "in two days",
+          "meaning": "在两天内",
+          "example": "We finished the work in two days."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 74960,
-      "endMs": 77439,
-      "en": "The authors argued that some reposts could reach far more people than the originals.",
-      "zh": "作者认为，有些转载能触达远比原视频更多的人。",
-      "note": "far 修饰比较级 more；some 和 could 限定为影片认为可能发生的部分情况。",
+      "startMs": 86720,
+      "endMs": 91020,
+      "en": "while our own post just reached 100,000 people and got shared 1,000 times.",
+      "zh": "而我们自己的帖子仅触及十万人，被分享了一千次。",
+      "note": "while 表对比；reach 表触及受众，数字按原片。",
       "vocabs": [
         {
-          "word": "reach far more people than the originals",
-          "meaning": "触达远比原视频更多的人",
-          "example": "A translated edition can reach far more people than the original."
+          "word": "our own post",
+          "meaning": "我们自己的帖子",
+          "example": "We revised our own post."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 78480,
-      "endMs": 81920,
-      "en": "They described that happening to their own work.",
-      "zh": "他们说，自己的作品也碰到过这种情况。",
-      "note": "happen to 表示某人或某物遇到某个情况；their own 强调是讲述者自己的经历。",
+      "startMs": 91660,
+      "endMs": 93420,
+      "en": "Other creators are hit even harder.",
+      "zh": "其他创作者受到的打击甚至更大。",
+      "note": "hit 这里为比喻，受负面影响。",
       "vocabs": [
         {
-          "word": "happening to their own work",
-          "meaning": "发生在他们自己的作品上",
-          "example": "The designers noticed the same thing happening to their own work."
+          "word": "even harder",
+          "meaning": "甚至更加严重",
+          "example": "Small teams were hit even harder."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 81920,
-      "endMs": 88079,
-      "en": "In one example, the repost drew many more reported views and shares",
-      "zh": "举个例子，据片中引用的数据，转载版本的观看量和分享量",
-      "note": "views 和 shares 是两项不同的互动指标；reported 提醒观众这是片中转述的数据。",
+      "startMs": 93900,
+      "endMs": 98900,
+      "en": "Smarter Every Day's videos get stolen constantly, getting viewed up to 17 million times.",
+      "zh": "Smarter Every Day 的视频不断被盗用，观看量高达 1,700 万次。",
+      "note": "get stolen 是口语被动；这是原片作者举出的历史案例。",
       "vocabs": [
         {
-          "word": "views and shares",
-          "meaning": "观看量与分享量",
-          "example": "The team tracked views and shares separately."
+          "word": "get stolen",
+          "meaning": "被盗用",
+          "example": "Original photos can get stolen online."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 88079,
-      "endMs": 93680,
-      "en": "than the creators' own post, according to the film.",
-      "zh": "远高于创作者自己发布的版本。",
-      "note": "复数所有格 creators' 的撇号在 s 后；own 强调是创作者自己发的。",
+      "startMs": 99460,
+      "endMs": 107580,
+      "en": "But even this is dwarfed by examples like Tyrese Gibson, a singer who steals viral videos like this one with 86 million views on his Facebook page.",
+      "zh": "但即使是这也相形见绌，例如 Tyrese Gibson，这位歌手盗用这样的热门视频，在他的 Facebook 页面上获得 8,600 万次观看。",
+      "note": "is dwarfed by 表相形见绌。此段为 2015 年原作者对公开人物的指控，未独立核实，也不应作当前事实。",
       "vocabs": [
         {
-          "word": "the creators' own post",
-          "meaning": "创作者自己发布的帖子",
-          "example": "The newsletter linked to the creators' own post."
+          "word": "is dwarfed by",
+          "meaning": "相比……显得微不足道",
+          "example": "The small hill is dwarfed by the mountain."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 93680,
-      "endMs": 99200,
-      "en": "Other independent creators reported similar experiences.",
-      "zh": "其他独立创作者也说，他们有过类似经历。",
-      "note": "report 在这里是转述亲身经历，不表示已经做了调查或审计。",
+      "startMs": 108040,
+      "endMs": 109720,
+      "en": "He adds a link to buy his music, too.",
+      "zh": "他还加上了购买自己音乐的链接。",
+      "note": "too 表还；引用同一历史案例的作者说法。",
       "vocabs": [
         {
-          "word": "reported similar experiences",
-          "meaning": "反映有过类似经历",
-          "example": "Other commuters reported similar experiences during the renovation."
+          "word": "adds a link",
+          "meaning": "添加链接",
+          "example": "The editor adds a link to the source."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 99200,
-      "endMs": 104079,
-      "en": "The film cited high-profile cases to illustrate",
-      "zh": "影片举了几个引人关注的案例，想说明",
-      "note": "high-profile 指受到公众关注，不等于正式诉讼或法律裁定。",
+      "startMs": 110400,
+      "endMs": 115360,
+      "en": "He's not alone in this. A whole group of people have built their online presence around stealing other people's work.",
+      "zh": "这么做的不止他一个。一群人围绕盗用他人作品建立了自己的网络知名度。",
+      "note": "build ... around 表以某物为核心建立；是影片的概括性评论。",
       "vocabs": [
         {
-          "word": "high-profile cases",
-          "meaning": "备受关注的案例",
-          "example": "The journalist discussed several high-profile cases of missing museum objects."
+          "word": "online presence",
+          "meaning": "网络影响力；线上存在",
+          "example": "The museum built a strong online presence."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 104079,
-      "endMs": 109439,
-      "en": "how a repost might draw substantial attention away from the original.",
-      "zh": "一条转载内容如何可能把大量关注从原作那里吸引走。",
-      "note": "draw attention away from 强调关注的转移；might 表示这是可能出现的结果。",
+      "startMs": 116300,
+      "endMs": 124800,
+      "en": "This is really bad for independent creators. Contrary to popular belief, stolen content gives creators close to no exposure at all.",
+      "zh": "这对独立创作者很不利。与普遍看法相反，盗用的内容几乎不给创作者带来任何曝光。",
+      "note": "contrary to 表与……相反；close to no 表几乎没有。",
       "vocabs": [
         {
-          "word": "draw substantial attention away from",
-          "meaning": "把大量注意力从……那里转移走",
-          "example": "A flashing banner can draw substantial attention away from the article itself."
+          "word": "Contrary to popular belief",
+          "meaning": "与普遍看法相反",
+          "example": "Contrary to popular belief, the process is simple."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 110239,
-      "endMs": 112719,
-      "en": "The creators viewed these cases as part of a wider pattern,",
-      "zh": "创作者认为，这些案例反映出一种更普遍的现象，",
-      "note": "view A as B 表示某人如何理解某事；wider pattern 是创作者的判断。",
+      "startMs": 124940,
+      "endMs": 127360,
+      "en": "Only the thief and Facebook profit from this.",
+      "zh": "只有盗用者和 Facebook 从中获利。",
+      "note": "profit from 表得益；only 强化原作者的评论立场，不是独立收益核算。",
       "vocabs": [
         {
-          "word": "part of a wider pattern",
-          "meaning": "更广泛现象的一部分",
-          "example": "The coach saw the delay as part of a wider pattern."
+          "word": "profit from",
+          "meaning": "从……获利",
+          "example": "The company hopes to profit from its innovation."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 112719,
-      "endMs": 115280,
-      "en": "not just an isolated complaint.",
-      "zh": "而不只是个别人的一次投诉。",
-      "note": "isolated 在这里指孤立、没有类似情况相呼应，和“空间偏僻”无关。",
+      "startMs": 128100,
+      "endMs": 135900,
+      "en": "Quality content takes a lot of creativity, time and love. In our case, a single video literally takes hundreds of hours to make.",
+      "zh": "优质内容需要大量创意、时间和热爱。以我们为例，一支视频的制作确确实实要花数百个小时。",
+      "note": "in our case 引出团队情况；literally 强调实际耗时，为团队自述。",
       "vocabs": [
         {
-          "word": "an isolated complaint",
-          "meaning": "个别投诉",
-          "example": "The manager checked whether the issue was an isolated complaint."
+          "word": "hundreds of hours",
+          "meaning": "数百小时",
+          "example": "The restoration took hundreds of hours."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 116480,
-      "endMs": 121200,
-      "en": "This is really bad for independent creators. Contrary to popular belief,",
-      "zh": "这对独立创作者很不利。和很多人的想法相反，",
-      "note": "contrary to 后接形成对照的观点；popular belief 指广为流传的看法，不代表人人都这么想。",
+      "startMs": 136880,
+      "endMs": 141080,
+      "en": "Even we, with more than a million subscribers, are dependent on the ads and exposure.",
+      "zh": "即便我们拥有超过一百万订阅者，也依赖广告和曝光。",
+      "note": "even 表强调；dependent on 指依赖。",
       "vocabs": [
         {
-          "word": "Contrary to popular belief",
-          "meaning": "与普遍看法相反",
-          "example": "Contrary to popular belief, the small gallery is open on Mondays."
+          "word": "dependent on",
+          "meaning": "依赖于",
+          "example": "The project is dependent on funding."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 121200,
-      "endMs": 124799,
-      "en": "the authors argued that unauthorized reposting did not necessarily benefit the original creators.",
-      "zh": "作者认为，未经许可的转载未必对原创者有好处。",
-      "note": "not necessarily 否定的是必然性；此处是作者对未经许可的转载的看法，不是逐案的法律裁定。",
+      "startMs": 141560,
+      "endMs": 145120,
+      "en": "Without ads and the support of our generous patrons, we could not make videos.",
+      "zh": "如果没有广告和慷慨赞助者的支持，我们就无法制作视频。",
+      "note": "without 与 could not 表条件；创作者历史自述。",
       "vocabs": [
         {
-          "word": "did not necessarily benefit",
-          "meaning": "未必对……有好处",
-          "example": "The longer schedule did not necessarily benefit every participant."
+          "word": "generous patrons",
+          "meaning": "慷慨的赞助者",
+          "example": "The gallery thanked its generous patrons."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 124799,
-      "endMs": 127120,
-      "en": "They questioned who benefited from the attention generated by a copy.",
-      "zh": "他们追问：一份复制内容带来的关注，到底让谁受益？",
-      "note": "benefit from 指从某事中获益；who 引导的间接疑问是 questioned 的内容。",
+      "startMs": 146380,
+      "endMs": 150400,
+      "en": "For a small creator, a viral video can mean the difference between a career and a hobby.",
+      "zh": "对小创作者来说，一支走红的视频可能就是职业与爱好的分界。",
+      "note": "mean the difference between 表决定两种结果之间差别。",
       "vocabs": [
         {
-          "word": "who benefited from",
-          "meaning": "谁从……中受益",
-          "example": "The organizers asked who benefited from the new seating plan."
+          "word": "a career and a hobby",
+          "meaning": "职业和爱好",
+          "example": "She found a balance between a career and a hobby."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 128079,
-      "endMs": 132319,
-      "en": "Quality content takes a lot of creativity, time and love.",
-      "zh": "做好内容要投入大量创意、时间和心力。",
-      "note": "love 这里指创作者为作品投入的热情和心力，不是爱情。",
+      "startMs": 150940,
+      "endMs": 156320,
+      "en": "On YouTube, this kind of theft is not a problem because they have major safeguards that protect content from being stolen.",
+      "zh": "在 YouTube 上，这种盗用不是问题，因为他们有重要的保障措施保护内容不被盗用。",
+      "note": "protect ... from doing 表防止；这是原片评价，并非现实中不存在侵权。",
       "vocabs": [
         {
-          "word": "a lot of creativity, time and love",
-          "meaning": "大量创意、时间和心力",
-          "example": "Restoring the old theater took a lot of creativity, time and love."
+          "word": "major safeguards",
+          "meaning": "主要保障措施",
+          "example": "The system has major safeguards."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 132319,
-      "endMs": 135840,
-      "en": "The creators estimated that one of their videos took hundreds of hours to make.",
-      "zh": "创作者估计，制作他们的一期视频就花了数百个小时。",
-      "note": "hundreds of 给的是大致数量，原句 estimated 也表明不是精确计时。",
+      "startMs": 157300,
+      "endMs": 162260,
+      "en": "Although the Content ID system is far from perfect, especially for film critics and gamers.",
+      "zh": "尽管 Content ID 系统远非完美，尤其对影评人和游戏玩家而言。",
+      "note": "far from perfect 指并不完善；此处为 2015 年平台机制评论。",
       "vocabs": [
         {
-          "word": "hundreds of hours",
-          "meaning": "数百个小时",
-          "example": "The volunteers spent hundreds of hours sorting the archive."
+          "word": "far from perfect",
+          "meaning": "远非完美",
+          "example": "The first draft is far from perfect."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 136719,
-      "endMs": 141360,
-      "en": "They said that ads and visibility mattered even for a channel with a large audience.",
-      "zh": "他们说，即便频道已经有很多观众，广告和被看见的机会仍然重要。",
-      "note": "even for 强调看似不例外的对象；这句转述的是创作者当时的经历。",
+      "startMs": 163120,
+      "endMs": 168280,
+      "en": "Facebook, on the other hand, pretends everything is fine and constantly announces one milestone after the other.",
+      "zh": "另一方面，Facebook 假装一切正常，并不断宣布一个又一个里程碑。",
+      "note": "on the other hand 表对比；是原作者的批评。",
       "vocabs": [
         {
-          "word": "even for a channel with a large audience",
-          "meaning": "即便对观众众多的频道而言",
-          "example": "Clear titles matter even for a channel with a large audience."
+          "word": "one milestone after the other",
+          "meaning": "一个接一个的里程碑",
+          "example": "The team reached one milestone after the other."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 141360,
-      "endMs": 145120,
-      "en": "They also relied on direct support from viewers.",
-      "zh": "他们也依靠观众的直接支持。",
-      "note": "rely on 指在某方面依赖某人或某物；这里用过去时转述当时情况，并非现时号召。",
+      "startMs": 169120,
+      "endMs": 170140,
+      "en": "But things are not fine.",
+      "zh": "但事情并不顺利。",
+      "note": "简短否定构成反转。",
       "vocabs": [
         {
-          "word": "relied on direct support",
-          "meaning": "依靠直接支持",
-          "example": "The neighborhood festival relied on direct support from local volunteers."
+          "word": "things are not fine",
+          "meaning": "事情并不好",
+          "example": "She realized things are not fine."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 146159,
-      "endMs": 150719,
-      "en": "For a small creator, a viral video can mean the difference between a career and a hobby.",
-      "zh": "对小创作者来说，一条爆红的视频，可能就决定了创作能不能从爱好变成职业。",
-      "note": "mean the difference between A and B 表示可能成为区分两种结果的关键因素。",
+      "startMs": 170780,
+      "endMs": 174300,
+      "en": "Let's look at the process of claiming your copyright on Facebook in the last year.",
+      "zh": "让我们看看过去一年在 Facebook 上主张版权的流程。",
+      "note": "claiming your copyright 表主张版权；流程为原片 2015 年当时的经历，不是现行操作指南。",
       "vocabs": [
         {
-          "word": "mean the difference between a career and a hobby",
-          "meaning": "可能决定是职业还是爱好",
-          "example": "A steady stream of commissions can mean the difference between a career and a hobby."
+          "word": "claiming your copyright",
+          "meaning": "主张你的版权",
+          "example": "The guide explains claiming your copyright."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 150719,
-      "endMs": 154640,
-      "en": "The film points to copyright safeguards on YouTube,",
-      "zh": "影片提到 YouTube 当时的版权保护措施，",
-      "note": "safeguard 指保护性措施；这里是原片提到的历史平台情况，不是当前功能说明。",
+      "startMs": 174700,
+      "endMs": 179060,
+      "en": "One, get an email or tweet from a fan that gives you a direct link to your video.",
+      "zh": "第一，收到粉丝邮件或推文，给你指向你的视频的直接链接。",
+      "note": "that 修饰消息；这是影片当时对发现侵权的描述。",
       "vocabs": [
         {
-          "word": "copyright safeguards",
-          "meaning": "版权保护措施",
-          "example": "The video course discussed copyright safeguards for independent artists."
+          "word": "a direct link to",
+          "meaning": "指向……的直接链接",
+          "example": "I sent a direct link to the document."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 154640,
-      "endMs": 155000,
-      "en": "while no safeguard eliminates all unauthorized uploads.",
-      "zh": "但没有哪种措施能杜绝所有未经许可的上传。",
-      "note": "eliminate all 说的是彻底消除；unauthorized 指未经许可，并不自动表示已有法律裁定。",
+      "startMs": 179760,
+      "endMs": 184800,
+      "en": "It's not possible to search for your videos on Facebook yourself. You depend on luck to find your stolen videos.",
+      "zh": "你无法自己在 Facebook 上搜索你的视频。你要靠运气来找到被盗用的视频。",
+      "note": "depend on 表依赖；当时的搜索功能，不表示目前功能。",
       "vocabs": [
         {
-          "word": "eliminates all unauthorized uploads",
-          "meaning": "杜绝所有未经许可的上传",
-          "example": "The company does not claim that its review process eliminates all unauthorized uploads."
+          "word": "depend on luck",
+          "meaning": "靠运气",
+          "example": "Good preparation helps us not depend on luck."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 155000,
-      "endMs": 159919,
-      "en": "The authors mentioned YouTube's Content ID as one approach, while noting its limitations",
-      "zh": "作者提到，YouTube 的 Content ID 是一种做法，也指出它有局限，",
-      "note": "while 加 -ing 在这里表示两件事同时做，也带一点转折：提到做法，并不代表认可其全部效果。",
+      "startMs": 185840,
+      "endMs": 191180,
+      "en": "Two, search for Facebook copyright infringement on Google because it's actually faster this way.",
+      "zh": "第二，在 Google 搜索 Facebook 版权侵权，因为这样其实更快。",
+      "note": "copyright infringement 指版权侵权；原片描述历史操作路径。",
       "vocabs": [
         {
-          "word": "while noting its limitations",
-          "meaning": "同时指出其局限",
-          "example": "She recommended the guide while noting its limitations."
+          "word": "copyright infringement",
+          "meaning": "版权侵权",
+          "example": "The report discusses copyright infringement."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 159919,
-      "endMs": 164660,
-      "en": "for some creators, including reviewers and gaming channels.",
-      "zh": "对做评测和经营游戏频道的一些创作者来说尤其如此。",
-      "note": "including 引出部分例子，不表示前面的 some creators 只包含这两类。",
+      "startMs": 191940,
+      "endMs": 194560,
+      "en": "Three, fill out an annoyingly long contact form.",
+      "zh": "第三，填写一份长得令人烦恼的联系表单。",
+      "note": "fill out 指填写表单；annoyingly 强调作者感受。",
       "vocabs": [
         {
-          "word": "including reviewers and gaming channels",
-          "meaning": "包括评测创作者和游戏频道",
-          "example": "The workshop welcomed several groups, including reviewers and gaming channels."
+          "word": "fill out",
+          "meaning": "填写",
+          "example": "Please fill out the registration form."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 164660,
-      "endMs": 168160,
-      "en": "They argued that Facebook's reported milestones should be considered alongside creators' complaints.",
-      "zh": "他们认为，Facebook 公布的成绩也应和创作者的投诉放在一起看。",
-      "note": "alongside 在这里表示并列考虑；should 保留作者提出的主张，不当成既定原则。",
+      "startMs": 195540,
+      "endMs": 198260,
+      "en": "Four, watch the views on your stolen videos rise.",
+      "zh": "第四，看着被盗用视频的观看量上涨。",
+      "note": "watch + 宾语 + 动词原形，强调观察动作。",
       "vocabs": [
         {
-          "word": "should be considered alongside",
-          "meaning": "应该和……放在一起考量",
-          "example": "The ticket price should be considered alongside the cost of getting there."
+          "word": "views",
+          "meaning": "观看次数",
+          "example": "The video received many views."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 168160,
-      "endMs": 172339,
-      "en": "The film describes what reporting an unauthorized copy could be like",
-      "zh": "影片描述了举报未经授权转载的视频可能是怎样一番经历，",
-      "note": "unauthorized 指未获许可；这里的 copy 是转载版本，不是原作品。",
+      "startMs": 199120,
+      "endMs": 206220,
+      "en": "Five, Facebook finally pulls the video. Conveniently, the video has already gained 99% of all the views it will ever get.",
+      "zh": "第五，Facebook 终于移除了视频。巧的是，视频已经获得它最终全部观看量的 99%。",
+      "note": "pull the video 表撤下；conveniently 含讽刺，99% 是原片说法。",
       "vocabs": [
         {
-          "word": "an unauthorized copy",
-          "meaning": "一份未经授权的副本",
-          "example": "The artist said the poster was an unauthorized copy of her design."
+          "word": "pulls the video",
+          "meaning": "移除视频",
+          "example": "The editor pulls the video for revision."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 172339,
-      "endMs": 176920,
-      "en": "for a creator in the period before the video was made.",
-      "zh": "讲的是这部视频制作前那段时间，创作者可能遇到的情况。",
-      "note": "was made 是过去时的被动语态；before 把叙述限定于当时，并非在介绍现在的流程。",
+      "startMs": 206860,
+      "endMs": 209640,
+      "en": "The thief doesn't have to fear any negative consequences at all.",
+      "zh": "盗用者根本不必担心任何负面后果。",
+      "note": "at all 强化否定；作者当年对执行效果的批评。",
       "vocabs": [
         {
-          "word": "before the video was made",
-          "meaning": "在这部视频制作之前",
-          "example": "Several interviews took place before the video was made."
+          "word": "negative consequences",
+          "meaning": "负面后果",
+          "example": "Consider the negative consequences of the choice."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 176920,
-      "endMs": 180960,
-      "en": "A fan might first alert them to a suspected copy.",
-      "zh": "起初，可能有粉丝提醒创作者，有个疑似被转载的版本。",
-      "note": "alert someone to something 表示提醒某人注意某事；them 指前文的创作者。",
+      "startMs": 210460,
+      "endMs": 218460,
+      "en": "This is what successful creators have to deal with constantly, and on top of losing out in terms of exposure and money, it just feels like a violation to be treated like that.",
+      "zh": "这就是成功创作者不得不持续面对的事情。除了在曝光与金钱方面吃亏，这样被对待还会让人感到被侵犯。",
+      "note": "on top of 表除了，还；lose out 表吃亏。",
       "vocabs": [
         {
-          "word": "alert them to",
-          "meaning": "提醒他们注意……",
-          "example": "The signs alert them to a change in the trail."
+          "word": "losing out",
+          "meaning": "吃亏；失去机会",
+          "example": "They are worried about losing out."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 180960,
-      "endMs": 184400,
-      "en": "The authors said monitoring was difficult without better tools.",
-      "zh": "作者说，没有更好的工具，就很难持续留意这些情况。",
-      "note": "without 短语交代困难出现的条件；better 是比较级，不是在评价某个具体产品。",
+      "startMs": 218900,
+      "endMs": 226740,
+      "en": "In a recent statement, Facebook announced they want to change. But it's hard to take them seriously when it still takes days for a stolen viral video to be taken down.",
+      "zh": "Facebook 在最近的声明中宣布想作出改变。但当一支被盗用的热门视频仍需数天才能下架时，很难认真相信他们。",
+      "note": "take someone seriously 指认真看待某人的说法；recent 相对 2015 年。",
       "vocabs": [
         {
-          "word": "without better tools",
-          "meaning": "没有更好的工具",
-          "example": "Accurate measurements were difficult without better tools."
+          "word": "take them seriously",
+          "meaning": "认真对待他们的说法",
+          "example": "It is important to take them seriously."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 184400,
-      "endMs": 189560,
-      "en": "Creators described locating the appropriate copyright reporting form,",
-      "zh": "创作者回忆，他们会找到对应的版权举报表单、",
-      "note": "appropriate 强调适合这一用途；一连串 -ing 项目由 described 引出，是当事人的回顾。",
+      "startMs": 227400,
+      "endMs": 229820,
+      "en": "And Facebook does not share the profits made from it.",
+      "zh": "而 Facebook 并不分享从中获得的利润。",
+      "note": "made from it 为后置分词；指原片当时作者的收益主张。",
       "vocabs": [
         {
-          "word": "the appropriate copyright reporting form",
-          "meaning": "对应的版权举报表单",
-          "example": "The archive includes the appropriate copyright reporting form from that period."
+          "word": "share the profits",
+          "meaning": "分享利润",
+          "example": "The partners agreed to share the profits."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 189560,
-      "endMs": 195679,
-      "en": "submitting a report, and waiting for a response.",
-      "zh": "提交举报，然后等对方回复。",
-      "note": "wait for 后接等待的人或事；waiting 和前面的 locating、submitting 一起列举。",
+      "startMs": 230080,
+      "endMs": 234360,
+      "en": "At this point, Facebook is not a partner creators look forward to working with.",
+      "zh": "在这个时候，Facebook 不是创作者期待合作的伙伴。",
+      "note": "look forward to 后接动名词；时间是历史评论发布时。",
       "vocabs": [
         {
-          "word": "waiting for a response",
-          "meaning": "等待回复",
-          "example": "We spent the morning waiting for a response."
+          "word": "look forward to working with",
+          "meaning": "期待和……合作",
+          "example": "I look forward to working with you."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 195679,
-      "endMs": 201079,
-      "en": "The platform might eventually remove the video.",
-      "zh": "平台最终可能会移除那段视频。",
-      "note": "might 保留可能性，eventually 表示经过一段时间以后，不保证一定会发生。",
+      "startMs": 235100,
+      "endMs": 240340,
+      "en": "They've built their video empire on stolen content and disregard for original content creators.",
+      "zh": "他们在被盗用的内容以及对原创作者的漠视之上建立了自己的视频帝国。",
+      "note": "built ... on 为比喻基础；强烈的作者历史指控。",
       "vocabs": [
         {
-          "word": "might eventually",
-          "meaning": "最终可能会",
-          "example": "The old theater might eventually reopen."
+          "word": "disregard for",
+          "meaning": "漠视；不顾",
+          "example": "The report criticized disregard for safety."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 201079,
-      "endMs": 205640,
-      "en": "By then, the film argued, much of the attention could already have gone to the repost.",
-      "zh": "影片认为，等到那时，很多关注可能早已被转载视频吸引走了。",
-      "note": "could have 加过去分词表示对较早结果的推测；already 强调等到那个时间点时，事情可能已发生。",
+      "startMs": 240940,
+      "endMs": 244820,
+      "en": "This is absolutely unacceptable for a corporation worth billions of dollars.",
+      "zh": "对一家价值数十亿美元的企业来说，这是绝对无法接受的。",
+      "note": "worth 后接价值；unacceptable 表作者的评价。",
       "vocabs": [
         {
-          "word": "could already have gone to",
-          "meaning": "可能已经流向了……",
-          "example": "By the time we called, the spare seats could already have gone to people on the waiting list."
+          "word": "absolutely unacceptable",
+          "meaning": "绝对不可接受",
+          "example": "The quality was absolutely unacceptable."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 205640,
-      "endMs": 209359,
-      "en": "The authors felt that removed posts did not fully address the incentives for unauthorized uploads.",
-      "zh": "作者觉得，删掉帖子，并没有完全消除人们擅自上传的动力。",
-      "note": "not fully 是否定充分程度，不等于毫无效果；felt 明确这是作者的判断。",
+      "startMs": 245580,
+      "endMs": 254040,
+      "en": "Facebook is already testing various monetization models that will give the uploaders a cut of the ad revenue, which, with the current state of play, is troubling.",
+      "zh": "Facebook 已经在测试各种变现模式，把广告收入的一部分给上传者，而在当前局面下，这令人担忧。",
+      "note": "a cut of 表从收入中分得一部分；current 指 2015 年发布时。",
       "vocabs": [
         {
-          "word": "did not fully address",
-          "meaning": "没有充分应对；未完全解决",
-          "example": "The shorter agenda did not fully address everyone's concerns."
+          "word": "a cut of",
+          "meaning": "……的一部分",
+          "example": "The partner receives a cut of the revenue."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 209359,
-      "endMs": 213640,
-      "en": "They described this as a recurring problem for some creators.",
-      "zh": "他们说，这个问题一直在一些创作者身上反复发生。",
-      "note": "recurring 强调问题一再出现；for some creators 限定不是所有创作者。",
+      "startMs": 254600,
+      "endMs": 262820,
+      "en": "Right now, this is mainly being tested with big media companies, but as creators, we don't feel like we're being asked or taken into consideration by the giant that is Facebook.",
+      "zh": "目前这主要在大型媒体公司中测试，但作为创作者，我们感觉 Facebook 这个巨头并没有征询我们，也没有考虑我们的情况。",
+      "note": "taken into consideration 为被动，指被纳入考虑；此处描述当年作者感受。",
       "vocabs": [
         {
-          "word": "a recurring problem",
-          "meaning": "一个反复出现的问题",
-          "example": "Booking errors were a recurring problem."
+          "word": "taken into consideration",
+          "meaning": "被纳入考虑",
+          "example": "The suggestions were taken into consideration."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 213640,
-      "endMs": 216759,
-      "en": "In their view, it could mean lost revenue, visibility and control over their work.",
-      "zh": "在他们看来，这可能让创作者失去收入、曝光机会，以及对作品的控制权。",
-      "note": "lost 修饰并列的三项；in their view 将判断归给原片创作者。",
+      "startMs": 262820,
+      "endMs": 265560,
+      "en": "What can you as a viewer do to help here?",
+      "zh": "作为观众，你能做些什么来帮忙呢？",
+      "note": "as a viewer 为方式或身份状语。",
       "vocabs": [
         {
-          "word": "lost revenue, visibility and control",
-          "meaning": "损失的收入、曝光和控制权",
-          "example": "The review discusses lost revenue, visibility and control."
+          "word": "as a viewer",
+          "meaning": "作为观众",
+          "example": "As a viewer, I enjoy clear explanations."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 216759,
-      "endMs": 221000,
-      "en": "Facebook said in 2015 that it was testing new video matching technology.",
-      "zh": "Facebook 在 2015 年表示，当时正在测试新的视频匹配技术。",
-      "note": "was testing 指当时正在测试，不代表当前规则。2015 年 Facebook 官方测试公告：https://about.fb.com/news/2015/10/testing-new-video-experiences/ 。",
+      "startMs": 266020,
+      "endMs": 270140,
+      "en": "If you spot stolen content on Facebook, make a comment linking to the original content.",
+      "zh": "如果你在 Facebook 上看到被盗用的内容，留下链接到原创内容的评论。",
+      "note": "spot 表发现；这是作者原发布时提出的建议，不代表对如今平台程序的核实。",
       "vocabs": [
         {
-          "word": "testing new video matching technology",
-          "meaning": "测试新的视频匹配技术",
-          "example": "The company was testing new video matching technology."
+          "word": "linking to",
+          "meaning": "链接到",
+          "example": "The note contains a link linking to the source."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 221000,
-      "endMs": 224159,
-      "en": "The film's creators worried that changes would not happen quickly enough.",
-      "zh": "影片创作者担心，改变来得不够快。",
-      "note": "would 在过去的担忧中转述后续预期；enough 放在副词 quickly 后面。",
+      "startMs": 270560,
+      "endMs": 274260,
+      "en": "Alert the original creator, because only they can file a copyright report.",
+      "zh": "通知原创作者，因为只有他们才能提交版权举报。",
+      "note": "alert 表告知；版权申诉资格可涉及权利人或授权代表，实际规定应查现行平台要求。",
       "vocabs": [
         {
-          "word": "would not happen quickly enough",
-          "meaning": "不会来得足够快",
-          "example": "The organizers worried that repairs would not happen quickly enough."
+          "word": "file a copyright report",
+          "meaning": "提交版权举报",
+          "example": "The rights holder may file a copyright report."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 224159,
-      "endMs": 228280,
-      "en": "Their complaints included delayed removals",
-      "zh": "他们抱怨的问题包括下架处理不及时，",
-      "note": "removal 在平台语境指删除或下架内容；这是历史投诉的转述。",
+      "startMs": 274960,
+      "endMs": 277840,
+      "en": "Share this video or the one done by Smarter Every Day.",
+      "zh": "分享这支视频，或 Smarter Every Day 制作的那一支。",
+      "note": "the one 替代另一支 video；原片口播。",
       "vocabs": [
         {
-          "word": "delayed removals",
-          "meaning": "延迟下架",
-          "example": "The report lists several examples of delayed removals."
+          "word": "the one done by",
+          "meaning": "由……制作的那一个",
+          "example": "I prefer the one done by the local team."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 228280,
-      "endMs": 232200,
-      "en": "and uncertainty about how revenue from a repost was handled.",
-      "zh": "以及不清楚转载内容的收入是怎样处理的。",
-      "note": "handle 指处理；这是间接问句，采用陈述语序。",
+      "startMs": 278320,
+      "endMs": 283680,
+      "en": "We all want the same thing. A free internet that's the basis for creativity, community and great stuff.",
+      "zh": "我们都想要同样的东西：一个自由的互联网，它是创造力、社区与精彩事物的基础。",
+      "note": "the basis for 表作为某事的基础；第二句是省略式强调。",
       "vocabs": [
         {
-          "word": "how revenue from a repost was handled",
-          "meaning": "转载内容收入是如何处理的",
-          "example": "The editor asked how revenue from a repost was handled."
+          "word": "the basis for",
+          "meaning": "……的基础",
+          "example": "Trust is the basis for cooperation."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 232200,
-      "endMs": 236640,
-      "en": "They argued that platform growth should not come at independent creators' expense.",
-      "zh": "他们认为，平台的增长不该以独立创作者的利益为代价。",
-      "note": "at someone's expense 表示让某方承担代价；should 表达创作者主张。",
+      "startMs": 284120,
+      "endMs": 288320,
+      "en": "We sincerely hope that Facebook will soon become a partner, instead an obstacle to this goal.",
+      "zh": "我们衷心希望 Facebook 很快成为合作伙伴，而不是实现这个目标的障碍。",
+      "note": "instead 在原片口语中省略 of；通常说 instead of an obstacle。",
       "vocabs": [
         {
-          "word": "at independent creators' expense",
-          "meaning": "以独立创作者的利益为代价",
-          "example": "The panel argued that growth should not come at independent creators' expense."
+          "word": "an obstacle to",
+          "meaning": "……的障碍",
+          "example": "Lack of time is an obstacle to progress."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 236640,
-      "endMs": 241239,
-      "en": "This was their assessment of practices at the time,",
-      "zh": "这是他们对当时做法的评价，",
-      "note": "practices 指实际采用的方式；at the time 限定评价所属的时间。",
+      "startMs": 289040,
+      "endMs": 292300,
+      "en": "For more in-depth information, we recommend this article by Hank Green.",
+      "zh": "要了解更多深入的信息，我们推荐 Hank Green 的这篇文章。",
+      "note": "in-depth 形容内容深入；this article 指原片当时引用的文章。",
       "vocabs": [
         {
-          "word": "practices at the time",
-          "meaning": "当时的做法",
-          "example": "The archive describes common practices at the time."
+          "word": "in-depth information",
+          "meaning": "深入的信息",
+          "example": "The guide provides in-depth information."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 241239,
-      "endMs": 245119,
-      "en": "not a claim about the platform's current rules.",
-      "zh": "并不是在描述该平台现在的规则。",
-      "note": "current 指现在有效的；此条明确历史评价不代表当前政策。",
+      "startMs": 292820,
+      "endMs": 299860,
+      "en": "And if you want to support us in our endeavor to survive in the world of online video and make more videos, you can do so on Patreon.com.",
+      "zh": "如果你愿意支持我们在网络视频世界里生存下来、制作更多视频的努力，可以在 Patreon.com 上这样做。",
+      "note": "endeavor 表努力；属于原视频历史赞助口播，不是当前推广。",
       "vocabs": [
         {
-          "word": "the platform's current rules",
-          "meaning": "该平台的现行规则",
-          "example": "The handbook directs readers to the platform's current rules."
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "startMs": 245119,
-      "endMs": 249039,
-      "en": "The film also discusses early Facebook monetization tests,",
-      "zh": "影片还谈到了 Facebook 早期的内容变现测试，",
-      "note": "monetization 指把内容或流量转为收入；early 限定是早期试验。",
-      "vocabs": [
-        {
-          "word": "early Facebook monetization tests",
-          "meaning": "Facebook 早期的变现测试",
-          "example": "The article reviews early Facebook monetization tests."
-        }
-      ]
-    },
-    {
-      "id": 58,
-      "startMs": 249039,
-      "endMs": 253319,
-      "en": "and questions how payments would work when an uploader did not own the content.",
-      "zh": "并追问，如果上传者并不拥有相关内容，款项会如何分配。",
-      "note": "work 此处是“如何运作”；would 将疑问放在当时讨论的条件下。",
-      "vocabs": [
-        {
-          "word": "how payments would work",
-          "meaning": "付款会如何处理",
-          "example": "The organizer explained how payments would work."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 253319,
-      "endMs": 257599,
-      "en": "It describes the company's initial experiments as involving selected partners.",
-      "zh": "按影片的说法，该公司最初的试验只涉及选定的合作伙伴。",
-      "note": "involving 说明涉及哪些对象；selected 指经过选取，不是面向所有创作者。",
-      "vocabs": [
-        {
-          "word": "involving selected partners",
-          "meaning": "涉及选定的合作伙伴",
-          "example": "The report describes a pilot involving selected partners."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 257599,
-      "endMs": 260919,
-      "en": "The creators wanted independent publishers to have a voice",
-      "zh": "创作者希望独立发布者能够有发言权，",
-      "note": "have a voice 在此比喻能参与讨论、表达意见，不是指能发出声音。",
-      "vocabs": [
-        {
-          "word": "to have a voice",
-          "meaning": "能够发声；拥有发言权",
-          "example": "The school wanted students to have a voice in planning the festival."
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "startMs": 260919,
-      "endMs": 264959,
-      "en": "in decisions that affected their work.",
-      "zh": "参与影响他们创作的决策。",
-      "note": "that 引导定语从句修饰 decisions；affected 用过去式呼应原片的历史语境。",
-      "vocabs": [
-        {
-          "word": "decisions that affected their work",
-          "meaning": "影响他们工作的决策",
-          "example": "The committee kept a record of decisions that affected their work."
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "startMs": 264959,
-      "endMs": 268679,
-      "en": "The film suggested giving credit to the original work",
-      "zh": "原片建议为原作注明出处，",
-      "note": "give credit to 在作品语境中表示注明来源或认可贡献，不是提供贷款。",
-      "vocabs": [
-        {
-          "word": "giving credit to the original work",
-          "meaning": "为原作注明出处",
-          "example": "The editors discussed giving credit to the original work in the program."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 268680,
-      "endMs": 272800,
-      "en": "and letting the creator know about a suspected unauthorized repost.",
-      "zh": "并在怀疑作品遭到未经授权的转发时，告知原作者。",
-      "note": "suspected 表示尚未确认；repost 在这里作名词，指再次发布的内容或行为。",
-      "vocabs": [
-        {
-          "word": "a suspected unauthorized repost",
-          "meaning": "一次疑似未经授权的转发",
-          "example": "The moderator noted a suspected unauthorized repost in the archive."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 272800,
-      "endMs": 277160,
-      "en": "Reporting requirements vary by platform and can change over time.",
-      "zh": "举报要求因平台而异，也可能随时间改变。",
-      "note": "vary by 后接造成差异的类别；平台要求还可能随时间改变。",
-      "vocabs": [
-        {
-          "word": "vary by platform",
-          "meaning": "因平台而异",
-          "example": "Display settings vary by platform."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 277160,
-      "endMs": 281320,
-      "en": "The authors asked for an internet that supports",
-      "zh": "原片作者期望有一个能够支持",
-      "note": "ask for 表示请求或呼吁有某事物，和 ask about（询问有关情况）不同。",
-      "vocabs": [
-        {
-          "word": "asked for an internet that supports",
-          "meaning": "呼吁建设一个支持……的互联网",
-          "example": "The panel asked for an internet that supports more languages."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 281320,
-      "endMs": 285719,
-      "en": "creativity, community, and original work.",
-      "zh": "创意、社群与原创作品的互联网。",
-      "note": "三个名词并列，承接上一条的 supports；work 在此泛指创作成果。",
-      "vocabs": [
-        {
-          "word": "creativity, community, and original work",
-          "meaning": "创意、社群和原创作品",
-          "example": "The exhibition celebrates creativity, community, and original work."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 285719,
-      "endMs": 289840,
-      "en": "They hoped the platform would become a better partner for creators.",
-      "zh": "他们希望该平台能成为创作者更好的合作伙伴。",
-      "note": "better 是 good 的比较级；partner for creators 指服务或合作的对象。",
-      "vocabs": [
-        {
-          "word": "a better partner for creators",
-          "meaning": "创作者更好的合作伙伴",
-          "example": "The small theater hoped to become a better partner for creators."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 289840,
-      "endMs": 293640,
-      "en": "The original video cited commentary by Hank Green",
-      "zh": "原片引用了汉克·格林的评论，",
-      "note": "cite 表示引用或提及来源；by 引出评论的作者。",
-      "vocabs": [
-        {
-          "word": "cited commentary by",
-          "meaning": "引用了……的评论",
-          "example": "The essay cited commentary by a local historian."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 293640,
-      "endMs": 296439,
-      "en": "and acknowledged the audience support",
-      "zh": "也对观众的支持表达了感谢，",
-      "note": "acknowledge 在此承认观众的贡献，常译为“致谢”。",
-      "vocabs": [
-        {
-          "word": "acknowledged the audience support",
-          "meaning": "认可并感谢观众的支持",
-          "example": "The producer acknowledged the audience support in the closing credits."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 296439,
-      "endMs": 301719,
-      "en": "that helped the channel make more videos.",
-      "zh": "正是这份支持帮助频道制作了更多视频。",
-      "note": "help 加宾语后可接不带 to 的动词原形；helped 表明这是对过去贡献的转述。",
-      "vocabs": [
-        {
-          "word": "helped the channel make more videos",
-          "meaning": "帮助频道制作更多视频",
-          "example": "A small equipment grant helped the channel make more videos."
+          "word": "our endeavor",
+          "meaning": "我们的努力；事业",
+          "example": "We appreciate your support for our endeavor."
         }
       ]
     }
