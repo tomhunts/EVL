@@ -7,9 +7,24 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 11000,
+      "endMs": 2360,
+      "en": "How radioactive are your teeth?",
+      "zh": "你的牙齿有多大的放射性？",
+      "note": "How + 形容词 + be + 主语用于询问程度，radioactive 意为具有放射性的。",
+      "vocabs": [
+        {
+          "word": "radioactive",
+          "meaning": "具有放射性的",
+          "example": "Scientists measure radioactive material in environmental samples."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 2980,
+      "endMs": 10880,
       "en": "In the 1950s, American dentists collecting baby teeth found that they were dangerously radioactive and levels were rising every year.",
-      "zh": "按影片的回顾，二十世纪五十年代，美国牙医收集乳牙检测，发现其中的放射性锶水平逐年上升。",
+      "zh": "20 世纪 50 年代，美国收集乳牙的牙医发现，这些牙齿的放射性达到了危险程度，而且每年都在升高。",
       "note": "collecting 短语说明牙医在做什么；研究检测的是锶-90，不能据此断言每份样本都达到危险水平。",
       "vocabs": [
         {
@@ -20,11 +35,11 @@
       ]
     },
     {
-      "id": 2,
-      "startMs": 11000,
-      "endMs": 16000,
+      "id": 3,
+      "startMs": 11420,
+      "endMs": 15660,
       "en": "This is bad news. Radioactive teeth means radioactive bones.",
-      "zh": "这可不是好消息：检测到乳牙里的放射性锶，也让人担心它会进入骨骼。",
+      "zh": "这可是个坏消息。牙齿有放射性，意味着骨骼也有放射性。",
       "note": "这是影片的简略说法；它提示对骨骼暴露的关注，不是由某颗牙直接断定骨骼的健康后果。",
       "vocabs": [
         {
@@ -35,9 +50,9 @@
       ]
     },
     {
-      "id": 3,
-      "startMs": 16000,
-      "endMs": 19000,
+      "id": 4,
+      "startMs": 16300,
+      "endMs": 18580,
       "en": "Where was all this radioactivity coming from?",
       "zh": "这些放射性物质都从哪里来的？",
       "note": "from 留在句尾是口语常用语序；radioactivity 在语境中指检测到的放射性及其来源。",
@@ -50,9 +65,9 @@
       ]
     },
     {
-      "id": 4,
-      "startMs": 19000,
-      "endMs": 24000,
+      "id": 5,
+      "startMs": 19020,
+      "endMs": 23720,
       "en": "Not from their neighborhood, but nuclear weapons testing thousands of miles away.",
       "zh": "不是来自他们住的社区，而是来自数千英里外的核试验。",
       "note": "not ... but ... 对比本地与远方来源，强调环境污染可能跨越很长距离。",
@@ -65,9 +80,9 @@
       ]
     },
     {
-      "id": 5,
-      "startMs": 24000,
-      "endMs": 33000,
+      "id": 6,
+      "startMs": 24200,
+      "endMs": 33160,
       "en": "As tensions escalated in the Cold War, the United States and the Soviet Union designed increasingly powerful nuclear weapons, many of which were detonated on their own soil.",
       "zh": "冷战局势日益紧张时，美国和苏联研制的核武器威力越来越大，其中不少在本国境内进行了试验。",
       "note": "soil 在这里比喻国家领土，不是强调试验用品中的泥土。",
@@ -80,11 +95,11 @@
       ]
     },
     {
-      "id": 6,
-      "startMs": 33000,
-      "endMs": 39000,
+      "id": 7,
+      "startMs": 33800,
+      "endMs": 38420,
       "en": "Nuclear fission produces dozens of nuclei, most of which are radioactive themselves.",
-      "zh": "核裂变会产生许多种原子核，其中大多数自身就有放射性。",
+      "zh": "核裂变会产生几十种原子核，其中大多数本身就有放射性。",
       "note": "which 回指前面的原子核；旁白这里讲的是裂变产生的核素，不是所有原子核。",
       "vocabs": [
         {
@@ -95,11 +110,11 @@
       ]
     },
     {
-      "id": 7,
-      "startMs": 39000,
-      "endMs": 46000,
+      "id": 8,
+      "startMs": 39120,
+      "endMs": 45720,
       "en": "Atmospheric tests at the Nevada test site carried radioactive debris east, where it would fall out of the air onto pasture.",
-      "zh": "影片讲到，内华达试验场的大气层核试验产生放射性碎屑，向东随气流传播，后来可从空中沉降到牧场。",
+      "zh": "内华达试验场的大气层试验使放射性碎屑向东传播，并从空中降落到牧场上。",
       "note": "fall out of the air 描述沉降；地点说明环境研究背景，不是具体袭击记录。",
       "vocabs": [
         {
@@ -110,9 +125,9 @@
       ]
     },
     {
-      "id": 8,
-      "startMs": 46000,
-      "endMs": 50000,
+      "id": 9,
+      "startMs": 46360,
+      "endMs": 49540,
       "en": "Cows would eat this grass, making their milk slightly radioactive.",
       "zh": "奶牛吃了这些草，牛奶中就可能带有少量放射性物质。",
       "note": "slightly 限定程度；making 引出影片简化讲述的环境转移链条。",
@@ -125,11 +140,11 @@
       ]
     },
     {
-      "id": 9,
-      "startMs": 50000,
-      "endMs": 59000,
+      "id": 10,
+      "startMs": 49960,
+      "endMs": 58420,
       "en": "When this milk is given to children, radioactive elements are built into bones and teeth, accumulate in the thyroid, and are incorporated into every cell.",
-      "zh": "儿童饮用此类牛奶后，不同放射性元素可能在体内有不同去向：有的进入骨骼和牙齿，有的积聚在甲状腺，有的则分布到全身组织。",
+      "zh": "当儿童喝下这些牛奶时，放射性元素会进入骨骼和牙齿、积聚在甲状腺，并进入每一个细胞。",
       "note": "不同核素的归趋不同，原句并不是说同一种物质一定遍及每个细胞；风险还取决于剂量。",
       "vocabs": [
         {
@@ -140,11 +155,11 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 59000,
+      "id": 11,
+      "startMs": 59100,
       "endMs": 70000,
       "en": "When a radioactive nucleus decays in the body, it spits out high-energy particles, which break chemical bonds in cells, mutate DNA, and ultimately cause cancers like leukemia.",
-      "zh": "体内的放射性原子核衰变时，会发出辐射，可能损伤细胞中的化学键和 DNA，并增加白血病等癌症的风险。",
+      "zh": "放射性原子核在体内衰变时会释放高能粒子，破坏细胞中的化学键，使 DNA 发生突变，并最终导致白血病之类的癌症。",
       "note": "decay 在这里是核衰变，不是腐烂；后果应理解为风险变化，并非每次暴露都会致癌。",
       "vocabs": [
         {
@@ -155,9 +170,9 @@
       ]
     },
     {
-      "id": 11,
-      "startMs": 70000,
-      "endMs": 73000,
+      "id": 12,
+      "startMs": 70480,
+      "endMs": 72380,
       "en": "And there were lots of tests.",
       "zh": "而且，当时进行了很多次试验。",
       "note": "lots of 是数量较大的口语说法，本条为后面的总量估算作铺垫。",
@@ -170,11 +185,11 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 73000,
-      "endMs": 83000,
+      "id": 13,
+      "startMs": 73060,
+      "endMs": 82760,
       "en": "Altogether, over 2,000 nuclear weapons have been detonated, more than 500 of them above ground, spreading the radioactive fallout of 545 megatons of explosions.",
-      "zh": "按影片所汇总的数字，历史上有超过两千次核爆炸，其中五百多次在地面以上进行；影片估算，爆炸累计当量约为 5.45 亿吨 TNT。",
+      "zh": "总共已有两千多枚核武器被引爆，其中五百多枚是在地面以上，散布了相当于 5.45 亿吨当量爆炸所产生的放射性沉降物。",
       "note": "这里比较历史试验类别；总当量与个人暴露剂量不是同一个指标。",
       "vocabs": [
         {
@@ -185,11 +200,11 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 83000,
-      "endMs": 93000,
+      "id": 14,
+      "startMs": 82760,
+      "endMs": 92740,
       "en": "And there's no cleaning it up. This fallout is everywhere in the environment, causing cancers and potentially killing as many or more than the attacks on Hiroshima and Nagasaki.",
-      "zh": "这些沉降物不可能全部清理干净。按影片的说法，它们散布在环境中，增加了癌症风险；与广岛、长崎袭击相比的潜在死亡负担，只是估算。",
+      "zh": "而且根本无法清理干净。这些沉降物遍布环境，造成癌症，可能导致与广岛、长崎袭击一样多甚至更多的人死亡。",
       "note": "fallout 既可指沉降过程，也可指沉降物；影片的健康负担比较并非精确确认的个案统计。",
       "vocabs": [
         {
@@ -200,11 +215,11 @@
       ]
     },
     {
-      "id": 14,
-      "startMs": 93000,
-      "endMs": 99000,
+      "id": 15,
+      "startMs": 93240,
+      "endMs": 99040,
       "en": "Ultimately, the discovery of radioactive teeth convinced the U.S. and Soviet Union to sign the partial test ban treaty,",
-      "zh": "影片认为，乳牙检测是推动缔结《部分禁止核试验条约》的因素之一，共同签署的初始缔约方包括美国、英国和苏联。",
+      "zh": "最终，发现牙齿具有放射性促使美国和苏联签署了《部分禁止核试验条约》。",
       "note": "旁白提到美苏；英国也是初始缔约方。牙齿研究是历史背景之一，并非外交决策的唯一原因。",
       "vocabs": [
         {
@@ -215,11 +230,11 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 99000,
-      "endMs": 107000,
+      "id": 16,
+      "startMs": 99280,
+      "endMs": 107020,
       "en": "so the good news is that above ground testing mostly stopped during the Cold War, and the dangerous radioactive nuclei are slowly decaying away.",
-      "zh": "好消息是，冷战期间地面以上的核试验逐渐大幅减少，而残留的放射性核素也在慢慢衰变。",
+      "zh": "所以好消息是，冷战期间地面以上的核试验大多停止了，而危险的放射性原子核正在慢慢衰变。",
       "note": "slowly 表过程持续；条约是部分禁试，不能理解成所有类别的核试验都在同一年完全结束。",
       "vocabs": [
         {
@@ -230,11 +245,11 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 107000,
-      "endMs": 117000,
+      "id": 17,
+      "startMs": 107260,
+      "endMs": 117240,
       "en": "But many of these nuclei have half-lives of decades to centuries, so even people born today, long after testing has stopped, may be killed by the fallout from last century's tests.",
-      "zh": "但其中一些核素的半衰期长达几十年甚至几百年。影片提醒，哪怕出生在主要试验结束多年后，仍可能受到过去沉降物带来的健康风险。",
+      "zh": "但这些原子核中有许多的半衰期从几十年到几百年不等，所以即使今天出生、远在试验停止之后的人，也可能死于上世纪试验产生的沉降物。",
       "note": "半衰期是某核素总量减到一半所需时间，不是暴露后发病的时间；个人风险取决于实际暴露。",
       "vocabs": [
         {
@@ -245,11 +260,11 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 117000,
-      "endMs": 124000,
+      "id": 18,
+      "startMs": 118060,
+      "endMs": 124640,
       "en": "And while testing has mostly stopped, it could return unless the nuclear weapons states formally adopt a U.N. treaty to ban it.",
-      "zh": "尽管这类试验大多已经停止，影片仍担心它们可能重启，并呼吁有核武器的国家正式接受联合国框架下的禁试条约。",
+      "zh": "虽然试验基本停止了，但除非有核武器的国家正式接受联合国禁试条约，否则试验可能卷土重来。",
       "note": "could 表可能性；此处从历史转向创作者的倡议，不是说上述历史条约没有签署。",
       "vocabs": [
         {
@@ -260,11 +275,11 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 124000,
-      "endMs": 134000,
+      "id": 19,
+      "startMs": 124900,
+      "endMs": 133840,
       "en": "You have a choice. You can demand that the governments of the world ban nuclear testing and even nuclear weapons, or you can look in the mirror and ask yourself...",
-      "zh": "旁白说，你可以要求各国政府禁止核试验，甚至禁止核武器；也可以看看镜子里的自己，问一句……",
+      "zh": "你可以选择。你可以要求世界各国政府禁止核试验，甚至禁止核武器；或者你可以看看镜子，问问自己……",
       "note": "既是字面动作，也是自省的修辞；末尾是影片的倡议与未完反问。",
       "vocabs": [
         {
