@@ -7,1755 +7,1545 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 4000,
+      "endMs": 3680,
       "en": "The world we live in feels normal, ordinary.",
-      "zh": "我们生活的世界，让人觉得再正常、再普通不过。",
-      "note": "feel 加形容词表示主观感受；两个近义词连用加强语气。",
+      "zh": "我们生活的世界让人感觉正常、平凡。",
+      "note": "we live in 是省略关系代词的定语从句。",
       "vocabs": [
         {
-          "word": "feels normal, ordinary",
-          "meaning": "感觉正常、平常",
-          "example": "The neighborhood feels normal, ordinary, and familiar."
+          "word": "ordinary",
+          "meaning": "平凡的",
+          "example": "It was an ordinary morning."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 4000,
-      "endMs": 9000,
+      "startMs": 4260,
+      "endMs": 8840,
       "en": "It feels like this is just how humans exist and always existed.",
-      "zh": "仿佛人类就是这么生活的，而且一直如此。",
-      "note": "feel like 后可接完整从句，表达印象而非事实。",
+      "zh": "感觉人类就是这样存在的，而且一直如此。",
+      "note": "it feels like 引出主观感受。",
       "vocabs": [
         {
-          "word": "It feels like",
-          "meaning": "感觉仿佛……",
-          "example": "It feels like we just moved in."
+          "word": "existed",
+          "meaning": "存在过",
+          "example": "The species existed long ago."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 11000,
+      "startMs": 9700,
+      "endMs": 10840,
       "en": "But it's not.",
-      "zh": "但并不是这样。",
-      "note": "not 后省略了上文可知的内容，短句突出转折。",
+      "zh": "但并非如此。",
+      "note": "用极短的转折句打破前面的假设。",
       "vocabs": [
         {
-          "word": "But it's not",
-          "meaning": "但事实并非如此",
-          "example": "It looks like the original. But it's not."
+          "word": "But",
+          "meaning": "但是",
+          "example": "But the facts tell a different story."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 11000,
-      "endMs": 18000,
-      "en": "In many places, technologies and institutions have changed how people meet their needs.",
-      "zh": "在许多地方，技术和制度改变了人们满足自身需求的方式。",
-      "note": "meet a need 是固定搭配，meet 在这里不是「遇见」。",
+      "startMs": 11860,
+      "endMs": 18160,
+      "en": "Never before have we humans lived in a world as sophisticated and engineered to our needs as today,",
+      "zh": "我们人类从未生活在像今天这样复杂精密、如此按照自身需求设计的世界里，",
+      "note": "never before 位于句首触发部分倒装 have we lived。",
       "vocabs": [
         {
-          "word": "how people meet their needs",
-          "meaning": "人们如何满足需求",
-          "example": "The report looks at how people meet their needs in remote towns."
+          "word": "sophisticated",
+          "meaning": "精密复杂的",
+          "example": "The device uses sophisticated technology."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 18000,
-      "endMs": 23000,
-      "en": "That can make some aspects of survival less visible,",
-      "zh": "有了这些变化，生存中的某些难题不那么显眼了，",
-      "note": "less 加形容词表示程度降低，不意味着完全消失。",
+      "startMs": 18800,
+      "endMs": 22520,
+      "en": "giving us the luxury to forget about ourselves and not worry about survival.",
+      "zh": "让我们可以奢侈到忘记自身，不必担忧生存。",
+      "note": "luxury 在这里指一种难得享有的便利。",
       "vocabs": [
         {
-          "word": "less visible",
-          "meaning": "不那么显眼",
-          "example": "The new lighting makes the marks less visible."
+          "word": "luxury",
+          "meaning": "难得的享受",
+          "example": "We had the luxury of extra time."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 23000,
-      "endMs": 29000,
-      "en": "though food, shelter and safety remain uncertain for many people.",
-      "zh": "不过对很多人来说，食物、住所和安全仍没有保障。",
-      "note": "remain 加形容词表示状态持续；uncertain 在这里强调缺乏保障。",
+      "startMs": 24040,
+      "endMs": 29060,
+      "en": "Food, shelter, security, all of this is more or less taken for granted.",
+      "zh": "食物、住所、安全，这些或多或少都被视作理所当然。",
+      "note": "take for granted 表示认为某物理所当然。",
       "vocabs": [
         {
-          "word": "remain uncertain",
-          "meaning": "仍无保障；仍不确定",
-          "example": "The final dates remain uncertain."
+          "word": "taken for granted",
+          "meaning": "被视为理所当然",
+          "example": "Clean water should not be taken for granted."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 29000,
-      "endMs": 36000,
-      "en": "This is only one short period in a very long human history.",
-      "zh": "这不过是漫长人类历史中很短的一段。",
-      "note": "one 把眼下时期放进更长的序列，only 进一步限制其分量。",
+      "startMs": 29060,
+      "endMs": 36220,
+      "en": "But we're a special few. For more than 99.99% of human history, life was completely different.",
+      "zh": "但我们是特殊的一小部分。在人类历史超过99.99%的时间里，生活完全不同。",
+      "note": "special few 表示少数处在特殊境况的人。",
       "vocabs": [
         {
-          "word": "one short period",
-          "meaning": "很短的一段时期",
-          "example": "The journal covers one short period in her life."
+          "word": "human history",
+          "meaning": "人类历史",
+          "example": "The discovery changed our understanding of human history."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 36000,
-      "endMs": 39000,
+      "startMs": 36760,
+      "endMs": 39300,
       "en": "And there's no such thing as just one human history.",
-      "zh": "而且，人类的历史也不是只有一条线。",
-      "note": "no such thing as 用来质疑某种说法或分类，不必照字面翻译。",
+      "zh": "而且并不存在仅仅一种人类历史。",
+      "note": "no such thing as 用来否定某概念的存在。",
       "vocabs": [
         {
-          "word": "there's no such thing as",
-          "meaning": "不存在所谓的……",
-          "example": "There's no such thing as a perfect first draft."
+          "word": "no such thing as",
+          "meaning": "不存在所谓……",
+          "example": "There is no such thing as a perfect plan."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 49000,
-      "endMs": 56000,
-      "en": "The human and chimpanzee lineages diverged from common ancestors roughly six to eight million years ago.",
-      "zh": "大约六百万到八百万年前，人类与黑猩猩的谱系从共同祖先分化。",
-      "note": "diverge 强调谱系分支；不是一支从现代另一支演化而来。",
+      "startMs": 48740,
+      "endMs": 55980,
+      "en": "Our story begins six million years ago, when the tribe of Hominini split and our relationship with the apes ended.",
+      "zh": "我们的故事始于600万年前，当时人族发生分化，我们与猿类的关系走向终止。",
+      "note": "Hominini 是分类学上的人族；原视频采用简化叙事，分化不意味着人类不属于猿类。",
       "vocabs": [
         {
-          "word": "diverged from common ancestors",
-          "meaning": "由共同祖先分化",
-          "example": "The exhibit shows where two lineages diverged from common ancestors."
+          "word": "split",
+          "meaning": "分化，分开",
+          "example": "The group split into two branches."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 56000,
-      "endMs": 61000,
-      "en": "Some of the earliest fossils assigned to the genus Homo date to around 2.8 million years ago.",
-      "zh": "一些最早被归入人属的化石，可追溯到约 280 万年前。",
-      "note": "assigned to 是后置分词短语，反映研究中的归类判断。",
+      "startMs": 56380,
+      "endMs": 61160,
+      "en": "2.8 million years ago, the genus of Homo, the first humans, emerged.",
+      "zh": "280万年前，人属，也就是最早的人类，出现了。",
+      "note": "genus 是生物分类中的属；年代为该视频制作时的叙述。",
       "vocabs": [
         {
-          "word": "assigned to the genus Homo",
-          "meaning": "被归入人属的",
-          "example": "The museum labels fossils assigned to the genus Homo."
+          "word": "genus",
+          "meaning": "属",
+          "example": "Several species belong to the same genus."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 61000,
-      "endMs": 67000,
-      "en": "Our species is the only surviving member of that genus today.",
-      "zh": "如今，智人是人属唯一仍存续的物种。",
-      "note": "surviving 修饰 member；这里的成员指物种，不是单个生物。",
+      "startMs": 62360,
+      "endMs": 66540,
+      "en": "We like to think of ourselves as the only humans, but this is far from the truth.",
+      "zh": "我们喜欢把自己当作唯一的人类，但事实远非如此。",
+      "note": "far from 表示远非、不接近。",
       "vocabs": [
         {
-          "word": "the only surviving member",
-          "meaning": "唯一存续的成员",
-          "example": "That letter is the only surviving member of the original set."
+          "word": "far from the truth",
+          "meaning": "远非事实",
+          "example": "That rumor is far from the truth."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 67000,
-      "endMs": 75000,
-      "en": "[Evidence note] Fossils attributed to Homo sapiens go back about 300,000 years, and other human lineages lived during parts of the same period.",
-      "zh": "【证据说明】归为智人的化石可以追溯到约 30 万年前；在那之后的某些时期，其他人类谱系也同时存在。",
-      "note": "attributed to 标明化石归属；about 表示年代是近似值。 这是带考古与科学说明的英语学习版，非逐字字幕。史密森学会参考：https://humanorigins.si.edu/evidence/human-fossils/species/homo-sapiens",
+      "startMs": 67860,
+      "endMs": 74920,
+      "en": "When we, Homo sapiens sapiens, came into existence 200,000 years ago, there were at least six other human species around.",
+      "zh": "当我们，即现代智人，在20万年前出现时，周围至少还有其他六种人类。",
+      "note": "come into existence 指开始存在；相关年代和分类保留原视频说法。",
       "vocabs": [
         {
-          "word": "Fossils attributed to Homo sapiens",
-          "meaning": "被归为智人的化石",
-          "example": "The guide identifies fossils attributed to Homo sapiens."
+          "word": "came into existence",
+          "meaning": "开始存在",
+          "example": "The organization came into existence decades ago."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 75000,
-      "endMs": 83000,
-      "en": "Their abilities are studied through archaeological evidence, not directly observed or easily ranked.",
-      "zh": "这些谱系具有什么能力，要靠考古证据来研究，不能直接观察，也不容易排出高下。",
-      "note": "through 引出研究途径，与后面的直接观察形成对照。",
+      "startMs": 75960,
+      "endMs": 83280,
+      "en": "Cousins of comparable intelligence and ability, which must have been incredibly scary, kind of like living with aliens.",
+      "zh": "这些近亲拥有相当的智力和能力，这一定十分可怕，有点像与外星人共同生活。",
+      "note": "must have been 表示说话者对过去的强烈推测。",
       "vocabs": [
         {
-          "word": "through archaeological evidence",
-          "meaning": "通过考古证据",
-          "example": "Researchers studied the settlement through archaeological evidence."
+          "word": "comparable",
+          "meaning": "可相比的",
+          "example": "The two results are comparable."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 83000,
-      "endMs": 89000,
-      "en": "Fossils assigned to Homo erectus come from a span of well over a million years.",
-      "zh": "被归入直立人的化石横跨了远超一百万年的时间。",
-      "note": "well over 强调明显超过基准；span 指一段时间的跨度。 参考：https://humanorigins.si.edu/evidence/human-fossils/species/homo-erectus",
+      "startMs": 84120,
+      "endMs": 92940,
+      "en": "Some of them were very successful. Homo erectus, for example, survived for two million years, ten times longer than modern humans have existed.",
+      "zh": "其中一些非常成功。例如直立人存活了200万年，是现代人存在时间的十倍。",
+      "note": "Homo erectus 是直立人；比较数据保留原视频制作时的陈述。",
       "vocabs": [
         {
-          "word": "a span of well over a million years",
-          "meaning": "远超一百万年的时间跨度",
-          "example": "The timeline covers a span of well over a million years."
+          "word": "survived",
+          "meaning": "存活了",
+          "example": "The trees survived a harsh winter."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 89000,
-      "endMs": 93000,
-      "en": "That is longer than the time Homo sapiens has existed so far.",
-      "zh": "这比智人迄今存在的时间还要长。",
-      "note": "现在完成时配合 so far，把比较限定在截至目前的时间。",
+      "startMs": 94040,
+      "endMs": 97440,
+      "en": "The last of the other humans disappeared around 10,000 years ago.",
+      "zh": "其他人类中的最后一批大约在1万年前消失。",
+      "note": "the last of 表示某群体余下的最后成员；年代为作者原说法。",
       "vocabs": [
         {
-          "word": "has existed so far",
-          "meaning": "迄今为止已经存在",
-          "example": "The team has existed so far without a permanent office."
+          "word": "disappeared",
+          "meaning": "消失了",
+          "example": "The footprints disappeared after the rain."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 93000,
-      "endMs": 97000,
-      "en": "Different human lineages disappeared as distinct populations at different times.",
-      "zh": "不同人类谱系在不同时期不再作为独立种群存在。",
-      "note": "as 限定消失的是种群的独立身份，并未说明遗传贡献是否完全消失。",
+      "startMs": 98340,
+      "endMs": 100480,
+      "en": "We don't know what caused them to die out.",
+      "zh": "我们不知道是什么导致他们灭绝的。",
+      "note": "die out 指物种或习俗彻底消失。",
       "vocabs": [
         {
-          "word": "as distinct populations",
-          "meaning": "作为独立种群",
-          "example": "The researchers examined whether the groups persisted as distinct populations."
+          "word": "die out",
+          "meaning": "灭绝，消失",
+          "example": "Some traditions eventually die out."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 97000,
-      "endMs": 100000,
-      "en": "Researchers study several possible causes, and no single explanation is established.",
-      "zh": "研究人员在探讨几种可能的原因，目前还没有一种解释得到确立。",
-      "note": "is established 表示已有足够证据确定；没有定论不代表没有假说。",
+      "startMs": 101560,
+      "endMs": 109700,
+      "en": "Modern humans have at least a few percent of Neanderthal and other human DNA, so there was some mixing, but certainly not enough to be a merger between species.",
+      "zh": "现代人的 DNA 中至少有百分之几来自尼安德特人和其他人类，因此存在一定的混合，但显然还不足以称得上物种融合。",
+      "note": "merger 表示合并；DNA 比例为原视频中的概括，不表示人人相同。",
       "vocabs": [
         {
-          "word": "no single explanation is established",
-          "meaning": "尚无一个解释得到确立",
-          "example": "Several records conflict, and no single explanation is established."
+          "word": "merger",
+          "meaning": "合并，融合",
+          "example": "The organizations announced a merger."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 100000,
-      "endMs": 105000,
-      "en": "Genetic evidence shows that ancestors of some living people interbred with Neanderthals and Denisovans.",
-      "zh": "遗传证据表明，如今一部分人的祖先曾与尼安德特人和丹尼索瓦人有过混合繁衍。",
-      "note": "some 限定范围；living 修饰现在仍活着的人，不修饰祖先。",
+      "startMs": 110540,
+      "endMs": 116540,
+      "en": "So we don't know if our cousins went away because they lost the battle over resources, or because of a series of minor genocides.",
+      "zh": "所以我们不知道这些近亲的消失，是因为在资源竞争中落败，还是因为一系列小规模的种族灭绝。",
+      "note": "两个 because 并列介绍假设，并未断定真实原因。",
       "vocabs": [
         {
-          "word": "ancestors of some living people",
-          "meaning": "如今某些人的祖先",
-          "example": "The archive traces the ancestors of some living people."
+          "word": "resources",
+          "meaning": "资源",
+          "example": "Communities share limited resources."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 105000,
-      "endMs": 109000,
-      "en": "The ancestry varies between individuals and populations.",
-      "zh": "这些祖源成分因个体和群体而异。",
-      "note": "vary between 引出进行比较的对象，不表示群体内完全一致。",
+      "startMs": 116540,
+      "endMs": 119040,
+      "en": "Either way, only we remain.",
+      "zh": "无论哪一种情况，最终只有我们留下来。",
+      "note": "either way 表示无论哪种情形。",
       "vocabs": [
         {
-          "word": "varies between individuals and populations",
-          "meaning": "因个体和群体而异",
-          "example": "The reported pattern varies between individuals and populations."
+          "word": "Either way",
+          "meaning": "无论如何",
+          "example": "Either way, we need a backup plan."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 110000,
-      "endMs": 114000,
-      "en": "Climate, population size and interactions among groups",
-      "zh": "气候、种群规模以及群体间的相互作用，",
-      "note": "among 用于多个群体之间；这里并列的主语在下一条接谓语。",
+      "startMs": 120600,
+      "endMs": 122140,
+      "en": "Back to the beginnings of humanity.",
+      "zh": "回到人类的起源。",
+      "note": "back to 是叙事切回之前话题的提示语。",
       "vocabs": [
         {
-          "word": "interactions among groups",
-          "meaning": "群体间的相互作用",
-          "example": "The workshop encouraged interactions among groups."
+          "word": "beginnings",
+          "meaning": "起源，开端",
+          "example": "The book explores the beginnings of agriculture."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 114000,
-      "endMs": 117000,
-      "en": "are among the factors considered in research.",
-      "zh": "都是研究会纳入考虑的因素。",
-      "note": "among 表示列举不穷尽；considered 是后置过去分词。",
+      "startMs": 122780,
+      "endMs": 131700,
+      "en": "2.8 million years ago, early humans used tools, but did not make a lot of progress for nearly two million years, until they learned to control fire.",
+      "zh": "280万年前，早期人类使用工具，但在近200万年间并没有取得太大进展，直到学会控制火。",
+      "note": "until 引出改变此前状态的时间点。",
       "vocabs": [
         {
-          "word": "among the factors considered",
-          "meaning": "在纳入考虑的因素之中",
-          "example": "Cost is among the factors considered."
+          "word": "control fire",
+          "meaning": "控制火",
+          "example": "Early communities learned to control fire."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 117000,
-      "endMs": 120000,
-      "en": "Only our lineage survives as a distinct human species today.",
-      "zh": "今天，只有我们这一支仍作为独立的人类物种存续。",
-      "note": "distinct 强调可区分的物种身份，不等于其他谱系毫无遗传贡献。",
+      "startMs": 132800,
+      "endMs": 138580,
+      "en": "Fire meant cooking, which made food more nutritious, which contributed to the development of our brain.",
+      "zh": "火意味着烹饪，这让食物更有营养，并促进了我们大脑的发展。",
+      "note": "两个 which 连续引出结果。",
       "vocabs": [
         {
-          "word": "as a distinct human species",
-          "meaning": "作为一个独立的人类物种",
-          "example": "The chapter discusses what it means to classify a lineage as a distinct human species."
+          "word": "contributed to",
+          "meaning": "促进，有助于",
+          "example": "Regular practice contributed to her progress."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 120000,
-      "endMs": 123000,
-      "en": "Back to the beginnings of humanity.",
-      "zh": "再回到人类的早期。",
-      "note": "Back to 加名词短语可以简短地把话题带回前一个阶段。",
+      "startMs": 139180,
+      "endMs": 143820,
+      "en": "It also produced light and warmth, which made days longer and winters less gruesome.",
+      "zh": "它还带来光亮和温暖，让白天更长，冬天不那么难熬。",
+      "note": "less + 形容词 表示较低程度。",
       "vocabs": [
         {
-          "word": "Back to the beginnings of humanity",
-          "meaning": "回到人类的早期",
-          "example": "Back to the beginnings of the project."
+          "word": "gruesome",
+          "meaning": "可怕的，令人难受的",
+          "example": "The conditions were gruesome."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 123000,
-      "endMs": 129000,
-      "en": "Stone tools are known from early in human evolution, and toolmaking changed over time.",
-      "zh": "人类演化的早期就有已知的石器；石器的制作也在随时间变化。",
-      "note": "over time 突出逐渐发展的过程，不说明所有地点同步变化。",
+      "startMs": 144300,
+      "endMs": 149000,
+      "en": "On top of that, it not only scared predators away, it could also be used for hunting.",
+      "zh": "除此之外，它不仅能吓跑捕食者，也能用于狩猎。",
+      "note": "on top of that 用于补充进一步的好处。",
       "vocabs": [
         {
-          "word": "toolmaking changed over time",
-          "meaning": "工具制作随时间发生变化",
-          "example": "The display shows how toolmaking changed over time."
+          "word": "predators",
+          "meaning": "捕食者",
+          "example": "Many birds avoid predators."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 129000,
-      "endMs": 133000,
-      "en": "Evidence for controlled use of fire is a different question, with the timing still debated.",
-      "zh": "而有关受控用火的证据，则是另一个问题：出现的时间仍有争论。",
-      "note": "with 加名词和过去分词补充背景；still 表明问题还未定论。",
+      "startMs": 149580,
+      "endMs": 154800,
+      "en": "A torched wood or grassland provided small animals, nuts and tubers that were pre-roasted.",
+      "zh": "被火烧过的树林或草地提供了已经烤熟的小动物、坚果和块茎。",
+      "note": "tuber 是植物的块状地下茎；此处仅描述作者的历史叙述。",
       "vocabs": [
         {
-          "word": "with the timing still debated",
-          "meaning": "而时间仍有争论",
-          "example": "The opening was announced, with the timing still debated."
+          "word": "tubers",
+          "meaning": "块茎",
+          "example": "Potatoes are tubers."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 133000,
-      "endMs": 139000,
-      "en": "Cooking can make some foods easier to digest, but its precise role in human evolution is debated.",
-      "zh": "烹调能让一些食物更容易消化，不过它在人类演化中的具体作用仍有争论。",
-      "note": "digest 可指生理消化，也可比喻理解信息；some 限定这里所说的食物。",
+      "startMs": 155840,
+      "endMs": 161500,
+      "en": "From 300,000 years ago, most of the different human species lived in small hunter-gatherer societies.",
+      "zh": "从30万年前开始，大多数不同的人类物种生活在小型狩猎采集社会中。",
+      "note": "hunter-gatherer 作复合定语。",
       "vocabs": [
         {
-          "word": "easier to digest",
-          "meaning": "更容易消化；更容易理解",
-          "example": "The short summary made the report easier to digest."
+          "word": "hunter-gatherer",
+          "meaning": "狩猎采集者",
+          "example": "The museum explores hunter-gatherer societies."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 139000,
-      "endMs": 144000,
-      "en": "Fire provided warmth and light.",
-      "zh": "火曾提供温暖和光亮。",
-      "note": "provide 直接接所提供的东西；warmth 是 warm 的名词形式。",
+      "startMs": 162220,
+      "endMs": 168840,
+      "en": "They had fire, wood and stone tools, planned for the future, buried their dead, and had cultures of their own.",
+      "zh": "他们掌握了火、木制和石制工具，会为未来做计划、埋葬死者，并拥有自己的文化。",
+      "note": "并列动词展示多个行为；of their own 表示独有。",
       "vocabs": [
         {
-          "word": "provided warmth and light",
-          "meaning": "提供了温暖和光亮",
-          "example": "The sheltered room provided warmth and light."
+          "word": "of their own",
+          "meaning": "它们自己的",
+          "example": "The children created a game of their own."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 144000,
-      "endMs": 149000,
-      "en": "It could also alter how people interacted with their surroundings.",
-      "zh": "它还可能改变人与周围环境相处的方式。",
-      "note": "interact with 后接互动对象；could 在这里表示可能产生的作用。",
+      "startMs": 169320,
+      "endMs": 175880,
+      "en": "But most importantly, they spoke to each other, probably in a kind of proto-language less complex than ours.",
+      "zh": "但最重要的是，他们彼此交谈，可能使用的是一种比我们语言简单的原始语言。",
+      "note": "proto- 意为原初的、先驱的。",
       "vocabs": [
         {
-          "word": "interacted with their surroundings",
-          "meaning": "与周围环境相互作用",
-          "example": "The study examined how visitors interacted with their surroundings."
+          "word": "proto-language",
+          "meaning": "原始语言",
+          "example": "The theory proposes an early proto-language."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 149000,
-      "endMs": 155000,
-      "en": "Its uses and importance varied across communities and periods.",
-      "zh": "火的用途和重要程度，因社群和时期而异。",
-      "note": "vary across 既可比较不同群体，也可比较不同时间段。",
+      "startMs": 176620,
+      "endMs": 182220,
+      "en": "If we had a time machine, how far would we be able to go back, steal a few babies",
+      "zh": "如果我们有一台时间机器，我们能回到多远的过去，偷走几个婴儿",
+      "note": "虚拟条件句设置纯想象的思想实验；本句延续。",
       "vocabs": [
         {
-          "word": "varied across communities and periods",
-          "meaning": "因社群和时期而异",
-          "example": "Building styles varied across communities and periods."
+          "word": "time machine",
+          "meaning": "时间机器",
+          "example": "The novel features a time machine."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 155000,
-      "endMs": 162000,
-      "en": "For much of our species' history, people lived by hunting, gathering and other forms of foraging.",
-      "zh": "在人类历史的大部分时间里，人们靠狩猎、采集和其他觅食方式生活。",
-      "note": "live by 后接动名词时表示赖以维生的方式，不是在描述居住地点。",
+      "startMs": 182220,
+      "endMs": 186580,
+      "en": "and raise them today without anyone noticing that they're a bit different?",
+      "zh": "在今天抚养他们，而没有人察觉他们有些不同呢？",
+      "note": "without + 名词 + -ing 表示某情况没有发生。",
       "vocabs": [
         {
-          "word": "lived by",
-          "meaning": "靠……为生",
-          "example": "Her grandparents lived by selling pottery at the market."
+          "word": "raise",
+          "meaning": "抚养",
+          "example": "They raise their children in the city."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 162000,
-      "endMs": 169000,
-      "en": "Archaeology records tools, hearths and some burials, but such evidence varies by site and period.",
-      "zh": "考古记录中有工具、炉灶遗迹和一些墓葬，但不同地点和时期留下的证据并不一样。",
-      "note": "by 后接分类维度；此处以遗址和时期作为比较维度。",
+      "startMs": 187000,
+      "endMs": 188480,
+      "en": "There is much debate.",
+      "zh": "对此有很多争论。",
+      "note": "debate 在此用作不可数名词，指争议。",
       "vocabs": [
         {
-          "word": "varies by",
-          "meaning": "随……而异",
-          "example": "The bus fare varies by distance."
+          "word": "debate",
+          "meaning": "争论",
+          "example": "There is ongoing debate about the theory."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 169000,
-      "endMs": 176000,
-      "en": "Speech leaves no direct fossil record, so the evolution of language is difficult to date.",
-      "zh": "口语不会直接留下化石记录，因此很难确定语言是在什么时候演化出来的。",
-      "note": "record 在这里是整体证据；没有直接化石记录不等于没有任何间接线索。",
+      "startMs": 189260,
+      "endMs": 192880,
+      "en": "Anatomically modern humans emerged 200,000 years ago,",
+      "zh": "解剖学上的现代人类在20万年前出现，",
+      "note": "anatomically 强调身体结构层面，年代保留原片说法。",
       "vocabs": [
         {
-          "word": "fossil record",
-          "meaning": "化石记录",
-          "example": "The fossil record preserves clues to ancient forests."
+          "word": "Anatomically",
+          "meaning": "解剖学上",
+          "example": "The organs are anatomically similar."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 177000,
-      "endMs": 187000,
-      "en": "How far back do the roots of behavior we recognize today go?",
-      "zh": "我们今天熟悉的这些行为，最早能追溯到多久以前？",
-      "note": "far back 是时间上的久远，不是在询问实际路程。",
+      "startMs": 193140,
+      "endMs": 199280,
+      "en": "but probably 70,000 years is as far as we could travel back and still snatch a behaviourally modern human.",
+      "zh": "但我们大概最多只能回到7万年前，才能带回一个行为上属于现代人的人类。",
+      "note": "as far as 描述假想时间旅行的最大范围。",
       "vocabs": [
         {
-          "word": "How far back",
-          "meaning": "能追溯到多久以前",
-          "example": "How far back do the town's records go?"
+          "word": "behaviourally",
+          "meaning": "在行为方面",
+          "example": "The two groups are behaviourally distinct."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 187000,
-      "endMs": 189000,
-      "en": "Researchers disagree about how to interpret the evidence.",
-      "zh": "研究者对该如何解读这些证据有不同意见。",
-      "note": "about 引出有分歧的事项；后面也可以接 how 引导的间接疑问。",
+      "startMs": 200040,
+      "endMs": 208420,
+      "en": "Before that, the babies would probably lack a few crucial gene mutations necessary to build a brain with modern language and abstract thinking abilities.",
+      "zh": "在那之前，这些婴儿可能缺少几种关键基因突变，而这些突变对于形成具备现代语言和抽象思维能力的大脑是必要的。",
+      "note": "necessary to 是后置形容词短语；保留作者推测语气。",
       "vocabs": [
         {
-          "word": "disagree about",
-          "meaning": "对……看法不一",
-          "example": "The editors disagree about how to end the story."
+          "word": "abstract thinking",
+          "meaning": "抽象思维",
+          "example": "Mathematics develops abstract thinking."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 189000,
-      "endMs": 200000,
-      "en": "There is no single date when all behaviors used to define modern humans appeared.",
-      "zh": "用来界定现代人类的各种行为，并不是在同一个时间点全部出现的。",
-      "note": "used 是过去分词修饰 behaviors，不是表示过去习惯的 used to。",
+      "startMs": 209500,
+      "endMs": 214200,
+      "en": "At some point, around 50,000 years ago, there was an explosion in innovation.",
+      "zh": "在约5万年前的某个时期，创新出现了大爆发。",
+      "note": "explosion 在这里比喻快速增长。",
       "vocabs": [
         {
-          "word": "used to define",
-          "meaning": "用于界定",
-          "example": "The criteria used to define a rural area differ between surveys."
+          "word": "innovation",
+          "meaning": "创新",
+          "example": "Innovation changed the industry."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 200000,
-      "endMs": 209000,
-      "en": "Nor is there evidence for one sharp genetic boundary separating ancient people from modern language and thought.",
-      "zh": "也没有证据表明存在一道截然分明的遗传界线，把古代人与现代语言和思维隔开。",
-      "note": "nor 承接前一句否定，放句首时 be 动词移到 there 前面。",
+      "startMs": 214680,
+      "endMs": 218960,
+      "en": "Tools and weapons became more sophisticated, and culture became more complex,",
+      "zh": "工具和武器变得更加复杂精巧，文化也更加复杂，",
+      "note": "两个 became 构成并列结构，描述历史趋势。",
       "vocabs": [
         {
-          "word": "Nor is there evidence",
-          "meaning": "也没有证据",
-          "example": "The document has no signature, nor is there evidence that it was ever sent."
+          "word": "sophisticated",
+          "meaning": "精巧复杂的",
+          "example": "The instruments became more sophisticated."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 209000,
-      "endMs": 214000,
-      "en": "Researchers have found innovations from different dates and regions.",
-      "zh": "研究者发现，不同地方在不同时期出现了不同的创新。",
-      "note": "dates 在考古语境中指年代或测定出的时间，不必精确到某一天。",
+      "startMs": 219440,
+      "endMs": 228160,
+      "en": "because at this point, humans had a multipurpose brain and a more advanced language to communicate information with each other effectively and down to the last detail.",
+      "zh": "因为到了这个时期，人类拥有多用途的大脑和更高级的语言，能彼此高效地交流信息，细致到最后一个细节。",
+      "note": "down to the last detail 表示精确至细枝末节。",
       "vocabs": [
         {
-          "word": "different dates and regions",
-          "meaning": "不同年代和地区",
-          "example": "The museum displays coins from different dates and regions."
+          "word": "multipurpose",
+          "meaning": "多用途的",
+          "example": "They built a multipurpose room."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 214000,
-      "endMs": 228000,
-      "en": "Tools, artifacts and symbolic behavior changed in varied ways, rather than in one universal burst.",
-      "zh": "工具、人工制品和象征性行为各有各的变化，并不是到处都在同一时期突然发生转变。",
-      "note": "连接互相对照的解释；burst 在原句中比喻短期集中出现，并非物理爆发。",
+      "startMs": 228540,
+      "endMs": 234540,
+      "en": "This allowed much closer cooperation and is what really makes us different from any other creature on Earth.",
+      "zh": "这使得更密切的合作成为可能，也正是真正让我们区别于地球上其他任何生物的原因。",
+      "note": "what really makes us different 作表语。",
       "vocabs": [
         {
-          "word": "rather than",
-          "meaning": "而不是",
-          "example": "We chose to review the evidence rather than guess."
+          "word": "cooperation",
+          "meaning": "合作",
+          "example": "The project requires close cooperation."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 228000,
-      "endMs": 234000,
-      "en": "Complex communication and flexible cooperation helped people share information.",
-      "zh": "复杂的交流和灵活的协作，帮助人们共享信息。",
-      "note": "flexible 描述协作方式能随情况调整，并非指身体柔韧。",
+      "startMs": 235580,
+      "endMs": 242620,
+      "en": "Not our comparatively weak bodies and inferior senses, but the ability to cooperate flexibly in large groups,",
+      "zh": "不是我们相对虚弱的身体和较差的感官，而是在大型群体中灵活合作的能力，",
+      "note": "not A but B 表示否定 A、肯定 B。",
       "vocabs": [
         {
-          "word": "flexible cooperation",
-          "meaning": "灵活协作",
-          "example": "The festival depends on flexible cooperation between several teams."
+          "word": "flexibly",
+          "meaning": "灵活地",
+          "example": "The team must adapt flexibly."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 234000,
-      "endMs": 247000,
-      "en": "But cooperation also appears in other species, often in different forms.",
-      "zh": "不过，其他物种也会合作，只是形式往往不同。",
-      "note": "form 指表现方式；also 表明合作并非人类独有。",
+      "startMs": 243000,
+      "endMs": 247560,
+      "en": "unlike, for example, rigid beehives or intimate but tiny wolf packs.",
+      "zh": "与例如刻板的蜂群或关系紧密但很小的狼群不同。",
+      "note": "intimate 表示关系亲密；此处比较群体合作方式。",
       "vocabs": [
         {
-          "word": "in different forms",
-          "meaning": "以不同形式",
-          "example": "Support can come in different forms."
+          "word": "rigid",
+          "meaning": "刻板的",
+          "example": "The schedule is too rigid."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 247000,
-      "endMs": 254000,
-      "en": "Humans became especially effective at sharing and accumulating knowledge.",
-      "zh": "人类尤其擅长共享和积累知识。",
-      "note": "at 后接动名词表示能力或效果体现在哪项活动上。",
+      "startMs": 248200,
+      "endMs": 254160,
+      "en": "As our brain evolved, we became able to do something life had been unable to do up to this point.",
+      "zh": "随着大脑演化，我们开始能够做生命此前一直无法做到的事。",
+      "note": "up to this point 指截至这个阶段。",
       "vocabs": [
         {
-          "word": "especially effective at",
-          "meaning": "尤其擅长；做……尤其有效",
-          "example": "The guide is especially effective at explaining unfamiliar terms."
+          "word": "evolved",
+          "meaning": "演化",
+          "example": "The software evolved over several years."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 255000,
-      "endMs": 258000,
+      "startMs": 254660,
+      "endMs": 257260,
       "en": "One, expand knowledge quickly.",
-      "zh": "第一，迅速拓展知识。",
-      "note": "expand 表示扩大范围，在这里不是指把物体撑开；One 是列举标记。",
+      "zh": "第一，快速扩展知识。",
+      "note": "expand knowledge 指拓展知识范围。",
       "vocabs": [
         {
-          "word": "expand knowledge",
-          "meaning": "拓展知识",
-          "example": "Public lectures can expand knowledge of local history."
+          "word": "expand",
+          "meaning": "扩展",
+          "example": "Reading helps expand vocabulary."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 258000,
-      "endMs": 262000,
+      "startMs": 258060,
+      "endMs": 260920,
       "en": "Two, preserve the knowledge gained over generations.",
-      "zh": "第二，把一代代积累的知识保留下来。",
-      "note": "over 表示跨越一段时间；gained 修饰 knowledge。",
+      "zh": "第二，保存一代代积累的知识。",
+      "note": "gained over generations 是过去分词后置定语。",
       "vocabs": [
         {
-          "word": "over generations",
-          "meaning": "历经几代",
-          "example": "The recipe changed gradually over generations."
+          "word": "preserve",
+          "meaning": "保存",
+          "example": "Libraries preserve knowledge."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 262000,
-      "endMs": 267000,
+      "startMs": 260920,
+      "endMs": 265820,
       "en": "Three, build on past knowledge to gain even deeper insights.",
-      "zh": "第三，在已有知识的基础上获得更深入的见解。",
-      "note": "build on 在此是抽象用法，表示延续并利用已有成果。",
+      "zh": "第三，在过去的知识基础上建立新知识，获得更深的见解。",
+      "note": "build on 表示在已有基础上发展。",
       "vocabs": [
         {
-          "word": "build on past knowledge",
-          "meaning": "以已有知识为基础继续发展",
-          "example": "The new course lets students build on past knowledge instead of starting from scratch."
+          "word": "insights",
+          "meaning": "见解",
+          "example": "The research provided new insights."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 267000,
-      "endMs": 276000,
-      "en": "Social learning is not exclusive to humans, but humans pass on especially extensive bodies of knowledge and practice.",
-      "zh": "社会学习并非人类独有，但人类传承的知识和实践技能尤其丰富。",
-      "note": "pass on 强调把某物交给别人或传给后代；knowledge and practice 包括知识与实践经验。",
+      "startMs": 267120,
+      "endMs": 275500,
+      "en": "This seems daft, but until then, information had to be passed on from generation to generation, mostly through genetics, which is not efficient.",
+      "zh": "这听起来似乎很傻，但在那以前，信息主要必须通过遗传一代代传递，这是低效的。",
+      "note": "daft 是英式口语，意为愚笨或荒唐。",
       "vocabs": [
         {
-          "word": "pass on",
-          "meaning": "传下去；传授",
-          "example": "My aunt likes to pass on the recipes she learned as a child."
+          "word": "daft",
+          "meaning": "愚笨的，荒唐的",
+          "example": "It sounded like a daft idea."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 276000,
-      "endMs": 282000,
-      "en": "The archaeological record shows both continuity and changes over time.",
-      "zh": "考古记录既显示了延续，也显示了随时间发生的变化。",
-      "note": "both A and B 同时肯定两方面；continuity 指事物延续，并不排斥其他方面发生改变。",
+      "startMs": 276580,
+      "endMs": 281040,
+      "en": "Still, for the next 40,000 years, human life remained more or less the same.",
+      "zh": "然而，在接下来的4万年里，人类生活仍然大体相同。",
+      "note": "still 在句首表示然而、尽管如此。",
       "vocabs": [
         {
-          "word": "both continuity and changes",
-          "meaning": "既有延续也有变化",
-          "example": "The letters show both continuity and changes in the author's style."
+          "word": "more or less",
+          "meaning": "大体上",
+          "example": "The two designs are more or less the same."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 282000,
-      "endMs": 287000,
-      "en": "Life in many communities was organized differently from modern industrial societies.",
-      "zh": "不少早期社群组织生活的方式，与现代工业社会不同。",
-      "note": "differently 是副词，修饰 was organized；from 引出比较对象。",
+      "startMs": 281880,
+      "endMs": 286560,
+      "en": "There was little to build upon. Our ancestors were only one animal among many.",
+      "zh": "当时可用来继续发展的基础很少。我们的祖先只是众多动物中的一种。",
+      "note": "build upon 指在已有经验上继续发展。",
       "vocabs": [
         {
-          "word": "differently from",
-          "meaning": "与……的方式不同",
-          "example": "Our group approached the problem differently from the others."
+          "word": "build upon",
+          "meaning": "以……为基础发展",
+          "example": "We can build upon the existing research."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 287000,
-      "endMs": 291000,
-      "en": "The skyscraper is a metaphor for building on previous knowledge.",
-      "zh": "摩天大楼是个比喻，代表在以往的知识上继续累积。",
-      "note": "for 引出比喻所代表的概念，不是说现实中存在这座楼。",
+      "startMs": 287240,
+      "endMs": 290840,
+      "en": "Building a skyscraper without knowing what a house is, is hard.",
+      "zh": "连房子是什么都不知道，却要造摩天大楼，这很困难。",
+      "note": "第一个 is 属于 what a house is，第二个 is 是主句谓语。",
       "vocabs": [
         {
-          "word": "a metaphor for",
-          "meaning": "……的比喻",
-          "example": "The winding road is a metaphor for learning a new skill."
+          "word": "skyscraper",
+          "meaning": "摩天大楼",
+          "example": "A skyscraper towers above the street."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 291000,
-      "endMs": 297000,
-      "en": "Differences in technology are not evidence that earlier people were less capable.",
-      "zh": "技术有差异，并不能证明早期人类的能力更弱。",
-      "note": "that 引出所要判断的命题；evidence 通常是不可数名词。",
+      "startMs": 291460,
+      "endMs": 296660,
+      "en": "But while it's easy to be arrogant in our attitude to our ancestors, this would be ignorant.",
+      "zh": "但尽管我们很容易对祖先持傲慢态度，这却是无知的。",
+      "note": "while 引出让步，attitude to 表示对……的态度。",
       "vocabs": [
         {
-          "word": "are not evidence that",
-          "meaning": "并不能证明……",
-          "example": "Early delays are not evidence that the plan will fail."
+          "word": "arrogant",
+          "meaning": "傲慢的",
+          "example": "He sounded arrogant in the debate."
         }
       ]
     },
     {
       "id": 50,
       "startMs": 297000,
-      "endMs": 300000,
-      "en": "Ancient foragers developed skills adapted to their environments.",
-      "zh": "古代觅食者发展出了适应当地环境的技能。",
-      "note": "adapted to 修饰 skills，强调技能与实际生活环境相适应。",
+      "endMs": 300240,
+      "en": "Humans 50,000 years ago were survival specialists.",
+      "zh": "5万年前的人类是生存专家。",
+      "note": "specialists 表示在某方面具备专门技能的人。",
       "vocabs": [
         {
-          "word": "adapted to their environments",
-          "meaning": "适应各自的环境",
-          "example": "The teams developed routines adapted to their environments."
+          "word": "specialists",
+          "meaning": "专家",
+          "example": "The hospital employs several specialists."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 300000,
-      "endMs": 303000,
-      "en": "They had a detailed mental map of their territory.",
-      "zh": "他们脑海里有一份详细的活动区域地图。",
-      "note": "mental map 指脑海中对地点和相互位置的认识，不一定有画出来的地图。",
+      "startMs": 300820,
+      "endMs": 305560,
+      "en": "They had a detailed mental map of their territory, their senses were fine-tuned to the environment,",
+      "zh": "他们脑中有领地的详细地图，感官与环境高度适配，",
+      "note": "fine-tuned 表示细致调节到合适状态。",
       "vocabs": [
         {
-          "word": "a detailed mental map",
-          "meaning": "一份详细的心理地图",
-          "example": "After a month of walking to work, I had a detailed mental map of the neighborhood."
+          "word": "territory",
+          "meaning": "领地",
+          "example": "The animal defends its territory."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 303000,
-      "endMs": 306000,
-      "en": "They could observe and respond to local conditions.",
-      "zh": "他们能观察当地的情况，并作出相应调整。",
-      "note": "respond to 强调观察之后的回应；to 后接回应的对象。",
+      "startMs": 306160,
+      "endMs": 309920,
+      "en": "they knew and memorized a great amount of information about plants and animals.",
+      "zh": "他们熟悉并记住了大量关于动植物的信息。",
+      "note": "a great amount of 修饰不可数名词。",
       "vocabs": [
         {
-          "word": "respond to local conditions",
-          "meaning": "根据当地情况作出反应",
-          "example": "Local growers respond to local conditions rather than following the same calendar everywhere."
+          "word": "memorized",
+          "meaning": "记住了",
+          "example": "She memorized the route."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 306000,
-      "endMs": 310000,
-      "en": "They accumulated detailed knowledge of plants and animals.",
-      "zh": "他们积累了关于植物和动物的丰富细致的知识。",
-      "note": "accumulated 暗示知识经长期逐步汇集，并非一次性获得。",
+      "startMs": 310640,
+      "endMs": 316160,
+      "en": "They could make complicated tools that required years of careful training and very fine motor skills.",
+      "zh": "他们能制造复杂的工具，这需要多年的认真训练以及极为精细的运动技能。",
+      "note": "fine motor skills 指细微、精确的身体动作能力。",
       "vocabs": [
         {
-          "word": "accumulated detailed knowledge",
-          "meaning": "积累了细致的知识",
-          "example": "The archivist accumulated detailed knowledge of the city's old maps."
+          "word": "fine motor skills",
+          "meaning": "精细运动技能",
+          "example": "Drawing exercises develop fine motor skills."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 310000,
-      "endMs": 316000,
-      "en": "Making some tools required practice and skill.",
-      "zh": "制作有些工具需要练习和技巧。",
-      "note": "required 是 require 的过去式，这里说明把事情做好所需的条件。",
+      "startMs": 316680,
+      "endMs": 324080,
+      "en": "Their bodies compared to our athletes today, just because of their daily routines, and they lived a rich social life within their tribe.",
+      "zh": "仅凭日常生活，他们的身体就能比得上今天的运动员；他们在部落中还有丰富的社交生活。",
+      "note": "compared to 在这里表示可与……相比。",
       "vocabs": [
         {
-          "word": "required practice and skill",
-          "meaning": "需要练习和技巧",
-          "example": "Playing that duet required practice and skill."
+          "word": "daily routines",
+          "meaning": "日常活动",
+          "example": "Daily routines can vary between people."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 316000,
-      "endMs": 321000,
-      "en": "Daily activity could be physically demanding,",
-      "zh": "日常活动可能很耗体力，",
-      "note": "physically 限定是在体力上有要求；mentally demanding 则指费脑力。",
+      "startMs": 324900,
+      "endMs": 332280,
+      "en": "Survival required so many skills that the average brain volume of early modern humans might even have been bigger than it is today.",
+      "zh": "生存需要如此多的技能，早期现代人类的平均脑容量甚至可能比今天更大。",
+      "note": "so...that 表示程度和结果，might 保留推测语气。",
       "vocabs": [
         {
-          "word": "physically demanding",
-          "meaning": "耗体力的",
-          "example": "Moving books to the top floor was physically demanding."
+          "word": "brain volume",
+          "meaning": "脑容量",
+          "example": "The study measured brain volume."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 321000,
-      "endMs": 324000,
-      "en": "and social life was important.",
-      "zh": "而社会交往也很重要。",
-      "note": "social life 指与他人的交往，不专指参加聚会。",
+      "startMs": 332660,
+      "endMs": 338240,
+      "en": "As a group we know more today, but as individuals, our ancestors were superior to us.",
+      "zh": "作为群体，今天的我们知道得更多；但作为个体，我们的祖先比我们更优秀。",
+      "note": "superior to 使用 to 而非 than，作者着重于生存技能对比。",
       "vocabs": [
         {
-          "word": "social life",
-          "meaning": "社交生活；社会交往",
-          "example": "The community choir became a big part of her social life."
+          "word": "superior to",
+          "meaning": "优于",
+          "example": "The new method is superior to the old one."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 324000,
-      "endMs": 332000,
-      "en": "Brain volume does not allow a simple comparison of abilities across populations or periods.",
-      "zh": "不能只凭脑容量，就简单比较不同人群或不同时期人们的能力。",
-      "note": "comparison of 后接比较的内容；across 在本句中指出比较跨越哪些群体或时期。",
+      "startMs": 339200,
+      "endMs": 344500,
+      "en": "But then, around 12,000 years ago in multiple locations, humans developed agriculture.",
+      "zh": "但随后，在约1.2万年前，人类在多个地方发展出农业。",
+      "note": "multiple locations 表示不止一个地点。",
       "vocabs": [
         {
-          "word": "a simple comparison",
-          "meaning": "简单的比较",
-          "example": "A simple comparison of ticket prices leaves out booking fees."
+          "word": "agriculture",
+          "meaning": "农业",
+          "example": "Agriculture transformed many societies."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 332000,
-      "endMs": 338000,
-      "en": "Earlier and present-day people developed different skills for different circumstances.",
-      "zh": "过去和今天的人们，在不同环境中发展出了不同的技能。",
-      "note": "for 在这里表示适用情境，不是在给不同环境中的人排高下。",
+      "startMs": 345420,
+      "endMs": 346920,
+      "en": "Everything changed very quickly.",
+      "zh": "一切迅速发生了变化。",
+      "note": "everything 作主语，谓语为单数。",
       "vocabs": [
         {
-          "word": "for different circumstances",
-          "meaning": "为了适应不同情境",
-          "example": "We keep two seating plans for different circumstances."
+          "word": "changed",
+          "meaning": "改变了",
+          "example": "The situation changed overnight."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 338000,
-      "endMs": 344000,
-      "en": "Starting around 12,000 years ago, farming developed in multiple parts of the world at different times.",
-      "zh": "大约从一万两千年前起，世界多地先后发展出了农业。",
-      "note": "和 in multiple parts 并用时，分别交代时间和地点都不相同。",
+      "startMs": 347460,
+      "endMs": 354180,
+      "en": "Before, survival as a hunter and forager required superb physical and mental abilities in all fields from everybody.",
+      "zh": "以前，以狩猎采集者的身份生存，需要每个人都在各个领域拥有卓越的身体和心智能力。",
+      "note": "superb 是强调出色的形容词。",
       "vocabs": [
         {
-          "word": "at different times",
-          "meaning": "在不同时间；先后",
-          "example": "The two cafés open at different times."
+          "word": "forager",
+          "meaning": "采集者",
+          "example": "A forager searches for wild food."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 344000,
-      "endMs": 347000,
-      "en": "This led to major changes, often over many generations.",
-      "zh": "这带来了重大变化，往往历经许多代人。",
-      "note": "over 表示变化贯穿一段时间，而不是在某个时间点发生。",
+      "startMs": 354940,
+      "endMs": 361160,
+      "en": "With the rise of the agricultural age, individuals could increasingly rely on the skills of others for survival.",
+      "zh": "随着农业时代的兴起，个体越来越可以依靠其他人的技能来维持生存。",
+      "note": "rely on 表示依靠。",
       "vocabs": [
         {
-          "word": "over many generations",
-          "meaning": "历经许多代人",
-          "example": "The song changed over many generations."
+          "word": "increasingly",
+          "meaning": "日益，越来越",
+          "example": "We are increasingly dependent on technology."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 347000,
-      "endMs": 354000,
-      "en": "Foraging and farming both require knowledge and cooperation.",
-      "zh": "采集狩猎和农耕都需要知识和协作。",
-      "note": "both 放在 require 前，表明两种生活方式共享这一点。",
+      "startMs": 362000,
+      "endMs": 363940,
+      "en": "This meant that some of them could specialize.",
+      "zh": "这意味着其中一些人可以进行专业分工。",
+      "note": "specialize 指专注并掌握某个领域。",
       "vocabs": [
         {
-          "word": "require knowledge and cooperation",
-          "meaning": "需要知识和协作",
-          "example": "Group projects require knowledge and cooperation."
+          "word": "specialize",
+          "meaning": "专门从事",
+          "example": "Some doctors specialize in pediatrics."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 354000,
-      "endMs": 361000,
-      "en": "In some agricultural communities, more people could rely on others to provide part of their food.",
-      "zh": "在一些农业社群里，更多人可以依靠别人供应一部分食物。",
-      "note": "rely on someone to do something 表示指望某人完成一件事。",
+      "startMs": 364480,
+      "endMs": 369800,
+      "en": "Maybe they worked on better tools. Maybe they took time to breed more resistant crops or better livestock.",
+      "zh": "也许他们着手改良工具，也许他们花时间培育更抗逆的作物或更好的牲畜。",
+      "note": "重复 maybe 列举可能发生的分工。",
       "vocabs": [
         {
-          "word": "rely on others",
-          "meaning": "依靠别人",
-          "example": "I sometimes rely on others to take notes during meetings."
+          "word": "livestock",
+          "meaning": "牲畜",
+          "example": "The farm raises livestock."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 361000,
-      "endMs": 364000,
-      "en": "That helped support a greater range of specialized occupations.",
-      "zh": "这有助于让更多种专门职业得以发展。",
-      "note": "specialized 强调职业有专门分工，并不暗示比其他职业更重要。",
+      "startMs": 370360,
+      "endMs": 371940,
+      "en": "Maybe they started inventing things.",
+      "zh": "也许他们开始发明东西。",
+      "note": "start doing 表示开始某种活动。",
       "vocabs": [
         {
-          "word": "specialized occupations",
-          "meaning": "专门职业",
-          "example": "The museum profiles specialized occupations in theater production."
+          "word": "inventing",
+          "meaning": "发明",
+          "example": "She enjoys inventing useful devices."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 364000,
-      "endMs": 366000,
-      "en": "Maybe they worked on better tools.",
-      "zh": "也许他们把精力用在改进工具上。",
-      "note": "work on 的宾语可以是项目、作品或希望改善的事物。",
+      "startMs": 373100,
+      "endMs": 377140,
+      "en": "As farming got more and more efficient, what we call civilization began.",
+      "zh": "随着农业越来越高效，我们所说的文明开始形成。",
+      "note": "what we call civilization 是名词性从句作主语。",
       "vocabs": [
         {
-          "word": "worked on",
-          "meaning": "着手做；努力改进",
-          "example": "She worked on the final chapter all morning."
+          "word": "civilization",
+          "meaning": "文明",
+          "example": "The river supported an ancient civilization."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 366000,
-      "endMs": 370000,
-      "en": "Maybe they took time to breed more resistant crops or better livestock.",
-      "zh": "也许他们花时间培育抗性更强的作物，或改良家畜。",
-      "note": "take time to do 在这里强调专门留出时间；Maybe 表明这是对过去情形的推测。",
+      "startMs": 378020,
+      "endMs": 384420,
+      "en": "Agriculture gave us a reliable and predictable food source, which allowed humans to hoard food on a large scale for the first time,",
+      "zh": "农业为我们提供了可靠、可预测的食物来源，使人类第一次能大规模储备食物，",
+      "note": "hoard 表示大量储藏。",
       "vocabs": [
         {
-          "word": "took time to",
-          "meaning": "花时间去做",
-          "example": "He took time to thank each volunteer."
+          "word": "predictable",
+          "meaning": "可预测的",
+          "example": "The process becomes more predictable."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 370000,
-      "endMs": 372000,
-      "en": "Maybe they started inventing things.",
-      "zh": "也许他们开始搞发明。",
-      "note": "start doing 表示开始做某事；things 在这里不限定具体发明。",
+      "startMs": 384920,
+      "endMs": 387020,
+      "en": "which is much easier to do with grains than meat.",
+      "zh": "与肉类相比，谷物更容易这样储藏。",
+      "note": "which 回指大规模储备粮食。",
       "vocabs": [
         {
-          "word": "started inventing things",
-          "meaning": "开始发明东西",
-          "example": "The characters started inventing things when their old toys broke."
+          "word": "grains",
+          "meaning": "谷物",
+          "example": "The recipe uses whole grains."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 372000,
-      "endMs": 377000,
-      "en": "Agriculture helped support large settlements, but civilization did not follow the same path everywhere.",
-      "zh": "农业有助于支撑大型聚落，但不同地方的文明并没有走上同一条道路。",
-      "note": "path 可比喻发展过程；but 表明前半句不是在宣称农业必然带来同一结果。",
+      "startMs": 387980,
+      "endMs": 392440,
+      "en": "The food stock required protection, which led to communities living together in tighter spaces.",
+      "zh": "食物储备需要保护，这促使社区的人们居住在更加紧密的空间中。",
+      "note": "lead to + 名词或 -ing 表示导致。",
       "vocabs": [
         {
-          "word": "follow the same path",
-          "meaning": "走上相同的道路",
-          "example": "The two musicians did not follow the same path after college."
+          "word": "food stock",
+          "meaning": "食物储备",
+          "example": "The community maintained a food stock."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 377000,
-      "endMs": 384000,
-      "en": "In some places, farming made it possible to store food in larger quantities.",
-      "zh": "有些地方因为有了农耕，能够储存更多食物。",
-      "note": "quantity 强调数量；larger 是比较级，不给出具体增量。",
+      "startMs": 393040,
+      "endMs": 397040,
+      "en": "First, early defense structures were built. The need for organization grew.",
+      "zh": "首先，早期防御设施被建造起来，对组织管理的需求增长了。",
+      "note": "were built 是过去时被动语态。",
       "vocabs": [
         {
-          "word": "in larger quantities",
-          "meaning": "以更大的量；更多地",
-          "example": "The bakery orders flour in larger quantities around the holidays."
+          "word": "organization",
+          "meaning": "组织管理",
+          "example": "The event required careful organization."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 384000,
-      "endMs": 387000,
-      "en": "Dried grain can keep for longer than many fresh foods.",
-      "zh": "干燥的谷物比许多新鲜食物更耐存放。",
-      "note": "这里 keep 是不及物动词，主语是可以保持可用状态的东西。",
+      "startMs": 397820,
+      "endMs": 400860,
+      "en": "The more organized we got, the faster things became efficient.",
+      "zh": "我们组织得越好，事物变得高效的速度就越快。",
+      "note": "the more..., the faster... 是递进比较结构。",
       "vocabs": [
         {
-          "word": "keep for longer",
-          "meaning": "能保存更久",
-          "example": "These flowers keep for longer than the ones we bought last week."
+          "word": "organized",
+          "meaning": "有组织的",
+          "example": "The team became better organized."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 387000,
-      "endMs": 392000,
-      "en": "Surplus could support larger settlements, but security, trade and institutions also mattered.",
-      "zh": "粮食有富余，就可能支撑更大的聚落，但安全、贸易和制度也很重要。",
-      "note": "matter 作动词表示有影响；also 把这些因素和前文的粮食富余并列。",
+      "startMs": 401520,
+      "endMs": 406880,
+      "en": "Villages became cities. Cities became kingdoms. Kingdoms became empires.",
+      "zh": "村庄成为城市，城市成为王国，王国成为帝国。",
+      "note": "顶真式重复强调社会规模递进的概括。",
       "vocabs": [
         {
-          "word": "also mattered",
-          "meaning": "也很重要",
-          "example": "The location was convenient, but the opening hours also mattered."
+          "word": "empires",
+          "meaning": "帝国",
+          "example": "The book describes ancient empires."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 392000,
-      "endMs": 395000,
-      "en": "Some communities built defenses.",
-      "zh": "有些社群修建了防御设施。",
-      "note": "some 表示一部分，不把同一做法套用到所有社群。",
+      "startMs": 408480,
+      "endMs": 413640,
+      "en": "Connections between humans exploded, which led to opportunities to exchange knowledge.",
+      "zh": "人类之间的联系爆炸式增加，带来了交换知识的机会。",
+      "note": "explode 比喻增长迅速。",
       "vocabs": [
         {
-          "word": "Some communities",
-          "meaning": "一些社群",
-          "example": "Some communities run their own libraries."
+          "word": "exchange knowledge",
+          "meaning": "交流知识",
+          "example": "The workshop helps researchers exchange knowledge."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 395000,
-      "endMs": 397000,
-      "en": "Larger settlements brought new forms of organization.",
-      "zh": "较大的聚落带来了新的组织形式。",
-      "note": "forms of 表示不同类型，organization 在这里指组织方式。",
+      "startMs": 414160,
+      "endMs": 415920,
+      "en": "Progress became exponential.",
+      "zh": "进步变得呈指数式增长。",
+      "note": "exponential 表达以倍数或极快方式增长的形象说法。",
       "vocabs": [
         {
-          "word": "new forms of organization",
-          "meaning": "新的组织形式",
-          "example": "The project encouraged new forms of organization."
+          "word": "exponential",
+          "meaning": "指数式的",
+          "example": "The graph shows exponential growth."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 397000,
-      "endMs": 401000,
-      "en": "That could change how people worked and shared resources.",
-      "zh": "这可能改变人们工作和共享资源的方式。",
-      "note": "shared 在这里是动词过去式，与 worked 并列。",
+      "startMs": 417060,
+      "endMs": 420140,
+      "en": "About 500 years ago, the scientific revolution began.",
+      "zh": "大约500年前，科学革命开始了。",
+      "note": "scientific revolution 是历史上的科学变革时期。",
       "vocabs": [
         {
-          "word": "shared resources",
-          "meaning": "共享资源",
-          "example": "The two groups shared resources during the workshop."
+          "word": "scientific revolution",
+          "meaning": "科学革命",
+          "example": "The scientific revolution changed intellectual life."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 401000,
-      "endMs": 403000,
-      "en": "Some villages grew into cities.",
-      "zh": "一些村落逐渐发展成城市。",
-      "note": "grow into 强调逐步变成；some 并不涵盖所有村落。",
+      "startMs": 420660,
+      "endMs": 426740,
+      "en": "Mathematics, physics, astronomy, biology and chemistry transformed everything we thought we knew.",
+      "zh": "数学、物理学、天文学、生物学和化学改变了我们原以为知道的一切。",
+      "note": "everything 后的 we thought we knew 是定语从句。",
       "vocabs": [
         {
-          "word": "grew into cities",
-          "meaning": "发展成城市",
-          "example": "Over time, several trading centers grew into cities."
+          "word": "transformed",
+          "meaning": "改变了",
+          "example": "The invention transformed communication."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 403000,
-      "endMs": 405000,
-      "en": "Some cities became centers of kingdoms.",
-      "zh": "一些城市成为王国的中心。",
-      "note": "centers of 说明在更大范围内发挥核心作用，并非单指地理中心。",
+      "startMs": 427420,
+      "endMs": 432100,
+      "en": "The Industrial Revolution followed soon after, laying the foundation for the modern world.",
+      "zh": "工业革命不久后接踵而至，为现代世界奠定了基础。",
+      "note": "lay the foundation for 表示为……奠基。",
       "vocabs": [
         {
-          "word": "centers of kingdoms",
-          "meaning": "王国的中心",
-          "example": "The atlas marks several former centers of kingdoms."
+          "word": "foundation",
+          "meaning": "基础",
+          "example": "The course provides a solid foundation."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 405000,
-      "endMs": 408000,
-      "en": "Some kingdoms expanded into empires.",
-      "zh": "一些王国扩大为帝国。",
-      "note": "expand into 表示范围扩大并成为另一种规模，原句只作历史概述。",
+      "startMs": 432720,
+      "endMs": 439620,
+      "en": "As our overall efficiency grew exponentially, more people could spend their lifetime contributing to the progress of humanity.",
+      "zh": "随着整体效率呈指数式增长，更多人能够用自己的一生来推动人类进步。",
+      "note": "spend time doing 表示花时间做某事。",
       "vocabs": [
         {
-          "word": "expanded into empires",
-          "meaning": "扩大为帝国",
-          "example": "The chapter compares kingdoms that expanded into empires."
+          "word": "contributing",
+          "meaning": "做出贡献",
+          "example": "Volunteers are contributing to the project."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 408000,
-      "endMs": 414000,
-      "en": "Trade and other connections made it easier for knowledge to circulate.",
-      "zh": "贸易和其他往来，让知识更容易传播。",
-      "note": "circulate 作不及物动词，可形容知识在不同人之间流通。",
+      "startMs": 440580,
+      "endMs": 449400,
+      "en": "Revolutions kept happening. The invention of the computer, its evolution into a medium we all use on a daily basis, and the rise of the internet shaped our world.",
+      "zh": "革命不断发生。计算机的发明、它演变成我们日常使用的媒介，以及互联网的兴起，塑造了我们的世界。",
+      "note": "三个名词短语并列作 shaped 的主语。",
       "vocabs": [
         {
-          "word": "for knowledge to circulate",
-          "meaning": "让知识传播",
-          "example": "The meetings created more opportunities for knowledge to circulate."
+          "word": "on a daily basis",
+          "meaning": "每天",
+          "example": "We use the system on a daily basis."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 414000,
-      "endMs": 417000,
-      "en": "The pace and effects of change varied across periods and places.",
-      "zh": "变化的速度和影响因时期和地区而异。",
-      "note": "vary across 表示在不同范围内并不一致，体现地域和时间差异。",
+      "startMs": 450300,
+      "endMs": 452800,
+      "en": "It's hard to grasp how fast all of that happened.",
+      "zh": "很难理解这一切发生得有多快。",
+      "note": "grasp 指理解抽象概念。",
       "vocabs": [
         {
-          "word": "varied across periods and places",
-          "meaning": "因时期和地区而异",
-          "example": "The styles varied across periods and places."
+          "word": "grasp",
+          "meaning": "理解",
+          "example": "It takes time to grasp the concept."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 417000,
-      "endMs": 420000,
-      "en": "The term Scientific Revolution usually describes certain early modern changes in Europe.",
-      "zh": "“科学革命”通常指近代早期欧洲的某些变化。",
-      "note": "certain 限定为某些变化；这里说明术语惯用范围，不否认其他地区的贡献。",
+      "startMs": 453320,
+      "endMs": 458540,
+      "en": "It's been about 125,000 generations since the emergence of the first human species.",
+      "zh": "自最早的人类物种出现以来，大约过去了12.5万代。",
+      "note": "since 引出完成时的起点；数字为原作者估算。",
       "vocabs": [
         {
-          "word": "certain early modern changes",
-          "meaning": "近代早期的某些变化",
-          "example": "The exhibition explores certain early modern changes."
+          "word": "emergence",
+          "meaning": "出现，兴起",
+          "example": "The emergence of new ideas changed the field."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 420000,
-      "endMs": 424000,
-      "en": "Research in mathematics, physics, astronomy, biology and chemistry",
-      "zh": "数学、物理学、天文学、生物学和化学方面的研究，",
-      "note": "research in 后加学科表示研究领域，谓语在下一条。",
+      "startMs": 459420,
+      "endMs": 464440,
+      "en": "About 7,500 generations since the physiologically modern humans saw the light of day.",
+      "zh": "自生理上属于现代的人类诞生以来，大约过去了7500代。",
+      "note": "see the light of day 比喻诞生或问世。",
       "vocabs": [
         {
-          "word": "Research in mathematics",
-          "meaning": "数学研究",
-          "example": "Research in mathematics can begin with a simple pattern."
+          "word": "physiologically",
+          "meaning": "在生理上",
+          "example": "The species are physiologically different."
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 424000,
-      "endMs": 427000,
-      "en": "drew on ideas from different periods and intellectual traditions.",
-      "zh": "吸收了不同时代和知识传统中的思想。",
-      "note": "draw on 指借鉴或利用已有材料；drew 是过去式。",
+      "startMs": 465440,
+      "endMs": 468940,
+      "en": "500 generations ago, what we call civilization began.",
+      "zh": "500代以前，我们所说的文明开始了。",
+      "note": "what we call civilization 是主语从句。",
       "vocabs": [
         {
-          "word": "drew on ideas",
-          "meaning": "借鉴了思想",
-          "example": "The team drew on ideas from earlier workshops."
+          "word": "generations",
+          "meaning": "代",
+          "example": "The house has stood for generations."
         }
       ]
     },
     {
       "id": 82,
-      "startMs": 427000,
-      "endMs": 433000,
-      "en": "Industrialization followed and reshaped economies and daily life.",
-      "zh": "此后，工业化重塑了经济和日常生活。",
-      "note": "reshape 比 change 更强调改变整体结构或方式。",
+      "startMs": 468940,
+      "endMs": 477200,
+      "en": "20 generations ago, we learned how to do science, and the internet became available to most people only one generation ago.",
+      "zh": "20代以前，我们学会了如何做科学研究，而仅仅一代以前，互联网才普及到大多数人。",
+      "note": "became available to 表示开始可供某人使用；代数是视频的概括。",
       "vocabs": [
         {
-          "word": "reshaped economies and daily life",
-          "meaning": "重塑了经济和日常生活",
-          "example": "The documentary asks how railways reshaped economies and daily life."
+          "word": "available",
+          "meaning": "可获得的",
+          "example": "The service is available to everyone."
         }
       ]
     },
     {
       "id": 83,
-      "startMs": 433000,
-      "endMs": 440000,
-      "en": "New forms of work and learning expanded, though benefits were uneven.",
-      "zh": "新的工作和学习方式逐步普及，但益处并不均等。",
-      "note": "though 表让步；uneven 指各群体的所得可能不同。",
+      "startMs": 478180,
+      "endMs": 482480,
+      "en": "Today, we live in the most prosperous age humanity has ever experienced.",
+      "zh": "今天，我们生活在人类有史以来最繁荣的时代。",
+      "note": "最高级加 ever experienced，强调作者对历史的比较。",
       "vocabs": [
         {
-          "word": "though benefits were uneven",
-          "meaning": "尽管益处分布不均",
-          "example": "Demand increased, though benefits were uneven."
+          "word": "prosperous",
+          "meaning": "繁荣的",
+          "example": "The town enjoyed a prosperous period."
         }
       ]
     },
     {
       "id": 84,
-      "startMs": 440000,
-      "endMs": 442000,
-      "en": "Revolutions kept happening.",
-      "zh": "重大的变革还在不断发生。",
-      "note": "keep 加动名词表示持续或反复；这里与下文的技术变化衔接。",
+      "startMs": 482840,
+      "endMs": 491840,
+      "en": "We have transformed this planet, from the composition of its atmosphere to large-scale changes in its landscape, and also in terms of the other animals in existence.",
+      "zh": "我们改变了这颗星球，从大气的成分到地貌的大规模变化，也改变了其他现存动物的状况。",
+      "note": "in terms of 表示从某个方面而言。",
       "vocabs": [
         {
-          "word": "Revolutions kept happening",
-          "meaning": "变革相继发生",
-          "example": "In the historian's account, revolutions kept happening."
+          "word": "composition",
+          "meaning": "构成，成分",
+          "example": "The analysis revealed the composition of the rock."
         }
       ]
     },
     {
       "id": 85,
-      "startMs": 442000,
-      "endMs": 447000,
-      "en": "The invention of the computer, its evolution into a medium we all use on a daily basis,",
-      "zh": "计算机从被发明，到演变为我们每天使用的媒介，",
-      "note": "on a daily basis 大致等于 daily；本句主语还包括下一条的互联网兴起。",
+      "startMs": 492700,
+      "endMs": 497280,
+      "en": "We light up the night with artificial stars and put people in a metal box in the sky.",
+      "zh": "我们用人造星星照亮夜晚，把人送进天空中的金属盒。",
+      "note": "artificial stars 和 metal box 是作者的形象比喻。",
       "vocabs": [
         {
-          "word": "on a daily basis",
-          "meaning": "每天；日常地",
-          "example": "The service is used on a daily basis."
+          "word": "light up",
+          "meaning": "照亮",
+          "example": "Lanterns light up the square."
         }
       ]
     },
     {
       "id": 86,
-      "startMs": 447000,
-      "endMs": 450000,
-      "en": "and the rise of the Internet shaped our world.",
-      "zh": "再加上互联网的兴起，共同塑造了我们的世界。",
-      "note": "rise 在这里指逐渐发展和普及，不表示某个单一日期。",
+      "startMs": 497280,
+      "endMs": 499220,
+      "en": "Some have even walked on our moon.",
+      "zh": "有些人甚至在我们的月球上行走过。",
+      "note": "have walked 是现在完成时，强调历史经验。",
       "vocabs": [
         {
-          "word": "the rise of the Internet",
-          "meaning": "互联网的兴起",
-          "example": "The book explores the rise of the Internet."
+          "word": "walked",
+          "meaning": "行走过",
+          "example": "They walked across the bridge."
         }
       ]
     },
     {
       "id": 87,
-      "startMs": 450000,
-      "endMs": 453000,
-      "en": "It's hard to grasp how fast all of that happened.",
-      "zh": "这一切发展得有多快，很难想象。",
-      "note": "grasp 从“抓住”引申为理解；how fast 引出不易把握的内容。",
+      "startMs": 499700,
+      "endMs": 501080,
+      "en": "We put robots on other planets.",
+      "zh": "我们把机器人送上了其他行星。",
+      "note": "put ... on 表示将某物放置于某处。",
       "vocabs": [
         {
-          "word": "hard to grasp",
-          "meaning": "难以理解或想象",
-          "example": "The scale of the stadium is hard to grasp from a photo."
+          "word": "robots",
+          "meaning": "机器人",
+          "example": "Robots explore difficult environments."
         }
       ]
     },
     {
       "id": 88,
-      "startMs": 453000,
-      "endMs": 459000,
-      "en": "Counting generations helps illustrate how large the timescale is,",
-      "zh": "按世代数来计算，有助于直观理解这段时间有多长，",
-      "note": "动名词短语作主语；按代换算是帮助理解的方式，不给出固定的代长。",
+      "startMs": 501580,
+      "endMs": 505180,
+      "en": "We've looked deep into the past of the universe with mechanical eyes.",
+      "zh": "我们用机械眼深入窥探了宇宙的过去。",
+      "note": "mechanical eyes 比喻望远镜等观测设备。",
       "vocabs": [
         {
-          "word": "Counting generations",
-          "meaning": "按世代数计算",
-          "example": "Counting generations makes the family timeline easier to follow."
+          "word": "mechanical",
+          "meaning": "机械的",
+          "example": "The engineer designed a mechanical arm."
         }
       ]
     },
     {
       "id": 89,
-      "startMs": 459000,
-      "endMs": 465000,
-      "en": "but the numbers depend on the dates and generation lengths used.",
-      "zh": "但结果取决于所选的起止日期和每代按多长时间计算。",
-      "note": "used 是后置过去分词；数字随选用的日期和代长而变。",
+      "startMs": 505660,
+      "endMs": 510040,
+      "en": "Our knowledge and our way of acquiring and storing more of it has exploded.",
+      "zh": "我们的知识以及获取和储存更多知识的方式，都出现了爆炸式增长。",
+      "note": "acquire 指获取；has 的搭配保留原音口语。",
       "vocabs": [
         {
-          "word": "the dates and generation lengths used",
-          "meaning": "所采用的日期和代际长度",
-          "example": "The estimate changes with the dates and generation lengths used."
+          "word": "acquiring",
+          "meaning": "获取",
+          "example": "She is acquiring new skills."
         }
       ]
     },
     {
       "id": 90,
-      "startMs": 465000,
-      "endMs": 469000,
-      "en": "Large settlements and states appeared relatively late in human history.",
-      "zh": "大型聚落和国家在人类历史上出现得相对晚。",
-      "note": "relatively 表明早晚取决于比较的时间尺度。",
+      "startMs": 510520,
+      "endMs": 515240,
+      "en": "The average high school student today knows more about the universe than a scholar a few centuries ago.",
+      "zh": "今天的普通高中生比几百年前的学者了解更多宇宙知识。",
+      "note": "than 后省略重复的动词内容。",
       "vocabs": [
         {
-          "word": "relatively late",
-          "meaning": "相对较晚",
-          "example": "The station opened relatively late in the town's history."
+          "word": "scholar",
+          "meaning": "学者",
+          "example": "The scholar studies ancient texts."
         }
       ]
     },
     {
       "id": 91,
-      "startMs": 469000,
-      "endMs": 473000,
-      "en": "People built systems of knowledge long before the emergence of modern scientific institutions.",
-      "zh": "早在现代科研机构出现之前，人们就建立了知识体系。",
-      "note": "emergence 是名词，与表示事物开始出现的 emerge 同源。",
+      "startMs": 515860,
+      "endMs": 519920,
+      "en": "Humans dominate this planet, even if our rule is very fragile.",
+      "zh": "人类主宰这颗星球，即便我们的统治十分脆弱。",
+      "note": "even if 引出让步。",
       "vocabs": [
         {
-          "word": "long before the emergence of",
-          "meaning": "远早于……的出现",
-          "example": "People traded along the river long before the emergence of rail travel."
+          "word": "fragile",
+          "meaning": "脆弱的",
+          "example": "The glass is extremely fragile."
         }
       ]
     },
     {
       "id": 92,
-      "startMs": 473000,
-      "endMs": 477000,
-      "en": "Widespread internet access is much more recent and is still uneven.",
-      "zh": "互联网的大范围普及则晚得多，而且至今并不均衡。",
-      "note": "still 表示某种状态持续；uneven 可描述分布不均，而不只是表面不平。",
+      "startMs": 521100,
+      "endMs": 525480,
+      "en": "We are still not that different from our ancestors 70,000 years ago,",
+      "zh": "我们仍与7万年前的祖先没有那么大的差别，",
+      "note": "not that different 表示没有那么不同。",
       "vocabs": [
         {
-          "word": "is still uneven",
-          "meaning": "仍不均衡",
-          "example": "Bus coverage is still uneven across the county."
+          "word": "ancestors",
+          "meaning": "祖先",
+          "example": "The fossils belonged to our distant ancestors."
         }
       ]
     },
     {
       "id": 93,
-      "startMs": 477000,
-      "endMs": 482000,
-      "en": "Many indicators of material well-being have improved over time, but the gains are not universal.",
-      "zh": "随着时间推移，许多衡量物质生活水平的指标有所改善，但并非人人都受益。",
-      "note": "gains 指取得的改善；not universal 不等于否认确实有改善。",
+      "startMs": 525480,
+      "endMs": 531180,
+      "en": "but your lifestyle has existed for less than 0.001% of human history.",
+      "zh": "但你的生活方式存在的时间还不到人类历史的0.001%。",
+      "note": "for + 时间段 表示持续时长；数字是作者对现代生活的概括。",
       "vocabs": [
         {
-          "word": "the gains are not universal",
-          "meaning": "收益并不普遍",
-          "example": "The changes helped some stores, but the gains are not universal."
+          "word": "lifestyle",
+          "meaning": "生活方式",
+          "example": "A change in lifestyle takes time."
         }
       ]
     },
     {
       "id": 94,
-      "startMs": 482000,
-      "endMs": 486000,
-      "en": "Human activity has changed the composition of the atmosphere",
-      "zh": "人类活动改变了大气的组成，",
-      "note": "composition 在这里指组成成分及其构成，不是作文。",
+      "startMs": 532020,
+      "endMs": 535260,
+      "en": "From here on, there's no saying what the future holds for us.",
+      "zh": "从现在起，谁也说不准未来会给我们带来什么。",
+      "note": "there's no saying 表示无法确定。",
       "vocabs": [
         {
-          "word": "the composition of the atmosphere",
-          "meaning": "大气的组成",
-          "example": "Students compared the composition of the atmosphere with that of air in a closed room."
+          "word": "the future holds",
+          "meaning": "未来会带来的事",
+          "example": "No one knows what the future holds."
         }
       ]
     },
     {
       "id": 95,
-      "startMs": 486000,
-      "endMs": 492000,
-      "en": "and reshaped landscapes and ecosystems.",
-      "zh": "也重塑了地貌和生态系统。",
-      "note": "reshaped 在此与上条 changed 并列，共用助动词 has。",
+      "startMs": 536000,
+      "endMs": 542280,
+      "en": "We're building a skyscraper, but we're not sure if it's standing on a solid foundation or if we're building it on quicksand.",
+      "zh": "我们正在造一座摩天大楼，但我们不确定它是否立在坚实的地基上，还是我们把它建在了流沙上。",
+      "note": "两个 if 引出不确定的不同可能，整体是文明发展的比喻。",
       "vocabs": [
         {
-          "word": "reshaped landscapes and ecosystems",
-          "meaning": "重塑了地貌和生态系统",
-          "example": "Changes in the river's course reshaped landscapes and ecosystems."
+          "word": "quicksand",
+          "meaning": "流沙",
+          "example": "The metaphor compares uncertainty to quicksand."
         }
       ]
     },
     {
       "id": 96,
-      "startMs": 492000,
-      "endMs": 497000,
-      "en": "We use artificial lighting and have built crewed spacecraft.",
-      "zh": "我们使用人造照明，也建造了载人航天器。",
-      "note": "crewed 表示航天器有乘员，与 uncrewed 相对。",
+      "startMs": 543140,
+      "endMs": 544520,
+      "en": "Let's leave it with that for now.",
+      "zh": "现在就先说到这里吧。",
+      "note": "for now 表示暂时。",
       "vocabs": [
         {
-          "word": "crewed spacecraft",
-          "meaning": "载人航天器",
-          "example": "The model shows a crewed spacecraft returning to Earth."
+          "word": "for now",
+          "meaning": "暂时",
+          "example": "That is enough for now."
         }
       ]
     },
     {
       "id": 97,
-      "startMs": 497000,
-      "endMs": 501000,
-      "en": "Humans have walked on the Moon, and robotic missions have reached other planets.",
-      "zh": "人类登上过月球，机器人探测任务也抵达了其他行星。",
-      "note": "mission 在航天语境中指有特定目标的任务，robotic 说明由自动化设备执行。",
+      "startMs": 544880,
+      "endMs": 552060,
+      "en": "The next time you miss your train, your burger is not hot enough, or someone cuts in line, remember how special this made-up human world is.",
+      "zh": "下次当你误了火车、汉堡不够热，或有人插队时，记住这个由人类构建的世界有多么特别。",
+      "note": "cut in line 表示插队；the next time 引导时间从句。",
       "vocabs": [
         {
-          "word": "robotic missions",
-          "meaning": "机器人探测任务",
-          "example": "The exhibit shows how robotic missions return images from space."
+          "word": "cuts in line",
+          "meaning": "插队",
+          "example": "It is rude when someone cuts in line."
         }
       ]
     },
     {
       "id": 98,
-      "startMs": 501000,
-      "endMs": 505000,
-      "en": "Telescopes let us observe light from earlier times in the universe.",
-      "zh": "望远镜让我们能观测到宇宙更早时期发出的光。",
-      "note": "let 后接宾语和不带 to 的动词原形。",
+      "startMs": 552440,
+      "endMs": 555460,
+      "en": "Maybe it's not worth being upset about all those little things.",
+      "zh": "也许不值得为了那些小事烦恼。",
+      "note": "be worth doing 表示值得做。",
       "vocabs": [
         {
-          "word": "let us observe",
-          "meaning": "让我们得以观测",
-          "example": "The balcony let us observe the changing clouds."
+          "word": "being upset",
+          "meaning": "感到烦恼",
+          "example": "It's not worth being upset about a delay."
         }
       ]
     },
     {
       "id": 99,
-      "startMs": 505000,
-      "endMs": 510000,
-      "en": "We have developed new ways to produce, store and share knowledge.",
-      "zh": "我们开发了创造、储存和共享知识的新方式。",
-      "note": "三个动词用并列结构，共用宾语 knowledge。",
+      "startMs": 557160,
+      "endMs": 560040,
+      "en": "Okay, this was our first take on making a history-related video.",
+      "zh": "好吧，这是我们第一次尝试制作与历史有关的视频。",
+      "note": "first take on 在这里指首次尝试做某个主题。",
       "vocabs": [
         {
-          "word": "produce, store and share knowledge",
-          "meaning": "创造、储存和共享知识",
-          "example": "Libraries help communities produce, store and share knowledge."
+          "word": "first take",
+          "meaning": "第一次尝试",
+          "example": "This was our first take on the topic."
         }
       ]
     },
     {
       "id": 100,
-      "startMs": 510000,
-      "endMs": 515000,
-      "en": "Later generations can learn ideas that were inaccessible even to earlier specialists.",
-      "zh": "后人可以学到一些连早年的专业人士也无从接触的知识。",
-      "note": "inaccessible to 指某人无法接触；even 强调专家也不例外。",
+      "startMs": 560420,
+      "endMs": 563980,
+      "en": "We'd love to make much more of them, but they take even more time than our average video.",
+      "zh": "我们很想多做些这样的视频，但他们比我们一般的视频耗时更多。",
+      "note": "we'd love to 表示很愿意做某事。",
       "vocabs": [
         {
-          "word": "inaccessible even to earlier specialists",
-          "meaning": "连早期专家也无从接触的",
-          "example": "The drawings are still inaccessible even to earlier specialists who worked on the building."
+          "word": "even more time",
+          "meaning": "更多的时间",
+          "example": "The repair took even more time."
         }
       ]
     },
     {
       "id": 101,
-      "startMs": 515000,
-      "endMs": 520000,
-      "en": "Our influence on Earth is substantial, but the systems we depend on can be fragile.",
-      "zh": "我们对地球的影响很大，但我们所依赖的系统可能十分脆弱。",
-      "note": "关系词 that 被省略，介词 on 保留在该从句的末尾。",
+      "startMs": 564560,
+      "endMs": 567820,
+      "en": "So we might do three or four a year. Your feedback's very welcome here.",
+      "zh": "所以我们可能一年做三四部。我们非常欢迎你们的反馈。",
+      "note": "feedback 是不可数名词，feedback's 为 feedback is。",
       "vocabs": [
         {
-          "word": "the systems we depend on",
-          "meaning": "我们依赖的系统",
-          "example": "We rarely notice the systems we depend on until they stop working."
+          "word": "feedback",
+          "meaning": "反馈",
+          "example": "We value your feedback."
         }
       ]
     },
     {
       "id": 102,
-      "startMs": 521000,
-      "endMs": 526000,
-      "en": "We share much with people who lived tens of thousands of years ago.",
-      "zh": "我们和生活在数万年前的人有许多共同之处。",
-      "note": "share 在此表示拥有共同特征，不是把东西分给别人。",
+      "startMs": 568460,
+      "endMs": 573980,
+      "en": "Thank you so much for watching and if you want to support us directly, you can do so on Patreon. It really helps us out.",
+      "zh": "非常感谢观看，如果你想直接支持我们，可以通过 Patreon。这真的能帮到我们。",
+      "note": "do so 代替前面提到的 support us directly。",
       "vocabs": [
         {
-          "word": "share much with",
-          "meaning": "与……有许多共同之处",
-          "example": "The two towns share much with each other despite their distance."
+          "word": "helps us out",
+          "meaning": "帮助我们",
+          "example": "Your advice really helps us out."
         }
       ]
     },
     {
       "id": 103,
-      "startMs": 526000,
-      "endMs": 532000,
-      "en": "Many technologies in everyday life have existed only for a small fraction of our history.",
-      "zh": "许多日常技术在整个人类历史中，只存在了很短的一段时间。",
-      "note": "a fraction of 表示整体的一部分；这里用来比较相对时间长度。",
+      "startMs": 574640,
+      "endMs": 577600,
+      "en": "While you think about it, here are more videos if you need more distraction.",
+      "zh": "在你考虑的时候，如果需要更多消遣，这里还有其他视频可以看。",
+      "note": "while 表示同时发生，distraction 在此是消遣。",
       "vocabs": [
         {
-          "word": "a small fraction of our history",
-          "meaning": "我们历史中很小的一部分",
-          "example": "Indoor lighting has been common for only a small fraction of our history."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 532000,
-      "endMs": 536000,
-      "en": "From here on, there's no saying what the future holds for us.",
-      "zh": "从这里往前，未来会怎样，谁也说不准。",
-      "note": "there is no saying 后常接疑问词引导的从句，表示无从判定。",
-      "vocabs": [
-        {
-          "word": "there's no saying",
-          "meaning": "说不准；无法断言",
-          "example": "There's no saying how long the queue will be."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 536000,
-      "endMs": 541000,
-      "en": "We're building a skyscraper, but we're not sure if it's standing on a solid foundation",
-      "zh": "我们就像在盖一座摩天大楼，却不知道它是不是立在坚实的地基上，",
-      "note": "solid foundation 本指牢固的地基，此处用建筑比喻文明根基。",
-      "vocabs": [
-        {
-          "word": "standing on a solid foundation",
-          "meaning": "立在坚实的地基上",
-          "example": "The old mill is still standing on a solid foundation."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 541000,
-      "endMs": 543000,
-      "en": "or if we're building it on quicksand.",
-      "zh": "还是说，我们其实在流沙上盖楼。",
-      "note": "quicksand 指不稳定的流沙，在这里与上条的坚实地基形成比喻性对照。",
-      "vocabs": [
-        {
-          "word": "on quicksand",
-          "meaning": "在流沙上",
-          "example": "The project felt as if it were built on quicksand."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 543000,
-      "endMs": 545000,
-      "en": "Let's leave it with that for now.",
-      "zh": "这个话题暂且聊到这里。",
-      "note": "for now 表示目前先这样，不排除以后再讨论。",
-      "vocabs": [
-        {
-          "word": "leave it with that for now",
-          "meaning": "暂且说到这里",
-          "example": "We can leave it with that for now and come back to the issue on Friday."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 545000,
-      "endMs": 548000,
-      "en": "The video ends by contrasting everyday frustrations with this long history.",
-      "zh": "影片最后把日常烦恼和这段漫长的历史放在一起对照。",
-      "note": "contrast A with B 表示并列比较，突出差异。",
-      "vocabs": [
-        {
-          "word": "contrasting everyday frustrations with",
-          "meaning": "把日常烦恼与……对照",
-          "example": "The essay opens by contrasting everyday frustrations with the enthusiasm of a new arrival."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 548000,
-      "endMs": 552000,
-      "en": "The narrator offers a change of perspective,",
-      "zh": "旁白提供的是一种看事情的新角度，",
-      "note": "perspective 在此指看问题的角度，不是绘画中的透视法。",
-      "vocabs": [
-        {
-          "word": "a change of perspective",
-          "meaning": "视角的转变",
-          "example": "An afternoon away from the office gave me a change of perspective."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 552000,
-      "endMs": 556000,
-      "en": "not a rule about what anyone should feel.",
-      "zh": "并不规定任何人应该有什么样的感受。",
-      "note": "what 从句说明规则可能规定的内容；开头 not 否定了这种解读。",
-      "vocabs": [
-        {
-          "word": "what anyone should feel",
-          "meaning": "任何人应该有什么感受",
-          "example": "A poem doesn't have to tell us what anyone should feel."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 557000,
-      "endMs": 560000,
-      "en": "The original video described itself as the channel's first attempt at a history topic.",
-      "zh": "原片称，这是该频道首次尝试历史题材。",
-      "note": "attempt 作名词时可用 at 引出尝试的领域或活动。",
-      "vocabs": [
-        {
-          "word": "first attempt at a history topic",
-          "meaning": "首次尝试历史题材",
-          "example": "This podcast episode is our first attempt at a history topic."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 560000,
-      "endMs": 564000,
-      "en": "The creators said such videos took longer to make",
-      "zh": "创作者表示，这类影片制作起来更费时间，",
-      "note": "take 可表示耗时，longer 是比较级，可省略语境已明确的比较对象。",
-      "vocabs": [
-        {
-          "word": "took longer to make",
-          "meaning": "制作所需时间更长",
-          "example": "The second banner took longer to make."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 564000,
-      "endMs": 566000,
-      "en": "and that future output would depend on what they could produce.",
-      "zh": "以后能推出多少，也要看他们实际做得出来多少。",
-      "note": "would 在转述过去说的话时，可以表示从当时往后看的将来。",
-      "vocabs": [
-        {
-          "word": "would depend on",
-          "meaning": "将取决于……",
-          "example": "She said the start time would depend on the weather."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 566000,
-      "endMs": 568000,
-      "en": "They invited feedback when the video was released.",
-      "zh": "影片发布时，创作者曾邀请观众提出反馈。",
-      "note": "invite 可直接接 feedback 表示邀请别人提意见，不限于邀请出席活动。",
-      "vocabs": [
-        {
-          "word": "invited feedback",
-          "meaning": "征求反馈",
-          "example": "The librarian invited feedback on the new reading area."
-        }
-      ]
-    },
-    {
-      "id": 115,
-      "startMs": 568000,
-      "endMs": 573000,
-      "en": "The team thanked viewers for watching and for supporting the work at the time.",
-      "zh": "团队感谢观众收看，也感谢大家当时对制作工作的支持。",
-      "note": "thank someone for doing 用于说明致谢的理由；supporting 是 -ing 形式。",
-      "vocabs": [
-        {
-          "word": "for supporting the work",
-          "meaning": "感谢对这项工作的支持",
-          "example": "The director thanked the volunteers for supporting the work."
-        }
-      ]
-    },
-    {
-      "id": 116,
-      "startMs": 573000,
-      "endMs": 574000,
-      "en": "That support was acknowledged in the closing.",
-      "zh": "片尾也对这份支持表达了感谢。",
-      "note": "被动结构突出被认可的对象；在片尾语境中常指鸣谢。",
-      "vocabs": [
-        {
-          "word": "was acknowledged",
-          "meaning": "得到了感谢或认可",
-          "example": "Her help was acknowledged in the exhibition booklet."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 574000,
-      "endMs": 577000,
-      "en": "The video also referred viewers to other episodes.",
-      "zh": "原片也提到了本系列的其他影片。",
-      "note": "refer someone to 表示把某人引向其他资料或内容；这里转述原片的处理。",
-      "vocabs": [
-        {
-          "word": "referred viewers to other episodes",
-          "meaning": "向观众提及其他几集",
-          "example": "The host referred viewers to other episodes for more background."
+          "word": "distraction",
+          "meaning": "消遣，分心之物",
+          "example": "The puzzle was a welcome distraction."
         }
       ]
     }
