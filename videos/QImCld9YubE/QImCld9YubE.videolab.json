@@ -7,1795 +7,1435 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 6000,
+      "endMs": 5380,
       "en": "At this very second, you are on a narrow ledge between life and death.",
-      "zh": "就在这一秒，按旁白的比喻，你站在生与死之间一条很窄的边沿上。",
-      "note": "very 放在 this 与 second 之间强调正是这一刻；狭窄边沿是生命维持活动的比喻，不是个人健康判断。",
+      "zh": "就在这一秒，你正站在生与死之间一道狭窄的边缘上。",
+      "note": "very 强调恰好此刻；ledge 是突出的狭窄平台，旁白用它比喻生命持续消耗能量的状态。",
       "vocabs": [
         {
-          "word": "At this very second",
-          "meaning": "就在这一秒",
-          "example": "At this very second, the curtain is beginning to rise."
+          "word": "a narrow ledge",
+          "meaning": "狭窄的边缘",
+          "example": "The climber stood on a narrow ledge."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 12000,
+      "startMs": 6080,
+      "endMs": 11580,
       "en": "You probably don't feel it, but there's an incredible amount of activity going on inside you.",
-      "zh": "你多半没感觉到，体内却有大量活动正在进行。",
-      "note": "amount of 搭配不可数的 activity，强调活动总量；going on 表正在发生。",
+      "zh": "你可能感觉不到，但你身体内部正进行着数量惊人的活动。",
+      "note": "going on 是后置修饰，表示正在发生；an amount of 修饰不可数名词。",
       "vocabs": [
         {
-          "word": "an incredible amount of activity",
-          "meaning": "多得惊人的活动",
-          "example": "There was an incredible amount of activity backstage."
+          "word": "going on inside you",
+          "meaning": "在你体内发生",
+          "example": "There is a lot going on inside the cell."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 12000,
-      "endMs": 16000,
+      "startMs": 12460,
+      "endMs": 15080,
       "en": "And this activity can never stop.",
-      "zh": "维持生命的这些活动不能整体停下来。",
-      "note": "can never 在原片强化持续维持的重要性，并不表示每项细胞过程每时每刻都不停。",
+      "zh": "而这种活动永远不能停止。",
+      "note": "can never 表示绝不可以或始终不能；上下文是维持生命的总体过程。",
       "vocabs": [
         {
-          "word": "this activity can never stop",
-          "meaning": "这类活动不能停",
-          "example": "The narrator says this activity can never stop, referring to the system as a whole."
+          "word": "can never stop",
+          "meaning": "永远不能停止",
+          "example": "The supply cannot stop while the system is operating."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 16000,
-      "endMs": 21000,
+      "startMs": 16180,
+      "endMs": 21040,
       "en": "Picture yourself as a slinky falling down an escalator moving upwards.",
-      "zh": "想象你是一只在向上运行的扶梯上往下翻滚的弹簧玩具。",
-      "note": "falling 短语修饰 slinky；扶梯向上、玩具向下，形成两个方向的对照。",
+      "zh": "想象自己是一只弹簧玩具，正沿着向上运行的自动扶梯不断向下翻滚。",
+      "note": "Picture yourself as 表示把自己想象为某个角色；moving upwards 修饰扶梯。",
       "vocabs": [
         {
-          "word": "a slinky falling down an escalator",
-          "meaning": "一个沿扶梯向下翻滚的弹簧玩具",
-          "example": "The animation shows a slinky falling down an escalator."
+          "word": "Picture yourself as",
+          "meaning": "把自己想象成",
+          "example": "Picture yourself as a traveler in a new city."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 21000,
-      "endMs": 26000,
-      "en": "The falling part represents the ongoing processes that keep your cells working.",
-      "zh": "往下翻滚这部分，代表细胞里不断进行的生命维持活动。",
-      "note": "represent 表一种情景象征另一件事；这里是代谢及其他维持过程，不是说所有过程或所有细胞都在复制自己。",
+      "startMs": 21920,
+      "endMs": 26100,
+      "en": "The falling part represents the self-replicating processes of your cells.",
+      "zh": "向下翻滚的过程代表你细胞中的自我复制过程。",
+      "note": "self-replicating 是自我复制的；影片用其泛指细胞内部持续维持自身的活动。",
       "vocabs": [
         {
-          "word": "The falling part represents",
-          "meaning": "往下翻滚的部分代表……",
-          "example": "The falling part represents a loss of height in the model."
+          "word": "self-replicating processes",
+          "meaning": "自我复制过程",
+          "example": "Biologists study self-replicating processes in cells."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 26000,
-      "endMs": 31000,
+      "startMs": 26760,
+      "endMs": 31140,
       "en": "The escalator represents the laws of physics driving you forwards.",
-      "zh": "扶梯则代表不断推动这个过程的物理规律。",
-      "note": "laws 在此指自然规律，不是法律或有意志的力量；扶梯是它们在这个类比里的角色。",
+      "zh": "自动扶梯代表着把你向前推动的物理定律。",
+      "note": "driving you forwards 是现在分词短语，修饰 laws of physics。",
       "vocabs": [
         {
           "word": "the laws of physics",
-          "meaning": "物理规律",
-          "example": "The model is designed to illustrate the laws of physics."
+          "meaning": "物理定律",
+          "example": "The motion follows the laws of physics."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 31000,
-      "endMs": 36000,
+      "startMs": 31960,
+      "endMs": 36100,
       "en": "To be alive is to be in motion, but never arriving anywhere.",
-      "zh": "从这个比喻看，活着就是一直在动，却始终到不了某个终点。",
-      "note": "in motion 表正在运动；to be alive 与 to be in motion 对举，强调生命是持续的过程，不是身体必须一直在走动。",
+      "zh": "活着意味着一直运动，却永远不会到达某处。",
+      "note": "to be alive 是不定式作主语；in motion 表示运动状态。",
       "vocabs": [
         {
-          "word": "to be in motion",
-          "meaning": "处于运动之中",
-          "example": "The arrows show what it means to be in motion."
+          "word": "in motion",
+          "meaning": "处于运动状态",
+          "example": "The machine remains in motion."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 36000,
-      "endMs": 43000,
+      "startMs": 36780,
+      "endMs": 42120,
       "en": "If you reach the top of the escalator, there's no more falling possible, and you are dead forever.",
-      "zh": "在这个画面里，如果玩具到了扶梯顶端，就没法继续往下滚，生命也在比喻中结束了。",
-      "note": "reach 可直接接地点，不加 to；到达顶端只是比喻，不能拿来判断某人的生死状态。",
+      "zh": "如果你到了自动扶梯的顶端，就再也无法向下翻滚，你也就永远死去了。",
+      "note": "if 引导条件从句；no more 表示不再有。这个结论仅属于影片的比喻。",
       "vocabs": [
         {
-          "word": "the top of the escalator",
-          "meaning": "扶梯顶端",
-          "example": "We arranged to meet at the top of the escalator."
+          "word": "no more falling possible",
+          "meaning": "再也无法向下翻滚",
+          "example": "At the bottom of the slide, there is no more sliding possible."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 43000,
-      "endMs": 48000,
+      "startMs": 43600,
+      "endMs": 47800,
       "en": "Somewhat unsettlingly, the universe wants you to reach the top.",
-      "zh": "有点让人不安的是，按这个比喻，宇宙仿佛总要把你送到顶端。",
-      "note": "句首副词概括说话者的感受；wants 让宇宙看起来有意愿，实际是在拟人。",
+      "zh": "有点令人不安的是，宇宙希望你到达顶端。",
+      "note": "somewhat 是有点、略微；unsettlingly 从说话者角度评价整个句子。",
       "vocabs": [
         {
           "word": "Somewhat unsettlingly",
-          "meaning": "有点让人不安的是",
-          "example": "Somewhat unsettlingly, the room was still warm after the heating stopped."
+          "meaning": "有点令人不安的是",
+          "example": "Somewhat unsettlingly, the lights went out."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 48000,
-      "endMs": 53000,
+      "startMs": 48360,
+      "endMs": 52020,
       "en": "How do you avoid that, and why are you alive?",
-      "zh": "那怎么不走到这一步？换句话说，我们为什么还能活着？",
-      "note": "why 引出的直接疑问用倒装；这里问维持生命的一般机制，不是问个人遭遇。",
+      "zh": "你怎样避免这一点，又为什么还活着？",
+      "note": "that 回指前文到达自动扶梯顶部的比喻。",
       "vocabs": [
         {
-          "word": "why are you alive",
-          "meaning": "你为什么还活着",
-          "example": "The game opens with the character asking, “Why are you alive?”"
+          "word": "avoid that",
+          "meaning": "避免那件事",
+          "example": "We can plan ahead to avoid that."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 57000,
-      "endMs": 62000,
+      "startMs": 60700,
+      "endMs": 63020,
       "en": "All life is based on the cell.",
-      "zh": "我们所说的生命，以细胞为基础。",
-      "note": "be based on 表以某事物为基础；the cell 在这里泛指细胞这一基本组织层级。",
+      "zh": "所有生命都以细胞为基础。",
+      "note": "be based on 表示以某事物为基础。此处描述细胞生命，不涉及病毒是否算生物的争论。",
       "vocabs": [
         {
-          "word": "is based on the cell",
-          "meaning": "以细胞为基础",
-          "example": "The opening chapter is based on the cell as a unit of life."
+          "word": "based on",
+          "meaning": "以……为基础",
+          "example": "The design is based on a simple principle."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 62000,
-      "endMs": 69000,
+      "startMs": 63960,
+      "endMs": 70460,
       "en": "A cell is a piece of the dead universe that separated itself from the rest so it could do its own thing for a while.",
-      "zh": "用旁白的比喻，细胞是从无生命的环境中隔出的一小块，得以暂时维持自身的活动。",
-      "note": "这个口语短语强调相对独立；细胞靠边界维持内部条件，并不是完全隔绝。",
+      "zh": "细胞是无生命宇宙的一小部分，它把自己与其他部分分隔开，好暂时做自己的事情。",
+      "note": "that 引导定语从句；do one's own thing 是按自己的方式做事的口语表达。",
       "vocabs": [
         {
           "word": "do its own thing",
-          "meaning": "做自己的事；按自己的方式运行",
-          "example": "Once the setup was complete, we left the little machine to do its own thing."
+          "meaning": "做自己的事情",
+          "example": "Each team was free to do its own thing."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 69000,
-      "endMs": 75000,
+      "startMs": 71360,
+      "endMs": 76460,
       "en": "When this separation breaks down, it dies and joins the rest of the dead universe again.",
-      "zh": "这种隔离和组织一旦无法维持，细胞就会死亡，物质重新进入周围环境。",
-      "note": "break down 表原本能维持的结构或过程失效；“回归宇宙”是物质交换的比喻。",
+      "zh": "一旦这种分隔瓦解，它就会死亡，重新融入无生命宇宙的其他部分。",
+      "note": "break down 表示失去作用或瓦解；此处是对细胞生命维持机制的形象描述。",
       "vocabs": [
         {
-          "word": "this separation breaks down",
-          "meaning": "这种分隔失效；这种区隔瓦解",
-          "example": "The barrier becomes ineffective when this separation breaks down."
+          "word": "breaks down",
+          "meaning": "瓦解；失去作用",
+          "example": "Communication breaks down when no one listens."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 75000,
-      "endMs": 81000,
+      "startMs": 77540,
+      "endMs": 82560,
       "en": "Unfortunately, the universe would like for life to be done with doing its own thing.",
-      "zh": "可惜，借旁白的拟人说法，宇宙仿佛不愿让生命一直“自顾自地运转”。",
-      "note": "doing 是动名词；这里说生命局部组织会受到自然趋势制约，不表示宇宙有愿望。",
+      "zh": "不幸的是，宇宙希望生命别再做自己的事情。",
+      "note": "be done with 表示结束、不再继续；宇宙有意志是拟人化修辞。",
       "vocabs": [
         {
-          "word": "doing its own thing",
-          "meaning": "照自己的方式运转",
-          "example": "The older system kept doing its own thing after the update."
+          "word": "be done with",
+          "meaning": "结束；不再继续",
+          "example": "I'm ready to be done with this task."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 82000,
-      "endMs": 89000,
+      "startMs": 82980,
+      "endMs": 88480,
       "en": "For some reason, it's not a fan of exciting things, but tries to be as boring as possible.",
-      "zh": "它仿佛不喜欢精彩的变化，倒偏爱一切尽可能平淡。",
-      "note": "as ... as possible 说明程度；boring 是作者拿统计趋势做的比方，不是对物理状态的严格定义。",
+      "zh": "不知为何，它不喜欢令人兴奋的事物，反而尽可能让一切变得乏味。",
+      "note": "not a fan of 是不喜欢的口语表达；as...as possible 表示尽可能。",
       "vocabs": [
         {
-          "word": "as boring as possible",
-          "meaning": "尽可能无趣",
-          "example": "For the experiment, we made the background as boring as possible."
+          "word": "not a fan of",
+          "meaning": "不喜欢",
+          "example": "I'm not a fan of early mornings."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 89000,
-      "endMs": 94000,
-      "en": "Entropy is a measure used in a fundamental rule of our universe: total entropy does not decrease in an isolated system.",
-      "zh": "这一比喻引出熵。它是热力学里描述系统状态的基本物理量。",
-      "note": "熵本身是量；规律是孤立系统的总熵不会降低。原片把两者压在一句里，是便于讲故事的简化。",
+      "startMs": 88480,
+      "endMs": 93920,
+      "en": "We call this principle entropy, and it's a fundamental rule of our universe.",
+      "zh": "我们把这个原理叫作熵，它是宇宙的一条基本规律。",
+      "note": "原片的通俗说法；更严格地区分，熵是状态量，孤立系统的总熵不减少是热力学第二定律。",
       "vocabs": [
         {
-          "word": "a fundamental rule of our universe",
-          "meaning": "宇宙的一项基本规律",
-          "example": "The class discussed whether the pattern reflects a fundamental rule of our universe."
+          "word": "a fundamental rule",
+          "meaning": "基本规律",
+          "example": "Conservation is a fundamental rule in physics."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 94000,
-      "endMs": 101000,
+      "startMs": 94220,
+      "endMs": 100420,
       "en": "It's pretty complicated and counterintuitive, so we'll explain it in detail in another video.",
-      "zh": "它相当复杂，也不大符合直觉，我们会在另一部视频里再细讲。",
-      "note": "counterintuitive 指与通常的第一反应不符，并不等于自相矛盾。",
+      "zh": "它相当复杂且违反直觉，所以我们会在另一部视频里详细解释。",
+      "note": "counterintuitive 是与直觉相反的；pretty 在口语中是相当。",
       "vocabs": [
         {
-          "word": "complicated and counterintuitive",
-          "meaning": "复杂且与直觉相悖",
-          "example": "The result was complicated and counterintuitive at first."
+          "word": "counterintuitive",
+          "meaning": "违反直觉的",
+          "example": "The result seems counterintuitive at first."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 101000,
-      "endMs": 106000,
+      "startMs": 101120,
+      "endMs": 105420,
       "en": "For now, all you need to know is living things are inherently exciting.",
-      "zh": "眼下只需要知道，生物天然就充满复杂而活跃的过程。",
-      "note": "inherently 指源于本身特性；exciting 延续旁白用“有趣、无趣”说组织状态的比喻。",
+      "zh": "眼下你只需知道，生命体本质上是令人兴奋的。",
+      "note": "inherently 表示内在地、本质上；exciting 沿用前文拟人化比喻。",
       "vocabs": [
         {
-          "word": "living things are inherently exciting",
-          "meaning": "生物本身充满活力；生物天然令人着迷",
-          "example": "The narrator argues that living things are inherently exciting."
+          "word": "inherently exciting",
+          "meaning": "本质上令人兴奋的",
+          "example": "Some puzzles are inherently exciting to solve."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 106000,
-      "endMs": 112000,
+      "startMs": 106200,
+      "endMs": 111520,
       "en": "A cell is filled up with millions of proteins and millions more simpler molecules like water.",
-      "zh": "一个细胞里充满数以百万计的蛋白质分子，还有更多较简单的分子，比如水。",
-      "note": "like 在这里引出例子；片中的数字是量级示意，会随细胞类型和大小改变。",
+      "zh": "一个细胞充满了数百万个蛋白质分子，以及更多数以百万计的水之类的简单分子。",
+      "note": "filled up with 表示充满；具体分子数量随细胞种类和体积而异。",
       "vocabs": [
         {
-          "word": "simpler molecules like water",
-          "meaning": "像水这样比较简单的分子",
-          "example": "The diagram puts simpler molecules like water in a separate group."
+          "word": "filled up with",
+          "meaning": "充满",
+          "example": "The tank is filled up with water."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 112000,
-      "endMs": 119000,
-      "en": "Thousands of complex processes are happening, some at very high rates.",
-      "zh": "按影片的量级比喻，细胞里同时进行着数以千计的复杂过程，许多反应每秒发生大量次数。",
-      "note": "现在进行时强调活动持续发生；这些是维持生命的代谢和其他细胞过程，不能一概说成自我复制。",
+      "startMs": 112120,
+      "endMs": 118460,
+      "en": "Thousands of complex self-replicating processes are happening up to hundreds of thousands of times every second.",
+      "zh": "数千种复杂的自我复制过程每秒发生多达数十万次。",
+      "note": "up to 给出上限；这些次数是原片用来说明细胞活动规模的概数。",
       "vocabs": [
         {
-          "word": "are happening",
-          "meaning": "正在发生",
-          "example": "Many small changes are happening at once."
+          "word": "up to hundreds of thousands of times",
+          "meaning": "多达数十万次",
+          "example": "A sensor can collect data up to thousands of times a second."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 119000,
-      "endMs": 127000,
-      "en": "To stay alive and organized, a cell uses energy and exchanges heat or material with its surroundings.",
-      "zh": "细胞要活下去，就得持续消耗可用能量、与环境交换物质和热量，维持内部的组织。",
-      "note": "to 不定式交代目的；细胞是开放系统，局部维持组织不违背总熵规律，也不是“抵达熵”或“阻止熵存在”。",
+      "startMs": 118480,
+      "endMs": 126880,
+      "en": "To stay alive and exciting, it has to constantly work to keep itself from achieving entropy and becoming boring and dead.",
+      "zh": "为了保持生命和活力，细胞不得不持续工作，以免达到影片所说的熵状态，变得乏味而无生命。",
+      "note": "keep...from doing 指阻止某事；原片用 achieving entropy 通俗指代趋于平衡，实际细胞是开放系统。",
       "vocabs": [
         {
-          "word": "To stay alive",
-          "meaning": "为了活下去",
-          "example": "The plant needs light and water to stay alive."
+          "word": "keep itself from",
+          "meaning": "防止自身……",
+          "example": "The mechanism keeps itself from overheating."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 127000,
-      "endMs": 132000,
+      "startMs": 127240,
+      "endMs": 131320,
       "en": "The cell has to maintain the separation from the rest of the universe.",
-      "zh": "它还得维持把内部和外部区分开的边界。",
-      "note": "maintain 强调持续维持状态；有边界并不等于完全封闭，细胞仍会和周围交换物质、能量。",
+      "zh": "细胞必须维持自己与宇宙其余部分的分隔。",
+      "note": "maintain the separation 表示维持隔离或差异，细胞膜在此具有重要作用。",
       "vocabs": [
         {
           "word": "maintain the separation",
           "meaning": "维持分隔",
-          "example": "The divider helps maintain the separation between the two work areas."
+          "example": "The barrier maintains the separation between the chambers."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 132000,
-      "endMs": 141000,
-      "en": "It's doing this, for example, by keeping the concentration of certain molecules different on the inside and the outside by actively pumping out excess molecules.",
-      "zh": "例如，细胞可以通过主动输运移走多余分子，让某些分子在内外保持不同的浓度。",
-      "note": "different 与两个位置连用比较状态；这里泛指细胞维持浓度差，并不意味着所有分子都通过主动输运。",
+      "startMs": 132240,
+      "endMs": 140780,
+      "en": "It's doing this, for example, by keeping the concentration of certain molecules different on the inside and the outside, by actively pumping out excess molecules.",
+      "zh": "例如，它通过主动泵出多余分子，让某些分子在内外的浓度保持不同。",
+      "note": "两个 by 结构说明手段；excess 指超过所需数量的。",
       "vocabs": [
         {
-          "word": "different on the inside and the outside",
-          "meaning": "在内部和外部不同",
-          "example": "The coatings are different on the inside and the outside."
+          "word": "pumping out excess molecules",
+          "meaning": "泵出多余分子",
+          "example": "The transport system pumps out excess molecules."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 141000,
-      "endMs": 145000,
+      "startMs": 141640,
+      "endMs": 144500,
       "en": "To do stuff like this, a cell needs energy.",
-      "zh": "要做到这些，细胞需要能量。",
-      "note": "need 直接接名词说明必需条件；这里回扣主动输运等维持活动需要可用能量。",
+      "zh": "要做这样的事，细胞就需要能量。",
+      "note": "to do 表示目的；stuff 是泛指事物的口语词。",
       "vocabs": [
         {
-          "word": "a cell needs energy",
-          "meaning": "细胞需要能量",
-          "example": "The lesson explains why a cell needs energy."
+          "word": "stuff like this",
+          "meaning": "像这样的事情",
+          "example": "We use this tool to do stuff like this."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 145000,
-      "endMs": 153000,
+      "startMs": 145320,
+      "endMs": 152260,
       "en": "Energy is the ability of things in the universe to do work, to move or manipulate a thing, to create change.",
-      "zh": "简单说，能量是做功的能力：可以移动或改变事物，让变化发生。",
-      "note": "ability 后可接不定式说明能力内容；物理学中的 work 指能量通过作用转移，不只是一般“工作”。",
+      "zh": "能量是宇宙中的事物做功、移动或操纵某个物体、制造变化的能力。",
+      "note": "并列不定式解释 do work 的含义；work 在物理学中有专门定义。",
       "vocabs": [
         {
-          "word": "the ability of things in the universe to do work",
-          "meaning": "宇宙中物体做功的能力",
-          "example": "The textbook introduces energy as the ability of things in the universe to do work."
+          "word": "to do work",
+          "meaning": "做功",
+          "example": "Energy is required to do work."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 153000,
-      "endMs": 155000,
-      "en": "In an isolated system, energy cannot be created or",
-      "zh": "对于孤立系统，总能量不会被凭空创造……",
-      "note": "cannot be 加过去分词是被动；守恒针对孤立系统，能量可以转化。原句在此截断，保留续意。",
+      "startMs": 153320,
+      "endMs": 158800,
+      "en": "This ability cannot be created or destroyed, the set amount of energy in the universe will never change.",
+      "zh": "这种能力不能凭空产生或毁灭，宇宙中固定总量的能量永远不会改变。",
+      "note": "cannot be created or destroyed 是被动式；原片是守恒定律的直观表述，宇宙学中的全局能量定义更复杂。",
       "vocabs": [
         {
-          "word": "cannot be created",
-          "meaning": "不能被创造出来",
-          "example": "In this elementary model, energy cannot be created from nothing."
+          "word": "cannot be created or destroyed",
+          "meaning": "不能被创造或毁灭",
+          "example": "In classical physics, energy cannot be created or destroyed."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 155000,
-      "endMs": 159520,
-      "en": "destroyed. The total will never change through an internal transformation. The universe as a whole is a more subtle case.",
-      "zh": "或消灭。孤立系统的能量总量不会因内部变化而改变。把这条规律套到整个膨胀的宇宙，则没这么简单。",
-      "note": "守恒要说明适用的系统和条件；在膨胀宇宙中定义全局总能量并不简单，不能直接类推。",
+      "startMs": 159260,
+      "endMs": 161400,
+      "en": "We don't know why. It just is that way.",
+      "zh": "我们不知道为什么，它就是这样。",
+      "note": "it just is that way 为口语化表达；just 在此加强事实的直接陈述。",
       "vocabs": [
         {
-          "word": "will never change",
-          "meaning": "不会改变",
-          "example": "In an idealized closed exchange, the combined total will never change."
+          "word": "It just is that way",
+          "meaning": "事情就是这样",
+          "example": "Sometimes it just is that way."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 159520,
-      "endMs": 164660,
-      "en": "Billions of years ago, one of the most",
-      "zh": "几十亿年前，最早的生命所面对的一个",
-      "note": "ago 以叙述当下为基准往回推；这里是时间量级，不是确切日期。",
+      "startMs": 162480,
+      "endMs": 168720,
+      "en": "So billions of years ago, one of the most crucial challenges for the first living beings was to get usable energy.",
+      "zh": "所以数十亿年前，最早的生命体面临的最关键挑战之一，就是获得可用能量。",
+      "note": "one of the most + 复数名词表示最……之一；usable 指能被利用的。",
       "vocabs": [
         {
-          "word": "billions of years ago",
-          "meaning": "几十亿年前",
-          "example": "These formations began to develop billions of years ago."
+          "word": "to get usable energy",
+          "meaning": "获得可用能量",
+          "example": "Cells need to get usable energy from their environment."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 164660,
-      "endMs": 169980,
-      "en": "crucial challenges for the first living beings was to get usable energy. We",
-      "zh": "关键难题，是获得能够利用的能量。",
-      "note": "usable 强调能用于生命活动，不是环境里存在的所有能量都能直接用。",
+      "startMs": 169460,
+      "endMs": 175220,
+      "en": "We don't know a lot about the first cells, except that they got their energy from simple chemical reactions.",
+      "zh": "我们对最初的细胞了解不多，只知道它们从简单化学反应中获得能量。",
+      "note": "except that 引出已知的例外；早期生命的能量来源是影片的简化描述。",
       "vocabs": [
         {
-          "word": "to get usable energy",
-          "meaning": "获得可利用的能量",
-          "example": "The diagram shows how organisms need to get usable energy from their surroundings."
+          "word": "except that",
+          "meaning": "除了……之外",
+          "example": "I know little about the book except that it is about science."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 169980,
-      "endMs": 173539,
-      "en": "We don't know a lot about the first cells, but they may have obtained usable energy",
-      "zh": "我们对第一批细胞知之甚少。一种推测是，它们靠",
-      "note": "first 标示时间早晚；这里讲的是生命起源的推测，早期细胞的具体能量来源没有直接记录。",
+      "startMs": 175740,
+      "endMs": 185400,
+      "en": "And they found the ultimate energy transfer system, the energetic building block of life, the molecule adenosine triphosphate, or ATP.",
+      "zh": "它们找到了终极能量转移系统、生命的能量积木：三磷酸腺苷，也就是ATP分子。",
+      "note": "后面两个同位语进一步解释系统；ATP 是广泛参与细胞能量耦合的分子。",
       "vocabs": [
         {
-          "word": "the first cells",
-          "meaning": "最早的细胞",
-          "example": "The lecture asks what clues might tell us about the first cells."
+          "word": "adenosine triphosphate",
+          "meaning": "三磷酸腺苷",
+          "example": "Adenosine triphosphate is commonly abbreviated as ATP."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 173539,
-      "endMs": 178240,
-      "en": "from simple chemical reactions and they found the ultimate energy transfer",
-      "zh": "简单的化学反应获取能量，并逐渐演化出一套关键的能量传递",
-      "note": "simple 表示相对简单；生命获得不同形式能量的具体演化顺序仍有不确定性。",
+      "startMs": 186540,
+      "endMs": 190780,
+      "en": "Its structure makes it uniquely good at accepting and releasing energy.",
+      "zh": "它的结构让它尤其擅长接收和释放能量。",
+      "note": "make + 宾语 + 形容词是使役结构；be good at 后接动名词。",
       "vocabs": [
         {
-          "word": "simple chemical reactions",
-          "meaning": "简单的化学反应",
-          "example": "The exhibit explains simple chemical reactions with animations."
+          "word": "accepting and releasing energy",
+          "meaning": "接收和释放能量",
+          "example": "The material is useful for accepting and releasing energy."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 178240,
-      "endMs": 183539,
-      "en": "system, the energetic building block of life, the molecule adenosine",
-      "zh": "系统。它的核心是一种分子，叫作腺苷",
-      "note": "building block 是构件的比喻；这里说的是能量转移的中心角色，不是生命中唯一的能量分子。",
+      "startMs": 191600,
+      "endMs": 196520,
+      "en": "When a cell needs energy, for example to pump out molecules or to repair a broken micromachine,",
+      "zh": "当细胞需要能量时，比如需要泵出分子或修复损坏的微型机器，",
+      "note": "when 引出条件，for example 列举；micromachine 是对分子装置的形象称呼。",
       "vocabs": [
         {
-          "word": "the energetic building block of life",
-          "meaning": "生命能量体系的基本构件",
-          "example": "The presenter calls ATP the energetic building block of life."
+          "word": "to pump out molecules",
+          "meaning": "泵出分子",
+          "example": "The cell uses a transporter to pump out molecules."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 183539,
-      "endMs": 189700,
-      "en": "triphosphate or ATP. Its structure makes it uniquely good at accepting and",
-      "zh": "三磷酸，简称ATP。凭借其结构和相关反应，它很适合接收和",
-      "note": "or 在这里引出别称或缩写；adenosine triphosphate 作为全名跨了两条字幕。",
+      "startMs": 197040,
+      "endMs": 202000,
+      "en": "it can break down ATP and use the chemical energy to do work and create change.",
+      "zh": "它可以分解ATP，利用化学能做功并产生变化。",
+      "note": "break down ATP 指水解等能量耦合过程；to do 表示目的。",
       "vocabs": [
         {
-          "word": "triphosphate or ATP",
-          "meaning": "三磷酸，简称ATP",
-          "example": "The diagram labels the molecule adenosine triphosphate or ATP."
+          "word": "break down ATP",
+          "meaning": "分解ATP",
+          "example": "Cells break down ATP during many reactions."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 189700,
-      "endMs": 194700,
-      "en": "releasing energy. When a cell needs energy, for example to pump out molecules",
-      "zh": "转移能量。细胞需要能量时，比如把分子泵到外面，",
-      "note": "when 从句引出细胞活动的条件；此处“释放能量”是完整化学反应中的净效应。",
+      "startMs": 202780,
+      "endMs": 205580,
+      "en": "This is why living beings are able to do stuff.",
+      "zh": "这就是生命体能够做事情的原因。",
+      "note": "this is why 引出由前文解释的结果；be able to 表示有能力。",
       "vocabs": [
         {
-          "word": "When a cell needs energy",
-          "meaning": "当细胞需要能量时",
-          "example": "When a cell needs energy, the diagram highlights an energy-carrying molecule."
+          "word": "are able to",
+          "meaning": "能够",
+          "example": "The cells are able to respond to signals."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 194700,
-      "endMs": 199620,
-      "en": "or to repair a broken micro machine, it can break down ATP and use the chemical",
-      "zh": "或修复损坏的微小结构，就能让ATP发生水解，再把伴随这一过程的",
-      "note": "break down 指分解；ATP水解的净自由能变化来自整个反应，不是单单断一根化学键就产出能量。",
+      "startMs": 206940,
+      "endMs": 210820,
+      "en": "We don't know when or how exactly the first ATP molecule was made on Earth,",
+      "zh": "我们不知道地球上最早的ATP分子究竟何时、怎样产生，",
+      "note": "when or how 引导宾语从句。",
       "vocabs": [
         {
-          "word": "it can break down ATP",
-          "meaning": "它可以分解ATP",
-          "example": "The cartoon explains how it can break down ATP during a task."
+          "word": "when or how exactly",
+          "meaning": "究竟何时或怎样",
+          "example": "We don't know when or how exactly the change happened."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 199620,
-      "endMs": 205219,
-      "en": "energy to do work and create change. This is why living beings are able to do",
-      "zh": "自由能变化耦联到其他过程，让细胞做功、发生改变。这样，生命才有能力",
-      "note": "work 在科学语境可指借能量促成变化，并非只是日常所说的工作。",
+      "startMs": 211500,
+      "endMs": 218020,
+      "en": "but every living thing we know uses ATP or something very similar to keep its internal machinery running.",
+      "zh": "但已知的每个生命体都使用ATP或非常类似的东西，以维持内部机器运行。",
+      "note": "keep + 宾语 + 动名词 表示让状态持续。",
       "vocabs": [
         {
-          "word": "to do work",
-          "meaning": "做功",
-          "example": "The motor needs energy to do work."
+          "word": "keep its internal machinery running",
+          "meaning": "维持内部机器运行",
+          "example": "The organism needs to keep its internal machinery running."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 205219,
-      "endMs": 210179,
-      "en": "stuff. We don't know when or how exactly the first ATP molecule was",
-      "zh": "活动。我们不知道最早的ATP分子究竟是在什么时候、怎样",
-      "note": "exactly 强调对具体时间与方式的追问；后面的被动结构接下一条。",
+      "startMs": 218560,
+      "endMs": 226060,
+      "en": "It's crucial for almost every process plants, fungi, bacteria and animals need to survive.",
+      "zh": "它对植物、真菌、细菌和动物维持生存需要的几乎每一个过程都至关重要。",
+      "note": "crucial for 表示对某事至关重要；process 后面是省掉关系词的定语从句。",
       "vocabs": [
         {
-          "word": "when or how exactly",
-          "meaning": "究竟何时、怎样",
-          "example": "No one remembers when or how exactly the bell broke."
+          "word": "crucial for",
+          "meaning": "对……至关重要",
+          "example": "Water is crucial for many biological processes."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 210179,
-      "endMs": 215859,
-      "en": "made on earth, but every living thing we know uses ATP or something very similar",
-      "zh": "在地球上形成的，但已知生物都会用ATP或相近的能量载体，",
-      "note": "we know 修饰 living thing，把结论限定在已知生命。",
+      "startMs": 227020,
+      "endMs": 231180,
+      "en": "Without ATP, no life on Earth, possibly anywhere.",
+      "zh": "没有ATP，地球上就没有生命，甚至可能任何地方都没有。",
+      "note": "without 引出假设条件；后半部分省略谓语，是简练的口语表达。这是原片的推断。",
       "vocabs": [
         {
-          "word": "every living thing we know",
-          "meaning": "我们已知的每种生物",
-          "example": "The exhibit begins with a feature shared by every living thing we know."
+          "word": "possibly anywhere",
+          "meaning": "可能任何地方都……",
+          "example": "It could be found here or possibly anywhere nearby."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 215859,
-      "endMs": 220780,
-      "en": "to keep its internal machinery running. It is crucial for almost every",
-      "zh": "让体内的机制维持运转。对几乎所有",
-      "note": "keep 加宾语和 running 表示维持状态；machinery 是把复杂细胞过程比作机器。",
+      "startMs": 232340,
+      "endMs": 240540,
+      "en": "While breaking down chemicals for energy is nice and all, early life did miss out on the greatest available source of energy, the Sun.",
+      "zh": "尽管分解化学物质获取能量挺不错的，但早期生命确实错过了最大的可用能源：太阳。",
+      "note": "while 表示让步；nice and all 是口语化的先肯定后转折；miss out on 指错过。",
       "vocabs": [
         {
-          "word": "keep its internal machinery running",
-          "meaning": "维持内部机制的运转",
-          "example": "A regular supply of power helps keep its internal machinery running."
+          "word": "miss out on",
+          "meaning": "错过",
+          "example": "Don't miss out on the chance to learn."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 220780,
-      "endMs": 228539,
-      "en": "process that plants, fungi, bacteria and animals need to survive. Without ATP there would be no",
-      "zh": "植物、真菌、细菌和动物赖以生存的过程来说，ATP都很关键。少了它，",
-      "note": "need to survive 可指为了存活而需要的事物；此处修饰上文所说的各种生命过程。",
+      "startMs": 241680,
+      "endMs": 248120,
+      "en": "The Sun merges atoms and radiates photons away that carry energy into the solar system.",
+      "zh": "太阳将原子融合起来，向外辐射携带能量进入太阳系的光子。",
+      "note": "merge 指合并；严格的核聚变发生于原子核层面，而非完整原子。",
       "vocabs": [
         {
-          "word": "need to survive",
-          "meaning": "生存所需",
-          "example": "Clean water is something we need to survive."
+          "word": "radiates photons away",
+          "meaning": "向外辐射光子",
+          "example": "A star radiates photons into space."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 228539,
-      "endMs": 234740,
-      "en": "life on earth, possibly anywhere. While breaking down chemicals for energy is",
-      "zh": "已知的地球生命就无法照现在的方式运作。靠化学反应获取能量当然不错，",
-      "note": "for 表示用途；影片只对已知生命作概括，不能据此判断其他星球上所有可能的生命形式。",
+      "startMs": 248780,
+      "endMs": 253600,
+      "en": "But this energy is raw and indigestible. It needs to be refined.",
+      "zh": "但这种能量是原始的，无法消化。它需要被加工。",
+      "note": "raw 和 indigestible 将能量比作未加工食物；needs to be refined 是被动不定式。",
       "vocabs": [
         {
-          "word": "for energy",
-          "meaning": "为了获得能量",
-          "example": "The article explains why the body uses food for energy."
+          "word": "needs to be refined",
+          "meaning": "需要被加工",
+          "example": "The raw material needs to be refined."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 234740,
-      "endMs": 238939,
-      "en": "nice and all, early life did miss out on the greatest available source",
-      "zh": "但在影片的叙述里，早期生命还没有利用上一个极大的能量来源：",
-      "note": "did 强调谓语；miss out on 表示没有享受到某种机会，并不暗示早期生命主动拒绝它。",
+      "startMs": 254820,
+      "endMs": 260740,
+      "en": "After hundreds of millions of years of evolution, finally, a cell figured out how to eat the Sun.",
+      "zh": "经过数亿年的演化，终于有一个细胞找到吃掉太阳的方法。",
+      "note": "figure out 表示弄清、找到方法；eat the Sun 是利用太阳光能的形象说法。",
       "vocabs": [
         {
-          "word": "did miss out on",
-          "meaning": "确实错过了；尚未利用上",
-          "example": "We did miss out on the closing concert."
+          "word": "figured out how to",
+          "meaning": "找到了如何……的方法",
+          "example": "They figured out how to improve the design."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 238939,
-      "endMs": 246539,
-      "en": "of energy, the Sun. The Sun fuses nuclei and radiates photons that carry",
-      "zh": "太阳。太阳内部的原子核发生聚变，辐射出的光子把能量",
-      "note": "radiates 描述辐射；聚变的是原子核，不是完整原子简单合在一起。",
+      "startMs": 261140,
+      "endMs": 267940,
+      "en": "It absorbed radiation and converted much of it into neat little chemical packages that it could use to stay alive.",
+      "zh": "它吸收辐射，并把其中很大一部分转化为小巧的化学能量包，供自己维持生命。",
+      "note": "convert A into B 表示把A转化成B；packages 是能量载体的比喻。",
       "vocabs": [
         {
-          "word": "radiates photons",
-          "meaning": "辐射出光子",
-          "example": "The diagram shows why a hot object radiates photons."
+          "word": "converted much of it into",
+          "meaning": "把其中很大一部分转化为",
+          "example": "The plant converted much of it into a useful product."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 246539,
-      "endMs": 252700,
-      "en": "energy into the solar system, but this energy is raw and indigestible. It needs",
-      "zh": "带到太阳系。但对生命来说，这些能量还不能直接利用，得先",
-      "note": "into 表示辐射传播的方向；“无法直接消化”是把能量转化比作食物加工。",
+      "startMs": 268640,
+      "endMs": 270840,
+      "en": "We call this process photosynthesis.",
+      "zh": "我们把这个过程叫作光合作用。",
+      "note": "call A B 表示把A称为B；photosynthesis 是利用光能合成有机物的过程。",
       "vocabs": [
         {
-          "word": "energy into the solar system",
-          "meaning": "把能量带进太阳系",
-          "example": "The Sun sends energy into the solar system."
+          "word": "photosynthesis",
+          "meaning": "光合作用",
+          "example": "Plants use photosynthesis to make organic compounds."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 252700,
-      "endMs": 257900,
-      "en": "to be refined. After hundreds of millions of years of evolution, finally",
-      "zh": "把它转成可用形态。经历数亿年的演化之后，终于",
-      "note": "hundreds of millions 是概略的时间量级；这里不是在给出光合作用起源的精确日期。",
+      "startMs": 271400,
+      "endMs": 279360,
+      "en": "You take photons that are wobbly with electromagnetic energy and use a part of this energy to merge and combine different molecules together.",
+      "zh": "你获取携带电磁能、振动着的光子，并利用其中一部分能量，把不同分子结合在一起。",
+      "note": "wobbly with 是形象描述；更严谨地说，光子是电磁辐射的量子，不是摇晃的小球。",
       "vocabs": [
         {
-          "word": "hundreds of millions of years",
-          "meaning": "数亿年",
-          "example": "The layers formed over hundreds of millions of years."
+          "word": "electromagnetic energy",
+          "meaning": "电磁能",
+          "example": "Light carries electromagnetic energy."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 257900,
-      "endMs": 263819,
-      "en": "a cell figured out how to eat the Sun. It absorbed radiation and converted",
-      "zh": "有细胞演化出了借助阳光获取能量的能力。它吸收光，把一部分光能",
-      "note": "eat the Sun 是修辞，指利用阳光；figured out 也是拟人，不是细胞有意识想出办法。",
+      "startMs": 280340,
+      "endMs": 285700,
+      "en": "The electromagnetic energy is converted into chemical energy stored in the ATP molecule.",
+      "zh": "电磁能被转化为储存在ATP分子中的化学能。",
+      "note": "be converted into 是被动语态；stored in 作后置修饰，ATP参与光合作用中的短期能量转移。",
       "vocabs": [
         {
-          "word": "how to eat the Sun",
-          "meaning": "怎么“吃掉太阳”",
-          "example": "The title How to Eat the Sun uses a playful metaphor."
+          "word": "converted into chemical energy",
+          "meaning": "转化为化学能",
+          "example": "Some light energy is converted into chemical energy."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 263819,
-      "endMs": 267500,
-      "en": "much of it into neat little chemical packages that it could use to stay",
-      "zh": "转存成能通过化学反应利用的能量，帮助自己继续",
-      "note": "package 是便于理解的比喻；能量以化学体系的形式被转移或储存，而不是一个实物包裹。",
+      "startMs": 286460,
+      "endMs": 294400,
+      "en": "This process became even better as some cells learned to create better chemical packages, glucose or sugar.",
+      "zh": "随着一些细胞学会制造更好的化学能量包，也就是葡萄糖或糖，这一过程变得更高效。",
+      "note": "as 表示伴随演化；glucose 是一种糖，此处 sugar 是通俗说法。",
       "vocabs": [
         {
-          "word": "neat little chemical packages",
-          "meaning": "小巧的“化学能量包”",
-          "example": "The illustration uses neat little chemical packages as visual symbols."
+          "word": "glucose or sugar",
+          "meaning": "葡萄糖或糖",
+          "example": "Glucose is a simple sugar."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 267500,
-      "endMs": 273079,
-      "en": "alive. We call this process photosynthesis. You take photons that are",
-      "zh": "存活。我们把这一过程叫光合作用。它以光子携带的",
-      "note": "与前面的 call 连用，构成 call A B，意为“把A称作B”。",
+      "startMs": 295140,
+      "endMs": 298980,
+      "en": "Easy to break down, high in energy, and pretty tasty.",
+      "zh": "容易分解，富含能量，而且很好吃。",
+      "note": "三个形容性成分并列，省略主语；pretty 为口语程度副词。",
       "vocabs": [
         {
-          "word": "this process photosynthesis",
-          "meaning": "把这个过程称为光合作用",
-          "example": "We call this process photosynthesis."
+          "word": "high in energy",
+          "meaning": "富含能量",
+          "example": "Some foods are high in energy."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 273079,
-      "endMs": 277579,
-      "en": "carrying electromagnetic energy and use part of this energy to help bring",
-      "zh": "电磁辐射能为来源，把其中一部分用于促成后续的",
-      "note": "片中 wobbly 是用波动帮助想象电磁辐射，并不是说光子自己像小球一样摇摆。",
+      "startMs": 300260,
+      "endMs": 306180,
+      "en": "This is so convenient that some cells decided that instead of doing all that pesky photosynthesis work themselves,",
+      "zh": "这太方便了，以至于有些细胞决定，不再亲自做那些麻烦的光合作用，",
+      "note": "so...that 引出结果，instead of 接动名词；decided 是拟人化描写。",
       "vocabs": [
         {
-          "word": "electromagnetic energy",
-          "meaning": "电磁能",
-          "example": "The lesson introduces electromagnetic energy in everyday terms."
+          "word": "instead of doing",
+          "meaning": "而不是做",
+          "example": "We walked instead of taking the bus."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 277579,
-      "endMs": 282540,
-      "en": "different molecules together. The electromagnetic energy is converted",
-      "zh": "分子转化和组合。这样，电磁能就转换成了",
-      "note": "此处承接 combine，描述转化后的化学过程；不是说光子会直接把任意分子粘起来。",
+      "startMs": 306560,
+      "endMs": 310760,
+      "en": "they would just swallow other cells that did and take their glucose and ATP.",
+      "zh": "而是直接吞下会做光合作用的其他细胞，拿走它们的葡萄糖和ATP。",
+      "note": "that did 中 did 代替上文 doing photosynthesis work。",
       "vocabs": [
         {
-          "word": "different molecules together",
-          "meaning": "把不同分子结合到一起",
-          "example": "The cartoon shows the idea of combining different molecules together."
+          "word": "swallow other cells",
+          "meaning": "吞下其他细胞",
+          "example": "Some organisms swallow other cells as food."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 282540,
-      "endMs": 288620,
-      "en": "into chemical energy, with ATP as one temporary carrier. This process became even more useful as",
-      "zh": "化学能，而ATP是细胞在中间用来传递能量的载体。后来，这个过程又有了进一步发展：",
-      "note": "even 修饰后面的比较级；ATP多是短期供能和转移的中间载体，不是细胞主要的长期能量储备。",
+      "startMs": 311740,
+      "endMs": 316720,
+      "en": "This is widely considered one of the biggest anime betrayals in evolutionary history.",
+      "zh": "这被广泛认为是演化史上最重大的动漫式背叛之一。",
+      "note": "one of the biggest 与复数名词连用；anime betrayal 是幽默的文化梗。",
       "vocabs": [
         {
-          "word": "This process became even",
-          "meaning": "这个过程变得更加……",
-          "example": "This process became even easier after we revised the instructions."
+          "word": "in evolutionary history",
+          "meaning": "在演化史上",
+          "example": "This change was important in evolutionary history."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 288620,
-      "endMs": 293340,
-      "en": "some cells made better chemical packages for storage: carbohydrates such as glucose.",
-      "zh": "一些细胞演化出把能量存入碳水化合物的能力，例如葡萄糖，",
-      "note": "better 在此指储存用途；葡萄糖是故事给出的例子，并非所有光合作用产物只是一种糖。",
+      "startMs": 317520,
+      "endMs": 318800,
+      "en": "And so things went on.",
+      "zh": "事情就这样继续下去。",
+      "note": "go on 表示继续；and so 承接上文。",
       "vocabs": [
         {
-          "word": "better chemical packages",
-          "meaning": "更便于储存的“化学能量包”",
-          "example": "The drawing uses better chemical packages as a metaphor for storage."
+          "word": "things went on",
+          "meaning": "事情继续下去",
+          "example": "Things went on as usual."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 293340,
-      "endMs": 300780,
-      "en": "or sugar. Easy to break down, high in energy and pretty tasty. This is so",
-      "zh": "也就是一种糖。葡萄糖容易代谢，能为细胞供能，尝起来还有甜味。这个办法太方便了，",
-      "note": "high in 表示某物的含量较高；可利用能量仍要通过完整的代谢反应获得。",
+      "startMs": 319560,
+      "endMs": 328420,
+      "en": "Photosynthesizing cells could mostly harness energy at their surfaces, which limited their maximum energy production, which limited their evolutionary avenues somewhat.",
+      "zh": "进行光合作用的细胞大多只能在表面获取能量，这限制了它们最大的能量产量，也在一定程度上限制了演化方向。",
+      "note": "两个 which 依次描述因果结果；avenue 在此比喻可走的演化途径。",
       "vocabs": [
         {
-          "word": "high in energy",
-          "meaning": "含有较高的能量",
-          "example": "The worksheet compares foods that are high in energy."
+          "word": "evolutionary avenues",
+          "meaning": "演化途径",
+          "example": "A new adaptation can open up evolutionary avenues."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 300780,
-      "endMs": 304539,
-      "en": "convenient that some cells decided that instead of doing all that pesky",
-      "zh": "于是从演化结果看，一些细胞走上了另一条路：不用自己做那一套",
-      "note": "instead of 后接动名词；decided 是拟人化叙述，不表示细胞有计划地选定演化方向。",
+      "startMs": 329220,
+      "endMs": 336560,
+      "en": "So time passed. Some cells made sugar, others ate them. Evolution did its thing, but overall",
+      "zh": "于是时间过去了。有些细胞制造糖，有些则吃掉它们。演化按它的方式进行，但总体而言，",
+      "note": "do its thing 是口语，指事物自然继续其过程；overall 引出总体情况。",
       "vocabs": [
         {
-          "word": "instead of doing",
-          "meaning": "不去做……，而是",
-          "example": "Instead of doing the whole walk, we took the shorter loop."
+          "word": "Evolution did its thing",
+          "meaning": "演化照常进行",
+          "example": "Nature did its thing while we watched."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 304539,
-      "endMs": 308500,
-      "en": "photosynthesis work themselves, they would just swallow other cells that did",
-      "zh": "光合作用，而是吞食会做光合作用的细胞，",
-      "note": "did 替代上一句的 do photosynthesis，避免重复；影片描述的是一种演化上的取食方式。",
+      "startMs": 336560,
+      "endMs": 342740,
+      "en": "things stayed pretty much the same for hundreds of millions of years. Until one day,",
+      "zh": "数亿年来，情况基本没变。直到有一天，",
+      "note": "pretty much 表示基本、大致；until one day 设置叙事转折。",
       "vocabs": [
         {
-          "word": "other cells that did",
-          "meaning": "其他会这样做的细胞",
-          "example": "The drawing contrasts the inactive cells with other cells that did respond."
+          "word": "pretty much the same",
+          "meaning": "基本相同",
+          "example": "The design remained pretty much the same."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 308500,
-      "endMs": 311939,
-      "en": "and take their glucose",
-      "zh": "从它们身上获得糖类和其他可用的养分。",
-      "note": "take 在这里泛指取得营养；它写的是能量来源的变化，并非生物有意制定的策略。",
+      "startMs": 343440,
+      "endMs": 352220,
+      "en": "a cell ate another and did not kill it. Instead, they became one cell. Nothing had changed that day,",
+      "zh": "一个细胞吃掉另一个，却没有杀死它。相反，它们成了一个细胞。那一天似乎什么都没变，",
+      "note": "instead 表示替代或相反。这是对内共生演化过程的故事化简述，具体历史仍有研究。",
       "vocabs": [
         {
-          "word": "take their glucose",
-          "meaning": "获取它们的葡萄糖",
-          "example": "The narrator uses take their glucose as shorthand for gaining nutrients."
+          "word": "became one cell",
+          "meaning": "成为一个细胞",
+          "example": "The animation shows how the two partners became one cell."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 310000,
-      "endMs": 312000,
-      "en": "and ATP.",
-      "zh": "以及 ATP。",
-      "note": "常读字母 A-T-P；这里是承接上条的产物列表，并不是把 ATP 等同于能量本身。",
+      "startMs": 352220,
+      "endMs": 354720,
+      "en": "but Earth would be different forever.",
+      "zh": "但从此以后，地球将永远不同。",
+      "note": "would 表示过去视角下的未来，foreshadowing 强调后来产生的影响。",
       "vocabs": [
         {
-          "word": "ATP",
-          "meaning": "三磷酸腺苷",
-          "example": "The biology glossary lists ATP under the letter A."
+          "word": "different forever",
+          "meaning": "永远不同",
+          "example": "That discovery made the field different forever."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 312000,
-      "endMs": 317620,
-      "en": "This is widely considered one of the biggest anime betrayals in evolutionary history.",
-      "zh": "用影片的玩笑说法，这简直是进化史上最戏剧性的“动漫背刺”之一。",
-      "note": "one of 后接最高级加复数；anime betrayals 是旁白的网络式调侃，并不是说细胞有背叛意图。",
+      "startMs": 356420,
+      "endMs": 359960,
+      "en": "This cell became the ancestor of all animals on this planet.",
+      "zh": "这个细胞成了地球上所有动物的祖先。",
+      "note": "ancestor 是祖先；原片用来描述真核细胞演化的重要事件，下一句包括变形虫，并非都是动物。",
       "vocabs": [
         {
-          "word": "one of the biggest",
-          "meaning": "最大的几项之一；最厉害的之一",
-          "example": "This was one of the biggest surprises in the final chapter."
+          "word": "the ancestor of",
+          "meaning": "……的祖先",
+          "example": "The fossil belonged to an ancient relative of the ancestor of modern birds."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 317620,
-      "endMs": 320179,
-      "en": "And so things went on.",
-      "zh": "事情就这样继续发展。",
-      "note": "go on 强调过程继续；things 在这里泛指前面叙述的历史情景。",
+      "startMs": 360680,
+      "endMs": 367560,
+      "en": "Blue whales, amoeba, dinosaurs, jellyfish, pink fairy armadillos, and Sunda colugos.",
+      "zh": "蓝鲸、变形虫、恐龙、水母、粉红仙犰狳和巽他鼯猴。",
+      "note": "并列名词举例；amoeba 属变形虫类，Sunda colugo 是滑翔哺乳动物，不是真会飞的猴。",
       "vocabs": [
         {
-          "word": "things went on",
-          "meaning": "事情继续发展；日子照常过",
-          "example": "After the guests left, things went on much as before."
+          "word": "Sunda colugos",
+          "meaning": "巽他鼯猴",
+          "example": "Sunda colugos glide between trees."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 320179,
-      "endMs": 324300,
-      "en": "Photosynthesizing cells could mostly harness energy at their surfaces, which limited their",
-      "zh": "影片把能量供给的一项限制概括为：能进行光合作用的细胞主要在近表面的区域获得能量，这限制了它们",
-      "note": "harness 作动词表示利用现有能量；这里是便于理解的尺度概括，不是说所有这类细胞都只有单一供能位置和限制。",
+      "startMs": 368400,
+      "endMs": 372920,
+      "en": "And of course, you. All can trace back their existence to this moment.",
+      "zh": "当然还有你。它们的存在都可以追溯到这个时刻。",
+      "note": "trace back to 表示追溯到某个起点；原片以一个故事化事件表示古老共同祖先。",
       "vocabs": [
         {
-          "word": "harness energy",
-          "meaning": "获取并利用能量",
-          "example": "The exhibit shows how plants harness energy from sunlight."
+          "word": "trace back their existence",
+          "meaning": "追溯其存在",
+          "example": "Historians trace back their existence to ancient settlements."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 324300,
-      "endMs": 329280,
-      "en": "maximum energy production, which limited their evolutionary avenue somewhat.",
-      "zh": "能够提供的最大能量，也在一定程度上限制了进一步演化的方向。",
-      "note": "somewhat 缓和 limited 的语气；能量供给是一个可能约束，不决定所有演化道路。",
+      "startMs": 374100,
+      "endMs": 381400,
+      "en": "The merging of two living beings is so important because when those two cells became one, they became way more powerful.",
+      "zh": "两个生命体的合并之所以如此重要，是因为当两个细胞合为一个时，它们变得强大得多。",
+      "note": "way 是口语化比较级强化词，相当于 much；merging 是名词化的动作。",
       "vocabs": [
         {
-          "word": "somewhat",
-          "meaning": "在一定程度上；稍微",
-          "example": "The new instructions were somewhat easier to follow."
+          "word": "way more powerful",
+          "meaning": "强大得多",
+          "example": "The updated system is way more powerful."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 329280,
-      "endMs": 331260,
-      "en": "So time passed.",
-      "zh": "时间就这样过去。",
-      "note": "这是叙事转场，用过去时跳过一段长时段，不必给它赋予确定长度。",
+      "startMs": 382220,
+      "endMs": 390300,
+      "en": "The formerly independent cell in the inside could stop trying to survive. It could concentrate on one thing, make ATP.",
+      "zh": "内部那个曾经独立的细胞可以不再为自己的生存奔忙。它可以专注一件事：制造ATP。",
+      "note": "formerly 表示从前；concentrate on 后接关注对象。内共生描述是拟人化叙述。",
       "vocabs": [
         {
-          "word": "time passed",
-          "meaning": "时间流逝",
-          "example": "As time passed, the sketchbook filled up."
+          "word": "concentrate on one thing",
+          "meaning": "专注于一件事",
+          "example": "She decided to concentrate on one thing at a time."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 331260,
-      "endMs": 335000,
-      "en": "Some cells made sugar, others ate them.",
-      "zh": "有的细胞制造糖，有的细胞则以它们为食。",
-      "note": "sugar 在科普语境可泛指相关糖类，而不是特指食用蔗糖；后面的 them 指制造糖的细胞。",
+      "startMs": 391460,
+      "endMs": 394960,
+      "en": "It became the powerhouse of the cell, the first mitochondria.",
+      "zh": "它成了细胞的动力工厂，也就是最早的线粒体。",
+      "note": "powerhouse 原指发电站，比喻提供重要能量的部分；mitochondria 是复数形式。",
       "vocabs": [
         {
-          "word": "made sugar",
-          "meaning": "制造糖",
-          "example": "The chef made sugar decorations for the cake."
+          "word": "the powerhouse of the cell",
+          "meaning": "细胞的动力工厂",
+          "example": "The textbook calls mitochondria the powerhouse of the cell."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 335000,
-      "endMs": 339219,
-      "en": "Evolution did its thing, but overall things stayed pretty much the same for hundreds",
-      "zh": "演化仍在继续。不过按影片的概括，这种总体格局持续了",
-      "note": "do its thing 是口语化的“照常运作”；影片是在讲总体格局相对稳定，并不是说生物在这段时间毫无变化。",
+      "startMs": 395680,
+      "endMs": 402060,
+      "en": "The host cell's job became to ensure survival in the dangerous world and provide the mitochondria with food.",
+      "zh": "宿主细胞的职责变成在危险世界中保证生存，并为线粒体提供食物。",
+      "note": "provide A with B 表示给A提供B；ensure 表示确保。",
       "vocabs": [
         {
-          "word": "Evolution did its thing",
-          "meaning": "演化继续照常发生",
-          "example": "We left the dough alone, and the yeast did its thing."
+          "word": "provide the mitochondria with food",
+          "meaning": "为线粒体提供食物",
+          "example": "The host can provide the mitochondria with substrates."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 339219,
-      "endMs": 341660,
-      "en": "of millions of years.",
-      "zh": "几亿年。",
-      "note": "hundreds of millions 合起来是数亿，不能单把 millions 在本句译成“几百万年”。",
+      "startMs": 403160,
+      "endMs": 408000,
+      "en": "Mitochondria basically reverse photosynthesis in a similarly complex process.",
+      "zh": "线粒体基本上通过一个同样复杂的过程反转光合作用。",
+      "note": "basically 表示大体而言；原片比较净反应，细胞呼吸并非把光合作用每一步逆转。",
       "vocabs": [
         {
-          "word": "millions of years",
-          "meaning": "数百万年；与上条合为数亿年",
-          "example": "The rock layers formed over millions of years."
+          "word": "reverse photosynthesis",
+          "meaning": "反转光合作用",
+          "example": "Respiration does not literally reverse photosynthesis."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 341660,
-      "endMs": 347100,
-      "en": "Until one day, in this simplified story, one cell took another inside it and the two survived together.",
-      "zh": "直到远古时期，可能发生过一类关键事件：一个细胞进入了另一个细胞，并在里面存活下来。",
-      "note": "这是叙事里突出转折的说法；内共生是远古演化解释，具体何时、如何进入并不能据旁白确定。",
+      "startMs": 408580,
+      "endMs": 418120,
+      "en": "They take sugar molecules that we got from eating other living things, combust them with oxygen and precursor molecules to make new energy-rich ATP molecules.",
+      "zh": "它们获取我们吃下其他生物后得到的糖分子，让它们与氧和前体分子一起反应燃烧，制造富含能量的新ATP分子。",
+      "note": "combust 是燃烧；原片用燃烧比喻分阶段的细胞呼吸，线粒体利用糖的代谢产物等底物。",
       "vocabs": [
         {
-          "word": "Until one day",
-          "meaning": "直到有一天",
-          "example": "The key lay in the drawer until one day the owner came looking for it."
+          "word": "energy-rich ATP molecules",
+          "meaning": "富含能量的ATP分子",
+          "example": "Cells use energy-rich ATP molecules in many reactions."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 347100,
-      "endMs": 350979,
-      "en": "Instead, they became one cell.",
-      "zh": "这两个细胞最终形成了一个共生的整体。",
-      "note": "became one 是对长过程的浓缩；这里描述稳定内共生关系逐渐成形，不是说两者瞬间完全融合。",
+      "startMs": 418740,
+      "endMs": 428400,
+      "en": "This process works like a tiny furnace and spits out waste products like CO2, water, and a little bit of kinetic energy that you experience as body heat.",
+      "zh": "这一过程就像小火炉一样运转，排出二氧化碳、水等废物，以及一点你感受到的体热形式的动能。",
+      "note": "spit out 为排出、吐出；原片将热与微观粒子运动联系，代谢释放的部分能量成为热。",
       "vocabs": [
         {
-          "word": "they became one",
-          "meaning": "它们合为一体；成了一个整体",
-          "example": "The two short stories fit together until they became one."
+          "word": "a tiny furnace",
+          "meaning": "一座小火炉",
+          "example": "The old stove looked like a tiny furnace."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 350979,
-      "endMs": 356539,
-      "en": "Nothing had changed that day, but Earth would be different forever.",
-      "zh": "这种变化起初并不起眼，却最终改写了地球生命的历史。",
-      "note": "would 在历史叙述中表示从过去时点往后看的结果；影片说的“那天”不宜理解成已确定的一天。",
+      "startMs": 429040,
+      "endMs": 434800,
+      "en": "This first division of labor meant the new cell had way more energy available than any cell before,",
+      "zh": "这次最早的分工意味着，新细胞可利用的能量比以前任何细胞都多得多，",
+      "note": "division of labor 是分工；原片简化了线粒体与复杂细胞演化之间的关系。",
       "vocabs": [
         {
-          "word": "Earth would be different forever",
-          "meaning": "地球以后将彻底不同",
-          "example": "In the novel, Earth would be different forever after the expedition returned."
+          "word": "division of labor",
+          "meaning": "分工",
+          "example": "The project relied on a clear division of labor."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 356539,
-      "endMs": 363739,
-      "en": "In that model, a host containing the ancestor of mitochondria helped give rise to diverse eukaryotes:",
-      "zh": "这段早期真核生命的历史，后来关联到蓝鲸、变形虫、恐龙，",
-      "note": "ancestor 指演化上的祖先。动物和变形虫都属真核生物，但变形虫不是动物；线粒体的源头在更早的真核演化中。",
+      "startMs": 435260,
+      "endMs": 439560,
+      "en": "which meant more possibilities for evolution to enable more complex cells.",
+      "zh": "这意味着演化有了更多机会，让更复杂的细胞成为可能。",
+      "note": "which 指代前句带来的变化；enable 表示使之成为可能。",
       "vocabs": [
         {
-          "word": "the ancestor",
-          "meaning": "祖先；共同祖先",
-          "example": "The guide explained the difference between a modern species and the ancestor it shares with other species."
+          "word": "more possibilities for evolution",
+          "meaning": "更多演化可能性",
+          "example": "New adaptations can create more possibilities for evolution."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 363740,
-      "endMs": 368460,
-      "en": "amoebae, blue whales, dinosaurs, jellyfish, pink fairy armadillos, and Sunda colugos.",
-      "zh": "也关联到水母、粉红仙犰狳和巽他鼯猴。",
-      "note": "armadillo 是犰狳；pink fairy 是这个多词物种名的组成部分，而不是说真的有仙子。",
+      "startMs": 439560,
+      "endMs": 448600,
+      "en": "At some point, these cells began to form small groups or communities, which led to multicellular life, and finally, to you.",
+      "zh": "在某个时刻，这些细胞开始组成小群体或共同体，进而出现多细胞生命，最终出现了你。",
+      "note": "at some point 表示在某个不确定时刻；lead to 指导致。多细胞性有多条独立演化路径。",
       "vocabs": [
         {
-          "word": "pink fairy armadillos",
-          "meaning": "粉红仙犰狳",
-          "example": "The illustrated guide includes a page on pink fairy armadillos."
+          "word": "multicellular life",
+          "meaning": "多细胞生命",
+          "example": "The development of multicellular life changed ecosystems."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 368460,
-      "endMs": 370579,
-      "en": "And of course, you.",
-      "zh": "当然，也关联到你。",
-      "note": "这是口语插入语，用来补上叙述者认为不言自明的一项；这里只是把人也放入演化叙述。",
+      "startMs": 449620,
+      "endMs": 452780,
+      "en": "Today, you are a pile of trillions of cells,",
+      "zh": "今天，你是由数万亿个细胞堆成的，",
+      "note": "a pile of 是一堆，后接复数名词；trillions 是数万亿。",
       "vocabs": [
         {
-          "word": "And of course",
-          "meaning": "当然，还有……",
-          "example": "We invited the neighbors and of course their children."
+          "word": "trillions of cells",
+          "meaning": "数万亿个细胞",
+          "example": "The human body contains trillions of cells."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 370579,
-      "endMs": 374799,
-      "en": "All can trace back their existence to this moment.",
-      "zh": "这些生物都能把自己的演化历史追溯到那段早期变化。",
-      "note": "trace back to 指往回追溯到某个起源；this moment 是压缩历史的说法，不等于这些现代物种在同一刻出现。",
+      "startMs": 453140,
+      "endMs": 459140,
+      "en": "each filled with dozens, if not hundreds, of little machines that provide you with usable energy to stay alive.",
+      "zh": "每个细胞都装着几十甚至数百个小机器，给你提供维持生命的可用能量。",
+      "note": "dozens, if not hundreds 表示至少几十、甚至几百；各种细胞线粒体数量不同，原片是概括。",
       "vocabs": [
         {
-          "word": "trace back their existence",
-          "meaning": "追溯它们自身存在的来历",
-          "example": "Several of the shops trace back their existence to the old market."
+          "word": "dozens, if not hundreds",
+          "meaning": "几十甚至数百",
+          "example": "The archive contains dozens, if not hundreds, of letters."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 374799,
-      "endMs": 380040,
-      "en": "The merging of two living beings is so important because when those two cells became one,",
-      "zh": "这段共生历史很重要，因为两个原本各自生活的细胞走到一起之后，",
-      "note": "merging 是动名词作主语；此处指内共生建立及后续演化，并非一个现成的工程过程。",
+      "startMs": 459420,
+      "endMs": 464040,
+      "en": "If this process is interrupted, even for a few minutes, you die.",
+      "zh": "如果这一过程被中断，哪怕只是几分钟，你就会死亡。",
+      "note": "interrupted 是中断；原片强调持续能量供应的重要性，并不是适用于所有组织、所有情况的精确医学时限。",
       "vocabs": [
         {
-          "word": "The merging of two living beings",
-          "meaning": "两个生物体走到一起；两个生物体的结合",
-          "example": "The novel opens with the merging of two living beings."
+          "word": "is interrupted",
+          "meaning": "被中断",
+          "example": "The meeting is interrupted when the phone rings."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 380040,
-      "endMs": 382820,
-      "en": "they became way more powerful.",
-      "zh": "后来具备了比之前更强的供能能力。",
-      "note": "way 放在比较级前表示程度大，是口语说法；这里的 powerful 就影片上下文指供能优势，不是会使用武器。",
+      "startMs": 464760,
+      "endMs": 469380,
+      "en": "But if life is so fragile, wouldn't it be a good idea to store ATP,",
+      "zh": "但如果生命如此脆弱，储存ATP难道不是个好主意吗？",
+      "note": "wouldn't it be a good idea 是反问，引出下文关于ATP周转的解释。",
       "vocabs": [
         {
-          "word": "way more powerful",
-          "meaning": "强大得多",
-          "example": "The second lamp turned out to be way more powerful."
+          "word": "wouldn't it be a good idea",
+          "meaning": "……不是个好主意吗",
+          "example": "Wouldn't it be a good idea to check the data first?"
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 382820,
-      "endMs": 387500,
-      "en": "The formerly independent cell in the inside could stop trying to survive.",
-      "zh": "原本独立、后来住进宿主体内的那个细胞，逐渐不用再独自应对全部生存压力。",
-      "note": "formerly 强调原先状态；这段依赖不是细胞主动决定，而是共生关系在演化中逐渐加深。",
+      "startMs": 469560,
+      "endMs": 474740,
+      "en": "like we store sugar in our fat cells, so we don't die if we stop breathing for a while?",
+      "zh": "就像我们在脂肪细胞中储存糖那样，这样短暂停止呼吸也不会死？",
+      "note": "这是原片的问题和不严谨类比；脂肪细胞主要存甘油三酯，糖原主要在肝脏和肌肉。不是屏息建议。",
       "vocabs": [
         {
-          "word": "The formerly independent cell",
-          "meaning": "原本独立生活的细胞",
-          "example": "The figure labels “The formerly independent cell” to clarify the timeline."
+          "word": "in our fat cells",
+          "meaning": "在我们的脂肪细胞中",
+          "example": "Energy is stored in our fat cells mainly as fat."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 387500,
-      "endMs": 391560,
-      "en": "It could concentrate on one thing, make ATP.",
-      "zh": "它在这个整体里越来越专门承担一项功能：生成 ATP。",
-      "note": "concentrate on 后接任务；这里用拟人说法讲演化中的功能分化，不表示细胞有主观目标。",
+      "startMs": 476120,
+      "endMs": 481500,
+      "en": "If life has solved so many problems to make you live today, what's up with the dying quickly thing?",
+      "zh": "如果生命已经解决这么多难题，让你活到今天，那为什么还会这么快死亡呢？",
+      "note": "what's up with 是询问某事为什么如此的口语表达；the...thing 泛指这件事。",
       "vocabs": [
         {
-          "word": "concentrate on one thing",
-          "meaning": "集中做一件事；专注于一项功能",
-          "example": "I try to concentrate on one thing before checking my messages."
+          "word": "what's up with",
+          "meaning": "……是怎么回事",
+          "example": "What's up with the sudden change?"
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 391560,
-      "endMs": 396159,
-      "en": "It became the powerhouse of the cell, the first mitochondria.",
-      "zh": "它由此成为细胞的“动力站”，也就是最早的线粒体。",
-      "note": "powerhouse 是供能类比，意指线粒体在许多真核细胞的 ATP 生成中起重要作用，并非细胞一切能量都来自它。",
+      "startMs": 482040,
+      "endMs": 488900,
+      "en": "Even simple bacteria like E. coli make about 50 times their body weight in ATP for every cell division.",
+      "zh": "即便像大肠杆菌这样简单的细菌，每次细胞分裂也会制造大约自身重量50倍的ATP。",
+      "note": "for every 表示每一次；50倍是原片所用的ATP周转量估算，并非同时储存。",
       "vocabs": [
         {
-          "word": "the powerhouse of the cell",
-          "meaning": "细胞的动力站",
-          "example": "The poster uses “the powerhouse of the cell” as a memorable caption."
+          "word": "for every cell division",
+          "meaning": "每次细胞分裂",
+          "example": "The model estimates the resources needed for every cell division."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 396159,
-      "endMs": 401480,
-      "en": "The host cell's job became to ensure survival in the dangerous world and provide the mitochondria",
-      "zh": "在这个逐渐形成的分工里，宿主细胞维持整个体系的生存，还为线粒体提供",
-      "note": "host 指容纳另一生物或细胞构件的一方；job 是拟人化的分工说法，而非事先约定。",
+      "startMs": 489680,
+      "endMs": 493940,
+      "en": "Your trillions of cells need a lot of ATP to keep you around.",
+      "zh": "你数万亿个细胞需要大量ATP，才能让你继续存在。",
+      "note": "keep someone around 表示让某人继续在场或存在，在这里是维持生命的口语描述。",
       "vocabs": [
         {
-          "word": "The host cell",
-          "meaning": "宿主细胞",
-          "example": "The host cell is drawn in gray in the classroom illustration."
+          "word": "keep you around",
+          "meaning": "让你继续存在",
+          "example": "The story will keep you around until the end."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 401480,
-      "endMs": 403840,
-      "en": "with food.",
-      "zh": "可用的营养物质。",
-      "note": "provide X with Y 表示向 X 提供 Y；这里说的是宿主内可用底物的供给，不是像喂动物一样喂线粒体。",
+      "startMs": 494580,
+      "endMs": 504000,
+      "en": "Every day your body produces and converts about 90 million billion billion molecules of ATP, about your own body weight.",
+      "zh": "你的身体每天产生并转化约9×10²⁵个ATP分子，总质量大约相当于你的体重。",
+      "note": "million billion billion 表示10^6×10^9×10^9，乘90等于9×10^25；这是原片的累计周转估算，不是体内ATP库存。",
       "vocabs": [
         {
-          "word": "with food",
-          "meaning": "提供食物；补给营养物质",
-          "example": "They provide the walkers with food at the rest stop."
+          "word": "about your own body weight",
+          "meaning": "大约相当于你自己的体重",
+          "example": "The load weighed about her own body weight."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 403840,
-      "endMs": 408960,
-      "en": "Mitochondria do not literally reverse photosynthesis, although the overall reactants and products can look like opposites.",
-      "zh": "从整体的输入和产出来看，线粒体内的有氧呼吸有点像光合作用的反向过程，但具体反应并不相同。",
-      "note": "reverse 指总体输入、输出方向的直观对照；有氧呼吸与光合作用不是把同一套反应简单倒放。",
+      "startMs": 504780,
+      "endMs": 509380,
+      "en": "You need a whole person's worth of ATP just to make it through a single day.",
+      "zh": "你需要整整一个人的重量那么多ATP，才足以度过一天。",
+      "note": "a person's worth of 表示相当于一个人的量；make it through 表示度过。",
       "vocabs": [
         {
-          "word": "reverse photosynthesis",
-          "meaning": "像是反向进行的光合作用",
-          "example": "The documentary describes why “reverse photosynthesis” is only a broad analogy."
+          "word": "make it through a single day",
+          "meaning": "度过一天",
+          "example": "She needed enough rest to make it through a single day."
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 408960,
-      "endMs": 412939,
-      "en": "They use products derived from sugar molecules that we got from eating other living things,",
-      "zh": "我们通过吃其他生物得到的糖，可以作为这个过程的原料。",
-      "note": "molecule 是分子；原片把这个过程说成燃烧只是比喻，并不是线粒体里有火。",
+      "startMs": 510400,
+      "endMs": 514600,
+      "en": "Even storing enough ATP to last you a few minutes is basically impossible.",
+      "zh": "就连储存足够维持你几分钟的ATP，基本也是不可能的。",
+      "note": "enough...to do 表示足以；last someone a period 表示够某人使用一段时间。",
       "vocabs": [
         {
-          "word": "sugar molecules",
-          "meaning": "糖分子",
-          "example": "The display shows simple drawings of sugar molecules."
+          "word": "to last you a few minutes",
+          "meaning": "够你用几分钟",
+          "example": "The battery is meant to last you a few minutes."
         }
       ]
     },
     {
       "id": 82,
-      "startMs": 412939,
-      "endMs": 419359,
-      "en": "and in aerobic respiration, oxygen helps make it possible to produce new ATP molecules.",
-      "zh": "在线粒体里，有氧呼吸利用氧气和这些原料，让部分可用的化学自由能转存到新生成的 ATP 中。",
-      "note": "此处说的是能量转换，不是凭空制造能量；ATP 水解能够在适当条件下驱动许多细胞活动。",
+      "startMs": 515600,
+      "endMs": 520820,
+      "en": "An ATP molecule is really good for shifting energy around quickly, but it's terrible for storage,",
+      "zh": "一个ATP分子很擅长快速转移能量，却很不适合储存，",
+      "note": "good for 与 terrible for 对比两种性质；shifting 是移动、转移。",
       "vocabs": [
         {
-          "word": "ATP molecules",
-          "meaning": "ATP 分子",
-          "example": "The biology chart uses small circles to represent ATP molecules."
+          "word": "shifting energy around quickly",
+          "meaning": "快速转移能量",
+          "example": "Cells need molecules for shifting energy around quickly."
         }
       ]
     },
     {
       "id": 83,
-      "startMs": 419359,
-      "endMs": 424959,
-      "en": "This process works like a tiny furnace and spits out waste products like CO2, water,",
-      "zh": "影片把它比作一座微型炉子：过程会产生二氧化碳和水，",
-      "note": "furnace 是火炉或熔炉；like 表明只是对化学过程和释放热量的粗略类比。",
+      "startMs": 520820,
+      "endMs": 525960,
+      "en": "since it has only 1% of a glucose molecule's energy at three times its mass.",
+      "zh": "因为它只有葡萄糖分子1%的能量，质量却是葡萄糖的三倍。",
+      "note": "since 引出原因；原片用ATP水解与葡萄糖完全氧化作粗略比较，实际能量值随条件变化。",
       "vocabs": [
         {
-          "word": "a tiny furnace",
-          "meaning": "一座小火炉；像微型炉子的结构",
-          "example": "The cheerful narrator calls the bright kiln a tiny furnace."
+          "word": "at three times its mass",
+          "meaning": "质量是其三倍",
+          "example": "The second sample contains more material at three times its mass."
         }
       ]
     },
     {
       "id": 84,
-      "startMs": 424959,
-      "endMs": 429640,
-      "en": "and some energy is released as heat, a contributor to your body heat.",
-      "zh": "同时也会释放一些热，构成体热的一部分。",
-      "note": "body heat 指人体的热量；这里可说代谢过程中一部分能量以热释放，不必把体热归为另一股单独的“动能废料”。",
+      "startMs": 526840,
+      "endMs": 531440,
+      "en": "So ATP is constantly produced and used up fairly quickly.",
+      "zh": "因此ATP始终在不断生成，又相当迅速地被消耗。",
+      "note": "produced 和 used up 是并列被动结构；fairly 表示相当。",
       "vocabs": [
         {
-          "word": "body heat",
-          "meaning": "体热；身体释放的热",
-          "example": "Wool helps keep body heat from escaping too quickly."
+          "word": "used up",
+          "meaning": "被耗尽",
+          "example": "The supplies were used up quickly."
         }
       ]
     },
     {
       "id": 85,
-      "startMs": 429640,
-      "endMs": 433879,
-      "en": "One hypothesis is that this division of labor gave the new cells more usable energy than",
-      "zh": "一种假说认为，这种早期分工给新细胞带来了更多可用能量，",
-      "note": "division of labor 常指任务由不同部分承担；这里用在演化关系上，能量优势是解释复杂性的一种假说。",
+      "startMs": 532420,
+      "endMs": 541400,
+      "en": "This was the short and simplified story of the molecule that allows you to be different from the dead universe and to be the slinky on the escalator.",
+      "zh": "这就是那个分子的简短而简化的故事，它让你区别于无生命的宇宙，成为自动扶梯上的弹簧玩具。",
+      "note": "that 修饰 molecule；allow someone to 表示使某人能够做某事。",
       "vocabs": [
         {
-          "word": "division of labor",
-          "meaning": "分工",
-          "example": "A clear division of labor made the group project easier."
+          "word": "the short and simplified story",
+          "meaning": "简短而简化的故事",
+          "example": "This is the short and simplified story of the discovery."
         }
       ]
     },
     {
       "id": 86,
-      "startMs": 433879,
-      "endMs": 440479,
-      "en": "their ancestors had, which may have opened possibilities for more complex cells.",
-      "zh": "而这个优势可能为更复杂细胞的演化打开了更多可能。",
-      "note": "complex 表示构成和功能更复杂；更多能量只是所提的一种条件，不表示复杂性一定会出现。",
+      "startMs": 541560,
+      "endMs": 547080,
+      "en": "It is a weird story. There is this molecule you need to survive at all times.",
+      "zh": "这是个奇怪的故事。你必须时刻拥有这种分子才能生存。",
+      "note": "weird 表示奇怪；at all times 表示在所有时刻、始终。",
       "vocabs": [
         {
-          "word": "more complex cells",
-          "meaning": "更复杂的细胞",
-          "example": "The biology video compares simpler forms with more complex cells."
+          "word": "at all times",
+          "meaning": "始终；时刻",
+          "example": "The equipment must be monitored at all times."
         }
       ]
     },
     {
       "id": 87,
-      "startMs": 440479,
-      "endMs": 445620,
-      "en": "At some point, these cells began to form small groups or communities, which led to",
-      "zh": "后来，有些细胞开始组成小团体或群落，",
-      "note": "community 在生物语境可描述共同存在的一群个体；这里是对某些谱系历史的概括。",
+      "startMs": 547660,
+      "endMs": 554340,
+      "en": "You need it to keep moving because even a short break brings your slinky to a stop. And you need to make it yourself.",
+      "zh": "你需要它保持运动，因为哪怕短暂中断也会让你的弹簧玩具停下来。而且你还需要自己制造它。",
+      "note": "bring A to a stop 表示让A停止；呼应开场的弹簧比喻。",
       "vocabs": [
         {
-          "word": "small groups or communities",
-          "meaning": "小群体或群落",
-          "example": "The survey described small groups or communities along the coast."
+          "word": "brings your slinky to a stop",
+          "meaning": "让弹簧玩具停下来",
+          "example": "Friction brings the spinning toy to a stop."
         }
       ]
     },
     {
       "id": 88,
-      "startMs": 445620,
-      "endMs": 449780,
-      "en": "multicellular life along several independent evolutionary paths, one of which eventually led to you.",
-      "zh": "多细胞生命在不同谱系中先后演化出来，人类也来自其中一支。",
-      "note": "multi- 表示“多个”，cellular 指细胞；多细胞性有多次起源，原片的直线讲法不是唯一演化路径。",
+      "startMs": 554340,
+      "endMs": 561640,
+      "en": "It's like driving a car at full speed while producing fuel in the trunk with junk that you pick up from the side of the road.",
+      "zh": "这就像开着汽车全速行驶，同时用路边捡来的废品在后备箱里制造燃料。",
+      "note": "while doing 表示同时进行；junk 指废品。这是对生命自给能量的比喻。",
       "vocabs": [
         {
-          "word": "multicellular life",
-          "meaning": "多细胞生命",
-          "example": "The timeline marks several appearances of multicellular life."
+          "word": "at full speed",
+          "meaning": "全速",
+          "example": "The train traveled at full speed."
         }
       ]
     },
     {
       "id": 89,
-      "startMs": 449780,
-      "endMs": 455480,
-      "en": "Today you are a pile of trillions of cells, many with dozens, if not hundreds",
-      "zh": "今天，你的身体由数万亿个细胞组成，许多细胞里都有几十个，甚至几百个",
-      "note": "if not 在这里是递进补充“说不定还达到更高值”；线粒体数量因细胞而异，成熟的人类红细胞没有线粒体。",
+      "startMs": 562360,
+      "endMs": 571180,
+      "en": "As far as we know, this all began billions of years ago, when tiny parts of the dead universe came together and became something else for a moment.",
+      "zh": "据我们所知，这一切始于数十亿年前，那时无生命宇宙的微小部分聚到一起，暂时变成了另一种东西。",
+      "note": "as far as we know 是认知范围限定；came together 表示汇合。",
       "vocabs": [
         {
-          "word": "dozens, if not hundreds",
-          "meaning": "几十个，甚至几百个",
-          "example": "The library held dozens, if not hundreds, of local maps."
+          "word": "As far as we know",
+          "meaning": "据我们所知",
+          "example": "As far as we know, the records are complete."
         }
       ]
     },
     {
       "id": 90,
-      "startMs": 455480,
-      "endMs": 459980,
-      "en": "of little machines that provide you with usable energy to stay alive.",
-      "zh": "像微型机器一样的线粒体，为细胞活动提供可用的能量。",
-      "note": "provide somebody with something 是“向某人提供某物”；机器是功能比喻，并非所有 ATP 都由线粒体产生。",
+      "startMs": 571520,
+      "endMs": 574580,
+      "en": "It could keep itself going. It could grow.",
+      "zh": "它可以自行维持下去。它可以生长。",
+      "note": "keep itself going 表示维持自身过程；两个简短并列句强调生命特征。",
       "vocabs": [
         {
-          "word": "provide you with usable energy",
-          "meaning": "为你提供可用能量",
-          "example": "A balanced meal can provide you with usable energy for a long walk."
+          "word": "keep itself going",
+          "meaning": "自行维持下去",
+          "example": "The system needs feedback to keep itself going."
         }
       ]
     },
     {
       "id": 91,
-      "startMs": 459980,
-      "endMs": 464140,
-      "en": "If this process is interrupted for long enough in vital tissues, it can be life-threatening.",
-      "zh": "如果维持生命所需的 ATP 供应持续中断，就会危及生命。",
-      "note": "is interrupted 是被动语态；这里强调关键能量供应长期失效的危险，不存在适用于所有细胞的固定倒计时。",
+      "startMs": 575260,
+      "endMs": 579320,
+      "en": "That moment set the slinky in motion, and it's been going ever since.",
+      "zh": "那个时刻让弹簧玩具开始运动，并且从那以后就一直在运动。",
+      "note": "set ... in motion 表示启动；ever since 与现在完成进行时连用，表示延续至今。",
       "vocabs": [
         {
-          "word": "this process is interrupted",
-          "meaning": "这个过程被中断",
-          "example": "The alarm sounds if this process is interrupted."
+          "word": "set the slinky in motion",
+          "meaning": "让弹簧玩具开始运动",
+          "example": "A small push set the slinky in motion."
         }
       ]
     },
     {
       "id": 92,
-      "startMs": 465000,
-      "endMs": 470000,
-      "en": "But if life is so fragile, wouldn't it be a good idea to store ATP?",
-      "zh": "可生命既然这么脆弱，把 ATP 储存起来不是个好办法吗？",
-      "note": "否定疑问句常用来提出建议或制造期待；这里是引出解释的设问。",
+      "startMs": 580060,
+      "endMs": 583980,
+      "en": "From the very first cells to you watching this now.",
+      "zh": "从最初的细胞，一直延续到现在观看这段视频的你。",
+      "note": "from...to... 连接一个跨度；watching this now 作后置修饰。",
       "vocabs": [
         {
-          "word": "wouldn't it be a good idea",
-          "meaning": "这难道不是个好主意吗",
-          "example": "Wouldn't it be a good idea to bring a spare notebook?"
+          "word": "the very first cells",
+          "meaning": "最初的细胞",
+          "example": "The book discusses the very first cells."
         }
       ]
     },
     {
       "id": 93,
-      "startMs": 470000,
-      "endMs": 476000,
-      "en": "We store some glucose as glycogen in the liver and muscles, and much longer-term energy as fat.",
-      "zh": "就像我们在肝脏和肌肉中储存糖原、在脂肪组织中储存甘油三酯那样？",
-      "note": "store 可指为以后使用而存放；人体这两类储能物质不同，原片的类比并不意味着储能可以替代呼吸。",
+      "startMs": 584960,
+      "endMs": 589380,
+      "en": "At some point, you will merge with the rest of the dead universe again.",
+      "zh": "终有一天，你会重新融入无生命宇宙的其他部分。",
+      "note": "merge with 表示与……合并；此处是死亡后物质重新进入自然循环的哲学表达。",
       "vocabs": [
         {
-          "word": "we store",
-          "meaning": "我们储存",
-          "example": "In summer, we store the extra blankets in a closet."
+          "word": "merge with",
+          "meaning": "与……合并",
+          "example": "The two streams merge with each other."
         }
       ]
     },
     {
       "id": 94,
-      "startMs": 476000,
-      "endMs": 482000,
-      "en": "If life has solved so many problems to make you live today, what's up with the dying quickly thing?",
-      "zh": "生命为让你活到今天已经解决那么多难题，怎么还是这么容易突然停下来？",
-      "note": "what's up with 是口语提问，常带困惑或惊讶；此处为旁白设问，不是对个人健康结局的判断。",
+      "startMs": 590240,
+      "endMs": 593860,
+      "en": "Maybe you'll tell it stories about your adventures. Maybe not.",
+      "zh": "也许你会向它讲述自己的冒险故事。也许不会。",
+      "note": "tell someone stories 是给某人讲故事；it 回指宇宙，是拟人化叙述。",
       "vocabs": [
         {
-          "word": "what's up with",
-          "meaning": "……是怎么回事",
-          "example": "What's up with the empty noticeboard today?"
+          "word": "stories about your adventures",
+          "meaning": "关于你冒险经历的故事",
+          "example": "Tell us stories about your adventures."
         }
       ]
     },
     {
       "id": 95,
-      "startMs": 482000,
-      "endMs": 490000,
-      "en": "Even simple bacteria can recycle large amounts of ATP while they grow.",
-      "zh": "就连结构简单的细菌，在生长过程中也会大量周转 ATP。",
-      "note": "simple 指相对结构层次；细胞分裂中的 ATP 周转因条件而异，“数十倍”不是固定数值。",
+      "startMs": 595460,
+      "endMs": 599420,
+      "en": "But before you find out, you get to do what life does best.",
+      "zh": "但在知道答案之前，你可以做生命最擅长的事。",
+      "note": "get to do 表示有机会做；what life does best 是名词性从句。",
       "vocabs": [
         {
-          "word": "simple bacteria",
-          "meaning": "结构简单的细菌",
-          "example": "The illustration begins with simple bacteria before moving to larger cells."
+          "word": "what life does best",
+          "meaning": "生命最擅长的事",
+          "example": "The last scene celebrates what life does best."
         }
       ]
     },
     {
       "id": 96,
-      "startMs": 490000,
-      "endMs": 494000,
-      "en": "Your trillions of cells need a lot of ATP to keep you around.",
-      "zh": "你体内数以万亿计的细胞，需要大量 ATP 才能维持你的生命活动。",
-      "note": "a lot of 可接不可数用法的物质或总量；keep you around 在这里是“让你继续活着”的口语。",
-      "vocabs": [
-        {
-          "word": "a lot of ATP",
-          "meaning": "大量 ATP",
-          "example": "The chart shows why active cells use a lot of ATP."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 494000,
-      "endMs": 502000,
-      "en": "By one rough estimate, your body produces and recycles about 90 million billion billion molecules of ATP per day.",
-      "zh": "按影片的粗略估算，你的身体每天循环使用约 9×10²⁵ 个 ATP 分子。",
-      "note": "molecules of 用于按分子计数；90 million billion billion = 9×10²⁵，这里是反复合成和使用的日累计量。",
-      "vocabs": [
-        {
-          "word": "molecules of ATP",
-          "meaning": "ATP 分子",
-          "example": "The diagram counts molecules of ATP as separate units."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 502000,
-      "endMs": 504000,
-      "en": "A total mass roughly comparable to your own body weight, added up over the day.",
-      "zh": "累计周转量折合质量，大约相当于你自己的体重。",
-      "note": "own 强调归属；这里的体重是用来比较一天的累计周转量，不是体内某时的存量。",
-      "vocabs": [
-        {
-          "word": "your own body weight",
-          "meaning": "你自己的体重",
-          "example": "Imagine a pile of books that weighs as much as your own body weight."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 504000,
-      "endMs": 510000,
-      "en": "That is ATP turnover, not the amount stored at once, as you make it through a single day.",
-      "zh": "要度过一天，累计用过的 ATP 大约有一个人的体重那么多。",
-      "note": "make it through 表示度过一段时间或关口；所述数量包含重复周转，不等于每天新造这么多物质。",
-      "vocabs": [
-        {
-          "word": "make it through a single day",
-          "meaning": "撑过整整一天",
-          "example": "She needed a clear plan to make it through a single day of rehearsals."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 510000,
-      "endMs": 515000,
-      "en": "Instead of storing enough ATP for extended use, cells keep a small pool and rely on rapid recycling and short-term energy buffers.",
-      "zh": "细胞能暂时缓冲短期需求，但无法只靠现成的 ATP 储备长期维持活动。",
-      "note": "enough 修饰 ATP；原句用“几分钟”突出存量有限，并非说细胞不能持有任何 ATP；细胞通常持续再合成。",
-      "vocabs": [
-        {
-          "word": "storing enough ATP",
-          "meaning": "储存足量 ATP",
-          "example": "The chapter asks whether storing enough ATP would be a practical way to meet demand."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 515000,
-      "endMs": 519000,
-      "en": "An ATP molecule is really good for shifting energy around quickly,",
-      "zh": "ATP 分子擅长快速转移能量，",
-      "note": "shift around 表示在不同位置或用途之间调动；be good for 后可接动名词。",
-      "vocabs": [
-        {
-          "word": "shifting energy around quickly",
-          "meaning": "快速转移能量",
-          "example": "The cartoon uses a delivery cart as a metaphor for shifting energy around quickly."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 519000,
-      "endMs": 526000,
-      "en": "but it is terrible for storage over long periods. Per molecule, standard ATP hydrolysis releases roughly 1% of the energy of complete glucose oxidation.",
-      "zh": "却不适合拿来长期储能。按原片的近似比较，ATP 分子约为葡萄糖分子质量的三倍，但单次水解释放的能量，远少于一分子葡萄糖完全氧化所释放的能量。",
-      "note": "terrible for 表示不适合某个用途。片中约 1% 是每分子比较的粗略量级，实际取决于反应条件和采用的能量口径。",
-      "vocabs": [
-        {
-          "word": "terrible for storage",
-          "meaning": "很不适合储存",
-          "example": "The fabric folds neatly but is terrible for storage in a damp room."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 526000,
-      "endMs": 532000,
-      "en": "So ATP is constantly produced and used up fairly quickly.",
-      "zh": "所以 ATP 不断被合成，也很快被消耗。",
-      "note": "used up 强调被用掉；两个过去分词共享 is，描述 ATP 的快速周转，并非其组成物质就此消失。",
-      "vocabs": [
-        {
-          "word": "produced and used up",
-          "meaning": "被合成和消耗",
-          "example": "In the simulation, tokens are produced and used up throughout the round."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 532000,
-      "endMs": 538000,
-      "en": "This was the short and simplified story of the molecule that allows you to be different from the dead universe",
-      "zh": "这就是那种分子的简短故事。按影片的比喻，它让你和无生命的宇宙不同，",
-      "note": "simplified 表示为了讲清大意而省略细节；dead universe 是片中对无生命物质的诗意称呼。",
-      "vocabs": [
-        {
-          "word": "the short and simplified story",
-          "meaning": "简短而简化的故事",
-          "example": "Here is the short and simplified story of how the station was built."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 538000,
-      "endMs": 541000,
-      "en": "and to be the slinky on the escalator.",
-      "zh": "让你像扶梯上那只不断翻滚的弹簧玩具。",
-      "note": "Slinky 是能像走路一样层层翻滚的弹簧玩具；影片用它比喻持续消耗能量、维持生命过程。",
-      "vocabs": [
-        {
-          "word": "the slinky on the escalator",
-          "meaning": "自动扶梯上的弹簧玩具",
-          "example": "The illustrator drew the slinky on the escalator as a running visual joke."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 541000,
-      "endMs": 544000,
-      "en": "It is a weird story.",
-      "zh": "这故事挺奇怪。",
-      "note": "weird 是偏口语的“古怪、反常”，可表达好奇，并不一定是否定评价。",
-      "vocabs": [
-        {
-          "word": "a weird story",
-          "meaning": "一个古怪的故事",
-          "example": "My grandmother used to tell a weird story about that garden gate."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 544000,
-      "endMs": 547000,
-      "en": "There is this molecule you need to survive at all times.",
-      "zh": "你每时每刻都需要这种分子来维持生命。",
-      "note": "at all times 强调在整段时间内持续成立；这里说基础生命过程依赖能量周转。",
-      "vocabs": [
-        {
-          "word": "at all times",
-          "meaning": "始终；每时每刻",
-          "example": "The museum asks visitors to keep the doorway clear at all times."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 547000,
-      "endMs": 552000,
-      "en": "You need continuous energy turnover. A sustained interruption eventually brings your slinky to a stop.",
-      "zh": "你需要它让生命活动持续下去，否则片中那个弹簧玩具就会停下来。",
-      "note": "bring A to a stop 表示让 A 停止；这是说明连续性的比喻，不能拿来推断短暂停顿的个人医学结果，也不是实验建议。",
-      "vocabs": [
-        {
-          "word": "brings your slinky to a stop",
-          "meaning": "让你的弹簧玩具停下来",
-          "example": "The last step brings your slinky to a stop in the animation."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 552000,
-      "endMs": 555000,
-      "en": "And you need to make it yourself.",
-      "zh": "而且，你的身体得自己制造它。",
-      "note": "yourself 表示不依赖外人完成；这里将体内正常的 ATP 合成通俗地说成“自己制造”。",
-      "vocabs": [
-        {
-          "word": "make it yourself",
-          "meaning": "自己制造它",
-          "example": "If the shop is closed, you can make it yourself from scrap paper."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 555000,
-      "endMs": 562000,
-      "en": "It's like driving a car at full speed while producing fuel in the trunk with junk that you pick up from the side of the road.",
-      "zh": "这好比汽车全速开着，却还要在后备厢里用沿路捡来的东西制造燃料。",
-      "note": "while 把行驶与制造燃料放在同一时间；整句是荒诞的比喻，不是现实操作。",
-      "vocabs": [
-        {
-          "word": "producing fuel in the trunk",
-          "meaning": "在后备厢里生产燃料",
-          "example": "The cartoon imagines a car somehow producing fuel in the trunk."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 562000,
-      "endMs": 571000,
-      "en": "As far as we know, this all began billions of years ago when tiny parts of the dead universe came together and became something else for a moment.",
-      "zh": "据我们所知，这一切始于数十亿年前：宇宙中原本无生命的一些微小部分聚到一起，一度变成了不一样的东西。",
-      "note": "这句开头限定认识范围，不是说生命起源的具体过程已经确定。",
-      "vocabs": [
-        {
-          "word": "As far as we know",
-          "meaning": "就我们所知",
-          "example": "As far as we know, these are the oldest surviving drawings of the building."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 571000,
-      "endMs": 573000,
-      "en": "It could keep itself going.",
-      "zh": "它能让自身的活动持续下去。",
-      "note": "keep + 宾语 + -ing 表示使某个过程持续；it 指旁白想象中早期能自我维持的系统。",
-      "vocabs": [
-        {
-          "word": "keep itself going",
-          "meaning": "维持自身运转",
-          "example": "The club found a way to keep itself going after the venue closed."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 573000,
-      "endMs": 575000,
-      "en": "It could grow.",
-      "zh": "它还能生长。",
-      "note": "could 在这里描述故事中早期生命具备的能力；grow 不只指高度，还可指体积、数量或发展。",
-      "vocabs": [
-        {
-          "word": "It could grow",
-          "meaning": "它能够生长",
-          "example": "The gardener moved the young tree to a spot where it could grow."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 575000,
-      "endMs": 580000,
-      "en": "That moment set the slinky in motion and it's been going ever since.",
-      "zh": "那一刻，弹簧玩具动了起来，从此再也没有停下。",
-      "note": "set A in motion 表示启动一个动作或过程；这里是生命历程延续的叙事比喻。",
-      "vocabs": [
-        {
-          "word": "set the slinky in motion",
-          "meaning": "让弹簧玩具动起来",
-          "example": "In the opening scene, a small nudge set the slinky in motion."
-        }
-      ]
-    },
-    {
-      "id": 115,
-      "startMs": 580000,
-      "endMs": 585000,
-      "en": "From the very first cells to you watching this now.",
-      "zh": "从最初的细胞，一路到此刻正在观看的你。",
-      "note": "very 修饰 first，可强调“最早的那一批”；整句补充前一句所指历程的两端。",
-      "vocabs": [
-        {
-          "word": "the very first cells",
-          "meaning": "最初的细胞",
-          "example": "The exhibit imagines what the very first cells might have been like."
-        }
-      ]
-    },
-    {
-      "id": 116,
-      "startMs": 585000,
-      "endMs": 590000,
-      "en": "At some point you will merge with the rest of the dead universe again.",
-      "zh": "有一天，你也会重新融入这无生命的宇宙。",
-      "note": "merge with 表示原本分别存在的事物合到一起；此处是以宇宙为背景的哲思，不是在预测个人时间。",
-      "vocabs": [
-        {
-          "word": "merge with",
-          "meaning": "与……融为一体",
-          "example": "The narrow trail will merge with the main route near the river."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 590000,
-      "endMs": 593000,
-      "en": "Maybe you'll tell its stories about your adventures.",
-      "zh": "也许你会把自己的冒险故事讲给宇宙听。",
-      "note": "adventures 通常指新鲜或不同寻常的经历；把宇宙当成听众是拟人手法。",
-      "vocabs": [
-        {
-          "word": "your adventures",
-          "meaning": "你的冒险经历",
-          "example": "We'd love to hear about your adventures when you return."
-        }
-      ]
-    },
-    {
-      "id": 118,
-      "startMs": 593000,
-      "endMs": 595000,
-      "en": "Maybe not.",
-      "zh": "也许不会。",
-      "note": "省略重复的动作，承接上一条的也许；这种短句可以轻巧地撤回上一句的设想。",
-      "vocabs": [
-        {
-          "word": "Maybe not",
-          "meaning": "也许不会",
-          "example": "Will the ending answer every question? Maybe not."
-        }
-      ]
-    },
-    {
-      "id": 119,
-      "startMs": 595000,
-      "endMs": 600000,
-      "en": "But before you find out, you get to do what life does best.",
-      "zh": "不过，在知道答案之前，你可以做生命最擅长的事。",
-      "note": "what 引出名词性从句；best 表示最擅长，不是字面上的竞赛排名。",
-      "vocabs": [
-        {
-          "word": "what life does best",
-          "meaning": "生命最擅长的事",
-          "example": "The film calls adapting to change what life does best."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 600000,
-      "endMs": 605000,
+      "startMs": 600180,
+      "endMs": 604060,
       "en": "Making a dead universe much more interesting.",
-      "zh": "让原本无生命的宇宙变得有趣得多。",
-      "note": "much 加强比较级；这是影片的哲学式结尾，并非可量化的科学结论。",
+      "zh": "让一个无生命的宇宙变得有趣得多。",
+      "note": "Making 是动名词，引出前一句 what 的内容；much 加强比较级。",
       "vocabs": [
         {
           "word": "much more interesting",
