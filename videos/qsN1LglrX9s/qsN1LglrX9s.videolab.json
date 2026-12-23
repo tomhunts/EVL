@@ -6,1351 +6,991 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6000,
-      "en": "Life as we know it depends on access to usable energy.",
-      "zh": "我们所知的生命，都需要获得可用的能量。",
-      "note": "as we know it 用来限定我们已经了解的情形，不把结论套到所有可想象的形式上。",
+      "startMs": 1240,
+      "endMs": 6180,
+      "en": "Humans can survive in this universe as long as we have an energy source.",
+      "zh": "只要拥有能量来源，人类就能在这个宇宙中生存。",
+      "note": "as long as 引出必要条件；原片通俗讨论未来文明的能源限制。",
       "vocabs": [
         {
-          "word": "Life as we know it",
-          "meaning": "我们所知的生命",
-          "example": "Life as we know it is the topic of the first chapter."
+          "word": "energy source",
+          "meaning": "能量来源",
+          "example": "The device requires an energy source."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 9000,
-      "en": "[Thought experiment] Astronomers can ask how sources of light might change in a very old universe.",
-      "zh": "【思想实验】天文学家可以设想：在极其古老的宇宙中，光源可能会怎样变化？",
-      "note": "might 说明是假设中的可能性；how 引导间接问句，后面用陈述语序。",
+      "startMs": 6880,
+      "endMs": 14200,
+      "en": "Unfortunately, the universe will die. It will happen slowly, over many billions of years, but it will happen.",
+      "zh": "不幸的是，宇宙将会消亡。这个过程会很缓慢，历经数十亿年，但它将会发生。",
+      "note": "die 比喻宇宙远期热寂等假想结局；具体演化仍依宇宙学模型。",
       "vocabs": [
         {
-          "word": "sources of light might change",
-          "meaning": "光源可能会发生变化",
-          "example": "The director considered how the sources of light might change between scenes."
+          "word": "slowly",
+          "meaning": "缓慢地",
+          "example": "The object cools slowly."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 14000,
-      "en": "The answer involves timescales far beyond human history and depends on the cosmological model.",
-      "zh": "这个问题涉及远超人类历史的时间尺度，答案也取决于所采用的宇宙学模型。",
-      "note": "far 加强 beyond，强调时间跨度的量级差异。",
+      "startMs": 15220,
+      "endMs": 18840,
+      "en": "On a universal timescale, stars like our Sun will be gone in no time.",
+      "zh": "在宇宙的时间尺度上，像太阳这样的恒星转眼就会消失。",
+      "note": "in no time 表示很快，相对极漫长的宇宙时间而言。",
       "vocabs": [
         {
-          "word": "far beyond human history",
-          "meaning": "远超人类历史",
-          "example": "The documentary looks at a period far beyond human history."
+          "word": "timescale",
+          "meaning": "时间尺度",
+          "example": "The process happens on a long timescale."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 14000,
-      "endMs": 19000,
-      "en": "On a universal time scale, stars like our Sun will be gone in no time.",
-      "zh": "按宇宙的时间尺度看，像太阳这样的恒星一转眼就会消失。",
-      "note": "in no time 是「很快」的口语夸张；这里以宇宙时间作参照，并非说太阳近期会消失。",
+      "startMs": 19680,
+      "endMs": 24000,
+      "en": "Luckily, there are places that will exist practically forever from a human perspective.",
+      "zh": "幸运的是，从人类的视角来看，有些地方几乎会永远存在。",
+      "note": "practically 表示几乎；原片通过视角对比强调天体寿命。",
       "vocabs": [
         {
-          "word": "will be gone in no time",
-          "meaning": "一转眼就会消失",
-          "example": "The fresh bread will be gone in no time."
+          "word": "perspective",
+          "meaning": "视角",
+          "example": "The conclusion changes with perspective."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 19000,
-      "endMs": 24000,
-      "en": "Some stellar remnants are expected to persist for much longer than stars like the Sun keep shining.",
-      "zh": "预计有些恒星遗骸，存在的时间比太阳这类恒星能够持续发光的时间长得多。",
-      "note": "be expected to 表示依据模型所作的预期；persist 强调跨过漫长时期持续存在。",
+      "startMs": 24840,
+      "endMs": 28600,
+      "en": "The corpses of dead stars. White dwarfs.",
+      "zh": "死亡恒星的残骸。白矮星。",
+      "note": "corpse 用拟人比喻指恒星演化残骸，并非生物尸体。",
       "vocabs": [
         {
-          "word": "are expected to persist",
-          "meaning": "预计会持续存在",
-          "example": "The delays are expected to persist through the weekend."
+          "word": "white dwarfs",
+          "meaning": "白矮星",
+          "example": "White dwarfs are stellar remnants."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 24000,
-      "endMs": 27000,
-      "en": "The corpses of dead stars.",
-      "zh": "那是已经死去的恒星留下的「遗骸」。",
-      "note": "corpse 通常指遗体，这里用作恒星演化的拟人比喻。",
+      "startMs": 28600,
+      "endMs": 34180,
+      "en": "They could be humanity's last home right before the death of the universe.",
+      "zh": "它们可能是宇宙消亡前人类最后的家园。",
+      "note": "could 为原片远期假设，不代表现实迁居可行。",
       "vocabs": [
         {
-          "word": "The corpses of dead stars",
-          "meaning": "死去恒星的「遗骸」",
-          "example": "The sculptor called the broken pillars the corpses of a ruined city."
+          "word": "humanity",
+          "meaning": "人类",
+          "example": "Humanity explores the universe."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 27000,
-      "endMs": 29000,
-      "en": "White dwarfs.",
-      "zh": "也就是白矮星。",
-      "note": "white dwarf 是固定天文术语；本句以单独的名词短语揭晓上文的名称。",
+      "startMs": 34760,
+      "endMs": 39080,
+      "en": "What are these strange things, and what happens when they finally die?",
+      "zh": "这些奇异的事物是什么？当它们最终消亡时又会发生什么？",
+      "note": "两个并列疑问引出白矮星形成及远期变化。",
       "vocabs": [
         {
-          "word": "White dwarfs",
-          "meaning": "白矮星",
-          "example": "White dwarfs appear in the final section of the star chart."
+          "word": "finally",
+          "meaning": "最终",
+          "example": "The process finally ends."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 29000,
-      "endMs": 34000,
-      "en": "The video imagines a far-future civilization near one, but this is speculation.",
-      "zh": "片中想象，在遥远的未来，有个文明生活在一颗白矮星附近，但这只是推测。",
-      "note": "far-future 作前置复合定语；后面的 speculation 明确这不是实际发现。",
+      "startMs": 48920,
+      "endMs": 53840,
+      "en": "How long stars live varies drastically, depending on how massive they are.",
+      "zh": "恒星能存续多久差异极大，取决于它们的质量有多大。",
+      "note": "depending on 分词短语说明影响因素；stellar mass 是关键参数。",
       "vocabs": [
         {
-          "word": "a far-future civilization",
-          "meaning": "遥远未来的文明",
-          "example": "The novel follows a far-future civilization rebuilding its archives."
+          "word": "drastically",
+          "meaning": "剧烈地；巨大地",
+          "example": "The estimates vary drastically."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 34000,
-      "endMs": 39000,
-      "en": "What are these strange things, and what happens when they finally die?",
-      "zh": "这些奇特的东西是什么？等它们最终「死去」时，又会发生什么？",
-      "note": "finally 表示漫长过程的终点；die 承接拟人语气，不是生物死亡。",
+      "startMs": 54660,
+      "endMs": 62220,
+      "en": "For example, really massive stars burn hot and fast, dying violently in supernova a few million years after birth.",
+      "zh": "例如，质量很大的恒星燃烧得又热又快，在形成数百万年之后以超新星爆发的形式剧烈消亡。",
+      "note": "原片概括高质量恒星演化，寿命与最终形式随恒星质量等不同。",
       "vocabs": [
         {
-          "word": "when they finally die",
-          "meaning": "当它们最终「死去」时",
-          "example": "The story asks where the legendary trees go when they finally die."
+          "word": "supernova",
+          "meaning": "超新星",
+          "example": "A supernova can leave a compact remnant."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 49000,
-      "endMs": 54000,
-      "en": "How long stars live varies drastically, depending on how massive they are.",
-      "zh": "恒星的寿命差异很大，取决于它们有多大的质量。",
-      "note": "drastically 在此加强 vary；how massive 问质量，不是单问直径或外观。",
+      "startMs": 63020,
+      "endMs": 68880,
+      "en": "But they're the exception. 97% of all stars will end their existence as white dwarfs.",
+      "zh": "但它们是例外。全部恒星中百分之九十七最终会以白矮星的形态结束存在。",
+      "note": "exception 指例外；97% 为原片估算，依恒星初始质量函数与演化模型而变。",
       "vocabs": [
         {
-          "word": "varies drastically",
-          "meaning": "差异很大",
-          "example": "The walking time varies drastically with the weather."
+          "word": "exception",
+          "meaning": "例外",
+          "example": "The example is an exception."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 54000,
-      "endMs": 58000,
-      "en": "For example, really massive stars burn hot and fast,",
-      "zh": "举例来说，质量很大的恒星温度高，燃烧得也快，",
-      "note": "hot 和 fast 简练地分别描述温度和速度；burn 是对恒星内部能量释放的通俗说法。",
+      "startMs": 69800,
+      "endMs": 71420,
+      "en": "There are two ways this can happen.",
+      "zh": "这一过程可以通过两种方式发生。",
+      "note": "two ways 引出原片简化分类，不是唯一完备模型。",
       "vocabs": [
         {
-          "word": "burn hot and fast",
-          "meaning": "高温而快速地燃烧",
-          "example": "Those pieces of dry wood burn hot and fast."
+          "word": "happen",
+          "meaning": "发生",
+          "example": "Several changes can happen at once."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 58000,
-      "endMs": 62000,
-      "en": "and some end in a supernova after only millions of years.",
-      "zh": "其中有些只过几百万年，就以超新星爆发告终。",
-      "note": "end in 表示最终结果；some 限定范围，不是每颗大质量恒星都被这句话涵盖。",
+      "startMs": 72320,
+      "endMs": 78800,
+      "en": "Small stars, so-called red dwarfs, burn out over trillions of years until they eventually quietly turn into white dwarfs.",
+      "zh": "小型恒星，也就是所谓的红矮星，会在数万亿年里逐步耗尽燃料，直至最终悄然变成白矮星。",
+      "note": "burn out 指耗尽燃料；红矮星演化终点主要来自极长期模型推算。",
       "vocabs": [
         {
-          "word": "end in a supernova",
-          "meaning": "以超新星爆发告终",
-          "example": "In this model, some of the largest stars end in a supernova."
+          "word": "red dwarfs",
+          "meaning": "红矮星",
+          "example": "Red dwarfs are low-mass stars."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 62000,
-      "endMs": 64000,
-      "en": "But they're the exception.",
-      "zh": "但这样的恒星是少数。",
-      "note": "the exception 通常与普遍情况相对，指不遵循常见情形的一类。",
+      "startMs": 80080,
+      "endMs": 82740,
+      "en": "Medium-sized stars like our Sun are more interesting.",
+      "zh": "像太阳这样的中等大小恒星则更有意思。",
+      "note": "medium-sized 描述原片分类中的恒星尺度。",
       "vocabs": [
         {
-          "word": "they're the exception",
-          "meaning": "它们是例外",
-          "example": "Most shops close early, but they're the exception."
+          "word": "medium-sized",
+          "meaning": "中等大小的",
+          "example": "The model uses a medium-sized object."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 64000,
-      "endMs": 69000,
-      "en": "Stars of low or intermediate mass generally end their lives as white dwarfs.",
-      "zh": "低质量或中等质量的恒星，一般会以白矮星的形式结束其恒星演化。",
-      "note": "generally 表示一般情形；end … as 强调最终呈现的状态。",
+      "startMs": 83520,
+      "endMs": 89580,
+      "en": "Imagine the Sun as a huge pressure cooker that fuses hydrogen into helium in its core through its gravity.",
+      "zh": "把太阳想象成一个巨大的压力锅，借助自身引力，在核心将氢聚变成氦。",
+      "note": "pressure cooker 是引力、压力和温度的通俗类比，太阳并非字面上的压力锅。",
       "vocabs": [
         {
-          "word": "generally end their lives as white dwarfs",
-          "meaning": "一般会最终成为白矮星",
-          "example": "The chart shows which stars generally end their lives as white dwarfs."
+          "word": "pressure cooker",
+          "meaning": "压力锅",
+          "example": "The metaphor compares the star to a pressure cooker."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 69000,
-      "endMs": 72000,
-      "en": "Their path depends on mass and on whether they interact with a companion.",
-      "zh": "它们的演化路径取决于质量，也取决于是否与伴星发生相互作用。",
-      "note": "whether 引出两种可能；companion 在天文语境中指伴星，而不是字面的同伴。",
+      "startMs": 90500,
+      "endMs": 97800,
+      "en": "The fusion of elements releases extreme amounts of energy that pushes outwards and stabilizes the star, keeping it in a delicate balance.",
+      "zh": "元素聚变释放出极大量的能量，向外产生作用并使恒星保持稳定，维持着微妙的平衡。",
+      "note": "keeping 为分词表示结果；恒星平衡由压力梯度与引力等共同决定。",
       "vocabs": [
         {
-          "word": "whether they interact with a companion",
-          "meaning": "它们是否与伴星相互作用",
-          "example": "The researchers asked whether the animals interact with a companion."
+          "word": "delicate balance",
+          "meaning": "微妙的平衡",
+          "example": "The structure requires a delicate balance."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 72000,
-      "endMs": 76000,
-      "en": "The least massive red dwarfs are expected to fuse hydrogen for hundreds of billions to trillions of years.",
-      "zh": "按模型推算，质量最小的红矮星可以让氢持续聚变数千亿到数万亿年。",
-      "note": "fuse 在这里是发生核聚变；are expected to 标明这是模型推断。",
+      "startMs": 98320,
+      "endMs": 105080,
+      "en": "When the Sun is old, the hydrogen in the core is exhausted and the Sun will begin to burn helium into heavier elements.",
+      "zh": "当太阳衰老时，核心中的氢会耗尽，太阳就会开始燃烧氦，形成较重的元素。",
+      "note": "原片概述太阳未来演化；实际具有多个阶段。",
       "vocabs": [
         {
-          "word": "are expected to fuse hydrogen",
-          "meaning": "预计会让氢发生聚变",
-          "example": "The model indicates which stars are expected to fuse hydrogen for longer."
+          "word": "exhausted",
+          "meaning": "耗尽的",
+          "example": "The fuel supply was exhausted."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 76000,
-      "endMs": 80000,
-      "en": "The universe is not old enough to have observed them reach that end stage.",
-      "zh": "宇宙还不够古老，我们还无法观测到它们走到那个最终阶段。",
-      "note": "that end stage 回指上文红矮星长期聚变之后的阶段；预测不能充当直接观测。",
+      "startMs": 106080,
+      "endMs": 108520,
+      "en": "While doing so, it will shed its outer layers.",
+      "zh": "与此同时，它会脱去外层。",
+      "note": "shed 在此指抛出物质外层。",
       "vocabs": [
         {
-          "word": "reach that end stage",
-          "meaning": "到达那个最终阶段",
-          "example": "Few projects in the pilot have had time to reach that end stage."
+          "word": "shed",
+          "meaning": "脱去；脱落",
+          "example": "The tree sheds its leaves."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 80000,
-      "endMs": 83000,
-      "en": "A star like the Sun follows a different evolutionary path.",
-      "zh": "像太阳这样的恒星走的是另一条演化路径。",
-      "note": "follow a path 可比喻按某条过程发展；evolutionary 在这里指恒星随时间演化。",
+      "startMs": 109480,
+      "endMs": 117700,
+      "en": "When this process is over, more than half of the Sun's mass will be lost into space as a spectacular planetary nebula millions of kilometers across.",
+      "zh": "当这个过程结束时，太阳超过一半的质量将流失到太空，形成横跨数百万公里的壮观行星状星云。",
+      "note": "planetary nebula 与行星没有直接形成关系，而是恒星抛射的发光物质；数值为原片近似描述。",
       "vocabs": [
         {
-          "word": "follows a different evolutionary path",
-          "meaning": "走不同的演化路径",
-          "example": "This species follows a different evolutionary path in the simulation."
+          "word": "planetary nebula",
+          "meaning": "行星状星云",
+          "example": "A planetary nebula surrounds a stellar remnant."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 83000,
-      "endMs": 86000,
-      "en": "Imagine the Sun as a huge pressure cooker",
-      "zh": "不妨把太阳想象成一个巨大的高压锅，",
-      "note": "imagine A as B 是比喻结构；不要把高压锅的装置细节套到太阳上。",
+      "startMs": 117700,
+      "endMs": 120580,
+      "en": "What remains will be its former core.",
+      "zh": "留下的将会是它先前的核心。",
+      "note": "what remains 为主语从句。",
       "vocabs": [
         {
-          "word": "as a huge pressure cooker",
-          "meaning": "好比一个巨大的高压锅",
-          "example": "The columnist described the waiting room as a huge pressure cooker."
+          "word": "former core",
+          "meaning": "原先的核心",
+          "example": "The remnant consists mainly of the former core."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 86000,
-      "endMs": 90000,
-      "en": "whose gravity compresses the core, where hydrogen fuses into helium.",
-      "zh": "它靠自身的引力压缩核心，氢就在核心里聚变成氦。",
-      "note": "where 引出对地点的补充说明，指前面的 core；fuse into 表示聚变形成的产物。",
+      "startMs": 121660,
+      "endMs": 124480,
+      "en": "A white dwarf is born, a star-corpse.",
+      "zh": "一颗白矮星诞生了，一具恒星残骸。",
+      "note": "star-corpse 是拟人化比喻，不代表生物死亡。",
       "vocabs": [
         {
-          "word": "where hydrogen fuses into helium",
-          "meaning": "氢在那里聚变成氦",
-          "example": "The exhibit labels the region where hydrogen fuses into helium."
+          "word": "is born",
+          "meaning": "诞生",
+          "example": "A new star is born."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 90000,
-      "endMs": 93000,
-      "en": "Fusion supplies energy that helps maintain the pressure",
-      "zh": "核聚变提供能量，帮助太阳维持内部的压力，",
-      "note": "help 后可接动词原形；聚变提供的是能量，压力则是由内部状态维持的。",
+      "startMs": 125540,
+      "endMs": 133180,
+      "en": "While its former self was about 100 times its diameter, now it's only about as big as Earth, but still with about half of its former mass.",
+      "zh": "它先前的直径大约是现在的一百倍，如今它仅与地球差不多大，却仍拥有原先大约一半的质量。",
+      "note": "while 对比过去和现在；白矮星质量与半径随具体恒星而异。",
       "vocabs": [
         {
-          "word": "helps maintain the pressure",
-          "meaning": "有助于维持压力",
-          "example": "The supply of warm air helps maintain the pressure in the dome."
+          "word": "former",
+          "meaning": "先前的",
+          "example": "The object lost part of its former mass."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 93000,
-      "endMs": 98000,
-      "en": "that balances the inward pull of gravity.",
-      "zh": "从而与引力向内的拉力相平衡。",
-      "note": "balance 是互相抵消或抗衡；inward 指朝中心，拉力和压力不是同一个量。",
+      "startMs": 134600,
+      "endMs": 140780,
+      "en": "This means it's extremely dense. A teaspoon of white dwarf is about as massive as a car.",
+      "zh": "这意味着它极其致密。一茶匙白矮星物质的质量大约就相当于一辆汽车。",
+      "note": "dense 指单位体积内质量很大；原片用量级比拟平均密度。",
       "vocabs": [
         {
-          "word": "balances the inward pull of gravity",
-          "meaning": "平衡引力向内的拉力",
-          "example": "The diagram shows which force balances the inward pull of gravity."
+          "word": "dense",
+          "meaning": "致密的",
+          "example": "The material is extremely dense."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 98000,
-      "endMs": 102000,
-      "en": "Once the hydrogen in its core is depleted, the Sun is expected to expand into a red giant.",
-      "zh": "核心里的氢耗尽后，预计太阳会膨胀成一颗红巨星。",
-      "note": "be expected to 表示模型预期，而非已经发生；expand into 后接演化后的状态。",
+      "startMs": 141360,
+      "endMs": 145620,
+      "en": "Its surface gravity is over 100,000 times higher than Earth's.",
+      "zh": "它的表面引力超过地球的十万倍。",
+      "note": "原片给出十万倍的近似表面引力量级；不同白矮星质量和半径不同。",
       "vocabs": [
         {
-          "word": "is expected to expand into",
-          "meaning": "预计会膨胀成为……",
-          "example": "The cloud is expected to expand into the surrounding region."
+          "word": "surface gravity",
+          "meaning": "表面引力",
+          "example": "Surface gravity differs among celestial bodies."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 102000,
-      "endMs": 106000,
-      "en": "It can later fuse helium into elements including carbon and oxygen.",
-      "zh": "之后，它可以通过氦聚变形成碳、氧等元素。",
-      "note": "including 举出两个例子，并非完整清单；句子说明后续演化中可能出现的过程。",
+      "startMs": 147240,
+      "endMs": 151760,
+      "en": "If you tried to land on it, you'd immediately be compressed into a steaming puddle.",
+      "zh": "如果你试图着陆于其上，就会立即被压成一滩冒着热气的液体。",
+      "note": "原片为极端天体环境中的虚构情况，说明高引力，不是现实操作或自伤建议。",
       "vocabs": [
         {
-          "word": "including carbon and oxygen",
-          "meaning": "包括碳和氧",
-          "example": "The lesson discusses several elements, including carbon and oxygen."
+          "word": "compressed",
+          "meaning": "被压缩的",
+          "example": "The material is compressed under pressure."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 106000,
-      "endMs": 109000,
-      "en": "It loses outer material in several phases.",
-      "zh": "在演化的不同阶段，太阳会失去一些外层物质。",
-      "note": "in 表示事情分阶段发生；这里的外层物质与留下来的核心不同。",
+      "startMs": 153940,
+      "endMs": 157560,
+      "en": "Life around a white dwarf is very unlikely, but possible.",
+      "zh": "白矮星周围出现生命的可能性很低，但并非不可能。",
+      "note": "unlikely but possible 明确不确定性。",
       "vocabs": [
         {
-          "word": "in several phases",
-          "meaning": "分几个阶段",
-          "example": "The renovations were completed in several phases."
+          "word": "unlikely",
+          "meaning": "不太可能的",
+          "example": "The event is unlikely but possible."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 109000,
-      "endMs": 111000,
-      "en": "At the end, expelled gas can become visible",
-      "zh": "最终，被抛出的气体可能变得可见，",
-      "note": "expelled 是过去分词作定语，说明气体已脱离恒星外层；can 表示可能。",
+      "startMs": 158260,
+      "endMs": 164920,
+      "en": "Most of them that exist now were former stars that, well, died, which probably ruined any planets they once had.",
+      "zh": "当时存在的白矮星大多是已经，嗯，消亡的恒星，而这可能破坏了它们曾经拥有的行星。",
+      "note": "which 指恒星死亡演化；行星能否存留视系统性质而定，原片为概括。",
       "vocabs": [
         {
-          "word": "expelled gas",
-          "meaning": "被抛出的气体",
-          "example": "The exhibit uses a colored cloud to represent expelled gas."
+          "word": "ruined",
+          "meaning": "毁坏了",
+          "example": "The storm ruined part of the structure."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 111000,
-      "endMs": 114000,
-      "en": "as it is illuminated by the hot remnant.",
-      "zh": "因为高温的恒星遗迹会照亮它们。",
-      "note": "illuminated by 引出照亮气体的来源；remnant 是留下来的部分，不是那些外层气体。",
+      "startMs": 165760,
+      "endMs": 166480,
+      "en": "But that's not all.",
+      "zh": "但还不止如此。",
+      "note": "引出其他影响。",
       "vocabs": [
         {
-          "word": "illuminated by the hot remnant",
-          "meaning": "被高温遗迹照亮",
-          "example": "The animation shows dust illuminated by the hot remnant."
+          "word": "not all",
+          "meaning": "不止这些",
+          "example": "That's not all we learned."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 114000,
-      "endMs": 118000,
-      "en": "This glowing gas is called a planetary nebula, though it has nothing to do with planets forming.",
-      "zh": "这种发光气体叫行星状星云，不过和行星形成没有关系。",
-      "note": "have nothing to do with 表示没有关联；不要凭行星状这个历史性名字误认含义。",
+      "startMs": 166980,
+      "endMs": 173600,
+      "en": "Since they are so small, a planet would need to orbit them about 75 times closer than Earth is to the Sun to have liquid water.",
+      "zh": "由于它们如此小，行星若要具有液态水，就需要在比地球到太阳近大约七十五倍的位置绕它们运行。",
+      "note": "原片估算宜居轨道；实际取决于白矮星光度、冷却时间、大气等。",
       "vocabs": [
         {
-          "word": "nothing to do with planets forming",
-          "meaning": "与行星形成无关",
-          "example": "The name has nothing to do with planets forming."
+          "word": "orbit",
+          "meaning": "绕……运行",
+          "example": "The Moon orbits Earth."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 118000,
-      "endMs": 121000,
-      "en": "What remains will be its former core.",
-      "zh": "最后留下的，是它原来的核心。",
-      "note": "former 指在另一阶段曾经具有的身份；what remains 是全句主语。",
+      "startMs": 174920,
+      "endMs": 177180,
+      "en": "This proximity has ups and downsides.",
+      "zh": "这种接近有利有弊。",
+      "note": "ups and downsides 为优点和缺点的口语表达。",
       "vocabs": [
         {
-          "word": "its former core",
-          "meaning": "它原来的核心",
-          "example": "The drawing identifies the small remnant as its former core."
+          "word": "proximity",
+          "meaning": "接近；邻近",
+          "example": "Proximity to a star affects temperature."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 121000,
-      "endMs": 125000,
-      "en": "A white dwarf is born, a star-corpse.",
-      "zh": "一颗白矮星诞生了：用影片的话说，它是一颗恒星留下的遗骸。",
-      "note": "is born 是形象说法；前半句描述遗迹形成，后半句强调它来自原恒星的核心。",
+      "startMs": 177640,
+      "endMs": 182120,
+      "en": "For one, it would tidally lock the planet, giving it a permanent day and permanent night.",
+      "zh": "首先，它会使行星发生潮汐锁定，拥有永恒的白天和永恒的夜晚。",
+      "note": "tidally lock 指自转及轨道同步的特定情形；一面持续朝向主星是常见的锁定状态。",
       "vocabs": [
         {
-          "word": "A white dwarf is born",
-          "meaning": "一颗白矮星诞生",
-          "example": "The chapter begins with the line “A white dwarf is born.”"
+          "word": "tidally lock",
+          "meaning": "使发生潮汐锁定",
+          "example": "Gravity may tidally lock a planet."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 125000,
-      "endMs": 129000,
-      "en": "The star can swell to a much larger size before shedding its outer layers.",
-      "zh": "在抛掉外层之前，恒星本身可能先膨胀到比原来大得多。",
-      "note": "before 后接动名词；膨胀的是较早阶段的整个恒星，不是后来那颗白矮星。",
+      "startMs": 184220,
+      "endMs": 187720,
+      "en": "At the edges of these day and night zones, life could be possible.",
+      "zh": "在这些昼夜区域的边缘，生命也许能够存在。",
+      "note": "could be possible 表示假设；不等于已观测到生命。",
       "vocabs": [
         {
-          "word": "before shedding its outer layers",
-          "meaning": "在脱去外层之前",
-          "example": "The timeline shows the star before shedding its outer layers."
+          "word": "edges",
+          "meaning": "边缘",
+          "example": "The temperature changes near the edges."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 129000,
-      "endMs": 131000,
-      "en": "The remnant will be roughly Earth-sized,",
-      "zh": "最后的遗迹，大小大约和地球相当，",
-      "note": "roughly 约等于；Earth-sized 比较的是尺寸，不是质量。",
+      "startMs": 188960,
+      "endMs": 194480,
+      "en": "But white dwarfs have a very stable energy output, so they might actually be safer to live around than many red dwarfs.",
+      "zh": "但白矮星的能量输出非常稳定，因此在它们周围生活实际上可能比在许多红矮星周围更安全。",
+      "note": "energy output 指能量输出；白矮星会长期冷却，原片讨论适宜性比较的假设。",
       "vocabs": [
         {
-          "word": "roughly Earth-sized",
-          "meaning": "大小约和地球相当",
-          "example": "The drawing shows a roughly Earth-sized planet."
+          "word": "energy output",
+          "meaning": "能量输出",
+          "example": "The energy output decreases slowly."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 131000,
-      "endMs": 134000,
-      "en": "but retain a substantial fraction of the Sun's mass.",
-      "zh": "却保留着相当一部分太阳原有的质量。",
-      "note": "fraction of 表示所占部分；substantial 说明占比显著，不给出固定数值。",
+      "startMs": 195000,
+      "endMs": 202960,
+      "en": "This is still speculation at this point, but if we could find a white dwarf with the right conditions to settle around, we could have a home for many billions of years.",
+      "zh": "在这个阶段，这仍是推测，但如果我们能找到具备合适定居条件的白矮星，我们可能拥有一个能持续数十亿年的家园。",
+      "note": "speculation 明确指出尚未验证；settle around 是假想定居愿景。",
       "vocabs": [
         {
-          "word": "a substantial fraction of the Sun's mass",
-          "meaning": "太阳质量中相当大的一部分",
-          "example": "The caption refers to a substantial fraction of the Sun's mass."
+          "word": "speculation",
+          "meaning": "推测",
+          "example": "The proposal is still speculation."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 134000,
-      "endMs": 137000,
-      "en": "This means it's extremely dense.",
-      "zh": "这就意味着，它的密度极高。",
-      "note": "dense 比较单位体积所含的质量，不表示物体本身一定很大。",
+      "startMs": 204260,
+      "endMs": 207460,
+      "en": "But why do they shine so much longer than other star types?",
+      "zh": "但它们为什么能比其他类型的恒星闪耀得久那么多？",
+      "note": "shine longer 指白矮星残余热量持续辐射，不是持续进行核心核聚变。",
       "vocabs": [
         {
-          "word": "extremely dense",
-          "meaning": "密度极高",
-          "example": "The small object is described as extremely dense."
+          "word": "shine",
+          "meaning": "发光；闪耀",
+          "example": "Stars shine in the night sky."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 137000,
-      "endMs": 141000,
-      "en": "A small volume of white-dwarf matter can correspond to a very large mass.",
-      "zh": "很小一块白矮星物质，也可能有相当大的质量。",
-      "note": "mass 指质量；volume 指体积，这一句强调小体积不等于小质量。",
+      "startMs": 208460,
+      "endMs": 215500,
+      "en": "White dwarfs are very, very hot, up to 40 times hotter than our Sun, ranking among the hottest objects in the universe.",
+      "zh": "白矮星非常非常炽热，温度最高可达太阳的四十倍，跻身宇宙中最热的物体之列。",
+      "note": "up to 指上限；原片比较表面温度的示意量级，并非所有白矮星。",
       "vocabs": [
         {
-          "word": "a very large mass",
-          "meaning": "很大的质量",
-          "example": "The model gives the smaller object a very large mass."
+          "word": "ranking",
+          "meaning": "位列；排名",
+          "example": "The object ranks among the largest."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 141000,
-      "endMs": 147000,
-      "en": "Surface gravity is far stronger than on Earth.",
-      "zh": "它表面的引力比地球上的强得多。",
-      "note": "far 加强比较级，than 后省略了已经出现的 surface gravity。",
+      "startMs": 216160,
+      "endMs": 217760,
+      "en": "But they are not incredibly active.",
+      "zh": "不过它们并不是特别活跃。",
+      "note": "active 此处指天体的活动及能量产生；一般白矮星不再维持核心聚变。",
       "vocabs": [
         {
-          "word": "far stronger than on Earth",
-          "meaning": "比地球上的强得多",
-          "example": "In the illustrated model, gravity is far stronger than on Earth."
+          "word": "active",
+          "meaning": "活跃的",
+          "example": "The volcano is active."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 147000,
-      "endMs": 149000,
-      "en": "A white dwarf is nothing like a solid planet",
-      "zh": "白矮星和一颗有固体表面的行星完全不同，",
-      "note": "nothing like 强调差别很大，后续短语描述用来对比的行星表面。",
+      "startMs": 218460,
+      "endMs": 223980,
+      "en": "All the heat inside of them is trapped and has nowhere to go. Only on its outer layer can it escape into space.",
+      "zh": "它们内部的热量被困住，无处可去。只有在外层，热量才能逸入太空。",
+      "note": "only...can... 为倒装结构；白矮星内部热输运和表面辐射共同影响冷却。",
       "vocabs": [
         {
-          "word": "nothing like a solid planet",
-          "meaning": "完全不像有固体表面的行星",
-          "example": "The glowing remnant looks nothing like a solid planet."
+          "word": "trapped",
+          "meaning": "被困住的",
+          "example": "Heat can become trapped inside a chamber."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 149000,
-      "endMs": 153000,
-      "en": "with a surface an astronaut could land on.",
-      "zh": "它并没有那种可以让宇航员降落的地面。",
-      "note": "land on 的宾语是上一部分的 a surface；此处是否定把白矮星当成可登陆行星。",
+      "startMs": 224780,
+      "endMs": 228860,
+      "en": "But space is mostly empty, so heat can't be transferred by conduction.",
+      "zh": "但太空几乎是空的，所以热量无法通过热传导传递出去。",
+      "note": "conduction 指通过介质相互作用传递热量；原片描述散入真空的热量。",
       "vocabs": [
         {
-          "word": "an astronaut could land on",
-          "meaning": "宇航员可以降落在上面的",
-          "example": "The novel imagines a small island an astronaut could land on."
+          "word": "conduction",
+          "meaning": "热传导",
+          "example": "Conduction transfers heat through solids."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 155000,
-      "endMs": 158720,
-      "en": "What about a planet around a white dwarf? Such planets can exist.",
-      "zh": "那白矮星周围会不会有行星呢？这样的行星可以存在。",
-      "note": "around 在此表示环绕运行；行星存在与它是否宜居是两个不同的问题。",
+      "startMs": 229540,
+      "endMs": 232320,
+      "en": "The only way energy can escape is by radiation.",
+      "zh": "能量能够逸出的唯一方式就是辐射。",
+      "note": "by radiation 指通过电磁辐射散热，原片针对孤立白矮星的通俗概括。",
       "vocabs": [
         {
-          "word": "a planet around a white dwarf",
-          "meaning": "绕白矮星运行的行星",
-          "example": "The diagram shows a planet around a white dwarf."
+          "word": "radiation",
+          "meaning": "辐射",
+          "example": "A hot object emits radiation."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 158720,
-      "endMs": 163839,
-      "en": "The red giant phase can change or destroy the original inner planetary system,",
-      "zh": "红巨星阶段可能改变甚至摧毁原有的内侧行星系统，",
-      "note": "inner 指距母恒星较近的一部分；can 表示可能，下一条补充并非所有行星都遭遇同样结果。",
+      "startMs": 233080,
+      "endMs": 240820,
+      "en": "This is so inefficient that white dwarfs will take trillions of years to cool down, which may make them humanity's last refuge.",
+      "zh": "这个过程效率很低，以至于白矮星需要数万亿年才能冷却，这可能使它们成为人类最后的避难所。",
+      "note": "so...that 表程度及后果；refuge 为遥远未来的假想庇护地。",
       "vocabs": [
         {
-          "word": "the original inner planetary system",
-          "meaning": "原有的内侧行星系统",
-          "example": "The model keeps track of the original inner planetary system."
+          "word": "refuge",
+          "meaning": "避难所",
+          "example": "The shelter provided refuge."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 163839,
-      "endMs": 165880,
-      "en": "although some planets can survive or later move into new orbits.",
-      "zh": "但一些行星可能幸存，或后来进入新的轨道。",
-      "note": "move into 强调进入另一种位置或状态；can 限定为可能，不表示每颗现存行星都这样演变。",
+      "startMs": 241680,
+      "endMs": 245500,
+      "en": "They might be the last sources of light and energy in a dying universe.",
+      "zh": "在一个走向消亡的宇宙中，它们可能是最后的光与能量来源。",
+      "note": "might 表明理论展望，dying 在此比喻宇宙热寂。",
       "vocabs": [
         {
-          "word": "move into new orbits",
-          "meaning": "进入新的轨道；转到新的轨道",
-          "example": "Some objects move into new orbits in the simulation."
+          "word": "sources",
+          "meaning": "来源",
+          "example": "These stars are sources of light."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 165880,
-      "endMs": 167160,
-      "en": "But that's not all.",
-      "zh": "不过，还不止这些。",
-      "note": "这是常见的转场语，表示还要补充一个因素，并不推翻前面已说的内容。",
+      "startMs": 246300,
+      "endMs": 254880,
+      "en": "According to some estimates, white dwarfs might shine as long as 100 billion billion years, ten billion times longer than the universe has existed,",
+      "zh": "据一些估计，白矮星可能闪耀长达一千亿乘十亿年，比宇宙已存在的时间还长一百亿倍，",
+      "note": "according to some estimates 明确是估算；原片为约 10²⁰ 年量级的远期模型。",
       "vocabs": [
         {
-          "word": "that's not all",
-          "meaning": "还不止这些",
-          "example": "The ticket includes admission, but that's not all."
+          "word": "estimates",
+          "meaning": "估算（复数）",
+          "example": "Estimates vary depending on assumptions."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 167160,
-      "endMs": 171480,
-      "en": "The distance at which a planet receives enough warmth for liquid water would usually be close to a white dwarf,",
-      "zh": "要让行星得到足够热量、使液态水可能维持，通常得靠近白矮星，",
-      "note": "enough … for … 说的是热量条件；它并不能单独证明行星有液态水或生命。",
+      "startMs": 255680,
+      "endMs": 259280,
+      "en": "so far into the future that no regular stars will shine anymore.",
+      "zh": "那将是遥远到再没有普通恒星发光的未来。",
+      "note": "so far...that 表示遥远时间尺度的结果。",
       "vocabs": [
         {
-          "word": "receives enough warmth for liquid water",
-          "meaning": "获得足以维持液态水的热量",
-          "example": "The model checks whether a planet receives enough warmth for liquid water."
+          "word": "regular stars",
+          "meaning": "普通恒星",
+          "example": "Regular stars differ from compact remnants."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 171480,
-      "endMs": 175339,
-      "en": "and would change as the star cools.",
-      "zh": "而且合适的距离还会随白矮星冷却而变化。",
-      "note": "as 表示两个过程相伴；这里的距离会变化，不是说行星会自动跟着移动。",
+      "startMs": 260080,
+      "endMs": 266280,
+      "en": "Galaxies will have evaporated, and only then will the first white dwarf turn into the first black dwarf.",
+      "zh": "星系届时将已经消散，而且只有到了那个时候，第一颗白矮星才会变成第一颗黑矮星。",
+      "note": "galaxies evaporate 比喻恒星系统在长期引力相互作用下离散；black dwarf 为未观测到的理论天体。",
       "vocabs": [
         {
-          "word": "as the star cools",
-          "meaning": "随着恒星冷却",
-          "example": "The diagram changes color as the star cools."
+          "word": "black dwarf",
+          "meaning": "黑矮星",
+          "example": "A black dwarf is hypothetical."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 175339,
-      "endMs": 177719,
-      "en": "Such a close orbit would bring trade-offs.",
-      "zh": "轨道这么近，会带来一些利弊取舍。",
-      "note": "close 在此修饰 orbit 指离恒星较近；trade-offs 表示不同条件存在得失，不是立即断定宜居或不宜居。",
+      "startMs": 267320,
+      "endMs": 270400,
+      "en": "When this happens, the last hope for life will die off.",
+      "zh": "当这一切发生时，生命最后的希望也将消逝。",
+      "note": "die off 原指逐渐死亡；这里指能源基础的理论消失。",
       "vocabs": [
         {
-          "word": "a close orbit",
-          "meaning": "一条靠近母星的轨道",
-          "example": "The planet in the model follows a close orbit."
+          "word": "die off",
+          "meaning": "逐渐消亡",
+          "example": "Some species may die off."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 177719,
-      "endMs": 184679,
-      "en": "Tides could lock the planet's rotation, leaving a permanent day side and night side.",
-      "zh": "潮汐作用可能造成潮汐锁定，让行星形成长期朝向白矮星的昼面和背向它的夜面。",
-      "note": "could 是可能而非必然；昼面和夜面是这里设想的锁定状态下的结果，不是对所有近轨行星的观测结论。",
+      "startMs": 271620,
+      "endMs": 275140,
+      "en": "Black dwarfs will be inactive spheres with no energy left to give.",
+      "zh": "黑矮星将是不活跃的球体，再没有可以供给的能量。",
+      "note": "原片指可释放能量非常微弱，并非所有物理能量字面为零。",
       "vocabs": [
         {
-          "word": "could lock the planet's rotation",
-          "meaning": "可能锁定行星的自转",
-          "example": "The model asks whether tides could lock the planet's rotation."
+          "word": "inactive",
+          "meaning": "不活跃的",
+          "example": "The system remains inactive."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 184679,
-      "endMs": 189079,
-      "en": "Conditions on the ground would also depend on the atmosphere, among other factors.",
-      "zh": "地表状况还取决于大气等其他因素。",
-      "note": "among 表示列出的因素属于更大的范围；depends on 不等于只由大气决定。",
+      "startMs": 276040,
+      "endMs": 278380,
+      "en": "Still massive enough to kill you if you get too close.",
+      "zh": "如果你离得太近，它们仍有足够的质量使你丧命。",
+      "note": "原片以虚构接近极端天体的例子形容引力风险，不是实际行动建议。",
       "vocabs": [
         {
-          "word": "among other factors",
-          "meaning": "除此之外还有其他因素；是诸多因素之一",
-          "example": "The final result depends on timing, among other factors."
+          "word": "massive enough",
+          "meaning": "质量足够大的",
+          "example": "The cloud was massive enough to form a star."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 189079,
-      "endMs": 193079,
-      "en": "White dwarfs fade over time rather than maintaining a constant output.",
-      "zh": "白矮星会随时间逐渐变暗，并不会一直保持恒定的能量输出。",
-      "note": "rather than 后接动名词表示对照；这里的 output 指向外辐射的能量。",
+      "startMs": 279340,
+      "endMs": 286520,
+      "en": "So cold that they'll be near the coldest possible temperature in the universe. So dark that they are practically invisible.",
+      "zh": "如此冰冷，以至于它们接近宇宙中可能达到的最低温度；如此黑暗，以至于几乎不可见。",
+      "note": "两个 so...that 排比强调理论黑矮星性质。",
       "vocabs": [
         {
-          "word": "rather than maintaining a constant output",
-          "meaning": "而不是保持恒定的输出",
-          "example": "The lamp gradually dims rather than maintaining a constant output."
+          "word": "practically invisible",
+          "meaning": "几乎不可见",
+          "example": "The tiny mark is practically invisible."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 193079,
-      "endMs": 195439,
-      "en": "Whether any planet could remain habitable near one is unresolved.",
-      "zh": "还不知道有没有行星能在白矮星附近长期保持宜居。",
-      "note": "remain 强调状态持续；one 指代一颗白矮星，whether 引出尚未解决的问题。",
+      "startMs": 287520,
+      "endMs": 293980,
+      "en": "The universe will enter its last stage, heat death, which will leave the universe unrecognizable.",
+      "zh": "宇宙将进入最后阶段，也就是热寂，这将使宇宙变得面目全非。",
+      "note": "heat death 指缺乏可用能量梯度的热力学远期模型，不是所有微观活动瞬间停止。",
       "vocabs": [
         {
-          "word": "remain habitable near one",
-          "meaning": "在这样的天体附近继续保持宜居",
-          "example": "The model asks whether a planet could remain habitable near one."
+          "word": "heat death",
+          "meaning": "热寂",
+          "example": "Heat death is a possible cosmic future."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 195439,
-      "endMs": 198960,
-      "en": "A future settlement is therefore a thought experiment,",
-      "zh": "所以，未来在那里建立定居点只是一个思想实验，",
-      "note": "settlement 在这里是人类居住点，不是法律上的和解；thought experiment 固定其假想性质。",
+      "startMs": 295120,
+      "endMs": 302220,
+      "en": "An absolutely dark and cold graveyard with black holes and black dwarfs scattered over trillions of light years.",
+      "zh": "一座绝对黑暗而冰冷的墓地，黑洞和黑矮星散布在数万亿光年范围内。",
+      "note": "graveyard 为描写假想宇宙状态的比喻；scattered 表示散布。",
       "vocabs": [
         {
-          "word": "A future settlement",
-          "meaning": "未来的定居点；未来设立的居住地",
-          "example": "A future settlement appears only in the last chapter of the novel."
+          "word": "scattered",
+          "meaning": "散布的",
+          "example": "The objects were scattered across the region."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 198960,
-      "endMs": 204799,
-      "en": "not evidence that such a place would support life.",
-      "zh": "不能作为这样一个地方可以支持生命的证据。",
-      "note": "support life 指环境有可能维持生命；此条接在上一条的 not evidence 后，不能读成已观测到生命。",
+      "startMs": 303000,
+      "endMs": 306260,
+      "en": "We don't know for sure what will happen with black dwarfs in the end.",
+      "zh": "我们并不确切知道黑矮星最终会发生什么。",
+      "note": "for sure 表示确切知道；原片强调远期物理的不确定性。",
       "vocabs": [
         {
-          "word": "such a place would support life",
-          "meaning": "这样的地方能够支持生命",
-          "example": "The researchers asked whether such a place would support life."
+          "word": "for sure",
+          "meaning": "确切地",
+          "example": "We cannot know for sure yet."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 204799,
-      "endMs": 209000,
-      "en": "Why can white dwarfs keep emitting light for so long?",
-      "zh": "白矮星为什么能持续发光这么久？",
-      "note": "keep 加动名词强调动作延续；emit light 指发出光，并不自动解释光的能量来源。",
+      "startMs": 306880,
+      "endMs": 314360,
+      "en": "If the proton, one of the fundamental parts of atoms, has a limited lifespan, black dwarfs will slowly evaporate over many trillions of years.",
+      "zh": "如果质子，也就是原子的基本组成之一，其寿命有限，那么黑矮星将在很多万亿年间缓慢蒸发消散。",
+      "note": "若质子衰变存在，会影响远期物质结构；尚未观测到确证的质子衰变。",
       "vocabs": [
         {
-          "word": "keep emitting light",
-          "meaning": "持续发光",
-          "example": "How long can the lamp keep emitting light?"
+          "word": "proton",
+          "meaning": "质子",
+          "example": "The proton is found in atomic nuclei."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 209000,
-      "endMs": 213679,
-      "en": "Newly formed white dwarfs can be extremely hot.",
-      "zh": "刚形成的白矮星可能极其炽热。",
-      "note": "newly 修饰 formed 表示形成不久；can be 说明有这样的可能，不是在给所有白矮星规定同一温度。",
+      "startMs": 314840,
+      "endMs": 326500,
+      "en": "If the proton does not decay, black dwarfs will probably turn into spheres of pure iron via quantum tunneling over a time span so obscenely gigantic that calling it forever is okay.",
+      "zh": "如果质子不衰变，黑矮星可能通过量子隧穿变成纯铁球，而所需时间长得离谱，称之为永远也可以。",
+      "note": "这是依赖特定假设的极遥远未来理论设想；quantum tunneling 指量子力学中的隧穿现象。",
       "vocabs": [
         {
-          "word": "Newly formed white dwarfs",
-          "meaning": "刚刚形成的白矮星",
-          "example": "The chart distinguishes newly formed white dwarfs from older ones."
+          "word": "quantum tunneling",
+          "meaning": "量子隧穿",
+          "example": "Quantum tunneling occurs in some quantum systems."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 213679,
-      "endMs": 218519,
-      "en": "They are not ordinary stars with sustained core fusion.",
-      "zh": "它们不像普通恒星那样，依靠核心里的持续聚变。",
-      "note": "sustained 指长期维持；core fusion 指核心区域的核聚变，本句与下一条的余热来源作对照。",
+      "startMs": 327300,
+      "endMs": 331640,
+      "en": "These iron spheres will then travel completely alone through a dark universe.",
+      "zh": "随后，这些铁球将完全孤独地穿行于黑暗的宇宙中。",
+      "note": "completely alone 为原片拟人表现孤立的天体。",
       "vocabs": [
         {
-          "word": "sustained core fusion",
-          "meaning": "持续的核心聚变",
-          "example": "Sustained core fusion is one topic in the lecture."
+          "word": "iron spheres",
+          "meaning": "铁球",
+          "example": "The model considers iron spheres."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 218519,
-      "endMs": 221659,
-      "en": "They shine primarily by radiating stored heat.",
-      "zh": "它们发光，主要是因为把储存的余热辐射出去。",
-      "note": "by 后接动名词引出发光方式；stored 表示先前留存下来的热，不是核心不断新产生的聚变能。",
+      "startMs": 332520,
+      "endMs": 335280,
+      "en": "Nothing new will happen anymore. Forever.",
+      "zh": "不会再有任何新事情发生。永远如此。",
+      "note": "原片关于极端远期状态的哲学修辞，并非已确证未来。",
       "vocabs": [
         {
-          "word": "radiating stored heat",
-          "meaning": "辐射出储存的热量；释放余热",
-          "example": "The model depicts a hot object radiating stored heat."
+          "word": "anymore",
+          "meaning": "再；不再",
+          "example": "We do not use that method anymore."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 221659,
-      "endMs": 224879,
-      "en": "Heat is transported through the material to its surface,",
-      "zh": "热量通过内部物质传到表面，",
-      "note": "transported 在此是被动过去分词；through 表示热量沿内部物质传出去，不是物质整体在移动到太空。",
+      "startMs": 336480,
+      "endMs": 343700,
+      "en": "While this may sound kind of dark, this is so far away that for our purposes today, it might as well not happen at all.",
+      "zh": "虽然这听起来有些阴暗，但它如此遥遥无期，对今天的我们来说，不妨当它根本不会发生。",
+      "note": "might as well 表示可以视作某种可能选择；原片主动缓和前面的未来假想。",
       "vocabs": [
         {
-          "word": "transported through the material",
-          "meaning": "经由物质向外传递",
-          "example": "The diagram shows heat being transported through the material."
+          "word": "might as well",
+          "meaning": "不妨；简直就等于",
+          "example": "We might as well start now."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 224879,
-      "endMs": 229840,
-      "en": "and the object loses energy to space through radiation.",
-      "zh": "白矮星再通过辐射把能量散到太空中。",
-      "note": "to 说明能量去向，through 交代散失途径；原文的 object 指上文白矮星。",
+      "startMs": 344220,
+      "endMs": 346940,
+      "en": "It doesn't matter what happens in a billion trillion years.",
+      "zh": "十亿个万亿年后会发生什么，对眼下并不重要。",
+      "note": "billion trillion 表示 10²¹ 的时间数量级；作者强调极远未来与当前生活的不同。",
       "vocabs": [
         {
-          "word": "loses energy to space through radiation",
-          "meaning": "通过辐射向太空散失能量",
-          "example": "The illustration shows how the object loses energy to space through radiation."
+          "word": "doesn't matter",
+          "meaning": "并不重要",
+          "example": "The color doesn't matter for this test."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 229840,
-      "endMs": 233680,
-      "en": "As the remnant cools, it generally fades.",
-      "zh": "这种恒星遗骸冷却时，通常也会逐渐变暗。",
-      "note": "as 表示两个过程伴随发生；remnant 在这里指原恒星留下的天体。",
+      "startMs": 347200,
+      "endMs": 350740,
+      "en": "Right now, we happen to exist at an excellent time.",
+      "zh": "此时此刻，我们恰好存在于一个极好的时代。",
+      "note": "happen to 表示恰巧；原片转向积极的当下视角。",
       "vocabs": [
         {
-          "word": "As the remnant cools",
-          "meaning": "随着遗骸冷却",
-          "example": "The animation becomes darker as the remnant cools."
+          "word": "happen to",
+          "meaning": "碰巧；恰好",
+          "example": "I happen to have the document."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 233680,
-      "endMs": 238319,
-      "en": "Its predicted cooling time depends on mass, composition and what counts as dark.",
-      "zh": "模型预测的冷却时间，取决于质量、成分，以及怎样才算足够暗。",
-      "note": "count as 表示可被视作或符合标准；“暗”的判定标准会影响估计的时长。",
+      "startMs": 350740,
+      "endMs": 356620,
+      "en": "Able to be in awe about a universe filled with endless stars and light and planets.",
+      "zh": "能够为一个充满无尽恒星、光明和行星的宇宙感到敬畏。",
+      "note": "in awe 表示充满敬畏；原片承接上句省略主语。",
       "vocabs": [
         {
-          "word": "what counts as dark",
-          "meaning": "怎样才算暗",
-          "example": "The photographers disagreed about what counts as dark."
+          "word": "in awe",
+          "meaning": "充满敬畏",
+          "example": "We stood in awe of the night sky."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 238319,
-      "endMs": 241799,
-      "en": "Its use as a long-term power source is a different question.",
-      "zh": "它能不能作为长期能源，则是另一个问题。",
-      "note": "long-term 带连字符作前置定语；能持续存在并不等于能被实际用来供能。",
+      "startMs": 357480,
+      "endMs": 360420,
+      "en": "And enough time to visit them one day.",
+      "zh": "而且还有足够的时间，也许某天能够去造访它们。",
+      "note": "承接前句作者的乐观展望；未来星际旅行不是保证。",
       "vocabs": [
         {
-          "word": "a long-term power source",
-          "meaning": "一种长期能源",
-          "example": "The story imagines a long-term power source for the station."
+          "word": "one day",
+          "meaning": "有一天",
+          "example": "One day, the idea may be tested."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 241799,
-      "endMs": 246359,
-      "en": "White dwarfs are one kind of source that could persist after ordinary star formation declines.",
-      "zh": "普通恒星的形成逐渐减少后，白矮星仍可能继续存在，是这样的能源来源之一。",
-      "note": "persist 强调在较长时间内继续存在；could 提醒这属于未来模型。",
+      "startMs": 363060,
+      "endMs": 366000,
+      "en": "Our music is finally available on Spotify and iTunes.",
+      "zh": "我们的音乐终于可以在 Spotify 和 iTunes 上听到了。",
+      "note": "available 表示可获取；这是原片 2017 年的历史宣传口播。",
       "vocabs": [
         {
-          "word": "could persist",
-          "meaning": "可能继续存在",
-          "example": "The old custom could persist for many generations."
+          "word": "available",
+          "meaning": "可获得的",
+          "example": "The recording is available online."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 246359,
-      "endMs": 251239,
-      "en": "[Science note] Full cooling is predicted to take far longer",
-      "zh": "【科学说明】按模型预测，完全冷却需要的时间，要远远长于",
-      "note": "is predicted to 是被动表达，说明这是理论估算；时间对比在下一条补全。",
+      "startMs": 366480,
+      "endMs": 370960,
+      "en": "It's composed by our good friends at Epic Mountain, two guys with a studio who make music for a living.",
+      "zh": "这些音乐由我们 Epic Mountain 的好朋友创作，是两个有自己工作室、以创作音乐为生的人。",
+      "note": "make ... for a living 表示以某工作为生；专名按原片。",
       "vocabs": [
         {
-          "word": "Full cooling is predicted to take",
-          "meaning": "据预测，完全冷却需要……",
-          "example": "Full cooling is predicted to take longer in the second model."
+          "word": "for a living",
+          "meaning": "以……为生",
+          "example": "She writes music for a living."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 251239,
-      "endMs": 255799,
-      "en": "than the universe has existed so far.",
-      "zh": "宇宙迄今已经存在的时间。",
-      "note": "so far 指从过去到现在；than 接上条的 longer，比较的是两段时长。",
+      "startMs": 371540,
+      "endMs": 374520,
+      "en": "You can check them out here and follow them on Facebook and Twitter.",
+      "zh": "你可以在这里了解他们，并在 Facebook 和 Twitter 上关注他们。",
+      "note": "check out 为口语邀请；原片当时推广，不是现行平台承诺。",
       "vocabs": [
         {
-          "word": "the universe has existed so far",
-          "meaning": "宇宙迄今存在的时间",
-          "example": "The exhibit charts how long the universe has existed so far."
+          "word": "check them out",
+          "meaning": "去看看他们",
+          "example": "You can check them out online."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 255799,
-      "endMs": 260120,
-      "en": "Over such timescales, even very long-lived ordinary stars would have faded in some models.",
-      "zh": "在某些模型里，经过这么漫长的时间，就连寿命很长的普通恒星也会黯淡下去。",
-      "note": "even 强调出人意料的例子；long-lived 指寿命长，结论限定在某些模型中。",
+      "startMs": 375120,
+      "endMs": 378160,
+      "en": "And if you like our videos, please consider supporting us on Patreon.",
+      "zh": "如果你喜欢我们的视频，请考虑在 Patreon 上支持我们。",
+      "note": "consider doing 表示考虑做某事；原片历史宣传口播。",
       "vocabs": [
         {
-          "word": "even very long-lived ordinary stars",
-          "meaning": "就连寿命很长的普通恒星",
-          "example": "The far-future animation dims even very long-lived ordinary stars."
+          "word": "consider",
+          "meaning": "考虑",
+          "example": "Please consider reviewing the draft."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 260120,
-      "endMs": 262640,
-      "en": "What happens across entire galaxies depends on additional assumptions.",
-      "zh": "整个星系会怎样，还取决于其他假设。",
-      "note": "additional 指原有前提之外还要考虑的条件；并非由单颗星的冷却模型直接得出。",
+      "startMs": 378220,
+      "endMs": 380520,
+      "en": "It really would be extremely helpful.",
+      "zh": "这真的会非常有帮助。",
+      "note": "would 表示假设情况下的结果。",
       "vocabs": [
         {
-          "word": "depends on additional assumptions",
-          "meaning": "取决于额外假设",
-          "example": "The estimate depends on additional assumptions."
+          "word": "helpful",
+          "meaning": "有帮助的",
+          "example": "The information is helpful."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 262640,
-      "endMs": 267439,
-      "en": "A sufficiently cooled white dwarf is called a black dwarf.",
-      "zh": "冷却到足够低的白矮星，叫作黑矮星。",
-      "note": "sufficiently 修饰 cooled，表示达到一定程度；黑矮星是模型中推想的遗骸。",
+      "startMs": 380740,
+      "endMs": 386140,
+      "en": "If you need an excuse to delay work a little bit longer, here's a playlist with more space videos.",
+      "zh": "如果你需要一个理由再拖延一会儿工作，这里有一个包含更多太空视频的播放列表。",
+      "note": "an excuse to... 指做某事的借口；原片以玩笑引介后续影片。",
       "vocabs": [
         {
-          "word": "A sufficiently cooled white dwarf",
-          "meaning": "冷却得足够充分的白矮星",
-          "example": "A sufficiently cooled white dwarf appears in the final panel of the animation."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 267439,
-      "endMs": 271640,
-      "en": "There are no confirmed black dwarfs; current models predict none have yet had time to form.",
-      "zh": "目前还没有确认发现黑矮星；现有模型认为，宇宙还不够老，没有足够时间形成它们。",
-      "note": "confirmed 强调已得到观测确认；没有看到实例和理论不允许存在是两回事。 NASA 白矮星和黑矮星观测说明：https://science.nasa.gov/missions/hubble/hubble-space-telescope-finds-stellar-graveyard/",
-      "vocabs": [
-        {
-          "word": "no confirmed black dwarfs",
-          "meaning": "没有已确认的黑矮星",
-          "example": "The exhibit notes that there are no confirmed black dwarfs."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 271799,
-      "endMs": 276200,
-      "en": "The name describes a remnant that radiates very little visible light,",
-      "zh": "这个名称指一种几乎不再发出可见光的遗骸，",
-      "note": "radiate 表示发出辐射；visible 限定可见光，不等同于声称完全没有任何辐射。",
-      "vocabs": [
-        {
-          "word": "radiates very little visible light",
-          "meaning": "只发出极少可见光",
-          "example": "The object in the example radiates very little visible light."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 276200,
-      "endMs": 279359,
-      "en": "while its gravity would still be present.",
-      "zh": "但它仍会有引力。",
-      "note": "while 表对照，不是单纯说同时；变暗不等于失去引力。",
-      "vocabs": [
-        {
-          "word": "its gravity would still be present",
-          "meaning": "它的引力仍然存在",
-          "example": "Even if the object faded, its gravity would still be present."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 279359,
-      "endMs": 283840,
-      "en": "It could be extremely cold",
-      "zh": "它可能冷到极点，",
-      "note": "extremely 加强 cold 的程度；could 仍表明是模型所推想的状态。",
-      "vocabs": [
-        {
-          "word": "could be extremely cold",
-          "meaning": "可能极其寒冷",
-          "example": "The shaded valley could be extremely cold in winter."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 283840,
-      "endMs": 288039,
-      "en": "and difficult to observe directly.",
-      "zh": "也会很难直接观测。",
-      "note": "directly 区分直接看到与由其他证据推断；这并不表示已发现候选天体。",
-      "vocabs": [
-        {
-          "word": "difficult to observe directly",
-          "meaning": "难以直接观测",
-          "example": "Small changes may be difficult to observe directly."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 288039,
-      "endMs": 292800,
-      "en": "A possible far-future state of the universe is known as heat death,",
-      "zh": "宇宙在遥远未来的一种可能状态，叫作热寂，",
-      "note": "be known as 用来引出名称；possible 说明这不是唯一确定结局。",
-      "vocabs": [
-        {
-          "word": "known as heat death",
-          "meaning": "称为热寂",
-          "example": "The lecture describes a possible state known as heat death."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 292800,
-      "endMs": 293800,
-      "en": "with very little energy available to drive new processes.",
-      "zh": "届时能够用来驱动新过程的能量所剩无几。",
-      "note": "available 强调能用于驱动过程，并非说宇宙所有能量都消失了。",
-      "vocabs": [
-        {
-          "word": "very little energy available",
-          "meaning": "可用能量极少",
-          "example": "The model leaves very little energy available to drive further changes."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 293800,
-      "endMs": 300599,
-      "en": "The video imagines a cold universe with dark stellar remnants",
-      "zh": "影片想象了一个寒冷的宇宙，里面有暗淡的恒星遗骸",
-      "note": "stellar 指与恒星有关；imagines 表明这是对遥远未来的图景，而非观测。",
-      "vocabs": [
-        {
-          "word": "dark stellar remnants",
-          "meaning": "暗淡的恒星遗骸",
-          "example": "The illustration portrays dark stellar remnants."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 300639,
-      "endMs": 303400,
-      "en": "and black holes, but the picture depends on the model.",
-      "zh": "和黑洞，但这幅图景取决于所用的模型。",
-      "note": "picture 在此是总体描述而非照片；depend on 限定了预测的适用性。",
-      "vocabs": [
-        {
-          "word": "the picture depends on the model",
-          "meaning": "图景取决于模型",
-          "example": "For events so far in the future, the picture depends on the model."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 303400,
-      "endMs": 307039,
-      "en": "The even later fate of black dwarfs is unknown.",
-      "zh": "再往后，黑矮星会走向什么结局，仍是未知数。",
-      "note": "even 强化比较级 later；fate 指最终走向，不意味着已确定。",
-      "vocabs": [
-        {
-          "word": "The even later fate",
-          "meaning": "在更遥远未来的结局",
-          "example": "The story leaves the even later fate of the explorers unresolved."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 307039,
-      "endMs": 310000,
-      "en": "One conditional possibility involves whether protons can decay.",
-      "zh": "其中一种有条件的推想，取决于质子会不会衰变。",
-      "note": "whether 引出待解问题；conditional 表明这种可能性依赖尚未证实的前提。",
-      "vocabs": [
-        {
-          "word": "whether protons can decay",
-          "meaning": "质子能否衰变",
-          "example": "The course asks whether protons can decay."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 310000,
-      "endMs": 314320,
-      "en": "If protons were unstable, remnants made of ordinary matter could slowly change or decay.",
-      "zh": "如果质子不稳定，由普通物质组成的残余天体可能缓慢变化或衰变。",
-      "note": "could 表示这一结果取决于前提，并不是对质子衰变已被观测的断言。",
-      "vocabs": [
-        {
-          "word": "could slowly change or decay",
-          "meaning": "可能缓慢变化或衰变",
-          "example": "Over many years, an exposed wooden sign could slowly change or decay."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 315040,
-      "endMs": 320960,
-      "en": "If protons are stable, other highly speculative processes might matter,",
-      "zh": "如果质子稳定，其他高度推测性的过程也许会起作用，",
-      "note": "highly 加强 speculative 的语气，说明证据有限；句末接后面的时间尺度。",
-      "vocabs": [
-        {
-          "word": "highly speculative processes",
-          "meaning": "高度推测性的过程",
-          "example": "The paper discusses highly speculative processes without calling them observed facts."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 320960,
-      "endMs": 328240,
-      "en": "over timescales far beyond any observation.",
-      "zh": "但所需的时间远超任何观测跨度。",
-      "note": "far 加强 beyond，强调远远超出可比较的尺度。",
-      "vocabs": [
-        {
-          "word": "far beyond any observation",
-          "meaning": "远超任何观测范围",
-          "example": "The forecast extends far beyond any observation in the dataset."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 328240,
-      "endMs": 334400,
-      "en": "There is no confirmed prediction of a single fate for every remnant.",
-      "zh": "目前没有证实所有残余天体都会走向同一个结局。",
-      "note": "single 与 every 一起强调用一种结果概括全体，前面的否定限制这种说法。",
-      "vocabs": [
-        {
-          "word": "a single fate for every remnant",
-          "meaning": "每一种残余天体的同一个结局",
-          "example": "The model does not assign a single fate for every remnant."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 334960,
-      "endMs": 341920,
-      "en": "These are questions about an unimaginably distant future,",
-      "zh": "这些问题关乎遥远到难以想象的未来，",
-      "note": "unimaginably 修饰 distant，强调距离现在的时间跨度。",
-      "vocabs": [
-        {
-          "word": "an unimaginably distant future",
-          "meaning": "遥远到难以想象的未来",
-          "example": "The novel takes place in an unimaginably distant future."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 341920,
-      "endMs": 347440,
-      "en": "not changes expected on human timescales.",
-      "zh": "而不是人类时间尺度内预期发生的变化。",
-      "note": "on 加 timescales，指以某一尺度衡量变化所需的时间。",
-      "vocabs": [
-        {
-          "word": "on human timescales",
-          "meaning": "在人类时间尺度上",
-          "example": "These changes are slow on human timescales."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 347440,
-      "endMs": 353280,
-      "en": "At present, we can observe a universe",
-      "zh": "眼下，我们仍可以观察一个",
-      "note": "at present 指当前，和前面的远期推演形成对比。",
-      "vocabs": [
-        {
-          "word": "At present",
-          "meaning": "眼下；目前",
-          "example": "At present, the library is open six days a week."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 353280,
-      "endMs": 360320,
-      "en": "rich in stars, light and planets.",
-      "zh": "有众多恒星、光和行星的宇宙。",
-      "note": "rich in 表示富含什么，可接物质或事物。",
-      "vocabs": [
-        {
-          "word": "rich in stars",
-          "meaning": "有众多恒星；恒星丰富",
-          "example": "The valley is rich in wildflowers."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 360320,
-      "endMs": 367759,
-      "en": "In the original closing, the channel announced that its music was available on streaming and download services.",
-      "zh": "原片片尾说，频道音乐当时已经可以通过流媒体或下载收听。",
-      "note": "streaming 表示边接收边播放，与先下载文件的方式区分；本句转述历史消息。",
-      "vocabs": [
-        {
-          "word": "streaming and download services",
-          "meaning": "流媒体与下载服务",
-          "example": "The archive lists both streaming and download services."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 367759,
-      "endMs": 373039,
-      "en": "It credited Epic Mountain for the music.",
-      "zh": "片尾注明音乐由 Epic Mountain 创作。",
-      "note": "credit A for B 表示认可或标明 A 对 B 的贡献。",
-      "vocabs": [
-        {
-          "word": "credited Epic Mountain for the music",
-          "meaning": "为音乐制作给 Epic Mountain 署名",
-          "example": "The credits named the choir and credited its conductor for the arrangement."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 373039,
-      "endMs": 377439,
-      "en": "It also mentioned ways viewers supported the channel at the time.",
-      "zh": "它还回顾了观众当时支持频道的方式。",
-      "note": "at the time 把叙述限定在原片所说的时期。",
-      "vocabs": [
-        {
-          "word": "supported the channel at the time",
-          "meaning": "当时支持了频道",
-          "example": "Several community groups supported the channel at the time."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 377439,
-      "endMs": 382960,
-      "en": "The studio thanked its audience for that support.",
-      "zh": "团队感谢观众的支持。",
-      "note": "thank A for B 是说明感谢对象和缘由的常见结构。",
-      "vocabs": [
-        {
-          "word": "thanked its audience",
-          "meaning": "感谢了观众",
-          "example": "The theater thanked its audience for helping it reopen."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 382960,
-      "endMs": 388240,
-      "en": "The video closed by pointing to a space-video playlist.",
-      "zh": "影片最后提到了一个太空主题视频列表。",
-      "note": "point to 可表示提及或指引读者看某个资料；这里是转述原片结尾。",
-      "vocabs": [
-        {
-          "word": "pointing to a space-video playlist",
-          "meaning": "指向一个太空主题视频列表",
-          "example": "The article ends by pointing to a space-video playlist."
+          "word": "playlist",
+          "meaning": "播放列表",
+          "example": "The playlist contains several videos."
         }
       ]
     }
