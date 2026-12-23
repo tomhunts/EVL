@@ -7,1050 +7,885 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2000,
+      "endMs": 2020,
       "en": "Matter as we know it.",
-      "zh": "我们熟悉的物质。",
-      "note": "as we know it 限定为我们熟悉的形式；本条是标题式片段。",
+      "zh": "我们所认识的物质。",
+      "note": "as we know it 表示我们现有认知中的形态；短语开启列举。",
       "vocabs": [
         {
-          "word": "Matter as we know it",
-          "meaning": "我们所熟悉的物质",
-          "example": "Matter as we know it is the starting point of the lesson."
+          "word": "matter",
+          "meaning": "物质",
+          "example": "Questions about matter are central to physics."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 2000,
-      "endMs": 8000,
+      "startMs": 2420,
+      "endMs": 7840,
       "en": "Atoms, stars and galaxies, planets and trees, rocks and us.",
-      "zh": "原子、恒星和星系，行星和树木，岩石，还有我们自己。",
-      "note": "用并列名词从微观列举到宏观，不是在说名词之间都是同一级别的分类。",
+      "zh": "原子、恒星和星系、行星和树木、岩石以及我们自己。",
+      "note": "无谓语的并列名词短语具体说明普通物质。",
       "vocabs": [
         {
-          "word": "Atoms, stars and galaxies",
-          "meaning": "原子、恒星和星系",
-          "example": "The exhibit includes images of atoms, stars and galaxies."
+          "word": "galaxies",
+          "meaning": "星系（复数）",
+          "example": "The telescope observes galaxies."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 8000,
-      "endMs": 13000,
-      "en": "In the standard cosmological model, ordinary matter accounts for about 5 percent of today's cosmic mass-energy budget.",
-      "zh": "【科学整理】在标准宇宙学模型中，普通物质约占现今宇宙总质能的 5%。",
-      "note": "account for 在这里表示占比；about、today's 和模型前提分别限定精确度、时代和估计依据。NASA：https://science.nasa.gov/dark-matter/。",
+      "startMs": 8460,
+      "endMs": 12400,
+      "en": "This matter accounts for less than 5% of the known universe.",
+      "zh": "这种物质占已知宇宙不到百分之五。",
+      "note": "account for 表示占某个比例；原片指宇宙总能量密度预算的普通物质部分，并非质量体积比。",
       "vocabs": [
         {
-          "word": "accounts for about 5 percent",
-          "meaning": "约占百分之五",
-          "example": "Freight accounts for about 5 percent of the budget."
+          "word": "accounts for",
+          "meaning": "占；构成",
+          "example": "This category accounts for part of the total."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 13000,
-      "endMs": 21000,
-      "en": "The corresponding estimates are about 27 percent dark matter and 68 percent dark energy.",
-      "zh": "与之对应，暗物质约占 27%，暗能量约占 68%。",
-      "note": "corresponding 指用同一总量、同一模型所得的其他份额；estimates 表示近似值。",
+      "startMs": 12960,
+      "endMs": 20280,
+      "en": "About 25% is dark matter and 70% dark energy, both of which are invisible.",
+      "zh": "约百分之二十五是暗物质，百分之七十是暗能量，两者都不可见。",
+      "note": "both of which 为补充说明的定语从句；数字为 2015 年原片四舍五入的宇宙学估算。",
       "vocabs": [
         {
-          "word": "The corresponding estimates",
-          "meaning": "与之对应的估计",
-          "example": "The first table shows costs, and the second gives the corresponding estimates."
+          "word": "invisible",
+          "meaning": "不可见的",
+          "example": "Many wavelengths are invisible to our eyes."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 21000,
-      "endMs": 29000,
-      "en": "That makes ordinary matter a small share of the total in this model.",
-      "zh": "所以在这个模型里，普通物质只占总量的一小部分。",
-      "note": "share of 引出所属整体；in this model 限定论述范围。",
+      "startMs": 20780,
+      "endMs": 28220,
+      "en": "This is kind of strange because it suggests that everything we experience is really only a tiny fraction of reality.",
+      "zh": "这有点奇怪，因为它表明我们体验到的一切实际上只是现实的极小一部分。",
+      "note": "a tiny fraction 指很小的比例；作者以认知范围作比喻。",
       "vocabs": [
         {
-          "word": "a small share of the total",
-          "meaning": "总量中的一小部分",
-          "example": "Repairs made up a small share of the total."
+          "word": "a tiny fraction",
+          "meaning": "极小一部分",
+          "example": "Only a tiny fraction of the data was selected."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 29000,
-      "endMs": 35000,
-      "en": "The physical nature of dark matter and dark energy is still unknown.",
-      "zh": "暗物质和暗能量的物理本质仍不清楚。",
-      "note": "still 强调这个问题到现在尚无定论，不等于完全没有相关观测证据。",
+      "startMs": 28220,
+      "endMs": 34460,
+      "en": "But it gets worse. We really have no clue what dark matter and energy are or how they work.",
+      "zh": "但情况更糟。我们真的完全不知道暗物质与暗能量究竟是什么、如何运作。",
+      "note": "have no clue 是口语表示不清楚，原片强调微观本质及机制未定。",
       "vocabs": [
         {
-          "word": "is still unknown",
-          "meaning": "仍不清楚",
-          "example": "The exact date is still unknown."
+          "word": "have no clue",
+          "meaning": "完全不知道",
+          "example": "I have no clue why the signal changed."
         }
       ]
     },
     {
       "id": 7,
       "startMs": 35000,
-      "endMs": 39000,
-      "en": "Different observations support these ideas. What do they tell us?",
-      "zh": "不同的观测为这些概念提供了支持。它们告诉了我们什么？",
-      "note": "support 表示提供支持，不等同于把所涉及的一切性质都证明了。",
+      "endMs": 39140,
+      "en": "We are pretty sure they exist though. So what do we know?",
+      "zh": "不过，我们倒相当确定它们存在。那么，我们知道什么？",
+      "note": "pretty sure 表示相当确信；通过宇宙学观测推断并不等于本质已知。",
       "vocabs": [
         {
-          "word": "Different observations support these ideas",
-          "meaning": "不同的观测支持这些想法",
-          "example": "The lab compared how different observations support these ideas."
+          "word": "pretty sure",
+          "meaning": "相当确定",
+          "example": "I'm pretty sure the calculation is correct."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 46000,
-      "endMs": 51000,
-      "en": "Dark matter is used to explain the way galaxies and larger structures form and move.",
-      "zh": "暗物质用来解释星系及更大尺度的结构如何形成和运动。",
-      "note": "the way 后的从句说明方式；form 和 move 共用主语。",
+      "startMs": 45800,
+      "endMs": 50600,
+      "en": "Dark matter is the stuff that makes it possible for galaxies to exist.",
+      "zh": "暗物质是使星系得以存在的东西。",
+      "note": "make it possible for... 表示使某事成为可能；原片简化暗物质在结构形成中的作用。",
       "vocabs": [
         {
-          "word": "the way galaxies and larger structures form and move",
-          "meaning": "星系和更大尺度的结构如何形成和运动",
-          "example": "The course reviews the way galaxies and larger structures form and move."
+          "word": "dark matter",
+          "meaning": "暗物质",
+          "example": "Dark matter is inferred from gravitational observations."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 51000,
-      "endMs": 58000,
-      "en": "The observed ordinary matter alone does not account for these patterns in the standard model.",
-      "zh": "在标准模型中，仅凭已观测到的普通物质，无法解释这些规律。",
-      "note": "alone 强调单靠该因素；本句 account for 指解释，不同于第 3 条的「占比」。",
+      "startMs": 50800,
+      "endMs": 57980,
+      "en": "When we calculated why the universe is structured the way it is, it quickly became clear that there's just not enough normal matter.",
+      "zh": "当我们计算为什么宇宙具有如今的结构时，很快就发现，普通物质根本不足够。",
+      "note": "became clear 引出从模型和观测中得出的判断。",
       "vocabs": [
         {
-          "word": "alone does not account for",
-          "meaning": "单凭……不足以解释",
-          "example": "Rainfall alone does not account for the change."
+          "word": "structured",
+          "meaning": "具有结构的；被组织成",
+          "example": "The model shows how the layers are structured."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 58000,
-      "endMs": 64000,
-      "en": "Its gravity does not explain the observed patterns of galactic motion and large-scale structure by itself.",
-      "zh": "只靠普通物质的引力，解释不了观测到的星系运动和大尺度结构的规律。",
-      "note": "by itself 与上文 alone 呼应；Its 回指普通物质，不是暗物质。",
+      "startMs": 58220,
+      "endMs": 63740,
+      "en": "The gravity of the visible matter is not strong enough to form galaxies and complex structures.",
+      "zh": "可见物质的引力不足以形成星系和复杂结构。",
+      "note": "not strong enough to 表示不足以；原片概括结构形成模型，而非说普通物质不参与形成星系。",
       "vocabs": [
         {
-          "word": "by itself",
-          "meaning": "靠它本身；单凭它",
-          "example": "A price tag by itself tells us little about durability."
+          "word": "visible matter",
+          "meaning": "可见物质",
+          "example": "The image traces visible matter."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 64000,
-      "endMs": 69000,
-      "en": "A further gravitating component helps fit those observations.",
-      "zh": "引入另一种具有引力效应的成分，有助于让模型符合这些观测。",
-      "note": "fit 在这里是「与数据相符」；helps 不等于直接确认这种成分的本质。",
+      "startMs": 64260,
+      "endMs": 68680,
+      "en": "Stars would more likely be scattered all over the place and not form galaxies.",
+      "zh": "恒星更可能散布在各处，而无法组成星系。",
+      "note": "be scattered 表示被分散；原片的反事实假设。",
       "vocabs": [
         {
-          "word": "helps fit those observations",
-          "meaning": "有助于符合这些观测",
-          "example": "The updated estimate helps fit those observations."
+          "word": "scattered",
+          "meaning": "散布的",
+          "example": "Small rocks were scattered across the ground."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 69000,
-      "endMs": 73000,
-      "en": "The data point to more mass in and around galaxies than is traced by visible matter.",
-      "zh": "数据表明，星系内部及其周边的质量，比从可见物质推知的更多。",
-      "note": "in and around 并列说明范围；point to 表示数据所指向的推断。",
+      "startMs": 69200,
+      "endMs": 72840,
+      "en": "So we know there is something else inside and around them.",
+      "zh": "所以我们知道，它们内部与周围还有别的东西。",
+      "note": "them 指星系；是额外引力成分的推断。",
       "vocabs": [
         {
-          "word": "more mass in and around galaxies",
-          "meaning": "星系内部及其周边更多的质量",
-          "example": "The model allows for more mass in and around galaxies."
+          "word": "inside",
+          "meaning": "内部",
+          "example": "The sensors are inside the chamber."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 73000,
-      "endMs": 78000,
-      "en": "That component is not seen through ordinary emission or reflection of light.",
-      "zh": "无法通过通常的发光或反光观测到这种成分。",
-      "note": "emission 是发出光，reflection 是把光反射回去；句子限定的是这种观测方式。",
+      "startMs": 73120,
+      "endMs": 77880,
+      "en": "Something that doesn't emit or reflect light. Something dark.",
+      "zh": "一种不发出也不反射光的东西。一种暗的东西。",
+      "note": "emit 为发出，reflect 为反射；暗物质的电磁相互作用极弱是观测约束。",
       "vocabs": [
         {
-          "word": "ordinary emission or reflection of light",
-          "meaning": "通常的光发射或反射",
-          "example": "The lesson contrasts ordinary emission or reflection of light with indirect evidence."
+          "word": "emit",
+          "meaning": "发射；发出",
+          "example": "Hot objects emit radiation."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 78000,
-      "endMs": 84000,
-      "en": "Astronomers do not see dark matter directly, but they can map its inferred gravitational effects.",
-      "zh": "天文学家看不到暗物质本身，但可以把推断出的引力效应绘成图。",
-      "note": "inferred 表示根据观测结果推断出来，区别于直接看到暗物质。",
+      "startMs": 78520,
+      "endMs": 84440,
+      "en": "But besides being able to calculate the existence of dark matter, we can see it, kind of.",
+      "zh": "但除了能计算推断暗物质存在之外，我们也能够算是“看见”它。",
+      "note": "kind of 缓和 see it，指通过引力效应间接观测。",
       "vocabs": [
         {
-          "word": "inferred gravitational effects",
-          "meaning": "推断出的引力效应",
-          "example": "The class discussed the inferred gravitational effects shown on the map."
+          "word": "existence",
+          "meaning": "存在",
+          "example": "The existence of the object was inferred."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 84000,
-      "endMs": 93000,
-      "en": "Mass bends passing light, a phenomenon known as gravitational lensing.",
-      "zh": "质量会让经过的光线弯曲，这种现象叫作引力透镜效应。",
-      "note": "known as 是后置修饰语，用来引出名称。",
+      "startMs": 84720,
+      "endMs": 92940,
+      "en": "Places with a high concentration of dark matter bend light passing nearby, so we know there's something there that interacts with gravity.",
+      "zh": "暗物质高度集中的区域会弯曲从附近经过的光线，所以我们知道那里有一种会与引力相互作用的东西。",
+      "note": "引力透镜可追踪总质量分布，再结合可见物质推断暗物质分布。",
       "vocabs": [
         {
-          "word": "a phenomenon known as",
-          "meaning": "一种称为……的现象",
-          "example": "The coast is famous for a phenomenon known as bioluminescence."
+          "word": "concentration",
+          "meaning": "集中程度；浓度",
+          "example": "The map shows a high concentration of objects."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 93000,
-      "endMs": 99000,
-      "en": "Observations also help rule out some explanations for dark matter.",
-      "zh": "观测也有助于排除暗物质的一些解释。",
-      "note": "rule out 表示排除一种可能性；some 限定了被排除的范围。",
+      "startMs": 93420,
+      "endMs": 99060,
+      "en": "Right now, we have more ideas about what dark energy is not than what it is.",
+      "zh": "眼下，我们对暗能量不是什么的了解，比它是什么更多。",
+      "note": "此处原声说 dark energy，而后文实际上接着讨论 dark matter 的排除；保留口播，不把两概念混为一谈。",
       "vocabs": [
         {
-          "word": "help rule out",
-          "meaning": "有助于排除",
-          "example": "The photos help rule out one explanation for the delay."
+          "word": "is not",
+          "meaning": "不是",
+          "example": "Sometimes we know what something is not."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 99000,
-      "endMs": 106000,
-      "en": "Ordinary gas, dust, and faint objects do not account for the full missing mass.",
-      "zh": "普通气体、尘埃和微弱天体，并不足以解释全部缺失质量。",
-      "note": "account for 在此表示为观测差额提供解释；the full 表明并非否认所有贡献。",
+      "startMs": 99600,
+      "endMs": 106280,
+      "en": "We know dark matter is not just clouds of normal matter without stars, because it would emit particles we could detect.",
+      "zh": "我们知道暗物质并不仅仅是没有恒星的普通物质云，因为那会发出我们能够探测到的粒子。",
+      "note": "原片排除仅用普通物质解释暗物质整体；观测约束包含多种测量。",
       "vocabs": [
         {
-          "word": "do not account for",
-          "meaning": "不能解释；不能说明",
-          "example": "Printing fees do not account for the full increase in costs."
+          "word": "clouds",
+          "meaning": "云团",
+          "example": "Astronomers observe clouds of gas."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 106000,
-      "endMs": 113000,
-      "en": "Antimatter does not match the combination of observed signals and cosmic abundance.",
-      "zh": "反物质无法同时符合观测信号和宇宙丰度这两方面的证据。",
-      "note": "combination of A and B 在这里指要把两方面证据放在一起检验。",
+      "startMs": 106820,
+      "endMs": 113340,
+      "en": "Dark matter is not antimatter because antimatter produces unique gamma rays when it reacts with normal matter.",
+      "zh": "暗物质不是反物质，因为反物质与普通物质反应时会产生独特的伽马射线。",
+      "note": "原片区分两概念；物质反物质湮灭可产生具有相应能量特征的辐射。",
       "vocabs": [
         {
-          "word": "the combination of",
-          "meaning": "……的组合；综合来看",
-          "example": "The combination of music and lighting changed the mood in the room."
+          "word": "antimatter",
+          "meaning": "反物质",
+          "example": "Antimatter differs from ordinary matter in charge-related properties."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 113000,
-      "endMs": 124000,
-      "en": "Observations constrain how much dark matter could be explained by compact objects such as black holes, without ruling out every possible contribution.",
-      "zh": "观测限制了黑洞等致密天体能解释多少暗物质，但并没有排除它们贡献其中一部分的可能。",
-      "note": "without 加动名词说明主动作并不伴随该结果；限制可能的比例不是断言贡献为零。",
+      "startMs": 113820,
+      "endMs": 124800,
+      "en": "Dark matter is also not made up of black holes, very compact objects that violently affect their surroundings, while dark matter seems to be scattered all over the place.",
+      "zh": "暗物质也不是由黑洞组成的，黑洞是高度致密、会猛烈影响周围环境的天体，而暗物质似乎广泛散布于各处。",
+      "note": "原片表述较绝对；不能简单断言所有黑洞都已排除作为暗物质部分成分，原初黑洞等仍受观测约束研究。",
       "vocabs": [
         {
-          "word": "without ruling out",
-          "meaning": "并没有排除",
-          "example": "We chose a date without ruling out a second meeting later."
+          "word": "compact",
+          "meaning": "致密的；紧凑的",
+          "example": "A white dwarf is a compact object."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 124000,
-      "endMs": 127000,
-      "en": "The main observational points are straightforward:",
-      "zh": "主要的观测要点很清楚：",
-      "note": "描述接下来要概括的要点清晰，不表示整个暗物质问题已经解决。",
+      "startMs": 125200,
+      "endMs": 135520,
+      "en": "Basically, we only know three things for sure. One, something is out there. Two, it interacts with gravity. Three, there is a lot of it.",
+      "zh": "基本上，我们只能确定三件事。第一，有某种东西存在。第二，它与引力相互作用。第三，它的数量很多。",
+      "note": "for sure 表示确定；作者概括对暗物质的基本推断。",
       "vocabs": [
         {
-          "word": "straightforward",
-          "meaning": "清楚明了的",
-          "example": "The instructions look straightforward once you find the right page."
+          "word": "for sure",
+          "meaning": "确定无疑",
+          "example": "We don't know the answer for sure."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 127000,
-      "endMs": 130000,
-      "en": "many measurements indicate more gravitating mass than ordinary matter accounts for;",
-      "zh": "多项测量都表明，产生引力效应的质量，比普通物质所能解释的更多；",
-      "note": "indicate 表示根据证据指向某个结论，不等于直接看到了未知成分。",
+      "startMs": 136200,
+      "endMs": 145620,
+      "en": "Dark matter is probably made up of a complicated exotic particle that doesn't interact with light and matter in a way we expect, but right now we just don't know.",
+      "zh": "暗物质可能是由某种复杂而奇异的粒子组成，它不会以我们预期的方式与光和物质相互作用，但眼下我们还不知道。",
+      "note": "probably 是推测；exotic particle 指假想的不寻常粒子候选。",
       "vocabs": [
         {
-          "word": "many measurements indicate",
-          "meaning": "多项测量表明",
-          "example": "Many measurements indicate that the floor slopes toward the doorway."
+          "word": "exotic",
+          "meaning": "奇异的；非一般的",
+          "example": "The model considers exotic particles."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 130000,
-      "endMs": 133000,
-      "en": "the evidence includes gravitational effects;",
-      "zh": "其中的证据包括引力效应；",
-      "note": "includes 引出证据的一部分；evidence 通常是不可数名词。",
+      "startMs": 145620,
+      "endMs": 149120,
+      "en": "Dark energy is even more strange and mysterious.",
+      "zh": "暗能量更加奇怪和神秘。",
+      "note": "even more 强化比较级。",
       "vocabs": [
         {
-          "word": "the evidence includes",
-          "meaning": "证据包括",
-          "example": "The evidence includes photographs taken before the renovation."
+          "word": "mysterious",
+          "meaning": "神秘的",
+          "example": "The signal remains mysterious."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 133000,
-      "endMs": 135000,
-      "en": "and the inferred amount is substantial.",
-      "zh": "而且推断出的这部分质量相当可观。",
-      "note": "amount 指前文额外质量的量；inferred 再次区分推断值与直接观测。",
+      "startMs": 149660,
+      "endMs": 156780,
+      "en": "We can't detect it, we can't measure it, and we can't taste it, but we do see its effects very clearly.",
+      "zh": "我们不能探测它，不能测量它，也不能尝到它，但的确能非常清楚地看到它的效应。",
+      "note": "do 加强调；原片区分本质的直接探测和通过宇宙膨胀等观测推断的效应，taste 为幽默列举。",
       "vocabs": [
         {
-          "word": "the inferred amount",
-          "meaning": "推断出来的量",
-          "example": "The inferred amount was higher than the estimate in the original report."
+          "word": "effects",
+          "meaning": "效应；影响",
+          "example": "The experiment measures indirect effects."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 135000,
-      "endMs": 145000,
-      "en": "New particles are one class of candidates, but none has been confirmed as the main constituent.",
-      "zh": "新的粒子是一类候选，但还没有哪种被证实是暗物质的主要成分。",
-      "note": "none 指这里的候选粒子；现在完成时的被动语态说明截至所述时点的证实状态。",
+      "startMs": 157320,
+      "endMs": 168320,
+      "en": "In 1929, Edwin Hubble examined how the wavelength of light emitted by distant galaxies shifts towards the red end of the electromagnetic spectrum as it travels through space.",
+      "zh": "1929 年，埃德温·哈勃研究来自远处星系的光，其波长在穿越太空时如何向电磁波谱红端移动。",
+      "note": "原片对红移与距离关系发现历史的概括；波长变长称为红移。",
       "vocabs": [
         {
-          "word": "none has been confirmed",
-          "meaning": "没有一种已得到证实",
-          "example": "Several dates have been suggested, but none has been confirmed."
+          "word": "wavelength",
+          "meaning": "波长",
+          "example": "Red light has a longer wavelength."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 145000,
-      "endMs": 149000,
-      "en": "Dark energy is a different question.",
-      "zh": "暗能量则是另一个问题。",
-      "note": "question 在此指有待解释的科学问题，不只是字面上的问句。",
+      "startMs": 168580,
+      "endMs": 176700,
+      "en": "He found that fainter, more distant galaxies showed a large degree of redshift. Closer galaxies, not so much.",
+      "zh": "他发现，更暗、更远的星系表现出很大程度的红移。较近的星系则没那么明显。",
+      "note": "not so much 省略重复内容；红移与距离在宇宙尺度上具有相关性。",
       "vocabs": [
         {
-          "word": "a different question",
-          "meaning": "另一个不同的问题",
-          "example": "Whether the plan is affordable is a different question."
+          "word": "redshift",
+          "meaning": "红移",
+          "example": "Astronomers measure redshift."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 149000,
-      "endMs": 155000,
-      "en": "It is inferred from measurements of how the cosmic expansion has changed.",
-      "zh": "暗能量是根据对宇宙膨胀如何变化的测量推断出来的。",
-      "note": "infer A from B 表示从证据 B 得出推断 A；被动语态将推断对象放到句首。",
+      "startMs": 177300,
+      "endMs": 181300,
+      "en": "Hubble determined that this was because the universe itself is expanding.",
+      "zh": "哈勃确定这是因为宇宙自身正在膨胀。",
+      "note": "原片将哈勃的观测与膨胀宇宙的解释简化为一句；宇宙学发展还有其他历史贡献。",
       "vocabs": [
         {
-          "word": "is inferred from measurements",
-          "meaning": "根据测量结果推断",
-          "example": "The wall's thickness is inferred from measurements taken at the doorway."
+          "word": "expanding",
+          "meaning": "膨胀",
+          "example": "The observed universe is expanding."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 155000,
-      "endMs": 161900,
-      "en": "In 1929, Edwin Hubble reported a relationship between galaxy distances",
-      "zh": "1929年，埃德温·哈勃报告说，星系的距离",
-      "note": "report 在这里指报告观测结果；relationship 后的 between 在本条和下一条分别引出有关联的两项。",
+      "startMs": 181820,
+      "endMs": 187680,
+      "en": "The redshift occurs because the wavelengths of light are stretched as the universe expands.",
+      "zh": "红移发生是因为宇宙膨胀时光的波长被拉长。",
+      "note": "as 此处表示伴随；这是宇宙学红移的直观解释。",
       "vocabs": [
         {
-          "word": "reported a relationship",
-          "meaning": "报告了一种关系",
-          "example": "The survey reported a relationship between class size and classroom noise."
+          "word": "stretched",
+          "meaning": "被拉伸的",
+          "example": "The material was stretched."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 161900,
-      "endMs": 167620,
-      "en": "and velocities inferred from the redshift of their light.",
-      "zh": "与根据其光线红移推算出的速度有关。",
-      "note": "过去分词短语 inferred from 修饰 velocities，表明这些速度是由观测推算的，不是直接读出的。",
+      "startMs": 188140,
+      "endMs": 192600,
+      "en": "More recent discoveries have shown that the expansion of the universe is accelerating.",
+      "zh": "较新的发现显示，宇宙膨胀正在加速。",
+      "note": "more recent 指原片历史语境；加速膨胀是暗能量讨论的主要观测背景。",
       "vocabs": [
         {
-          "word": "inferred from",
-          "meaning": "根据……推断出的",
-          "example": "The date was inferred from a note on the back of the photograph."
+          "word": "accelerating",
+          "meaning": "加速",
+          "example": "The measured expansion is accelerating."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 167620,
-      "endMs": 173460,
-      "en": "More distant galaxies generally showed greater redshift in those observations.",
-      "zh": "在那些观测中，距离较远的星系通常呈现更大的红移。",
-      "note": "generally 限定为通常趋势，不代表观测中的每一个对象都符合。",
+      "startMs": 193300,
+      "endMs": 201280,
+      "en": "Before that, it was thought that the pull of gravity would cause the expansion to either slow down or even retract and collapse in on itself at some point.",
+      "zh": "在这之前，人们认为引力会使膨胀减缓，甚至在某个时候收缩并最终向自身坍塌。",
+      "note": "either...or 表示两种可能；原片为宇宙学历史概括。",
       "vocabs": [
         {
-          "word": "generally showed",
-          "meaning": "通常显示出",
-          "example": "The trial groups generally showed more interest in shorter lessons."
+          "word": "retract",
+          "meaning": "收缩；退回",
+          "example": "The component can retract."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 173460,
-      "endMs": 179219,
-      "en": "That relationship became evidence for the expansion of the universe,",
-      "zh": "这种关系成为支持宇宙膨胀的证据，",
-      "note": "evidence for 表示支持某一说法的证据，未必单凭这项证据就能得出所有结论。",
+      "startMs": 201280,
+      "endMs": 204880,
+      "en": "Space doesn't change its properties as it expands.",
+      "zh": "空间膨胀时并不会改变自身的性质。",
+      "note": "原片用空间均匀膨胀的通俗图像引入宇宙学常数。",
       "vocabs": [
         {
-          "word": "became evidence for",
-          "meaning": "成为支持……的证据",
-          "example": "The dated sketch became evidence for an earlier version of the design."
+          "word": "properties",
+          "meaning": "性质",
+          "example": "The material has unusual properties."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 179219,
-      "endMs": 185099,
-      "en": "which stretches the wavelengths of light traveling across very large distances.",
-      "zh": "而宇宙膨胀会拉长穿过极大距离的光的波长。",
-      "note": "stretch 在这里形象地表达波长变长；traveling 修饰 light，指传播中的光。",
+      "startMs": 205260,
+      "endMs": 209800,
+      "en": "There's just more of it. New space is constantly created everywhere.",
+      "zh": "只是空间变得更多了。新的空间不断在各处产生。",
+      "note": "原片用“更多空间”比喻宇宙尺度因子增长，不是局部物质凭空产生。",
       "vocabs": [
         {
-          "word": "stretches the wavelengths",
-          "meaning": "拉长波长",
-          "example": "The animation shows how expansion stretches the wavelengths of light."
+          "word": "constantly",
+          "meaning": "不断地",
+          "example": "The measurements are updated constantly."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 185099,
-      "endMs": 190979,
-      "en": "Later measurements of distant supernovae gave evidence",
-      "zh": "后来，对遥远超新星的观测提供了证据，",
-      "note": "measurements of 交代所测量的对象；结论接在下一条。观测史可参见 NASA 哈勃专题：https://science.nasa.gov/mission/hubble/science/science-highlights/discovering-a-runaway-universe/",
+      "startMs": 210460,
+      "endMs": 220120,
+      "en": "Galaxies are tight-bound clusters of stuff held together by gravity, so we don't experience this expansion in our daily lives, but we see it everywhere around us.",
+      "zh": "星系是被引力维系在一起、紧密束缚的物质团块，所以日常生活中我们不会感受到这种膨胀，但能在周围广阔宇宙中看到它。",
+      "note": "tight-bound 表示牢牢束缚；局部引力束缚系统不随宇宙尺度作同样膨胀。",
       "vocabs": [
         {
-          "word": "measurements of distant supernovae",
-          "meaning": "对遥远超新星的测量",
-          "example": "The exhibition describes how measurements of distant supernovae were collected."
+          "word": "held together",
+          "meaning": "维系在一起",
+          "example": "The pieces are held together by a joint."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 190979,
-      "endMs": 196140,
-      "en": "that the expansion is accelerating.",
-      "zh": "表明宇宙膨胀正在加速。",
-      "note": "现在进行时表示所讨论的现象仍在发生；accelerate 指速率增加，不只是仍在膨胀。",
+      "startMs": 220560,
+      "endMs": 224900,
+      "en": "Wherever there is empty space in the universe, more is forming every second.",
+      "zh": "宇宙哪里有空旷空间，哪里每秒都在形成更多的空间。",
+      "note": "wherever 表示凡是……之处；原片通俗描述大尺度膨胀。",
       "vocabs": [
         {
-          "word": "the expansion is accelerating",
-          "meaning": "膨胀正在加速",
-          "example": "The chart asks students to identify when the expansion is accelerating."
+          "word": "wherever",
+          "meaning": "无论哪里",
+          "example": "Water collects wherever the surface is lower."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 196140,
-      "endMs": 202060,
-      "en": "This challenged simple expectations that matter's gravity would only slow the expansion.",
-      "zh": "这挑战了一个简单的预期：物质的引力只会让膨胀减慢。",
-      "note": "challenge 在这里表示让原先预期受到质疑；that 后交代预期的具体内容。",
+      "startMs": 225220,
+      "endMs": 229960,
+      "en": "So dark energy seems to be some kind of energy intrinsic to empty space.",
+      "zh": "因此暗能量似乎是空旷空间自身固有的某种能量。",
+      "note": "seems to be 表示推测；intrinsic to 意为固有于。",
       "vocabs": [
         {
-          "word": "challenged simple expectations",
-          "meaning": "挑战了简单的预期",
-          "example": "The second survey challenged simple expectations about who would attend."
+          "word": "intrinsic to",
+          "meaning": "固有于……",
+          "example": "The property is intrinsic to the material."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 202060,
-      "endMs": 208620,
-      "en": "Cosmic expansion means that distances between many far-apart, unbound objects grow.",
-      "zh": "宇宙膨胀意味着，许多相距很远、彼此并未被引力束缚的天体之间，距离会增大。",
-      "note": "far-apart 说明间距大；unbound 说明未相互束缚，不能只按距离判断。",
+      "startMs": 229960,
+      "endMs": 235780,
+      "en": "Energy that is stronger than anything else we know and that keeps getting stronger as time passes by.",
+      "zh": "这种能量比我们所知的其他任何东西都强大，而且随时间流逝还在不断变强。",
+      "note": "原片指宇宙学暗能量相对重要性与膨胀的描述；在宇宙学常数模型中能量密度为常数，不是随时间必然越来越强。",
       "vocabs": [
         {
-          "word": "far-apart, unbound objects",
-          "meaning": "相隔遥远、未彼此束缚的天体",
-          "example": "The model tracks the growing distance between far-apart, unbound objects."
+          "word": "as time passes by",
+          "meaning": "随着时间流逝",
+          "example": "The process changes as time passes by."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 208620,
-      "endMs": 214820,
-      "en": "A galaxy is held together by its own gravity,",
-      "zh": "一个星系靠自身引力维系在一起，",
-      "note": "被动语态中的 by 引出维系整体的力量或事物，这里是星系自身的引力。",
+      "startMs": 236460,
+      "endMs": 241460,
+      "en": "Empty space has more energy than everything else in the universe combined.",
+      "zh": "空旷空间中的能量比宇宙其他所有东西合在一起还多。",
+      "note": "原片比较暗能量在宇宙总能量密度预算中的比例；并非可提取利用的日常能源。",
       "vocabs": [
         {
-          "word": "is held together",
-          "meaning": "被维系在一起",
-          "example": "The old notebook is held together by a strip of cloth."
+          "word": "combined",
+          "meaning": "合计；组合的",
+          "example": "The combined value is larger."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 214820,
-      "endMs": 220060,
-      "en": "so cosmic expansion does not stretch a galaxy or the objects around us in the same way.",
-      "zh": "所以宇宙膨胀不会以同样的方式拉伸星系内部或我们身边的物体。",
-      "note": "这个短语比较作用方式，而不是说所有对象都会随尺度膨胀而被拉伸。",
+      "startMs": 241820,
+      "endMs": 245860,
+      "en": "We have multiple ideas about what dark energy might be.",
+      "zh": "关于暗能量可能是什么，我们有多种想法。",
+      "note": "might 表示待验证的假说。",
       "vocabs": [
         {
-          "word": "in the same way",
-          "meaning": "以同样的方式",
-          "example": "The two displays use color, but not in the same way."
+          "word": "multiple",
+          "meaning": "多个；多种",
+          "example": "There are multiple possible explanations."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 220060,
-      "endMs": 226740,
-      "en": "Dark energy is the name given to the cause of the observed acceleration in standard models.",
-      "zh": "在标准模型中，观测到的这种加速，其成因被称为「暗能量」。",
-      "note": "given to 是修饰 name 的过去分词短语；为现象的成因命名，不等于它的物理本质已确定。",
+      "startMs": 246280,
+      "endMs": 251520,
+      "en": "One idea is that dark energy is not a thing, but just a property of space.",
+      "zh": "一种想法是，暗能量不是某种事物，而仅仅是空间的一项性质。",
+      "note": "not A but B 为对比，表示一种可能解释。",
       "vocabs": [
         {
-          "word": "the name given to",
-          "meaning": "用来称呼……的名称",
-          "example": "That is the name given to the festival's opening event."
+          "word": "property",
+          "meaning": "性质",
+          "example": "Density is a measurable property."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 226740,
-      "endMs": 232219,
-      "en": "It is not a force that necessarily grows stronger with time.",
-      "zh": "暗能量并不等于一种必然随时间增强的力。",
-      "note": "necessarily 在否定句里表示「不一定」，不是说一定不变或一定减弱。",
+      "startMs": 252060,
+      "endMs": 255260,
+      "en": "Empty space is not nothing. It has its own energy.",
+      "zh": "空旷空间并不是一无所有。它拥有自己的能量。",
+      "note": "原片描述真空能等模型概念；真空不等于经典意义的无物。",
       "vocabs": [
         {
-          "word": "necessarily grows stronger with time",
-          "meaning": "必然随时间变强",
-          "example": "The claim that a friendship necessarily grows stronger with time overlooks what people do to maintain it."
+          "word": "empty space",
+          "meaning": "空旷空间；真空",
+          "example": "Light can travel through empty space."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 232219,
-      "endMs": 238859,
-      "en": "In the cosmological-constant model, its density stays constant as matter becomes more diluted,",
-      "zh": "在宇宙学常数模型中，这一成分的密度保持不变，而物质变得越来越稀薄，",
-      "note": "stay 后接形容词说明状态不变；这是特定模型下的密度，不是它在总量中的占比。",
+      "startMs": 255480,
+      "endMs": 258280,
+      "en": "It can generate more space and is quite active.",
+      "zh": "它能产生更多空间，而且相当活跃。",
+      "note": "原片将空间膨胀拟人化；不能将这句话理解为已知具体空间产生机制。",
       "vocabs": [
         {
-          "word": "its density stays constant",
-          "meaning": "它的密度保持不变",
-          "example": "In this example, its density stays constant."
+          "word": "generate",
+          "meaning": "产生",
+          "example": "The system can generate a signal."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 238859,
-      "endMs": 245739,
-      "en": "so its share of the cosmic budget can grow over time.",
-      "zh": "所以这一成分在宇宙总能量预算中的占比，可能随时间上升。",
-      "note": "share of 指某项占整体的份额；占比上升不等于密度增加。",
+      "startMs": 258280,
+      "endMs": 268140,
+      "en": "So as the universe expands, it could be that just more and more space appears to fill the gaps, and this leads to a faster expanding universe.",
+      "zh": "因此，随着宇宙膨胀，可能有越来越多的空间出现填充间隔，这就导致宇宙膨胀得更快。",
+      "note": "could be that 表示原片假想图景，严格宇宙学描述需使用时空尺度和能量密度。",
       "vocabs": [
         {
-          "word": "its share of the cosmic budget",
-          "meaning": "它在宇宙总能量预算中的占比",
-          "example": "The chart tracks its share of the cosmic budget."
+          "word": "fill the gaps",
+          "meaning": "填补间隔",
+          "example": "The updated data may fill the gaps."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 245739,
-      "endMs": 252859,
-      "en": "One interpretation is that the cosmological constant represents energy associated with empty space.",
-      "zh": "一种解释是，宇宙学常数代表与空无一物的空间相关的能量。",
-      "note": "associated with 作后置修饰，表示有关联；one interpretation 说明只是一种解释。",
+      "startMs": 268540,
+      "endMs": 278240,
+      "en": "This idea is close to an idea that Einstein had back in 1917 of a concept of a cosmological constant, a force that counteracted the force of gravity.",
+      "zh": "这个想法与爱因斯坦早在 1917 年提出的一个概念接近，即宇宙学常数，一种与引力相抵消的力量。",
+      "note": "cosmological constant 是场方程中的一项；原片将其有效宇宙学影响通俗称为反制引力。",
       "vocabs": [
         {
-          "word": "energy associated with empty space",
-          "meaning": "与空无一物的空间相关的能量",
-          "example": "The lesson discusses energy associated with empty space."
+          "word": "cosmological constant",
+          "meaning": "宇宙学常数",
+          "example": "The cosmological constant appears in a cosmological model."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 252859,
-      "endMs": 259299,
-      "en": "In that model, the density of this component does not change as the universe expands.",
-      "zh": "在这个模型中，宇宙膨胀时，这一成分的密度并不会改变。",
-      "note": "as 指伴随的过程；主句说的是模型中这个成分的密度。",
+      "startMs": 278680,
+      "endMs": 287160,
+      "en": "The only problem is that when we tried to calculate the amount of this energy, the result was so wrong and weird that it only added to the confusion.",
+      "zh": "唯一的问题是，当我们试图计算这种能量的大小时，结果错得如此离谱且奇怪，以至于只增加了困惑。",
+      "note": "so...that 引出结果；指真空能理论估算与观测暗能量量级之间的难题。",
       "vocabs": [
         {
-          "word": "does not change as the universe expands",
-          "meaning": "不随宇宙膨胀而改变",
-          "example": "The chart identifies a quantity that does not change as the universe expands."
+          "word": "confusion",
+          "meaning": "困惑",
+          "example": "The inconsistent results added to the confusion."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 259299,
-      "endMs": 264579,
-      "en": "The model predicts accelerating expansion once this component dominates sufficiently.",
-      "zh": "模型预测，这一成分一旦占据足够大的主导地位，宇宙膨胀就会加速。",
-      "note": "predict 在这里表示从模型推得；once 引出满足的条件。",
+      "startMs": 287160,
+      "endMs": 298100,
+      "en": "Another idea is that empty space is actually full of temporary virtual particles that spontaneously and continually form from nothing and then disappear into nothing again.",
+      "zh": "另一种想法是，空旷空间实际上充满了暂时存在的虚粒子，它们自发且不断地从无中形成，然后又消失到无中。",
+      "note": "virtual particles 为量子场论中的相关概念；从无中出现与消失是通俗图像，不能当成直接观测的粒子轨迹。",
       "vocabs": [
         {
-          "word": "predicts accelerating expansion",
-          "meaning": "预测膨胀会加速",
-          "example": "The calculation predicts accelerating expansion under its stated assumptions."
+          "word": "spontaneously",
+          "meaning": "自发地",
+          "example": "The change occurred spontaneously."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 264579,
-      "endMs": 271539,
-      "en": "It uses a term with a long history in general relativity.",
-      "zh": "这个模型用到的术语，在广义相对论中由来已久。",
-      "note": "history in 后接领域或语境，说明该术语在其中长期使用。",
+      "startMs": 298220,
+      "endMs": 301720,
+      "en": "The energy from those particles could be dark energy.",
+      "zh": "这些粒子的能量可能就是暗能量。",
+      "note": "could be 明确是假说；真空能与观测暗能量的关系仍存在重大理论问题。",
       "vocabs": [
         {
-          "word": "a long history in general relativity",
-          "meaning": "在广义相对论中由来已久",
-          "example": "The concept has a long history in general relativity."
+          "word": "could be",
+          "meaning": "可能是",
+          "example": "This could be the cause."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 271539,
-      "endMs": 277620,
-      "en": "Einstein introduced the cosmological constant in 1917, in a different cosmological context.",
-      "zh": "爱因斯坦于 1917 年引入宇宙学常数，当时讨论的宇宙学背景不同。",
-      "note": "context 指相关背景或条件；不能把当时引入的原因等同于后来解释的用途。",
+      "startMs": 302340,
+      "endMs": 313600,
+      "en": "Or maybe dark energy is an unknown kind of dynamic energy fluid or field which permeates the entire universe but somehow has the opposite effect on the universe than normal energy and matter.",
+      "zh": "又或者暗能量是某种未知的动态能量流体或场，遍及整个宇宙，却不知为何对宇宙产生与普通能量和物质相反的影响。",
+      "note": "permeates 指弥漫；原片提到动态暗能量的候选解释，而非确认存在这种具体流体。",
       "vocabs": [
         {
-          "word": "in a different cosmological context",
-          "meaning": "在不同的宇宙学背景下",
-          "example": "The author uses the term in a different cosmological context."
+          "word": "permeates",
+          "meaning": "遍及；弥漫",
+          "example": "The fragrance permeates the room."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 277620,
-      "endMs": 282539,
-      "en": "A major puzzle is how to connect the observed value",
-      "zh": "一个主要的难题是，怎样把观测得到的数值，",
-      "note": "how to 引出未解决的方法问题；connect 的另一端接下一条。",
+      "startMs": 314060,
+      "endMs": 318680,
+      "en": "But if it exists, we don't know how and where or how we could detect it.",
+      "zh": "但如果它存在，我们不知道它如何、何处存在，也不知道如何探测到它。",
+      "note": "if 限定具体假设的场，并非否认膨胀观测。",
       "vocabs": [
         {
-          "word": "how to connect the observed value",
-          "meaning": "如何联系观测值",
-          "example": "The class discussed how to connect the observed value with the model."
+          "word": "detect",
+          "meaning": "探测",
+          "example": "The instrument can detect faint signals."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 282539,
-      "endMs": 288500,
-      "en": "to theoretical estimates of vacuum energy.",
-      "zh": "与真空能量的理论估算联系起来。",
-      "note": "estimate 是依赖理论条件的估计，与上一条的观测值有别。",
+      "startMs": 319220,
+      "endMs": 322020,
+      "en": "So there are still a lot of questions to answer.",
+      "zh": "所以仍有很多问题需要回答。",
+      "note": "questions to answer 表示尚待研究的问题。",
       "vocabs": [
         {
-          "word": "theoretical estimates of vacuum energy",
-          "meaning": "真空能量的理论估算",
-          "example": "The chapter compares theoretical estimates of vacuum energy."
+          "word": "questions",
+          "meaning": "问题",
+          "example": "The findings raise new questions."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 288580,
-      "endMs": 294819,
-      "en": "Quantum fields have vacuum states even when there are no ordinary particles.",
-      "zh": "即使不存在普通粒子，量子场也有真空态。",
-      "note": "even when 强调即使满足这一条件，主句也成立；真空态不是说量子场不存在。",
+      "startMs": 322660,
+      "endMs": 326900,
+      "en": "Our theories about dark matter and dark energy are still just that: theories.",
+      "zh": "我们关于暗物质和暗能量的理论仍然就是理论而已。",
+      "note": "这里 theories 用于口语强调本质仍未知；科学理论可以有强证据支持，不等同随意猜测。",
       "vocabs": [
         {
-          "word": "even when there are no ordinary particles",
-          "meaning": "即使没有普通粒子",
-          "example": "The diagram labels the vacuum state even when there are no ordinary particles."
+          "word": "theories",
+          "meaning": "理论（复数）",
+          "example": "Scientists compare competing theories."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 294819,
-      "endMs": 300900,
-      "en": "The virtual-particle picture is an analogy, not a direct explanation of the measured value.",
-      "zh": "把它想象成虚粒子只是类比，并不能直接解释测到的数值。",
-      "note": "direct explanation 指直接交代原因；虚粒子图景在这里不应按字面理解。",
+      "startMs": 327520,
+      "endMs": 329900,
+      "en": "On the one hand, this is kind of frustrating.",
+      "zh": "一方面，这有点令人沮丧。",
+      "note": "on the one hand 为配对连接词的前半部分。",
       "vocabs": [
         {
-          "word": "not a direct explanation",
-          "meaning": "不是直接解释",
-          "example": "That analogy is not a direct explanation."
+          "word": "frustrating",
+          "meaning": "令人沮丧的",
+          "example": "The delay was frustrating."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 300900,
-      "endMs": 307300,
-      "en": "Other hypotheses describe dark energy as a dynamical field,",
-      "zh": "其他假说则把暗能量描述为一个动力学场，",
-      "note": "describe A as B 表示用某种方式描述 A；这些是不同的假说，并非定论。",
+      "startMs": 330440,
+      "endMs": 333980,
+      "en": "On the other hand, this is frontier science, making it very exciting.",
+      "zh": "另一方面，这是前沿科学，因此非常令人兴奋。",
+      "note": "on the other hand 对比上一句；frontier 指研究尚未充分开拓的领域。",
       "vocabs": [
         {
-          "word": "as a dynamical field",
-          "meaning": "作为一个动力学场",
-          "example": "The second model describes the component as a dynamical field."
+          "word": "frontier science",
+          "meaning": "前沿科学",
+          "example": "Frontier science explores unanswered questions."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 307300,
-      "endMs": 309939,
-      "en": "whose influence could vary with time.",
-      "zh": "它的影响可能随时间变化。",
-      "note": "could 表示一种可能性；原句并未判定现实中的暗能量是否确实随时间变化。",
+      "startMs": 334520,
+      "endMs": 339720,
+      "en": "It shows us that no matter how much we feel we're on top of things, we're still very much apes with smartphones,",
+      "zh": "这告诉我们，无论我们多么觉得自己掌控了一切，我们仍不过是拿着智能手机的猿类，",
+      "note": "on top of things 为有效掌控事务的习语；apes 是幽默自嘲。",
       "vocabs": [
         {
-          "word": "could vary with time",
-          "meaning": "可能随时间变化",
-          "example": "The effect could vary with time."
+          "word": "on top of things",
+          "meaning": "掌控事务；井然有序",
+          "example": "She keeps on top of things."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 310000,
-      "endMs": 314320,
-      "en": "Some combinations of observations have shown hints of such a change.",
-      "zh": "将一些观测结果合在一起分析，会看到暗能量可能发生这种变化的迹象。",
-      "note": "hints 指初步线索；现在完成时说明这些线索已出现，但并没有宣告结论。",
+      "startMs": 340160,
+      "endMs": 345580,
+      "en": "on a tiny, fragile island in space, looking into the sky, wondering how our universe works.",
+      "zh": "生活在太空中一座微小、脆弱的岛屿上，仰望天空，想知道宇宙怎样运转。",
+      "note": "island 比喻地球；两个分词短语描写持续状态。",
       "vocabs": [
         {
-          "word": "have shown hints of",
-          "meaning": "显示出……的迹象",
-          "example": "Early survey results have shown hints of a change in reading habits."
+          "word": "fragile",
+          "meaning": "脆弱的",
+          "example": "The ecosystem is fragile."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 314320,
-      "endMs": 319200,
-      "en": "Other measurements agree with a constant; the issue remains unsettled.",
-      "zh": "另一些测量结果却与暗能量保持恒定的解释相符，这个问题仍未有定论。",
-      "note": "remain 后接形容词 unsettled 表示状态持续；与某个解释相符不等于证明该解释。",
+      "startMs": 345580,
+      "endMs": 350660,
+      "en": "There is so much left to learn, and that is awesome.",
+      "zh": "还有如此之多有待学习，而这实在太棒了。",
+      "note": "left to learn 表示尚未学习、理解的内容；作者积极收尾。",
       "vocabs": [
         {
-          "word": "the issue remains unsettled",
-          "meaning": "这个问题仍未有定论",
-          "example": "After two separate inspections, the issue remains unsettled."
+          "word": "left to learn",
+          "meaning": "尚待学习",
+          "example": "There is still much left to learn."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 319200,
-      "endMs": 322759,
-      "en": "So there are still a lot of questions to answer.",
-      "zh": "所以，还有许多问题有待回答。",
-      "note": "to answer 后置修饰 questions，指出这些问题还需要解答。",
+      "startMs": 351880,
+      "endMs": 358100,
+      "en": "This video is supported by the Australian Academy of Science, which promotes and supports excellence in science.",
+      "zh": "本视频得到澳大利亚科学院的支持，该机构促进并支持卓越科学。",
+      "note": "原片历史赞助口播；which 为非限制性定语从句。",
       "vocabs": [
         {
-          "word": "a lot of questions to answer",
-          "meaning": "许多有待回答的问题",
-          "example": "We still have a lot of questions to answer before choosing a date."
+          "word": "excellence",
+          "meaning": "卓越",
+          "example": "The organization promotes excellence."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 322759,
-      "endMs": 327600,
-      "en": "There is strong evidence for the effects, but their underlying physical nature is still unknown.",
-      "zh": "有充分证据表明这些效应存在，但背后的物理本质仍不清楚。",
-      "note": "underlying 指现象背后的基本性质；their 指上一分句的 effects。",
+      "startMs": 358640,
+      "endMs": 362560,
+      "en": "Learn more about this topic and others like it at nova.org.au.",
+      "zh": "可以在 nova.org.au 了解更多有关这个主题及类似主题的内容。",
+      "note": "原片历史网址及邀请，不是当前网址可用性的保证。",
       "vocabs": [
         {
-          "word": "their underlying physical nature",
-          "meaning": "它们背后的物理本质",
-          "example": "The class discussed the patterns before asking about their underlying physical nature."
+          "word": "learn more",
+          "meaning": "了解更多",
+          "example": "Read the guide to learn more."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 327600,
-      "endMs": 330480,
-      "en": "On the one hand, this is kind of frustrating.",
-      "zh": "一方面，这多少让人有点沮丧。",
-      "note": "kind of 作口语中的程度修饰语，相当于“有点”，不是指某个类别。",
+      "startMs": 363000,
+      "endMs": 366380,
+      "en": "It was a blast to work with them, so go check out their site.",
+      "zh": "与他们合作非常愉快，所以去看看他们的网站吧。",
+      "note": "a blast 是口语指很愉快的经历；为原片说话内容。",
       "vocabs": [
         {
-          "word": "kind of frustrating",
-          "meaning": "有点让人沮丧",
-          "example": "It's kind of frustrating when the printer stops just before the last page."
+          "word": "a blast",
+          "meaning": "十分愉快的经历",
+          "example": "The trip was a blast."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 330480,
-      "endMs": 334560,
-      "en": "On the other hand, this is frontier science making it very exciting.",
-      "zh": "另一方面，也正因为这是科学前沿，才格外让人兴奋。",
-      "note": "frontier 本指边界，此处比喻科学研究尚待探索的领域。",
+      "startMs": 366620,
+      "endMs": 370520,
+      "en": "Our videos are also made possible by your support on patreon.com.",
+      "zh": "我们的视频也多亏你们在 Patreon.com 的支持才得以制作。",
+      "note": "be made possible by 表示因为某种支持才成为可能；历史宣传口播。",
       "vocabs": [
         {
-          "word": "frontier science",
-          "meaning": "前沿科学",
-          "example": "The museum lecture made frontier science feel accessible."
+          "word": "made possible by",
+          "meaning": "因……得以实现",
+          "example": "The event was made possible by volunteers."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 334560,
-      "endMs": 337920,
-      "en": "The open questions are a reminder that our picture of the universe is incomplete.",
-      "zh": "这些悬而未决的问题提醒我们：我们对宇宙的认识还不完整。",
-      "note": "picture 在这里比喻形成的整体理解，不特指一张照片。",
+      "startMs": 370820,
+      "endMs": 376840,
+      "en": "If you want to support us and become part of the Kurzgesagt Bird Army, check out our Patreon page.",
+      "zh": "如果你想支持我们并成为 Kurzgesagt 小鸟军团的一员，可以去看看我们的 Patreon 页面。",
+      "note": "Bird Army 是频道粉丝昵称，原片给当时观众的邀请。",
       "vocabs": [
         {
-          "word": "our picture of the universe",
-          "meaning": "我们对宇宙的整体认识",
-          "example": "The new map changed our picture of the island's coastline."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 337920,
-      "endMs": 343679,
-      "en": "From a small planet, we can still look into the sky",
-      "zh": "即使身处一颗小小的行星，我们仍能仰望天空，",
-      "note": "look into 在这里是朝某处看，与 look into a problem 表示调查不同。",
-      "vocabs": [
-        {
-          "word": "look into the sky",
-          "meaning": "仰望天空",
-          "example": "We stepped outside to look into the sky after the clouds cleared."
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "startMs": 343679,
-      "endMs": 346160,
-      "en": "and ask how the universe works.",
-      "zh": "追问宇宙是怎样运行的。",
-      "note": "how 引导嵌入式问句，使用 the universe works 的陈述语序。",
-      "vocabs": [
-        {
-          "word": "ask how the universe works",
-          "meaning": "追问宇宙如何运行",
-          "example": "Visitors often ask how the old clock works."
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "startMs": 346160,
-      "endMs": 348719,
-      "en": "There is so much left to learn.",
-      "zh": "还有那么多东西等着我们去了解。",
-      "note": "left 后置，表示尚未完成；to learn 说明剩下的是学习的内容。",
-      "vocabs": [
-        {
-          "word": "so much left to learn",
-          "meaning": "还有那么多东西待学",
-          "example": "After the first lesson, I realized there was so much left to learn."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 348719,
-      "endMs": 350560,
-      "en": "And that is awesome.",
-      "zh": "而这正是很棒的地方。",
-      "note": "that 指前一句还有很多未知可探索；awesome 在口语中表示强烈赞赏。",
-      "vocabs": [
-        {
-          "word": "that is awesome",
-          "meaning": "那太棒了",
-          "example": "You built that model from paper? That is awesome."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 352079,
-      "endMs": 355280,
-      "en": "The original video acknowledged support from the Australian Academy of Science.",
-      "zh": "原片注明，澳大利亚科学院为制作提供了支持。",
-      "note": "acknowledge 在片尾语境里指承认并注明贡献；from 引出支持方。",
-      "vocabs": [
-        {
-          "word": "acknowledged support from",
-          "meaning": "感谢并注明来自……的支持",
-          "example": "The exhibition program acknowledged support from the local library."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 355280,
-      "endMs": 358079,
-      "en": "It thanked the academy for collaborating on the topic.",
-      "zh": "影片感谢科学院就这个主题开展合作。",
-      "note": "collaborate on 后接双方共同做的项目或主题；thank someone for 后接动名词。",
-      "vocabs": [
-        {
-          "word": "collaborating on the topic",
-          "meaning": "围绕这个主题开展合作",
-          "example": "The teachers enjoyed collaborating on the topic of local history."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 358880,
-      "endMs": 363280,
-      "en": "The original credits referred viewers to its science outreach site.",
-      "zh": "原片的致谢还提到了该院的科学传播网站。",
-      "note": "outreach 指主动面向公众传播知识；这里只记述原片提过该网站。",
-      "vocabs": [
-        {
-          "word": "science outreach site",
-          "meaning": "科学传播网站",
-          "example": "The museum archives old articles on its science outreach site."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 363280,
-      "endMs": 366799,
-      "en": "The film also thanked the collaborators.",
-      "zh": "影片也向合作参与者致谢。",
-      "note": "collaborator 指共同参与工作的人；thank 在这里直接接感谢的对象。",
-      "vocabs": [
-        {
-          "word": "thanked the collaborators",
-          "meaning": "感谢合作参与者",
-          "example": "The director thanked the collaborators after the screening."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 366880,
-      "endMs": 370480,
-      "en": "Viewer support through Patreon was acknowledged in the original credits.",
-      "zh": "原片片尾也感谢了通过 Patreon 提供支持的观众。",
-      "note": "被动语态突出支持行为受到致谢；credits 指作品中的人员与贡献说明。",
-      "vocabs": [
-        {
-          "word": "was acknowledged in the original credits",
-          "meaning": "在原版片尾致谢中得到列名或感谢",
-          "example": "The volunteer team's work was acknowledged in the original credits."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 371120,
-      "endMs": 375359,
-      "en": "The channel described this support",
-      "zh": "频道把这份支持形容为……",
-      "note": "this support 回指上一条所说的观众支持；describe A as B 的 as 部分跨到下一条。",
-      "vocabs": [
-        {
-          "word": "described this support",
-          "meaning": "这样描述这份支持",
-          "example": "The club described this support as essential to its winter program."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 375359,
-      "endMs": 379920,
-      "en": "as one way the original videos became possible.",
-      "zh": "……让原版视频得以制作的途径之一。",
-      "note": "one way 表示多个可能途径中的一个，不表示这是唯一来源。",
-      "vocabs": [
-        {
-          "word": "one way",
-          "meaning": "一种方式、途径之一",
-          "example": "Sharing equipment was one way the two teams kept costs down."
+          "word": "become part of",
+          "meaning": "成为……的一部分",
+          "example": "You can become part of the community."
         }
       ]
     }
