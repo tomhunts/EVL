@@ -6,1261 +6,1126 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 11000,
-      "en": "Until recently, the vast majority of the world population worked on farms, and the total production of the world's economy was mostly the total agricultural output.",
-      "zh": "直到距今并不算久的时候，世界上绝大多数人还在务农，全球经济的总产出也主要来自农业。",
-      "note": "vast 加强 majority 的语气，强调占比远不只是过半。",
+      "startMs": 900,
+      "endMs": 10480,
+      "en": "Until recently, the vast majority of the world population worked on farms and the total production of the world's economy was mostly the total agricultural output.",
+      "zh": "直到不久前，世界上绝大多数人口都在农场工作，而世界经济的总产出主要就是农业总产出。",
+      "note": "vast majority 表绝大多数；agricultural output 是农业产出，原片概括前工业社会经济。",
       "vocabs": [
         {
-          "word": "the vast majority of",
-          "meaning": "……中的绝大多数",
-          "example": "The vast majority of guests arrived before noon."
+          "word": "agricultural output",
+          "meaning": "农业产出",
+          "example": "New techniques increased agricultural output."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 11000,
-      "endMs": 20000,
-      "en": "Land constrained agricultural output, though harvests and productivity could change from one year to the next.",
-      "zh": "土地限制了农业产出，不过收成和生产率每年都可能不同。",
-      "note": "这个短语常与 change 或 vary 连用，强调各年之间有变化，不表示变化方向固定。",
+      "startMs": 10960,
+      "endMs": 14800,
+      "en": "And this output was limited by the fixed size of the land.",
+      "zh": "而这种产出受到土地固定面积的限制。",
+      "note": "be limited by 表受限于；原片采用简化的土地生产模型。",
       "vocabs": [
         {
-          "word": "from one year to the next",
-          "meaning": "从一年到下一年；逐年",
-          "example": "Attendance varies from one year to the next."
+          "word": "limited by",
+          "meaning": "受……限制",
+          "example": "The project was limited by the available budget."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 20000,
-      "endMs": 25000,
-      "en": "The video pictures that constraint as a fixed pie, a simplified zero-sum game.",
-      "zh": "视频把这种限制比作一块大小固定的馅饼，用来说明简化版的零和博弈。",
-      "note": "pie 比喻可分配的总量；fixed 在这里指总量不增不减。这是本片简化模型。 本条为带历史和证据注释的学习版，不是逐字字幕。",
+      "startMs": 15380,
+      "endMs": 19460,
+      "en": "The total output of the economy did not change a lot year by year.",
+      "zh": "经济总产出逐年变化不大。",
+      "note": "year by year 表逐年。原片描述历史长期增长缓慢的总体趋势。",
       "vocabs": [
         {
-          "word": "a fixed pie",
-          "meaning": "总量固定的资源",
-          "example": "The meeting schedule is a fixed pie: more time for one topic leaves less time for another."
+          "word": "year by year",
+          "meaning": "逐年地",
+          "example": "The figures changed year by year."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 25000,
-      "endMs": 31000,
-      "en": "In a strict zero-sum game, one person's gain comes at someone else's expense.",
-      "zh": "在严格的零和博弈里，一个人的所得就是另一个人的所失。",
-      "note": "expense 这里泛指代价，不一定是金钱；也可把 someone else 换成具体的人或群体。",
+      "startMs": 20020,
+      "endMs": 24460,
+      "en": "The size of the pie was fixed. The world was a zero-sum game.",
+      "zh": "蛋糕的大小固定不变。世界是一场零和博弈。",
+      "note": "pie 比喻整体经济资源；zero-sum game 指一方收益等于另一方损失的模型。",
       "vocabs": [
         {
-          "word": "at someone else's expense",
-          "meaning": "以他人的损失为代价",
-          "example": "A flexible schedule shouldn't come at someone else's expense."
+          "word": "zero-sum game",
+          "meaning": "零和博弈",
+          "example": "In a zero-sum game, gains and losses offset one another."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 31000,
-      "endMs": 36000,
-      "en": "If you take a bigger piece of the pie, someone else's gets smaller.",
-      "zh": "如果你分走更大的一块馅饼，别人分到的那块就会变小。",
-      "note": "piece of the pie 可以指利润、预算等总量中的一份；someone else's 后省略了 piece。",
+      "startMs": 25040,
+      "endMs": 30780,
+      "en": "In such a stagnating world, the only way to get better off is if someone else gets worse off.",
+      "zh": "在这样一个停滞不前的世界里，变得更富裕的唯一办法是让别人变得更差。",
+      "note": "better off/worse off 表经济或生活处境改善或变差；本句限于原片的零和简化模型。",
       "vocabs": [
         {
-          "word": "a bigger piece of the pie",
-          "meaning": "更大的一份；更大的份额",
-          "example": "Several departments asked for a bigger piece of the pie when the budget was discussed."
+          "word": "stagnating",
+          "meaning": "停滞不前的",
+          "example": "The economy had been stagnating."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 36000,
-      "endMs": 45000,
-      "en": "The video uses historical conflict over resources as an example of one side gaining at another's expense.",
-      "zh": "视频以历史上的资源冲突为例，说明一方的获益可能是以另一方的损失为代价的。",
-      "note": "use A as an example of B 用 A 说明 B，这里只用历史现象作概念类比。",
+      "startMs": 32220,
+      "endMs": 35720,
+      "en": "If you take a bigger piece of the pie, someone else's gets smaller.",
+      "zh": "如果你拿走更大的一块蛋糕，别人的那块就会变小。",
+      "note": "someone else's 省略 piece of the pie；用蛋糕直观比喻总资源固定。",
       "vocabs": [
         {
-          "word": "uses historical conflict over resources as an example",
-          "meaning": "以历史上的资源冲突为例",
-          "example": "The teacher uses a shared calendar as an example of a coordination tool."
+          "word": "piece of the pie",
+          "meaning": "蛋糕的一块；份额",
+          "example": "Each team wants a fair piece of the pie."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 45000,
-      "endMs": 52000,
-      "en": "Over long periods, conflict and competition shaped the distribution of resources, though history was not entirely zero-sum.",
-      "zh": "长期以来，冲突和竞争影响了资源的分配，不过历史并不全是零和博弈。",
-      "note": "shape 作动词时指对事物怎样发展产生影响，不等于完全决定结果。",
+      "startMs": 36480,
+      "endMs": 41200,
+      "en": "If you want more food, then conquering, plundering and stealing are great strategies.",
+      "zh": "如果你想得到更多食物，那么征服、掠夺和偷窃就是好策略。",
+      "note": "原片以零和历史模型说明为何掠夺有利可图，并非推荐这种行为；strategy 表策略。",
       "vocabs": [
         {
-          "word": "shaped the distribution of resources",
-          "meaning": "影响了资源的分配",
-          "example": "Seasonal demand shaped the distribution of resources among library branches."
+          "word": "plundering",
+          "meaning": "掠夺",
+          "example": "The museum describes the history of plundering."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 52000,
-      "endMs": 60000,
-      "en": "Economic inequality was extreme. Some had all the pie they wanted, while others had to live with the crumbs.",
-      "zh": "经济极不平等。有些人想要多少馅饼就有多少，另一些人却只能靠碎屑过活。",
-      "note": "crumbs 是碎屑，形容分到的份额极少；live with 在这里有不得不接受的意味。",
+      "startMs": 41740,
+      "endMs": 44040,
+      "en": "Your neighbor's loss is your gain.",
+      "zh": "邻居的损失就是你的收益。",
+      "note": "loss 与 gain 形成反义对比；说明的是原片假设零和情境。",
       "vocabs": [
         {
-          "word": "live with the crumbs",
-          "meaning": "只能接受所剩无几的一点",
-          "example": "Without a budget increase, the arts program will have to live with the crumbs."
+          "word": "gain",
+          "meaning": "收益；获得",
+          "example": "The company reported a gain in productivity."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 60000,
-      "endMs": 65000,
-      "en": "Then the Industrial Revolution happened, and everything changed.",
-      "zh": "后来，工业革命来了，一切都变了。",
-      "note": "英语中这个固定历史名称通常带 the，两个实词首字母大写；后半句用夸张突出转折。",
+      "startMs": 44920,
+      "endMs": 51680,
+      "en": "This was the state of things for thousands of years. Societies invaded each other constantly to get more pie.",
+      "zh": "几千年来，情况一直如此。不同社会不断相互入侵，试图获得更多蛋糕。",
+      "note": "the state of things 指事态；原片概括历史上的资源争夺，并非所有社会皆如此。",
       "vocabs": [
         {
-          "word": "the Industrial Revolution",
-          "meaning": "工业革命",
-          "example": "The museum has an interactive exhibit on the Industrial Revolution."
+          "word": "constantly",
+          "meaning": "不断地",
+          "example": "Conditions are constantly changing."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 65000,
-      "endMs": 71000,
-      "en": "We developed machinery, better crops, better fertilizers. Agricultural output skyrocketed.",
-      "zh": "我们发展了机械设备，培育了更好的作物，也有了更好的肥料。农业产出随之飙升。",
-      "note": "skyrocket 作不及物动词，形容数字或规模迅猛上升；不指任何固定幅度。",
+      "startMs": 52300,
+      "endMs": 59200,
+      "en": "Economic inequality was extreme. Some had all the pie they wanted, while others had to live with the crumbs.",
+      "zh": "经济不平等极为严重。有些人可以得到自己想要的一切，而其他人只能靠碎屑生存。",
+      "note": "crumbs 指面包或蛋糕的碎屑，比喻极小份额。while 表对比。",
       "vocabs": [
         {
-          "word": "Agricultural output skyrocketed",
-          "meaning": "农业产出飙升",
-          "example": "Demand for weekend tickets skyrocketed after the announcement."
+          "word": "inequality",
+          "meaning": "不平等",
+          "example": "The study examines economic inequality."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 71000,
-      "endMs": 77000,
-      "en": "But we didn't just produce more food. Productivity also rose across many industrial sectors.",
-      "zh": "但增加的可不只是粮食产量。许多工业部门的生产率也提高了。",
-      "note": "across 表示范围横跨多个行业或群体；productivity 是单位投入的产出，不只是产量。",
+      "startMs": 60460,
+      "endMs": 64140,
+      "en": "Then the Industrial Revolution happened and everything changed.",
+      "zh": "之后工业革命发生了，一切随之改变。",
+      "note": "Industrial Revolution 表工业革命；原片用它划分两类经济状态。",
       "vocabs": [
         {
-          "word": "across many industrial sectors",
-          "meaning": "在许多工业部门中",
-          "example": "The survey tracked changes across many industrial sectors."
+          "word": "Industrial Revolution",
+          "meaning": "工业革命",
+          "example": "The Industrial Revolution transformed many industries."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 77000,
-      "endMs": 85000,
-      "en": "Iron production in Britain expanded dramatically between 1700 and 1870.",
-      "zh": "1700 年至 1870 年间，英国的铁产量大幅增长。",
-      "note": "dramatically 在数据语境中强调变化显著，并不等于给出某个倍数。",
+      "startMs": 65000,
+      "endMs": 70800,
+      "en": "We developed machinery, better crops, better fertilizers. Agricultural output skyrocketed.",
+      "zh": "我们发展出机械设备、更好的作物和肥料，农业产出迅速增长。",
+      "note": "skyrocket 表急剧上升；原片列举农业生产率提高的因素。",
       "vocabs": [
         {
-          "word": "expanded dramatically",
-          "meaning": "大幅增长",
-          "example": "The library's audiobook collection expanded dramatically over the summer."
+          "word": "skyrocketed",
+          "meaning": "飞速上涨",
+          "example": "Demand skyrocketed in the summer."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 85000,
-      "endMs": 91000,
-      "en": "The Industrial Revolution led to a previously unimaginable increase in economic output.",
-      "zh": "工业革命带来的经济产出增长，是过去难以想象的。",
-      "note": "previously 修饰 unimaginable，强调过去对规模的想象；an increase in 后接增长的指标。",
+      "startMs": 71500,
+      "endMs": 76580,
+      "en": "But we didn't just produce more food. Every industrial sector exploded in terms of productivity.",
+      "zh": "但我们不只是生产了更多食物。就生产效率而言，每个工业部门都出现了爆发式增长。",
+      "note": "in terms of 表就某一方面而言；爆发式为经济增长比喻。",
       "vocabs": [
         {
-          "word": "a previously unimaginable increase",
-          "meaning": "此前难以想象的增长",
-          "example": "A new service brought a previously unimaginable increase in the number of visitors."
+          "word": "productivity",
+          "meaning": "生产率",
+          "example": "Better tools can increase productivity."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 91000,
-      "endMs": 101000,
-      "en": "This altered the nature of our societies. Economic growth made room for outcomes that can benefit multiple people at once.",
-      "zh": "这改变了社会的面貌。经济增长让多人同时获益成为可能。",
-      "note": "make room for 既可指腾出实体空间，也可指为某种结果创造条件，不保证其实现。",
+      "startMs": 77320,
+      "endMs": 84220,
+      "en": "From 1700 to 1870, the production of iron in Britain increased 137-fold.",
+      "zh": "从1700年到1870年，英国的铁产量增长到137倍。",
+      "note": "-fold 表倍数；数值为原片历史统计。",
       "vocabs": [
         {
-          "word": "made room for",
-          "meaning": "为……创造空间或条件",
-          "example": "The revised timetable made room for a longer lunch break."
+          "word": "137-fold",
+          "meaning": "137倍",
+          "example": "The report describes a 137-fold increase."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 101000,
-      "endMs": 109000,
-      "en": "We had found a way to create a bigger pie. But not only a bigger pie, but a pie that was growing bigger each year.",
-      "zh": "我们找到了把馅饼做大的办法。不只是一块更大的馅饼，而且它还能年年变大。",
-      "note": "延续分饼比喻，这里关注增加总量，而非仅在固定总量内重新分配。",
+      "startMs": 84640,
+      "endMs": 90240,
+      "en": "The Industrial Revolution led to a previously unimaginable increase in economic output.",
+      "zh": "工业革命带来了以前无法想象的经济产出增长。",
+      "note": "lead to 表导致；previously 指此前。",
       "vocabs": [
         {
-          "word": "create a bigger pie",
-          "meaning": "扩大总量；把馅饼做大",
-          "example": "The two teams hope to create a bigger pie by attracting a new audience."
+          "word": "unimaginable",
+          "meaning": "无法想象的",
+          "example": "The change once seemed unimaginable."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 109000,
-      "endMs": 112000,
-      "en": "More people could have more at the same time.",
-      "zh": "更多人可以同时得到更多。",
-      "note": "句末短语强调几方获益可以并存，并不是先后轮流。",
+      "startMs": 91300,
+      "endMs": 93460,
+      "en": "This altered the nature of our societies.",
+      "zh": "这改变了我们社会的性质。",
+      "note": "alter 表改变；nature 在此指基本性质。",
       "vocabs": [
         {
-          "word": "at the same time",
-          "meaning": "同时",
-          "example": "The app lets two people edit the same draft at the same time."
+          "word": "altered",
+          "meaning": "改变了",
+          "example": "The new rule altered the process."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 112000,
-      "endMs": 115000,
-      "en": "This development is spreading and continuing today.",
-      "zh": "这一变化如今仍在延续，影响的范围也在扩大。",
-      "note": "spreading 指范围扩大，continuing 指时间上没有中断。",
+      "startMs": 94360,
+      "endMs": 98920,
+      "en": "Economic growth changed the world from a zero-sum game to a positive-sum game.",
+      "zh": "经济增长让世界从零和博弈变成了正和博弈。",
+      "note": "positive-sum game 指参与者总收益为正、可能共同受益的模型。",
       "vocabs": [
         {
-          "word": "spreading and continuing",
-          "meaning": "正在扩展并延续",
-          "example": "The campaign is spreading and continuing beyond its first month."
+          "word": "positive-sum game",
+          "meaning": "正和博弈",
+          "example": "Cooperation can create a positive-sum game."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 115000,
-      "endMs": 123000,
-      "en": "Antibiotics treat some bacterial infections, power plants deliver energy, cell phones connect us, planes let us travel, and fridges store food.",
-      "zh": "抗生素能治疗某些细菌感染，发电厂提供能源，手机让我们保持联系，飞机让我们远行，冰箱则用来存放食物。",
-      "note": "let 后接宾语和不带 to 的动词原形，此处表示某事物赋予一种可能。",
+      "startMs": 100620,
+      "endMs": 108020,
+      "en": "We had found a way to create a bigger pie, but not only a bigger pie, but a pie that was growing bigger each year.",
+      "zh": "我们找到了把蛋糕做大的办法，而且不只是更大的蛋糕，而是一块每年都在变大的蛋糕。",
+      "note": "had found 为过去完成时；not only ... but ... 表递进。",
       "vocabs": [
         {
-          "word": "let us travel",
-          "meaning": "让我们能够出行",
-          "example": "The new rail passes let us travel together for less."
+          "word": "each year",
+          "meaning": "每一年",
+          "example": "The garden produces more fruit each year."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 123000,
-      "endMs": 128000,
-      "en": "Continuous progress in all sectors of the economy seems normal to us today.",
-      "zh": "今天的我们似乎已习惯经济各行各业不断进步。",
-      "note": "seem 加形容词表达观感，to us 表明这是我们的视角，不是无条件事实。",
+      "startMs": 108820,
+      "endMs": 111060,
+      "en": "More people could have more at the same time.",
+      "zh": "更多人可以同时拥有更多东西。",
+      "note": "at the same time 表同时；could 说的是增长带来的可能性而非自动均衡分配。",
       "vocabs": [
         {
-          "word": "seems normal to us",
-          "meaning": "在我们看来似乎很平常",
-          "example": "Ordering tickets online seems normal to us now."
+          "word": "at the same time",
+          "meaning": "同时",
+          "example": "Both groups can benefit at the same time."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 128000,
-      "endMs": 135000,
-      "en": "The video presents the rise of sustained economic growth as one of the largest changes in human history.",
-      "zh": "在这部视频看来，持续经济增长的兴起是人类历史上最重大的变化之一。",
-      "note": "sustained 强调拉长时间仍能维持；the rise of 强调某种现象形成并壮大。",
+      "startMs": 111520,
+      "endMs": 114240,
+      "en": "This development is spreading and continuing today.",
+      "zh": "这种发展直到今天还在扩散和延续。",
+      "note": "现在进行时描述延续趋势；today 指原片2018年时点。",
       "vocabs": [
         {
-          "word": "the rise of sustained economic growth",
-          "meaning": "持续经济增长的兴起",
-          "example": "The course examines the rise of sustained economic growth in selected regions."
+          "word": "development",
+          "meaning": "发展",
+          "example": "The city experienced rapid development."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 135000,
-      "endMs": 137000,
-      "en": "How was this possible?",
-      "zh": "这是怎么做到的？",
-      "note": "how 询问促成某件事的条件或过程，这里承接前面描述的历史变化。",
+      "startMs": 114840,
+      "endMs": 122820,
+      "en": "Antibiotics kill bacteria, power plants deliver energy, cell phones connect us, planes let us travel cheaply, fridges store food.",
+      "zh": "抗生素杀死细菌，发电厂提供能源，手机让我们联络，飞机让我们廉价出行，冰箱储存食物。",
+      "note": "一组并列主谓宾展示现代生活技术；抗生素并非针对全部细菌。",
       "vocabs": [
         {
-          "word": "How was this possible",
-          "meaning": "这怎么成为可能的",
-          "example": "The shop doubled its orders without extending its hours. How was this possible?"
+          "word": "deliver",
+          "meaning": "提供；输送",
+          "example": "The company delivers water to rural communities."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 137000,
-      "endMs": 143000,
-      "en": "At the very core of this massive transformation stand new ideas that lead to innovation.",
-      "zh": "这场巨大转变的核心，是那些促成创新的新点子。",
-      "note": "地点短语置于句首引起倒装，真正的主语是动词 stand 后的 new ideas。",
+      "startMs": 123320,
+      "endMs": 127320,
+      "en": "Continuous progress in all sectors of the economy seems normal to us today.",
+      "zh": "如今，对我们来说经济各部门的持续进步似乎很正常。",
+      "note": "continuous 表持续的；seems 表感受而非所有部门必然增长。",
       "vocabs": [
         {
-          "word": "At the very core of",
-          "meaning": "处在……最核心的位置",
-          "example": "At the very core of the project lies a simple idea."
+          "word": "sectors",
+          "meaning": "部门；行业",
+          "example": "Several sectors of the economy grew."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 143000,
-      "endMs": 145000,
-      "en": "Innovation has many different definitions.",
-      "zh": "创新有很多种定义。",
-      "note": "definition 可数；many different 放在复数名词前，强调口径不止一种。",
+      "startMs": 128180,
+      "endMs": 134500,
+      "en": "But the change from stagnation to economic growth really was the most drastic shift in human history.",
+      "zh": "但从停滞到经济增长的转变，确实是人类历史上最剧烈的改变。",
+      "note": "stagnation 指停滞；most drastic 是作者对历史变化重要性的评价。",
       "vocabs": [
         {
-          "word": "many different definitions",
-          "meaning": "许多不同的定义",
-          "example": "There are many different definitions of a successful meeting."
+          "word": "stagnation",
+          "meaning": "停滞",
+          "example": "The industry faced years of stagnation."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 145000,
-      "endMs": 154000,
-      "en": "But in the context of this video, we mean better solutions to existing problems and solutions to problems we didn't know we had.",
-      "zh": "但在这部视频里，创新指两件事：为已有的问题找到更好的解法，以及解决我们原先没意识到的问题。",
-      "note": "in the context of 限定词义适用的范围，方便把本文用法与其他定义分开。",
+      "startMs": 134960,
+      "endMs": 135860,
+      "en": "How was this possible?",
+      "zh": "这是怎么实现的？",
+      "note": "how 引出对上一段变化原因的追问。",
       "vocabs": [
         {
-          "word": "in the context of this video",
-          "meaning": "在这部视频的语境下",
-          "example": "In the context of this video, a model is a simplified representation."
+          "word": "possible",
+          "meaning": "可能的",
+          "example": "Is it possible to finish today?"
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 154000,
-      "endMs": 155000,
-      "en": "The more you innovate, the better.",
-      "zh": "按视频的说法，创新越多越好。",
-      "note": "the more …, the better 是关联比较级；the better 后省略了笼统的结果，这里是旁白的判断。",
+      "startMs": 136500,
+      "endMs": 142120,
+      "en": "At the very core of this massive transformation stand new ideas that lead to innovation.",
+      "zh": "在这场巨大转变的最核心位置，是带来创新的新想法。",
+      "note": "地点短语置前后出现 stand，形成倒装强调。",
       "vocabs": [
         {
-          "word": "The more you innovate, the better",
-          "meaning": "越多创新，就越好",
-          "example": "The more you listen, the better you'll understand the story."
+          "word": "transformation",
+          "meaning": "转变；变革",
+          "example": "The city underwent a major transformation."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 155000,
-      "endMs": 161000,
-      "en": "the more complex and interesting problems you discover as your wishes and needs evolve.",
-      "zh": "随着愿望和需求改变，你遇到的问题也会更复杂、更有意思。",
-      "note": "as 引出与主句同步发展的变化；evolve 在这里泛指逐步改变。",
+      "startMs": 142700,
+      "endMs": 152620,
+      "en": "Innovation has many different definitions, but in the context of this video, we mean better solutions to existing problems and solutions to problems we didn't know we had.",
+      "zh": "创新有许多不同的定义，但在本视频中，我们指的是现有问题的更好解决方法，以及我们曾经不知道存在的问题的解决方法。",
+      "note": "in the context of 表在某语境中；existing 表已有的。",
       "vocabs": [
         {
-          "word": "as your wishes and needs evolve",
-          "meaning": "随着愿望和需求发生变化",
-          "example": "Your plans may change as your wishes and needs evolve."
+          "word": "in the context of",
+          "meaning": "在……语境中",
+          "example": "Interpret the term in the context of the article."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 161000,
-      "endMs": 167000,
-      "en": "The average citizen in Norway 250 years ago might have wanted some really good shoes.",
-      "zh": "250年前，一位普通的挪威人想要的，或许是一双好鞋。",
-      "note": "might have 加过去分词，表示对过去的推想，不是确知某个人的愿望。",
+      "startMs": 153670,
+      "endMs": 160740,
+      "en": "The more you innovate, the more complex and interesting problems you discover as your wishes and needs evolve.",
+      "zh": "你越创新，随着愿望与需求的变化，就越能发现更复杂更有趣的问题。",
+      "note": "the more ... the more ... 表相关变化；evolve 在此指逐渐变化。",
       "vocabs": [
         {
-          "word": "might have wanted",
-          "meaning": "当时可能想要",
-          "example": "She might have wanted a quieter room."
+          "word": "innovate",
+          "meaning": "创新",
+          "example": "Companies need to innovate to adapt."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 167000,
-      "endMs": 170000,
-      "en": "150 years ago, maybe a bicycle.",
-      "zh": "到了150年前，也许是一辆自行车。",
-      "note": "片段省略了重复的主语和动作；maybe 是表示“或许”的副词。",
+      "startMs": 161530,
+      "endMs": 166880,
+      "en": "The average citizen in Norway 250 years ago might have wanted some really good shoes.",
+      "zh": "250年前，普通挪威人可能想拥有一双真正好穿的鞋。",
+      "note": "might have wanted 表对过去愿望的假设；平均居民仅为原片例子。",
       "vocabs": [
         {
-          "word": "maybe a bicycle",
-          "meaning": "也许是一辆自行车",
-          "example": "He thought about buying a lamp, or maybe a bicycle."
+          "word": "citizen",
+          "meaning": "居民；公民",
+          "example": "Every citizen has responsibilities."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 170000,
-      "endMs": 172000,
-      "en": "80 years ago, a car.",
-      "zh": "80年前，可能是一辆汽车。",
-      "note": "ago 从叙述当时往回推；这里是影片举的时间顺序，不是每个家庭都如此。",
+      "startMs": 167620,
+      "endMs": 169920,
+      "en": "150 years ago, maybe a bicycle.",
+      "zh": "150年前，也许是一辆自行车。",
+      "note": "省略 a citizen might have wanted，承接上句。",
       "vocabs": [
         {
-          "word": "80 years ago",
-          "meaning": "80年前",
-          "example": "The workshop first opened 80 years ago."
+          "word": "bicycle",
+          "meaning": "自行车",
+          "example": "He rides a bicycle to work."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 172000,
-      "endMs": 174000,
-      "en": "30 years ago, cheap air travel.",
-      "zh": "30年前，也许是负担得起的航空旅行。",
-      "note": "air travel 泛指坐飞机出行；cheap 这里强调价格，不表示服务质量。",
+      "startMs": 170420,
+      "endMs": 171820,
+      "en": "80 years ago, a car.",
+      "zh": "80年前，是一辆汽车。",
+      "note": "并列简短例子用于展示交通需求的变化。",
       "vocabs": [
         {
-          "word": "cheap air travel",
-          "meaning": "价格低廉的航空旅行",
-          "example": "Cheap air travel made weekend trips easier for some people."
+          "word": "car",
+          "meaning": "汽车",
+          "example": "The family bought a car."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 174000,
-      "endMs": 176000,
-      "en": "And so on.",
-      "zh": "以此类推。",
-      "note": "用在举例后说明还可以继续列举，不表示所有可能都已经列完。",
+      "startMs": 172320,
+      "endMs": 175540,
+      "en": "30 years ago, cheap air travel. And so on.",
+      "zh": "30年前，是便宜的航空旅行。以此类推。",
+      "note": "air travel 指航空旅行；and so on 表同类例子继续。",
       "vocabs": [
         {
-          "word": "And so on",
-          "meaning": "以此类推；等等",
-          "example": "The list goes on: pencils, notebooks, folders, and so on."
+          "word": "air travel",
+          "meaning": "航空旅行",
+          "example": "Air travel became more common."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 176000,
-      "endMs": 179000,
+      "startMs": 176380,
+      "endMs": 178560,
       "en": "Once we get what we want, we don't stop.",
-      "zh": "一旦得到想要的东西，我们也不会就此停下。",
-      "note": "once 引出前提；what we want 是 get 的宾语，相当于“我们想要的东西”。",
+      "zh": "一旦得到想要的东西，我们并不会停下来。",
+      "note": "once 表一旦；what we want 是名词性从句。",
       "vocabs": [
         {
-          "word": "Once we get what we want",
-          "meaning": "一旦我们得到想要的东西",
-          "example": "Once we get what we want, we can consider the next step."
+          "word": "once",
+          "meaning": "一旦",
+          "example": "Once you start, keep going."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 179000,
-      "endMs": 183000,
+      "startMs": 179080,
+      "endMs": 182900,
       "en": "We can see how we can improve things even more and how to make things even better.",
-      "zh": "还会看到哪里可以再改进，怎样才能做得更好。",
-      "note": "even 用来加强 better；make 加宾语和形容词表示促成改变。",
+      "zh": "我们会思考还能如何进一步改进事物，怎样把它们变得更好。",
+      "note": "两个 how 结构并列，even more 强调继续改进。",
       "vocabs": [
         {
-          "word": "make things even better",
-          "meaning": "把事情做得更好",
-          "example": "A clearer schedule could make things even better."
+          "word": "improve",
+          "meaning": "改善",
+          "example": "We want to improve the service."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 184000,
-      "endMs": 191000,
-      "en": "Sustained modern economic growth occupies only a small fraction of human history.",
-      "zh": "在人类历史中，现代经济持续增长只发生在一小段时期里。",
-      "note": "fraction of 指总体的一部分；small 强调所占比例不大。",
+      "startMs": 183520,
+      "endMs": 190680,
+      "en": "The new positive-sum world has existed for 0.1% of human history, and we have yet to get used to it.",
+      "zh": "这个新的正和世界只存在于人类历史的0.1%时间中，而我们尚未习惯它。",
+      "note": "have yet to do 指至今尚未做；0.1% 是原片概略历史比率。",
       "vocabs": [
         {
-          "word": "a small fraction of human history",
-          "meaning": "人类历史中只占一小段",
-          "example": "The exhibit covers a small fraction of human history."
+          "word": "get used to",
+          "meaning": "习惯",
+          "example": "It takes time to get used to changes."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 191000,
-      "endMs": 195000,
+      "startMs": 190920,
+      "endMs": 194100,
       "en": "It has a consequence that feels really unintuitive.",
-      "zh": "它带来的一个结果，听上去很反直觉。",
-      "note": "feel 加形容词说的是主观感受；unintuitive 指结果和直觉预期不同。",
+      "zh": "它有一个感觉很反直觉的后果。",
+      "note": "unintuitive 表不符合直觉；后文进入视频主论点。",
       "vocabs": [
         {
-          "word": "feels really unintuitive",
-          "meaning": "感觉十分反直觉",
-          "example": "The last step feels really unintuitive at first."
+          "word": "unintuitive",
+          "meaning": "不符合直觉的",
+          "example": "The result is unintuitive at first."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 195000,
-      "endMs": 203000,
-      "en": "The video argues that in a positive-sum world, other people's prosperity can advance your own interests.",
-      "zh": "影片认为，在正和情境里，别人的富足也能让你受益。",
-      "note": "prosperity 指富足或繁荣；can 表示可能促进自身利益，不表示人人受益。",
+      "startMs": 194540,
+      "endMs": 202780,
+      "en": "In a positive-sum world, it's in your personal, selfish best interest that every human on planet Earth is well off.",
+      "zh": "在一个正和世界中，地球上的每个人都过得富足，最符合你个人的、自利的利益。",
+      "note": "in one's best interest 表符合最大利益；这是作者的经济哲学论点。",
       "vocabs": [
         {
-          "word": "other people's prosperity",
-          "meaning": "他人的富足",
-          "example": "The essay asks how trade can affect other people's prosperity."
+          "word": "well off",
+          "meaning": "生活富足的；处境良好的",
+          "example": "The policy aims to help families become better off."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 203000,
-      "endMs": 209000,
-      "en": "That can include people you will never meet, in places you have never heard of.",
-      "zh": "这甚至可以包括你永远不会见到、住在你没听说过的地方的人。",
-      "note": "you will never meet 后置修饰 people，中间省略了关系词。",
+      "startMs": 202780,
+      "endMs": 208740,
+      "en": "It's good for you if people in obscure parts of countries you've never heard of are prospering.",
+      "zh": "如果你从未听说过的国家中那些不为人知地区的人们繁荣起来，这对你也有好处。",
+      "note": "obscure 表不为人所知；prospering 表繁荣发展。",
       "vocabs": [
         {
-          "word": "people you will never meet",
-          "meaning": "你永远不会见到的人",
-          "example": "A public guide may help people you will never meet."
+          "word": "prospering",
+          "meaning": "繁荣；兴旺",
+          "example": "The local businesses are prospering."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 210000,
-      "endMs": 215000,
+      "startMs": 210020,
+      "endMs": 215180,
       "en": "There is a genuine, selfish argument for making the world a better place.",
-      "zh": "让世界变得更好，还真有一条从自身利益出发的理由。",
-      "note": "selfish 通常带负面色彩；这里和公益目标形成反差，强调个人也可能受益。",
+      "zh": "让世界成为一个更好的地方，确实有一种自利的理由。",
+      "note": "argument for 指支持某主张的理由；genuine 表真实的。",
       "vocabs": [
         {
-          "word": "a genuine, selfish argument",
-          "meaning": "一个确实基于自身利益的理由",
-          "example": "The narrator offers a genuine, selfish argument for keeping the shared room tidy."
+          "word": "genuine",
+          "meaning": "真正的；真实的",
+          "example": "She showed genuine interest."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 215000,
-      "endMs": 222000,
-      "en": "That does not guarantee that every gain benefits everyone, but it opens up shared gains.",
-      "zh": "这不保证每项收益都能惠及所有人，但给共同受益留下了可能。",
-      "note": "open up 指使机会变得可能，不等于已经惠及所有人。",
+      "startMs": 215980,
+      "endMs": 221380,
+      "en": "In a positive-sum world, the more people are well off, the better your own life is.",
+      "zh": "在一个正和世界里，生活富足的人越多，你自己的生活就越好。",
+      "note": "比较级结构强调作者主张的相互收益。",
       "vocabs": [
         {
-          "word": "opens up shared gains",
-          "meaning": "带来共同受益的机会",
-          "example": "The agreement opens up shared gains without settling every disagreement."
+          "word": "positive-sum world",
+          "meaning": "正和世界",
+          "example": "The author argues for a positive-sum world."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 222000,
-      "endMs": 225000,
+      "startMs": 222260,
+      "endMs": 224700,
       "en": "This is because of the nature of innovation.",
-      "zh": "影片认为，这和创新本身的特点有关。",
-      "note": "nature of 在这里是事物的内在性质，不是指自然环境。",
+      "zh": "这是由于创新本身的性质。",
+      "note": "because of 后接名词短语；nature 指本质或特性。",
       "vocabs": [
         {
-          "word": "the nature of innovation",
-          "meaning": "创新的本质或特点",
-          "example": "The course invites students to think about the nature of innovation."
+          "word": "innovation",
+          "meaning": "创新",
+          "example": "Innovation can solve new problems."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 225000,
+      "startMs": 225160,
       "endMs": 228000,
-      "en": "One way to look at innovation is through supply and demand.",
-      "zh": "可以从供给和需求的角度看创新。",
-      "note": "through 可以引出解释框架；one way 说明这不是唯一解释。",
+      "en": "It is fundamentally driven by supply and demand.",
+      "zh": "创新从根本上受到供给与需求的驱动。",
+      "note": "fundamentally 表从根本上；supply and demand 是供需概念。",
       "vocabs": [
         {
-          "word": "through supply and demand",
-          "meaning": "从供给和需求的角度",
-          "example": "The chapter explains price changes through supply and demand."
+          "word": "supply and demand",
+          "meaning": "供给与需求",
+          "example": "Prices can respond to supply and demand."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 228000,
-      "endMs": 233000,
+      "startMs": 228460,
+      "endMs": 232760,
       "en": "The supply increases when more people have the freedom and education to contribute.",
-      "zh": "当更多人有自由和受教育的机会作出贡献时，创新供给就会增加。",
-      "note": "to contribute 说明前面两项让人有条件做什么；这是影片阐述的机制。",
+      "zh": "当更多人拥有自由和教育条件参与贡献时，供给就增加了。",
+      "note": "contribute 表作出贡献；原片特指产生想法的供给。",
       "vocabs": [
         {
-          "word": "have the freedom and education to contribute",
-          "meaning": "拥有参与所需的自由和教育机会",
-          "example": "The author asks whether more people have the freedom and education to contribute."
+          "word": "contribute",
+          "meaning": "作出贡献",
+          "example": "Everyone can contribute to the discussion."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 233000,
-      "endMs": 239000,
-      "en": "They become inventors, researchers, engineers, or thinkers that come up with new ideas.",
-      "zh": "他们可能成为发明家、研究人员、工程师，或是想出新点子的思想者。",
-      "note": "come up with 表示构思出主意、办法或方案。",
+      "startMs": 232780,
+      "endMs": 239020,
+      "en": "They become inventors, researchers, engineers or thinkers that come up with new ideas.",
+      "zh": "他们成为发明家、研究人员、工程师或提出新想法的思想者。",
+      "note": "come up with 表想出；that 修饰前面的人群。",
       "vocabs": [
         {
-          "word": "come up with new ideas",
-          "meaning": "想出新点子",
-          "example": "The students meet every Friday to come up with new ideas."
+          "word": "come up with",
+          "meaning": "提出；想出",
+          "example": "The team came up with a useful solution."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 239000,
-      "endMs": 245000,
-      "en": "Demand can grow when more people can afford useful solutions.",
-      "zh": "当更多人买得起有用的产品或服务时，需求就可能增长。",
-      "note": "afford 强调经济上有能力取得；can grow 不是需求必然增长。",
+      "startMs": 240360,
+      "endMs": 244920,
+      "en": "The demand for ideas increases as people get richer and can pay for new solutions.",
+      "zh": "随着人们越来越富裕、能够支付新的解决方案，对创意的需求也在增加。",
+      "note": "as 表随情况变化；demand for 指对某物的需求。",
       "vocabs": [
         {
-          "word": "can afford useful solutions",
-          "meaning": "负担得起有用的解决方案",
-          "example": "The planners asked whether households can afford useful solutions."
+          "word": "demand for",
+          "meaning": "对……的需求",
+          "example": "Demand for clean energy is growing."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 245000,
-      "endMs": 249000,
+      "startMs": 245800,
+      "endMs": 248700,
       "en": "They increase the size of the market for innovations.",
-      "zh": "于是，创新成果所面对的市场会扩大。",
-      "note": "size 在这里不是空间面积，而是潜在需求或用户所形成的规模。",
+      "zh": "他们扩大了创新成果的市场规模。",
+      "note": "increase the size of 表扩大……规模。",
       "vocabs": [
         {
-          "word": "the size of the market",
-          "meaning": "市场规模",
-          "example": "The report estimates the size of the market."
+          "word": "market",
+          "meaning": "市场",
+          "example": "The new product entered the market."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 249000,
-      "endMs": 251000,
-      "en": "Innovation responds to incentives, including public funding and the work of universities and nonprofits.",
-      "zh": "创新会受到激励因素的影响，其中也包括公共资助以及大学和非营利机构的工作。",
-      "note": "respond to 指随条件作出反应；including 说明列的是部分来源，并不只讲商业利润。",
+      "startMs": 249260,
+      "endMs": 251220,
+      "en": "Innovation follows incentives.",
+      "zh": "创新会跟随激励而发生。",
+      "note": "incentives 指促使行动发生的激励条件；为原片核心经济论点。",
       "vocabs": [
         {
-          "word": "responds to incentives",
-          "meaning": "受到激励因素的影响",
-          "example": "The article examines how investment responds to incentives."
+          "word": "incentives",
+          "meaning": "激励因素",
+          "example": "The program provides incentives for participation."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 251000,
-      "endMs": 258000,
-      "en": "A larger market is one way to attract research and development.",
-      "zh": "更大的市场，是吸引研发投入的一种方式。",
-      "note": "research and development 常缩写为 R&D；one way 保留其他推动因素。",
+      "startMs": 252420,
+      "endMs": 258020,
+      "en": "So naturally, if many people want and can pay for something, it will get the innovator's attention and energy.",
+      "zh": "所以自然地，如果很多人想要某样东西，也付得起钱，它就会得到创新者的关注和投入。",
+      "note": "want and can pay 表示需求与支付能力；attention and energy 指注意力与精力。",
       "vocabs": [
         {
-          "word": "attract research and development",
-          "meaning": "吸引研发投入",
-          "example": "The region hopes to attract research and development."
+          "word": "innovator",
+          "meaning": "创新者",
+          "example": "An innovator looks for better solutions."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 259000,
-      "endMs": 264000,
-      "en": "In the video's argument, improving the lives of people with the fewest resources can have a multiplying effect.",
-      "zh": "按影片的论证，改善资源最少人群的生活，可能产生放大效应。",
-      "note": "multiplying 在此形容影响延伸并扩大；不是已经测出的固定倍数。",
+      "startMs": 259180,
+      "endMs": 263900,
+      "en": "Improving the lives of those who are worst off has a multiplying effect.",
+      "zh": "改善处境最差的人的生活，会产生倍增效应。",
+      "note": "worst off 表处境最差，multiplying effect 表效果相互增强。",
       "vocabs": [
         {
-          "word": "can have a multiplying effect",
-          "meaning": "可能产生放大效应",
-          "example": "A shared idea can have a multiplying effect."
+          "word": "multiplying effect",
+          "meaning": "倍增效应",
+          "example": "Education can have a multiplying effect."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 264000,
-      "endMs": 271000,
-      "en": "It increases demand for ideas while at the same time making it easier for ideas to be produced.",
-      "zh": "一方面，更多人需要新点子；另一方面，新点子也更容易产生。",
-      "note": "while at the same time 将两种可能变化并列，不是在说整个过程只有单一路径。",
+      "startMs": 264520,
+      "endMs": 271060,
+      "en": "It increases demand for ideas, while at the same time making it easier for ideas to be produced.",
+      "zh": "它既增加对想法的需求，同时也让新想法更容易产生。",
+      "note": "while at the same time 表同时发生的两个结果；be produced 为被动。",
       "vocabs": [
         {
           "word": "at the same time",
-          "meaning": "同时",
-          "example": "We can make the room quieter and brighter at the same time."
+          "meaning": "与此同时",
+          "example": "The approach saves time and at the same time improves quality."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 271000,
-      "endMs": 275000,
-      "en": "Consider cancer research, a field where gains can benefit people far beyond the original market.",
-      "zh": "想想癌症研究：这一领域的进展可以惠及远超原有市场的人群。",
-      "note": "beyond 表示超过原范围，far 加强差距；这里谈研究成果可能波及的人群。",
+      "startMs": 271760,
+      "endMs": 275040,
+      "en": "Let's take an example that interests all of us, a cure for cancer.",
+      "zh": "让我们举一个大家都关心的例子：治疗癌症的方法。",
+      "note": "a cure for 指治愈某疾病的办法；原片用医学发展作经济学思想实验，并非现有治疗保证。",
       "vocabs": [
         {
-          "word": "far beyond the original market",
-          "meaning": "远超原有市场范围",
-          "example": "The invention found users far beyond the original market."
+          "word": "a cure for",
+          "meaning": "治愈……的办法",
+          "example": "Researchers are looking for a cure for the disease."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 275000,
-      "endMs": 282000,
-      "en": "The video's example begins with a hypothetical billion people who could pay for care.",
-      "zh": "影片先假设，有十亿人负担得起医疗照护。",
-      "note": "hypothetical 表明这是为比较设定的数字，不是现实统计。",
+      "startMs": 275820,
+      "endMs": 281980,
+      "en": "If there are one billion people in the world that have the wealth to pay for cancer treatments, innovation will follow this demand.",
+      "zh": "如果全球有十亿人有财富支付癌症治疗，创新就会跟随这种需求。",
+      "note": "if 引出原片假设，wealth 指支付能力；需求与实际治疗进展并非简单比例。",
       "vocabs": [
         {
-          "word": "a hypothetical billion people",
-          "meaning": "假设中的十亿人",
-          "example": "The exercise begins with a hypothetical billion people."
+          "word": "wealth",
+          "meaning": "财富",
+          "example": "Wealth alone does not determine happiness."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 282000,
-      "endMs": 286000,
-      "en": "Medical research also draws on government, charitable and university funding.",
-      "zh": "医学研究也依赖政府、慈善机构和大学提供的资金。",
-      "note": "draw on 指利用可获得的资源；also 提醒市场需求不是唯一资金来源。",
+      "startMs": 282740,
+      "endMs": 285920,
+      "en": "So hundreds of billions of dollars have been invested in medical research.",
+      "zh": "因此，数千亿美元已投入医学研究。",
+      "note": "have been invested 是现在完成被动语态；数字为2018年原片所述。",
       "vocabs": [
         {
-          "word": "draws on",
-          "meaning": "借助；依靠",
-          "example": "The exhibition draws on several local archives."
+          "word": "medical research",
+          "meaning": "医学研究",
+          "example": "Medical research advances our understanding of disease."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 286000,
-      "endMs": 291000,
-      "en": "Many treatments have improved, but cancer is a group of diseases, not a single problem with one cure.",
-      "zh": "很多治疗方法有了进步，但癌症是一组疾病，不是一个办法就能治好的单一问题。",
-      "note": "a group of 表示多种事物归在一类；不能把研究进步理解成已经找到一种通用疗法。",
+      "startMs": 286320,
+      "endMs": 290760,
+      "en": "This had a huge effect, but we're still nowhere near to curing all forms of cancer.",
+      "zh": "这产生了巨大影响，但我们距离治愈所有类型的癌症还很遥远。",
+      "note": "nowhere near 表远远没有达到；原片讨论医学研究的总体挑战。",
       "vocabs": [
         {
-          "word": "a group of diseases",
-          "meaning": "一组疾病",
-          "example": "The chapter distinguishes a group of diseases from a single diagnosis."
+          "word": "nowhere near",
+          "meaning": "远远没有；远远不到",
+          "example": "We're nowhere near finishing the work."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 291000,
-      "endMs": 296000,
-      "en": "[Data update] IARC estimates that cancer caused about 9.7 million deaths worldwide in 2022.",
-      "zh": "【数据更新】国际癌症研究机构（IARC）估计，2022年全球约有970万人死于癌症。",
-      "note": "about 限定为约数；9.7 million 是970万，数据的时间口径是2022年。 数据来源：IARC《全球癌症负担》https://www.iarc.who.int/news-events/global-cancer-burden-growing-amidst-mounting-need-for-services/",
+      "startMs": 291180,
+      "endMs": 296380,
+      "en": "Today, every sixth person in the world dies of cancer and you might be one of them.",
+      "zh": "今天，世界上每六人的死亡中就有一人死于癌症，而你也可能是其中之一。",
+      "note": "统计是原片2018年所用的全球死亡原因口径，不等同于个人患癌或死亡概率，也不是个人诊断。",
       "vocabs": [
         {
-          "word": "about 9.7 million deaths worldwide",
-          "meaning": "全球约970万人死亡",
-          "example": "The slide reports about 9.7 million deaths worldwide for that year."
+          "word": "one of them",
+          "meaning": "其中之一",
+          "example": "I met several artists, and she was one of them."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 296000,
-      "endMs": 299000,
-      "en": "How might a larger, more inclusive market affect research?",
-      "zh": "一个规模更大、能让更多人负担得起医疗的市场，可能怎样影响研究？",
-      "note": "两个比较级描述设想的变化；might 表明后文推演不是保证。",
+      "startMs": 296720,
+      "endMs": 298780,
+      "en": "Now imagine if demand were higher.",
+      "zh": "现在想象一下，假如需求更高。",
+      "note": "if demand were 是虚拟语气，引入思想实验。",
       "vocabs": [
         {
-          "word": "a larger, more inclusive market",
-          "meaning": "规模更大、覆盖人群更广的市场",
-          "example": "The article considers what a larger, more inclusive market might look like."
+          "word": "demand",
+          "meaning": "需求",
+          "example": "Demand increased during the summer."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 299000,
-      "endMs": 304855,
-      "en": "The video compares two hypothetical scenarios: one billion people able to afford care, versus four billion.",
-      "zh": "影片比较了两种假设：十亿人负担得起医疗照护，和四十亿人负担得起。",
-      "note": "versus 用于对照两项；两个数字只是思想实验的条件，不是统计或预测。",
+      "startMs": 299420,
+      "endMs": 305980,
+      "en": "Imagine instead of one billion people being able to pay for a cure for cancer, there were four billion or seven billion.",
+      "zh": "想象能够支付癌症治疗费用的人数不是十亿，而是四十亿或七十亿。",
+      "note": "instead of 表不是而是；数字是原片假设情境。",
       "vocabs": [
         {
-          "word": "two hypothetical scenarios",
-          "meaning": "两种假设情景",
-          "example": "The worksheet compares two hypothetical scenarios."
+          "word": "instead of",
+          "meaning": "不是；而是",
+          "example": "We chose tea instead of coffee."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 304855,
-      "endMs": 311855,
-      "en": "The video asks how much further medicine might have progressed with substantially more research investment.",
-      "zh": "影片问的是：假如当初有多得多的科研投入，医学本来还可能进步到什么程度？",
-      "note": "might have 加过去分词，用来设想过去条件不同会怎样，不表示那些进步已实际发生。",
+      "startMs": 306840,
+      "endMs": 312200,
+      "en": "Imagine how far medicine could have developed if we'd invested seven times as much in curing cancer.",
+      "zh": "想象如果我们在治愈癌症上投入七倍的资源，医学可能已经发展到什么程度。",
+      "note": "could have developed 与 if we'd invested 是反事实过去假设，不是投入七倍即保证治愈的结论。",
       "vocabs": [
         {
-          "word": "might have progressed",
-          "meaning": "本来可能已经取得进展",
-          "example": "The project might have progressed faster with a clearer timetable."
+          "word": "invested",
+          "meaning": "投入；投资",
+          "example": "They invested more time in research."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 311855,
-      "endMs": 316855,
-      "en": "It also asks how more people could get the chance to realize their potential.",
-      "zh": "影片也问，怎样才能让更多人有机会发挥自己的潜力。",
-      "note": "realize 这里不表示“意识到”，而表示让本有的潜能得到实现。",
+      "startMs": 313060,
+      "endMs": 317340,
+      "en": "On top of that, there's so much human potential being wasted right now.",
+      "zh": "除此之外，目前还有如此多的人类潜力被浪费了。",
+      "note": "on top of that 表此外；being wasted 是进行被动语态。",
       "vocabs": [
         {
-          "word": "realize their potential",
-          "meaning": "发挥他们的潜力；把潜力变成现实",
-          "example": "A good mentor can help students realize their potential."
+          "word": "human potential",
+          "meaning": "人类潜力",
+          "example": "Education can help unlock human potential."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 316855,
-      "endMs": 321855,
-      "en": "Farming already supports communities, often with limited access to formal education.",
-      "zh": "在许多受正规教育机会有限的地方，农业已经在支撑当地社区的生计。",
-      "note": "access to 指获得机会；formal education 强调正规教育，不等于当地人缺少知识或能力。",
+      "startMs": 317620,
+      "endMs": 329240,
+      "en": "The work of a poor farmer in a developing nation is not useful to you, but if he becomes better off, his children might spend their time in university developing things that are useful to you.",
+      "zh": "一个发展中国家贫困农民的工作对你没有用处，但如果他的生活变得更富足，他的孩子或许能在大学里花时间开发对你有用的东西。",
+      "note": "原片把个人收益作为自利式利他论证的设例，不是对农民或任何人的价值判断；might 表可能。",
       "vocabs": [
         {
-          "word": "limited access to formal education",
-          "meaning": "获得正规教育的机会有限",
-          "example": "The archive describes learners with limited access to formal education."
+          "word": "developing nation",
+          "meaning": "发展中国家",
+          "example": "The study focuses on a developing nation."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 321855,
-      "endMs": 328855,
-      "en": "With greater access and opportunity, more people could also choose to contribute to research and innovation.",
-      "zh": "如果教育和发展的机会更多，也会有更多人可以选择参与科研与创新。",
-      "note": "contribute to 后接所参与或帮助的领域；could choose 保留自愿选择和机会上的可能性。",
+      "startMs": 329760,
+      "endMs": 336200,
+      "en": "Instead of having some hotspots of innovation in the developed world, we would have many hotspots all over the world.",
+      "zh": "我们就不会只在发达世界拥有一些创新热点，而是会在全球各地拥有许多创新热点。",
+      "note": "hotspot 指活动集中区域；would 表假设状态。",
       "vocabs": [
         {
-          "word": "contribute to research and innovation",
-          "meaning": "为科研与创新作出贡献",
-          "example": "The open archive lets volunteers contribute to research and innovation."
+          "word": "hotspots",
+          "meaning": "热点；活动集中区",
+          "example": "Several cities became innovation hotspots."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 328855,
-      "endMs": 332855,
-      "en": "Rather than innovation being concentrated in only some places,",
-      "zh": "这样，创新活动就不必只集中在一部分地方，",
-      "note": "being concentrated 是被动动名词；rather than 引出一个用来对照的既有格局，下一条说另一种可能。",
+      "startMs": 336760,
+      "endMs": 341440,
+      "en": "The research output of humanity would be many times what it is right now.",
+      "zh": "人类的研究产出将会是当前水平的许多倍。",
+      "note": "many times 表许多倍；would 指作者假设下的预测。",
       "vocabs": [
         {
-          "word": "being concentrated in only some places",
-          "meaning": "只集中在某些地方",
-          "example": "The organizers tried to keep the workshops from being concentrated in only some places."
+          "word": "research output",
+          "meaning": "研究产出",
+          "example": "The university tracks its research output."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 332855,
-      "endMs": 335855,
-      "en": "more communities could become centers for research and new ideas.",
-      "zh": "更多社区也可能成为科研和新想法汇聚的地方。",
-      "note": "center for 强调某种活动汇聚的地方；could become 说的是有机会发展，并非保证届时一定出现。",
+      "startMs": 342140,
+      "endMs": 345040,
+      "en": "Could we have cured cancer by now if that were the case?",
+      "zh": "如果事情真是这样，我们现在是否已经能够治愈癌症了呢？",
+      "note": "could have done 与 if ... were 表对假设情境的追问，不能解读为医疗承诺。",
       "vocabs": [
         {
-          "word": "centers for research and new ideas",
-          "meaning": "科研与新想法的汇聚地",
-          "example": "The libraries became centers for research and new ideas."
+          "word": "by now",
+          "meaning": "到现在为止",
+          "example": "The report should be ready by now."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 335855,
-      "endMs": 341855,
-      "en": "The video argues that this could increase global research capacity.",
-      "zh": "影片认为，这或许可以增强全球的科研能力。",
-      "note": "capacity 指开展科研所具备的人力、资源或能力规模；could 表示可能扩大，不是保证产生某项发现。",
+      "startMs": 345200,
+      "endMs": 356740,
+      "en": "Well, maybe. If we spent seven times as much on research, had seven times as many people working on it, and a global network of medical research, things would certainly be further ahead than they are now.",
+      "zh": "嗯，也许吧。如果我们花七倍的钱做研究，有七倍多的人参与研究，而且拥有一个全球医学研究网络，那么事情肯定会比现在进展得更远。",
+      "note": "as much 修饰不可数数量，as many 修饰可数的人数；这是原片对科研资源的反事实设想。",
       "vocabs": [
         {
-          "word": "increase global research capacity",
-          "meaning": "增强全球科研能力",
-          "example": "The panel discussed ways to increase global research capacity."
+          "word": "further ahead",
+          "meaning": "进展得更远",
+          "example": "With more time, we would be further ahead."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 341855,
-      "endMs": 344855,
-      "en": "Would that have produced cures for more types of cancer by now?",
-      "zh": "如果真是如此，如今会不会已有更多种癌症能治愈？",
-      "note": "would … have 加过去分词提出关于过去另一种可能的反事实疑问；影片并没有承诺某类癌症可治愈。",
+      "startMs": 357420,
+      "endMs": 359280,
+      "en": "And this is the core of the argument.",
+      "zh": "这就是整个论点的核心。",
+      "note": "core 比喻最关键之处，argument 在此是论证。",
       "vocabs": [
         {
-          "word": "Would that have produced",
-          "meaning": "那本来会产生……吗",
-          "example": "Would that have produced better results in the first trial?"
+          "word": "core",
+          "meaning": "核心",
+          "example": "The core of the proposal is simple."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 344855,
-      "endMs": 350855,
-      "en": "No one can answer that counterfactual. Greater funding and participation can expand research capacity,",
-      "zh": "这个反事实问题没人能回答。资金更多、参与面更广，可以扩大科研能力，",
-      "note": "counterfactual 作名词指对并未发生的另一种情形的设想；可以分析前提，不等于能直接知道结果。",
+      "startMs": 359780,
+      "endMs": 363900,
+      "en": "The more people want the same thing that you want, the more likely you are to get it.",
+      "zh": "想要同样东西的人越多，你就越有可能得到它。",
+      "note": "the more ... the more likely ... 表关联；原片强调市场需求扩大。",
       "vocabs": [
         {
-          "word": "answer that counterfactual",
-          "meaning": "回答那个反事实问题",
-          "example": "The available records cannot answer that counterfactual."
+          "word": "likely",
+          "meaning": "可能的",
+          "example": "The chances are likely to improve."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 350855,
-      "endMs": 356855,
-      "en": "but do not guarantee breakthroughs on a particular timeline.",
-      "zh": "却不能保证在某个指定时间取得突破。",
-      "note": "guarantee 指为结果打包票；扩大能力和确保在特定时限成功，是两个不同的判断。",
+      "startMs": 364700,
+      "endMs": 367960,
+      "en": "That is what it means to live in a positive-sum world.",
+      "zh": "这就是生活在正和世界中的含义。",
+      "note": "what 引出名词性从句；作者以正和概念收束利益论证。",
       "vocabs": [
         {
-          "word": "guarantee breakthroughs",
-          "meaning": "保证取得突破",
-          "example": "Ordering more equipment does not guarantee breakthroughs."
+          "word": "means",
+          "meaning": "意味着",
+          "example": "The sign means visitors should wait."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 356855,
-      "endMs": 358855,
-      "en": "And this is the core of the argument.",
-      "zh": "这就是论点的核心。",
-      "note": "core 从物体中心引申为论证最关键的部分；argument 此处是论证，不是争吵。",
+      "startMs": 368600,
+      "endMs": 371880,
+      "en": "You don't gain more pie if poor places stay poor.",
+      "zh": "如果贫困地区继续贫困，你也不会分到更多蛋糕。",
+      "note": "gain 指获得；pie 仍是整体经济资源比喻。",
       "vocabs": [
         {
-          "word": "the core of the argument",
-          "meaning": "论点的核心",
-          "example": "The second paragraph states the core of the argument."
+          "word": "stay poor",
+          "meaning": "保持贫困",
+          "example": "Limited opportunities can cause communities to stay poor."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 358855,
-      "endMs": 363855,
-      "en": "Shared demand can make some innovations more likely.",
-      "zh": "许多地方有相同需求时，某些创新就更有可能出现。",
-      "note": "shared 表示不是单一群体独有；more likely 指出现的机会增加，不表示一定出现。",
+      "startMs": 372320,
+      "endMs": 378760,
+      "en": "Instead, you get more pie if poor places get richer, contribute ideas, and grow the global pie.",
+      "zh": "相反，如果贫困地区变得更富裕，贡献想法，并把全球蛋糕做大，你就能得到更多蛋糕。",
+      "note": "instead 表相反；并列动词描写作者认为的共同增长机制。",
       "vocabs": [
         {
-          "word": "Shared demand",
-          "meaning": "共同需求",
-          "example": "Shared demand made it easier to organize a monthly market."
+          "word": "global",
+          "meaning": "全球的",
+          "example": "It is a global challenge."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 363855,
-      "endMs": 367855,
-      "en": "That is what it means to live in a positive sum world.",
-      "zh": "这就是生活在一个“正和”世界里的意思。",
-      "note": "positive sum 指总体可以增加，有人获益不一定要以他人受损为代价；不保证每一方都获得同样多。",
+      "startMs": 379680,
+      "endMs": 389920,
+      "en": "Do you like space travel? Imagine there were billions of people in Africa and Asia with their own space programs and demand for satellites and moon bases and cities on Mars.",
+      "zh": "你喜欢太空旅行吗？想象在非洲和亚洲有数十亿人拥有自己的太空计划，并对卫星、月球基地和火星城市有需求。",
+      "note": "imagine there were 提出假设；原片以需求和创新机会作例。",
       "vocabs": [
         {
-          "word": "a positive sum world",
-          "meaning": "一个正和的世界",
-          "example": "The essay imagines a positive sum world built on cooperation."
+          "word": "space programs",
+          "meaning": "航天计划",
+          "example": "Many countries have space programs."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 367855,
-      "endMs": 371855,
-      "en": "Keeping communities poor is not a path to shared prosperity.",
-      "zh": "让社区一直贫困，不能带来共同富裕。",
-      "note": "a path to 是“实现……的路径”的比喻；shared 修饰 prosperity，强调收益并非只由一方取得。",
+      "startMs": 390400,
+      "endMs": 396660,
+      "en": "Do you like being alive? A few billion people paying for medical research could literally save your life.",
+      "zh": "你喜欢活着吗？如果有几十亿人为医学研究投入资金，那真有可能拯救你的生命。",
+      "note": "literally 表真正地，could 表可能；并非具体医疗保证。",
       "vocabs": [
         {
-          "word": "a path to shared prosperity",
-          "meaning": "通向共同富裕的一条路",
-          "example": "The report asks whether better transport is a path to shared prosperity."
+          "word": "literally",
+          "meaning": "确确实实地",
+          "example": "The book is literally about stars."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 371855,
-      "endMs": 378855,
-      "en": "Widening access can help people share ideas and create new opportunities.",
-      "zh": "让更多人获得机会，可能帮助大家分享点子、创造新的机会。",
-      "note": "widening 是动名词作主语；access 在此是能否获得机会或资源，不特指使用某项服务的许可。",
+      "startMs": 397260,
+      "endMs": 400980,
+      "en": "It's in your interest for people around the world to become better off.",
+      "zh": "世界各地的人生活变得更好，符合你的利益。",
+      "note": "in your interest 表符合你的利益；better off 指处境改善。",
       "vocabs": [
         {
-          "word": "Widening access",
-          "meaning": "扩大可获得机会的范围；扩大准入",
-          "example": "Widening access to the archive brought in new readers."
+          "word": "in your interest",
+          "meaning": "符合你的利益",
+          "example": "It is in your interest to read the terms carefully."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 378855,
-      "endMs": 380855,
-      "en": "Do you like space travel?",
-      "zh": "你喜欢太空旅行吗？",
-      "note": "space travel 泛指太空出行或其概念；这是作者用提问引到下一个例子。",
+      "startMs": 401460,
+      "endMs": 405520,
+      "en": "The faster we get to this version of the world, the better for you personally.",
+      "zh": "我们越快抵达这样一个世界，对你个人就越有利。",
+      "note": "the faster ... the better ... 表相关变化；后部分省略谓语。",
       "vocabs": [
         {
-          "word": "Do you like space travel",
-          "meaning": "你喜欢太空旅行吗",
-          "example": "Do you like space travel stories?"
+          "word": "personally",
+          "meaning": "就个人而言",
+          "example": "Personally, I prefer the simpler option."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 380855,
-      "endMs": 385855,
-      "en": "The video imagines much broader participation in space science,",
-      "zh": "影片设想，未来可能有更多人参与太空科学，",
-      "note": "much 修饰比较级 broader；imagines 表明是影片设想，不是在预测参与人数。",
+      "startMs": 406020,
+      "endMs": 414180,
+      "en": "No matter what your motivation is, working on a better world is a very good thing to do, for others and for you.",
+      "zh": "不管你的动机是什么，为一个更好的世界付出努力都是一件很好的事情，对别人如此，对你也如此。",
+      "note": "no matter what 表无论什么；working on 为动名词作主语，概括作者的伦理与自利兼容主张。",
       "vocabs": [
         {
-          "word": "much broader participation",
-          "meaning": "范围广得多的参与；更广泛的参与",
-          "example": "Much broader participation made the discussion more useful."
+          "word": "motivation",
+          "meaning": "动机",
+          "example": "Motivation can change over time."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 385855,
-      "endMs": 389855,
-      "en": "from satellite research to more speculative projects.",
-      "zh": "从卫星研究，到更具推测性的项目。",
-      "note": "speculative 指仍在设想、证据或可行性尚不足；from … to … 说明设想中的项目范围。",
+      "startMs": 416020,
+      "endMs": 422500,
+      "en": "This video was a collaboration with Max Roser and Our World in Data, and supported by the Bill and Melinda Gates Foundation.",
+      "zh": "这部视频与马克斯·罗泽和 Our World in Data 合作制作，并得到比尔及梅琳达·盖茨基金会的支持。",
+      "note": "collaboration 表合作；专有名称按原片英语轨道拼写，属于历史致谢。",
       "vocabs": [
         {
-          "word": "more speculative projects",
-          "meaning": "更具推测性的项目",
-          "example": "The final chapter discusses more speculative projects."
+          "word": "collaboration",
+          "meaning": "合作",
+          "example": "The report was a collaboration between two teams."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 389855,
-      "endMs": 391855,
-      "en": "Do you like being alive?",
-      "zh": "你喜欢活着吗？",
-      "note": "like 后接动名词 being；这是影片带点玩笑的转场，不是有关健康状况的判断。",
+      "startMs": 423820,
+      "endMs": 429560,
+      "en": "If you want to help us stay afloat and make more videos, you can support us on Patreon or get some of our fancy posters.",
+      "zh": "如果你想帮助我们维持运营、制作更多视频，可以在 Patreon 上支持我们，或者购买一些精致的海报。",
+      "note": "stay afloat 比喻维持运营；原片为当时赞助口播，不是 EVL 购买建议。",
       "vocabs": [
         {
-          "word": "Do you like being alive",
-          "meaning": "你喜欢活着吗",
-          "example": "In the story, the narrator suddenly asks, “Do you like being alive?”"
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 391855,
-      "endMs": 396855,
-      "en": "More support for medical research could benefit patients beyond the groups that fund it.",
-      "zh": "为医学研究提供更多支持，可能使出资群体之外的患者也受益。",
-      "note": "beyond 在此说超出受益范围；that fund it 修饰 groups，it 指医学研究，could 不保证具体疗效。",
-      "vocabs": [
-        {
-          "word": "benefit patients beyond the groups that fund it",
-          "meaning": "让资助群体之外的患者也受益",
-          "example": "The article asks how research can benefit patients beyond the groups that fund it."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 396855,
-      "endMs": 400855,
-      "en": "It's in your interest for people around the world to become better off.",
-      "zh": "世界各地的人生活变好，对你也有好处。",
-      "note": "interest 在这里是“利益”，不是“兴趣”；这一句是影片提出的论点，而不是逐人保证具体收益。",
-      "vocabs": [
-        {
-          "word": "in your interest",
-          "meaning": "对你有利；符合你的利益",
-          "example": "It's in your interest to keep a copy of the agreement."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 400855,
-      "endMs": 405855,
-      "en": "The video's argument is that gains elsewhere can benefit you as well.",
-      "zh": "也就是说，按影片的观点，别的地方取得的进步，也可能让你受益。",
-      "note": "elsewhere 表示在别处；gains 可作复数，泛指改善或获得的益处，不仅指钱。",
-      "vocabs": [
-        {
-          "word": "gains elsewhere",
-          "meaning": "发生在别处的进步；其他地方的收益",
-          "example": "The authors compare local changes with gains elsewhere."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 405855,
-      "endMs": 411855,
-      "en": "No matter what your motivation is, working on a better world is a very good thing to do.",
-      "zh": "不管你的动机是什么，为了让世界变得更好而努力，本身就是值得做的事。",
-      "note": "no matter what 保留不同出发点，引出后面仍然成立的评价；is 以陈述语序结束从句。",
-      "vocabs": [
-        {
-          "word": "No matter what your motivation is",
-          "meaning": "不管你的动机是什么",
-          "example": "No matter what your motivation is, the first step is to read the instructions."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 411855,
-      "endMs": 414855,
-      "en": "For others, and for you.",
-      "zh": "为了别人，也为了你自己。",
-      "note": "两个并列的 for 短语承接前面的“为更好的世界努力”，强调双方都可能受益。",
-      "vocabs": [
-        {
-          "word": "For others, and for you",
-          "meaning": "为了别人，也为了你",
-          "example": "The note ends, “For others, and for you.”"
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 415855,
-      "endMs": 419855,
-      "en": "The 2018 video credits Max Roser and Our World in Data as collaborators,",
-      "zh": "这支 2018 年发布的视频在片尾把马克斯·罗瑟与 Our World in Data 列为合作方，",
-      "note": "credit X as Y 表示署名肯定某人在项目中的角色；是当年原片的资助和合作交代。",
-      "vocabs": [
-        {
-          "word": "as collaborators",
-          "meaning": "作为合作方；以合作者身份",
-          "example": "The program lists the two archives as collaborators."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 419855,
-      "endMs": 422855,
-      "en": "and the Bill and Melinda Gates Foundation as a supporter.",
-      "zh": "并列出比尔及梅琳达·盖茨基金会作为支持方。",
-      "note": "supporter 在此指给项目提供支持的机构；历史署名不表示现在的合作或支持关系。",
-      "vocabs": [
-        {
-          "word": "as a supporter",
-          "meaning": "作为支持方；以支持者身份",
-          "example": "The museum thanks the local trust as a supporter."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 422855,
-      "endMs": 425855,
-      "en": "The video ends with a reference to audience support",
-      "zh": "视频最后还提到了观众支持创作者的途径，",
-      "note": "reference to 后接话语提及的对象；这里是在转述原片结尾，而不是另发新的募捐邀请。",
-      "vocabs": [
-        {
-          "word": "a reference to audience support",
-          "meaning": "提到观众支持；含有对观众支持的说明",
-          "example": "The archive includes a reference to audience support."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 425855,
-      "endMs": 429855,
-      "en": "and merchandise that was promoted at the time.",
-      "zh": "以及当时推广的周边商品。",
-      "note": "merchandise 通常作不可数名词；at the time 以原视频发布时为参照，不能当成现在仍在推广的商品。",
-      "vocabs": [
-        {
-          "word": "merchandise that was promoted at the time",
-          "meaning": "当时推广的商品或周边",
-          "example": "The display includes merchandise that was promoted at the time."
+          "word": "stay afloat",
+          "meaning": "维持运营",
+          "example": "The small business needed revenue to stay afloat."
         }
       ]
     }
