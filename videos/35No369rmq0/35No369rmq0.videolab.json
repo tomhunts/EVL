@@ -6,10 +6,10 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 960,
-      "endMs": 7440,
+      "startMs": 660,
+      "endMs": 7200,
       "en": "Let's make the Sun 30% cooler. Turning down the Sun's heat makes it 75% dimmer.",
-      "zh": "假设把太阳的温度降低 30%。它的亮度就会降低约 75%。",
+      "zh": "让我们把太阳的温度降低 30%。降低太阳的热度，会让它暗 75%。",
       "note": "在半径不变、近似黑体的模型里，辐射功率与绝对温度的四次方成正比；这里比较的不是摄氏温度。",
       "vocabs": [
         {
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 7440,
-      "endMs": 11919,
+      "startMs": 7560,
+      "endMs": 11480,
       "en": "That's because hot objects lose their power much faster than temperature.",
       "zh": "这是因为，炽热物体温度下降时，辐射功率下降得更快。",
       "note": "much 强化比较级；原句省略了 than temperature falls 中可由语境补出的动词。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 11919,
-      "endMs": 16160,
+      "startMs": 12060,
+      "endMs": 15940,
       "en": "As it cools, the Sun emits fewer photons. These have longer wavelengths",
       "zh": "太阳冷却时发出的光子更少，波长也更长，",
       "note": "emit 常用于光、热等的发射；photon 可数，因此用 fewer。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 16160,
-      "endMs": 19519,
+      "startMs": 15940,
+      "endMs": 18920,
       "en": "and less energy, turning our Sun orangey red.",
       "zh": "单个光子的能量也更低，太阳就变成偏橙的红色。",
       "note": "orangey 的词尾表示带一点这种颜色；turning 引出前面变化的结果。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 19519,
-      "endMs": 22879,
+      "startMs": 19680,
+      "endMs": 22420,
       "en": "The drop in solar power would be the least of our worries.",
       "zh": "太阳辐射功率下降，反倒是我们最不用担心的事。",
       "note": "would 表示设想中的结果；这句不是说亮度下降无害，而是为后面的连锁影响做铺垫。",
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 22879,
-      "endMs": 27039,
+      "startMs": 22980,
+      "endMs": 26900,
       "en": "Plants usually feed on red and blue light, but this visible light gets weaker",
-      "zh": "植物通常靠红光和蓝光进行光合作用，但这部分可见光会变弱，",
+      "zh": "植物通常以红光和蓝光为养分，但这些可见光会减弱，",
       "note": "feed on 原指以某物为食；这里把植物利用光照比作进食。",
       "vocabs": [
         {
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 27039,
-      "endMs": 30559,
+      "startMs": 26900,
+      "endMs": 30580,
       "en": "and the now dominant infrared light tends to bounce off.",
       "zh": "此时占主导的红外光却往往会被反射。",
       "note": "tend to 表示倾向，不表示毫无例外；bounce off 本来就可用于球反弹或光被反射。",
@@ -111,7 +111,7 @@
     },
     {
       "id": 8,
-      "startMs": 30559,
+      "startMs": 30640,
       "endMs": 34960,
       "en": "Vegetation, as we know it, ceases to exist, with severe consequences for",
       "zh": "我们熟悉的植被将不复存在，连锁影响会波及",
@@ -127,9 +127,9 @@
     {
       "id": 9,
       "startMs": 34960,
-      "endMs": 39519,
+      "endMs": 39480,
       "en": "everything from insects to crops. We could probably survive for a year or two",
-      "zh": "从昆虫到农作物的方方面面。我们或许还能靠储备撑一两年，",
+      "zh": "从昆虫到农作物的一切。我们或许还能活上一两年，",
       "note": "from ... to ... 用两个端点展示波及范围；could probably 仍然是推测。",
       "vocabs": [
         {
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 39519,
-      "endMs": 43599,
+      "startMs": 39480,
+      "endMs": 43260,
       "en": "before stockpiles ran out, but we'd freeze long before that.",
-      "zh": "然后储备就会耗尽，但我们远在那之前就会冻死。",
+      "zh": "直到储备耗尽，但我们早在那之前就会冻死。",
       "note": "run out 在这里是不及物短语，主语直接是用尽的东西；long before that 表早得多。",
       "vocabs": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 43599,
-      "endMs": 47280,
+      "startMs": 43720,
+      "endMs": 47120,
       "en": "Within a week, temperatures on the surface drop by around 10 degrees,",
       "zh": "一周之内，地表温度就会下降约 10 度，",
       "note": "drop by 后接变化量；drop to 后才是降到的最终数值。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 47280,
-      "endMs": 50960,
+      "startMs": 47460,
+      "endMs": 50780,
       "en": "though the oceans hold on to some stored heat. But after a year,",
       "zh": "海洋倒是还能留住一部分储存的热量。但一年以后，",
       "note": "hold on to 在此说海洋储热，不是真用手抓住；though 引出暂时缓冲。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 50960,
-      "endMs": 55359,
+      "startMs": 51160,
+      "endMs": 55120,
       "en": "the average temperature falls well below zero. Ice spreads from the poles",
       "zh": "平均气温就会降到零度以下很多。冰层从两极继续扩张，",
       "note": "well 这里不是好，而是修饰 below，表示明显低于；具体变化来自影片的思想实验。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 55359,
-      "endMs": 58479,
+      "startMs": 55540,
+      "endMs": 58380,
       "en": "and glaciers begin to form on almost every mountain range",
       "zh": "几乎每条山脉上都开始形成冰川，",
       "note": "form 在这里是不及物用法，意思是逐步形成，不必明确施动者。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 58479,
-      "endMs": 62960,
+      "startMs": 58380,
+      "endMs": 62980,
       "en": "as the entire ocean surface freezes over. And as ice and snow reflect more",
       "zh": "与此同时，整个海洋表面封冻。冰雪比裸土能把更多",
       "note": "freeze over 重点是表面结冰，并不是整片海水从表面到底都冻结。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 62960,
-      "endMs": 68000,
+      "startMs": 62980,
+      "endMs": 67900,
       "en": "sunlight back into space than soil, it gets even colder. Geothermal areas",
       "zh": "阳光反射回太空，地球也就变得更冷。有地热的地方，",
       "note": "as 在跨句结构里表示原因；反射增强又带来进一步降温，是一种正反馈。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 68000,
-      "endMs": 70959,
+      "startMs": 67900,
+      "endMs": 70780,
       "en": "like Iceland with 38 degree thermal springs",
       "zh": "比如拥有 38 度温泉的冰岛，",
       "note": "thermal 强调与热有关；like 在这里引出举例，不是动词喜欢。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 70959,
-      "endMs": 75039,
+      "startMs": 70780,
+      "endMs": 74640,
       "en": "are now the only safe spots on this snowball Earth.",
       "zh": "成了这颗雪球地球上仅存的安全地点。",
       "note": "snowball Earth 在这里描绘一个被冰雪覆盖的假想世界；only 是片中设定，不是现实避险建议。",
@@ -276,10 +276,10 @@
     },
     {
       "id": 19,
-      "startMs": 75039,
-      "endMs": 78274,
+      "startMs": 75180,
+      "endMs": 77820,
       "en": "On the bright side, you'll never need another pair of shades.",
-      "zh": "往好处想，你再也用不着买太阳镜了。",
+      "zh": "往好处想，你再也不需要另一副太阳镜了。",
       "note": "bright 本来指明亮，在讲太阳变暗时用它转折，带有反讽；shades 是太阳镜的口语说法。",
       "vocabs": [
         {
