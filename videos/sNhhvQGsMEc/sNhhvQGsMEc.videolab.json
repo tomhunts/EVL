@@ -7,1485 +7,975 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3839,
+      "endMs": 3420,
       "en": "Are we the only living things in the entire universe?",
-      "zh": "【科学整理】整个宇宙里，有生命的只有我们吗？",
-      "note": "only 把疑问聚焦到有没有其他生命；问句不预设答案。",
+      "zh": "在整个宇宙中，我们是唯一的生命吗？",
+      "note": "the entire universe 强调整个宇宙；问题不是结论。",
       "vocabs": [
         {
-          "word": "the only living things",
-          "meaning": "唯一有生命的存在",
-          "example": "Are these the only living things in the sample?"
+          "word": "entire",
+          "meaning": "整个的",
+          "example": "The telescope surveys the entire region."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 3839,
-      "endMs": 8560,
-      "en": "The observable universe is roughly 90 billion light years across in present-day distance estimates.",
-      "zh": "按现今的距离估算，可观测宇宙的直径约为 900 亿光年。",
-      "note": "across 给出横跨的尺度，也就是直径；roughly 与 estimates 均提示近似、依赖模型的数值。",
+      "startMs": 3880,
+      "endMs": 8120,
+      "en": "The observable universe is about 90 billion light years in diameter.",
+      "zh": "可观测宇宙的直径约为九百亿光年。",
+      "note": "observable universe 指目前可由因果联系观测的范围；九百亿为原片近似数。",
       "vocabs": [
         {
-          "word": "in present-day distance estimates",
-          "meaning": "按现今距离估算",
-          "example": "The two regions lie farther apart in present-day distance estimates."
+          "word": "observable universe",
+          "meaning": "可观测宇宙",
+          "example": "The observable universe is very large."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 8560,
-      "endMs": 15280,
-      "en": "It contains enormous numbers of galaxies, and those galaxies vary greatly in size.",
-      "zh": "其中有数量庞大的星系，而且星系的大小差别很大。",
-      "note": "in size 指明差异维度；greatly 修饰 vary，强调幅度。",
+      "startMs": 8740,
+      "endMs": 14980,
+      "en": "There are at least 100 billion galaxies, each with 100 to 1,000 billion stars.",
+      "zh": "其中至少有一千亿个星系，每个拥有一千亿至一万亿颗恒星。",
+      "note": "each with 是补充结构；原片为数量级概括，实际星系恒星数差异很大。",
       "vocabs": [
         {
-          "word": "vary greatly in size",
-          "meaning": "大小差异很大",
-          "example": "The rooms vary greatly in size."
+          "word": "galaxies",
+          "meaning": "星系（复数）",
+          "example": "Astronomers study galaxies."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 15280,
-      "endMs": 19039,
-      "en": "Exoplanet surveys show that planets are common.",
-      "zh": "系外行星巡天观测表明，行星并不少见。",
-      "note": "survey 在天文语境指有系统的观测研究，不是问卷。",
+      "startMs": 15380,
+      "endMs": 18700,
+      "en": "Recently, we've learned that planets are very common too.",
+      "zh": "在当时不久前，我们也了解到行星非常普遍。",
+      "note": "recently 指 2015 年原片发表前的发现。",
       "vocabs": [
         {
-          "word": "Exoplanet surveys",
-          "meaning": "系外行星巡天观测",
-          "example": "Exoplanet surveys are the topic of the first lecture."
+          "word": "common",
+          "meaning": "常见的",
+          "example": "Planets are common around stars."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 19039,
-      "endMs": 23839,
-      "en": "How many could support life is much less certain.",
-      "zh": "究竟有多少行星能支持生命，就没有那么确定了。",
-      "note": "could 强调可能性；能支持生命并不等于已经发现生命。",
+      "startMs": 19200,
+      "endMs": 28640,
+      "en": "And there are probably trillions and trillions of habitable planets in the universe, which means there should be lots of opportunity for life to develop and exist, right?",
+      "zh": "而且宇宙中可能有数万亿又数万亿颗宜居行星，这意味着生命应有大量机会发展和存在，对吗？",
+      "note": "probably 与 right? 表示推测及反问；潜在宜居行星并不保证存在生命。",
       "vocabs": [
         {
-          "word": "How many could support life",
-          "meaning": "有多少可能支持生命",
-          "example": "The study asks how many could support life."
+          "word": "habitable",
+          "meaning": "宜居的",
+          "example": "Scientists look for potentially habitable worlds."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 23839,
-      "endMs": 29039,
-      "en": "Still, a large number of worlds gives us many places to look.",
-      "zh": "不过，行星数量庞大，意味着我们有很多地方可以寻找。",
-      "note": "give 后面是双宾语；to look 修饰 places，表示适合寻找的地点。",
+      "startMs": 28640,
+      "endMs": 34960,
+      "en": "But where is it? Shouldn't the universe be teeming with spaceships? Let's take a step back.",
+      "zh": "但生命在哪里呢？宇宙难道不该到处是宇宙飞船？让我们退一步来思考。",
+      "note": "teem with 表示充满；take a step back 为重新审视的比喻。",
       "vocabs": [
         {
-          "word": "gives us many places to look",
-          "meaning": "给了我们许多可以寻找的地方",
-          "example": "The old catalog gives us many places to look."
+          "word": "teeming with",
+          "meaning": "充满；遍布",
+          "example": "The pond is teeming with life."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 29039,
-      "endMs": 33359,
-      "en": "Why haven't we found confirmed evidence of technological life elsewhere?",
-      "zh": "为什么我们还没有找到得到证实的地外技术生命证据？",
-      "note": "confirmed 限定证据是否得到确认；未获确证不代表不存在。",
+      "startMs": 41240,
+      "endMs": 47140,
+      "en": "Even if there are alien civilizations in other galaxies, there's no way we'll ever know about them.",
+      "zh": "即使其他星系中有外星文明，我们也没有办法知道它们的存在。",
+      "note": "even if 引出让步假设；原片对超遥远星系的可联系性的简化推断，并非不能通过任何远距离观测获取线索。",
       "vocabs": [
         {
-          "word": "confirmed evidence of technological life",
-          "meaning": "已经证实的技术生命证据",
-          "example": "The seminar asks what would count as confirmed evidence of technological life."
+          "word": "civilizations",
+          "meaning": "文明（复数）",
+          "example": "The book compares ancient civilizations."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 33359,
-      "endMs": 34479,
-      "en": "Let's take a step back.",
-      "zh": "我们先退一步，换个角度来看。",
-      "note": "这是常用的抽象比喻，表示暂时跳出眼前的问题看看整体。",
+      "startMs": 47480,
+      "endMs": 57280,
+      "en": "Basically, everything outside of our direct galactic neighborhood, the so-called Local Group, is pretty much out of our reach forever because of the expansion of the universe.",
+      "zh": "基本上，由于宇宙膨胀，除我们附近的星系团，也就是所谓本星系群之外的一切，几乎都永远超出了我们的可达范围。",
+      "note": "Local Group 是本星系群，包含银河系与近邻星系；这里讨论遥远未来的可达性，非精确宇宙学边界。",
       "vocabs": [
         {
-          "word": "take a step back",
-          "meaning": "退一步看；重新审视",
-          "example": "Let's take a step back before choosing a date."
+          "word": "Local Group",
+          "meaning": "本星系群",
+          "example": "The Milky Way belongs to the Local Group."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 41439,
-      "endMs": 45039,
-      "en": "Other galaxies may also contain planets capable of supporting life,",
-      "zh": "其他星系也可能有能够支持生命的行星，",
-      "note": "capable of 后接动名词；may 保留对这些行星存在与否的不确定性。",
+      "startMs": 57280,
+      "endMs": 63780,
+      "en": "Even if we had really fast spaceships, it would literally take billions of years to reach these places,",
+      "zh": "即使我们拥有非常快的宇宙飞船，要到达这些地方实际上也得花上数十亿年，",
+      "note": "had 与 would 构成假设条件；literally 强调巨大时间尺度。",
       "vocabs": [
         {
-          "word": "planets capable of supporting life",
-          "meaning": "能够支持生命的行星",
-          "example": "The novel imagines planets capable of supporting life."
+          "word": "literally",
+          "meaning": "确实；按字面地",
+          "example": "The distance is literally vast."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 45039,
-      "endMs": 47359,
-      "en": "but detecting anything there is especially difficult at those distances.",
-      "zh": "但间隔如此遥远，要在那里探测到任何东西都尤其困难。",
-      "note": "those 回指前面说的星系间距离；especially 强调这种距离增加了难度。",
+      "startMs": 64620,
+      "endMs": 67560,
+      "en": "traveling through the emptiest areas in the universe.",
+      "zh": "穿越宇宙中最空旷的区域。",
+      "note": "traveling 分词短语承接上句。",
       "vocabs": [
         {
-          "word": "at those distances",
-          "meaning": "在那样遥远的距离下",
-          "example": "At those distances, the fine lettering is hard to read."
+          "word": "emptiest",
+          "meaning": "最空旷的",
+          "example": "The emptiest regions contain very few stars."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 47359,
-      "endMs": 51120,
-      "en": "The Milky Way is part of a neighborhood called the Local Group.",
-      "zh": "银河系属于一个叫作本星系群的星系邻域。",
-      "note": "neighborhood 是通俗类比；called the Local Group 是后置修饰。",
+      "startMs": 68140,
+      "endMs": 70060,
+      "en": "So let's focus on the Milky Way.",
+      "zh": "所以让我们把注意力集中在银河系上。",
+      "note": "focus on 表示集中注意。",
       "vocabs": [
         {
-          "word": "a neighborhood called the Local Group",
-          "meaning": "一个称为本星系群的星系邻域",
-          "example": "The course introduces a neighborhood called the Local Group."
+          "word": "Milky Way",
+          "meaning": "银河系",
+          "example": "The Milky Way contains our Solar System."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 51120,
-      "endMs": 55359,
-      "en": "That group is not a strict physical boundary for travel,",
-      "zh": "本星系群并不是航行中一道严格的物理边界，",
-      "note": "这是经科学整理的限定：群的归属与宇宙膨胀造成的可达限制不是一回事。创作者相关更正：https://www.youtube.com/watch?v=uzkD5SeuwzM。",
+      "startMs": 70600,
+      "endMs": 75600,
+      "en": "The Milky Way is our home galaxy. It consists of up to 400 billion stars.",
+      "zh": "银河系是我们的家园星系。它由多达四千亿颗恒星构成。",
+      "note": "consist of 表示由……组成；恒星数是原片估计的范围上端。",
       "vocabs": [
         {
-          "word": "not a strict physical boundary for travel",
-          "meaning": "并非航行的一道严格物理边界",
-          "example": "The boundary between the districts is not a strict physical boundary for travel."
+          "word": "consists of",
+          "meaning": "由……组成",
+          "example": "The device consists of three parts."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 55359,
-      "endMs": 57280,
-      "en": "but cosmic expansion limits which distant regions could ever be reached.",
-      "zh": "不过，宇宙膨胀限制了哪些遥远区域有可能抵达。",
-      "note": "which 引出范围选择；could ever be reached 是条件性的被动表达，不指当前已有飞行记录。",
+      "startMs": 76140,
+      "endMs": 81660,
+      "en": "That's a lot of stars. Counting one per second, it would take you a hundred lifetimes to count them all.",
+      "zh": "那可真是很多恒星。如果每秒数一颗，你要花一百辈子才能全部数完。",
+      "note": "counting one per second 为假设，a hundred lifetimes 是原片量级比喻。",
       "vocabs": [
         {
-          "word": "limits which distant regions could ever be reached",
-          "meaning": "限制哪些遥远区域可能抵达",
-          "example": "The model limits which distant regions could ever be reached."
+          "word": "lifetimes",
+          "meaning": "一生的时长（复数）",
+          "example": "The project would span several lifetimes."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 57920,
-      "endMs": 60320,
-      "en": "Even a very fast spacecraft would face immense travel times.",
-      "zh": "即便速度非常快的航天器，也要面对极其漫长的旅程。",
-      "note": "face 作动词是「面对」；immense 描述量级，原句未给出具体时长。",
+      "startMs": 81960,
+      "endMs": 93240,
+      "en": "There are about 20 billion Sun-like stars in the Milky Way, and estimates suggest that a fifth of them have an Earth-sized planet in its habitable zone, the area with conditions that enable life to exist.",
+      "zh": "银河系中大约有二百亿颗类太阳恒星，有估计认为，其中五分之一的恒星在宜居带拥有地球大小的行星，即具备可能使生命存在条件的区域。",
+      "note": "a fifth 即五分之一；宜居带一般指液态水可能存在的范围，并非必然具备生命的一切条件。",
       "vocabs": [
         {
-          "word": "face immense travel times",
-          "meaning": "面临极其漫长的航行时间",
-          "example": "Travelers on the old route had to face immense travel times."
+          "word": "habitable zone",
+          "meaning": "宜居带",
+          "example": "The planet is within the habitable zone."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 60320,
-      "endMs": 63679,
-      "en": "Distances between galaxies go well beyond the distances between nearby stars.",
-      "zh": "星系间的距离，远远超过附近恒星之间的距离。",
-      "note": "well 加强 beyond；后面接比较基准，不能把这两种距离尺度混为一谈。",
+      "startMs": 93500,
+      "endMs": 100700,
+      "en": "If only 0.1% of those planets harbored life, there would be one million planets with life in the Milky Way.",
+      "zh": "如果这些行星中仅有百分之零点一孕育生命，银河系也会有一百万颗拥有生命的行星。",
+      "note": "harbor 指容纳；按原片上一句二百亿×五分之一×千分之一实际为四百万，原声保留其口算表述，估算前提也未确定。",
       "vocabs": [
         {
-          "word": "go well beyond",
-          "meaning": "远远超出",
-          "example": "The requirements go well beyond the original estimate."
+          "word": "harbored",
+          "meaning": "拥有；孕育",
+          "example": "A suitable planet could have harbored life."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 64560,
-      "endMs": 68000,
-      "en": "For now, direct investigation is far more limited.",
-      "zh": "眼下，我们能直接开展的调查要有限得多。",
-      "note": "far 加强 more limited；For now 把限制放在当前，而不是对未来下断言。",
+      "startMs": 101240,
+      "endMs": 102460,
+      "en": "But wait, there's more.",
+      "zh": "但等等，还不止这些。",
+      "note": "短句引出下一层推理。",
       "vocabs": [
         {
-          "word": "direct investigation is far more limited",
-          "meaning": "直接调查要有限得多",
-          "example": "For now, direct investigation is far more limited than a review of the records."
+          "word": "there's more",
+          "meaning": "还有更多",
+          "example": "Wait, there's more to the story."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 68000,
-      "endMs": 70480,
-      "en": "So let's focus on the Milky Way.",
-      "zh": "那我们就把目光放回银河系。",
-      "note": "focus on 后接讨论对象；let's 用来带领听众转换话题。",
+      "startMs": 102960,
+      "endMs": 105720,
+      "en": "The Milky Way is about 13 billion years old.",
+      "zh": "银河系大约有一百三十亿年历史。",
+      "note": "表示年龄的表达 is ... years old；数字为原片概括。",
       "vocabs": [
         {
-          "word": "focus on",
-          "meaning": "聚焦于；把注意力放在",
-          "example": "Today we'll focus on the opening scene."
+          "word": "years old",
+          "meaning": "……岁；……年历史",
+          "example": "The building is a hundred years old."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 70480,
-      "endMs": 72719,
-      "en": "The Milky Way is our home galaxy.",
-      "zh": "银河系是我们所在的星系。",
-      "note": "home 在这里作定语，指人类所在的星系，不是指一个可供人类居住的地方。",
+      "startMs": 106160,
+      "endMs": 110420,
+      "en": "In the beginning, it would not have been a good place for life because things exploded a lot.",
+      "zh": "在最初，它本不会是适合生命的地方，因为各种爆发非常频繁。",
+      "note": "would not have been 表示过去假想条件下的结果；原片概括早期银河环境。",
       "vocabs": [
         {
-          "word": "our home galaxy",
-          "meaning": "我们所在的星系",
-          "example": "The exhibit opens with a map of our home galaxy."
+          "word": "in the beginning",
+          "meaning": "起初",
+          "example": "In the beginning, the system was small."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 72719,
-      "endMs": 76000,
-      "en": "Its stellar population is estimated to be in the hundreds of billions.",
-      "zh": "据估计，银河系有数千亿颗恒星。",
-      "note": "被动形式突出数值来自估计，不是逐颗数出来的；in the hundreds of billions 只表示大致数量级。",
+      "startMs": 110800,
+      "endMs": 114780,
+      "en": "But after one to two billion years, the first habitable planets were born.",
+      "zh": "但一二十亿年之后，第一批宜居行星诞生了。",
+      "note": "were born 是拟人表达行星形成；具体时间和宜居性为原片推测。",
       "vocabs": [
         {
-          "word": "is estimated to be",
-          "meaning": "估计为",
-          "example": "Attendance is estimated to be higher than last year."
+          "word": "were born",
+          "meaning": "诞生",
+          "example": "Many ideas were born from discussion."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 76000,
-      "endMs": 77439,
-      "en": "That's a lot of stars.",
-      "zh": "这个数目可真不小。",
-      "note": "a lot of 是日常表达，比 a large number of 更口语化；stars 在这里指恒星。",
+      "startMs": 114780,
+      "endMs": 121940,
+      "en": "Earth is only four billion years old, so there have probably been trillions of chances for life to develop on other planets in the past.",
+      "zh": "地球只有四十亿年历史，因此在过去，其他行星上的生命可能有过数万亿次发展机会。",
+      "note": "原片对地球年龄采用粗略数值，机会数量属于假设，不是实测文明数。",
       "vocabs": [
         {
-          "word": "a lot of stars",
-          "meaning": "数量庞大的恒星",
-          "example": "On a clear night, you can see a lot of stars from the campsite."
+          "word": "chances",
+          "meaning": "机会",
+          "example": "There are many chances to learn."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 77439,
-      "endMs": 82079,
-      "en": "Counting them one at a time would take far longer than a human lifetime.",
-      "zh": "如果一颗一颗地数，花的时间会远远超过人的一生。",
-      "note": "at a time 表示每次进行几项，强调不是同时计数。",
+      "startMs": 122380,
+      "endMs": 128180,
+      "en": "If only a single one of them had developed into a space-traveling super-civilization, we would have noticed by now.",
+      "zh": "如果其中哪怕只有一个发展成能够遨游太空的超级文明，我们现在也应该已经注意到了。",
+      "note": "if ... had done 与 would have done 为反事实假设；费米悖论的前提之一是可检测性。",
       "vocabs": [
         {
-          "word": "one at a time",
-          "meaning": "一次一个；逐个",
-          "example": "Please carry the boxes upstairs one at a time."
+          "word": "noticed",
+          "meaning": "注意到",
+          "example": "We would have noticed the change."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 82079,
-      "endMs": 85840,
-      "en": "Some of those stars resemble the Sun.",
-      "zh": "其中一些恒星和太阳相似。",
-      "note": "resemble 是及物动词，后直接接宾语，不用加 like；相似不等于完全相同。",
+      "startMs": 128740,
+      "endMs": 133000,
+      "en": "What would such a civilization look like? There are three categories.",
+      "zh": "这样的文明会是什么样？有三种类别。",
+      "note": "what would ... look like 问可能的形态；后文用卡尔达肖夫能量规模分类。",
       "vocabs": [
         {
-          "word": "resemble the Sun",
-          "meaning": "与太阳相似",
-          "example": "The yellow stars in the diagram resemble the Sun."
+          "word": "categories",
+          "meaning": "类别",
+          "example": "The examples fall into three categories."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 85840,
-      "endMs": 89359,
-      "en": "Surveys estimate that some have roughly Earth-sized planets",
-      "zh": "巡天研究估计，其中一些恒星拥有大小与地球相近的行星，",
-      "note": "Earth-sized 只比较尺寸，并不等同于有与地球相似的大气和环境；roughly 保留估计性质。",
+      "startMs": 133540,
+      "endMs": 138960,
+      "en": "A Type I civilization would be able to access the whole energy available on its planet.",
+      "zh": "一级文明能够利用其行星上全部可用的能量。",
+      "note": "Type I 为理论文明能耗等级，不是已发现的外星文明实例。",
       "vocabs": [
         {
-          "word": "roughly Earth-sized planets",
-          "meaning": "大小与地球大致相当的行星",
-          "example": "The article discusses roughly Earth-sized planets without assuming that they are Earth-like."
+          "word": "Type I civilization",
+          "meaning": "一级文明",
+          "example": "A Type I civilization is a theoretical category."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 89359,
-      "endMs": 93680,
-      "en": "in a habitable zone, where surface water could be liquid under suitable conditions.",
-      "zh": "它们位于宜居带，也就是说，条件合适时，行星表面的水可以保持液态。",
-      "note": "宜居带只说明液态表面水有条件存在，不等于已观测到水或生命。",
+      "startMs": 139260,
+      "endMs": 147440,
+      "en": "In case you're wondering, we're currently around 0.73 on the scale, and we should reach Type I sometime in the next couple of hundred years.",
+      "zh": "如果你好奇，我们当时在这个尺度上大约是 0.73，并且应该在未来几百年的某个时候达到一级。",
+      "note": "currently 指 2015 年原片估算；未来时间是预测而非确定结果。",
       "vocabs": [
         {
-          "word": "under suitable conditions",
-          "meaning": "在适当条件下",
-          "example": "The seeds can sprout under suitable conditions."
+          "word": "on the scale",
+          "meaning": "在该尺度上",
+          "example": "The value is low on the scale."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 93680,
-      "endMs": 97200,
-      "en": "If even a small fraction of those worlds harbored life,",
-      "zh": "就算只有一小部分这样的行星孕育了生命，",
-      "note": "fraction of 表示占整体的一部分；if 引出假设，不是给出观测结果。",
+      "startMs": 148060,
+      "endMs": 153180,
+      "en": "Type II would be a civilization capable of harnessing all of the energy of its home star.",
+      "zh": "二级文明将是一个能利用其母恒星全部能量的文明。",
+      "note": "capable of doing 表示有能力；这是理论能量尺度。",
       "vocabs": [
         {
-          "word": "a small fraction of those worlds",
-          "meaning": "这类行星中的一小部分",
-          "example": "Only a small fraction of those worlds appear in the classroom model."
+          "word": "harnessing",
+          "meaning": "利用",
+          "example": "Researchers study ways of harnessing energy."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 97200,
-      "endMs": 101120,
-      "en": "there could be many living worlds. The fraction is unknown.",
-      "zh": "存在生命的行星也可能为数不少。不过，这个比例并不知道。",
-      "note": "unknown 表示目前不知道具体数值，不表示数值为零。",
+      "startMs": 153540,
+      "endMs": 157800,
+      "en": "This would require some serious science fiction, but it is doable in principle.",
+      "zh": "这需要一些真正科幻般的技术，但原则上是可行的。",
+      "note": "in principle 指原则或理论上，并不证明工程可实现。",
       "vocabs": [
         {
-          "word": "The fraction is unknown",
-          "meaning": "这个比例未知",
-          "example": "The fraction is unknown because several survey forms were incomplete."
+          "word": "doable in principle",
+          "meaning": "原则上可行",
+          "example": "The idea is doable in principle."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 101120,
-      "endMs": 102879,
-      "en": "There is also the question of time.",
-      "zh": "还有一个时间上的问题。",
-      "note": "question of 引出需要考虑的方面；这里转向银河系漫长的历史。",
+      "startMs": 158220,
+      "endMs": 163120,
+      "en": "Concepts like the Dyson sphere, a giant complex surrounding the Sun, would be conceivable.",
+      "zh": "像戴森球这样的概念，也就是环绕太阳的巨大结构，可能是可设想的。",
+      "note": "Dyson sphere 为收集恒星能量的假想天体工程概念。",
       "vocabs": [
         {
-          "word": "the question of time",
-          "meaning": "关于时间的问题",
-          "example": "After we settle the budget, there is still the question of time."
+          "word": "Dyson sphere",
+          "meaning": "戴森球",
+          "example": "The Dyson sphere is a speculative concept."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 102879,
-      "endMs": 106000,
-      "en": "Parts of the Milky Way are more than ten billion years old.",
-      "zh": "银河系的一些区域已有超过 100 亿年的历史。",
-      "note": "英语 ten billion 等于中文的 100 亿；more than 是下限，不是精确年龄。",
+      "startMs": 163960,
+      "endMs": 168880,
+      "en": "Type III is a civilization that basically controls its whole galaxy and its energy.",
+      "zh": "三级文明是基本上控制整个星系及其能量的文明。",
+      "note": "原片是理论等级定义，而非对现实文明的描述。",
       "vocabs": [
         {
-          "word": "more than ten billion years old",
-          "meaning": "已有超过 100 亿年的历史",
-          "example": "The lecture discussed stars that are more than ten billion years old."
+          "word": "Type III",
+          "meaning": "三级",
+          "example": "Type III is the third theoretical category."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 106000,
-      "endMs": 108640,
-      "en": "Planet formation and the potential for habitability changed over the galaxy's history.",
-      "zh": "在银河系的历史中，行星的形成情况和宜居的可能性都发生过变化。",
-      "note": "over 表示跨越一段时间；potential 指可能性，不是已证实宜居。",
+      "startMs": 169300,
+      "endMs": 172900,
+      "en": "An alien race this advanced would probably be godlike to us.",
+      "zh": "如此先进的外星种族，对我们来说可能如同神一般。",
+      "note": "this advanced 表示先进到这种程度；godlike 为比喻。",
       "vocabs": [
         {
-          "word": "over the galaxy's history",
-          "meaning": "在该星系的历史过程中",
-          "example": "The display shows how star formation changed over the galaxy's history."
+          "word": "godlike",
+          "meaning": "神一般的",
+          "example": "The fictional character has godlike abilities."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 108640,
-      "endMs": 110640,
-      "en": "The conditions were not uniform from one place or era to another.",
-      "zh": "不同地方、不同时代，条件都不尽相同。",
-      "note": "from one X to another 常用来描述事物随地点、时间或类别不同而变化。",
+      "startMs": 172900,
+      "endMs": 177540,
+      "en": "But why should we be able to see such an alien civilization in the first place?",
+      "zh": "但我们首先为什么就应该能够看见这样的外星文明呢？",
+      "note": "in the first place 指首先、原本；追问可探测性前提。",
       "vocabs": [
         {
-          "word": "from one place or era to another",
-          "meaning": "因地点或时代而异",
-          "example": "Naming customs can vary from one place or era to another."
+          "word": "in the first place",
+          "meaning": "首先；原本",
+          "example": "Why did we choose this method in the first place?"
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 110640,
-      "endMs": 112800,
-      "en": "Some planets formed well before Earth,",
-      "zh": "有些行星比地球早得多就已经形成，",
-      "note": "well 修饰 before 强调时间差很大；Earth 后省略了从前文可理解的 formed。",
+      "startMs": 177720,
+      "endMs": 186940,
+      "en": "If we were to build generation spaceships that could sustain a population for around 1,000 years, we could colonize the whole galaxy in two million years.",
+      "zh": "如果我们能够建造可维持人口约一千年的世代飞船，我们就可能在两百万年内拓殖整个星系。",
+      "note": "generation spaceship 是多代人生活的理论航天设想；时间为原片模型的乐观估算，不是工程计划。",
       "vocabs": [
         {
-          "word": "well before Earth",
-          "meaning": "远早于地球",
-          "example": "The timeline marks planetary systems that formed well before Earth."
+          "word": "generation spaceships",
+          "meaning": "世代飞船",
+          "example": "Generation spaceships are a science-fiction concept."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 112800,
-      "endMs": 115040,
-      "en": "but we do not know whether any of them supported life.",
-      "zh": "但我们不知道其中是否有任何一颗曾有条件让生命存活。",
-      "note": "whether 引出未解决的是非疑问，不能读成已确认存在或不存在生命。",
+      "startMs": 187320,
+      "endMs": 191200,
+      "en": "Sounds like a long time, but remember, the Milky Way is huge.",
+      "zh": "听起来时间很长，但记住，银河系极其巨大。",
+      "note": "Sounds like 为省略 it 的口语句。",
       "vocabs": [
         {
-          "word": "whether any of them supported life",
-          "meaning": "其中是否有任何一个曾支持生命",
-          "example": "The novel asks whether any of them supported life before the explorers arrived."
+          "word": "huge",
+          "meaning": "巨大的",
+          "example": "The galaxy is huge."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 115040,
-      "endMs": 117120,
-      "en": "Earth formed about 4.5 billion years ago.",
-      "zh": "地球形成于约45亿年前。",
-      "note": "about 修饰后面的时间，表示约数；4.5 billion 是45亿。",
+      "startMs": 191700,
+      "endMs": 195300,
+      "en": "So if it takes a couple of million years to colonize the entire galaxy,",
+      "zh": "所以，如果拓殖整个星系需要几百万年，",
+      "note": "if 引出后续条件链；couple of 此处泛指少数几个。",
       "vocabs": [
         {
-          "word": "formed about",
-          "meaning": "大约形成于",
-          "example": "The lake formed about ten thousand years ago."
+          "word": "a couple of",
+          "meaning": "几个；一对",
+          "example": "The task took a couple of days."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 117120,
-      "endMs": 119600,
-      "en": "That leaves open the possibility that life developed earlier elsewhere,",
-      "zh": "这并不排除生命在别处更早出现的可能，",
-      "note": "leave open 后接 possibility，表示一种情况还不能排除；不表示已经有证据。",
+      "startMs": 195660,
+      "endMs": 200840,
+      "en": "then there are possibly millions, if not billions, of planets that sustain life in the Milky Way,",
+      "zh": "那么，银河系中可能有数百万颗，甚至数十亿颗能够维持生命的行星，",
+      "note": "if not 为进一步提高数量级的修辞；数据是猜测而非已证实。",
       "vocabs": [
         {
-          "word": "leaves open the possibility",
-          "meaning": "没有排除某种可能",
-          "example": "The new schedule leaves open the possibility of an extra screening."
+          "word": "sustain life",
+          "meaning": "维持生命",
+          "example": "The environment may sustain life."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 119600,
-      "endMs": 122240,
-      "en": "without showing that it actually happened.",
-      "zh": "但也不能证明这种事确实发生过。",
-      "note": "actually 强调「实际发生」；本句的 without showing 划分了可能性和事实证据。",
+      "startMs": 200840,
+      "endMs": 207620,
+      "en": "and these other life forms have had considerably more time than we've had, then where are all the aliens?",
+      "zh": "而且这些其他生命形式拥有比我们长得多的时间，那么，外星人都在哪儿？",
+      "note": "considerably 修饰比较级；then 引出逻辑结论中的疑问。",
       "vocabs": [
         {
-          "word": "actually happened",
-          "meaning": "确实发生过",
-          "example": "No one could agree on what actually happened at the rehearsal."
+          "word": "considerably",
+          "meaning": "相当大地",
+          "example": "The newer version is considerably smaller."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 122240,
-      "endMs": 124480,
-      "en": "Some versions of the paradox assume that at least one civilization",
-      "zh": "这个悖论的某些版本假定，至少有一个文明",
-      "note": "some 表示不是所有版本；assume 把后面的内容标为假设，而不是研究结果。",
+      "startMs": 208200,
+      "endMs": 214540,
+      "en": "This is the Fermi paradox, and nobody has an answer to it. But we do have some ideas.",
+      "zh": "这就是费米悖论，没有人能给出它的答案。但我们的确有一些想法。",
+      "note": "do 强调 have；费米悖论指外星文明存在的推测与未观察到证据之间的张力。",
       "vocabs": [
         {
-          "word": "Some versions of the paradox",
-          "meaning": "这个悖论的某些版本",
-          "example": "Some versions of the paradox use a simpler example than this one."
+          "word": "Fermi paradox",
+          "meaning": "费米悖论",
+          "example": "The Fermi paradox raises questions about life beyond Earth."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 124480,
-      "endMs": 126800,
-      "en": "would have expanded across much of the galaxy",
-      "zh": "早就扩展到银河系的很大一部分，",
-      "note": "much of 表示相当大一部分，并不等于全部；would have expanded 承接前一条的假设。",
+      "startMs": 215020,
+      "endMs": 221820,
+      "en": "Let's talk about filters. A filter in this context represents a barrier that is really hard for life to overcome.",
+      "zh": "让我们谈谈过滤器。这里的过滤器代表生命非常难以克服的一道障碍。",
+      "note": "filter 是“大过滤器”理论比喻，并非实际设备。",
       "vocabs": [
         {
-          "word": "across much of the galaxy",
-          "meaning": "遍及银河系的大部分区域",
-          "example": "The fictional fleet travels across much of the galaxy."
+          "word": "barrier",
+          "meaning": "障碍",
+          "example": "The language difference was a barrier."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 126800,
-      "endMs": 128080,
-      "en": "and left signs we could detect. Both are assumptions, not observations.",
-      "zh": "并留下我们能探测到的迹象。这两点都是假设，并非观测结果。",
-      "note": "A, not B 直接对照两种陈述性质；Both 回指「大范围扩展」和「留下可探测迹象」。",
+      "startMs": 222140,
+      "endMs": 224700,
+      "en": "They come in various degrees of scary.",
+      "zh": "它们有不同程度的可怕之处。",
+      "note": "come in 表示有不同种类或程度；scary 为原片口语修辞。",
       "vocabs": [
         {
-          "word": "assumptions, not observations",
-          "meaning": "是假设，并非观测结果",
-          "example": "The figures at the top of the worksheet are assumptions, not observations."
+          "word": "various",
+          "meaning": "各种的",
+          "example": "The tool comes in various sizes."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 128640,
-      "endMs": 130800,
-      "en": "How might we classify a hypothetical technological civilization?",
-      "zh": "我们可以怎样给一种假想的技术文明分类？",
-      "note": "hypothetical 表明研究对象是设想的；might 在设问中保留可能性，与「必然如此」相反。",
+      "startMs": 225040,
+      "endMs": 229360,
+      "en": "One, there are great filters, and we have passed them.",
+      "zh": "第一，存在大过滤器，而我们已经通过了它们。",
+      "note": "great filters 指可能阻碍生命发展到高度文明的关键障碍；属第一种假说。",
       "vocabs": [
         {
-          "word": "a hypothetical technological civilization",
-          "meaning": "一个假想的技术文明",
-          "example": "The book uses a hypothetical technological civilization to illustrate the scale."
+          "word": "great filters",
+          "meaning": "大过滤器",
+          "example": "Great filters are hypothetical evolutionary barriers."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 131439,
-      "endMs": 132960,
-      "en": "The Kardashev scale groups examples by the amount of energy they could use.",
-      "zh": "卡尔达肖夫指数按这些设想中的文明可使用的能量规模来分类。",
-      "note": "by 后接名词说明分类依据；the amount of 常搭配 energy 这样的不可数名词。",
+      "startMs": 229360,
+      "endMs": 233680,
+      "en": "Maybe it is way harder for complex life to develop than we think.",
+      "zh": "也许复杂生命的发展比我们认为的困难得多。",
+      "note": "way harder 为口语强化比较级。",
       "vocabs": [
         {
-          "word": "by the amount of energy",
-          "meaning": "按能量的多少",
-          "example": "The chart groups appliances by the amount of energy they use."
+          "word": "complex life",
+          "meaning": "复杂生命",
+          "example": "The conditions might support complex life."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 133520,
-      "endMs": 136719,
-      "en": "A Type I civilization is roughly one with",
-      "zh": "所谓 I 型文明，大致指那种",
-      "note": "roughly 修饰接下来的定义，表示不是精确界线；one 代替 a civilization。",
+      "startMs": 234020,
+      "endMs": 241140,
+      "en": "The process allowing life to begin hasn't yet been completely figured out, and the conditions required may be really complicated.",
+      "zh": "使生命得以起源的过程至今尚未被完全弄清，所需条件可能真的很复杂。",
+      "note": "figure out 意为弄清楚；宾语从句中的不确定性由原片明确。",
       "vocabs": [
         {
-          "word": "roughly",
-          "meaning": "大致；约略",
-          "example": "The walk takes roughly half an hour."
+          "word": "figured out",
+          "meaning": "弄明白；理解",
+          "example": "The cause has not been completely figured out."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 136719,
-      "endMs": 139200,
-      "en": "energy use on a planetary scale.",
-      "zh": "能够在行星尺度上使用能源的文明。",
-      "note": "on a ... scale 表示某事物所处的规模；只说明量级，不表示一套实施方法。",
+      "startMs": 241460,
+      "endMs": 248940,
+      "en": "Maybe in the past, the universe was way more hostile, and only recently have things cooled down to make complex life possible.",
+      "zh": "也许过去的宇宙要恶劣得多，只是到了较晚时期才逐渐冷却，使复杂生命成为可能。",
+      "note": "only recently 置于句首部分引出倒装；此处是宇宙时间尺度上的“最近”。",
       "vocabs": [
         {
-          "word": "on a planetary scale",
-          "meaning": "在行星尺度上",
-          "example": "The documentary examines seasonal patterns on a planetary scale."
+          "word": "hostile",
+          "meaning": "恶劣的；不利的",
+          "example": "Life can be limited by hostile conditions."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 139200,
-      "endMs": 143600,
-      "en": "Humanity is often placed below Type I in extensions of this scale,",
-      "zh": "在这一尺度的某些扩展版本中，人类通常被归在 I 型以下，",
-      "note": "placed 是被动语态的一部分，指按某套口径归类，不是预言人类的发展顺序。",
+      "startMs": 249200,
+      "endMs": 256880,
+      "en": "This would also mean that we may be unique, or at least one of the first, if not the first, civilization in the entire universe.",
+      "zh": "这也可能意味着我们是独一无二的，或者至少是整个宇宙最早的文明之一，甚至可能是第一个。",
+      "note": "if not the first 进一步强化可能性；仍是理论假设。",
       "vocabs": [
         {
-          "word": "placed below Type I",
-          "meaning": "被归在 I 型以下",
-          "example": "In the worksheet, the fictional civilization is placed below Type I."
+          "word": "unique",
+          "meaning": "独一无二的",
+          "example": "Each situation is unique."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 143680,
-      "endMs": 145840,
-      "en": "but an exact score depends on the convention.",
-      "zh": "不过，精确分值取决于采用哪种计分约定。",
-      "note": "convention 指人们约定的口径或规则；不同约定可能得出不同数字。",
+      "startMs": 256880,
+      "endMs": 261020,
+      "en": "Two, there are great filters and they are ahead of us.",
+      "zh": "第二，存在大过滤器，而它们在前方等待我们。",
+      "note": "ahead of us 比喻未来可能遭遇的阻碍。",
       "vocabs": [
         {
-          "word": "depends on the convention",
-          "meaning": "取决于采用的约定",
-          "example": "Whether the ground floor is called Level 1 depends on the convention."
+          "word": "ahead of us",
+          "meaning": "在我们前方",
+          "example": "There is a difficult task ahead of us."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 145840,
-      "endMs": 147280,
-      "en": "The scale does not tell us when or whether we will reach Type I.",
-      "zh": "这套尺度并不能告诉我们，人类何时能达到 I 型，甚至能不能达到。",
-      "note": "when 问时间，whether 问会不会发生；把两者并列，可以避免默认这件事必会发生。",
+      "startMs": 261600,
+      "endMs": 263520,
+      "en": "This one would be really, really bad.",
+      "zh": "这一种情况会真的非常非常糟糕。",
+      "note": "重复 really 强化作者评价。",
       "vocabs": [
         {
-          "word": "when or whether",
-          "meaning": "何时；以及是否",
-          "example": "We don't know when or whether the gallery will reopen."
+          "word": "really",
+          "meaning": "确实；非常",
+          "example": "The issue is really difficult."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 147919,
-      "endMs": 151359,
-      "en": "A Type II civilization would use energy on the scale of",
-      "zh": "所谓 II 型文明，能量使用规模将相当于",
-      "note": "of 后接比较的参照；would 标出这是假想分类，参照物在下一条。",
+      "startMs": 263920,
+      "endMs": 271400,
+      "en": "Maybe life on our level exists everywhere in the universe, but it gets destroyed when it reaches a certain point, a point that lies ahead of us.",
+      "zh": "也许与我们同等水平的生命遍布宇宙，但它们发展到某个阶段就会被毁灭，而那个阶段在我们前方。",
+      "note": "on our level 表示处于相当发展程度；原片是假想大过滤器。",
       "vocabs": [
         {
-          "word": "on the scale of",
-          "meaning": "在与……相当的规模上",
-          "example": "The repair was not on the scale of a full renovation."
+          "word": "a certain point",
+          "meaning": "某个特定阶段",
+          "example": "At a certain point, the process stops."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 151359,
-      "endMs": 153519,
-      "en": "its own star.",
-      "zh": "它自己所在恒星的量级。",
-      "note": "own 强调属于这个设想中的文明，its 的先行词是上条的 Type II civilization。",
+      "startMs": 272140,
+      "endMs": 277460,
+      "en": "For example, awesome future technology exists, but when activated, it destroys the planet.",
+      "zh": "例如，某种惊人的未来技术存在，但一经激活，它就会毁灭这颗行星。",
+      "note": "when activated 为条件状语省略；这是纯科幻假想，没有描述实际可实施技术。",
       "vocabs": [
         {
-          "word": "its own star",
-          "meaning": "它自己的恒星",
-          "example": "In the story, each world has its own star."
+          "word": "activated",
+          "meaning": "被激活的",
+          "example": "The feature is activated by a setting."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 153519,
-      "endMs": 154959,
-      "en": "That is a thought experiment, not a demonstrated capability.",
-      "zh": "这是思想实验，不是已经证实的能力。",
-      "note": "demonstrated 描述已展现并得到验证的能力；在这里这项说法恰恰被否定。",
+      "startMs": 277860,
+      "endMs": 284600,
+      "en": "The last words of every advanced civilization would be, this new device will solve all of our problems once I push this button.",
+      "zh": "每个先进文明最后的话或许会是：“只要我按下这个按钮，这台新设备就能解决我们所有的问题。”",
+      "note": "这是原片用虚构对话讽刺技术盲目乐观；并非真实人物视角或武器操作指导。",
       "vocabs": [
         {
-          "word": "not a demonstrated capability",
-          "meaning": "不是已经证实的能力",
-          "example": "The sketch shows a design idea, not a demonstrated capability."
+          "word": "device",
+          "meaning": "设备；装置",
+          "example": "The device measures temperature."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 155000,
-      "endMs": 159740,
-      "en": "A Dyson sphere or swarm is one speculative idea",
-      "zh": "戴森球或戴森群是一种尚属推测的构想，",
-      "note": "speculative 强调尚缺实证；用途在下一条补全。",
+      "startMs": 284600,
+      "endMs": 289800,
+      "en": "If this is true, then we are closer to the end than the beginning of human existence.",
+      "zh": "如果这是真的，那么我们距离人类存在的终点比起点更近。",
+      "note": "if 明确是假设；比较级 closer to...than... 表示与两个时间点的相对距离。",
       "vocabs": [
         {
-          "word": "one speculative idea",
-          "meaning": "一种推测性构想",
-          "example": "The essay discusses one speculative idea."
+          "word": "existence",
+          "meaning": "存在；生存",
+          "example": "The species has a long history of existence."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 159740,
-      "endMs": 164759,
-      "en": "for collecting energy around a star.",
-      "zh": "设想从恒星周围收集能量。",
-      "note": "for 后用动名词说明构想的用途，不表示已有实现方式。",
+      "startMs": 290160,
+      "endMs": 300260,
+      "en": "Or maybe there is an ancient Type III civilization that monitors the universe, and once a civilization is advanced enough, it gets eliminated in an instant.",
+      "zh": "或者，也许存在一个监视宇宙的古老三级文明，而当某个文明足够先进，就瞬间被消灭。",
+      "note": "纯粹的科幻假设，不是对真实外星或人类攻击的证据。",
       "vocabs": [
         {
-          "word": "collecting energy around a star",
-          "meaning": "从恒星周围收集能量",
-          "example": "The novel imagines collecting energy around a star."
+          "word": "in an instant",
+          "meaning": "一瞬间",
+          "example": "The image appeared in an instant."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 164759,
-      "endMs": 169800,
-      "en": "Type III describes energy use across a galaxy.",
-      "zh": "III 型文明描述的是在整个星系尺度上利用能量。",
-      "note": "across 强调横跨一定范围；这里描述的是分类标准，不是已知文明。",
+      "startMs": 300740,
+      "endMs": 304960,
+      "en": "Maybe there is something out there that it would be better not to discover.",
+      "zh": "也许外面有一些我们最好不要发现的东西。",
+      "note": "would be better not to 为条件性评价，指科幻假设中的未知因素。",
       "vocabs": [
         {
-          "word": "energy use across a galaxy",
-          "meaning": "整个星系尺度上的能量利用",
-          "example": "The diagram illustrates what energy use across a galaxy might mean."
+          "word": "out there",
+          "meaning": "在外面；在远方",
+          "example": "There may be countless stars out there."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 169800,
-      "endMs": 174400,
-      "en": "Nothing like such a civilization has been confirmed.",
-      "zh": "目前没有任何这样的文明得到证实。",
-      "note": "现在完成时的被动形式说明到目前为止的核实状态；没有证实不等于证明不存在。",
+      "startMs": 305480,
+      "endMs": 307240,
+      "en": "There is no way for us to know.",
+      "zh": "我们无从得知。",
+      "note": "no way for us to 表示没有办法做到；作者强调未知。",
       "vocabs": [
         {
-          "word": "has been confirmed",
-          "meaning": "已得到证实",
-          "example": "Only one entry has been confirmed."
+          "word": "no way",
+          "meaning": "没有办法",
+          "example": "There is no way to know without evidence."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 174400,
-      "endMs": 178400,
-      "en": "Whether we could see one would depend on what it did",
-      "zh": "我们能不能看到这类文明，要看它们会做什么，",
-      "note": "whether 引出主语从句；one 回指此类假想文明。",
+      "startMs": 307480,
+      "endMs": 310140,
+      "en": "One final thought, maybe we're alone.",
+      "zh": "最后一个想法，也许我们是孤独的。",
+      "note": "final thought 引出结尾的假设。",
       "vocabs": [
         {
-          "word": "Whether we could see one",
-          "meaning": "我们能否看到其中一个",
-          "example": "Whether we could see one depended on the weather."
+          "word": "alone",
+          "meaning": "独自；孤独",
+          "example": "The probe travels alone."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 178400,
-      "endMs": 182160,
-      "en": "and whether its activity left signs we could measure.",
-      "zh": "以及它们的活动是否留下了我们能测到的迹象。",
-      "note": "signs 后省略了关系代词 that；可测性取决于具体信号与观测条件。",
+      "startMs": 310680,
+      "endMs": 314460,
+      "en": "Right now, we have no evidence that there's any life besides us.",
+      "zh": "就当时而言，我们没有证据表明除我们之外还有其他生命。",
+      "note": "right now 指 2015 年原片发表时；无证据不等于证明不存在。",
       "vocabs": [
         {
-          "word": "left signs we could measure",
-          "meaning": "留下我们能测到的迹象",
-          "example": "The team checked whether the event left signs we could measure."
+          "word": "evidence",
+          "meaning": "证据",
+          "example": "We need evidence to support the claim."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 182160,
-      "endMs": 187799,
-      "en": "Some thought experiments assume that interstellar journeys would gradually spread.",
-      "zh": "有些思想实验假设，星际旅行会逐步扩展到更多地方。",
-      "note": "interstellar 表示恒星之间；assume 提醒这是模型前提而非事实。",
+      "startMs": 314600,
+      "endMs": 318380,
+      "en": "Nothing. The universe appears to be empty and dead.",
+      "zh": "什么都没有。宇宙看起来空空荡荡、毫无生气。",
+      "note": "appears to be 表示呈现的表象，不是定论。",
       "vocabs": [
         {
-          "word": "interstellar journeys",
-          "meaning": "星际旅行",
-          "example": "The novel follows several interstellar journeys."
+          "word": "appears",
+          "meaning": "看起来",
+          "example": "The region appears to be empty."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 187799,
-      "endMs": 193159,
-      "en": "Under their assumptions, expansion might occupy only a fraction",
-      "zh": "在这些假设下，扩展所需时间可能只占",
-      "note": "under 引出适用前提；fraction 的具体参照接下一条。",
+      "startMs": 318880,
+      "endMs": 321700,
+      "en": "No one's sending us messages, no one answering our calls.",
+      "zh": "没人给我们发送消息，也没人回应我们的呼叫。",
+      "note": "后一个分句省略 is；原片说的是当时未获确认的外星通信。",
       "vocabs": [
         {
-          "word": "Under their assumptions",
-          "meaning": "按它们的假设",
-          "example": "Under their assumptions, the results remain comparable."
+          "word": "answering",
+          "meaning": "回应",
+          "example": "No one was answering the phone."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 193159,
-      "endMs": 197359,
-      "en": "of the Milky Way's lifetime. That is not a prediction of an actual timeline.",
-      "zh": "银河系寿命的一小部分。这并不是对真实时间线的预测。",
-      "note": "actual 与模型中的设想形成对照；prediction 指对将来会发生什么的判断。",
+      "startMs": 322100,
+      "endMs": 327780,
+      "en": "We may be completely alone, trapped on a tiny moist mud ball in an eternal universe.",
+      "zh": "我们可能完全孤独，被困在永恒宇宙中一颗微小潮湿的泥球上。",
+      "note": "mud ball 比喻地球；eternal 是原片哲学修辞，不是宇宙永恒性的证明。",
       "vocabs": [
         {
-          "word": "not a prediction of an actual timeline",
-          "meaning": "不是对实际时间线的预测",
-          "example": "The diagram is not a prediction of an actual timeline."
+          "word": "trapped",
+          "meaning": "被困",
+          "example": "The vehicle was trapped in the snow."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 197359,
-      "endMs": 201000,
-      "en": "Nor do we know how many planets support life",
-      "zh": "我们也不知道有多少颗行星能够支持生命，",
-      "note": "how many 引导间接问句，使用陈述语序；此处没有给出数量估计。",
+      "startMs": 328340,
+      "endMs": 332180,
+      "en": "Does that thought scare you? If it does, you're having the correct emotional reaction.",
+      "zh": "这个想法让你害怕吗？如果有，那你的情绪反应就是正确的。",
+      "note": "correct emotional reaction 为原片情绪化评论，不代表所有人的反应都有对错。",
       "vocabs": [
         {
-          "word": "how many planets support life",
-          "meaning": "有多少颗行星能够支持生命",
-          "example": "The lecture asks how many planets support life."
+          "word": "emotional reaction",
+          "meaning": "情绪反应",
+          "example": "People may have different emotional reactions."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 201000,
-      "endMs": 204879,
-      "en": "or how often life becomes technologically detectable.",
-      "zh": "也不清楚生命有多大可能发展到能凭技术活动被探测的程度。",
-      "note": "detectable 表示有可能被探测；此处限定在技术活动产生可观测迹象，不等于已探测到生命。",
+      "startMs": 332540,
+      "endMs": 339580,
+      "en": "If we let life on this planet die, perhaps there will be no life left in the universe. Life will be gone, maybe forever.",
+      "zh": "如果我们让这个星球的生命消亡，也许宇宙中就再也没有生命。生命会消失，或许永远消失。",
+      "note": "perhaps 与 maybe 限定假设；作者呼吁珍视生态及生命，而非事实预言。",
       "vocabs": [
         {
-          "word": "technologically detectable",
-          "meaning": "能凭技术活动被探测到的",
-          "example": "The study asks what might make a civilization technologically detectable."
+          "word": "perhaps",
+          "meaning": "也许",
+          "example": "Perhaps more evidence will emerge."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 204879,
-      "endMs": 211480,
-      "en": "These uncertainties sit at the heart of the Fermi paradox.",
-      "zh": "这些不确定性正处在费米悖论的核心。",
-      "note": "at the heart of 用身体部位比喻最中心、最重要的位置。",
+      "startMs": 340020,
+      "endMs": 347300,
+      "en": "If this is the case, we just have to venture to the stars and become the first Type III civilization to keep the delicate flame of life existing",
+      "zh": "如果情况如此，我们就得前往群星，成为第一个三级文明，让生命那脆弱的火焰得以延续，",
+      "note": "venture 指冒险探索；这是未来愿景，flame of life 为珍视生命的比喻。",
       "vocabs": [
         {
-          "word": "sit at the heart of",
-          "meaning": "处于……的核心",
-          "example": "Questions of cost sit at the heart of the discussion."
+          "word": "venture",
+          "meaning": "冒险前往",
+          "example": "The explorers ventured into unfamiliar territory."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 211480,
-      "endMs": 216720,
-      "en": "The Great Filter is one way of organizing the possibilities.",
-      "zh": "大过滤器假说是梳理各种可能性的一种方式。",
-      "note": "one way of 后接 -ing，表示只是众多思考方式中的一种。",
+      "startMs": 347300,
+      "endMs": 352300,
+      "en": "and to spread it until the universe breathes its final breath and vanishes into oblivion.",
+      "zh": "并传播它，直至宇宙吐出最后一口气、消失于遗忘之中。",
+      "note": "breathe its final breath 为拟人化语言；原片未证明宇宙未来结局。",
       "vocabs": [
         {
-          "word": "one way of organizing the possibilities",
-          "meaning": "梳理各种可能性的一种方式",
-          "example": "Sorting the cards by color is one way of organizing the possibilities."
+          "word": "vanishes",
+          "meaning": "消失",
+          "example": "The signal gradually vanishes."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 216720,
-      "endMs": 221320,
-      "en": "A filter means a transition that life has difficulty getting past",
-      "zh": "所谓过滤器，是指生命很难跨过的某个转变，",
-      "note": "have difficulty 后可直接接 -ing；get past 在这里比喻跨越一道关卡。",
+      "startMs": 352320,
+      "endMs": 356500,
+      "en": "The universe is too beautiful not to be experienced by someone.",
+      "zh": "宇宙太美了，不该没有人去体验它。",
+      "note": "too...not to 为双重否定结构，表达值得被体验。",
       "vocabs": [
         {
-          "word": "has difficulty getting past",
-          "meaning": "难以跨过",
-          "example": "The team has difficulty getting past the first round."
+          "word": "experienced",
+          "meaning": "体验过的；被体验",
+          "example": "The landscape is best experienced in person."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 221320,
-      "endMs": 227760,
-      "en": "on a proposed path toward becoming detectable.",
-      "zh": "它位于一条假设的路径上，这条路径通向生命能够被探测到的阶段。",
-      "note": "proposed 用作定语，说明这条路径是提出的设想，而不是已经证实的必经路线。",
+      "startMs": 358260,
+      "endMs": 360900,
+      "en": "This video was made possible by your support.",
+      "zh": "这段视频能够制作完成，多亏你们的支持。",
+      "note": "made possible by 指得益于；原片历史口播。",
       "vocabs": [
         {
-          "word": "on a proposed path",
-          "meaning": "在一条假设的路径上",
-          "example": "The map places the bridge on a proposed path."
+          "word": "made possible by",
+          "meaning": "因……得以实现",
+          "example": "The exhibition was made possible by public support."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 227760,
-      "endMs": 232719,
-      "en": "One hypothesis is that the hardest transitions are behind us.",
-      "zh": "一种假说认为，最艰难的转变已经被我们跨过去了。",
-      "note": "behind us 在此比喻事情已经历过，不是说它们位于我们身后。",
+      "startMs": 361940,
+      "endMs": 369520,
+      "en": "It takes at least 200 hours to make one of our videos, and thanks to your contributions on Patreon, we are slowly able to do more and more of them.",
+      "zh": "制作我们的一段视频至少需要二百小时，多亏你们在 Patreon 上的支持，我们才能逐渐制作越来越多的视频。",
+      "note": "thanks to 表示多亏；时数为原片团队 2015 年自述。",
       "vocabs": [
         {
-          "word": "are behind us",
-          "meaning": "已经成为过去",
-          "example": "We hope the hardest weeks are behind us."
+          "word": "contributions",
+          "meaning": "贡献；支持",
+          "example": "The project benefited from contributions."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 232719,
-      "endMs": 237000,
-      "en": "Perhaps the origin of life or the rise of complex life is rare.",
-      "zh": "也许生命的起源，或复杂生命的出现，本身就很罕见。",
-      "note": "origin 指起点或形成过程；perhaps 表明这里是尚未证实的推测。",
+      "startMs": 369520,
+      "endMs": 375420,
+      "en": "If you want to help us out and get your own personal bird, for example, check out the Patreon page.",
+      "zh": "例如，如果你想支持我们并获得自己专属的小鸟，可以看看 Patreon 页面。",
+      "note": "help someone out 指帮忙；原片当时的宣传邀请，不是现在的购买承诺。",
       "vocabs": [
         {
-          "word": "the origin of life",
-          "meaning": "生命的起源",
-          "example": "The lecture introduced questions about the origin of life."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 237000,
-      "endMs": 240579,
-      "en": "The conditions needed for these transitions are not fully understood.",
-      "zh": "这些转变需要哪些条件，我们还没有完全弄清。",
-      "note": "not fully 说的是理解不完整，并非完全没有认识。",
-      "vocabs": [
-        {
-          "word": "are not fully understood",
-          "meaning": "尚未得到充分理解",
-          "example": "The causes of the local fog are not fully understood."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 240579,
-      "endMs": 245739,
-      "en": "The universe's environments have also changed over time.",
-      "zh": "宇宙中的环境也随时间发生了变化。",
-      "note": "over time 表示经过一段时间；现在完成时把过去的变化与现在联系起来。",
-      "vocabs": [
-        {
-          "word": "have also changed over time",
-          "meaning": "也随时间发生了变化",
-          "example": "The town's street names have also changed over time."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 245739,
-      "endMs": 249739,
-      "en": "This might matter for habitability, but does not yield a known schedule for life.",
-      "zh": "这可能会影响环境是否适宜生命存在，但并不能据此确定生命出现的时间表。",
-      "note": "yield 在这里是“得出”，不是“屈服”；前面的 might 也只表示可能影响。",
-      "vocabs": [
-        {
-          "word": "does not yield a known schedule",
-          "meaning": "并不能得出确定的时间表",
-          "example": "The survey does not yield a known schedule for the repairs."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 249739,
-      "endMs": 253920,
-      "en": "If early transitions are rare, technological societies might be rare as well.",
-      "zh": "如果早期的转变罕见，那么拥有技术的社会也可能很罕见。",
-      "note": "might 与句首 if 配合保留条件性；as well 表示追加一种可能同样罕见的情况。",
-      "vocabs": [
-        {
-          "word": "might be rare as well",
-          "meaning": "也可能很罕见",
-          "example": "If the trail stays flooded, visitors might be rare as well."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 253920,
-      "endMs": 259500,
-      "en": "Another hypothesis puts a difficult transition later in the story.",
-      "zh": "还有一种假说认为，难以跨过的转变出现在演化历程的后段。",
-      "note": "story 在这里比喻发展历程；later 只表达相对先后，不给出具体时间。",
-      "vocabs": [
-        {
-          "word": "later in the story",
-          "meaning": "在这一历程的后段",
-          "example": "The reader meets the second family later in the story."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 259500,
-      "endMs": 264400,
-      "en": "It asks whether societies often fail to remain observable over long periods.",
-      "zh": "它问的是，文明是否往往难以在漫长的时间里一直被观测到。",
-      "note": "remain 后接形容词，表示状态持续；whether 引出开放问题，并不预设答案。",
-      "vocabs": [
-        {
-          "word": "remain observable",
-          "meaning": "保持可被观测、仍能被观测到",
-          "example": "The markings remain observable even in dim light."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 264400,
-      "endMs": 268120,
-      "en": "That might occur even if technological life were to arise many times.",
-      "zh": "即使能够发展技术的生命曾多次出现，这种情况也可能发生。",
-      "note": "if … were to 表示假设；even if 表明即使该条件成立，前面的可能性仍不排除。",
-      "vocabs": [
-        {
-          "word": "were to arise",
-          "meaning": "假如出现",
-          "example": "If a delay were to arise, we would contact the venue."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 268120,
-      "endMs": 273500,
-      "en": "This idea does not establish which factors would matter",
-      "zh": "这个想法不能说明哪些因素会起作用，",
-      "note": "matter 作动词表示重要或有影响；which 从句是 establish 的宾语之一。",
-      "vocabs": [
-        {
-          "word": "which factors would matter",
-          "meaning": "哪些因素会有影响",
-          "example": "The trial helped us see which factors would matter most."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 273500,
-      "endMs": 278080,
-      "en": "or how common they would be.",
-      "zh": "……也不能说明这些因素会有多常见。",
-      "note": "how 修饰形容词 common；间接疑问用陈述语序，they 指上一条的因素。",
-      "vocabs": [
-        {
-          "word": "how common they would be",
-          "meaning": "它们会有多常见",
-          "example": "The first survey did not tell us how common they would be in smaller towns."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 278080,
-      "endMs": 281920,
-      "en": "No observation tells us that a single later transition",
-      "zh": "没有任何观测表明，文明发展后期的某一个转变……",
-      "note": "single 突出只讨论一个转变；that 从句到下一条才说完。",
-      "vocabs": [
-        {
-          "word": "a single later transition",
-          "meaning": "后期的某一个转变",
-          "example": "The paper asks whether a single later transition can explain the pattern."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 281920,
-      "endMs": 285879,
-      "en": "must affect all civilizations in the same way.",
-      "zh": "……一定会以同样的方式影响所有文明。",
-      "note": "in 引出方式；must 在这里表示必然，但整句被上一条的 No observation 限定。",
-      "vocabs": [
-        {
-          "word": "in the same way",
-          "meaning": "以相同的方式",
-          "example": "Not everyone responds to a change in the same way."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 285879,
-      "endMs": 290200,
-      "en": "It is not a prediction of humanity's future.",
-      "zh": "这不是对人类未来的预测。",
-      "note": "prediction 指对结果的预测；句中的 not 明确把设想和预测分开。",
-      "vocabs": [
-        {
-          "word": "a prediction of humanity's future",
-          "meaning": "对人类未来的预测",
-          "example": "The story is a thought experiment, not a prediction of humanity's future."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 290200,
-      "endMs": 294400,
-      "en": "The film also considers fictional scenarios involving older civilizations.",
-      "zh": "影片也考虑了涉及较早出现的文明的一些虚构情景。",
-      "note": "fictional 指为叙事或思想实验虚构；并不表示有观测证据。",
-      "vocabs": [
-        {
-          "word": "fictional scenarios",
-          "meaning": "虚构的情景",
-          "example": "The quiz uses fictional scenarios to introduce the topic."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 294400,
-      "endMs": 299879,
-      "en": "Such scenarios depend on assumptions about behavior for which we have no evidence.",
-      "zh": "这些情景依赖一些关于行为的假设，而我们没有证据支持这些假设。",
-      "note": "for which 是把介词放在关系词前的书面结构，对应 we have no evidence for …。",
-      "vocabs": [
-        {
-          "word": "for which we have no evidence",
-          "meaning": "我们没有证据支持的",
-          "example": "The article lists several claims for which we have no evidence."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 299879,
-      "endMs": 304480,
-      "en": "Lack of a detection does not favor them over simpler explanations by itself.",
-      "zh": "单凭没探测到信号，并不能说这些情景比更简单的解释更站得住脚。",
-      "note": "favor A over B 表示更支持 A；by itself 限定单凭这一点不足以下判断。",
-      "vocabs": [
-        {
-          "word": "over simpler explanations",
-          "meaning": "相较于更简单的解释",
-          "example": "The new information did not favor the more complex theory over simpler explanations."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 304480,
-      "endMs": 309759,
-      "en": "A final possibility is simply that",
-      "zh": "最后一种可能性就很简单：",
-      "note": "final 说明这是本段列举的最后一个选项；that 引出的内容留到下一条。",
-      "vocabs": [
-        {
-          "word": "a final possibility",
-          "meaning": "最后一种可能性",
-          "example": "A final possibility is that the missing file was never saved."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 309759,
-      "endMs": 310000,
-      "en": "we are alone in the region we can observe.",
-      "zh": "在我们能观测到的范围内，只有我们。",
-      "note": "we can observe 修饰 region，省略了关系词；范围仅限可观测区域，并仍属上一条的可能性。",
-      "vocabs": [
-        {
-          "word": "in the region we can observe",
-          "meaning": "在我们能够观测的区域内",
-          "example": "The instrument found several bright objects in the region we can observe."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 310000,
-      "endMs": 315000,
-      "en": "So far, there is no confirmed evidence of life beyond Earth.",
-      "zh": "迄今为止，还没有得到证实的地外生命证据。",
-      "note": "confirmed 修饰 evidence；So far 将结论限于截至目前的证据。",
-      "vocabs": [
-        {
-          "word": "no confirmed evidence of life beyond Earth",
-          "meaning": "没有得到证实的地外生命证据",
-          "example": "The report describes why there is no confirmed evidence of life beyond Earth."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 315000,
-      "endMs": 316000,
-      "en": "That is a statement about what we have detected,",
-      "zh": "这说的是我们到目前为止探测到了什么，",
-      "note": "what 从句作 about 的宾语；现在完成时把过去的观察与当前认识联系起来。",
-      "vocabs": [
-        {
-          "word": "what we have detected",
-          "meaning": "我们已经探测到的事物",
-          "example": "The chart summarizes what we have detected."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 316000,
-      "endMs": 319000,
-      "en": "not proof that the universe is empty.",
-      "zh": "并不能证明宇宙中没有其他生命。",
-      "note": "not proof 否定推论的效力，不是否定前面的未探测到；empty 在此语境指没有生命。",
-      "vocabs": [
-        {
-          "word": "not proof that the universe is empty",
-          "meaning": "并非宇宙空无其他生命的证明",
-          "example": "Silence is not proof that nobody is listening."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 319000,
-      "endMs": 322000,
-      "en": "We have not confirmed a signal from an extraterrestrial civilization.",
-      "zh": "我们还没有确认收到过来自地外文明的信号。",
-      "note": "from 表示信号的来源；have not confirmed 强调尚未确认归属。",
-      "vocabs": [
-        {
-          "word": "a signal from an extraterrestrial civilization",
-          "meaning": "来自地外文明的信号",
-          "example": "The story opens with a signal from an extraterrestrial civilization."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 322000,
-      "endMs": 328000,
-      "en": "We could be alone, but current evidence does not settle the question.",
-      "zh": "我们有可能是孤独的；现有证据还不能为这个问题下定论。",
-      "note": "settle the question 表示解决争议或疑问；could be 表示可能，而非已确证。",
-      "vocabs": [
-        {
-          "word": "current evidence does not settle the question",
-          "meaning": "现有证据无法给这个问题下定论",
-          "example": "The current evidence does not settle the question."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 328000,
-      "endMs": 330000,
-      "en": "The film asks how that possibility makes us feel.",
-      "zh": "本片想问，想到这种可能，你会有什么感受？",
-      "note": "make 加宾语加动词原形；that possibility 回指可能只有人类所知的生命这一设想。",
-      "vocabs": [
-        {
-          "word": "how that possibility makes us feel",
-          "meaning": "这种可能性让我们感受如何",
-          "example": "The poem asks how that possibility makes us feel."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 330000,
-      "endMs": 333000,
-      "en": "Different people will respond in different ways.",
-      "zh": "不同的人对此会有不同的反应。",
-      "note": "respond 在此指感受或反应，不限于开口回答。",
-      "vocabs": [
-        {
-          "word": "respond in different ways",
-          "meaning": "作出各不相同的反应",
-          "example": "Listeners may respond in different ways."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 333000,
-      "endMs": 338000,
-      "en": "What we know is that Earth is the only world confirmed to host life.",
-      "zh": "我们知道的是，地球是唯一确认有生命存在的星球。",
-      "note": "confirmed to host 是后置修饰；confirmed 限定的是已确定存在生命的范围。",
-      "vocabs": [
-        {
-          "word": "the only world confirmed to host life",
-          "meaning": "唯一确认有生命存在的星球",
-          "example": "The panel describes Earth as the only world confirmed to host life."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 338000,
-      "endMs": 340000,
-      "en": "That makes the life we know about worth protecting.",
-      "zh": "这也让我们已知的生命值得珍惜和保护。",
-      "note": "worth 后接动名词；the life we know about 指目前已知的生命。",
-      "vocabs": [
-        {
-          "word": "worth protecting",
-          "meaning": "值得保护",
-          "example": "This quiet wetland is worth protecting."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 340000,
-      "endMs": 345000,
-      "en": "The film imagines a future in which humanity ventures to other stars.",
-      "zh": "本片想象了一个人类走向其他恒星的未来。",
-      "note": "venture 表示走出熟悉范围去探索；in which 将其放进想象的未来场景。",
-      "vocabs": [
-        {
-          "word": "humanity ventures to other stars",
-          "meaning": "人类踏上前往其他恒星的旅程",
-          "example": "The story imagines a future in which humanity ventures to other stars."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 345000,
-      "endMs": 350000,
-      "en": "That is an aspiration rather than a prediction.",
-      "zh": "那是一个愿景，而不是预测。",
-      "note": "rather than 明确区别想达成的目标和有依据的预测。",
-      "vocabs": [
-        {
-          "word": "an aspiration rather than a prediction",
-          "meaning": "一种愿景而不是预测",
-          "example": "The drawing is an aspiration rather than a prediction."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 350000,
-      "endMs": 352000,
-      "en": "We do not know whether we will ever reach that future.",
-      "zh": "我们不知道是否终有一天能走到那样的未来。",
-      "note": "ever 表示在未来任何时候是否会发生；whether 不预设答案。",
-      "vocabs": [
-        {
-          "word": "whether we will ever reach that future",
-          "meaning": "我们是否终有一天能走到那样的未来",
-          "example": "Nobody knows whether we will ever reach that future."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 352000,
-      "endMs": 357000,
-      "en": "The universe is too beautiful not to be experienced by someone.",
-      "zh": "宇宙如此美丽，若没有谁能亲身感受，实在太可惜。",
-      "note": "too … not to … 表示强烈的价值判断；这是影片的感慨，不是科学结论。",
-      "vocabs": [
-        {
-          "word": "too beautiful not to be experienced",
-          "meaning": "美得值得被亲身感受",
-          "example": "The valley is too beautiful not to be experienced in person."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 358000,
-      "endMs": 361000,
-      "en": "The video originally credited viewer support.",
-      "zh": "原版视频曾感谢观众的支持。",
-      "note": "originally 限定到原片当时；credit 在这里指认可别人的贡献。",
-      "vocabs": [
-        {
-          "word": "originally credited viewer support",
-          "meaning": "原版曾对观众支持表示致谢",
-          "example": "The short film originally credited viewer support."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 361000,
-      "endMs": 365000,
-      "en": "The creators said their videos took substantial time to make,",
-      "zh": "创作者表示，制作这些视频需要花相当多的时间，",
-      "note": "take 加时间表示耗时；substantial 不是精确工时。",
-      "vocabs": [
-        {
-          "word": "took substantial time to make",
-          "meaning": "制作需要相当多的时间",
-          "example": "The illustrations took substantial time to make."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 365000,
-      "endMs": 370000,
-      "en": "and acknowledged support from viewers on Patreon.",
-      "zh": "并对在 Patreon 上提供支持的观众表示感谢。",
-      "note": "acknowledge 是承认或致谢；这是对原片致谢的历史转述，并非当前的支持请求。",
-      "vocabs": [
-        {
-          "word": "acknowledged support from viewers on Patreon",
-          "meaning": "对 Patreon 观众的支持表示感谢",
-          "example": "The recording acknowledged support from viewers on Patreon."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 370000,
-      "endMs": 376000,
-      "en": "These thanks appeared in the original credits.",
-      "zh": "这些致谢出现在原版片尾。",
-      "note": "credits 是节目末尾记载贡献者的名单或文字；original 限定为初版。",
-      "vocabs": [
-        {
-          "word": "appeared in the original credits",
-          "meaning": "出现在原版片尾致谢中",
-          "example": "The illustrators' names appeared in the original credits."
+          "word": "help us out",
+          "meaning": "帮我们一把",
+          "example": "Could you help us out with the work?"
         }
       ]
     }
