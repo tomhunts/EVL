@@ -7,945 +7,825 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3919,
-      "en": "Living things seem fundamentally different from nonliving matter. What makes the difference?",
-      "zh": "【科学与哲学整理】生物似乎和非生命物质有根本区别。究竟是什么让它们不一样？",
-      "note": "fundamentally 强调区别触及根本；seem 表示看起来如此，引出问题而非给出定义。",
+      "endMs": 3960,
+      "en": "Life is fundamentally different from dead stuff, or is it?",
+      "zh": "生命与无生命的东西有根本区别，还是说其实并没有？",
+      "note": "反问 or is it? 对前面判断提出怀疑。",
       "vocabs": [
         {
-          "word": "fundamentally different from",
-          "meaning": "与……有根本区别",
-          "example": "The two proposals are fundamentally different from each other."
+          "word": "fundamentally",
+          "meaning": "从根本上",
+          "example": "The two approaches differ fundamentally."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 4419,
-      "endMs": 11040,
-      "en": "Erwin Schrödinger emphasized how living systems maintain organization",
-      "zh": "埃尔温·薛定谔强调，生命系统会维持自身的有序结构，",
-      "note": "organization 指各部分有组织地配合，不是某个团体或机构。",
+      "startMs": 4500,
+      "endMs": 12080,
+      "en": "Physicist Erwin Schrödinger defined life this way: living things avoid decay into disorder and equilibrium.",
+      "zh": "物理学家埃尔温·薛定谔这样定义生命：生物避免衰变成无序和平衡状态。",
+      "note": "这里的 equilibrium 指热力学平衡；生物通过与环境交换物质和能量维持非平衡状态。",
       "vocabs": [
         {
-          "word": "living systems maintain organization",
-          "meaning": "生命系统保持自身组织结构",
-          "example": "The lecture asks how living systems maintain organization."
+          "word": "equilibrium",
+          "meaning": "平衡状态",
+          "example": "The system approaches equilibrium."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 11640,
-      "endMs": 12839,
-      "en": "rather than simply settling into equilibrium.",
-      "zh": "而不是任由自己趋于平衡。",
-      "note": "settle into 描述逐渐进入一种状态；这里的平衡是物理语境，不是日常说的公平。",
+      "startMs": 12760,
+      "endMs": 17340,
+      "en": "What does this mean? Let's pretend that your download folder is the universe.",
+      "zh": "这是什么意思？假设你的下载文件夹就是宇宙。",
+      "note": "pretend that 引出设想而非事实。",
       "vocabs": [
         {
-          "word": "settling into equilibrium",
-          "meaning": "逐渐趋于平衡",
-          "example": "The demonstration shows the system slowly settling into equilibrium."
+          "word": "pretend",
+          "meaning": "假设；假装",
+          "example": "Let's pretend we are on Mars."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 12839,
-      "endMs": 14359,
-      "en": "What does this mean?",
-      "zh": "这是什么意思？",
-      "note": "this 回指刚提到的区别，整句常用来承接解释。",
+      "startMs": 17820,
+      "endMs": 21140,
+      "en": "It started orderly and got more and more chaotic over time.",
+      "zh": "它起初井井有条，随着时间推移变得越来越混乱。",
+      "note": "more and more 表示程度逐渐加深。",
       "vocabs": [
         {
-          "word": "What does this mean",
-          "meaning": "这是什么意思",
-          "example": "What does this mean for the schedule?"
+          "word": "chaotic",
+          "meaning": "混乱的",
+          "example": "The room became chaotic."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 14359,
-      "endMs": 21019,
-      "en": "Imagine a download folder growing disorganized as more files are added.",
-      "zh": "想象一个下载文件夹：文件越添越多，里面就变得越来越乱。",
-      "note": "grow 加形容词表示逐渐变化；文件变乱只是一个熟悉的比喻场景。",
+      "startMs": 21840,
+      "endMs": 27580,
+      "en": "By investing energy, you can create order and clean it up. This is what living things do.",
+      "zh": "投入能量，你就可以创造秩序，把它整理干净。这就是生物所做的事。",
+      "note": "by doing 说明实现目标的方式；整理文件是类比。",
       "vocabs": [
         {
-          "word": "growing disorganized",
-          "meaning": "逐渐变得杂乱",
-          "example": "The collection was growing disorganized as new items arrived."
+          "word": "investing",
+          "meaning": "投入",
+          "example": "By investing time, we can improve."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 21440,
-      "endMs": 27519,
-      "en": "Sorting it takes work. The film uses this as an analogy, not a literal statement of thermodynamics.",
-      "zh": "要把文件整理好，就得花力气。本片用它打个比方，并不是在按字面陈述热力学规律。",
-      "note": "literal 用来区分类比和精确陈述；文件夹的杂乱程度不是物理量。",
+      "startMs": 28140,
+      "endMs": 29560,
+      "en": "But what is life?",
+      "zh": "但生命是什么？",
+      "note": "but 引入前述特征尚不能解决的问题。",
       "vocabs": [
         {
-          "word": "not a literal statement of thermodynamics",
-          "meaning": "不是对热力学的字面陈述",
-          "example": "The drawer example is not a literal statement of thermodynamics."
+          "word": "life",
+          "meaning": "生命",
+          "example": "What defines life?"
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 27800,
-      "endMs": 29800,
-      "en": "But what is life?",
-      "zh": "可是，生命究竟是什么？",
-      "note": "But 把话题从组织结构和类比重新引回核心问题。",
+      "startMs": 36180,
+      "endMs": 39420,
+      "en": "Every living thing on this planet is made of cells.",
+      "zh": "这个星球上的每一个生物都由细胞构成。",
+      "note": "be made of 表示组成；病毒是否算生命正是下文的问题。",
       "vocabs": [
         {
-          "word": "what is life",
-          "meaning": "什么是生命",
-          "example": "The chapter begins by asking, what is life?"
+          "word": "made of",
+          "meaning": "由……组成",
+          "example": "The frame is made of steel."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 36399,
-      "endMs": 39280,
-      "en": "Known organisms are made of one or more cells.",
-      "zh": "已知生物由一个或多个细胞组成。",
-      "note": "one or more 表示至少一个；Known 说明表述范围是已知生物。",
+      "startMs": 39880,
+      "endMs": 45140,
+      "en": "Basically, a cell is a protein-based robot too small to feel or experience anything.",
+      "zh": "基本上，细胞是一个以蛋白质为基础的小机器人，小到无法感受或体验任何东西。",
+      "note": "robot 是原片类比，不是正式细胞定义；too...to 表示太……以至于不能。",
       "vocabs": [
         {
-          "word": "one or more cells",
-          "meaning": "一个或多个细胞",
-          "example": "The diagram shows units made of one or more cells."
+          "word": "protein-based",
+          "meaning": "以蛋白质为基础的",
+          "example": "This is a protein-based material."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 39840,
-      "endMs": 45039,
-      "en": "A cell is a living unit made of many interacting parts.",
-      "zh": "细胞是由许多彼此相互作用的部分构成的生命单位。",
-      "note": "interacting 作前置定语，强调这些部分不是简单堆在一起。",
+      "startMs": 45760,
+      "endMs": 51660,
+      "en": "It has the properties we just assigned to life. It has a wall that separates it from the surroundings, creating order.",
+      "zh": "它具有我们刚刚赋予生命的那些特性。它有一道壁障，将它与周围环境隔开，从而创造秩序。",
+      "note": "wall 是通俗说法；细胞通常有细胞膜，不是所有细胞都有细胞壁。",
       "vocabs": [
         {
-          "word": "many interacting parts",
-          "meaning": "许多相互作用的部分",
-          "example": "The clock contains many interacting parts."
+          "word": "surroundings",
+          "meaning": "周围环境",
+          "example": "The animal adapts to its surroundings."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 45280,
-      "endMs": 51679,
-      "en": "A membrane separates it from its surroundings.",
-      "zh": "一层膜把细胞与周围环境分隔开。",
-      "note": "separate A from B 表示把两者区分或隔开；it 指上一条的细胞。",
+      "startMs": 52340,
+      "endMs": 58160,
+      "en": "It regulates itself and maintains a constant state. It eats stuff to stay alive.",
+      "zh": "它会自我调节、维持恒定状态。它摄取东西以维持生命。",
+      "note": "恒定状态指稳态而非所有参数固定不变。",
       "vocabs": [
         {
-          "word": "separates it from its surroundings",
-          "meaning": "把它与周围环境分开",
-          "example": "A thin screen separates it from its surroundings."
+          "word": "regulates",
+          "meaning": "调节",
+          "example": "The mechanism regulates pressure."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 51880,
-      "endMs": 58039,
-      "en": "Cells exchange matter and energy with their environment and maintain internal conditions.",
-      "zh": "细胞与环境交换物质和能量，并维持内部条件。",
-      "note": "exchange A with B 表示与某对象交换；边界并不意味着完全隔绝。",
+      "startMs": 58160,
+      "endMs": 66280,
+      "en": "It grows and develops, it reacts to the environment and it's subject to evolution, and it makes more of itself.",
+      "zh": "它生长发育，对环境作出反应，受到进化作用，还会复制自身。",
+      "note": "be subject to 表示受到某种作用；进化通常是种群跨世代的变化。",
       "vocabs": [
         {
-          "word": "exchange matter and energy",
-          "meaning": "交换物质和能量",
-          "example": "The lesson looks at how cells exchange matter and energy."
+          "word": "subject to",
+          "meaning": "受……影响",
+          "example": "All organisms are subject to environmental pressures."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 58039,
-      "endMs": 66200,
-      "en": "Many cells grow or divide, and living populations can evolve over generations.",
-      "zh": "许多细胞会生长或分裂；生物种群则可以经过一代代演化。",
-      "note": "over generations 强调跨世代；演化在此说的是种群，不是单个细胞一生中的变化。",
+      "startMs": 67020,
+      "endMs": 70560,
+      "en": "But of all the stuff that makes up a cell, no part is alive.",
+      "zh": "然而，在构成一个细胞的所有东西里，没有哪一部分是活的。",
+      "note": "make up 表示组成整体；这是关于组成分子并非独立生命的讨论。",
       "vocabs": [
         {
-          "word": "evolve over generations",
-          "meaning": "经过多代演化",
-          "example": "The diagram shows how populations can evolve over generations."
+          "word": "makes up",
+          "meaning": "构成",
+          "example": "Water makes up much of the body."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 66599,
-      "endMs": 70400,
-      "en": "That does not mean each molecule in a cell is individually alive.",
-      "zh": "这不意味着细胞里的每个分子单独来看都是活的。",
-      "note": "individually 将考察范围转到一个个分子；整句否认把整体性质直接套到每一部分。",
+      "startMs": 71220,
+      "endMs": 77800,
+      "en": "Stuff reacts chemically with other stuff, forming reactions that start other reactions, which start other reactions.",
+      "zh": "物质与其他物质发生化学反应，形成的反应又引发其他反应，后者又引发更多反应。",
+      "note": "which 指前面的反应，描述串联过程。",
       "vocabs": [
         {
-          "word": "is individually alive",
-          "meaning": "单独来看是活的",
-          "example": "The exercise asks whether every component is individually alive."
+          "word": "chemically",
+          "meaning": "以化学方式",
+          "example": "The metals react chemically."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 70960,
-      "endMs": 77900,
-      "en": "Chemical processes in cells are coordinated in interconnected networks.",
-      "zh": "细胞内的各种化学过程，在彼此相连的网络中协调进行。",
-      "note": "interconnected 强调不同部分之间有联系；network 在这里不是指互联网。",
+      "startMs": 78660,
+      "endMs": 85100,
+      "en": "In a single cell every second, several million chemical reactions take place, forming a complex orchestra.",
+      "zh": "在单个细胞中，每秒都有数百万次化学反应发生，组成一个复杂的管弦乐队。",
+      "note": "orchestra 比喻众多反应的协同；数字是原片的概括，因细胞和条件而异。",
       "vocabs": [
         {
-          "word": "interconnected networks",
-          "meaning": "彼此相连的网络",
-          "example": "The map shows interconnected networks of walking trails."
+          "word": "take place",
+          "meaning": "发生",
+          "example": "The reaction takes place in water."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 78219,
-      "endMs": 85340,
-      "en": "Many such reactions happen in parallel.",
-      "zh": "许多这样的反应同时进行。",
-      "note": "in parallel 强调同时或并行，与一个接一个地进行相对。",
+      "startMs": 85800,
+      "endMs": 91800,
+      "en": "A cell can build several thousand types of protein, some very simple, some complex micromachines.",
+      "zh": "一个细胞能制造数千种蛋白质，有些很简单，有些是复杂的微型机器。",
+      "note": "some..., some... 省略重复谓语；micromachines 指分子机器的比喻。",
       "vocabs": [
         {
-          "word": "happen in parallel",
-          "meaning": "并行发生；同时进行",
-          "example": "The two workshops happen in parallel, so we can attend only one."
+          "word": "micromachines",
+          "meaning": "微型机器",
+          "example": "Proteins can act like micromachines."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 85660,
-      "endMs": 91740,
-      "en": "A cell's proteins perform a variety of jobs.",
-      "zh": "一个细胞里的蛋白质承担着多种工作。",
-      "note": "a variety of 表示种类多样；jobs 在这里比喻不同功能，不是指有意分工。",
+      "startMs": 92720,
+      "endMs": 100200,
+      "en": "Imagine driving a car at 100 kilometers an hour while constantly rebuilding every single part of it with stuff you collect from the street.",
+      "zh": "想象你以每小时一百公里的速度开车，同时不断用从街上收集的东西重建它的每一个部件。",
+      "note": "while doing 表示动作同时发生；every single 强调无一例外。",
       "vocabs": [
         {
-          "word": "perform a variety of jobs",
-          "meaning": "承担多种工作",
-          "example": "The volunteers perform a variety of jobs during the festival."
+          "word": "constantly",
+          "meaning": "不断地",
+          "example": "The system constantly adjusts."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 92660,
-      "endMs": 100140,
-      "en": "The film compares this ongoing activity to rebuilding a vehicle while it is moving.",
-      "zh": "影片把这种持续运作比作一辆车一边行驶、一边被重新组装。",
-      "note": "while 引出与主句同时发生的动作；it 指前面的车。",
+      "startMs": 100880,
+      "endMs": 105040,
+      "en": "That is what cells do, but no part of the cell is alive.",
+      "zh": "细胞就是这样做的，但细胞的组成部分并不是活的。",
+      "note": "what cells do 是表语从句；原片强调分子组成与整体生命的区别。",
       "vocabs": [
         {
-          "word": "while it is moving",
-          "meaning": "在它移动的同时",
-          "example": "The sign asks passengers not to stand while it is moving."
+          "word": "cells",
+          "meaning": "细胞",
+          "example": "Cells maintain their internal environment."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 100500,
-      "endMs": 104920,
-      "en": "The comparison is meant to suggest continual maintenance, not how cells literally work.",
-      "zh": "这个比方是为了说明维护工作一直在进行，并非在描述细胞实际怎样运作。",
-      "note": "continual 强调反复进行或持续发生；这里指类比传达的要点，并不照搬汽车的运作方式。",
+      "startMs": 105480,
+      "endMs": 108800,
+      "en": "Everything is dead matter moved by the laws of the universe.",
+      "zh": "一切都是由宇宙规律驱动的无生命物质。",
+      "note": "moved by 为过去分词短语，修饰 matter；此处 dead matter 指非生命组成物质。",
       "vocabs": [
         {
-          "word": "continual maintenance",
-          "meaning": "持续维护",
-          "example": "The garden needs continual maintenance throughout the summer."
+          "word": "matter",
+          "meaning": "物质",
+          "example": "Matter exists in many forms."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 105400,
-      "endMs": 108719,
-      "en": "Living systems are made from matter that obeys physical laws.",
-      "zh": "生命系统由遵循物理规律的物质组成。",
-      "note": "obey 通常译作“遵守”；用于物质或现象时，是说它的行为符合规律。",
+      "startMs": 109500,
+      "endMs": 114400,
+      "en": "So is life the aggregate of all these reaction processes that are taking place?",
+      "zh": "那么，生命就是所有正在发生的这些反应过程的总和吗？",
+      "note": "aggregate 指多个组成部分的集合。",
       "vocabs": [
         {
-          "word": "obeys physical laws",
-          "meaning": "遵循物理规律",
-          "example": "The simulation shows how the falling ball obeys physical laws."
+          "word": "aggregate",
+          "meaning": "总和；集合",
+          "example": "The aggregate of these changes is significant."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 109400,
-      "endMs": 114280,
-      "en": "Could life be a property of how all these processes work together?",
-      "zh": "生命会不会是这些过程共同运作时表现出来的一种性质？",
-      "note": "how 引出所讨论的运作方式；Could 在这里提出一种可能性，而非给出结论。",
+      "startMs": 115160,
+      "endMs": 117520,
+      "en": "Eventually, every living thing will die.",
+      "zh": "最终，每个生物都会死亡。",
+      "note": "eventually 强调最后结果。",
       "vocabs": [
         {
-          "word": "how all these processes work together",
-          "meaning": "这些过程如何共同运作",
-          "example": "The diagram shows how all these processes work together."
+          "word": "eventually",
+          "meaning": "最终",
+          "example": "The process eventually ends."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 115359,
-      "endMs": 117439,
-      "en": "Individual organisms can die, while lineages can continue.",
-      "zh": "生物个体会死亡，但它所属的谱系可以延续。",
-      "note": "while 此处表示对照；lineage 指世代延续的谱系，不是同一个体一直存活。",
+      "startMs": 117520,
+      "endMs": 125420,
+      "en": "The goal of the whole process is to prevent this by producing new entities, and by this we mean DNA.",
+      "zh": "整个过程的目标是通过产生新的个体来防止这一点，而我们这里指的是 DNA。",
+      "note": "goal 是原片对复制与遗传的拟人表达，并非个体可以避免生物学死亡。",
       "vocabs": [
         {
-          "word": "lineages can continue",
-          "meaning": "谱系可以延续",
-          "example": "The family historian traced how lineages can continue in different towns."
+          "word": "entities",
+          "meaning": "实体；个体",
+          "example": "The organisms are distinct entities."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 117920,
-      "endMs": 125079,
-      "en": "Reproduction can pass inherited information to later generations.",
-      "zh": "生物可以通过繁殖把遗传信息传给后代。",
-      "note": "to 引出信息传递给谁；later generations 强调跨世代，而非在同一代个体间传递。",
+      "startMs": 126060,
+      "endMs": 130120,
+      "en": "Life is, in a way, just a lot of stuff that carries genetic information around.",
+      "zh": "从某种意义上说，生命就是一大堆携带遗传信息的物质。",
+      "note": "in a way 限定说法的适用范围。",
       "vocabs": [
         {
-          "word": "to later generations",
-          "meaning": "传给后续世代",
-          "example": "The recordings passed local stories to later generations."
+          "word": "genetic information",
+          "meaning": "遗传信息",
+          "example": "DNA carries genetic information."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 125719,
-      "endMs": 129920,
-      "en": "Genetic information is an important part of life, but not its whole definition.",
-      "zh": "遗传信息是生命的重要组成部分，却不能单凭它来定义生命。",
-      "note": "part of 表示组成之一；but 后半句区分“很重要”和“足以构成定义”。",
+      "startMs": 130740,
+      "endMs": 137440,
+      "en": "Every living thing is subject to evolution, and the DNA that develops the best living thing around it will stay in the game.",
+      "zh": "每个生物都受到进化作用，而那些使自身周围形成最适合生存的生物体的 DNA，将继续留在这场游戏中。",
+      "note": "stay in the game 比喻在选择中延续；适应度随环境而变。",
       "vocabs": [
         {
-          "word": "an important part of life",
-          "meaning": "生命的重要组成部分",
-          "example": "Rest is an important part of life, not an optional extra."
+          "word": "stay in the game",
+          "meaning": "继续参与竞争",
+          "example": "A company must adapt to stay in the game."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 130520,
-      "endMs": 137320,
-      "en": "Evolution describes changes in populations, not an individual DNA molecule pursuing a goal.",
-      "zh": "演化描述的是种群随时间发生的变化，而不是某个 DNA 分子在追求目标。",
-      "note": "描述演化时 population 指种群；本句排除把目标或意图归给单个分子的说法。",
+      "startMs": 137780,
+      "endMs": 140240,
+      "en": "So is DNA life then?",
+      "zh": "那么 DNA 就是生命吗？",
+      "note": "then 在问句末强调由上文推出的问题。",
       "vocabs": [
         {
-          "word": "changes in populations",
-          "meaning": "种群的变化",
-          "example": "The report tracks changes in populations of birds along the coast."
+          "word": "DNA",
+          "meaning": "脱氧核糖核酸",
+          "example": "DNA stores hereditary information."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 137840,
-      "endMs": 142760,
-      "en": "Would genetic information on its own count as a living thing?",
-      "zh": "只有遗传信息本身，能算是一个生命体吗？",
-      "note": "count as 表示“符合某类别、能算作”，不是用数字计数。",
+      "startMs": 140520,
+      "endMs": 147480,
+      "en": "If you take DNA out of its hull, it certainly is a very complex molecule, but it can't do anything by itself.",
+      "zh": "如果你把 DNA 从它的外壳中取出来，它确实是非常复杂的分子，但它独自什么也做不了。",
+      "note": "by itself 指脱离必要的细胞环境，不能自主进行生命活动。",
       "vocabs": [
         {
-          "word": "count as a living thing",
-          "meaning": "算作生命体",
-          "example": "The science class debated what would count as a living thing."
+          "word": "by itself",
+          "meaning": "独自；单靠自身",
+          "example": "The component cannot operate by itself."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 142760,
-      "endMs": 147200,
-      "en": "A molecule carrying inherited information is not a complete organism.",
-      "zh": "一个携带遗传信息的分子，并不是一个完整的生物体。",
-      "note": "complete 强调整个个体，和只携带某类信息的单个分子对照。",
+      "startMs": 147520,
+      "endMs": 151540,
+      "en": "This is where viruses make everything more complicated.",
+      "zh": "这就是病毒让一切更复杂的地方。",
+      "note": "where 引出问题出现的环节，不一定指实际地点。",
       "vocabs": [
         {
-          "word": "a complete organism",
-          "meaning": "一个完整的生物体",
-          "example": "The illustration shows a complete organism beside a diagram of one of its cells."
+          "word": "complicated",
+          "meaning": "复杂的",
+          "example": "The exception makes the question complicated."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 148040,
-      "endMs": 155000,
-      "en": "Edge cases challenge a single simple definition of life.",
-      "zh": "一些难以归类的情形，让我们很难用一个简单的定义概括生命。",
-      "note": "edge 表示靠近分类边界；edge cases 用来检验简单规则能否覆盖例外。",
+      "startMs": 152420,
+      "endMs": 158200,
+      "en": "They are basically strings of RNA or DNA in a small hull and need cells to do something.",
+      "zh": "它们基本上就是装在小外壳中的 RNA 或 DNA 链，需要细胞才能有所作为。",
+      "note": "strings of 指链状结构；病毒依赖宿主细胞复制。",
       "vocabs": [
         {
-          "word": "Edge cases",
-          "meaning": "边界情形；难以归类的情况",
-          "example": "Edge cases helped the editors spot gaps in the new guidelines."
+          "word": "strings",
+          "meaning": "链；串",
+          "example": "The data consists of strings of characters."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 155000,
-      "endMs": 160100,
-      "en": "A definition that works for familiar organisms",
-      "zh": "一个适用于我们熟悉的生物的定义，",
-      "note": "work for 在这里表示「对……适用」，不是为某人工作；that 引导的定语从句修饰 definition。",
+      "startMs": 158820,
+      "endMs": 161300,
+      "en": "We're not sure if they count as living or dead.",
+      "zh": "我们还不能确定它们算活的还是死的。",
+      "note": "count as 表示归入某类。",
       "vocabs": [
         {
-          "word": "works for familiar organisms",
-          "meaning": "适用于熟悉的生物",
-          "example": "The glossary offers a definition that works for familiar organisms."
+          "word": "count as",
+          "meaning": "被视为",
+          "example": "Does this count as evidence?"
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 160100,
-      "endMs": 166620,
-      "en": "may be harder to apply to unusual examples.",
-      "zh": "遇到少见的例子时，就可能没那么好用。",
-      "note": "harder 是比较级，比较的是这个定义在两类情形中的适用难度；may 表示可能。",
+      "startMs": 161980,
+      "endMs": 169220,
+      "en": "And still, there are 225 million cubic meters of viruses on Earth. They don't seem to care what we think of them.",
+      "zh": "然而，地球上仍有两亿两千五百万立方米的病毒。它们似乎并不在乎我们怎么看待它们。",
+      "note": "cubic meters 是体积单位；数字为原片估算，后一句为拟人表达。",
       "vocabs": [
         {
-          "word": "harder to apply",
-          "meaning": "更难应用",
-          "example": "The rule is harder to apply when the instructions are incomplete."
+          "word": "cubic meters",
+          "meaning": "立方米",
+          "example": "The tank holds ten cubic meters."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 166620,
-      "endMs": 171080,
-      "en": "Biologists can use different working definitions",
-      "zh": "生物学家可以采用不同的工作定义，",
-      "note": "working definition 指为了讨论或研究先采用的实用定义，并非不可修订的统一答案。相关背景见 NASA：https://science.nasa.gov/astrobiology/learning-resources/alp/alive-or-not/",
+      "startMs": 169420,
+      "endMs": 177320,
+      "en": "There are even viruses that invade dead cells and reanimate them so they can be a host for them, which blurs the line even more.",
+      "zh": "甚至有病毒侵入死细胞、使其重新活动，以便这些细胞能成为它们的宿主，这进一步模糊了界线。",
+      "note": "reanimate 是原片描述，不能理解为使死亡的人复活；讨论病毒与细胞活动的边界。",
       "vocabs": [
         {
-          "word": "different working definitions",
-          "meaning": "不同的工作定义",
-          "example": "The two teams agreed that they could use different working definitions of success."
+          "word": "blurs the line",
+          "meaning": "模糊界线",
+          "example": "The example blurs the line between the categories."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 171080,
-      "endMs": 175379,
-      "en": "depending on the questions they are trying to answer.",
-      "zh": "具体取决于他们想回答什么问题。",
-      "note": "depending on 引出决定选择的条件；这里说明研究问题不同，所用定义也可能不同。",
+      "startMs": 177320,
+      "endMs": 179500,
+      "en": "Or mitochondria.",
+      "zh": "再比如线粒体。",
+      "note": "or 在此引入另一个例子。",
       "vocabs": [
         {
-          "word": "depending on",
-          "meaning": "取决于；视……而定",
-          "example": "A walk around the lake takes an hour or two, depending on the route."
+          "word": "mitochondria",
+          "meaning": "线粒体（复数）",
+          "example": "Mitochondria help produce cellular energy."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 175379,
-      "endMs": 180920,
-      "en": "A familiar example of biological organization is the mitochondrion.",
-      "zh": "要看生物体是怎么组织起来的，线粒体就是一个熟悉的例子。",
-      "note": "example of 后接例子所属的范畴；mitochondrion 是单数，下一条的 mitochondria 是复数。",
+      "startMs": 180000,
+      "endMs": 188060,
+      "en": "They are the power plants of most complex cells and were previously free-living bacteria that entered a partnership with bigger cells.",
+      "zh": "它们是多数复杂细胞的发电站，先前是与更大细胞建立合作关系的自由生活细菌。",
+      "note": "power plants 是能量转换的比喻；指线粒体的内共生起源。",
       "vocabs": [
         {
-          "word": "A familiar example of",
-          "meaning": "……的一个常见例子",
-          "example": "A familiar example of a repeating pattern is a row of black and white tiles."
+          "word": "free-living",
+          "meaning": "独立生活的",
+          "example": "Some bacteria are free-living."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 180920,
-      "endMs": 185760,
-      "en": "Mitochondria help cells convert energy into a usable form.",
-      "zh": "线粒体帮助细胞把能量转化成可利用的形式。",
-      "note": "convert A into B 表示把 A 转换成 B，usable 表示能够利用。",
+      "startMs": 188280,
+      "endMs": 194440,
+      "en": "They still have their own DNA and can multiply on their own, but they are not alive anymore.",
+      "zh": "它们仍有自身的 DNA，也能自行增殖，但已不再是活的了。",
+      "note": "原片指线粒体不再作为独立生物生活；其增殖依赖细胞，并非完全自主。",
       "vocabs": [
         {
-          "word": "into a usable form",
-          "meaning": "转化为可用的形式",
-          "example": "The editor converted the old interview notes into a usable form."
+          "word": "multiply",
+          "meaning": "增殖；繁殖",
+          "example": "Cells multiply under suitable conditions."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 185760,
-      "endMs": 191000,
-      "en": "Evidence points to an evolutionary origin in once free-living bacteria.",
-      "zh": "有证据表明，线粒体在演化上源自曾经自由生活的细菌。",
-      "note": "point to 表示证据支持某个解释；evidence 通常是不可数名词，此处谓语用 points。",
+      "startMs": 195240,
+      "endMs": 200400,
+      "en": "They are dead. So they traded their own life for the survival of their DNA.",
+      "zh": "它们是死的。因此，它们用自身的生命换取了 DNA 的存续。",
+      "note": "trade A for B 指以 A 换 B；这里是进化的拟人比喻，不是个体死亡的定义。",
       "vocabs": [
         {
-          "word": "Evidence points to",
-          "meaning": "证据指向；有证据表明",
-          "example": "Evidence points to an earlier date for the first edition."
+          "word": "traded",
+          "meaning": "交换",
+          "example": "They traded speed for accuracy."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 191000,
-      "endMs": 197439,
-      "en": "They still contain their own DNA, but depend on the cell around them.",
-      "zh": "线粒体仍含有自己的 DNA，但依赖它所在的细胞。",
-      "note": "own 强调归属；but 把「拥有自己的遗传信息」和「依赖所在细胞」对照起来。",
+      "startMs": 201060,
+      "endMs": 206880,
+      "en": "Which means living things can evolve into dead things as long as it's beneficial to their genetic code.",
+      "zh": "这意味着只要有利于自身的遗传密码，生物就能进化成无生命的东西。",
+      "note": "as long as 引出条件；原片讨论失去独立生活能力的进化过程。",
       "vocabs": [
         {
-          "word": "their own DNA",
-          "meaning": "它们自己的 DNA",
-          "example": "The classroom diagram notes that mitochondria have their own DNA."
+          "word": "beneficial",
+          "meaning": "有益的",
+          "example": "The change was beneficial to the group."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 197439,
-      "endMs": 202320,
-      "en": "They are usually described as structures within cells,",
-      "zh": "通常，我们把它们称为细胞内的结构，",
-      "note": "describe A as B 表示把 A 描述成 B；本句用被动，usually 表示通常用法。",
+      "startMs": 207320,
+      "endMs": 213240,
+      "en": "So maybe life is information that manages to ensure its continued existence.",
+      "zh": "那么，生命也许就是能够设法确保自身持续存在的信息。",
+      "note": "manage to 表示设法做到；maybe 表明这是一种设想。",
       "vocabs": [
         {
-          "word": "are usually described as",
-          "meaning": "通常被描述为；通常被称为",
-          "example": "The two buildings are usually described as parts of one complex."
+          "word": "continued existence",
+          "meaning": "持续存在",
+          "example": "The habitat supports their continued existence."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 202320,
-      "endMs": 206500,
-      "en": "not as independent organisms in modern animals or plants.",
-      "zh": "而不把现代动植物的线粒体看作独立生物。",
-      "note": "independent 表示能独立存在；not as 和上一条的 as 构成对照。",
+      "startMs": 213940,
+      "endMs": 217060,
+      "en": "But what about AI? Artificial intelligence.",
+      "zh": "可是 AI 呢？人工智能。",
+      "note": "what about 用来提出尚未讨论的对象。",
       "vocabs": [
         {
-          "word": "independent organisms",
-          "meaning": "独立生物",
-          "example": "The worksheet asks students to distinguish cell structures from independent organisms."
+          "word": "artificial intelligence",
+          "meaning": "人工智能",
+          "example": "Artificial intelligence has many applications."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 206500,
-      "endMs": 212579,
-      "en": "This is one reason inherited information by itself",
-      "zh": "这个例子也说明，为什么仅凭可遗传的信息本身",
-      "note": "by itself 强调不借助别的条件；这里修饰 inherited information，why 引出的内容接下一条。",
+      "startMs": 217820,
+      "endMs": 223120,
+      "en": "By our most common definitions, we are very close to creating artificial life in computers.",
+      "zh": "根据我们最常见的定义，我们已非常接近在计算机中创造人工生命。",
+      "note": "原片对人工生命的判断不是现有 AI 已具有生物生命的证据。",
       "vocabs": [
         {
-          "word": "by itself",
-          "meaning": "单靠它本身",
-          "example": "The headline by itself does not tell the whole story."
+          "word": "artificial life",
+          "meaning": "人工生命",
+          "example": "Researchers study artificial life."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 212579,
-      "endMs": 218740,
-      "en": "does not settle every question about what counts as life.",
-      "zh": "并不能解决关于“什么算作生命”的所有问题。",
-      "note": "count as 意为符合某一类别；本条接上文，否定可以解决所有定义问题。",
+      "startMs": 223880,
+      "endMs": 229660,
+      "en": "It's just a question of time before the technology we build gets there. And this is not science fiction either.",
+      "zh": "我们制造的技术达到那个阶段只是时间问题。而这也不是科幻故事。",
+      "note": "a question of time 是对未来的预期，不是已经实现的事实。",
       "vocabs": [
         {
-          "word": "what counts as life",
-          "meaning": "什么算作生命",
-          "example": "The class discussed what counts as life."
+          "word": "a question of time",
+          "meaning": "时间问题",
+          "example": "It may be a question of time."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 218740,
-      "endMs": 223180,
-      "en": "The film then considers artificial life in computing.",
-      "zh": "接下来，影片探讨了计算领域中的人工生命。",
-      "note": "artificial life 是这里讨论的概念，不表示计算机本身已被证实是生命。",
+      "startMs": 230020,
+      "endMs": 236120,
+      "en": "There are a lot of smart people actively working on this. You could already argue that computer viruses are alive.",
+      "zh": "许多聪明的人正在积极研究这个问题。你甚至已经可以主张计算机病毒是活的。",
+      "note": "could argue 表示可提出一种论点，并非定论。",
       "vocabs": [
         {
-          "word": "artificial life in computing",
-          "meaning": "计算领域中的人工生命",
-          "example": "The lesson introduces artificial life in computing."
+          "word": "argue",
+          "meaning": "论证；主张",
+          "example": "You could argue that the definition is too broad."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 223180,
-      "endMs": 227219,
-      "en": "A computer model can represent some behaviors associated with living systems.",
-      "zh": "计算机模型能表示与生命系统相关的某些行为。",
-      "note": "some 限定只涉及部分行为；associated with 作后置修饰。",
+      "startMs": 236120,
+      "endMs": 247440,
+      "en": "Hmm. Okay, so what is life then? Things? Processes? DNA? Information? This got confusing very fast.",
+      "zh": "嗯。好吧，那么生命究竟是什么？东西？过程？DNA？信息？一下子就变得很令人困惑。",
+      "note": "got confusing 描述理解状态发生变化。",
       "vocabs": [
         {
-          "word": "some behaviors associated with living systems",
-          "meaning": "与生命系统相关的某些行为",
-          "example": "The diagram lists some behaviors associated with living systems."
+          "word": "confusing",
+          "meaning": "令人困惑的",
+          "example": "The terminology became confusing."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 227219,
-      "endMs": 231620,
-      "en": "Modeling those behaviors does not establish that the computer is alive.",
-      "zh": "但模拟这些行为，并不能证明计算机有生命。",
-      "note": "establish that 指以证据确立一个说法；此处区分模拟一种行为和实际具有某种性质。",
+      "startMs": 247800,
+      "endMs": 253340,
+      "en": "One thing is for sure: the idea that life is fundamentally different from non-living things",
+      "zh": "有一件事是肯定的：认为生命与无生命的事物有根本区别的观点，",
+      "note": "the idea that 之后为同位语从句，谓语在下一段。",
       "vocabs": [
         {
-          "word": "does not establish that",
-          "meaning": "并不能证明……",
-          "example": "A classroom model does not establish that the real object behaves exactly the same way."
+          "word": "for sure",
+          "meaning": "确定无疑",
+          "example": "We know one thing for sure."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 231620,
-      "endMs": 235579,
-      "en": "A simulation and the system it describes are not the same thing.",
-      "zh": "模拟和它所描述的系统并不是一回事。",
-      "note": "system 后的定语从句省略了关系代词 that；it 指模拟。",
+      "startMs": 253340,
+      "endMs": 261060,
+      "en": "because they contain some non-physical element or are governed by different principles than inanimate objects turns out to be wrong.",
+      "zh": "因为它们含有某种非物质成分，或者受不同于无生命物体的原则支配，这种观点原来是错的。",
+      "note": "turns out to be wrong 对应前面的 the idea；原片讨论生命不需额外的非物理机制。",
       "vocabs": [
         {
-          "word": "the system it describes",
-          "meaning": "它所描述的系统",
-          "example": "The drawing is simpler than the system it describes."
+          "word": "inanimate",
+          "meaning": "无生命的",
+          "example": "An inanimate object does not metabolize."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 235579,
-      "endMs": 245539,
-      "en": "So what should the word life pick out: objects, processes, or systems?",
-      "zh": "那么，“生命”这个词应该指什么：对象、过程，还是系统？",
-      "note": "or 列出可供讨论的分类；pick out 在这里是指称，而不是用手挑出。",
+      "startMs": 261360,
+      "endMs": 267080,
+      "en": "Before Charles Darwin, humans drew a line between themselves and the rest of living things.",
+      "zh": "在查尔斯·达尔文之前，人类在自己与其他生物之间划了一条界线。",
+      "note": "draw a line between 指作出区分，并非真的画线。",
       "vocabs": [
         {
-          "word": "objects, processes, or systems",
-          "meaning": "对象、过程还是系统",
-          "example": "The classroom exercise asks whether we are describing objects, processes, or systems."
+          "word": "drew a line",
+          "meaning": "划分界线",
+          "example": "They drew a line between fact and opinion."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 245539,
-      "endMs": 250939,
-      "en": "Different definitions emphasize different features.",
-      "zh": "不同的定义会强调不同特征。",
-      "note": "emphasize 指将重点放在某处；features 不等于物体的所有属性。",
+      "startMs": 267720,
+      "endMs": 270740,
+      "en": "There was something magical about us that made us special.",
+      "zh": "我们身上有某种神奇的东西，使我们与众不同。",
+      "note": "something magical 对应作者概括的历史观念。",
       "vocabs": [
         {
-          "word": "emphasize different features",
-          "meaning": "强调不同特征",
-          "example": "The two classroom diagrams emphasize different features."
+          "word": "magical",
+          "meaning": "神奇的",
+          "example": "The result seemed magical."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 250939,
-      "endMs": 254539,
-      "en": "Many scientific descriptions explain life through the organization",
-      "zh": "许多科学描述用组织方式解释生命，",
-      "note": "through 引出解释依据；organization 的具体对象接下一条。",
+      "startMs": 271560,
+      "endMs": 277480,
+      "en": "Once we had to accept we are, like every living being, a product of evolution, we drew a different line.",
+      "zh": "当我们不得不接受自己和每个生物一样都是进化的产物时，我们又划出了一条不同的界线。",
+      "note": "once 此处为“一旦”；like every living being 是插入比较。",
       "vocabs": [
         {
-          "word": "explain life through",
-          "meaning": "用……解释生命",
-          "example": "The textbook asks how to explain life through observable patterns."
+          "word": "product",
+          "meaning": "产物",
+          "example": "The design is a product of years of work."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 254539,
-      "endMs": 258620,
-      "en": "of matter and physical processes,",
-      "zh": "也就是物质和物理过程如何组织在一起，",
-      "note": "matter 在科学语境指物质；of 接上条的 organization。",
+      "startMs": 277800,
+      "endMs": 285860,
+      "en": "But the more we learn about what computers can do and how life works, the closer we get to creating the first machine that fits our description of life,",
+      "zh": "但是，我们越了解计算机能做什么以及生命如何运作，就越接近制造第一台符合我们对生命描述的机器，",
+      "note": "the more..., the closer... 是比较级关联结构，强调原片假设下的趋势。",
       "vocabs": [
         {
-          "word": "matter and physical processes",
-          "meaning": "物质与物理过程",
-          "example": "The lesson connects matter and physical processes."
+          "word": "fits",
+          "meaning": "符合",
+          "example": "The example fits our description."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 258620,
-      "endMs": 263659,
-      "en": "without invoking a separate set of physical laws.",
-      "zh": "而不必另外诉诸一套物理定律。",
-      "note": "a set of 指一整套；without invoking 表示不额外援引，并非不依赖物理解释。",
+      "startMs": 286380,
+      "endMs": 291780,
+      "en": "the more our image of ourselves is in danger again. And this will happen sooner or later.",
+      "zh": "我们对自己的认知就越是再次受到威胁。这样的事迟早会发生。",
+      "note": "承接上一条的比较级结构；sooner or later 表示早晚。",
       "vocabs": [
         {
-          "word": "a separate set of physical laws",
-          "meaning": "另一套独立的物理定律",
-          "example": "The lesson does not assume a separate set of physical laws."
+          "word": "sooner or later",
+          "meaning": "迟早",
+          "example": "Sooner or later, the issue will arise."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 263659,
-      "endMs": 267879,
-      "en": "Darwin's theory placed humans within the evolutionary history of life.",
-      "zh": "达尔文的理论把人类放在生命演化史中来看。",
-      "note": "within 表示处在某个范围或框架内；这里的范围不是物理空间，而是演化史。",
+      "startMs": 292560,
+      "endMs": 297620,
+      "en": "And here's another question for you. If everything in the universe is made of the same stuff,",
+      "zh": "再给你一个问题。如果宇宙中的一切都由相同的物质组成，",
+      "note": "if 引出下一条哲学假设，不是结论。",
       "vocabs": [
         {
-          "word": "within the evolutionary history of life",
-          "meaning": "在生命演化史之中",
-          "example": "The textbook discusses birds within the evolutionary history of life."
+          "word": "universe",
+          "meaning": "宇宙",
+          "example": "The universe contains countless stars."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 267879,
-      "endMs": 273060,
-      "en": "That challenged older claims that people stood outside nature.",
-      "zh": "这挑战了过去那种认为人类超然于自然之外的说法。",
-      "note": "stood outside 在这里比喻不处于同一个框架之内，并非站在某个实体外面。",
+      "startMs": 298200,
+      "endMs": 305920,
+      "en": "does this mean everything in the universe is dead or that everything in the universe is alive? That it's just a question of complexity?",
+      "zh": "这意味着宇宙中的一切都是死的，还是一切都是活的？这只不过是复杂程度的问题吗？",
+      "note": "原片用反问探讨生命与非生命的边界；并不否认生物学上的生命和死亡。",
       "vocabs": [
         {
-          "word": "stood outside nature",
-          "meaning": "处于自然之外",
-          "example": "The essay questions whether artists ever stood outside the culture that shaped them."
+          "word": "complexity",
+          "meaning": "复杂程度",
+          "example": "The complexity of the system increased."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 273060,
-      "endMs": 278280,
-      "en": "It did not settle every philosophical question about what makes people special.",
-      "zh": "但这并没有解决关于人类有何特殊之处的所有哲学问题。",
-      "note": "make 加宾语和形容词作补语；整个 what 从句接在介词 about 后。",
+      "startMs": 306700,
+      "endMs": 310460,
+      "en": "Does this mean we can never die because we were never alive in the first place?",
+      "zh": "这是否意味着我们永远不会死，因为我们从一开始就没有活过？",
+      "note": "这是原片的哲学反问而非事实；生物学死亡是真实的，不能由物质连续存在推导出个体不死。",
       "vocabs": [
         {
-          "word": "what makes people special",
-          "meaning": "人类有什么特殊之处",
-          "example": "The novel asks what makes people special."
+          "word": "in the first place",
+          "meaning": "起初；原本",
+          "example": "Why did this happen in the first place?"
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 278280,
-      "endMs": 282500,
-      "en": "Computers and biology continue to raise new questions",
-      "zh": "计算机和生物学领域仍不断提出新的问题，",
-      "note": "raise a question 指提出或引出问题；continue to 表示这一过程仍在进行。",
+      "startMs": 310940,
+      "endMs": 314740,
+      "en": "Is life and death an irrelevant question and we haven't noticed it yet?",
+      "zh": "生命和死亡是否是个无关紧要的问题，而我们还没有意识到？",
+      "note": "原片继续提出哲学疑问，不是在评判个体生命的价值或实际死亡的严重性。",
       "vocabs": [
         {
-          "word": "continue to raise new questions",
-          "meaning": "继续引出新的问题",
-          "example": "The newly discovered letters continue to raise new questions."
+          "word": "irrelevant",
+          "meaning": "不相关的",
+          "example": "That detail is irrelevant to the calculation."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 282500,
-      "endMs": 286460,
-      "en": "about whether a model that resembles life should count as living.",
-      "zh": "例如，一个与生命相似的模型，是否应算作有生命？",
-      "note": "count as 表示被归入某一类别，而不是计数；should 在此反映对分类标准的讨论。",
+      "startMs": 315480,
+      "endMs": 319600,
+      "en": "Is it possible we are much more part of the universe around us than we thought?",
+      "zh": "有没有可能，我们和周围宇宙的联系比自己原先以为的更加紧密？",
+      "note": "more...than we thought 表示超出原先认知。",
       "vocabs": [
         {
-          "word": "should count as living",
-          "meaning": "是否应算作有生命",
-          "example": "The class debated whether the trial run should count as practice."
+          "word": "part of",
+          "meaning": "……的一部分",
+          "example": "We are part of a larger ecosystem."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 286460,
-      "endMs": 291340,
-      "en": "The answer depends in part on what definition is being used.",
-      "zh": "答案在一定程度上取决于采用的定义。",
-      "note": "in part 表示“在一定程度上”，强调后面所说的并非唯一因素。",
+      "startMs": 320220,
+      "endMs": 325000,
+      "en": "Don't look at us. We don't have any answers for you, just questions for you to think about.",
+      "zh": "别看我们。我们没有答案给你，只有一些供你思考的问题。",
+      "note": "just questions 表示仅提供问题，明确上文是开放讨论。",
       "vocabs": [
         {
-          "word": "depends in part on",
-          "meaning": "部分取决于……",
-          "example": "The best route depends in part on how much time we have."
+          "word": "think about",
+          "meaning": "思考",
+          "example": "Here is something to think about."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 291340,
-      "endMs": 296379,
-      "en": "The film asks a different question at the end.",
-      "zh": "影片最后提出了另一个问题。",
-      "note": "different 在这里表示与前文讨论的不是同一个问题，不一定表示更好。",
-      "vocabs": [
-        {
-          "word": "asks a different question",
-          "meaning": "提出另一个问题",
-          "example": "The second chapter asks a different question about the same painting."
-        }
-      ]
-    },
-    {
-      "id": 56,
-      "startMs": 296379,
-      "endMs": 301099,
-      "en": "If living and nonliving things use the same kinds of matter,",
-      "zh": "如果有生命和无生命的事物由同类物质构成，",
-      "note": "kinds of 表示类别；matter 在这里作不可数名词，指物质而不是事情。",
-      "vocabs": [
-        {
-          "word": "the same kinds of matter",
-          "meaning": "同类物质",
-          "example": "The lesson compared objects made from the same kinds of matter."
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "startMs": 301099,
-      "endMs": 305180,
-      "en": "can differences in organization explain why they behave so differently?",
-      "zh": "那么，组织方式的差别能解释它们为何表现得如此不同吗？",
-      "note": "differences in 后接存在差别的方面；organization 在这里指组成部分如何排列或配合，不是指机构。",
-      "vocabs": [
-        {
-          "word": "differences in organization",
-          "meaning": "组织方式上的差别",
-          "example": "Differences in organization made the two reports feel quite distinct."
-        }
-      ]
-    },
-    {
-      "id": 58,
-      "startMs": 305180,
-      "endMs": 307500,
-      "en": "That is a philosophical question about categories,",
-      "zh": "这是一个关于如何划分类别的哲学问题，",
-      "note": "about 引出讨论的主题；philosophical 表明这是对概念和分类的追问。",
-      "vocabs": [
-        {
-          "word": "a philosophical question about categories",
-          "meaning": "一个关于类别的哲学问题",
-          "example": "The film seminar began with a philosophical question about categories."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 307500,
-      "endMs": 310000,
-      "en": "not a claim that biological life or death is unreal.",
-      "zh": "而不是说生物的生与死并不真实。",
-      "note": "that 引出 claim 所包含的命题；not 明确否定把前文理解成这种主张。",
-      "vocabs": [
-        {
-          "word": "not a claim that",
-          "meaning": "并不是在声称……",
-          "example": "The sketch is a proposal, not a claim that the bridge already exists."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 310000,
-      "endMs": 315000,
-      "en": "Thinking about how we define life and death can still be meaningful.",
-      "zh": "思考我们如何界定生命与死亡，仍然可以很有意义。",
-      "note": "how 引出 thinking about 的内容；define 在这里指概念上的界定，不是在提供医学判断标准。",
-      "vocabs": [
-        {
-          "word": "how we define life and death",
-          "meaning": "我们如何界定生命与死亡",
-          "example": "The philosophy seminar asks how we define life and death in everyday conversation."
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "startMs": 315000,
-      "endMs": 320000,
-      "en": "How much more connected are we to the universe around us than we realize?",
-      "zh": "我们和周围宇宙的联系，会不会比自己意识到的还要紧密得多？",
-      "note": "than 接在比较级后；How much more 用提问引人思考，并不宣称答案已知。",
-      "vocabs": [
-        {
-          "word": "than we realize",
-          "meaning": "比我们意识到的还……",
-          "example": "The old train line may matter to the town more than we realize."
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "startMs": 320000,
-      "endMs": 325000,
-      "en": "The film offers these questions to think about rather than definitive answers.",
-      "zh": "影片留下这些问题供人思考，而不是给出定论。",
-      "note": "rather than 对照两项选择；definitive 强调能作最终定论，不只是清楚或明确。",
-      "vocabs": [
-        {
-          "word": "rather than definitive answers",
-          "meaning": "而不是确定的答案",
-          "example": "The book offers possible explanations rather than definitive answers."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 325000,
-      "endMs": 332000,
+      "startMs": 325760,
+      "endMs": 331740,
       "en": "After all, it's thinking about questions like this that makes us feel alive and gives us some comfort.",
-      "zh": "毕竟，正是思考这样的问题，让我们感到自己活着，也给我们一些慰藉。",
-      "note": "it's … that … 是强调句，突出思考问题这件事；some 表示一定程度，不是保证人人都会有同样的感受。",
+      "zh": "毕竟，正是思考这样的问题让我们感到自己活着，并带给我们一些慰藉。",
+      "note": "it's...that 为强调句型；feel alive 是主观感受表达。",
       "vocabs": [
         {
-          "word": "gives us some comfort",
-          "meaning": "给我们一些慰藉",
-          "example": "Knowing the old garden is still there gives us some comfort."
+          "word": "comfort",
+          "meaning": "慰藉；安慰",
+          "example": "Music brings her comfort."
         }
       ]
     }
