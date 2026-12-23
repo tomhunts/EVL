@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 3000,
+      "startMs": 580,
+      "endMs": 2940,
       "en": "Black holes can destroy everything.",
       "zh": "黑洞什么都能摧毁。",
       "note": "can 表能力；everything 是开场夸张，不表示黑洞会吞掉任意距离的所有物体。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 5000,
+      "startMs": 3440,
+      "endMs": 4680,
       "en": "But can they be destroyed?",
       "zh": "可黑洞自己能被摧毁吗？",
       "note": "can + 主语 + be + 过去分词构成被动疑问；they 指上一条提到的黑洞。",
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 5000,
-      "endMs": 8000,
-      "en": "What happens if we push physics to the absolute limit,",
-      "zh": "如果把物理学推到极限，",
+      "startMs": 5420,
+      "endMs": 10900,
+      "en": "What happens if we push physics to the absolute limit, maybe even breaking it and the universe in the process?",
+      "zh": "如果把物理学推到极限，甚至连物理规律和宇宙一并弄坏，会发生什么？",
       "note": "push ... to the limit 是把某事物推到所能达到的边界；absolute 加强 limit。",
       "vocabs": [
         {
@@ -51,25 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 8000,
-      "endMs": 11000,
-      "en": "maybe even breaking it and the universe in the process?",
-      "zh": "甚至连物理规律和宇宙一并弄坏，会发生什么？",
-      "note": "in the process 交代伴随结果；“弄坏物理规律”是幻想设问，不是实验结论。",
-      "vocabs": [
-        {
-          "word": "in the process",
-          "meaning": "在这个过程中；同时",
-          "example": "We rearranged the shelves and found several old photographs in the process."
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "startMs": 11000,
-      "endMs": 14000,
-      "en": "Let's create a tiny black hole about the mass of our moon",
-      "zh": "让我们想象造出一个很小的黑洞，质量约等于月球，",
+      "startMs": 11620,
+      "endMs": 16980,
+      "en": "Let's create a tiny black hole about the mass of our moon in the Kurzgesagt labs and try to rip it apart.",
+      "zh": "让我们想象造出一个很小的黑洞，质量约等于月球，地点就在 Kurzgesagt 的虚构实验室，然后试着把它拆散。",
       "note": "about 表近似，mass 是质量，不是体积；小黑洞和月球在尺寸上并不相同。",
       "vocabs": [
         {
@@ -80,24 +65,9 @@
       ]
     },
     {
-      "id": 6,
-      "startMs": 14000,
-      "endMs": 17000,
-      "en": "in the Kurzgesagt labs and try to rip it apart.",
-      "zh": "地点就在 Kurzgesagt 的虚构实验室，然后试着把它拆散。",
-      "note": "try to do 表尝试做到某事；rip apart 可字面指扯开，也可作夸张描写。",
-      "vocabs": [
-        {
-          "word": "try to rip it apart",
-          "meaning": "试着把它扯开",
-          "example": "If you try to rip it apart, the cloth will fray."
-        }
-      ]
-    },
-    {
-      "id": 7,
+      "id": 5,
       "startMs": 18000,
-      "endMs": 21000,
+      "endMs": 20320,
       "en": "Experiment 1. Nuke it.",
       "zh": "实验一：用核弹炸它。",
       "note": "名词加编号可以直接作段落标题，无须写成完整句；这幕只用于引出黑洞科普。",
@@ -110,11 +80,11 @@
       ]
     },
     {
-      "id": 8,
-      "startMs": 21000,
-      "endMs": 24000,
-      "en": "Big booms break things, so to set the mood,",
-      "zh": "大爆炸能把东西炸坏，为了烘托气氛，",
+      "id": 6,
+      "startMs": 21180,
+      "endMs": 28700,
+      "en": "Big booms break things, so to set the mood, let's explode the world's entire nuclear arsenal around our black hole.",
+      "zh": "大爆炸能把东西炸坏，为了烘托气氛，我们就在想象中引爆全世界的核武库，地点就在我们这个黑洞周围。",
       "note": "set the mood 指营造某种情绪或氛围，不是设定一个人的感受。",
       "vocabs": [
         {
@@ -125,39 +95,9 @@
       ]
     },
     {
-      "id": 9,
-      "startMs": 24000,
-      "endMs": 27000,
-      "en": "let's explode the world's entire nuclear arsenal",
-      "zh": "我们就在想象中引爆全世界的核武库，",
-      "note": "let's 是 let us 的缩写，后接动词原形；这里是旁白邀请观众进入虚构情景。",
-      "vocabs": [
-        {
-          "word": "let's",
-          "meaning": "让我们……；我们来……吧",
-          "example": "Let's move the table closer to the window."
-        }
-      ]
-    },
-    {
-      "id": 10,
-      "startMs": 27000,
-      "endMs": 29000,
-      "en": "around our black hole.",
-      "zh": "地点就在我们这个黑洞周围。",
-      "note": "around 加地点指在某物四周；这只是场景方位，不是在描述如何实施实验。",
-      "vocabs": [
-        {
-          "word": "around our black hole",
-          "meaning": "在我们这个黑洞周围",
-          "example": "We added a soft border around our drawing."
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "startMs": 29000,
-      "endMs": 31000,
+      "id": 7,
+      "startMs": 29240,
+      "endMs": 29760,
       "en": "Boom.",
       "zh": "砰。",
       "note": "boom 可以独立作拟声词；这里是动画音效，不是强度说明。",
@@ -170,11 +110,11 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 31000,
-      "endMs": 34000,
-      "en": "Black holes swallow whatever crosses their event horizon,",
-      "zh": "无论什么，只要穿过黑洞的事件视界，就会被它吞没，",
+      "id": 8,
+      "startMs": 31040,
+      "endMs": 34600,
+      "en": "Black holes swallow whatever crosses their event horizon, matter and energy.",
+      "zh": "无论什么，只要穿过黑洞的事件视界，就会被它吞没，不论是物质还是能量。",
       "note": "cross 表越过边界；event horizon 是因果边界，并非一层可触摸的表面。",
       "vocabs": [
         {
@@ -185,26 +125,11 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 34000,
-      "endMs": 36000,
-      "en": "matter and energy.",
-      "zh": "不论是物质还是能量。",
-      "note": "名词并列，补充上一句的 whatever；这一条是有意分出的短片段。",
-      "vocabs": [
-        {
-          "word": "matter and energy",
-          "meaning": "物质和能量",
-          "example": "The first chapter discusses matter and energy."
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "startMs": 36000,
-      "endMs": 38000,
-      "en": "And since E equals mc squared,",
-      "zh": "而且，由于 E 等于 mc²，",
+      "id": 9,
+      "startMs": 35500,
+      "endMs": 40220,
+      "en": "And since E equals mc squared, all the energy that enters a black hole increases its mass.",
+      "zh": "而且，由于 E 等于 mc²，进入黑洞并被吸收的能量，会增加它的质量。",
       "note": "squared 表某个量的平方；这里平方的是 c，完整含义是 E 等于 m 乘以 c 的平方。",
       "vocabs": [
         {
@@ -215,26 +140,11 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 38000,
-      "endMs": 41000,
-      "en": "all the energy that enters a black hole increases its mass.",
-      "zh": "进入黑洞并被吸收的能量，会增加它的质量。",
-      "note": "its 指黑洞；这里只讲经典近似下净能量被黑洞吸收的情况。",
-      "vocabs": [
-        {
-          "word": "increases its mass",
-          "meaning": "增加它的质量",
-          "example": "Adding water to the closed container increases its mass."
-        }
-      ]
-    },
-    {
-      "id": 16,
-      "startMs": 41000,
-      "endMs": 44000,
-      "en": "The mass of a black hole is proportional to its size,",
-      "zh": "在这个例子里，黑洞的视界尺度与质量成正比，",
+      "id": 10,
+      "startMs": 40700,
+      "endMs": 47140,
+      "en": "The mass of a black hole is proportional to its size, so as we nuke our tiny black hole, it just gets bigger and more massive.",
+      "zh": "在这个例子里，黑洞的视界尺度与质量成正比，所以，当我们在想象中核爆这个小黑洞时，黑洞反而变得更大，质量也更高。",
       "note": "proportional to 表示成比例，不只是一起增大；简单的正比关系在这里按无自旋、无电荷模型理解。",
       "vocabs": [
         {
@@ -245,39 +155,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 44000,
-      "endMs": 46000,
-      "en": "so as we nuke our tiny black hole,",
-      "zh": "所以，当我们在想象中核爆这个小黑洞时，",
-      "note": "tiny 修饰几何大小，不代表质量小；句子接到下一条才给出结果。",
-      "vocabs": [
-        {
-          "word": "our tiny black hole",
-          "meaning": "我们这个小黑洞",
-          "example": "On the slide, our tiny black hole appears as a dot."
-        }
-      ]
-    },
-    {
-      "id": 18,
-      "startMs": 46000,
-      "endMs": 48000,
-      "en": "it just gets bigger and more massive.",
-      "zh": "黑洞反而变得更大，质量也更高。",
-      "note": "get 加比较级表示变化；bigger 说大小，more massive 说质量，两者不是同一个量。",
-      "vocabs": [
-        {
-          "word": "gets bigger and more massive",
-          "meaning": "变得更大，质量也更高",
-          "example": "The model gets bigger and more massive as additional layers are added."
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "startMs": 48000,
-      "endMs": 51000,
+      "id": 11,
+      "startMs": 48080,
+      "endMs": 50500,
       "en": "Experiment 2. Antimatter.",
       "zh": "实验二：反物质。",
       "note": "antimatter 由 anti- 和 matter 构成，是正式术语；这里作新一节标题。",
@@ -290,9 +170,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 51000,
-      "endMs": 54000,
+      "id": 12,
+      "startMs": 51560,
+      "endMs": 53840,
       "en": "Matter and antimatter annihilate each other.",
       "zh": "物质和反物质相遇时可以发生湮灭。",
       "note": "each other 表示相互；湮灭不是能量凭空消失，而是转化为其他产物。",
@@ -305,9 +185,9 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 54000,
-      "endMs": 58000,
+      "id": 13,
+      "startMs": 54160,
+      "endMs": 57240,
       "en": "What will happen if we throw a moon's mass of antimatter at it?",
       "zh": "如果有相当于一整个月球质量的反物质进入黑洞，会怎样？",
       "note": "所有格 mass of 用月球作质量尺度；此处是纯粹假想，不是实际装置。",
@@ -320,12 +200,12 @@
       ]
     },
     {
-      "id": 22,
+      "id": 14,
       "startMs": 58000,
-      "endMs": 60000,
-      "en": "Unfortunately, when an object enters a black hole,",
-      "zh": "遗憾的是，一个物体进入黑洞以后，",
-      "note": "when 引出的时间从句给出前提，主句在下一条；enter 直接接宾语，不需要 into。",
+      "endMs": 65460,
+      "en": "Unfortunately, when an object enters a black hole, the black hole will completely delete its past identity, whether it's made of matter or of antimatter.",
+      "zh": "遗憾的是，一个物体进入黑洞以后，从外部看来，它原先的身份细节就不再显现，无论它由物质还是反物质构成。",
+      "note": "when 引出的时间从句给出前提，主句在接下来的话；enter 直接接宾语，不需要 into。",
       "vocabs": [
         {
           "word": "when an object enters a black hole",
@@ -335,41 +215,11 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 60000,
-      "endMs": 63000,
-      "en": "the black hole will completely delete its past identity,",
-      "zh": "从外部看来，它原先的身份细节就不再显现，",
-      "note": "identity 是物体入洞前的性质；delete 是旁白的比喻，不能据此判定基本信息是否被彻底销毁。",
-      "vocabs": [
-        {
-          "word": "its past identity",
-          "meaning": "它原来的身份",
-          "example": "The renovated hall preserves several clues to its past identity."
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "startMs": 63000,
-      "endMs": 66000,
-      "en": "whether it's made of matter or of antimatter.",
-      "zh": "无论它由物质还是反物质构成。",
-      "note": "whether ... or ... 引出两种情况，强调在此比较中结论不变。",
-      "vocabs": [
-        {
-          "word": "whether it's made of matter or of antimatter",
-          "meaning": "无论由物质还是反物质构成",
-          "example": "The narrator asks whether it's made of matter or of antimatter."
-        }
-      ]
-    },
-    {
-      "id": 25,
-      "startMs": 66000,
-      "endMs": 68000,
-      "en": "Black holes only care about gravity,",
-      "zh": "按这个简化说法，黑洞只“在意”引力。",
+      "id": 15,
+      "startMs": 66200,
+      "endMs": 70780,
+      "en": "Black holes only care about gravity, which only depends on the total mass energy of an object.",
+      "zh": "按这个简化说法，黑洞只“在意”引力。在这项比较中，要看的是物体的总质能。",
       "note": "care about 把黑洞拟人化；经典外部描述还可涉及自旋和电荷，原片这里突出质量效应。",
       "vocabs": [
         {
@@ -380,26 +230,11 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 68000,
-      "endMs": 71000,
-      "en": "which only depends on the total mass energy of an object.",
-      "zh": "在这项比较中，要看的是物体的总质能。",
-      "note": "mass energy 强调质量与能量的整体贡献；不宜把旁白的 only 推成适用于一切引力问题的定律。",
-      "vocabs": [
-        {
-          "word": "the total mass energy of an object",
-          "meaning": "物体的总质能",
-          "example": "The first exercise asks students to identify the total mass energy of an object."
-        }
-      ]
-    },
-    {
-      "id": 27,
-      "startMs": 71000,
-      "endMs": 75000,
-      "en": "And the mass of a particle is the same as its corresponding antiparticle,",
-      "zh": "而一个粒子与对应反粒子的质量相同，",
+      "id": 16,
+      "startMs": 71560,
+      "endMs": 78640,
+      "en": "And the mass of a particle is the same as its corresponding antiparticle, so throwing an antimoon has the same effect as throwing a moon.",
+      "zh": "而一个粒子与对应反粒子的质量相同，所以，按这个模型，一个“反月球”和一个普通月球落入黑洞，对其质量的影响相同。",
       "note": "corresponding 指成对对应；its 回指 particle。",
       "vocabs": [
         {
@@ -410,24 +245,9 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 75000,
-      "endMs": 79000,
-      "en": "so throwing an antimoon has the same effect as throwing a moon.",
-      "zh": "所以，按这个模型，一个“反月球”和一个普通月球落入黑洞，对其质量的影响相同。",
-      "note": "the same ... as 连接两种情形；这里比较的是给定假设下的黑洞质量变化，不是所有物理效应。",
-      "vocabs": [
-        {
-          "word": "has the same effect as",
-          "meaning": "与……效果相同",
-          "example": "Closing the lid has the same effect as pressing the pause button on this model."
-        }
-      ]
-    },
-    {
-      "id": 29,
+      "id": 17,
       "startMs": 79000,
-      "endMs": 81000,
+      "endMs": 80880,
       "en": "The black hole just gets more massive.",
       "zh": "黑洞只会变得质量更大。",
       "note": "massive 在这里严格指质量大，不只是外表尺寸大。",
@@ -440,9 +260,9 @@
       ]
     },
     {
-      "id": 30,
-      "startMs": 81000,
-      "endMs": 85000,
+      "id": 18,
+      "startMs": 81580,
+      "endMs": 84860,
       "en": "This deleting ability of black holes is pretty interesting.",
       "zh": "黑洞这种把来历仿佛一笔勾销的表现，还挺有意思。",
       "note": "delete 借用删除文件的说法，不能当成已经证明信息在量子层面彻底消失。",
@@ -455,11 +275,11 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 85000,
-      "endMs": 87000,
-      "en": "It means that despite their size and power,",
-      "zh": "这意味着，虽然它们体积巨大、作用很强，",
+      "id": 19,
+      "startMs": 85120,
+      "endMs": 91020,
+      "en": "It means that despite their size and power, black holes are, in a way, similar to elementary particles.",
+      "zh": "这意味着，虽然它们体积巨大、作用很强，黑洞在某个角度上却很像基本粒子。",
       "note": "despite 引出让步，后一条才接主要比较。",
       "vocabs": [
         {
@@ -470,26 +290,11 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 87000,
-      "endMs": 91000,
-      "en": "black holes are, in a way, similar to elementary particles.",
-      "zh": "黑洞在某个角度上却很像基本粒子。",
-      "note": "短语主动限制类比范围，只说描述上的相似。",
-      "vocabs": [
-        {
-          "word": "in a way",
-          "meaning": "在某种意义上；从一个角度看",
-          "example": "In a way, the two drawings show the same idea."
-        }
-      ]
-    },
-    {
-      "id": 33,
-      "startMs": 91000,
-      "endMs": 95000,
-      "en": "An elementary particle like an electron is an extremely simple object,",
-      "zh": "像电子这样的基本粒子，在这一简化描述中，是非常简单的对象，",
+      "id": 20,
+      "startMs": 92000,
+      "endMs": 97440,
+      "en": "An elementary particle like an electron is an extremely simple object, fully specified by just three numbers.",
+      "zh": "像电子这样的基本粒子，在这一简化描述中，是非常简单的对象，只用三个数就能描述这些基本性质：",
       "note": "extremely 加强 simple；旁白着眼于这几项基本性质，不是说所有物理信息都只有三项。",
       "vocabs": [
         {
@@ -500,24 +305,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 95000,
-      "endMs": 97000,
-      "en": "fully specified by just three numbers.",
-      "zh": "只用三个数就能描述这些基本性质：",
-      "note": "specified 是「用参数明确给出」；此处限于片中列举的性质。",
-      "vocabs": [
-        {
-          "word": "fully specified",
-          "meaning": "完整指定；完全描述",
-          "example": "The input is fully specified by its name, size, and date."
-        }
-      ]
-    },
-    {
-      "id": 35,
-      "startMs": 97000,
-      "endMs": 100000,
+      "id": 21,
+      "startMs": 97800,
+      "endMs": 99780,
       "en": "Its mass, spin, and charge.",
       "zh": "质量、自旋和电荷。",
       "note": "spin 是粒子的量子性质，不等同于一颗小球实实在在地自转。",
@@ -530,9 +320,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 100000,
-      "endMs": 103000,
+      "id": 22,
+      "startMs": 100520,
+      "endMs": 102880,
       "en": "And amazingly, the same is true for black holes.",
       "zh": "有意思的是，黑洞也能用类似的三项来描述。",
       "note": "the same 回指前面的少数参数；黑洞描述此处假定为稳定后的理想经典模型。",
@@ -545,9 +335,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 103000,
-      "endMs": 107000,
+      "id": 23,
+      "startMs": 103360,
+      "endMs": 106460,
       "en": "They have a mass, they can rotate, and carry an electric charge.",
       "zh": "它有质量，可以旋转，也可能带有电荷。",
       "note": "carry 在物理中指具有某种性质；can 表可能，不是每个黑洞都带显著电荷。",
@@ -560,11 +350,11 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 107000,
-      "endMs": 108000,
-      "en": "Once a black hole forms,",
-      "zh": "一旦黑洞形成，并在这个理想图景中稳定下来，",
+      "id": 24,
+      "startMs": 107260,
+      "endMs": 112660,
+      "en": "Once a black hole forms, it doesn't matter if it comes from a collapsed star, an anti-star, or a banana.",
+      "zh": "一旦黑洞形成，并在这个理想图景中稳定下来，原本是一颗坍缩的恒星也好，是反物质恒星也好，哪怕是一根香蕉也好，外部的简化描述都不由这段来历决定。",
       "note": "once 作连词表示一件事成立之后；模型并不把并合或坍缩的瞬态也简化成三数。",
       "vocabs": [
         {
@@ -575,39 +365,9 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 108000,
-      "endMs": 110000,
-      "en": "it doesn't matter if it comes from a collapsed star,",
-      "zh": "原本是一颗坍缩的恒星也好，",
-      "note": "过去分词 collapsed 用作定语；并列项延续到下一条。",
-      "vocabs": [
-        {
-          "word": "a collapsed star",
-          "meaning": "一颗坍缩的恒星",
-          "example": "The simulation begins with a collapsed star."
-        }
-      ]
-    },
-    {
-      "id": 40,
-      "startMs": 110000,
-      "endMs": 113000,
-      "en": "an anti-star, or a banana.",
-      "zh": "是反物质恒星也好，哪怕是一根香蕉也好，外部的简化描述都不由这段来历决定。",
-      "note": "香蕉是故意离谱的例子，不是声称普通香蕉会自然变成黑洞。",
-      "vocabs": [
-        {
-          "word": "or a banana",
-          "meaning": "或者一根香蕉",
-          "example": "The cartoon asks whether the object is a flashlight or a banana."
-        }
-      ]
-    },
-    {
-      "id": 41,
-      "startMs": 113000,
-      "endMs": 116000,
+      "id": 25,
+      "startMs": 113300,
+      "endMs": 116200,
       "en": "It will always be fully described by those three numbers.",
       "zh": "按经典「无毛」图景，稳定黑洞可用这三项外部参数描述。",
       "note": "those 回指质量、旋转相关参数与电荷；是理想模型的外部描述。",
@@ -620,9 +380,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 116000,
-      "endMs": 117000,
+      "id": 26,
+      "startMs": 116480,
+      "endMs": 117080,
       "en": "Nothing else.",
       "zh": "就这些。",
       "note": "省略句强调只列三项；范围须与上一条理想经典描述一起理解。",
@@ -635,11 +395,11 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 117000,
-      "endMs": 120000,
-      "en": "But if a black hole is basically a weird particle,",
-      "zh": "可如果把黑洞想成某种奇怪的粒子，",
+      "id": 27,
+      "startMs": 117080,
+      "endMs": 122600,
+      "en": "But if a black hole is basically a weird particle, could we destroy it with an anti-black hole?",
+      "zh": "可如果把黑洞想成某种奇怪的粒子，那用一个「反黑洞」能把它消掉吗？",
       "note": "basically 用于提出一种类比，下面据此问一个虚构问题。",
       "vocabs": [
         {
@@ -650,24 +410,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 120000,
-      "endMs": 124000,
-      "en": "could we destroy it with an anti-black hole?",
-      "zh": "那用一个「反黑洞」能把它消掉吗？",
-      "note": "是把反粒子想法套到黑洞的临时叫法，不表示有观测证实的独立天体类型。",
-      "vocabs": [
-        {
-          "word": "an anti-black hole",
-          "meaning": "一个「反黑洞」",
-          "example": "The film asks what an anti-black hole would mean in a thought experiment."
-        }
-      ]
-    },
-    {
-      "id": 45,
-      "startMs": 124000,
-      "endMs": 128000,
+      "id": 28,
+      "startMs": 124640,
+      "endMs": 127420,
       "en": "Experiment 3. Anti-black hole.",
       "zh": "思想实验三：「反黑洞」。",
       "note": "章节标题；experiment 在这里指用想象情境检验类比。",
@@ -680,9 +425,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 128000,
-      "endMs": 129000,
+      "id": 29,
+      "startMs": 128700,
+      "endMs": 129280,
       "en": "How exciting.",
       "zh": "想想还挺让人兴奋。",
       "note": "how 加形容词可构成省略式感叹句；此处调节叙事节奏。",
@@ -695,11 +440,11 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 129000,
-      "endMs": 132000,
-      "en": "A particle has the same mass as its corresponding antiparticle,",
-      "zh": "一个粒子与它对应的反粒子质量相同，",
+      "id": 30,
+      "startMs": 130060,
+      "endMs": 133780,
+      "en": "A particle has the same mass as its corresponding antiparticle, but opposite charge.",
+      "zh": "一个粒子与它对应的反粒子质量相同，但电荷相反。",
       "note": "corresponding 表成对关系；这是粒子的性质，不能直接推导黑洞必有独立反体。",
       "vocabs": [
         {
@@ -710,26 +455,11 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 132000,
-      "endMs": 134000,
-      "en": "but opposite charge.",
-      "zh": "但电荷相反。",
-      "note": "opposite 指电荷符号相反，例如正与负；承接上文的成对比较。",
-      "vocabs": [
-        {
-          "word": "opposite charge",
-          "meaning": "相反电荷",
-          "example": "The diagram marks the two sides with opposite charge."
-        }
-      ]
-    },
-    {
-      "id": 49,
-      "startMs": 134000,
-      "endMs": 137000,
-      "en": "Since a black hole has mass and electric charge,",
-      "zh": "既然黑洞有质量，也可能带电，",
+      "id": 31,
+      "startMs": 134720,
+      "endMs": 142040,
+      "en": "Since a black hole has mass and electric charge, its corresponding anti-black hole should have the same mass and opposite electric charge.",
+      "zh": "既然黑洞有质量，也可能带电，按这个类比，所谓的「反黑洞」就该和它有相同的质量，以及符号相反的电荷。",
       "note": "since 在这里是「既然」，用来推出假设中的对应关系，不是「自从」。",
       "vocabs": [
         {
@@ -740,39 +470,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 137000,
-      "endMs": 140000,
-      "en": "its corresponding anti-black hole should have the same mass",
-      "zh": "按这个类比，所谓的「反黑洞」就该和它有相同的质量，",
-      "note": "should 不是义务，表示按类比推断。",
-      "vocabs": [
-        {
-          "word": "the same mass",
-          "meaning": "相同的质量",
-          "example": "The models have the same mass but different shapes."
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "startMs": 140000,
-      "endMs": 142000,
-      "en": "and opposite electric charge.",
-      "zh": "以及符号相反的电荷。",
-      "note": "electric 明确 charge 的物理含义；本条续接上一条的两个假设条件。",
-      "vocabs": [
-        {
-          "word": "opposite electric charge",
-          "meaning": "相反的电荷",
-          "example": "The graph marks a second particle with opposite electric charge."
-        }
-      ]
-    },
-    {
-      "id": 52,
-      "startMs": 142000,
-      "endMs": 144000,
+      "id": 32,
+      "startMs": 142520,
+      "endMs": 143640,
       "en": "What if we make them collide?",
       "zh": "如果在这个思想实验里，它们碰到一起呢？",
       "note": "What if 引出假想条件，语气像向观众抛出问题。",
@@ -785,9 +485,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 144000,
-      "endMs": 147000,
+      "id": 33,
+      "startMs": 144400,
+      "endMs": 147060,
       "en": "Sadly, the charge will just add up and cancel out.",
       "zh": "可惜，符号相反的电荷在相加后会抵消。",
       "note": "add up 指求和；等量反号的净电荷为零，并不是质量也会抵消。",
@@ -800,11 +500,11 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 147000,
-      "endMs": 150000,
-      "en": "So after the collision, we'll just get a new black hole",
-      "zh": "所以按这个简化图景，碰撞后只是形成一个新的黑洞，",
+      "id": 34,
+      "startMs": 147080,
+      "endMs": 152260,
+      "en": "So after the collision, we'll just get a new black hole twice as massive with no charge.",
+      "zh": "所以按这个简化图景，碰撞后只是形成一个新的黑洞，不带净电荷，质量接近两者起始质量之和；片中把它简化说成单个黑洞的两倍。",
       "note": "after 引出时间参照；并合过程可以辐射能量，不能只看开始和结束的电荷。",
       "vocabs": [
         {
@@ -815,24 +515,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 150000,
-      "endMs": 153000,
-      "en": "twice as massive with no charge.",
-      "zh": "不带净电荷，质量接近两者起始质量之和；片中把它简化说成单个黑洞的两倍。",
-      "note": "严格计算时有能量以辐射形式带走，结果不一定恰好是两倍。",
-      "vocabs": [
-        {
-          "word": "twice as massive",
-          "meaning": "质量是两倍",
-          "example": "The game depicts the new object as twice as massive."
-        }
-      ]
-    },
-    {
-      "id": 56,
-      "startMs": 153000,
-      "endMs": 155000,
+      "id": 35,
+      "startMs": 153300,
+      "endMs": 154680,
       "en": "Okay, we need to think bigger.",
       "zh": "好吧，看来得把思路放得更开一点。",
       "note": "bigger 不只指尺寸，也指不再局限于刚试过的想法。",
@@ -845,9 +530,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 155000,
-      "endMs": 156760,
+      "id": 36,
+      "startMs": 154680,
+      "endMs": 156520,
       "en": "and stretch physics harder.",
       "zh": "……把物理理论再往极限推一点。",
       "note": "stretch 是比喻，不是说物理定律可以被改变；语意承接上文。",
@@ -860,9 +545,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 159160,
-      "endMs": 162259,
+      "id": 37,
+      "startMs": 159000,
+      "endMs": 161980,
       "en": "Experiment four, destroy the event horizon.",
       "zh": "第四个思想实验：如果事件视界消失呢？",
       "note": "在黑洞语境中指信息不能向外传出的边界；本段标题不是操作指令。",
@@ -875,11 +560,11 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 163279,
-      "endMs": 166080,
-      "en": "It's true that a black hole can carry spin and charge,",
-      "zh": "黑洞确实可以具有自旋和电荷，",
+      "id": 38,
+      "startMs": 163320,
+      "endMs": 168520,
+      "en": "It's true that a black hole can carry spin and charge, but even for these crazy objects, there are limits.",
+      "zh": "黑洞确实可以具有自旋和电荷，但就连这些奇异的天体也有限度。",
       "note": "carry 在这里表示具有某种属性，不是搬运。",
       "vocabs": [
         {
@@ -890,26 +575,11 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 166080,
-      "endMs": 169120,
-      "en": "but even for these crazy objects, there are limits.",
-      "zh": "但就连这些奇异的天体也有限度。",
-      "note": "这里指理想化解中允许存在事件视界的参数范围。",
-      "vocabs": [
-        {
-          "word": "there are limits",
-          "meaning": "有上限；存在限制",
-          "example": "Even with an extension, there are limits."
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "startMs": 169120,
-      "endMs": 171940,
-      "en": "If the spin or the charge of a black hole becomes too large,",
-      "zh": "按这个思想实验，如果黑洞的自旋或电荷过大，",
+      "id": 39,
+      "startMs": 169080,
+      "endMs": 173340,
+      "en": "If the spin or the charge of a black hole becomes too large, something really weird will happen.",
+      "zh": "按这个思想实验，如果黑洞的自旋或电荷过大，模型就会出现一件很不寻常的事。",
       "note": "too 表超过允许范围；这里只是考察模型的边界，不是已知天体能达到的状态。",
       "vocabs": [
         {
@@ -920,24 +590,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 171940,
-      "endMs": 173800,
-      "en": "something really weird will happen.",
-      "zh": "模型就会出现一件很不寻常的事。",
-      "note": "something 后可接形容词；really 加强语气。",
-      "vocabs": [
-        {
-          "word": "something really weird",
-          "meaning": "某件非常古怪的事",
-          "example": "We noticed something really weird in the last photo."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 173800,
-      "endMs": 176000,
+      "id": 40,
+      "startMs": 173900,
+      "endMs": 175640,
       "en": "The event horizon will dissolve.",
       "zh": "按理想化的数学描述，事件视界将不复存在。",
       "note": "dissolve 是形象说法；这种假想情况并没有被观测到。",
@@ -950,11 +605,11 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 176920,
-      "endMs": 178980,
-      "en": "In a simplified way, we think of black holes",
-      "zh": "简单来说，我们常把黑洞想象成",
+      "id": 41,
+      "startMs": 176440,
+      "endMs": 183900,
+      "en": "In a simplified way, we think of black holes as hiding a singularity inside, an infinitely compressed mass with such strong gravity",
+      "zh": "简单来说，我们常把黑洞想象成一个内部藏着奇点的天体。在这种描述里，物质被压到极端，引力强到",
       "note": "用于提醒后面只是通俗图景，没涵盖全部理论细节。",
       "vocabs": [
         {
@@ -965,41 +620,11 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 178980,
-      "endMs": 181199,
-      "en": "as hiding a singularity inside,",
-      "zh": "一个内部藏着奇点的天体。",
-      "note": "hiding 是拟人写法；奇点是经典数学理论推至极限的描述。",
-      "vocabs": [
-        {
-          "word": "hiding a singularity inside",
-          "meaning": "里面藏着一个奇点",
-          "example": "The animation depicts a sphere hiding a singularity inside."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 181199,
-      "endMs": 184240,
-      "en": "an infinitely compressed mass with such strong gravity",
-      "zh": "在这种描述里，物质被压到极端，引力强到",
-      "note": "infinitely 指经典模型的极限，不是实测的物质状态。",
-      "vocabs": [
-        {
-          "word": "an infinitely compressed mass",
-          "meaning": "被压缩到无限程度的一团物质",
-          "example": "The textbook treats an infinitely compressed mass as an idealized limit."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 184240,
-      "endMs": 186800,
-      "en": "that absolutely nothing can escape from its surroundings,",
-      "zh": "越过这一边界的东西就再也无法逃向外部，",
+      "id": 42,
+      "startMs": 183900,
+      "endMs": 187500,
+      "en": "that absolutely nothing can escape from its surroundings, not even light.",
+      "zh": "越过这一边界的东西就再也无法逃向外部，哪怕是光。",
       "note": "absolutely 加强否定，描述事件视界内外的因果限制。",
       "vocabs": [
         {
@@ -1010,27 +635,12 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 186800,
-      "endMs": 188160,
-      "en": "not even light.",
-      "zh": "哪怕是光。",
-      "note": "even 突出最让人意外的对象，承接上一条的否定。",
-      "vocabs": [
-        {
-          "word": "not even light",
-          "meaning": "连光也不行",
-          "example": "In the sealed chamber, not even light could get through."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 188160,
-      "endMs": 189719,
-      "en": "This is why a black hole looks",
-      "zh": "所以，黑洞从外面看起来",
-      "note": "look 是系动词；这里的外观形容由下一条补完。",
+      "id": 43,
+      "startMs": 188080,
+      "endMs": 191560,
+      "en": "This is why a black hole looks like a black sphere of nothingness.",
+      "zh": "所以，黑洞从外面看起来就像一个漆黑、仿佛空无一物的球体。",
+      "note": "look 是系动词；这里的外观形容由接下来的话补完。",
       "vocabs": [
         {
           "word": "a black hole looks",
@@ -1040,26 +650,11 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 189719,
-      "endMs": 192120,
-      "en": "like a black sphere of nothingness.",
-      "zh": "就像一个漆黑、仿佛空无一物的球体。",
-      "note": "nothingness 形容直观外观，不表示黑洞没有质量。",
-      "vocabs": [
-        {
-          "word": "a black sphere of nothingness",
-          "meaning": "一个漆黑、仿佛空无一物的球体",
-          "example": "The artist painted a black sphere of nothingness."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 192120,
-      "endMs": 194160,
-      "en": "The event horizon is the outer edge",
-      "zh": "事件视界就是这个",
+      "id": 44,
+      "startMs": 192100,
+      "endMs": 195220,
+      "en": "The event horizon is the outer edge of this ultimate prison.",
+      "zh": "事件视界就是这个「终极牢笼」的外缘。",
       "note": "edge 在这里是概念上的界线，不是能碰到的固体壳。",
       "vocabs": [
         {
@@ -1070,24 +665,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 194160,
-      "endMs": 195600,
-      "en": "of this ultimate prison.",
-      "zh": "「终极牢笼」的外缘。",
-      "note": "prison 是不能由内向外传递信息的比喻，不是实体建筑。",
-      "vocabs": [
-        {
-          "word": "this ultimate prison",
-          "meaning": "这座终极牢笼",
-          "example": "The novel calls the isolated castle this ultimate prison."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 195600,
-      "endMs": 198600,
+      "id": 45,
+      "startMs": 195580,
+      "endMs": 198000,
       "en": "Cross it and you'll never be able to come back.",
       "zh": "越过它，就没法回到外面。",
       "note": "be able to 表能力或可能性；never 强调不可返回外部。",
@@ -1100,12 +680,12 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 198600,
-      "endMs": 200219,
-      "en": "But when a black hole rotates,",
-      "zh": "不过，黑洞旋转时，",
-      "note": "when 引出所讨论的情形，下一条才给出洗衣机类比。",
+      "id": 46,
+      "startMs": 198460,
+      "endMs": 202100,
+      "en": "But when a black hole rotates, it works a bit like a spinning washing machine.",
+      "zh": "不过，黑洞旋转时，影片说，可以把它想成有点像一台转动的洗衣机。",
+      "note": "when 引出所讨论的情形，接下来的话才给出洗衣机类比。",
       "vocabs": [
         {
           "word": "when a black hole rotates",
@@ -1115,26 +695,11 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 200219,
-      "endMs": 202799,
-      "en": "it works a bit like a spinning washing machine.",
-      "zh": "影片说，可以把它想成有点像一台转动的洗衣机。",
-      "note": "a bit like 标明比喻；不能据此理解为真的靠离心把物体甩出去。",
-      "vocabs": [
-        {
-          "word": "a spinning washing machine",
-          "meaning": "一台转动的洗衣机",
-          "example": "The machine sounded like a spinning washing machine."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 202799,
-      "endMs": 205680,
-      "en": "It's as if the rotation wants to repel nearby objects",
-      "zh": "这个比喻听起来像是，旋转试图排开附近物体，",
+      "id": 47,
+      "startMs": 202460,
+      "endMs": 209560,
+      "en": "It's as if the rotation wants to repel nearby objects and push them out of the black hole, which doesn't happen because its gravity is so strong.",
+      "zh": "这个比喻听起来像是，旋转试图排开附近物体，把它们推出黑洞。影片接着说，黑洞强大的引力使这并不会发生。",
       "note": "as if 引出拟人化比较，不是实际引力或运动的完整说明。",
       "vocabs": [
         {
@@ -1145,41 +710,11 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 205680,
-      "endMs": 207500,
-      "en": "and push them out of the black hole,",
-      "zh": "把它们推出黑洞。",
-      "note": "them 回指附近物体；这里只是延续比喻中的画面。",
-      "vocabs": [
-        {
-          "word": "push them out",
-          "meaning": "把它们推出去",
-          "example": "The crowd didn't push them out; they left on their own."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 207500,
-      "endMs": 210180,
-      "en": "which doesn't happen because its gravity is so strong.",
-      "zh": "影片接着说，黑洞强大的引力使这并不会发生。",
-      "note": "its 指黑洞；不能将上一条的洗衣机比喻反推为黑洞内的具体运动。",
-      "vocabs": [
-        {
-          "word": "its gravity is so strong",
-          "meaning": "它的引力如此强",
-          "example": "The textbook explains why its gravity is so strong."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 210180,
-      "endMs": 212840,
-      "en": "But if the rotation gets too fast,",
-      "zh": "不过，如果在理想模型里把自旋设得过大，",
+      "id": 48,
+      "startMs": 210220,
+      "endMs": 215940,
+      "en": "But if the rotation gets too fast, this effect will win and the event horizon will disappear.",
+      "zh": "不过，如果在理想模型里把自旋设得过大，按这套数学图景，事件视界就会消失。",
       "note": "原片以转速作通俗表述；理论边界涉及自旋参数，不是一个普通机械转速。",
       "vocabs": [
         {
@@ -1190,24 +725,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 212880,
-      "endMs": 216560,
-      "en": "this effect will win and the event horizon will disappear.",
-      "zh": "按这套数学图景，事件视界就会消失。",
-      "note": "这里谈旋转黑洞解的边界；没有证据表明现实黑洞能这样越过边界。",
-      "vocabs": [
-        {
-          "word": "the event horizon will disappear",
-          "meaning": "事件视界会消失",
-          "example": "In the fictional sequence, the event horizon will disappear."
-        }
-      ]
-    },
-    {
-      "id": 81,
+      "id": 49,
       "startMs": 216560,
-      "endMs": 219680,
+      "endMs": 218860,
       "en": "Nearby objects won't be imprisoned forever anymore.",
       "zh": "于是，附近的东西就不再被这种边界永久困住。",
       "note": "imprison 是比喻；这还依赖模型先失去视界的假设。",
@@ -1220,9 +740,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 219680,
-      "endMs": 221800,
+      "id": 50,
+      "startMs": 219660,
+      "endMs": 221480,
       "en": "The same thing happens with the electric charge.",
       "zh": "影片说，电荷在这种理论分析里也有限制。",
       "note": "with 引出另一种参数情形；同样只在理想化模型中讨论。",
@@ -1235,9 +755,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 221800,
-      "endMs": 225920,
+      "id": 51,
+      "startMs": 221840,
+      "endMs": 225120,
       "en": "Make it too large and our iron-clad jail will break open.",
       "zh": "如果电荷超过理论上限，按影片的比喻，这座固若金汤的牢笼也会打开。",
       "note": "iron-clad 强调牢固；对应的是旋转、带电黑洞模型的视界界限，不是真有铁壳。",
@@ -1250,11 +770,11 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 225920,
-      "endMs": 228600,
-      "en": "If we manage to destroy the event horizon,",
-      "zh": "那么，假如事件视界真的不复存在，",
+      "id": 52,
+      "startMs": 225500,
+      "endMs": 230300,
+      "en": "If we manage to destroy the event horizon, the singularity would still be there",
+      "zh": "那么，假如事件视界真的不复存在，按这个设想，奇点仍会在那里，",
       "note": "原片用第一人称推进思想实验，不表明有现实做法或证据。",
       "vocabs": [
         {
@@ -1265,24 +785,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 228600,
-      "endMs": 231080,
-      "en": "the singularity would still be there",
-      "zh": "按这个设想，奇点仍会在那里，",
-      "note": "would 标记假想结果；没有视界遮住的奇点称为裸奇点，尚无经确认的观测。",
-      "vocabs": [
-        {
-          "word": "would still be there",
-          "meaning": "仍会在那里；仍然存在",
-          "example": "Even after the repainting, the old mark would still be there."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 231080,
-      "endMs": 233960,
+      "id": 53,
+      "startMs": 231060,
+      "endMs": 233320,
       "en": "and objects would still naturally fall towards it.",
       "zh": "附近物体仍可能在引力影响下向它落去。",
       "note": "it 回指奇点；这是影片的简化模型叙述，不保证所有轨迹都如此。",
@@ -1295,9 +800,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 233960,
-      "endMs": 237379,
+      "id": 54,
+      "startMs": 233320,
+      "endMs": 236500,
       "en": "If you hit it, you would still die horribly and quickly.",
       "zh": "故事里的观察者若撞上它，原片设想结果仍会非常严重。",
       "note": "if 标出纯假想前提；片中措辞有戏剧效果，不是观测记录。",
@@ -1310,12 +815,12 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 237379,
-      "endMs": 239240,
-      "en": "But the vicinity of the singularity",
-      "zh": "不过，奇点附近的区域……",
-      "note": "vicinity 指邻近地带；后续结论由下一条接完。",
+      "id": 55,
+      "startMs": 237400,
+      "endMs": 241080,
+      "en": "But the vicinity of the singularity won't be an inescapable prison anymore.",
+      "zh": "不过，奇点附近的区域就不再是一座逃不出去的牢笼了。",
+      "note": "vicinity 指邻近地带；后续结论由接下来的话接完。",
       "vocabs": [
         {
           "word": "the vicinity of the singularity",
@@ -1325,24 +830,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 239240,
-      "endMs": 241840,
-      "en": "won't be an inescapable prison anymore.",
-      "zh": "就不再是一座逃不出去的牢笼了。",
-      "note": "inescapable 由否定前缀 in- 和 escapable 组成；牢笼是事件视界不可向外穿越的比喻。",
-      "vocabs": [
-        {
-          "word": "an inescapable prison",
-          "meaning": "无法逃脱的牢笼",
-          "example": "In the fairy tale, the tower looks like an inescapable prison."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 241840,
-      "endMs": 244359,
+      "id": 56,
+      "startMs": 241780,
+      "endMs": 244080,
       "en": "You could get as close as you want and come back.",
       "zh": "你想靠多近就靠多近，然后还能返回。",
       "note": "as + 形容词 + as you want 表示程度随意；这里依赖前文假设，并不表示靠近致密天体没有其他危险。",
@@ -1355,9 +845,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 245280,
-      "endMs": 248040,
+      "id": 57,
+      "startMs": 244900,
+      "endMs": 247120,
       "en": "This should count as destroying the black hole.",
       "zh": "这应该可以算是摧毁了黑洞。",
       "note": "count as 后接名词或动名词，表示符合一种定义；此处以失去事件视界为判据。",
@@ -1370,9 +860,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 248040,
-      "endMs": 248880,
+      "id": 58,
+      "startMs": 248060,
+      "endMs": 249000,
       "en": "Can we do it?",
       "zh": "我们能做到吗？",
       "note": "can 提问“能否做到”，这里问的是物理上是否可能，而不是在征求行动许可。",
@@ -1385,9 +875,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 249939,
-      "endMs": 252480,
+      "id": 59,
+      "startMs": 249880,
+      "endMs": 252220,
       "en": "Experiment five, overfeeding.",
       "zh": "实验五：喂得太多。",
       "note": "over- 有“过度”之意；影片把增加黑洞电荷或转动比喻成喂食，后续是思想实验。",
@@ -1400,11 +890,11 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 253460,
-      "endMs": 255359,
-      "en": "All we have to do is to overcharge",
-      "zh": "照这个思路，只需要让黑洞的电荷超出上限，",
+      "id": 60,
+      "startMs": 253100,
+      "endMs": 256640,
+      "en": "All we have to do is to overcharge or overspin the black hole.",
+      "zh": "照这个思路，只需要让黑洞的电荷超出上限，或者让它的自旋超出上限。",
       "note": "All we have to do is (to)… 常用于把设想说得简单，原句后面仍要讨论这是否可能。",
       "vocabs": [
         {
@@ -1415,26 +905,11 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 255359,
-      "endMs": 257200,
-      "en": "or overspin the black hole.",
-      "zh": "或者让它的自旋超出上限。",
-      "note": "overspin 指让自旋参数越过模型允许的范围，不只是“转得很快”。",
-      "vocabs": [
-        {
-          "word": "overspin the black hole",
-          "meaning": "让黑洞自旋超过上限",
-          "example": "The lecturer asked whether a hypothetical process could overspin the black hole."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 257200,
-      "endMs": 259560,
-      "en": "We could do this by throwing objects with a small mass",
-      "zh": "一个设想是，把质量小的物体投入黑洞，",
+      "id": 61,
+      "startMs": 256980,
+      "endMs": 264440,
+      "en": "We could do this by throwing objects with a small mass and a lot of charge or angular momentum so that the charge or spin increases faster than the mass.",
+      "zh": "一个设想是，把质量小的物体投入黑洞，但这些物体携带的电荷或角动量很大，让黑洞的电荷或自旋比它的质量增长得更快。",
       "note": "with 引出物体具有的性质；mass 是质量，不等于重量。",
       "vocabs": [
         {
@@ -1445,56 +920,11 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 259560,
-      "endMs": 261620,
-      "en": "and a lot of charge or angular momentum",
-      "zh": "但这些物体携带的电荷或角动量很大，",
-      "note": "charge 此处是电荷；angular momentum 是角动量，不是角速度。",
-      "vocabs": [
-        {
-          "word": "charge or angular momentum",
-          "meaning": "电荷或角动量",
-          "example": "The table has separate columns for charge or angular momentum, depending on the model."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 261620,
-      "endMs": 262920,
-      "en": "so that the charge or spin",
-      "zh": "让黑洞的电荷或自旋",
-      "note": "so that 引出设想中的目的或结果；主语 the charge or spin 的谓语接下一条。",
-      "vocabs": [
-        {
-          "word": "so that",
-          "meaning": "从而；以便",
-          "example": "I moved my chair so that everyone could see the screen."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 262920,
-      "endMs": 265200,
-      "en": "increases faster than the mass.",
-      "zh": "比它的质量增长得更快。",
-      "note": "faster than 用于变化率的比较；这里是对模型中相对增加的口语概括，不直接比较不同量纲的量。",
-      "vocabs": [
-        {
-          "word": "increases faster than",
-          "meaning": "比……增加得更快",
-          "example": "Demand increases faster than supply during the holiday rush."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 265200,
-      "endMs": 266859,
-      "en": "We have to overfeed the black hole",
-      "zh": "我们得一直给黑洞“喂过头”，",
+      "id": 62,
+      "startMs": 265100,
+      "endMs": 268840,
+      "en": "We have to overfeed the black hole until it reaches the point where it breaks open.",
+      "zh": "我们得一直给黑洞“喂过头”，直到它达到那个像是被撑开的临界点。",
       "note": "overfeed 通常指给生物过量喂食，这里是关于黑洞参数超限的比喻。",
       "vocabs": [
         {
@@ -1505,27 +935,12 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 266859,
-      "endMs": 269359,
-      "en": "until it reaches the point where it breaks open.",
-      "zh": "直到它达到那个像是被撑开的临界点。",
-      "note": "point where 可指某种情况开始发生的阶段；breaks open 是对视界消失假设的形象说法。",
-      "vocabs": [
-        {
-          "word": "reaches the point where",
-          "meaning": "达到……的临界点",
-          "example": "The story reaches the point where the two neighbors finally meet."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 269359,
-      "endMs": 271280,
-      "en": "However, whether you can actually do this",
-      "zh": "不过，这究竟能不能做到，",
-      "note": "whether 引出名词性从句；这里整个从句是下一条 is 的主语。",
+      "id": 63,
+      "startMs": 269360,
+      "endMs": 273660,
+      "en": "However, whether you can actually do this is the subject of passionate argument among physicists.",
+      "zh": "不过，这究竟能不能做到，在物理学家之间仍有激烈争论。",
+      "note": "whether 引出名词性从句；这里整个从句是接下来的话 is 的主语。",
       "vocabs": [
         {
           "word": "whether you can actually do this",
@@ -1535,24 +950,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 271280,
-      "endMs": 274400,
-      "en": "is the subject of passionate argument among physicists.",
-      "zh": "在物理学家之间仍有激烈争论。",
-      "note": "subject 在这里是“讨论的主题”，passionate 描写投入或激烈程度，不代表争论已经得出结论。",
-      "vocabs": [
-        {
-          "word": "the subject of passionate argument",
-          "meaning": "激烈争论的议题",
-          "example": "The future of the old theater was the subject of passionate argument."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 274400,
-      "endMs": 276359,
+      "id": 64,
+      "startMs": 274420,
+      "endMs": 275780,
       "en": "Think of a charged black hole.",
       "zh": "想象一个带电的黑洞。",
       "note": "charged 在这里指具有净电荷，不是“充好电”或“被指控”；影片开始讨论一个理想化例子。",
@@ -1565,11 +965,11 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 276359,
-      "endMs": 278000,
-      "en": "Equal charges repel each other",
-      "zh": "同种电荷会相互排斥。",
+      "id": 65,
+      "startMs": 276380,
+      "endMs": 281200,
+      "en": "Equal charges repel each other and the more of the same charges you squish together, the more they push back.",
+      "zh": "同种电荷会相互排斥。把越多同种电荷挤在一起，相互排斥就越强。",
       "note": "each other 表示两个或多个对象的相互作用；此处 equal charges 强调同号，而非电量必须相同。",
       "vocabs": [
         {
@@ -1580,41 +980,11 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 278000,
-      "endMs": 280320,
-      "en": "and the more of the same charges you squish together,",
-      "zh": "把越多同种电荷挤在一起，",
-      "note": "squish 是口语动词，带“把东西挤压”的画面感；本条 the more 与下一条呼应。",
-      "vocabs": [
-        {
-          "word": "you squish together",
-          "meaning": "你挤到一起",
-          "example": "The more cushions you squish together, the less space each one takes up."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 280320,
-      "endMs": 281760,
-      "en": "the more they push back.",
-      "zh": "相互排斥就越强。",
-      "note": "push back 可是实际的反推，也可比喻反对提议；这里指电荷之间相互排斥。",
-      "vocabs": [
-        {
-          "word": "push back",
-          "meaning": "反推；产生抵抗",
-          "example": "The committee is likely to push back on a plan that removes the only bus stop."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 281760,
-      "endMs": 284479,
-      "en": "So let's say that we have a negatively charged black hole",
-      "zh": "假设我们有一个带负电的黑洞，",
+      "id": 66,
+      "startMs": 281600,
+      "endMs": 289140,
+      "en": "So let's say that we have a negatively charged black hole and we want to overfeed it with electrons, for example, whose charge is far larger than its mass.",
+      "zh": "假设我们有一个带负电的黑洞，想用电子来把它“喂”过头，例如，电子在模型所用的尺度下，电荷相对其质量非常大。",
       "note": "negatively 在此指电荷符号为负，不是价值判断；let's say 在论述中常用来引入假设。",
       "vocabs": [
         {
@@ -1625,41 +995,11 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 284479,
-      "endMs": 286360,
-      "en": "and we want to overfeed it with electrons,",
-      "zh": "想用电子来把它“喂”过头，",
-      "note": "overfeed A with B 表示借 B 给 A 加得过多；这里在谈一个理想化设想，不是现实操作。",
-      "vocabs": [
-        {
-          "word": "overfeed it with electrons",
-          "meaning": "用电子把它“喂”得过多",
-          "example": "The cartoon asks whether anyone could overfeed it with electrons."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 286360,
-      "endMs": 290000,
-      "en": "for example, whose charge is far larger than its mass.",
-      "zh": "例如，电子在模型所用的尺度下，电荷相对其质量非常大。",
-      "note": "whose 引出表示所属关系的从句；far 强化比较。电荷和质量量纲不同，原句是按模型尺度作相对比较。",
-      "vocabs": [
-        {
-          "word": "whose charge is far larger",
-          "meaning": "它的电荷远大于……",
-          "example": "They illustrated an object whose charge is far larger than that of the other object in the diagram."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 290000,
-      "endMs": 293080,
-      "en": "The electrons will feel an electrostatic repulsion",
-      "zh": "电子会受到静电斥力。",
+      "id": 67,
+      "startMs": 289140,
+      "endMs": 296780,
+      "en": "The electrons will feel an electrostatic repulsion and the more electrons we throw, the larger the negative charge of the black hole will be",
+      "zh": "电子会受到静电斥力。按这个设想，送去的电子越多，黑洞所带负电荷的量就越大，",
       "note": "electrostatic 指与静电相关；feel 在物理语境中表示“受到作用”，并非有意识地感觉。",
       "vocabs": [
         {
@@ -1670,39 +1010,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 293080,
-      "endMs": 294639,
-      "en": "and the more electrons we throw,",
-      "zh": "按这个设想，送去的电子越多，",
-      "note": "the more… 在此引出后续关联；throw 是旁白用来形象讲解的用词。",
-      "vocabs": [
-        {
-          "word": "the more electrons we throw",
-          "meaning": "我们丢进去的电子越多",
-          "example": "In the story, the more electrons we throw at the imaginary shield, the stronger its glow becomes."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 294639,
-      "endMs": 297180,
-      "en": "the larger the negative charge of the black hole will be",
-      "zh": "黑洞所带负电荷的量就越大，",
-      "note": "larger negative charge 此处指负电荷的绝对量变大，不是带符号的数值变得更大。",
-      "vocabs": [
-        {
-          "word": "negative charge",
-          "meaning": "负电荷",
-          "example": "The minus sign in the diagram denotes a negative charge."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 297180,
-      "endMs": 299000,
+      "id": 68,
+      "startMs": 297240,
+      "endMs": 298300,
       "en": "and the stronger the repulsion.",
       "zh": "排斥力也就越强。",
       "note": "the stronger… 与前文 the more… 组成“越……就越……”；末尾可省略重复的 will be。",
@@ -1715,11 +1025,11 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 299000,
-      "endMs": 300680,
-      "en": "But once we reach the upper limit,",
-      "zh": "但一旦达到上限，",
+      "id": 69,
+      "startMs": 298960,
+      "endMs": 305100,
+      "en": "But once we reach the upper limit, the electrostatic repulsion will be so strong that it won't allow any more electrons to come in.",
+      "zh": "但一旦达到上限，静电斥力就会大到不再让更多电子进来。",
       "note": "upper limit 是上限，在这里是理想化模型的临界值，不是所有黑洞的统一数值。",
       "vocabs": [
         {
@@ -1730,39 +1040,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 300680,
-      "endMs": 303000,
-      "en": "the electrostatic repulsion will be so strong",
-      "zh": "静电斥力就会大到",
-      "note": "so strong 与下一条 that 连成结果结构；此处是该带电模型下的物理推演。",
-      "vocabs": [
-        {
-          "word": "the electrostatic repulsion",
-          "meaning": "静电斥力",
-          "example": "The exhibit uses animation to make the electrostatic repulsion visible."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 303000,
-      "endMs": 305640,
-      "en": "that it won't allow any more electrons to come in.",
-      "zh": "不再让更多电子进来。",
-      "note": "any more 加可数复数表示“再多的”；和否定搭配表示“一个也不能再多”。",
-      "vocabs": [
-        {
-          "word": "any more electrons",
-          "meaning": "任何更多的电子",
-          "example": "The model assumes that the cloud doesn't gain any more electrons."
-        }
-      ]
-    },
-    {
-      "id": 118,
-      "startMs": 305640,
-      "endMs": 309060,
+      "id": 70,
+      "startMs": 305340,
+      "endMs": 308420,
       "en": "At this point, the black hole will refuse to be overfed.",
       "zh": "到了这一步，黑洞就会“拒绝再吃”。",
       "note": "refuse 后可接被动不定式 to be overfed；这里是拟人手法，不表示黑洞有意愿。",
@@ -1775,12 +1055,12 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 309060,
-      "endMs": 310240,
-      "en": "With the spin, it's...",
-      "zh": "至于自旋，情况就……",
-      "note": "with 在片尾半句用于换谈另一种变量，不能据此猜测未说完的结论。",
+      "id": 71,
+      "startMs": 308920,
+      "endMs": 310300,
+      "en": "With the spin, it's similar.",
+      "zh": "自旋的情况也类似。",
+      "note": "with the spin 用来转到另一个变量；similar 指前文关于上限的类比。",
       "vocabs": [
         {
           "word": "With the spin",
@@ -1790,9 +1070,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 310000,
-      "endMs": 314000,
+      "id": 72,
+      "startMs": 310860,
+      "endMs": 313980,
       "en": "Once the black hole reaches its upper limit, it won't gobble more spin.",
       "zh": "一旦黑洞达到自旋上限，就不会再吞进更多自旋了。",
       "note": "upper limit 指模型允许的最大值；gobble 是把吸收角动量比作吞食。",
@@ -1805,9 +1085,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 314000,
-      "endMs": 317000,
+      "id": 73,
+      "startMs": 314420,
+      "endMs": 317260,
       "en": "But some scientists have discovered what looks like a loophole.",
       "zh": "但有些科学家找到了一个看似能绕开限制的漏洞。",
       "note": "looks like 表示表象，尚未确认限制真的能被绕开。",
@@ -1820,11 +1100,11 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 317000,
-      "endMs": 320000,
-      "en": "If, an instant before the black hole reaches the limit,",
-      "zh": "设想在黑洞到达上限前的一瞬间，",
+      "id": 74,
+      "startMs": 317260,
+      "endMs": 325880,
+      "en": "If, an instant before the black hole reaches the limit, we throw the right amount of matter in in just the right way, it looks like we could actually overfeed it.",
+      "zh": "设想在黑洞到达上限前的一瞬间，有恰好适量的物质以恰当的方式落进去，按这种推算，我们好像真能让黑洞超出那个上限。",
       "note": "instant 强调极短时间；这里设置思想实验的条件。",
       "vocabs": [
         {
@@ -1835,39 +1115,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 320000,
-      "endMs": 323000,
-      "en": "we throw the right amount of matter in in just the right way,",
-      "zh": "有恰好适量的物质以恰当的方式落进去，",
-      "note": "just 加强 right；原片这里只描述假设条件，并未给出实现方法。",
-      "vocabs": [
-        {
-          "word": "in just the right way",
-          "meaning": "以恰到好处的方式",
-          "example": "The lid fits if you turn it in just the right way."
-        }
-      ]
-    },
-    {
-      "id": 124,
-      "startMs": 323000,
-      "endMs": 326000,
-      "en": "it looks like we could actually overfeed it.",
-      "zh": "按这种推算，我们好像真能让黑洞超出那个上限。",
-      "note": "overfeed 沿用上文吞食的比喻，指假设中超越自旋上限。",
-      "vocabs": [
-        {
-          "word": "actually overfeed it",
-          "meaning": "真能把它喂过量",
-          "example": "The care sheet warns that it's easy to actually overfeed it."
-        }
-      ]
-    },
-    {
-      "id": 125,
-      "startMs": 326000,
-      "endMs": 330000,
+      "id": 75,
+      "startMs": 326620,
+      "endMs": 330220,
       "en": "Most scientists are skeptical, but let's give it a try anyway.",
       "zh": "大多数科学家对此持怀疑态度，但不妨在思想实验里试试看。",
       "note": "skeptical 表示暂不相信；give it a try 在这里指继续做设想。",
@@ -1880,12 +1130,12 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 331000,
-      "endMs": 332000,
-      "en": "The End.",
-      "zh": "结束。",
-      "note": "常作为影片或故事结尾的屏幕字样；这里带幽默效果。",
+      "id": 76,
+      "startMs": 331540,
+      "endMs": 332100,
+      "en": "The End?",
+      "zh": "结束了？",
+      "note": "反问式章节标题，表示接下来还有理论问题。",
       "vocabs": [
         {
           "word": "The End",
@@ -1895,9 +1145,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 332000,
-      "endMs": 334000,
+      "id": 77,
+      "startMs": 333100,
+      "endMs": 333980,
       "en": "Breaking Physics.",
       "zh": "打破物理规律。",
       "note": "作章节标题用，是对接下来理论难题的夸张概括。",
@@ -1910,9 +1160,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 334000,
-      "endMs": 336000,
+      "id": 78,
+      "startMs": 334680,
+      "endMs": 335920,
       "en": "There is a catch, though.",
       "zh": "不过，有个问题。",
       "note": "catch 在口语里可指使好消息没那么简单的条件或麻烦。",
@@ -1925,9 +1175,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 336000,
-      "endMs": 339000,
+      "id": 79,
+      "startMs": 336520,
+      "endMs": 339380,
       "en": "The event horizon of a black hole hides the singularity.",
       "zh": "黑洞的事件视界把奇点藏在了里面。",
       "note": "在广义相对论中，它是内外能否向远方传递信号的因果边界。",
@@ -1940,11 +1190,11 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 339000,
-      "endMs": 343000,
-      "en": "So, destroying the horizon would leave us with a naked singularity,",
-      "zh": "所以在这个假设里，一旦视界消失，剩下的就是一个裸奇点，",
+      "id": 80,
+      "startMs": 339880,
+      "endMs": 345900,
+      "en": "So, destroying the horizon would leave us with a naked singularity, one that is not hidden by an event horizon.",
+      "zh": "所以在这个假设里，一旦视界消失，剩下的就是一个裸奇点，也就是没有事件视界把它遮住的奇点。",
       "note": "naked 比喻未被视界遮住；这是理论设想，不是已观测对象。",
       "vocabs": [
         {
@@ -1955,24 +1205,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 343000,
-      "endMs": 346000,
-      "en": "one that is not hidden by an event horizon.",
-      "zh": "也就是没有事件视界把它遮住的奇点。",
-      "note": "过去分词构成被动结构；by 引出起遮挡作用的事物。",
-      "vocabs": [
-        {
-          "word": "not hidden by",
-          "meaning": "不被……遮住",
-          "example": "The smaller sign was not hidden by the branches."
-        }
-      ]
-    },
-    {
-      "id": 132,
-      "startMs": 346000,
-      "endMs": 348000,
+      "id": 81,
+      "startMs": 345900,
+      "endMs": 347520,
       "en": "And this poses a problem.",
       "zh": "这就带来了一个难题。",
       "note": "pose 搭配 problem、question 或 risk 时表示引出难题、疑问或风险。",
@@ -1985,9 +1220,9 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 348000,
-      "endMs": 350000,
+      "id": 82,
+      "startMs": 348040,
+      "endMs": 350300,
       "en": "It could mean the end of physics as we know it.",
       "zh": "这可能意味着，我们所熟悉的物理学到了失效的边界。",
       "note": "表示通常理解的版本；could 仍是可能，并非说所有物理学都会终结。",
@@ -2000,9 +1235,9 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 350000,
-      "endMs": 353000,
+      "id": 83,
+      "startMs": 350940,
+      "endMs": 352920,
       "en": "There's a big dirty secret about black holes.",
       "zh": "关于黑洞，还有一个鲜少直说的大秘密。",
       "note": "dirty secret 常用于夸张铺垫，不一定真有不当行为。",
@@ -2015,9 +1250,9 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 353000,
-      "endMs": 358000,
+      "id": 84,
+      "startMs": 353400,
+      "endMs": 357800,
       "en": "Contrary to widespread belief, the singularity of a black hole is not really at its center.",
       "zh": "与很多人的想法相反，黑洞奇点并不真的像个点那样待在中心。",
       "note": "contrary to 引出要纠正的看法；影片所说的是某些经典时空图景。",
@@ -2030,9 +1265,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 358000,
-      "endMs": 359000,
+      "id": 85,
+      "startMs": 358460,
+      "endMs": 358600,
       "en": "No.",
       "zh": "不是。",
       "note": "独立出现，用短停顿否定上文提到的常见想法。",
@@ -2045,9 +1280,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 359000,
-      "endMs": 362000,
+      "id": 86,
+      "startMs": 359300,
+      "endMs": 362300,
       "en": "It's in the future of whatever crosses the horizon.",
       "zh": "对穿过视界的东西而言，在某些经典图景里，奇点在它们的未来。",
       "note": "这里指沿相应的因果路径走向未来，不是泛指所有黑洞内部的全局结构。",
@@ -2060,12 +1295,12 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 362000,
-      "endMs": 365000,
-      "en": "Black holes warp the universe so drastically",
-      "zh": "黑洞能让时空弯曲得很厉害，",
-      "note": "so 加副词表示程度，也为下一条的 that 结果从句作铺垫。",
+      "id": 87,
+      "startMs": 362960,
+      "endMs": 369300,
+      "en": "Black holes warp the universe so drastically that, at the event horizon, space and time switch their roles.",
+      "zh": "黑洞能让时空弯曲得很厉害，影片把视界附近的变化通俗说成：“空间和时间换了角色。”",
+      "note": "so 加副词表示程度，也为接下来的话的 that 结果从句作铺垫。",
       "vocabs": [
         {
           "word": "so drastically",
@@ -2075,24 +1310,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 365000,
-      "endMs": 369000,
-      "en": "that, at the event horizon, space and time switch their roles.",
-      "zh": "影片把视界附近的变化通俗说成：“空间和时间换了角色。”",
-      "note": "这是通俗说法，指某些坐标方向的时间性与空间性改变，不是普适的字面互换。",
-      "vocabs": [
-        {
-          "word": "switch their roles",
-          "meaning": "互换角色",
-          "example": "Midway through the rehearsal, the two actors switch their roles."
-        }
-      ]
-    },
-    {
-      "id": 140,
-      "startMs": 369000,
-      "endMs": 374000,
+      "id": 88,
+      "startMs": 369800,
+      "endMs": 373980,
       "en": "Once you cross it, falling towards the center means going towards the future.",
       "zh": "一旦越过视界，在这幅图景里，向内下落就像沿着自己的未来前进。",
       "note": "强调向内是未来因果演化的一部分；它依赖这里所采用的经典模型。",
@@ -2105,9 +1325,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 374000,
-      "endMs": 376000,
+      "id": 89,
+      "startMs": 374480,
+      "endMs": 375880,
       "en": "That's why you can't escape.",
       "zh": "这就是为什么你无法逃出去。",
       "note": "that 指上文的因果方向；“出不去”指无法由事件视界内回到外部。",
@@ -2120,12 +1340,12 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 376000,
-      "endMs": 379000,
-      "en": "Stopping your fall and turning back would be just as impossible",
-      "zh": "想停止下落并掉头回去，就像",
-      "note": "as 引出下一条作类比的情形；just 加强“同样”。",
+      "id": 90,
+      "startMs": 376800,
+      "endMs": 381600,
+      "en": "Stopping your fall and turning back would be just as impossible as stopping time and traveling to the past.",
+      "zh": "想停止下落并掉头回去，就像让时间停下来、回到过去一样不可能。",
+      "note": "as 引出接下来的话作类比的情形；just 加强“同样”。",
       "vocabs": [
         {
           "word": "just as impossible",
@@ -2135,24 +1355,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 379000,
-      "endMs": 382000,
-      "en": "as stopping time and traveling to the past.",
-      "zh": "让时间停下来、回到过去一样不可能。",
-      "note": "动名词和 stopping time 并列；影片借它比喻因果限制。",
-      "vocabs": [
-        {
-          "word": "traveling to the past",
-          "meaning": "回到过去",
-          "example": "The old radio play was about traveling to the past."
-        }
-      ]
-    },
-    {
-      "id": 144,
-      "startMs": 382000,
-      "endMs": 387000,
+      "id": 91,
+      "startMs": 382340,
+      "endMs": 386520,
       "en": "So the singularity is actually in your future, not in front of you.",
       "zh": "也就是说，在这个图景里，奇点在你的未来，而不是摆在你面前。",
       "note": "将空间位置与个人沿路径的未来作对比。",
@@ -2165,12 +1370,12 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 387000,
-      "endMs": 389000,
-      "en": "And just like you can't see your own future,",
-      "zh": "就像你看不见自己的未来一样，",
-      "note": "用来建立类比；下一条说明由此要表达什么。",
+      "id": 92,
+      "startMs": 387280,
+      "endMs": 391660,
+      "en": "And just like you can't see your own future, you won't see the singularity until you hit it.",
+      "zh": "就像你看不见自己的未来一样，你要到抵达奇点时才会遇到它，而不是事先看见。",
+      "note": "用来建立类比；接下来的话说明由此要表达什么。",
       "vocabs": [
         {
           "word": "just like",
@@ -2180,26 +1385,11 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 389000,
-      "endMs": 392000,
-      "en": "you won't see the singularity until you hit it.",
-      "zh": "你要到抵达奇点时才会遇到它，而不是事先看见。",
-      "note": "hit 在这里是通俗说法，指路径到达经典描述的边界；不必理解成撞上实体。",
-      "vocabs": [
-        {
-          "word": "until you hit it",
-          "meaning": "直到你碰到它",
-          "example": "The gap is hard to see until you hit it with the light."
-        }
-      ]
-    },
-    {
-      "id": 147,
-      "startMs": 392000,
-      "endMs": 395000,
-      "en": "But you also can't hit something that's in your future,",
-      "zh": "但你也不能把未来中的某个东西当成眼前的物体来撞上，",
+      "id": 93,
+      "startMs": 392220,
+      "endMs": 399700,
+      "en": "But you also can't hit something that's in your future, only sort of experience it, like you'll experience your next birthday when it happens.",
+      "zh": "但你也不能把未来中的某个东西当成眼前的物体来撞上，只是到了那时，才会以某种方式经历它，就像下一个生日到了，你才会过那个生日。",
       "note": "that's 引导定语从句；字幕以逗号停顿，原论证尚未说完。",
       "vocabs": [
         {
@@ -2210,41 +1400,11 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 395000,
-      "endMs": 397000,
-      "en": "only sort of experience it,",
-      "zh": "……只是到了那时，才会以某种方式经历它，",
-      "note": "口语中弱化表述，提示这里的“经历”不是通常意义上的体验。",
-      "vocabs": [
-        {
-          "word": "sort of",
-          "meaning": "有点、可以说是",
-          "example": "I sort of remember where we left the map."
-        }
-      ]
-    },
-    {
-      "id": 149,
-      "startMs": 397000,
-      "endMs": 400000,
-      "en": "like you'll experience your next birthday when it happens.",
-      "zh": "……就像下一个生日到了，你才会过那个生日。",
-      "note": "when 引出时间从句；用生日说明此刻无法经历未来的事件。",
-      "vocabs": [
-        {
-          "word": "when it happens",
-          "meaning": "等它发生时",
-          "example": "You don't have to decide now; we can talk about it when it happens."
-        }
-      ]
-    },
-    {
-      "id": 150,
-      "startMs": 400000,
-      "endMs": 403000,
-      "en": "Singularities that are in the future are not a problem",
-      "zh": "位于未来的奇点，在这个设想里并不构成问题，",
+      "id": 94,
+      "startMs": 400860,
+      "endMs": 404860,
+      "en": "Singularities that are in the future are not a problem because we can't see them or interact with them.",
+      "zh": "位于未来的奇点，在这个设想里并不构成问题，因为我们既看不见它们，也无法与它们相互作用。",
       "note": "这里的 future 是叙述中因果关系的概括；不是说未来的奇点没有物理意义。",
       "vocabs": [
         {
@@ -2255,24 +1415,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 403000,
-      "endMs": 405000,
-      "en": "because we can't see them or interact with them.",
-      "zh": "……因为我们既看不见它们，也无法与它们相互作用。",
-      "note": "interact with 在这里指产生物理联系或影响；or 连接两件都不能做的事。",
-      "vocabs": [
-        {
-          "word": "interact with",
-          "meaning": "与……相互作用、互动",
-          "example": "At the museum, children can interact with some of the exhibits."
-        }
-      ]
-    },
-    {
-      "id": 152,
-      "startMs": 405000,
-      "endMs": 409000,
+      "id": 95,
+      "startMs": 404860,
+      "endMs": 408740,
       "en": "But a naked singularity would be in front of us for all of us to see.",
       "zh": "但如果有裸奇点，它就会出现在我们面前，人人都能看见。",
       "note": "naked 指假想奇点没有被事件视界遮蔽，而不是说它已被观测到。",
@@ -2285,9 +1430,9 @@
       ]
     },
     {
-      "id": 153,
-      "startMs": 409000,
-      "endMs": 411000,
+      "id": 96,
+      "startMs": 409440,
+      "endMs": 410140,
       "en": "What would we see?",
       "zh": "那我们会看见什么呢？",
       "note": "would 延续上一条的假设，并不是在问已经观测到了什么。",
@@ -2300,9 +1445,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 411000,
-      "endMs": 414000,
+      "id": 97,
+      "startMs": 411160,
+      "endMs": 413320,
       "en": "Well, the whole point is that it's impossible to know.",
       "zh": "关键就在于：我们没法知道。",
       "note": "whole 强调真正重要的是后面 that 引出的内容。",
@@ -2315,11 +1460,11 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 414000,
-      "endMs": 416000,
-      "en": "A singularity is a region of infinite gravity,",
-      "zh": "按片中的通俗说法，奇点是引力变得无限强的地方，",
+      "id": 98,
+      "startMs": 414120,
+      "endMs": 418720,
+      "en": "A singularity is a region of infinite gravity, and gravity is the bending of space-time.",
+      "zh": "按片中的通俗说法，奇点是引力变得无限强的地方，而引力就是时空的弯曲。",
       "note": "这是用引力趋向无穷描述某些经典模型的极限，不是已测得的物理区域。",
       "vocabs": [
         {
@@ -2330,26 +1475,11 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 416000,
-      "endMs": 419000,
-      "en": "and gravity is the bending of space-time.",
-      "zh": "……而引力就是时空的弯曲。",
-      "note": "bending 是直观说法；广义相对论用时空几何来描述引力。",
-      "vocabs": [
-        {
-          "word": "the bending of space-time",
-          "meaning": "时空的弯曲",
-          "example": "The display uses a grid to illustrate the bending of space-time."
-        }
-      ]
-    },
-    {
-      "id": 157,
-      "startMs": 419000,
-      "endMs": 422000,
-      "en": "At a singularity, the bending is so radical",
-      "zh": "在奇点处，模型中的弯曲极为剧烈，",
+      "id": 99,
+      "startMs": 419120,
+      "endMs": 424460,
+      "en": "At a singularity, the bending is so radical that the fabric of space-time is literally broken.",
+      "zh": "在奇点处，模型中的弯曲极为剧烈，用旁白的比喻来说，时空这块“布”就像被撕破了。",
       "note": "so 与下条的 that 构成结果结构；radical 在这里强调程度，不指政治立场。",
       "vocabs": [
         {
@@ -2360,24 +1490,9 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 422000,
-      "endMs": 425000,
-      "en": "that the fabric of space-time is literally broken.",
-      "zh": "……用旁白的比喻来说，时空这块“布”就像被撕破了。",
-      "note": "fabric 是形象化比喻；“破”在这里指经典时空描述不再适用，不是观测到一块布被撕裂。",
-      "vocabs": [
-        {
-          "word": "the fabric of space-time",
-          "meaning": "时空的结构、时空这块“布”",
-          "example": "The model represents the fabric of space-time with a flexible grid."
-        }
-      ]
-    },
-    {
-      "id": 159,
-      "startMs": 425000,
-      "endMs": 428000,
+      "id": 100,
+      "startMs": 425320,
+      "endMs": 427420,
       "en": "Space and time don't exist anymore.",
       "zh": "也就是说，按这种描述，空间和时间已经无法照常定义。",
       "note": "原文是面向公众的形象说法；不能由此断言物理上的时空消失已经获得证实。",
@@ -2390,11 +1505,11 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 428000,
-      "endMs": 430000,
-      "en": "This means that you can't predict anything,",
-      "zh": "这就意味着，按原有模型，什么都预测不了，",
+      "id": 101,
+      "startMs": 428200,
+      "endMs": 434840,
+      "en": "This means that you can't predict anything, since predicting means making a forecast about where and when something will happen.",
+      "zh": "这就意味着，按原有模型，什么都预测不了，因为预测就是预先判断某件事会在什么地方、什么时间发生。",
       "note": "can't 对 anything 形成全否定；这里讨论的是模型的预测能力。",
       "vocabs": [
         {
@@ -2405,39 +1520,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 430000,
-      "endMs": 432000,
-      "en": "since predicting means making a forecast",
-      "zh": "……因为预测就是预先判断……",
-      "note": "means 后接动名词短语解释 predict 的含义，细节跨到下一条。",
-      "vocabs": [
-        {
-          "word": "making a forecast",
-          "meaning": "作出预测",
-          "example": "The team checked older records before making a forecast."
-        }
-      ]
-    },
-    {
-      "id": 162,
-      "startMs": 432000,
-      "endMs": 436000,
-      "en": "about where and when something will happen.",
-      "zh": "……某件事会在什么地方、什么时间发生。",
-      "note": "两个疑问词并列；间接疑问整体不按一般问句倒装。",
-      "vocabs": [
-        {
-          "word": "where and when",
-          "meaning": "在何处、在何时",
-          "example": "The guide tells visitors where and when the festival takes place."
-        }
-      ]
-    },
-    {
-      "id": 163,
-      "startMs": 436000,
-      "endMs": 439000,
+      "id": 102,
+      "startMs": 435680,
+      "endMs": 438560,
       "en": "But where and when have lost their meaning.",
       "zh": "但按这个设想，“哪里”和“何时”已失去原来的意义。",
       "note": "现在完成时强调过去变化对当下的结果；their 指两个概念。",
@@ -2450,11 +1535,11 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 439000,
-      "endMs": 442000,
-      "en": "So we have an unpredictable thing with infinite gravity",
-      "zh": "于是，照旁白的形象说法，就出现了一个无法预测、引力无限强的东西，",
+      "id": 103,
+      "startMs": 439400,
+      "endMs": 443460,
+      "en": "So we have an unpredictable thing with infinite gravity and therefore infinite energy.",
+      "zh": "于是，照旁白的形象说法，就出现了一个无法预测、引力无限强的东西，按视频的说法，它因此也有无限能量。",
       "note": "unpredictable 指行为无法按原有模型预测；不是已实测存在的某种物体。",
       "vocabs": [
         {
@@ -2465,26 +1550,11 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 442000,
-      "endMs": 444000,
-      "en": "and therefore infinite energy.",
-      "zh": "……按视频的说法，它因此也有无限能量。",
-      "note": "therefore 表明这是旁白在叙述中作出的推论；不能当作可利用的无限能源。",
-      "vocabs": [
-        {
-          "word": "therefore",
-          "meaning": "因此、所以",
-          "example": "The room was full; therefore, we moved the meeting outside."
-        }
-      ]
-    },
-    {
-      "id": 166,
-      "startMs": 444000,
-      "endMs": 447000,
-      "en": "This means that anything could come out of it for no reason,",
-      "zh": "照这个夸张的设想，什么东西都可能无缘无故从里面冒出来，",
+      "id": 104,
+      "startMs": 444160,
+      "endMs": 449800,
+      "en": "This means that anything could come out of it for no reason, from a pile of bananas to lost socks or a solar system.",
+      "zh": "照这个夸张的设想，什么东西都可能无缘无故从里面冒出来，一堆香蕉、丢掉的袜子，甚至一个太阳系。",
       "note": "用来突出缺少可解释的因果关系；不是对真实观测的描述。",
       "vocabs": [
         {
@@ -2495,27 +1565,12 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 447000,
-      "endMs": 450000,
-      "en": "from a pile of bananas to lost socks or a solar system.",
-      "zh": "……一堆香蕉、丢掉的袜子，甚至一个太阳系。",
-      "note": "from … to … 拉开例子跨度，突显旁白故意用了荒诞比喻。",
-      "vocabs": [
-        {
-          "word": "a pile of",
-          "meaning": "一堆……",
-          "example": "A pile of old coats blocked the closet door."
-        }
-      ]
-    },
-    {
-      "id": 168,
-      "startMs": 450000,
-      "endMs": 453000,
-      "en": "Predictability, causality, and physics as we know it,",
-      "zh": "可预测性、因果关系，以及我们熟悉的物理学，",
-      "note": "as we know it 限定为我们目前熟悉的形式；谓语跨到下一条。",
+      "id": 105,
+      "startMs": 450600,
+      "endMs": 454320,
+      "en": "Predictability, causality, and physics as we know it, would break down.",
+      "zh": "可预测性、因果关系，以及我们熟悉的物理学，都会失效。",
+      "note": "as we know it 限定为我们目前熟悉的形式；谓语跨到接下来的话。",
       "vocabs": [
         {
           "word": "physics as we know it",
@@ -2525,26 +1580,11 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 453000,
-      "endMs": 455000,
-      "en": "would break down.",
-      "zh": "……都会失效。",
-      "note": "在抽象语境中表示规律、系统或解释框架不再起作用，不是指物品碎裂。",
-      "vocabs": [
-        {
-          "word": "break down",
-          "meaning": "失效、无法继续运转",
-          "example": "The scheduling system would break down without up-to-date records."
-        }
-      ]
-    },
-    {
-      "id": 170,
-      "startMs": 455000,
-      "endMs": 458000,
-      "en": "We think that singularities should exist in nature",
-      "zh": "我们认为，自然界可能会出现奇点，",
+      "id": 106,
+      "startMs": 454980,
+      "endMs": 463420,
+      "en": "We think that singularities should exist in nature because we can prove that under very general conditions, gravitational collapse leads to the formation of singularities.",
+      "zh": "我们认为，自然界可能会出现奇点，因为有定理表明，在相当一般的条件下，引力坍缩会导向所谓的奇点。",
       "note": "前面的 We think 表明这是一种理论判断；不等同于已经直接观测。",
       "vocabs": [
         {
@@ -2555,56 +1595,11 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 458000,
-      "endMs": 461000,
-      "en": "because we can prove that under very general conditions,",
-      "zh": "……因为有定理表明，在相当一般的条件下，",
-      "note": "under 给出前提；general 指适用范围较广，并不表示毫无条件。",
-      "vocabs": [
-        {
-          "word": "under very general conditions",
-          "meaning": "在相当一般的条件下",
-          "example": "The rule holds under very general conditions, but it still has exceptions."
-        }
-      ]
-    },
-    {
-      "id": 172,
-      "startMs": 461000,
-      "endMs": 464000,
-      "en": "gravitational collapse leads to the formation of singularities.",
-      "zh": "……引力坍缩会导向所谓的奇点。",
-      "note": "用通俗语言谈坍缩；严格说，相关定理在特定假设下给出测地线不完备，不保证有可见的实体或所有物理量发散。",
-      "vocabs": [
-        {
-          "word": "gravitational collapse",
-          "meaning": "引力坍缩",
-          "example": "The exhibit introduces gravitational collapse with a simple animation."
-        }
-      ]
-    },
-    {
-      "id": 173,
-      "startMs": 464000,
-      "endMs": 467000,
-      "en": "However, scientists don't think so.",
-      "zh": "不过，科学家并不这么看。",
-      "note": "so 代指前文所讨论的判断；本条转折的具体所指还要看后续叙述。",
-      "vocabs": [
-        {
-          "word": "don't think so",
-          "meaning": "不这么认为",
-          "example": "Some thought it would rain, but I don't think so."
-        }
-      ]
-    },
-    {
-      "id": 174,
-      "startMs": 465000,
-      "endMs": 469679,
-      "en": "Scientists think that nature forbids the formation of naked singularities.",
-      "zh": "科学家推测，自然规律可能不允许裸奇点形成。",
+      "id": 107,
+      "startMs": 463420,
+      "endMs": 468520,
+      "en": "However, scientists think that nature forbids the formation of naked singularities.",
+      "zh": "不过，科学家推测，自然规律可能不允许裸奇点形成。",
       "note": "forbid the formation of 指某条件使某物无法形成；这里是宇宙审查猜想，不是已被普遍证明的结论。",
       "vocabs": [
         {
@@ -2615,11 +1610,11 @@
       ]
     },
     {
-      "id": 175,
-      "startMs": 469679,
-      "endMs": 474080,
-      "en": "Something enforces the creation of an event horizon around them to prevent their insanity",
-      "zh": "某种因素会使它们周围形成事件视界，不让奇点的混乱",
+      "id": 108,
+      "startMs": 469340,
+      "endMs": 476020,
+      "en": "Something enforces the creation of an event horizon around them to prevent their insanity from infecting the rest of the universe.",
+      "zh": "某种因素会使它们周围形成事件视界，不让奇点的混乱波及宇宙的其他地方。",
       "note": "an event horizon 是事件无法向外传播的因果边界；enforces 是影片对猜想的拟人化表述。",
       "vocabs": [
         {
@@ -2630,24 +1625,9 @@
       ]
     },
     {
-      "id": 176,
-      "startMs": 474080,
-      "endMs": 477040,
-      "en": "from infecting the rest of the universe.",
-      "zh": "波及宇宙的其他地方。",
-      "note": "rest of 表整个范围扣除正在讨论的那部分；infect 在此是比喻，不涉及实际感染。",
-      "vocabs": [
-        {
-          "word": "the rest of the universe",
-          "meaning": "宇宙的其余部分",
-          "example": "The map places the local group of galaxies beside the rest of the universe."
-        }
-      ]
-    },
-    {
-      "id": 177,
-      "startMs": 477040,
-      "endMs": 480519,
+      "id": 109,
+      "startMs": 476780,
+      "endMs": 479820,
       "en": "Without event horizons, physics may not make sense at all.",
       "zh": "如果没有事件视界，我们熟悉的物理规律或许就说不通了。",
       "note": "may 保留不确定性，at all 加强否定；旁白夸张形容理论的预测可能失效，不是说整个宇宙的物理必然失效。",
@@ -2660,12 +1640,12 @@
       ]
     },
     {
-      "id": 178,
-      "startMs": 480519,
-      "endMs": 484059,
-      "en": "So although black holes have been portrayed as the ultimate monsters of the universe,",
-      "zh": "所以，尽管黑洞经常被描绘成宇宙中最可怕的怪物，",
-      "note": "现在完成时的被动表示长期以来的描绘方式；although 开启让步，结论接在下一条。",
+      "id": 110,
+      "startMs": 480460,
+      "endMs": 488760,
+      "en": "So although black holes have been portrayed as the ultimate monsters of the universe, they may actually be the heroes that keep us safe from the madness of singularities.",
+      "zh": "所以，尽管黑洞经常被描绘成宇宙中最可怕的怪物，它们却或许才是英雄，让我们免受奇点那套疯狂景象的影响。",
+      "note": "现在完成时的被动表示长期以来的描绘方式；although 开启让步，结论接在接下来的话。",
       "vocabs": [
         {
           "word": "have been portrayed as",
@@ -2675,24 +1655,9 @@
       ]
     },
     {
-      "id": 179,
-      "startMs": 484059,
-      "endMs": 489600,
-      "en": "they may actually be the heroes that keep us safe from the madness of singularities.",
-      "zh": "它们却或许才是英雄，让我们免受奇点那套疯狂景象的影响。",
-      "note": "keep + 人 + safe from 引出所要防范的事物；英雄是比喻，may 没有去掉推测色彩。",
-      "vocabs": [
-        {
-          "word": "keep us safe from",
-          "meaning": "保护我们免受……",
-          "example": "The handrails keep us safe from slips on the stairs."
-        }
-      ]
-    },
-    {
-      "id": 180,
-      "startMs": 489600,
-      "endMs": 495040,
+      "id": 111,
+      "startMs": 489040,
+      "endMs": 494240,
       "en": "So if we do destroy the horizon, we might destroy the fundamental rules of the universe.",
       "zh": "所以按影片的设想，要是真抹去了视界，宇宙的基本规律或许都无法照常运作。",
       "note": "do 强调假设，might 表示可能；这不是已知可做的操作或已证实的后果。",
@@ -2705,9 +1670,9 @@
       ]
     },
     {
-      "id": 181,
-      "startMs": 495040,
-      "endMs": 496040,
+      "id": 112,
+      "startMs": 495020,
+      "endMs": 495460,
       "en": "You know what?",
       "zh": "你知道吗？",
       "note": "口语中可用它引出接下来的临时决定，并非真的提问对方知道什么。",
@@ -2720,9 +1685,9 @@
       ]
     },
     {
-      "id": 182,
-      "startMs": 496040,
-      "endMs": 498359,
+      "id": 113,
+      "startMs": 496020,
+      "endMs": 496880,
       "en": "Let's not do that.",
       "zh": "我们还是别这么做了。",
       "note": "Let's not + 动词原形表示建议不要做某事；that 指前面的假想情形。",
@@ -2735,9 +1700,9 @@
       ]
     },
     {
-      "id": 183,
-      "startMs": 498359,
-      "endMs": 499840,
+      "id": 114,
+      "startMs": 498320,
+      "endMs": 498800,
       "en": "Conclusion",
       "zh": "结论。",
       "note": "单个名词可直接作小标题，提醒读者进入收束段。",
@@ -2750,9 +1715,9 @@
       ]
     },
     {
-      "id": 184,
-      "startMs": 499840,
-      "endMs": 501840,
+      "id": 115,
+      "startMs": 499900,
+      "endMs": 500600,
       "en": "The safe option",
       "zh": "稳妥的选项。",
       "note": "option 指可选择的方案；这里是旁白接住上一节夸张语气的标题。",
@@ -2765,9 +1730,9 @@
       ]
     },
     {
-      "id": 185,
-      "startMs": 501840,
-      "endMs": 505960,
+      "id": 116,
+      "startMs": 501800,
+      "endMs": 505220,
       "en": "As far as we know, there's just one safe method to destroy a black hole.",
       "zh": "就我们所知，要让黑洞消失，稳妥的办法只有一个。",
       "note": "这是一种限定说法，表示目前的了解；此处引出自然蒸发的理论推演，不是实际操作。",
@@ -2780,9 +1745,9 @@
       ]
     },
     {
-      "id": 186,
-      "startMs": 505960,
-      "endMs": 507200,
+      "id": 117,
+      "startMs": 505900,
+      "endMs": 506020,
       "en": "Wait.",
       "zh": "等。",
       "note": "单独的 Wait 可表示等等或等下去；这里用最短一句揭晓前条的答案。",
@@ -2795,9 +1760,9 @@
       ]
     },
     {
-      "id": 187,
-      "startMs": 507200,
-      "endMs": 511900,
+      "id": 118,
+      "startMs": 507140,
+      "endMs": 511140,
       "en": "All black holes emit tiny particles, a phenomenon called Hawking radiation.",
       "zh": "按理论，所有黑洞都会发出少量辐射，称为霍金辐射。",
       "note": "called 开头的过去分词短语给现象命名；这是理论预测，尚未从天体黑洞直接观测到。",
@@ -2810,11 +1775,11 @@
       ]
     },
     {
-      "id": 188,
-      "startMs": 511900,
-      "endMs": 516380,
-      "en": "This process causes them to slowly lose mass until they eventually evaporate, leaving",
-      "zh": "这个过程会让黑洞慢慢失去质量，直到最终蒸发；按片中的情景，它不会留下",
+      "id": 119,
+      "startMs": 511820,
+      "endMs": 519320,
+      "en": "This process causes them to slowly lose mass until they eventually evaporate, leaving behind no horizon and no naked singularity.",
+      "zh": "这个过程会让黑洞慢慢失去质量，直到最终蒸发；按片中的情景，它不会留下视界，也不会留下裸奇点。",
       "note": "lose mass 前的 slowly 描述速率；黑洞最后阶段的描述只是理论推演，不能当作观测结果。",
       "vocabs": [
         {
@@ -2825,24 +1790,9 @@
       ]
     },
     {
-      "id": 189,
-      "startMs": 516380,
-      "endMs": 520179,
-      "en": "behind no horizon and no naked singularity.",
-      "zh": "视界，也不会留下裸奇点。",
-      "note": "重复 no 并列排除两项；这描述影片采用的蒸发终态，实际的终点尚未确立。",
-      "vocabs": [
-        {
-          "word": "no horizon and no naked singularity",
-          "meaning": "没有视界，也没有裸奇点",
-          "example": "The final panel of the hypothetical model shows no horizon and no naked singularity."
-        }
-      ]
-    },
-    {
-      "id": 190,
-      "startMs": 520179,
-      "endMs": 524940,
+      "id": 120,
+      "startMs": 519860,
+      "endMs": 523400,
       "en": "The time it takes for a black hole to completely evaporate depends on its mass.",
       "zh": "黑洞要多久才能完全蒸发，取决于它的质量。",
       "note": "depend on 说明影响结果的因素；its 回指黑洞，这里仍在半经典模型语境下。",
@@ -2855,9 +1805,9 @@
       ]
     },
     {
-      "id": 191,
-      "startMs": 524940,
-      "endMs": 528980,
+      "id": 121,
+      "startMs": 524360,
+      "endMs": 529020,
       "en": "For our mini black hole the size of a speck of dust, it will be about 10 to the power",
       "zh": "片中这颗尘埃般大小的迷你黑洞，大约得等上 10 的",
       "note": "the size of ... 描述尺度；a speck of 表小小的一粒，影片的估算与下一条连读。",
@@ -2870,9 +1820,9 @@
       ]
     },
     {
-      "id": 192,
-      "startMs": 528980,
-      "endMs": 535379,
+      "id": 122,
+      "startMs": 529020,
+      "endMs": 534620,
       "en": "of 44 years, 10 billion trillion trillion times the present age of the universe.",
       "zh": "44 次方年。旁白粗略形容，这相当于当前宇宙年龄的一百亿个万亿个万亿倍。",
       "note": "present 指影片以当今宇宙年龄作基准；后一个倍率是便于感受的粗略说法，不能当成前一个年数的精确换算。",
@@ -2885,9 +1835,9 @@
       ]
     },
     {
-      "id": 193,
-      "startMs": 535379,
-      "endMs": 538099,
+      "id": 123,
+      "startMs": 534960,
+      "endMs": 537520,
       "en": "So is it possible to destroy a black hole?",
       "zh": "那么，黑洞有可能消失吗？",
       "note": "it 是形式主语，真正询问的是后面的不定式；结尾讨论的是理论上的自然蒸发。",
@@ -2900,9 +1850,9 @@
       ]
     },
     {
-      "id": 194,
-      "startMs": 538099,
-      "endMs": 541500,
+      "id": 124,
+      "startMs": 538300,
+      "endMs": 539820,
       "en": "Yes, we just have to wait.",
       "zh": "按这个理论，可以。只需要等待。",
       "note": "just 表只是；have to 在这里交代旁白说的唯一必要条件，并没有给出操作办法。",
@@ -2915,9 +1865,9 @@
       ]
     },
     {
-      "id": 195,
-      "startMs": 541500,
-      "endMs": 543359,
+      "id": 125,
+      "startMs": 541020,
+      "endMs": 542820,
       "en": "But you don't have to wait that long.",
       "zh": "不过，你不用等那么久。",
       "note": "don't have to 表示没有必要，并非禁止；that long 回指上一段的大致时间尺度。",
@@ -2930,11 +1880,11 @@
       ]
     },
     {
-      "id": 196,
-      "startMs": 543359,
-      "endMs": 547900,
-      "en": "There are plenty of fascinating things to explore right here on this planet right now,",
-      "zh": "就在此地，就在此刻，地球上也有很多迷人的事物值得探索，",
+      "id": 126,
+      "startMs": 543260,
+      "endMs": 549360,
+      "en": "There are plenty of fascinating things to explore right here on this planet right now, if you have the knowledge to understand them.",
+      "zh": "就在此地，就在此刻，地球上也有很多迷人的事物值得探索，只要你掌握了理解它们所需的知识。",
       "note": "两个 right 分别强调地点与时间；和上文极遥远的将来形成对照。",
       "vocabs": [
         {
@@ -2945,26 +1895,11 @@
       ]
     },
     {
-      "id": 197,
-      "startMs": 547900,
-      "endMs": 549939,
-      "en": "if you have the knowledge to understand them.",
-      "zh": "只要你掌握了理解它们所需的知识。",
-      "note": "to understand 作定语说明知识的用途；them 回指上一条的迷人事物。",
-      "vocabs": [
-        {
-          "word": "the knowledge to understand them",
-          "meaning": "理解它们所需的知识",
-          "example": "The course gives readers the knowledge to understand them."
-        }
-      ]
-    },
-    {
-      "id": 198,
-      "startMs": 549939,
-      "endMs": 553280,
-      "en": "To help you with that, we've created a series of lessons to take your scientific",
-      "zh": "为了帮你做到这一点，我们做了一系列课程，希望把你的科学……",
+      "id": 127,
+      "startMs": 549860,
+      "endMs": 554420,
+      "en": "To help you with that, we've created a series of lessons to take your scientific knowledge to the next level.",
+      "zh": "为了帮你做到这一点，我们做了一系列课程，希望把你的科学知识提升到一个新台阶。",
       "note": "a series of 后接复数 lessons；that 回指上文的学习目标。",
       "vocabs": [
         {
@@ -2975,26 +1910,11 @@
       ]
     },
     {
-      "id": 199,
-      "startMs": 553280,
-      "endMs": 555000,
-      "en": "knowledge to the next level.",
-      "zh": "知识提升到一个新台阶。",
-      "note": "接前一句 take，表示进一步提高，不是具体分级承诺。",
-      "vocabs": [
-        {
-          "word": "to the next level",
-          "meaning": "提升到下一个层次",
-          "example": "Practice helped her take her drawing to the next level."
-        }
-      ]
-    },
-    {
-      "id": 200,
-      "startMs": 555000,
-      "endMs": 558239,
-      "en": "Made in collaboration with our friends at Brilliant.org, these lessons give you a",
-      "zh": "按节目介绍，这些课程是我们和 Brilliant 合作制作的，能帮助你……",
+      "id": 128,
+      "startMs": 554980,
+      "endMs": 561940,
+      "en": "Made in collaboration with our friends at Brilliant.org, these lessons give you a deeper understanding of the topics from our most popular videos, from rabies and",
+      "zh": "按节目介绍，这些课程是我们和 Brilliant 合作制作的，能帮助你更深入理解热门视频的主题，从狂犬病和……",
       "note": "过去分词短语提供背景；in collaboration with 是较正式的合作搭配。",
       "vocabs": [
         {
@@ -3005,24 +1925,9 @@
       ]
     },
     {
-      "id": 201,
-      "startMs": 558239,
-      "endMs": 561920,
-      "en": "deeper understanding of the topics from our most popular videos, from rabies and",
-      "zh": "更深入理解热门视频的主题，从狂犬病和……",
-      "note": "a 在前一条，本条直接可提取 deeper understanding；这里是历史课程宣传中的主题列举。",
-      "vocabs": [
-        {
-          "word": "deeper understanding",
-          "meaning": "更深入的理解",
-          "example": "The interview gave me a deeper understanding of the work."
-        }
-      ]
-    },
-    {
-      "id": 202,
-      "startMs": 561920,
-      "endMs": 565359,
+      "id": 129,
+      "startMs": 561940,
+      "endMs": 564820,
       "en": "mammalian metabolism to climate science and supernovas.",
       "zh": "哺乳动物代谢，到气候科学和超新星。",
       "note": "与上一条 from 连读，展示题材范围，不展开学科细节。",
@@ -3035,11 +1940,11 @@
       ]
     },
     {
-      "id": 203,
-      "startMs": 565359,
-      "endMs": 568539,
-      "en": "There's even a lesson on black holes where you can delve into the fundamental",
-      "zh": "其中还有一节黑洞课，可以带你深入了解……",
+      "id": 130,
+      "startMs": 565220,
+      "endMs": 571000,
+      "en": "There's even a lesson on black holes where you can delve into the fundamental principles behind their behavior and life cycle.",
+      "zh": "其中还有一节黑洞课，可以带你深入了解黑洞行为和生命周期背后的基本原理。",
       "note": "delve into 比 look at 更强调深入了解；片中所述课程以当时为准。",
       "vocabs": [
         {
@@ -3050,26 +1955,11 @@
       ]
     },
     {
-      "id": 204,
-      "startMs": 568539,
-      "endMs": 571920,
-      "en": "principles behind their behavior and life cycle.",
-      "zh": "黑洞行为和生命周期背后的基本原理。",
-      "note": "behind 不只是方位，这里指支撑现象的原理。",
-      "vocabs": [
-        {
-          "word": "principles behind",
-          "meaning": "背后的原理",
-          "example": "The course explains the principles behind good layout."
-        }
-      ]
-    },
-    {
-      "id": 205,
-      "startMs": 571960,
-      "endMs": 575640,
-      "en": "Brilliant is the best way to master key concepts in everything from maths and science to",
-      "zh": "广告认为，从数学、理科，到……，Brilliant 都是学习核心概念的好方式。",
+      "id": 131,
+      "startMs": 571560,
+      "endMs": 576880,
+      "en": "Brilliant is the best way to master key concepts in everything from maths and science to computer science and beyond.",
+      "zh": "广告认为，从数学、理科，到……，Brilliant 都是学习核心概念的好方式。计算机科学，乃至更多领域。",
       "note": "master 作动词表熟练掌握；the best way 是营销评价，不是客观排名。",
       "vocabs": [
         {
@@ -3080,26 +1970,11 @@
       ]
     },
     {
-      "id": 206,
-      "startMs": 575640,
-      "endMs": 577480,
-      "en": "computer science and beyond.",
-      "zh": "计算机科学，乃至更多领域。",
-      "note": "and beyond 表范围不止于列到的最后一项。",
-      "vocabs": [
-        {
-          "word": "computer science and beyond",
-          "meaning": "计算机科学以及更多领域",
-          "example": "The exhibition explores computer science and beyond."
-        }
-      ]
-    },
-    {
-      "id": 207,
-      "startMs": 577480,
-      "endMs": 581200,
-      "en": "Just set your goal and Brilliant designs the perfect path and equips you with the",
-      "zh": "按广告描述，只要定下目标，Brilliant 就会规划学习路径，并为你配备……",
+      "id": 132,
+      "startMs": 577300,
+      "endMs": 582640,
+      "en": "Just set your goal and Brilliant designs the perfect path and equips you with the right tools to reach it.",
+      "zh": "按广告描述，只要定下目标，Brilliant 就会规划学习路径，并为你配备达成目标所需的工具。",
       "note": "path 比喻学习过程；perfect 是广告用语，不保证对所有人都理想。",
       "vocabs": [
         {
@@ -3110,26 +1985,11 @@
       ]
     },
     {
-      "id": 208,
-      "startMs": 581200,
-      "endMs": 583439,
-      "en": "right tools to reach it.",
-      "zh": "达成目标所需的工具。",
-      "note": "it 回指前条的 goal；to reach 交代工具用途。",
-      "vocabs": [
-        {
-          "word": "right tools to reach it",
-          "meaning": "实现目标所需的合适工具",
-          "example": "The lesson describes the right tools to reach it in the simulation."
-        }
-      ]
-    },
-    {
-      "id": 209,
-      "startMs": 583439,
-      "endMs": 588000,
-      "en": "Brilliant has thousands of lessons to explore, and each one is interactive like a one-on-one",
-      "zh": "节目说，Brilliant 有数千节课可探索，每节都有互动，像是一个一对一的……",
+      "id": 133,
+      "startMs": 582640,
+      "endMs": 589580,
+      "en": "Brilliant has thousands of lessons to explore, and each one is interactive like a one-on-one version of a Kurzgesagt video.",
+      "zh": "节目说，Brilliant 有数千节课可探索，每节都有互动，像是一个一对一的Kurzgesagt 视频版本。",
       "note": "thousands of 表数量规模，并非当前目录的精确统计。",
       "vocabs": [
         {
@@ -3140,26 +2000,11 @@
       ]
     },
     {
-      "id": 210,
-      "startMs": 588000,
-      "endMs": 590359,
-      "en": "version of a Kurzgesagt video.",
-      "zh": "Kurzgesagt 视频版本。",
-      "note": "one-on-one 在上一条；这里是对互动形式的类比，不是指真人一对一教学。",
-      "vocabs": [
-        {
-          "word": "version of a Kurzgesagt video",
-          "meaning": "一支 Kurzgesagt 视频的某个版本",
-          "example": "The students made a paper version of a Kurzgesagt video."
-        }
-      ]
-    },
-    {
-      "id": 211,
-      "startMs": 590359,
-      "endMs": 594439,
-      "en": "Their latest course, Exploring Data Visually, will teach you everything you need and",
-      "zh": "按当时广告，新课《用可视化探索数据》会教你入门所需要的内容，",
+      "id": 134,
+      "startMs": 590140,
+      "endMs": 597400,
+      "en": "Their latest course, Exploring Data Visually, will teach you everything you need and nothing you don't to start your journey in data science.",
+      "zh": "按当时广告，新课《用可视化探索数据》会教你入门所需要的内容，不加无关内容，帮助你开始学习数据科学。",
       "note": "visually 表用图形等可视方式；这是节目当时使用的课程名。",
       "vocabs": [
         {
@@ -3170,24 +2015,9 @@
       ]
     },
     {
-      "id": 212,
-      "startMs": 594439,
-      "endMs": 597879,
-      "en": "nothing you don't to start your journey in data science.",
-      "zh": "不加无关内容，帮助你开始学习数据科学。",
-      "note": "journey 比喻一段学习过程；「没有不需要的内容」是广告的自我描述。",
-      "vocabs": [
-        {
-          "word": "start your journey in data science",
-          "meaning": "开始学习数据科学",
-          "example": "These examples can help you start your journey in data science."
-        }
-      ]
-    },
-    {
-      "id": 213,
-      "startMs": 597879,
-      "endMs": 600000,
+      "id": 135,
+      "startMs": 597800,
+      "endMs": 599200,
       "en": "No coding skills required.",
       "zh": "不要求有编程技能。",
       "note": "省略 are 的短句常见于广告或课程须知，只表示所称先修条件。",
@@ -3200,11 +2030,11 @@
       ]
     },
     {
-      "id": 214,
-      "startMs": 600000,
-      "endMs": 603960,
-      "en": "You'll analyze real data sets, like one about Starbucks, and learn the skills to",
-      "zh": "据广告介绍，你会分析真实数据集，比如与星巴克有关的一组数据，并学会如何……",
+      "id": 136,
+      "startMs": 599880,
+      "endMs": 605260,
+      "en": "You'll analyze real data sets, like one about Starbucks, and learn the skills to draw insights for yourself.",
+      "zh": "据广告介绍，你会分析真实数据集，比如与星巴克有关的一组数据，并学会如何自己从数据里得出见解。",
       "note": "data sets 指一组整理好的数据；片中只是列课程示例，不是为品牌作推荐。",
       "vocabs": [
         {
@@ -3215,26 +2045,11 @@
       ]
     },
     {
-      "id": 215,
-      "startMs": 603960,
-      "endMs": 605879,
-      "en": "draw insights for yourself.",
-      "zh": "自己从数据里得出见解。",
-      "note": "draw 有提取或推导之意；for yourself 强调自己判断。",
-      "vocabs": [
-        {
-          "word": "draw insights for yourself",
-          "meaning": "自己得出见解",
-          "example": "Read the figures carefully and draw insights for yourself."
-        }
-      ]
-    },
-    {
-      "id": 216,
-      "startMs": 605879,
-      "endMs": 609960,
-      "en": "In a world overflowing with information, data skills are becoming essential in virtually",
-      "zh": "在信息多得快溢出来的时代，数据技能在几乎……",
+      "id": 137,
+      "startMs": 605780,
+      "endMs": 610720,
+      "en": "In a world overflowing with information, data skills are becoming essential in virtually every field.",
+      "zh": "在信息多得快溢出来的时代，数据技能在几乎每个行业都越来越重要。",
       "note": "overflowing 借液体溢出比喻信息庞杂，不是信息量的精确统计。",
       "vocabs": [
         {
@@ -3245,24 +2060,9 @@
       ]
     },
     {
-      "id": 217,
-      "startMs": 609960,
-      "endMs": 611599,
-      "en": "every field.",
-      "zh": "每个行业都越来越重要。",
-      "note": "virtually 在上条，意为几乎而非无一例外。",
-      "vocabs": [
-        {
-          "word": "every field",
-          "meaning": "每个行业；每个领域",
-          "example": "Clear writing matters in almost every field."
-        }
-      ]
-    },
-    {
-      "id": 218,
-      "startMs": 611599,
-      "endMs": 614199,
+      "id": 138,
+      "startMs": 610720,
+      "endMs": 613740,
       "en": "Brilliant is the perfect place to start learning them.",
       "zh": "广告推荐把 Brilliant 作为开始学习这些技能的地方。",
       "note": "perfect 是宣传式强调，并非对当前产品作现时评价；them 指数据技能。",
@@ -3275,11 +2075,11 @@
       ]
     },
     {
-      "id": 219,
-      "startMs": 614199,
-      "endMs": 617400,
-      "en": "To get hands-on with Kurzgesagt lessons and explore everything Brilliant has to",
-      "zh": "按当时的说法，如果想亲自体验 Kurzgesagt 课程，并看看 Brilliant 有什么学习内容，",
+      "id": 139,
+      "startMs": 613960,
+      "endMs": 622240,
+      "en": "To get hands-on with Kurzgesagt lessons and explore everything Brilliant has to offer, you can start your free 30-day trial by signing up at Brilliant.org slash nutshell.",
+      "zh": "按当时的说法，如果想亲自体验 Kurzgesagt 课程，并看看 Brilliant 有什么学习内容，当时可以通过节目提到的 Brilliant 注册入口，开始为期三十天的免费试用。节目说，活动入口的路径名是 nutshell。",
       "note": "hands-on 强调参与而不是只看；这是广告原话的转述。",
       "vocabs": [
         {
@@ -3290,39 +2090,9 @@
       ]
     },
     {
-      "id": 220,
-      "startMs": 617400,
-      "endMs": 621719,
-      "en": "offer, you can start your free 30-day trial by signing up at Brilliant.org slash",
-      "zh": "当时可以通过节目提到的 Brilliant 注册入口，开始为期三十天的免费试用。",
-      "note": "30-day 作前置定语带连字符且 day 用单数；不保证优惠现时有效。",
-      "vocabs": [
-        {
-          "word": "your free 30-day trial",
-          "meaning": "你的三十天免费试用",
-          "example": "The archived flyer described when your free 30-day trial would end."
-        }
-      ]
-    },
-    {
-      "id": 221,
-      "startMs": 621719,
-      "endMs": 622960,
-      "en": "nutshell.",
-      "zh": "节目说，活动入口的路径名是 nutshell。",
-      "note": "单词补足上条读到的网页路径；不在译文另添可点击链接。",
-      "vocabs": [
-        {
-          "word": "nutshell",
-          "meaning": "nutshell；这里是入口路径名",
-          "example": "The presenter reads “nutshell” aloud as part of a web address."
-        }
-      ]
-    },
-    {
-      "id": 222,
-      "startMs": 622960,
-      "endMs": 625520,
+      "id": 140,
+      "startMs": 622480,
+      "endMs": 624980,
       "en": "There's even an extra perk for Kurzgesagt viewers.",
       "zh": "节目还提到，当时给 Kurzgesagt 观众另有一项优惠。",
       "note": "perk 常指附带待遇，语气非正式；这里限定于历史赞助口播。",
@@ -3335,11 +2105,11 @@
       ]
     },
     {
-      "id": 223,
-      "startMs": 625520,
-      "endMs": 629680,
-      "en": "The first 200 people to use the link get 20% off an annual membership once their",
-      "zh": "最先使用该链接的二百人，试用……",
+      "id": 141,
+      "startMs": 625440,
+      "endMs": 630440,
+      "en": "The first 200 people to use the link get 20% off an annual membership once their trial ends.",
+      "zh": "最先使用该链接的二百人，试用结束后，按当时广告可享年度会员费八折。",
       "note": "off 是从原价扣除；人数及限制均按片中当时说法。",
       "vocabs": [
         {
@@ -3350,24 +2120,9 @@
       ]
     },
     {
-      "id": 224,
-      "startMs": 629680,
-      "endMs": 631080,
-      "en": "trial ends.",
-      "zh": "结束后，按当时广告可享年度会员费八折。",
-      "note": "承接上条 once，给出原广告声称的生效时间。",
-      "vocabs": [
-        {
-          "word": "trial ends",
-          "meaning": "试用结束",
-          "example": "The reminder appears before the trial ends."
-        }
-      ]
-    },
-    {
-      "id": 225,
-      "startMs": 631080,
-      "endMs": 633840,
+      "id": 142,
+      "startMs": 630840,
+      "endMs": 633580,
       "en": "We love seeing how the gears interlock with our research.",
       "zh": "做研究时，我们很喜欢看到一个个齿轮如何彼此咬合。",
       "note": "齿轮比喻知识或证据拼到一起，不是说平台实际提供机械部件。",
@@ -3380,9 +2135,9 @@
       ]
     },
     {
-      "id": 226,
-      "startMs": 633840,
-      "endMs": 637240,
+      "id": 143,
+      "startMs": 633880,
+      "endMs": 637160,
       "en": "Brilliant gives you the tools to understand how everything fits together.",
       "zh": "节目称，Brilliant 给你工具，让你看懂这些知识如何彼此衔接。",
       "note": "fit together 从零件拼合引申为理解关系；是原广告的收尾评价。",
