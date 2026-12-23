@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 6000,
+      "endMs": 5400,
       "en": "In and out. In and out.",
       "zh": "吸气，呼气。吸气，呼气。",
       "note": "这两个方向副词都省略了动词；由随后谈呼吸的语境判断是吸气和呼气。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 9000,
+      "startMs": 6560,
+      "endMs": 8720,
       "en": "Staying alive is about doing things.",
       "zh": "活着，就意味着要不停做各种事。",
       "note": "动名词短语可用作主语；be about doing 在此强调一件事的核心所在。",
@@ -36,23 +36,23 @@
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 16000,
-      "en": "This very second, your cells are breaking down glucose using oxygen to make energy available,",
-      "zh": "就在这一秒，你的细胞正利用氧气分解葡萄糖，把其中的能量转化为身体可用的形式，",
-      "note": "make + 宾语 + 形容词表示使某物进入一种状态。“燃烧”类比有氧细胞呼吸；能量可转化成 ATP 等可用形式，不是体内有火焰。",
+      "startMs": 9660,
+      "endMs": 15860,
+      "en": "This very second, your cells are combusting glucose molecules with oxygen to make energy available,",
+      "zh": "就在此刻，你的细胞正在用氧气燃烧葡萄糖分子，使能量变得可用，",
+      "note": "combusting 是原片对有氧细胞呼吸的比喻，不是体内有火焰。",
       "vocabs": [
         {
           "word": "to make energy available",
-          "meaning": "使能量变得可用",
-          "example": "The model shows how a system adapts to make energy available when it is needed."
+          "meaning": "使能量可用",
+          "example": "Cells break down nutrients to make energy available."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 16000,
-      "endMs": 20000,
+      "startMs": 16380,
+      "endMs": 19280,
       "en": "which keeps you alive for another precious moment.",
       "zh": "让你又度过了宝贵的一刻。",
       "note": "another 后接单数可数名词，表示再多一个；which 从句承接上条的供能过程。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 20000,
-      "endMs": 23000,
+      "startMs": 20160,
+      "endMs": 22840,
       "en": "To get the oxygen to your cells, you're breathing.",
       "zh": "你呼吸，就是为了把氧气送到细胞那里。",
       "note": "句首不定式说明目的；get A to B 可表示将 A 送到 B。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 23000,
-      "endMs": 27000,
+      "startMs": 23540,
+      "endMs": 26760,
       "en": "Breathing is an answer to a very hard problem.",
       "zh": "呼吸是一个难题的解法。",
       "note": "answer to 可表示解决途径，不仅是问答中的答案；to 在此是介词。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 27000,
-      "endMs": 34000,
+      "startMs": 27420,
+      "endMs": 33880,
       "en": "How do you get the resources that your cells need to survive from the outside to the inside of your cells?",
       "zh": "细胞要活下去，需要各种资源。怎么把这些资源从外面送到细胞里呢？",
       "note": "from ... to ... 表起点和终点；这句问的是基本运输问题，不止呼吸这一个例子。",
@@ -111,7 +111,7 @@
     },
     {
       "id": 8,
-      "startMs": 34000,
+      "startMs": 34420,
       "endMs": 37000,
       "en": "Every living thing has to solve this problem,",
       "zh": "每种生物都得应对这个问题，",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 37000,
-      "endMs": 45000,
+      "startMs": 37440,
+      "endMs": 44800,
       "en": "and the solution is surprisingly different depending on one of the most important regulators of life, size.",
       "zh": "而解法竟会因一项重要的生命条件而异，那就是体型。",
       "note": "depending on 引出影响结果的因素；size 指生物的尺寸或体型，不仅是细胞数量。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 45000,
-      "endMs": 47000,
-      "en": "As we've discussed in other videos,",
-      "zh": "就像我们在其他视频里说过的，",
+      "startMs": 45660,
+      "endMs": 52580,
+      "en": "As we've discussed in other videos, at different scales the physical laws of the universe have different consequences for its inhabitants.",
+      "zh": "就像我们在其他视频里说过的，在不同尺度上，同样的物理规律会对生物产生不同的影响。",
       "note": "As 作连词引出已提过的内容；现在完成时说明此前的讨论对这里有关联。",
       "vocabs": [
         {
@@ -156,25 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 47000,
-      "endMs": 53000,
-      "en": "at different scales the physical laws of the universe have different consequences for its inhabitants.",
-      "zh": "在不同尺度上，同样的物理规律会对生物产生不同的影响。",
-      "note": "at a scale 可指按某种尺寸比较；改变的是规律带来的效果，不是物理规律本身。",
-      "vocabs": [
-        {
-          "word": "at different scales",
-          "meaning": "在不同尺度上",
-          "example": "The shapes look surprisingly different at different scales."
-        }
-      ]
-    },
-    {
-      "id": 12,
-      "startMs": 53000,
-      "endMs": 60000,
-      "en": "Simple things like temperature, microgravity or surface tension might not matter to you or be a deadly danger,",
-      "zh": "温度、微重力、表面张力这些看似简单的因素，有时不算什么，有时却可能致命，",
+      "startMs": 53020,
+      "endMs": 61900,
+      "en": "Simple things like temperature, microgravity or surface tension might not matter to you or be a deadly danger, depending on how big you are.",
+      "zh": "温度、微重力、表面张力这些看似简单的因素，有时不算什么，有时却可能致命，就看你的体型有多大。",
       "note": "surface tension 是固定术语；影片用一组例子说明尺度差异，不是把这些因素普遍认定为危险。",
       "vocabs": [
         {
@@ -185,24 +170,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 60000,
-      "endMs": 62000,
-      "en": "depending on how big you are.",
-      "zh": "就看你的体型有多大。",
-      "note": "how big you are 是嵌入式疑问，用陈述语序，不写成 how big are you。",
-      "vocabs": [
-        {
-          "word": "depending on how big you are",
-          "meaning": "取决于你有多大",
-          "example": "The chair may feel low, depending on how big you are."
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "startMs": 62000,
-      "endMs": 66000,
+      "id": 12,
+      "startMs": 62560,
+      "endMs": 66020,
       "en": "Living things need a lot of different materials to keep themselves going,",
       "zh": "生物需要多种物质才能维持运转，",
       "note": "keep + 宾语 + going 表让活动延续；themselves 回指 living things。",
@@ -215,9 +185,9 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 66000,
-      "endMs": 71000,
+      "id": 13,
+      "startMs": 66780,
+      "endMs": 70320,
       "en": "and they somehow need to transport them from the outside to the inside.",
       "zh": "它们总得想办法把这些物质从外部运到内部。",
       "note": "transport A from B to C 是运输的基本搭配；them 指上一条所说的各种物质。",
@@ -230,11 +200,11 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 71000,
-      "endMs": 75000,
-      "en": "This was a huge problem for the first things on the verge of being alive,",
-      "zh": "对于那些刚迈到生命门槛的早期形式来说，这是个大难题，",
+      "id": 14,
+      "startMs": 70780,
+      "endMs": 78420,
+      "en": "This was a huge problem for the first things on the verge of being alive, because doing anything in our universe requires energy,",
+      "zh": "对于那些刚迈到生命门槛的早期形式来说，这是个大难题，因为在宇宙中，发生任何过程都涉及能量，",
       "note": "on the verge of 表即将达到某种状态，of 后接动名词；这是起源叙事的比喻，不是明确定义。",
       "vocabs": [
         {
@@ -245,24 +215,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 75000,
-      "endMs": 79000,
-      "en": "because doing anything in our universe requires energy,",
-      "zh": "因为在宇宙中，发生任何过程都涉及能量，",
-      "note": "require 比 need 稍正式；此处说过程涉及能量，不等于每种物质运输都需要细胞主动供能。",
-      "vocabs": [
-        {
-          "word": "requires energy",
-          "meaning": "需要能量",
-          "example": "Running the old projector requires energy."
-        }
-      ]
-    },
-    {
-      "id": 18,
-      "startMs": 79000,
-      "endMs": 86000,
+      "id": 15,
+      "startMs": 78780,
+      "endMs": 85640,
       "en": "and the first living beings on Earth did not have the abundance of tools and techniques available that life has today",
       "zh": "而地球上最早的生物还没有今天生命拥有的各种工具和办法，",
       "note": "这里将生物在演化中形成的机制比作工具与技术，并非说早期细胞使用人造器械。",
@@ -275,9 +230,9 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 86000,
-      "endMs": 89000,
+      "id": 16,
+      "startMs": 85640,
+      "endMs": 88020,
       "en": "after billions of years of evolution.",
       "zh": "因为后者经过了数十亿年的演化。",
       "note": "after 指明先后时间；billions of 表数量级，不在此给出某种机制的精确出现时间。",
@@ -290,9 +245,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 89000,
-      "endMs": 91000,
+      "id": 17,
+      "startMs": 88020,
+      "endMs": 90640,
       "en": "So, at the very beginning,",
       "zh": "所以，一切刚开始的时候，",
       "note": "very 放在 the 与 beginning 之间强调最初时段；这是一条跨字幕的过渡语。",
@@ -305,26 +260,26 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 91000,
-      "endMs": 98000,
-      "en": "life needed to find a way to get good stuff inside and bad stuff outside of itself without directly spending cellular energy.",
-      "zh": "早期生命得设法让所需物质进来、废物出去，而且不直接调动细胞的能量。",
-      "note": "stuff 是口语中的泛称；without using energy 此处指不直接消耗细胞供给的能量，不是说分子没有热运动。",
+      "id": 18,
+      "startMs": 91320,
+      "endMs": 97460,
+      "en": "life needed to find a way to get good stuff inside and bad stuff outside of itself without using energy.",
+      "zh": "生命必须想办法让好的东西进来、坏的东西出去，而且不用消耗能量。",
+      "note": "without using energy 在这里指不直接消耗细胞供能；分子仍有热运动。",
       "vocabs": [
         {
           "word": "get good stuff inside",
-          "meaning": "把需要的东西送进去",
-          "example": "The slogan says “get good stuff inside,” but the label gives more detail."
+          "meaning": "让所需东西进来",
+          "example": "The membrane helps get good stuff inside."
         }
       ]
     },
     {
-      "id": 22,
-      "startMs": 98000,
-      "endMs": 103000,
-      "en": "Luckily, the very first forms of life were very, very small,",
-      "zh": "好在最早的生命形式非常、非常小，",
+      "id": 19,
+      "startMs": 98080,
+      "endMs": 104400,
+      "en": "Luckily, the very first forms of life were very, very small, and because they were so small,",
+      "zh": "好在最早的生命形式非常、非常小，正因为体型那么小，",
       "note": "the very first 强调最初；very, very 重复是旁白加强尺度感，未给出统一的尺寸。",
       "vocabs": [
         {
@@ -335,24 +290,9 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 103000,
-      "endMs": 105000,
-      "en": "and because they were so small,",
-      "zh": "正因为体型那么小，",
-      "note": "because 引出原因，so 强调程度；这一条要接到下一条读出结果。",
-      "vocabs": [
-        {
-          "word": "because they were so small",
-          "meaning": "因为它们那么小",
-          "example": "The letters were hard to see because they were so small."
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "startMs": 105000,
-      "endMs": 111000,
+      "id": 20,
+      "startMs": 104860,
+      "endMs": 110780,
       "en": "they were able to use a free form of transport that was based on a physical law called diffusion.",
       "zh": "它们能借助扩散这一物理过程，实现不必直接消耗细胞能量的运输。",
       "note": "free 在这里不是没有物理能量，而是不需细胞主动供能；扩散来自分子的热运动。",
@@ -365,39 +305,24 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 111000,
-      "endMs": 115000,
-      "en": "Diffusion is the rule that random movement leads to net spreading, as molecules,",
-      "zh": "所谓扩散，与分子不停运动有关，",
-      "note": "旁白用 rule 通俗引出分子的运动；更精确地说，扩散指大量粒子运动造成的统计净扩散。",
-      "vocabs": [
-        {
-          "word": "Diffusion is the rule",
-          "meaning": "扩散是这种物理规律",
-          "example": "The opening caption says diffusion is the rule rather than the exception."
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "startMs": 115000,
-      "endMs": 121000,
-      "en": "especially in liquids or gases, are constantly moving around in all directions.",
-      "zh": "尤其在液体和气体里，分子总是朝不同方向运动。",
-      "note": "in 和 direction 搭配；分子朝各向随机运动，并非每个分子都只朝低浓度处走。",
+      "id": 21,
+      "startMs": 111640,
+      "endMs": 120340,
+      "en": "Diffusion is the rule of the universe that molecules, especially in liquids or gases, are constantly moving around in all directions.",
+      "zh": "扩散是宇宙的一条规则：分子，尤其液体和气体中的分子，不断朝各个方向运动。",
+      "note": "原片用 rule 通俗引出分子的随机运动；扩散是粒子运动所致的净扩散。",
       "vocabs": [
         {
           "word": "in all directions",
-          "meaning": "朝各个方向",
-          "example": "People left the square in all directions."
+          "meaning": "向各个方向",
+          "example": "The particles move in all directions."
         }
       ]
     },
     {
-      "id": 27,
-      "startMs": 121000,
-      "endMs": 127000,
+      "id": 22,
+      "startMs": 121400,
+      "endMs": 126320,
       "en": "And because they move around and bump into each other and other molecules, they tend to spread.",
       "zh": "分子运动时会彼此碰撞，因此从整体上看，它们倾向于散开。",
       "note": "tend to 表总体倾向，不限定单个分子的下一步；净变化反映不同区域的浓度差。",
@@ -410,11 +335,11 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 127000,
-      "endMs": 130000,
-      "en": "For example, if you drop a sugar cube into water,",
-      "zh": "比如，想象把一块方糖放进水里，",
+      "id": 23,
+      "startMs": 127100,
+      "endMs": 134740,
+      "en": "For example, if you drop a sugar cube into water, then there is a lot of sugar in one place, and in another place, there's none.",
+      "zh": "比如，想象把一块方糖放进水里，一处的糖很多，另一处刚开始却没有糖。",
       "note": "cube 是立方体；sugar 通常不可数，a sugar cube 让它可以按块计数。",
       "vocabs": [
         {
@@ -425,26 +350,11 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 130000,
-      "endMs": 135000,
-      "en": "then there is a lot of sugar in one place, and in another place, there's none.",
-      "zh": "一处的糖很多，另一处刚开始却没有糖。",
-      "note": "a lot of 可修饰不可数名词；one place 与 another place 对照，表现起初的浓度差异。",
-      "vocabs": [
-        {
-          "word": "a lot of sugar in one place",
-          "meaning": "一个地方有很多糖",
-          "example": "The spill left a lot of sugar in one place on the counter."
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "startMs": 135000,
-      "endMs": 138000,
-      "en": "As sugar molecules dissolve in the water,",
-      "zh": "随着糖分子溶进水中，",
+      "id": 24,
+      "startMs": 135660,
+      "endMs": 142560,
+      "en": "As sugar molecules dissolve in the water, they will start randomly bumping against the water molecules and other sugar molecules.",
+      "zh": "随着糖分子溶进水中，它们会随机运动，与水分子和其他糖分子不断碰撞。",
       "note": "As 在这里表示两个过程伴随发生；dissolve 是溶解，不是分子被消灭。",
       "vocabs": [
         {
@@ -455,39 +365,24 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 138000,
-      "endMs": 143000,
-      "en": "they will start randomly bumping against the water molecules and other sugar molecules.",
-      "zh": "它们会随机运动，与水分子和其他糖分子不断碰撞。",
-      "note": "randomly 修饰 bumping；用碰撞说明微观运动，并不是说单个分子会主动选择方向。",
-      "vocabs": [
-        {
-          "word": "randomly bumping against",
-          "meaning": "随机地碰撞",
-          "example": "The animation shows the floating pieces randomly bumping against the sides."
-        }
-      ]
-    },
-    {
-      "id": 32,
-      "startMs": 143000,
-      "endMs": 150000,
-      "en": "Slowly, all the sugar molecules will spread out through areas of different concentration in the same solution.",
-      "zh": "慢慢地，糖分子会向外散开，在同一溶液里形成由浓到淡的过渡。",
-      "note": "spread out 指向更大范围分散；此处是同一溶液中各区域浓度不同，并非形成多个彼此分离的物相。",
+      "id": 25,
+      "startMs": 143140,
+      "endMs": 149340,
+      "en": "Slowly, all the sugar molecules will spread out and form multiple phases of different concentrations.",
+      "zh": "慢慢地，所有糖分子会扩散开，形成多个不同浓度的区域。",
+      "note": "phases 是原片的说法；严格而言，是同一溶液不同区域的浓度，并非多个独立物相。",
       "vocabs": [
         {
           "word": "sugar molecules will spread out",
-          "meaning": "糖分子会散开",
-          "example": "The diagram predicts that sugar molecules will spread out."
+          "meaning": "糖分子会扩散开",
+          "example": "In water, sugar molecules will spread out."
         }
       ]
     },
     {
-      "id": 33,
-      "startMs": 150000,
-      "endMs": 155000,
+      "id": 26,
+      "startMs": 150460,
+      "endMs": 154860,
       "en": "These random movements continue endlessly until, at some point, the sugar...",
       "zh": "这种随机运动一直在继续，直到某个时刻，糖……",
       "note": "continue 说单个分子的运动不会因宏观浓度变均匀而停止；原句在糖后截断，不补写下文。",
@@ -500,9 +395,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 155000,
-      "endMs": 157800,
+      "id": 27,
+      "startMs": 154860,
+      "endMs": 156920,
       "en": "will be spread evenly in the water.",
       "zh": "最终会均匀散布在水中。",
       "note": "evenly 修饰 spread，表示分布均匀；句首承接上一个例子的主语。",
@@ -515,9 +410,9 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 157800,
-      "endMs": 161919,
+      "id": 28,
+      "startMs": 157520,
+      "endMs": 161580,
       "en": "The great thing about diffusion is that life can use it for free.",
       "zh": "扩散的好处是，生命可以不花额外的力气就利用它。",
       "note": "for free 字面是不花钱，这里借指被动扩散无需细胞直接供能。",
@@ -530,24 +425,24 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 161919,
-      "endMs": 164120,
-      "en": "It doesn't require a direct input of cellular energy.",
-      "zh": "这个过程不需要细胞直接输入能量。",
-      "note": "require 后直接接所需事物；被动扩散不需细胞供能，但分子本身仍有热运动。",
+      "id": 29,
+      "startMs": 162020,
+      "endMs": 163300,
+      "en": "It doesn't require energy.",
+      "zh": "它不需要能量。",
+      "note": "被动扩散不需要细胞直接输入能量，但分子仍由热运动驱动。",
       "vocabs": [
         {
           "word": "doesn't require",
           "meaning": "不需要",
-          "example": "The updated form doesn't require a password."
+          "example": "This process doesn't require electricity."
         }
       ]
     },
     {
-      "id": 37,
-      "startMs": 164120,
-      "endMs": 167080,
+      "id": 30,
+      "startMs": 164260,
+      "endMs": 166280,
       "en": "And life loves free things.",
       "zh": "而生命最喜欢这种不用额外付出的便宜。",
       "note": "loves 是拟人语气；free 承接“不需直接供能”，并非从物理上没有能量。",
@@ -560,9 +455,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 167080,
-      "endMs": 171359,
+      "id": 31,
+      "startMs": 167220,
+      "endMs": 169840,
       "en": "So all life on Earth relies on diffusion.",
       "zh": "所以，地球上的生命都离不开扩散。",
       "note": "rely on 表示一种过程不可缺少；这不排斥生物同时利用其他运输方式。",
@@ -575,24 +470,24 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 171359,
-      "endMs": 175559,
-      "en": "Let's look at one kind of very small living cell, a bacterium.",
-      "zh": "我们来看看最小的一类活细胞中的一个例子：细菌。",
-      "note": "bacterium 是单数，bacteria 是复数；这个例子不是所有生命里体型最小的纪录。并非所有细菌都小到肉眼不可见；2022 年发表的巨大硫珠菌研究记录了接近厘米的天然单细胞。",
+      "id": 32,
+      "startMs": 170920,
+      "endMs": 174900,
+      "en": "Let's look at the smallest living being on Earth, a bacterium.",
+      "zh": "我们看看地球上最小的生命体：一个细菌。",
+      "note": "bacterium 为单数，bacteria 是复数；原片概括丰富多样的细菌，不是所有生命的最小纪录。",
       "vocabs": [
         {
           "word": "a bacterium",
-          "meaning": "一个细菌；单个细菌",
-          "example": "The textbook illustration shows a bacterium."
+          "meaning": "一个细菌",
+          "example": "A bacterium is a single-celled organism."
         }
       ]
     },
     {
-      "id": 40,
-      "startMs": 175559,
-      "endMs": 178519,
+      "id": 33,
+      "startMs": 175560,
+      "endMs": 177320,
       "en": "Specifically, its surfaces.",
       "zh": "具体来说，看看它的表面。",
       "note": "its 是物主限定词，不写成 it's；这里带观众把视角移到细胞与外界接触的界面。",
@@ -605,9 +500,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 178519,
-      "endMs": 182480,
+      "id": 34,
+      "startMs": 178000,
+      "endMs": 181720,
       "en": "Cell membranes allow for diffusion of certain molecules.",
       "zh": "某些分子可以通过细胞膜扩散。",
       "note": "allow for 表示给某事发生提供条件；并非所有分子都能不受限制地通过膜。",
@@ -620,11 +515,11 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 182480,
-      "endMs": 186080,
-      "en": "This specific bacterium consumes oxygen to live,",
-      "zh": "这里举的是一类维持生命需要氧气的细菌。",
+      "id": 35,
+      "startMs": 182600,
+      "endMs": 189540,
+      "en": "This specific bacterium consumes oxygen to live, while carbon dioxide is produced inside as a waste product.",
+      "zh": "这里举的是一类维持生命需要氧气的细菌。它会在细胞内产生二氧化碳作为代谢产物。",
       "note": "specific 限定影片所举的好氧例子，不能推到所有细菌。",
       "vocabs": [
         {
@@ -635,26 +530,11 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 186080,
-      "endMs": 190240,
-      "en": "while carbon dioxide is produced inside as a waste product.",
-      "zh": "它会在细胞内产生二氧化碳作为代谢产物。",
-      "note": "在生理语境里指过程产生后需处理或排出的副产物。",
-      "vocabs": [
-        {
-          "word": "a waste product",
-          "meaning": "一种废弃产物",
-          "example": "The process produces a waste product that is collected separately."
-        }
-      ]
-    },
-    {
-      "id": 44,
-      "startMs": 190240,
-      "endMs": 193799,
-      "en": "So inside the bacterium, there isn't a lot of oxygen,",
-      "zh": "所以它内部的氧气浓度相对较低，",
+      "id": 36,
+      "startMs": 190360,
+      "endMs": 195280,
+      "en": "So inside the bacterium, there isn't a lot of oxygen, but a lot of carbon dioxide.",
+      "zh": "所以它内部的氧气浓度相对较低，而二氧化碳的浓度相对较高。",
       "note": "a lot of 后可接不可数名词；这里说的是与外界相比浓度较低，不等于完全没有氧。",
       "vocabs": [
         {
@@ -665,54 +545,24 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 193799,
-      "endMs": 196600,
-      "en": "but a lot of carbon dioxide.",
-      "zh": "而二氧化碳的浓度相对较高。",
-      "note": "carbon dioxide 是不可数名词；这里的多是指相对浓度，而非细胞里容纳了大量气体。",
+      "id": 37,
+      "startMs": 196120,
+      "endMs": 202880,
+      "en": "Because of diffusion, these molecules will eventually spread evenly, so the carbon dioxide diffuses out,",
+      "zh": "由于扩散，这些分子最终会均匀分布，所以二氧化碳向外扩散，",
+      "note": "这是浓度差趋于缩小的通俗描述；不断代谢的真实细胞不会必然内外达到平衡。",
       "vocabs": [
         {
-          "word": "a lot of carbon dioxide",
-          "meaning": "大量二氧化碳",
-          "example": "The exercise compares scenarios with a lot of carbon dioxide."
+          "word": "spread evenly",
+          "meaning": "均匀分布",
+          "example": "The dye begins to spread evenly."
         }
       ]
     },
     {
-      "id": 46,
-      "startMs": 196600,
-      "endMs": 199519,
-      "en": "Because of diffusion, concentration differences drive a net transfer:",
-      "zh": "扩散总有使浓度差缩小的趋势：",
-      "note": "because of 接名词短语，说明后续变化的原因；扩散不意味着活细胞内外最终达到平衡。",
-      "vocabs": [
-        {
-          "word": "Because of diffusion",
-          "meaning": "由于扩散",
-          "example": "Because of diffusion, the distribution in the illustration changes."
-        }
-      ]
-    },
-    {
-      "id": 47,
-      "startMs": 199519,
-      "endMs": 203240,
-      "en": "carbon dioxide diffuses out along its gradient,",
-      "zh": "二氧化碳会沿着浓度差向外扩散，",
-      "note": "out 标出净移动方向；细胞不断代谢时，内外浓度差可以持续存在。",
-      "vocabs": [
-        {
-          "word": "carbon dioxide diffuses out",
-          "meaning": "二氧化碳向外扩散",
-          "example": "The model shows how carbon dioxide diffuses out."
-        }
-      ]
-    },
-    {
-      "id": 48,
-      "startMs": 203240,
-      "endMs": 207600,
+      "id": 38,
+      "startMs": 203400,
+      "endMs": 206500,
       "en": "while oxygen is constantly replenished from the outside.",
       "zh": "而氧气则不断从外部补充进来。",
       "note": "replenish 指补上已消耗的部分；持续消耗和补充可维持梯度。",
@@ -725,11 +575,11 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 207600,
-      "endMs": 209600,
-      "en": "But this kind of breathing only",
-      "zh": "不过，用这种简单方式交换气体，",
+      "id": 39,
+      "startMs": 206500,
+      "endMs": 211260,
+      "en": "But this kind of breathing only works for the very small world.",
+      "zh": "不过，用这种简单方式交换气体，只适用于很小的尺度。",
       "note": "影片把扩散式气体交换简称为 breathing，并非所有细胞像动物一样吸气呼气。",
       "vocabs": [
         {
@@ -740,26 +590,11 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 209600,
-      "endMs": 211719,
-      "en": "works for the very small world.",
-      "zh": "只适用于很小的尺度。",
-      "note": "very 加强 small；world 在这里指微小生物或局部结构所处的尺度。",
-      "vocabs": [
-        {
-          "word": "the very small world",
-          "meaning": "很小的世界；微小尺度",
-          "example": "The exhibit invites visitors into the very small world of textiles."
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "startMs": 211719,
-      "endMs": 214679,
-      "en": "For bacteria, amoeba or your cells,",
-      "zh": "比如细菌、变形虫或你身上的细胞，",
+      "id": 40,
+      "startMs": 211860,
+      "endMs": 216340,
+      "en": "For bacteria, amoeba or your cells, and a few very small animals.",
+      "zh": "比如细菌、变形虫或你身上的细胞，还有少数体形极小的动物。",
       "note": "or 引出并列举例；单个细胞可利用短距离扩散，不代表人体完全只靠扩散供氧。",
       "vocabs": [
         {
@@ -770,86 +605,41 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 214679,
-      "endMs": 217320,
-      "en": "and a few very small animals.",
-      "zh": "还有少数体形极小的动物。",
-      "note": "a few 表示有少数，不是完全没有；very small 指适用于短距离扩散的体形。",
-      "vocabs": [
-        {
-          "word": "a few very small animals",
-          "meaning": "少数非常小的动物",
-          "example": "The guide showed us a few very small animals."
-        }
-      ]
-    },
-    {
-      "id": 53,
-      "startMs": 217320,
-      "endMs": 220400,
-      "en": "Insects, for example, have a fine network of trachea,",
-      "zh": "比如，昆虫体内有细密的气管网络，",
-      "note": "fine 这里指细小、细密，不是“很好”；气管还会分出更细的微气管。",
-      "vocabs": [
-        {
-          "word": "a fine network",
-          "meaning": "一个细密的网络",
-          "example": "The city has a fine network of narrow footpaths."
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "startMs": 220400,
-      "endMs": 222120,
-      "en": "tunnels in which a pressure gradient can help move air,",
-      "zh": "这些细管中的气体分压差，会推动气体移动。",
-      "note": "在气体扩散语境，更精确说是氧气和二氧化碳各自的分压梯度。",
+      "id": 41,
+      "startMs": 217420,
+      "endMs": 221840,
+      "en": "Insects, for example, have a fine network of trachea, tunnels with a pressure gradient,",
+      "zh": "例如昆虫拥有细密的气管网络，也就是具有压力梯度的通道，",
+      "note": "trachea 指气管；在气体扩散中更严格涉及各气体分压梯度，昆虫还有其他通气方式。",
       "vocabs": [
         {
           "word": "a pressure gradient",
-          "meaning": "压力梯度；压力差随位置变化",
-          "example": "The diagram uses arrows to show a pressure gradient."
+          "meaning": "压力梯度",
+          "example": "Air can move in response to a pressure gradient."
         }
       ]
     },
     {
-      "id": 55,
-      "startMs": 222120,
-      "endMs": 225760,
-      "en": "and gases can diffuse along concentration gradients to exchange gases",
-      "zh": "气体可以沿这些通道扩散，与",
-      "note": "exchange 表示双向交换，不止氧气向里；有些昆虫也能主动通气。",
+      "id": 42,
+      "startMs": 221840,
+      "endMs": 226840,
+      "en": "where air very slowly can diffuse in and exchange gases with the insect cells.",
+      "zh": "空气可以在其中很缓慢地向内扩散，与昆虫细胞交换气体。",
+      "note": "where 引导修饰 tunnels 的定语从句；气管末端交换涉及短距离扩散。",
       "vocabs": [
         {
           "word": "exchange gases",
           "meaning": "交换气体",
-          "example": "The leaves exchange gases with the surrounding air."
+          "example": "Cells exchange gases with their environment."
         }
       ]
     },
     {
-      "id": 56,
-      "startMs": 225760,
-      "endMs": 227640,
-      "en": "with the insect cells.",
-      "zh": "昆虫的细胞交换氧气和二氧化碳。",
-      "note": "with 引出交换另一方；在末端主要靠短距离扩散，不表示空气整体流经每个细胞。",
-      "vocabs": [
-        {
-          "word": "with the insect cells",
-          "meaning": "与昆虫的细胞",
-          "example": "The illustration shows gas exchange with the insect cells."
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "startMs": 227640,
-      "endMs": 231200,
-      "en": "But even insects seem to be able to contract their trachea,",
-      "zh": "不过，有些昆虫也能通过收缩或身体运动来辅助气管通气。",
+      "id": 43,
+      "startMs": 227600,
+      "endMs": 235860,
+      "en": "But even insects seem to be able to contract their trachea, and at least some even have specialized breathing organs like spiracles and air sacs.",
+      "zh": "不过，有些昆虫也能通过收缩或身体运动来辅助气管通气。至少其中一些，还有辅助呼吸的专门结构，比如与外界相通的气门，以及能辅助通气的气囊。",
       "note": "seem 给判断留出余地；主动通气方式因昆虫类型和状态而异。",
       "vocabs": [
         {
@@ -860,41 +650,11 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 231200,
-      "endMs": 234040,
-      "en": "and at least some even have specialized breathing organs",
-      "zh": "至少其中一些，还有辅助呼吸的专门结构，",
-      "note": "at least 给出最低范围；some 保留种类差异，不能理解为所有昆虫都有气囊。",
-      "vocabs": [
-        {
-          "word": "at least some",
-          "meaning": "至少有一部分",
-          "example": "At least some of the tickets are still available."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 234040,
-      "endMs": 236960,
-      "en": "like spiracles and air sacs.",
-      "zh": "比如与外界相通的气门，以及能辅助通气的气囊。",
-      "note": "spiracles 是气管系统在体表的开口，air sacs 则是部分昆虫具有的内部结构。",
-      "vocabs": [
-        {
-          "word": "spiracles and air sacs",
-          "meaning": "气门和气囊",
-          "example": "The diagram labels spiracles and air sacs."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 236960,
-      "endMs": 240280,
-      "en": "At certain scales, diffusion is just too slow",
-      "zh": "尺度大到一定程度，光靠扩散就太慢了，",
+      "id": 44,
+      "startMs": 235860,
+      "endMs": 241480,
+      "en": "At certain scales, diffusion is just too slow to keep cells alive.",
+      "zh": "尺度大到一定程度，光靠扩散就太慢了，不足以维持细胞存活。",
       "note": "at 引出讨论的尺度；certain 在这里指特定范围，而不是“确定无疑”。",
       "vocabs": [
         {
@@ -905,26 +665,11 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 240280,
-      "endMs": 242800,
-      "en": "to keep cells alive.",
-      "zh": "不足以维持细胞存活。",
-      "note": "keep 加宾语和形容词表示维持状态；这里比较的是扩散速度和细胞的需要。",
-      "vocabs": [
-        {
-          "word": "keep cells alive",
-          "meaning": "维持细胞存活",
-          "example": "The lesson asks what conditions keep cells alive."
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "startMs": 242800,
-      "endMs": 245240,
-      "en": "The fundamental problem is that the exchange",
-      "zh": "根本问题在于，生物跟外界的物质交换",
+      "id": 45,
+      "startMs": 242280,
+      "endMs": 250960,
+      "en": "The fundamental problem is that the exchange with the environment can only happen at the surface, and diffusion of materials can only",
+      "zh": "根本问题在于，生物跟外界的物质交换要经过它们接触外界的表面，而只靠扩散来运输物质，",
       "note": "fundamental 表示最基础的限制，不是说其他因素无关。",
       "vocabs": [
         {
@@ -935,39 +680,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 245240,
-      "endMs": 248320,
-      "en": "with the environment can only happen at the surface,",
-      "zh": "要经过它们接触外界的表面，",
-      "note": "at 强调交换所处的位置；在生物体内，还可能有专门的内部交换表面。",
-      "vocabs": [
-        {
-          "word": "at the surface",
-          "meaning": "在表面",
-          "example": "The temperature at the surface was higher than expected."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 248320,
-      "endMs": 251000,
-      "en": "and diffusion of materials can only",
-      "zh": "而只靠扩散来运输物质，",
-      "note": "of materials 说的是发生扩散的对象，不意味着所有物质的扩散速度一样。",
-      "vocabs": [
-        {
-          "word": "diffusion of materials",
-          "meaning": "物质扩散",
-          "example": "The figure illustrates diffusion of materials across a boundary."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 251000,
-      "endMs": 255040,
+      "id": 46,
+      "startMs": 250960,
+      "endMs": 254240,
       "en": "sustain a certain amount of inside.",
       "zh": "只能维持一定体积的内部组织。",
       "note": "inside 在这里被口语化地用作名词，指表面包住的体积。",
@@ -980,12 +695,12 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 255040,
-      "endMs": 258960,
-      "en": "Tiny living things have only a little bit of inside,",
-      "zh": "微小生物的内部空间，也就是体积，很小，",
-      "note": "a little bit of 表示量很小；inside 和下一条的 volume 指同一方面。",
+      "id": 47,
+      "startMs": 254700,
+      "endMs": 262780,
+      "en": "Tiny living things have only a little bit of inside, or volume, and a lot of outside or surface area.",
+      "zh": "微小生物的内部空间，也就是体积，很小，而相对于它的体积，外表面却很大。",
+      "note": "a little bit of 表示量很小；inside 和后半句的 volume 指同一方面。",
       "vocabs": [
         {
           "word": "a little bit of inside",
@@ -995,26 +710,11 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 258960,
-      "endMs": 264000,
-      "en": "or volume, and a lot of outside or surface area.",
-      "zh": "而相对于它的体积，外表面却很大。",
-      "note": "or 在这里引出解释；比较的是表面积与体积的比例，不是说小生物绝对表面积更大。",
-      "vocabs": [
-        {
-          "word": "outside or surface area",
-          "meaning": "外部，或者说表面积",
-          "example": "The puzzle invites you to compare the outside or surface area with the volume."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 264040,
-      "endMs": 267040,
-      "en": "But what if we wanted to create a bacteria the size",
-      "zh": "那如果有台好用的放大机器，我们想把一个细菌放大到",
+      "id": 48,
+      "startMs": 263540,
+      "endMs": 271020,
+      "en": "But what if we wanted to create a bacteria the size of a blue whale and had a very convenient enlargement machine?",
+      "zh": "那如果有台好用的放大机器，我们想把一个细菌放大到蓝鲸那么大呢？",
       "note": "what if 开启思想实验；这是想象中的同比例放大，并非展示如何改变生物。",
       "vocabs": [
         {
@@ -1025,24 +725,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 267040,
-      "endMs": 272159,
-      "en": "of a blue whale and had a very convenient enlargement machine?",
-      "zh": "蓝鲸那么大呢？",
-      "note": "此处 enlargement 说的是几何放大；影片用虚构设备来提出尺度问题。",
-      "vocabs": [
-        {
-          "word": "a very convenient enlargement machine",
-          "meaning": "一台很好用的放大机器",
-          "example": "The cartoon features a very convenient enlargement machine."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 272159,
-      "endMs": 275680,
+      "id": 49,
+      "startMs": 271680,
+      "endMs": 275180,
       "en": "We would sadly be messed up by the square cube law.",
       "zh": "遗憾的是，平方－立方定律会让这事行不通。",
       "note": "说的是相似形体的表面积按线性尺度的平方变动，体积按立方变动。",
@@ -1055,11 +740,11 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 275680,
-      "endMs": 278079,
-      "en": "In a nutshell, it means that if you make something",
-      "zh": "简单来说，如果同一个形状按比例放大，",
+      "id": 50,
+      "startMs": 275700,
+      "endMs": 282920,
+      "en": "In a nutshell, it means that if you make something ten times larger, its outside or surface would grow by 100,",
+      "zh": "简单来说，如果同一个形状按比例放大，放大十倍，它的外部、也就是表面积会增至100倍，",
       "note": "固定表达，用于浓缩解释；保持形状和比例不变是后续倍数关系的前提。",
       "vocabs": [
         {
@@ -1070,24 +755,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 278079,
-      "endMs": 283360,
-      "en": "ten times larger in each linear dimension, its outside or surface would grow by 100,",
-      "zh": "长、宽、高这样的线性尺度变为原来的10倍，表面积就会变成100倍，",
-      "note": "outside or surface 是解释性并列；10倍指线性尺度，达到100倍的是面积，不是质量或长度。",
-      "vocabs": [
-        {
-          "word": "its outside or surface",
-          "meaning": "它的外部；这里指表面积",
-          "example": "We measured its outside or surface before estimating its volume."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 283360,
-      "endMs": 288879,
+      "id": 51,
+      "startMs": 283440,
+      "endMs": 287720,
       "en": "but its insides or volume grows by 1,000 times.",
       "zh": "而内部体积则会变成原来的1000倍。",
       "note": "体积按三个方向的线性尺度相乘；同形放大10倍时为10的3次方。",
@@ -1100,24 +770,39 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 288879,
-      "endMs": 300567,
-      "en": "If we compare a small bacterium with a blue whale, the film's estimate puts its surface area in relation to its volume roughly ten million times higher.",
-      "zh": "把一种细菌和蓝鲸相比，按片中的估算，细菌的表面积与体积之比大约是蓝鲸的一千万倍。",
-      "note": "in relation to 指明参照量。这里比较的是表面积与体积的比值，不是说细菌的总表面积比蓝鲸大。",
+      "id": 52,
+      "startMs": 288560,
+      "endMs": 293240,
+      "en": "If we compare the bacterium Pseudomonas aeruginosa with a blue whale,",
+      "zh": "如果我们把铜绿假单胞菌与蓝鲸进行比较，",
+      "note": "compare A with B 表对比；这是两者相对尺寸的纯概念比较。",
       "vocabs": [
         {
-          "word": "in relation to its volume",
-          "meaning": "相对于它的体积；按体积作比较",
-          "example": "The package looks unusually wide in relation to its volume."
+          "word": "compare",
+          "meaning": "比较",
+          "example": "We compare the two shapes."
         }
       ]
     },
     {
-      "id": 75,
-      "startMs": 300567,
-      "endMs": 305567,
+      "id": 53,
+      "startMs": 293320,
+      "endMs": 299720,
+      "en": "we see that the bacterium has 10 million times more surface in relation to its volume than the whale.",
+      "zh": "就会看到，相较于体积，细菌拥有的表面积是鲸的一千万倍。",
+      "note": "in relation to 指明参照量；这是原片估算的表面积与体积比，不是绝对面积。",
+      "vocabs": [
+        {
+          "word": "in relation to its volume",
+          "meaning": "相对于其体积",
+          "example": "The ratio measures area in relation to its volume."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "startMs": 300420,
+      "endMs": 304820,
       "en": "The bacterium has a lot of outsides, while the whale has a lot of insides.",
       "zh": "也就是说，细菌相对有更多“外面”，蓝鲸则有更多“里面”。",
       "note": "outsides 和 insides 在这段动画里是故意口语化的说法，分别对应表面积和体积。",
@@ -1130,9 +815,9 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 305567,
-      "endMs": 315567,
+      "id": 55,
+      "startMs": 305300,
+      "endMs": 314900,
       "en": "If we make a bacterium the size of a whale, our giant bacteria now has too much insides, and most of its inside is now very far from its surface.",
       "zh": "假如把一个细菌按原样放大到鲸那么大，这个巨型细菌的内部就太大了，而且大部分离表面都很远。",
       "note": "far from 指与某处相隔很远。这里是保持形状的大致比例放大示意，不是说真能这样放大生物。",
@@ -1145,9 +830,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 315567,
-      "endMs": 321567,
+      "id": 56,
+      "startMs": 314900,
+      "endMs": 321280,
       "en": "The oxygen our bacterium needs would never reach the inside before it would run out of oxygen.",
       "zh": "在这个设想里，细菌所需的氧气还没来得及扩散到深处，那里就已经缺氧了。",
       "note": "run out of 表示用完现有供应；would 是假设中的结果，不是对实际生物的实验描述。",
@@ -1160,11 +845,11 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 321567,
-      "endMs": 324567,
+      "id": 57,
+      "startMs": 322100,
+      "endMs": 324920,
       "en": "Our giant bacterium would just die.",
-      "zh": "这个假想的巨型细菌就会死掉。",
+      "zh": "我们的巨型细菌就会直接死掉。",
       "note": "would 保留假设性质；just 在这里表示“没有别的结果，直接就……”，加强叙述语气。",
       "vocabs": [
         {
@@ -1175,9 +860,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 324567,
-      "endMs": 333567,
+      "id": 58,
+      "startMs": 325540,
+      "endMs": 333480,
       "en": "Still, being bigger has many upsides, from making it harder to be eaten to making it easier to eat others.",
       "zh": "不过，体形大也有很多好处：不容易被吃，也更容易捕食别的生物。",
       "note": "upside 是某件事有利的一面，常和 downside 对举；片中用两种相反的进食角色举例。",
@@ -1190,9 +875,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 333567,
-      "endMs": 342567,
+      "id": 59,
+      "startMs": 333920,
+      "endMs": 342600,
       "en": "But the size of cells is limited by the distance oxygen and nutrients can effectively diffuse to provide the inside with enough resources.",
       "zh": "但氧气和营养物质必须能有效扩散到细胞内部，为那里提供足够资源；它们能扩散多远，也就限制了细胞的大小。",
       "note": "diffuse 指物质从较集中处向较少处扩散；effectively 强调能否在适当的范围和时间内满足需要。",
@@ -1205,9 +890,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 342567,
-      "endMs": 348567,
+      "id": 60,
+      "startMs": 342600,
+      "endMs": 348200,
       "en": "So, life avoided this problem by forming multicellular structures.",
       "zh": "生命演化出了多细胞结构，从而绕开这个难题。",
       "note": "by 加动名词引出途径；multicellular 由 multi- 和 cellular 构成，即由多个细胞组成。",
@@ -1220,9 +905,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 348567,
-      "endMs": 352567,
+      "id": 61,
+      "startMs": 349160,
+      "endMs": 352180,
       "en": "Beings composed of many cells instead of one.",
       "zh": "这就是由多个细胞而非单个细胞组成的生物。",
       "note": "be composed of 相当于 be made up of；原文省略 be，作为短语直接描述 beings。",
@@ -1235,9 +920,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 352567,
-      "endMs": 358567,
+      "id": 62,
+      "startMs": 352900,
+      "endMs": 358640,
       "en": "Because diffusion works better if you have many small units instead of one much bigger one.",
       "zh": "因为跟一个大得多的单位相比，许多小单位更便于扩散。",
       "note": "instead of 把“许多小单位”和“一个大单位”对照起来；这是与扩散距离有关的尺度直觉。",
@@ -1250,9 +935,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 358567,
-      "endMs": 363567,
+      "id": 63,
+      "startMs": 359640,
+      "endMs": 363980,
       "en": "Over time, the cell buddies began to share work and specialize.",
       "zh": "随着时间推移，这些“细胞伙伴”开始分工，各司其职。",
       "note": "specialize 表示专门从事某种任务；buddies 把细胞拟人化，不是说细胞作了有意识的分工决定。",
@@ -1265,9 +950,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 363567,
-      "endMs": 370567,
+      "id": 64,
+      "startMs": 364440,
+      "endMs": 370980,
       "en": "Some cells concentrated on sensing the environment, others on digestion, others on movement.",
       "zh": "有些细胞专门感知周围环境，有些负责消化，还有些负责运动。",
       "note": "concentrate on 后接名词或动名词；后两处 others on 省略重复的集中做某事。",
@@ -1280,9 +965,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 370567,
-      "endMs": 372567,
+      "id": 65,
+      "startMs": 370980,
+      "endMs": 373340,
       "en": "But that still wasn't enough.",
       "zh": "但光这样还不够。",
       "note": "still 用来强调先前有了改进，问题却仍在；that 指前面说的多细胞分工。",
@@ -1295,9 +980,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 372567,
-      "endMs": 381567,
+      "id": 66,
+      "startMs": 374080,
+      "endMs": 381920,
       "en": "The problem of diffusion and surface and energy production remained, limiting the size these first multicellular forms of life could attain.",
       "zh": "扩散、表面积和产能的问题仍在，限制着早期多细胞生物能达到的体形。",
       "note": "attain 是较正式的“达到”，适合与规模、目标等搭配；limiting 补出前述问题造成的结果。",
@@ -1310,9 +995,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 381567,
-      "endMs": 391567,
+      "id": 67,
+      "startMs": 382740,
+      "endMs": 391860,
       "en": "So, in order to become even bigger, life solved the diffusion problem by having holes and caves and tunnels and by folding in on itself.",
       "zh": "为了长得更大，生命演化出了孔洞、腔室和通道，也让组织向内褶叠，从而改善扩散条件。",
       "note": "on itself 表示整体向内部转折。生命“解决问题”是拟人写法，这里说明褶叠使交换表面更多。",
@@ -1325,9 +1010,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 391567,
-      "endMs": 395567,
+      "id": 68,
+      "startMs": 392340,
+      "endMs": 395300,
       "en": "So diffusion could happen easily in each one of the cells.",
       "zh": "这样一来，扩散就能更容易地满足各个细胞的需要。",
       "note": "could 是在解释某种结构条件下能发生什么；片中说法简化了扩散与输送的配合，不表示所有细胞都只靠直接与外界扩散。",
@@ -1340,9 +1025,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 395567,
-      "endMs": 397567,
+      "id": 69,
+      "startMs": 396340,
+      "endMs": 397220,
       "en": "Take yourself.",
       "zh": "就拿你自己来说。",
       "note": "take 可用于引出例子，相当于 consider；这里不是指拿走某物。",
@@ -1355,9 +1040,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 397567,
-      "endMs": 403567,
+      "id": 70,
+      "startMs": 397920,
+      "endMs": 403420,
       "en": "What you consider your outside, your skin, has a surface area of about 2 square meters.",
       "zh": "你所认为的身体外表，也就是皮肤，表面积大约有两平方米。",
       "note": "of 引出表面积数值；两平方米是成人常见量级的示意，随身高、体形等有差异。",
@@ -1370,9 +1055,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 403567,
-      "endMs": 407567,
+      "id": 71,
+      "startMs": 404100,
+      "endMs": 407940,
       "en": "But your lungs have a surface area of about 70 square meters.",
       "zh": "而你的肺，气体交换的表面积却大约有七十平方米。",
       "note": "about 表示粗略估计；这里说的是肺内气体交换表面，不是肺外轮廓的面积，实际因人及测量条件而异。",
@@ -1385,9 +1070,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 407567,
-      "endMs": 415567,
+      "id": 72,
+      "startMs": 408560,
+      "endMs": 415860,
       "en": "They aren't like balloons, they're more like sponges filled with many tightly packed tiny balloons surrounded by blood vessels.",
       "zh": "肺不像两个大气球，更像海绵，里面密密麻麻都是血管环绕的小气囊。",
       "note": "surrounded by 是过去分词短语；“海绵”和“小气球”都是肺泡结构的视觉类比。",
@@ -1400,24 +1085,24 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 415567,
-      "endMs": 420567,
-      "en": "When you breathe in, these tiny air sacs expand and fresh air mixes with the air already inside.",
-      "zh": "吸气时，这些像小气球一样的肺泡会扩张，带进新鲜空气。",
-      "note": "breathe in 是吸气，breathe out 是呼气；新鲜空气进入并与已有气体混合，不是每次吸气都把肺泡里的空气全部换掉。",
+      "id": 73,
+      "startMs": 416540,
+      "endMs": 420720,
+      "en": "When you breathe in, all these tiny balloons fill up with fresh air.",
+      "zh": "你吸气时，所有这些小气球都充入新鲜空气。",
+      "note": "肺泡中的空气会和吸入空气混合，并非每次呼吸全部置换；balloons 是示意比喻。",
       "vocabs": [
         {
-          "word": "When you breathe in",
-          "meaning": "当你吸气时",
-          "example": "When you breathe in, the small paper strip moves slightly."
+          "word": "fill up with fresh air",
+          "meaning": "充入新鲜空气",
+          "example": "The room began to fill up with fresh air."
         }
       ]
     },
     {
-      "id": 95,
-      "startMs": 420567,
-      "endMs": 424567,
+      "id": 74,
+      "startMs": 421440,
+      "endMs": 424700,
       "en": "Blood filled up with CO2 is pumped around the balloons.",
       "zh": "二氧化碳含量相对较高的血液，被泵送到这些肺泡周围。",
       "note": "被动结构把重点放在血液路径上；这里指血液在肺泡周围的血管里流动，而不是灌进气囊内部。",
@@ -1430,9 +1115,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 424567,
-      "endMs": 428567,
+      "id": 75,
+      "startMs": 425480,
+      "endMs": 428220,
       "en": "And then, the magic of diffusion happens.",
       "zh": "接下来，就是扩散发挥作用的时候。",
       "note": "magic 是一种引起兴趣的比喻，不表示有超自然力量；这里用来转入氧和二氧化碳的交换。",
@@ -1445,9 +1130,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 428567,
-      "endMs": 433567,
+      "id": 76,
+      "startMs": 429360,
+      "endMs": 433500,
       "en": "The oxygen diffuses into the blood where it's picked up by red blood cells.",
       "zh": "氧气扩散进血液，再由红细胞携带。",
       "note": "pick up 在这里指由红细胞接收并带走，而非用手去拿；方向是从肺泡侧进入血液。",
@@ -1460,9 +1145,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 433567,
-      "endMs": 440567,
+      "id": 77,
+      "startMs": 433500,
+      "endMs": 439820,
       "en": "And the CO2 diffuses out of the blood and into your lungs where it can be breathed out again.",
       "zh": "二氧化碳则从血液扩散进肺泡，之后随呼气排出去。",
       "note": "breathe out 是呼气；be breathed out 表示气体被呼出，与前一条氧气进入血液的方向相反。",
@@ -1475,101 +1160,41 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 440567,
-      "endMs": 443567,
-      "en": "Your circulation then carries oxygen-rich blood",
-      "zh": "接着，循环系统会把富含氧的血液",
-      "note": "oxygen-rich 是带连字符的复合形容词；肺内交换后的富氧血回到心脏，字幕按这一方向理解。",
+      "id": 78,
+      "startMs": 440620,
+      "endMs": 447400,
+      "en": "Your blood then carries oxygen-rich blood into the furthest corners of your body and picks up the CO2 waste.",
+      "zh": "然后，你的血液会运送富含氧的血液，输送到身体最远的各个角落，同时带走作为废物的二氧化碳。",
+      "note": "原片口播重复 blood；生理过程是循环系统将肺交换后的富氧血送往组织。",
       "vocabs": [
         {
           "word": "oxygen-rich blood",
-          "meaning": "富含氧的血液",
-          "example": "Blue and red arrows show where oxygen-rich blood travels."
+          "meaning": "富氧血",
+          "example": "The arteries carry oxygen-rich blood."
         }
       ]
     },
     {
-      "id": 100,
-      "startMs": 443567,
-      "endMs": 445807,
-      "en": "into the furthest corners of your body",
-      "zh": "输送到身体最远的各个角落，",
-      "note": "furthest 是 far 的最高级；corners 在这里比喻离主要路径较远的地方。",
-      "vocabs": [
-        {
-          "word": "the furthest corners of your body",
-          "meaning": "身体最偏远的各个部位",
-          "example": "The path winds into the furthest corners of the garden."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 445807,
-      "endMs": 448527,
-      "en": "and picks up the CO2 waste.",
-      "zh": "同时带走作为废物的二氧化碳。",
-      "note": "pick up 此处意为沿途带走；血液携带氧并参与运送组织产生的二氧化碳。",
-      "vocabs": [
-        {
-          "word": "picks up the CO2 waste",
-          "meaning": "带走代谢产生的二氧化碳",
-          "example": "The shuttle picks up the guests at the station."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 448527,
-      "endMs": 452326,
-      "en": "[Science clarification] Diffusion in the body is effective over short distances,",
-      "zh": "【科学说明】扩散在体内的短距离运输中很有效，",
-      "note": "diffusion 指粒子在浓度差等条件下的净扩散，适用距离随组织和物质而变，并没有统一的一毫米界限。",
+      "id": 79,
+      "startMs": 448380,
+      "endMs": 457140,
+      "en": "Diffusion in the body is effective at about one millimeter, so every cell in your body is at most one millimeter away from a blood vessel.",
+      "zh": "扩散在体内约一毫米的范围内是有效的，所以你身体中的每个细胞与血管的距离最多一毫米。",
+      "note": "原片为简化概括；有效扩散距离取决于组织、物质与需求，非统一的一毫米界限。 at most 表上限；原片说法不是普遍解剖学规则，软骨等组织没有自身血管，距离依组织而异。",
       "vocabs": [
         {
           "word": "Diffusion in the body",
           "meaning": "体内扩散",
-          "example": "The diagram introduces diffusion in the body with a simple example."
+          "example": "Diffusion in the body moves substances over short distances."
         }
       ]
     },
     {
-      "id": 103,
-      "startMs": 452326,
-      "endMs": 456207,
-      "en": "so in many tissues cells must be near a blood vessel,",
-      "zh": "所以在许多组织里，细胞需要靠近血管，",
-      "note": "many 限定范围，不是 all；这里不能套用统一距离。",
-      "vocabs": [
-        {
-          "word": "in many tissues",
-          "meaning": "在许多组织中",
-          "example": "In many tissues, small vessels run close to the cells they supply."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 456207,
-      "endMs": 458086,
-      "en": "although how far from a blood vessel a cell can be depends on the tissue.",
-      "zh": "但具体距离取决于组织，并不是所有细胞都有同一个上限。",
-      "note": "from 接距离的参照点；软骨等组织本身无血管，不能说所有细胞均在某个固定距离内。",
-      "vocabs": [
-        {
-          "word": "from a blood vessel",
-          "meaning": "离一根血管……",
-          "example": "The sketch marks the distance from a blood vessel."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 458086,
-      "endMs": 460606,
-      "en": "So medium-sized animals like you",
-      "zh": "所以，像我们这样体型中等的动物，",
+      "id": 80,
+      "startMs": 458180,
+      "endMs": 463460,
+      "en": "So medium-sized animals like you need a lot of blood vessels to reach every cell in the body.",
+      "zh": "所以，像我们这样体型中等的动物，需要密集的血管网络，才能把供给送到身体各处。",
       "note": "medium-sized 带连字符作前置定语；中等是影片在不同尺度之间的相对说法。",
       "vocabs": [
         {
@@ -1580,72 +1205,42 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 460606,
-      "endMs": 464647,
-      "en": "need a lot of blood vessels to reach every cell in the body.",
-      "zh": "需要密集的血管网络，才能把供给送到身体各处。",
-      "note": "a lot of 可接复数可数名词；reach 在此指供给能到达，不表示血管直接接触每个细胞。",
-      "vocabs": [
-        {
-          "word": "a lot of blood vessels",
-          "meaning": "许多血管",
-          "example": "The illustration shows a lot of blood vessels branching through the tissue."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 464647,
-      "endMs": 468606,
-      "en": "[Science clarification] The film later corrected the old 100,000 figure for kilometers of capillaries.",
-      "zh": "【科学说明】片方后来更正了毛细血管总长十万公里的旧说法。",
-      "note": "原片后来撤回十万千米说法；2021 年 Poole 等文献中引用的估算约为 9,000 至 19,000 千米，具体数字取决于估算方法。",
+      "id": 81,
+      "startMs": 464500,
+      "endMs": 470880,
+      "en": "Your body has around 100,000 kilometers of capillaries alone, the tiniest of your blood vessels,",
+      "zh": "单是你体内的毛细血管就约有10万公里，也就是你最细小的血管，",
+      "note": "保留原片旧口播；作者2024年视频《We Fell For The Oldest Lie On The Internet》撤回此数字，Poole 与 Musch 2023年（DOI:10.1093/function/zqad013）估算约9000至19000公里，随估算方法而变。",
       "vocabs": [
         {
           "word": "kilometers of capillaries",
-          "meaning": "数千米计的毛细血管",
-          "example": "The researchers discussed how to estimate kilometers of capillaries."
+          "meaning": "公里长的毛细血管",
+          "example": "Researchers estimate the number of kilometers of capillaries."
         }
       ]
     },
     {
-      "id": 108,
-      "startMs": 468606,
-      "endMs": 471286,
-      "en": "The revised estimate it cites is roughly 9,000 to 19,000 kilometers for these tiny blood vessels.",
-      "zh": "片方引用的修订估计约为 9000 到 19000 公里。",
-      "note": "vessel 原意可指容器，在 blood vessel 中指血液流过的管道；毛细血管只是其中一类。",
-      "vocabs": [
-        {
-          "word": "blood vessels",
-          "meaning": "血管",
-          "example": "The diagram colors the blood vessels red and blue."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 471326,
-      "endMs": 475767,
-      "en": "Their combined surface area also depends on how it is estimated.",
-      "zh": "这些血管的总表面积，也会因估算方法不同而变化。",
-      "note": "surface area 量的是表面的总面积；不把原片一千平方米的旧数值当作独立、通用的实测结论。",
+      "id": 82,
+      "startMs": 471380,
+      "endMs": 474600,
+      "en": "with a surface area of around 1,000 square meters.",
+      "zh": "表面积约为1000平方米。",
+      "note": "这是原片旧估算；不应视为所有人的普遍实测面积，前条说明了相关长度数字后续修正。",
       "vocabs": [
         {
           "word": "surface area",
           "meaning": "表面积",
-          "example": "The folded paper has more exposed surface area than the narrow stack."
+          "example": "The diagram includes the surface area."
         }
       ]
     },
     {
-      "id": 110,
-      "startMs": 475767,
-      "endMs": 477567,
-      "en": "This is true for all parts of you",
-      "zh": "身体里凡是要和外界",
-      "note": "all 在这里受到下一条 that 从句限定，只指具有交换功能的部位。",
+      "id": 83,
+      "startMs": 475700,
+      "endMs": 480120,
+      "en": "This is true for all parts of you that want to exchange something with the outside world.",
+      "zh": "身体里凡是要和外界交换物质的地方，都适用这个道理。",
+      "note": "all 在这里受到后半句 that 从句限定，只指具有交换功能的部位。",
       "vocabs": [
         {
           "word": "all parts of you",
@@ -1655,26 +1250,11 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 477567,
-      "endMs": 480887,
-      "en": "that want to exchange something with the outside world.",
-      "zh": "交换物质的地方，都适用这个道理。",
-      "note": "exchange A with B 表示与 B 交换 A；这里的外界既可指外部环境，也可指经由消化道接触的食物。",
-      "vocabs": [
-        {
-          "word": "exchange something with the outside world",
-          "meaning": "与外界交换某种物质",
-          "example": "The membrane helps the cell exchange something with the outside world."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 480887,
-      "endMs": 483446,
-      "en": "Your body needs surfaces to take in nutrients",
-      "zh": "身体需要靠交换表面吸收养分，",
+      "id": 84,
+      "startMs": 480120,
+      "endMs": 486140,
+      "en": "Your body needs surfaces to take in nutrients from your food, so your gut has the surface area",
+      "zh": "身体需要靠交换表面吸收养分，而养分来自你吃的食物。肠道的表面积",
       "note": "take in 可指接纳、摄入或吸收；本句由细胞周围的交换转到消化吸收。",
       "vocabs": [
         {
@@ -1685,24 +1265,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 483446,
-      "endMs": 486286,
-      "en": "from your food, so your gut has the surface area",
-      "zh": "而养分来自你吃的食物。肠道的表面积",
-      "note": "from 引出来源，承接上条 take in nutrients；肠道面积的比较放到下一条。",
-      "vocabs": [
-        {
-          "word": "from your food",
-          "meaning": "来自你的食物",
-          "example": "The body obtains many useful compounds from your food."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 486286,
-      "endMs": 490446,
+      "id": 85,
+      "startMs": 486140,
+      "endMs": 489400,
       "en": "of half a badminton court, roughly 40 square meters.",
       "zh": "估算约为三四十平方米，和半个羽毛球场差不多。",
       "note": "half a 后接单数名词；约 30 至 40 平方米是取决于范围和测法的估计，不是每个人的固定值。",
@@ -1715,9 +1280,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 490446,
-      "endMs": 493466,
+      "id": 86,
+      "startMs": 490040,
+      "endMs": 493200,
       "en": "The larger you are, the more hidden surfaces you need.",
       "zh": "体型越大，需要藏在内部的交换表面就越多。",
       "note": "the larger… the more… 构成“越……就越……”；hidden 描述位于体内、不是直接可见的交换表面。",
@@ -1730,9 +1295,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 494326,
-      "endMs": 495366,
+      "id": 87,
+      "startMs": 494060,
+      "endMs": 494880,
       "en": "Take a tree.",
       "zh": "就拿一棵树来说吧。",
       "note": "take 在这种句首用法里是“以……为例”，不是叫人把树拿走。",
@@ -1745,11 +1310,11 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 495366,
-      "endMs": 497567,
-      "en": "Its way to stay alive is to create sugar",
-      "zh": "树要生存，就得制造糖，",
+      "id": 88,
+      "startMs": 495380,
+      "endMs": 502100,
+      "en": "Its way to stay alive is to create sugar out of thin air and sunlight, so it needs as much surface area as possible.",
+      "zh": "树要生存，就得制造糖，用空气和阳光凭空制造，所以树需要尽量大的交换表面。",
       "note": "way to 后接动词原形，说明达到某目标的方法；it 指树。",
       "vocabs": [
         {
@@ -1760,41 +1325,11 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 497567,
-      "endMs": 499487,
-      "en": "using carbon dioxide and water, powered by sunlight,",
-      "zh": "原料是二氧化碳和水，能量来自阳光，",
-      "note": "powered by 表示能量来源；光能不是合成糖的唯一原料。",
-      "vocabs": [
-        {
-          "word": "powered by sunlight",
-          "meaning": "由阳光提供能量",
-          "example": "The lantern is powered by sunlight stored during the day."
-        }
-      ]
-    },
-    {
-      "id": 119,
-      "startMs": 499487,
-      "endMs": 502887,
-      "en": "so it needs as much surface area as possible.",
-      "zh": "所以树需要尽量大的交换表面。",
-      "note": "as much + 不可数名词 + as possible 表示尽可能多；surface area 在这里按面积量而非按面数来计。",
-      "vocabs": [
-        {
-          "word": "as much surface area as possible",
-          "meaning": "尽可能大的表面积",
-          "example": "The design exposes as much surface area as possible to the breeze."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 502887,
-      "endMs": 505407,
-      "en": "An orange tree with 2,000 leaves",
-      "zh": "以一棵有两千片叶子的橘子树为例，",
+      "id": 89,
+      "startMs": 502880,
+      "endMs": 511160,
+      "en": "An orange tree with 2,000 leaves has a leaf surface area of 200 square meters, but the surface inside the leaves",
+      "zh": "以一棵有两千片叶子的橘子树为例，片中示意，它的叶片表面积可有两百平方米，可叶片内部的表面，",
       "note": "orange tree 是固定植物名称；这里随后给出的叶子数是影片用于类比的例子。",
       "vocabs": [
         {
@@ -1805,41 +1340,11 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 505407,
-      "endMs": 509286,
-      "en": "has a leaf surface area of 200 square meters,",
-      "zh": "片中示意，它的叶片表面积可有两百平方米，",
-      "note": "leaf 作名词定语，说明面积属于叶片；数值不能直接套用到随便一棵橘子树。",
-      "vocabs": [
-        {
-          "word": "a leaf surface area",
-          "meaning": "叶片的表面积",
-          "example": "The class estimated a leaf surface area from the drawing."
-        }
-      ]
-    },
-    {
-      "id": 122,
-      "startMs": 509286,
-      "endMs": 511247,
-      "en": "but the surface inside the leaves",
-      "zh": "可叶片内部的表面，",
-      "note": "inside the leaves 后置修饰 surface；强调叶片里的有效交换面与外部轮廓不相同。",
-      "vocabs": [
-        {
-          "word": "the surface inside the leaves",
-          "meaning": "叶片内部的表面",
-          "example": "The cross-section reveals the surface inside the leaves."
-        }
-      ]
-    },
-    {
-      "id": 123,
-      "startMs": 511247,
-      "endMs": 516127,
-      "en": "where diffusion actually occurs is 6,000 square meters,",
-      "zh": "也就是扩散真正发生的地方，按这个示例可达六千平方米。",
+      "id": 90,
+      "startMs": 511160,
+      "endMs": 518920,
+      "en": "where diffusion actually occurs is 6,000 square meters, The same with roots, where water diffuses from the soil",
+      "zh": "也就是扩散真正发生的地方，按这个示例可达六千平方米。根也是这样，水从土壤扩散，",
       "note": "where 引导定语从句修饰上条的 surface；数值是影片举例，不是普遍实测值。",
       "vocabs": [
         {
@@ -1850,24 +1355,9 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 516127,
-      "endMs": 519006,
-      "en": "The same principle applies at the roots, where water moves from the soil",
-      "zh": "树根也利用同样的面积原则：土壤里的水会",
-      "note": "from 标明水的来源；穿过根毛细胞膜的水分移动涉及渗透，不只是一个无差别的扩散过程。",
-      "vocabs": [
-        {
-          "word": "from the soil",
-          "meaning": "来自土壤",
-          "example": "The roots draw water from the soil."
-        }
-      ]
-    },
-    {
-      "id": 125,
-      "startMs": 519006,
-      "endMs": 522327,
+      "id": 91,
+      "startMs": 518920,
+      "endMs": 522100,
       "en": "into countless tiny hairs that maximize the surface area.",
       "zh": "进入大量细小的根毛；这些根毛扩大了吸收表面。",
       "note": "that 引导限定从句；hairs 指根毛而非动物毛发，maximize 在此形容显著扩大交换面积。",
@@ -1880,11 +1370,11 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 523207,
-      "endMs": 525767,
-      "en": "The roots of one square meter of grass",
-      "zh": "按旁白举的例子，一平方米草地下面的根系，",
+      "id": 92,
+      "startMs": 523000,
+      "endMs": 529200,
+      "en": "The roots of one square meter of grass add up to around 350 square meters of surface.",
+      "zh": "按旁白举的例子，一平方米草地下面的根系，表面加起来大约能有三百五十平方米。",
       "note": "one square meter 在本句是地表投影的范围，不代表底下所有根的总表面积。",
       "vocabs": [
         {
@@ -1895,27 +1385,12 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 525807,
-      "endMs": 529547,
-      "en": "add up to around 350 square meters of surface.",
-      "zh": "表面加起来大约能有三百五十平方米。",
-      "note": "add up to 指合计达到某数；实际根面积取决于植物、土壤和测法，原片数字用于示意。",
-      "vocabs": [
-        {
-          "word": "add up to",
-          "meaning": "加起来达到……",
-          "example": "The small expenses add up to more than we planned."
-        }
-      ]
-    },
-    {
-      "id": 128,
-      "startMs": 530567,
-      "endMs": 532967,
-      "en": "If we look at the breathtaking diversity",
-      "zh": "如果看看这颗星球上令人惊叹的",
-      "note": "breathtaking 是“令人惊叹的”，不是字面上的喘不过气；of life 接下一条。",
+      "id": 93,
+      "startMs": 529980,
+      "endMs": 537160,
+      "en": "If we look at the breathtaking diversity of life on this planet, it seems like everything is pretty different,",
+      "zh": "如果看看这颗星球上令人惊叹的生命多样性，似乎各种生物差别挺大。",
+      "note": "breathtaking 是“令人惊叹的”，不是字面上的喘不过气；of life 接后半句。",
       "vocabs": [
         {
           "word": "the breathtaking diversity",
@@ -1925,41 +1400,11 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 532967,
-      "endMs": 534487,
-      "en": "of life on this planet,",
-      "zh": "生命多样性，",
-      "note": "on this planet 修饰 life，强调此处比较的是地球上的生命。",
-      "vocabs": [
-        {
-          "word": "life on this planet",
-          "meaning": "这颗星球上的生命",
-          "example": "The course asks how life on this planet has changed over time."
-        }
-      ]
-    },
-    {
-      "id": 130,
-      "startMs": 534487,
-      "endMs": 537726,
-      "en": "it seems like everything is pretty different,",
-      "zh": "似乎各种生物差别挺大。",
-      "note": "pretty 此处作程度副词，表示“相当”，不是“漂亮”。",
-      "vocabs": [
-        {
-          "word": "everything is pretty different",
-          "meaning": "各样东西都相当不同",
-          "example": "At first glance, everything is pretty different in the second edition."
-        }
-      ]
-    },
-    {
-      "id": 131,
-      "startMs": 537726,
-      "endMs": 541687,
-      "en": "and it is, but some basic principles",
-      "zh": "事实也确实如此，但有些基本原理",
+      "id": 94,
+      "startMs": 537160,
+      "endMs": 543020,
+      "en": "and it is, but some basic principles are the same for everybody",
+      "zh": "事实也确实如此，但有些基本原理在各种生物身上都是相通的，",
       "note": "but 把多样性和共同原理作对照；some 留出例外，不是说生命过程都一样。",
       "vocabs": [
         {
@@ -1970,24 +1415,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 541687,
-      "endMs": 543527,
-      "en": "are the same for everybody",
-      "zh": "在各种生物身上都是相通的，",
-      "note": "everybody 在这里拟人化泛指不同生物；same 说的是若干基本原理，而不是具体结构。",
-      "vocabs": [
-        {
-          "word": "the same for everybody",
-          "meaning": "对大家都一样",
-          "example": "The basic rule is the same for everybody."
-        }
-      ]
-    },
-    {
-      "id": 133,
-      "startMs": 543527,
-      "endMs": 548047,
+      "id": 95,
+      "startMs": 543020,
+      "endMs": 547320,
       "en": "and have not changed significantly for billions of years.",
       "zh": "几十亿年来没有发生显著变化。",
       "note": "现在完成时连接过去与现在；significantly 的否定并不排除局部变化。",
@@ -2000,11 +1430,11 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 548047,
-      "endMs": 550006,
-      "en": "If we look at the very, very small",
-      "zh": "无论观察极其微小的生物，",
+      "id": 96,
+      "startMs": 547680,
+      "endMs": 554860,
+      "en": "If we look at the very, very small or the very, very big, waste goes out and fresh fuel comes in.",
+      "zh": "无论观察极其微小的生物，还是极其巨大的生物，共同点都是排出废物、摄取新的养分。",
       "note": "the 加形容词短语可泛指一类事物；重复 very 加强程度并为下文对照铺垫。",
       "vocabs": [
         {
@@ -2015,41 +1445,11 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 550006,
-      "endMs": 551926,
-      "en": "or the very, very big,",
-      "zh": "还是极其巨大的生物，",
-      "note": "和上一条 the very, very small 构成并列，比较尺度两端，而不是限定分类。",
-      "vocabs": [
-        {
-          "word": "the very, very big",
-          "meaning": "极其巨大的事物",
-          "example": "The next room looks at the very, very big."
-        }
-      ]
-    },
-    {
-      "id": 136,
-      "startMs": 551926,
-      "endMs": 555047,
-      "en": "waste goes out and fresh fuel comes in.",
-      "zh": "共同点都是排出废物、摄取新的养分。",
-      "note": "go out 与 come in 组成方向对比；fresh fuel 比喻维持生命的资源。",
-      "vocabs": [
-        {
-          "word": "waste goes out",
-          "meaning": "废物排出",
-          "example": "In the model, waste goes out through a separate pipe."
-        }
-      ]
-    },
-    {
-      "id": 137,
-      "startMs": 555926,
-      "endMs": 559247,
-      "en": "Big animals just need a lot of complex plumbing",
-      "zh": "大型动物只不过需要一套复杂的“管路”，",
+      "id": 97,
+      "startMs": 555680,
+      "endMs": 560220,
+      "en": "Big animals just need a lot of complex plumbing to make it possible.",
+      "zh": "大型动物只不过需要一套复杂的“管路”，才能实现这一点。",
       "note": "plumbing 通常指给排水管道；这里比喻生物体内的运输结构，包括血管等。",
       "vocabs": [
         {
@@ -2060,24 +1460,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 559247,
-      "endMs": 560527,
-      "en": "to make it possible.",
-      "zh": "才能实现这一点。",
-      "note": "make + 宾语 + 形容词表示使状态成立；it 回指把所需物质送入并把废物排出的过程。",
-      "vocabs": [
-        {
-          "word": "make it possible",
-          "meaning": "使之成为可能",
-          "example": "Two volunteers helped make it possible."
-        }
-      ]
-    },
-    {
-      "id": 139,
-      "startMs": 562687,
-      "endMs": 565646,
+      "id": 98,
+      "startMs": 562180,
+      "endMs": 565020,
       "en": "This bird has magical powers.",
       "zh": "这只小鸟有魔力。",
       "note": "magical powers 是虚构叙述的常用说法；这里开始原片动画式的海报宣传。",
@@ -2090,9 +1475,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 565646,
-      "endMs": 567726,
+      "id": 99,
+      "startMs": 565320,
+      "endMs": 566660,
       "en": "Let's see a demonstration.",
       "zh": "让我们看看它的演示。",
       "note": "demonstration 指把某件事做出来给人看；这里是创作者的动画桥段。",
@@ -2105,9 +1490,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 567726,
-      "endMs": 570807,
+      "id": 100,
+      "startMs": 567420,
+      "endMs": 570280,
       "en": "Bring in the latest scientific research.",
       "zh": "把最新的科学研究拿来吧。",
       "note": "research 在此为不可数；latest 指原片宣传时点的表述，并非经本课程核实的当前研究动态。",
@@ -2120,11 +1505,11 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 570807,
-      "endMs": 572967,
-      "en": "Wow, that's a lot of complicated stuff",
-      "zh": "哇，这些东西真复杂，",
+      "id": 101,
+      "startMs": 570900,
+      "endMs": 574620,
+      "en": "Wow, that's a lot of complicated stuff about the immune system and all its cells.",
+      "zh": "哇，这些东西真复杂，讲的全是免疫系统和它的各种细胞。",
       "note": "stuff 是口语不可数集合名词，适合不一一列举的语境。",
       "vocabs": [
         {
@@ -2135,24 +1520,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 572967,
-      "endMs": 575006,
-      "en": "about the immune system and all its cells.",
-      "zh": "讲的全是免疫系统和它的各种细胞。",
-      "note": "immune 在这里修饰 system；all its cells 是动画叙事的概括，不宣称海报收录每一种细胞。",
-      "vocabs": [
-        {
-          "word": "the immune system",
-          "meaning": "免疫系统",
-          "example": "The diagram introduces the immune system."
-        }
-      ]
-    },
-    {
-      "id": 144,
-      "startMs": 575006,
-      "endMs": 578047,
+      "id": 102,
+      "startMs": 575080,
+      "endMs": 577380,
       "en": "How could someone possibly understand all of this?",
       "zh": "这么多内容，怎么可能都弄懂呢？",
       "note": "possibly 在疑问句中加强惊讶；all of this 指上一段堆叠的复杂信息。",
@@ -2165,9 +1535,9 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 578047,
-      "endMs": 579326,
+      "id": 103,
+      "startMs": 578220,
+      "endMs": 578780,
       "en": "Incredible.",
       "zh": "太不可思议了。",
       "note": "形容词独立成句可作感叹；这里是原片对动画展示效果的赞叹。",
@@ -2180,11 +1550,11 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 579326,
-      "endMs": 582886,
-      "en": "This overview is delightful and easy to grasp,",
-      "zh": "这张总览图好看，也容易理解，",
+      "id": 104,
+      "startMs": 579360,
+      "endMs": 584580,
+      "en": "This overview is delightful and easy to grasp, but still scientifically accurate.",
+      "zh": "这张总览图好看，也容易理解，而且据创作者介绍，在科学上仍力求准确。",
       "note": "grasp 本意是抓住，引申为领会某个概念；delightful 是该创作者的审美评价。",
       "vocabs": [
         {
@@ -2195,24 +1565,9 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 582886,
-      "endMs": 585247,
-      "en": "but still scientifically accurate.",
-      "zh": "而且据创作者介绍，在科学上仍力求准确。",
-      "note": "scientifically 是副词，限定准确性的方面；这句是原片对商品内容的评价。",
-      "vocabs": [
-        {
-          "word": "scientifically accurate",
-          "meaning": "在科学上准确",
-          "example": "The team aimed to keep the illustration scientifically accurate."
-        }
-      ]
-    },
-    {
-      "id": 148,
-      "startMs": 585247,
-      "endMs": 587647,
+      "id": 105,
+      "startMs": 585240,
+      "endMs": 586580,
       "en": "Let's make it a bit more difficult.",
       "zh": "我们把难度再提高一点。",
       "note": "a bit 缓和比较级 more difficult；let's 用于邀请对方或观众参与想象。",
@@ -2225,9 +1580,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 587647,
-      "endMs": 590446,
+      "id": 106,
+      "startMs": 587660,
+      "endMs": 590120,
       "en": "Can she make all of evolution visible at a glance?",
       "zh": "它能让人一眼看懂整幅演化关系图吗？",
       "note": "at a glance 指快速看一眼就能领会；all of evolution 是广告桥段的夸张，不表示演化所有细节都能装入一张图。",
@@ -2240,9 +1595,9 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 592006,
-      "endMs": 593247,
+      "id": 107,
+      "startMs": 591680,
+      "endMs": 592880,
       "en": "This is brilliant.",
       "zh": "太妙了。",
       "note": "brilliant 在口语中可表示出色，不一定指光线明亮。",
@@ -2255,11 +1610,11 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 593247,
-      "endMs": 594967,
-      "en": "You can clearly see the relationships",
-      "zh": "你能清楚看到各种",
+      "id": 108,
+      "startMs": 593260,
+      "endMs": 598920,
+      "en": "You can clearly see the relationships between species and how they evolved, and look at those illustrations.",
+      "zh": "你能清楚看到各种物种之间的关系，以及它们怎样演化。再看看这些插画。",
       "note": "clearly 修饰 see，relationships 的具体对象由下一行 between species 补全。",
       "vocabs": [
         {
@@ -2270,39 +1625,9 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 594967,
-      "endMs": 597407,
-      "en": "between species and how they evolved,",
-      "zh": "物种之间的关系，以及它们怎样演化。",
-      "note": "how 后用 they evolved 的陈述语序；they 指前面的 species，海报示意不能承载所有演化细节。",
-      "vocabs": [
-        {
-          "word": "how they evolved",
-          "meaning": "它们怎样演化",
-          "example": "The exhibit shows where the tools were found and how they evolved."
-        }
-      ]
-    },
-    {
-      "id": 153,
-      "startMs": 597407,
-      "endMs": 599807,
-      "en": "and look at those illustrations.",
-      "zh": "再看看这些插画。",
-      "note": "look at 有明确的观看对象；这是原片让观众看商品画面的口播。",
-      "vocabs": [
-        {
-          "word": "look at those illustrations",
-          "meaning": "看看那些插画",
-          "example": "Before we leave, look at those illustrations on the wall."
-        }
-      ]
-    },
-    {
-      "id": 154,
-      "startMs": 599807,
-      "endMs": 603087,
+      "id": 109,
+      "startMs": 599860,
+      "endMs": 602420,
       "en": "These posters are ready to be shared with the world.",
       "zh": "这些海报可以和大家见面了。",
       "note": "be shared 是被动不定式；这里是影片当时推出海报的宣传语。",
@@ -2315,11 +1640,11 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 603087,
-      "endMs": 605327,
-      "en": "These very special pieces of Kurzgesagt",
-      "zh": "这些特别的 Kurzgesagt 作品，",
+      "id": 110,
+      "startMs": 603100,
+      "endMs": 611260,
+      "en": "These very special pieces of Kurzgesagt are now available on our shop along with many other sciency products, all researched with care and created with love",
+      "zh": "这些特别的 Kurzgesagt 作品，在影片发布时已上架他们的商店，还有许多科学主题的商品，创作者说，这些都经过用心查证和制作，",
       "note": "pieces 在此指独立的作品；very special 是创作者展示商品时的语气。",
       "vocabs": [
         {
@@ -2330,54 +1655,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 605327,
-      "endMs": 606647,
-      "en": "are now available on our shop",
-      "zh": "在影片发布时已上架他们的商店，",
-      "note": "available 指可获得；说实体或线上商店时，也常用 available in our shop。这里不代表现在仍有库存。",
-      "vocabs": [
-        {
-          "word": "available on our shop",
-          "meaning": "在我们商店可以买到",
-          "example": "The old announcement said the prints were available on our shop."
-        }
-      ]
-    },
-    {
-      "id": 157,
-      "startMs": 606647,
-      "endMs": 608767,
-      "en": "along with many other sciency products,",
-      "zh": "还有许多科学主题的商品，",
-      "note": "sciency 是俏皮的非正式说法，可指科学元素浓，不等于说明每件产品都是研究成果。",
-      "vocabs": [
-        {
-          "word": "many other sciency products",
-          "meaning": "许多其他带科学主题的商品",
-          "example": "The sketch shows a shelf with many other sciency products."
-        }
-      ]
-    },
-    {
-      "id": 158,
-      "startMs": 608767,
-      "endMs": 611567,
-      "en": "all researched with care and created with love",
-      "zh": "创作者说，这些都经过用心查证和制作，",
-      "note": "过去分词和 created 并列，补充说明商品如何制作；这是原片的自我描述。",
-      "vocabs": [
-        {
-          "word": "researched with care",
-          "meaning": "经过仔细查证",
-          "example": "The editor wanted each caption to be researched with care."
-        }
-      ]
-    },
-    {
-      "id": 159,
-      "startMs": 611567,
-      "endMs": 614047,
+      "id": 111,
+      "startMs": 611260,
+      "endMs": 613440,
       "en": "by the birbs with magical powers.",
       "zh": "出自那群有魔力的“小鸟仔”。",
       "note": "birb 是 bird 的网络俏皮拼法，这里也带创作者品牌角色的叫法。",
@@ -2390,11 +1670,11 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 614047,
-      "endMs": 616926,
-      "en": "Every Kurzgesagt product you buy directly funds",
-      "zh": "创作者当时说，购买一件 Kurzgesagt 商品，就能直接资助",
+      "id": 112,
+      "startMs": 614040,
+      "endMs": 619860,
+      "en": "Every Kurzgesagt product you buy directly funds another moment we get to spend working on our videos.",
+      "zh": "创作者当时说，购买一件 Kurzgesagt 商品，就能直接资助团队再多花一点时间制作视频。",
       "note": "fund 作动词是提供经费；本句是往期视频的宣传表述，不是我们对当下款项流向的核实。",
       "vocabs": [
         {
@@ -2405,47 +1685,17 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 616926,
-      "endMs": 620407,
-      "en": "another moment we get to spend working on our videos.",
-      "zh": "团队再多花一点时间制作视频。",
-      "note": "spend time doing 表示花时间做某事；working on 指持续投入制作过程。",
-      "vocabs": [
-        {
-          "word": "working on our videos",
-          "meaning": "制作我们的视频",
-          "example": "We spent the afternoon working on our videos."
-        }
-      ]
-    },
-    {
-      "id": 162,
-      "startMs": 620407,
-      "endMs": 623046,
-      "en": "Thank you so much for being a part of our story",
-      "zh": "非常感谢你参与我们的故事，",
+      "id": 113,
+      "startMs": 620260,
+      "endMs": 625240,
+      "en": "Thank you so much for being a part of our story and for making this channel possible.",
+      "zh": "非常感谢你参与我们的故事，也谢谢你让这个频道成为可能。",
       "note": "thank you for 后接动名词；story 是对频道发展历程的比喻。",
       "vocabs": [
         {
           "word": "being a part of our story",
           "meaning": "参与我们的故事",
           "example": "Thank you for being a part of our story."
-        }
-      ]
-    },
-    {
-      "id": 163,
-      "startMs": 623046,
-      "endMs": 625046,
-      "en": "and for making this channel possible.",
-      "zh": "也谢谢你让这个频道成为可能。",
-      "note": "make + 宾语 + 形容词表示使结果成立；本条和上条合成对观众的感谢。",
-      "vocabs": [
-        {
-          "word": "making this channel possible",
-          "meaning": "让这个频道成为可能",
-          "example": "The final credits thank the volunteers for making this channel possible."
         }
       ]
     }
