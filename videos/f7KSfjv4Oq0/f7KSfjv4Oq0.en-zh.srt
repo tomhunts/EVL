@@ -1,409 +1,329 @@
 1
-00:00:00,000 --> 00:00:09,000
-[Thought experiment] This video compares how gravity and air resistance affect objects at different sizes.
-【思想实验】本片比较重力和空气阻力如何影响不同大小的物体。
+00:00:00,840 --> 00:00:08,500
+Let's start this video by throwing a mouse, a dog and an elephant from a skyscraper onto something soft, let's say, a stack of mattresses.
+让我们这样开始这段视频：把一只老鼠、一条狗和一头大象从摩天大楼扔到柔软的东西上，比如一摞床垫。
 
 2
-00:00:09,000 --> 00:00:16,000
-A small object may be slowed greatly by air relative to its mass.
-相对于自身质量，小物体受到的空气阻力可能让它明显减速。
+00:00:09,260 --> 00:00:15,800
+The mouse lands and is stunned for a moment before it shakes itself off and walks away pretty annoyed because that's a very rude thing to do.
+老鼠落地后愣了一下，然后抖了抖身体，十分恼火地走开，因为这实在很粗鲁。
 
 3
-00:00:16,000 --> 00:00:26,000
-A much larger object with the same shape need not respond the same way.
-形状相同但大得多的物体，表现不一定一样。
+00:00:16,280 --> 00:00:19,980
+The dog breaks all of its bones and dies in an unspectacular way,
+狗全身骨折，以一种并不壮观的方式死去，
 
 4
-00:00:26,000 --> 00:00:30,000
-What makes scale so important?
-为什么尺度这么重要？
+00:00:20,440 --> 00:00:26,200
+and the elephant explodes into a red puddle of bones and insides and has no chance to be annoyed.
+而大象爆裂成一滩红色的骨骼和内脏，甚至没机会感到恼火。
 
 5
-00:00:30,000 --> 00:00:32,000
-The answer is size.
-答案就在大小上。
+00:00:26,800 --> 00:00:29,760
+Why does the mouse survive, but the elephant and dog don't?
+为什么老鼠能够存活，而大象和狗却不能？
 
 6
-00:00:32,000 --> 00:00:36,000
-Size is the most underappreciated regulator of living things.
-在影响生物的各种因素中，体型大小最容易被低估。
+00:00:30,860 --> 00:00:32,100
+The answer is size.
+答案就是体型大小。
 
 7
-00:00:36,000 --> 00:00:43,000
-Size helps shape how organisms are built and how they experience their surroundings.
-体型影响生物的身体构造，也影响它们如何感受周围环境。
+00:00:33,140 --> 00:00:36,400
+Size is the most underappreciated regulator of living things.
+大小是生命体最被低估的一种调控因素。
 
 8
-00:00:43,000 --> 00:00:48,000
-The laws of physics do not change; the relative importance of forces can.
-物理定律没有变，可能变的是各种力的相对重要性。
+00:00:37,000 --> 00:00:43,060
+Size determines everything about our biology, how we are built, how we experience the world, how we live and die.
+大小决定我们生物学特征的一切，包括我们的构造、我们如何体验世界、我们如何生存和死亡。
 
 9
-00:00:48,000 --> 00:00:59,000
-Life ranges from microscopic bacteria to the largest animals.
-从微小到须用显微镜观察的细菌，到体型最大的动物，都属于生命。
+00:00:43,820 --> 00:00:47,780
+It does so because the physical laws are different for different sized animals.
+之所以如此，是因为不同体型的动物面对的物理规律有所不同。
 
 10
-00:00:59,000 --> 00:01:07,000
-Different sizes can make the same surroundings feel like different worlds.
-体型不同，同一个环境也可能像是不同的世界。
+00:00:48,640 --> 00:00:58,560
+Life spans seven orders of magnitude, from invisible bacteria to mites, ants, mice, dogs, humans, elephants and blue whales.
+生命横跨七个数量级，从看不见的细菌到螨虫、蚂蚁、老鼠、狗、人类、大象和蓝鲸。
 
 11
-00:01:07,000 --> 00:01:10,000
-We'll explore these different worlds in a series of videos.
-我们会在一系列视频中探索这些不同的世界。
+00:00:59,520 --> 00:01:06,700
+Every size lives in its own unique universe right next to each other, each with its own rules, upsides and downsides.
+每种体型都生活在自己独特的宇宙中，而这些宇宙彼此紧邻，每个都有自己的规则、优势与劣势。
 
 12
-00:01:10,000 --> 00:01:13,000
-Consider the effect of size on motion through air.
-来看看大小怎样影响物体在空气中的运动。
+00:01:07,280 --> 00:01:09,820
+We'll explore these different worlds in a series of videos.
+我们将在一系列视频中探索这些不同的世界。
 
 13
-00:01:13,000 --> 00:01:16,000
-Why do similarly shaped objects at different sizes behave differently?
-为什么形状相似、大小不同的物体，表现会不同？
+00:01:10,700 --> 00:01:15,400
+Let's get back to the initial question. Why did our mouse survive the fall?
+回到最初的问题。为什么假想中的老鼠能在坠落中幸存？
 
 14
-00:01:17,000 --> 00:01:23,000
-It comes down to how area and volume scale.
-关键在于面积和体积怎样随尺度变化。
+00:01:16,640 --> 00:01:22,240
+Because of how scaling size changes everything, a principle that we'll meet over and over again.
+为什么我们的老鼠能在坠落中幸存？
 
 15
-00:01:23,000 --> 00:01:32,000
-[Science note] Gravity still acts on tiny objects. Drag is often larger relative to their weight than it is for larger objects.
-【科学说明】重力仍然作用于微小物体。与自身重量相比，它们所受的空气阻力通常比大物体的对应比例更大。
+00:01:22,940 --> 00:01:30,620
+Very small things, for example, are practically immune to falling from great heights because the smaller you are, the less you care about the effect of gravity.
+例如，非常小的东西几乎不受高空坠落影响，因为你越小，就越不受重力效应的影响。
 
 16
-00:01:32,000 --> 00:01:36,000
-Imagine a sphere the size of a marble.
-想象一个弹珠大小的球。
+00:01:32,020 --> 00:01:35,260
+Imagine a theoretical spherical animal the size of a marble.
+想象一只玻璃弹珠大小的理论球形动物。
 
 17
-00:01:36,000 --> 00:01:46,000
-It has a length, an outer surface area, and a volume inside.
-它有线性尺寸，有外表面积，内部也占有一定体积。
+00:01:35,980 --> 00:01:45,540
+It has three features: its length, its surface area which is covered in skin, and its volume, or all the stuff inside it like organs, muscles, hopes and dreams.
+它有三个特征：长度、被皮肤覆盖的表面积，以及体积，或者说其内部所有的东西，比如器官、肌肉、希望与梦想。
 
 18
-00:01:46,000 --> 00:01:53,000
-If we multiply every linear dimension by ten, area and volume do not both increase by ten.
-如果把每个线性尺寸都放大到原来的十倍，面积和体积却不会都只变成十倍。
+00:01:46,280 --> 00:01:53,040
+If we make it ten times longer, say the size of a basketball, the rest of its features don't just grow ten times.
+如果把它变长十倍，比如变成篮球那么大，其他特征并不只增长十倍。
 
 19
-00:01:53,000 --> 00:02:00,000
-The surface area grows by a factor of 100 and volume by a factor of 1,000.
-表面积会变成原来的一百倍，体积会变成原来的一千倍。
+00:01:53,580 --> 00:01:59,600
+Its skin will grow 100 times and its insides or its volume grows by 1,000 times.
+它的皮肤面积会增至一百倍，内部或者说体积会增至一千倍。
 
 20
-00:02:00,000 --> 00:02:05,000
-At fixed density, mass is proportional to volume.
-密度固定时，质量与体积成正比。
+00:02:00,560 --> 00:02:04,720
+The volume determines the weight, or more accurately, mass of the animal.
+体积决定动物的重量，或者更准确地说是质量。
 
 21
-00:02:05,000 --> 00:02:11,000
-At the same speed, the more massive object has more kinetic energy.
-速度相同的时候，质量较大的物体动能更大。
+00:02:05,440 --> 00:02:10,800
+The more mass you have, the higher your kinetic energy before you hit the ground, and the stronger the impact shock.
+质量越大，接触地面之前的动能就越高，冲击就越强。
 
 22
-00:02:11,000 --> 00:02:21,000
-A larger area relative to mass can increase the effect of air resistance, all else being equal.
-其他条件都相同时，物体的面积相对于质量越大，空气阻力的影响就可能越明显。
+00:02:11,720 --> 00:02:20,600
+The more surface area in relation to your volume or mass you have, the more the impact gets distributed and softened, and also the more air resistance will slow you down.
+相对于体积或质量的表面积越大，冲击就越能分散并减弱，同时空气阻力让你减速的作用也越明显。
 
 23
-00:02:21,000 --> 00:02:32,000
-In this simple comparison, the larger object has less surface area per unit of mass.
-在这个简化比较中，较大物体每单位质量对应的表面积更小。
+00:02:21,700 --> 00:02:31,900
+An elephant is so big that it has extremely little surface area in ratio to its volume, so a lot of kinetic energy gets distributed over a small space and the air doesn't slow it down much at all.
+大象体型如此之大，以至于相对于体积来说表面积极小，所以大量动能分布在较小的区域，空气也几乎不能让它明显减速。
 
 24
-00:02:32,000 --> 00:02:35,000
-This is why changing scale can change motion, without changing any law of physics.
-所以，尺度变了，物体的运动就可能变，但物理定律并没有变。
+00:02:32,000 --> 00:02:37,020
+That's why it's completely destroyed in an impressive explosion of goo when it hits the ground.
+这就是为什么当它碰到地面时，会在一次惊人的黏糊糊的爆裂中彻底粉碎。
 
 25
-00:02:35,000 --> 00:02:40,919
-By contrast, many insects have a large surface area
-相比之下，许多昆虫的体表面积其实相当大，
+00:02:37,860 --> 00:02:47,160
+The other extreme, insects, have a huge surface area in relation to their tiny mass, so you can literally throw an ant from an aeroplane and it will not be seriously harmed.
+另一极端是昆虫，与微小的质量相比，它们拥有巨大的表面积，所以即使把一只蚂蚁从飞机上扔下，它也不会受到严重伤害。
 
 26
-00:02:40,919 --> 00:02:45,339
-relative to their small mass.
-是相对于它们那一点点质量而言。
+00:02:47,160 --> 00:02:54,800
+But while falling is irrelevant in the small world, there are other forces that are harmless for us but extremely dangerous for small beings.
+但虽然坠落在微小世界中不那么重要，其他一些对我们无害的力对小生物却极其危险。
 
 27
-00:02:45,339 --> 00:02:50,019
-Air resistance can strongly affect their motion. But in the world of small organisms,
-空气阻力能明显影响它们的运动。不过，在小型生物的世界里，
+00:02:55,760 --> 00:03:00,460
+Like surface tension, which turns water into a potentially deadly substance for insects.
+比如表面张力，它使水成为对昆虫可能致命的物质。
 
 28
-00:02:50,019 --> 00:02:54,420
-other forces can matter much more than they do for us.
-有些力的影响，比在我们这个尺度上要大得多。
+00:03:01,240 --> 00:03:01,940
+How does it work?
+它是怎样起作用的？
 
 29
-00:02:54,420 --> 00:02:59,900
-One example is surface tension at the boundary between water and air.
-其中一例，就是水和空气交界处的表面张力。
+00:03:02,620 --> 00:03:04,620
+Water has the tendency to stick to itself.
+水有黏附自身的倾向。
 
 30
-00:02:59,900 --> 00:03:06,160
-for insects. How does it work? Water has the tendency to stick to itself. Its molecules
-这种力对昆虫很重要。它是怎么来的呢？水有聚在一起的倾向，因为水分子
+00:03:05,420 --> 00:03:13,380
+Its molecules are attracted to each other through a force called cohesion, which creates a tension on its surface that you can imagine as a sort of invisible skin.
+它的分子通过一种称为内聚力的作用力相互吸引，从而在表面形成张力，你可以把它想象成一种看不见的皮肤。
 
 31
-00:03:06,160 --> 00:03:10,060
-are attracted to each other through a force called cohesion, which creates a tension
-彼此吸引。这种内聚作用使水表面产生张力，
+00:03:14,020 --> 00:03:17,560
+For us, this skin is so weak that we don't even notice it normally.
+对我们而言，这层“皮肤”非常弱，通常根本不会注意到它。
 
 32
-00:03:10,060 --> 00:03:15,380
-on its surface that you can imagine as a sort of invisible skin. For us, this skin
-你可以把它想象成一层看不见的皮。对我们来说，
+00:03:18,360 --> 00:03:23,480
+If you get wet, about 800 grams of water or about 1% of your body weight sticks to you.
+如果你被打湿，大约八百克水，也就是体重的约百分之一，会黏在你身上。
 
 33
-00:03:15,380 --> 00:03:20,420
-We do not usually notice the effect strongly at our scale.
-在我们这个体形尺度上，通常不太能感觉到它的影响。
+00:03:23,760 --> 00:03:29,380
+A wet mouse has about 3 grams of water sticking to it, which is more than 10% of its body weight.
+一只湿老鼠身上大约黏着三克水，占其体重百分之十以上。
 
 34
-00:03:20,420 --> 00:03:26,020
-The amount of water clinging to skin or fur varies with its surface,
-皮肤或皮毛上能沾住多少水，要看它们的表面特性；
+00:03:30,300 --> 00:03:33,920
+Imagine having eight full water bottles sticking to you when you leave the shower.
+想象你洗完澡出来时，身上黏着八个装满水的瓶子。
 
 35
-00:03:26,020 --> 00:03:31,280
-but the same quantity of water represents a much larger share of a small body's mass.
-但同样多的水，占小型生物自身质量的比例要大得多。
+00:03:34,580 --> 00:03:40,880
+But for an insect, the force of water's surface tension is so strong that getting wet is a question of life and death.
+但对于昆虫来说，水的表面张力强到被打湿可能是生死攸关的问题。
 
 36
-00:03:31,280 --> 00:03:36,060
-The video uses a water-bottle analogy to picture that relative load.
-影片拿水瓶打比方，帮助想象同样的水对小身体来说有多重。
+00:03:41,600 --> 00:03:46,820
+If we were to shrink you to the size of an ant and you touch water, it would be like you were reaching into glue.
+如果我们把你缩小到蚂蚁大小，你再碰到水，就像伸进胶水里一样。
 
 37
-00:03:36,060 --> 00:03:40,400
-At insect scales, surface forces can strongly affect how an animal moves around water.
-到了昆虫大小的尺度，表面作用力就可能明显影响动物在水边的行动。
+00:03:47,140 --> 00:03:52,240
+It would quickly engulf you, its surface tension too hard for you to break, and you'd drown.
+它会迅速把你吞没，表面张力难以挣脱，你就会溺水。
 
 38
-00:03:40,400 --> 00:03:45,240
-If we imagine the world at ant scale, a droplet can feel more like a sticky object
-如果从蚂蚁的尺度看，一滴水的感觉可能更像一团黏东西，
+00:03:53,220 --> 00:03:55,480
+So insects evolved to be water repellent.
+因此，昆虫进化出了疏水性。
 
 39
-00:03:45,240 --> 00:03:49,420
-than like a tiny splash as we experience it.
-而不只是我们平常感受到的一点小水花。
+00:03:56,520 --> 00:04:00,840
+For one, their exoskeleton is covered with a thin layer of wax, just like a car.
+首先，它们的外骨骼覆盖着一层薄薄的蜡，就像汽车一样。
 
 40
-00:03:49,420 --> 00:03:54,540
-Many insects have adaptations that change how their surfaces interact with water.
-许多昆虫的适应特征，会改变它们的体表与水接触时的表现。
+00:04:01,380 --> 00:04:05,980
+This makes their surface at least partly water repellent because it can't stick to it very well.
+这使它们的表面至少部分具有疏水性，因为水不太容易黏附在上面。
 
 41
-00:03:54,580 --> 00:03:59,580
-be water repellent. For one, their exoskeleton is covered with a thin layer of wax,
-比如，它们的外骨骼表面有一层薄蜡，
+00:04:07,120 --> 00:04:10,720
+Many insects are also covered with tiny hairs that serve as a barrier.
+很多昆虫还覆盖着充当阻隔层的细小绒毛。
 
 42
-00:03:59,580 --> 00:04:04,219
-just like a car. This makes their surface at least partly water repellent,
-就像给汽车打了蜡，让表面至少在一定程度上不易被水润湿。
+00:04:11,180 --> 00:04:18,380
+They vastly increase their surface area and prevent the droplets from touching their exoskeleton and make it easier to get rid of droplets.
+这些绒毛极大增加了表面积，防止水滴接触外骨骼，并使去除水滴更容易。
 
 43
-00:04:04,219 --> 00:04:09,340
-Many insects also have small hairs
-许多昆虫身上还有细小的毛，
+00:04:19,540 --> 00:04:24,840
+To make use of surface tension, evolution cracked nanotechnology billions of years before us.
+为了利用表面张力，进化在我们之前数十亿年就破解了纳米技术。
 
 44
-00:04:09,340 --> 00:04:14,820
-that keep droplets partly separated from the underlying surface.
-能让水滴与下方的体表保持一定距离。
+00:04:25,320 --> 00:04:31,060
+Some insects have evolved a surface covered by a short and extremely dense coat of water-repelling hair.
+有些昆虫进化出了被一层短小而极其密集的疏水绒毛覆盖的表面。
 
 45
-00:04:14,820 --> 00:04:20,060
-On some insects, this structure helps droplets roll off or keeps a layer of air near the body.
-在有些昆虫身上，这种结构能让水滴滚落，或把一层空气留在身体附近。
+00:04:31,660 --> 00:04:34,760
+Some have more than a million hairs per square millimeter.
+有些昆虫每平方毫米有超过一百万根绒毛。
 
 46
-00:04:20,060 --> 00:04:24,299
-These are examples of how fine-scale structures affect surface forces.
-这些例子说明了细微结构怎样影响表面作用力。
+00:04:35,680 --> 00:04:40,200
+When the insect dives underwater, air stays inside their fur and forms a coat of air.
+当昆虫潜入水下时，空气留在绒毛内部，形成一层空气。
 
 47
-00:04:24,299 --> 00:04:29,540
-Some aquatic insects have dense coverings of water-repellent hairs.
-有些水生昆虫体表长着十分密集、能疏水的细毛。
+00:04:40,860 --> 00:04:44,360
+Water can't enter because the hairs are too tiny to break its surface tension.
+由于绒毛实在太微小，水的表面张力无法被破坏，因此水进不去。
 
 48
-00:04:29,540 --> 00:04:34,340
-The spacing and density of these hairs depend on the species.
-这些细毛的间距和密度因物种而异。
+00:04:44,360 --> 00:04:46,200
+But it gets even better.
+但更棒的还在后面。
 
 49
-00:04:34,340 --> 00:04:38,900
-Air can remain between the hairs when the insect is submerged,
-昆虫浸到水里时，空气可能留在细毛之间，
+00:04:46,820 --> 00:04:55,180
+As the oxygen of the air bubble runs out, new oxygen diffuses into the bubble from the water around it, while the carbon dioxide diffuses outwards into the water.
+当气泡中的氧气耗尽时，新的氧气从周围水中扩散进入气泡，而二氧化碳向外扩散到水中。
 
 50
-00:04:38,900 --> 00:04:43,060
-forming a thin layer that resists wetting.
-形成一层薄薄的空气，让体表不容易被水润湿。
+00:04:55,960 --> 00:05:01,820
+And so the insect carries its own outside lung around and can basically breathe underwater thanks to surface tension.
+因此昆虫随身携带一个“外置肺”，基本上可以借助表面张力在水下呼吸。
 
 51
-00:04:43,060 --> 00:04:47,740
-In some species, the air layer can exchange gases with the surrounding water.
-有些物种的这层空气，能与周围的水交换气体。
+00:05:02,460 --> 00:05:08,540
+This is the same principle that enables pond skaters to walk on water, by the way: tiny anti-water hairs.
+顺便说一下，这也是水黾能在水面上行走的同样原理：微小的疏水绒毛。
 
 52
-00:04:47,740 --> 00:04:51,939
-Oxygen can diffuse into it under suitable conditions,
-在条件合适时，氧气可以扩散进入空气层，
+00:05:09,400 --> 00:05:12,240
+The smaller you get, the weirder the environment becomes.
+你越小，环境就变得越奇怪。
 
 53
-00:04:51,939 --> 00:04:56,580
-while carbon dioxide can diffuse in the other direction.
-而二氧化碳可以向反方向扩散。
+00:05:12,420 --> 00:05:15,640
+At some point, even air becomes more and more solid.
+到了某个尺度，甚至空气都变得越来越像固体。
 
 54
-00:04:56,580 --> 00:05:00,140
-The film can act as a physical gill in some aquatic insects.
-在有些水生昆虫身上，这层气膜就能起到物理鳃的作用。
+00:05:16,580 --> 00:05:25,020
+Let's now zoom down to the smallest insects known, about half the size of a grain of salt, only 0.15 millimeters long, the fairy fly.
+现在让我们放大观察已知最小的昆虫，大约只有一粒盐的一半大小，仅零点一五毫米长，即缨小蜂。
 
 55
-00:05:00,140 --> 00:05:04,100
-Water striders rely on a related effect at the surface:
-水黾在水面上依赖的是一种相关但不同的效应：
+00:05:25,580 --> 00:05:28,340
+They live in a world even weirder than other insects.
+它们生活在一个比其他昆虫所处世界还要奇怪的世界中。
 
 56
-00:05:04,100 --> 00:05:08,420
-water-repellent legs and surface tension help support them.
-疏水的腿和表面张力一起帮助撑住它们。
+00:05:29,000 --> 00:05:34,020
+For them, air itself is like thin Jell-O, a syrup-like mass surrounding them at all times.
+对它们来说，空气本身像稀薄的果冻，是一种时刻包围着它们的糖浆状物质。
 
 57
-00:05:10,000 --> 00:05:13,000
-The smaller you get, the weirder the environment becomes.
-你的体形越小，周围的环境就显得越奇怪。
+00:05:34,940 --> 00:05:36,460
+Movement through it is not easy.
+在其中移动并不容易。
 
 58
-00:05:13,000 --> 00:05:16,000
-Air stays a gas, but viscous effects become more important relative to inertia at small scales.
-空气仍然是气体，但在很小的尺度上，黏性效应相对于惯性会更重要。
+00:05:37,140 --> 00:05:39,560
+Flying on this level is not like elegant gliding.
+在这个尺度上的飞行并不像优雅的滑翔。
 
 59
-00:05:16,000 --> 00:05:19,000
-Consider some of the smallest known insects.
-来看看已知最小的几种昆虫吧。
+00:05:39,980 --> 00:05:42,040
+They have to kind of grab and hold onto air.
+它们得像是抓住并紧紧握住空气一样。
 
 60
-00:05:19,000 --> 00:05:24,000
-Some species are only a fraction of a millimeter long,
-有些物种的体长仅有一毫米的几分之一，
+00:05:42,040 --> 00:05:46,900
+So their wings look like big hairy arms rather than proper insect wings.
+所以它们的翅膀看起来更像毛茸茸的大手臂，而不像普通的昆虫翅膀。
 
 61
-00:05:24,000 --> 00:05:26,000
-including tiny wasps called fairyflies.
-其中包括一类叫作缨小蜂的微小寄生蜂。
+00:05:47,360 --> 00:05:51,780
+They literally swim through the air like a tiny gross alien through syrup.
+它们简直像一个小小的怪异外星人穿过糖浆那样在空气中游动。
 
 62
-00:05:26,000 --> 00:05:29,000
-They live in a world even weirder than other insects.
-它们感受到的世界，比其他昆虫所处的世界还要奇特。
+00:05:52,980 --> 00:05:57,960
+Things only become stranger from here on as we explore more universes of different sizes.
+随着我们探索更多不同尺寸的宇宙，从这里起情况只会变得更加奇怪。
 
 63
-00:05:29,000 --> 00:05:32,000
-The video compares their experience of moving through air to ours in syrup.
-影片把它们在空气里运动的体验，比作我们在糖浆中移动。
+00:05:58,560 --> 00:06:07,080
+The physical rules are so different for each size that evolution had to engineer around them over and over as life grew in size in the last billion years.
+每种尺度的物理规则差异如此之大，以至于过去十亿年里生命体型不断增大时，进化不得不一遍遍找到应对办法。
 
 64
-00:05:32,000 --> 00:05:35,000
-The point is the balance of forces, not that the air changes state.
-重点是各种力的相对作用，不是空气改变了物态。
+00:06:07,520 --> 00:06:13,400
+So why are there no ants the size of horses? Why no elephants the size of amoeba?
+那么为什么没有马那么大的蚂蚁？也没有变形虫那么大的大象？
 
 65
-00:05:35,000 --> 00:05:37,000
-Motion at that scale can involve substantial drag relative to inertia.
-在这个尺度上，阻力相对于惯性可以很大。
+00:06:14,020 --> 00:06:16,740
+Why? We'll discuss this in the next part.
+为什么？我们会在下一部分讨论这个问题。
 
 66
-00:05:37,000 --> 00:05:40,000
-Many very small flying insects use wing motions that differ from those of larger ones.
-许多非常小的飞行昆虫，振翅方式和较大的昆虫不一样。
-
-67
-00:05:40,000 --> 00:05:42,000
-They can generate aerodynamic forces with specialized wing strokes.
-它们可以靠特有的振翅动作产生空气动力。
-
-68
-00:05:42,000 --> 00:05:45,000
-Some tiny flying insects have narrow wings fringed with bristles.
-有些微小的飞行昆虫翅膀很窄，边缘带有刚毛。
-
-69
-00:05:45,000 --> 00:05:47,000
-Not every tiny insect flies; the smallest individuals of some fairyfly species are wingless.
-不是所有微小昆虫都会飞；有些缨小蜂物种中，最小的个体没有翅膀。
-
-70
-00:05:47,000 --> 00:05:49,000
-Swimming through syrup is an analogy for how viscous effects dominate,
-在糖浆中游动，只是用来类比黏性效应占主导时的感受，
-
-71
-00:05:49,000 --> 00:05:52,000
-rather than a literal description of flight.
-并不是对飞行过程的字面描述。
-
-72
-00:05:53,000 --> 00:05:55,000
-Scale can change which forces are most important
-尺度可以改变哪些力更重要，
-
-73
-00:05:55,000 --> 00:05:58,000
-and which structures are useful for moving through the same environment.
-也会影响在同样的环境里，哪些结构更适合运动。
-
-74
-00:05:58,000 --> 00:06:01,000
-The physical rules are the same at every size.
-物理规律在各种尺度下都是一样的。
-
-75
-00:06:01,000 --> 00:06:04,000
-Natural selection has produced many ways of dealing with their different effects,
-面对这些不同的影响，自然选择形成了许多不同的应对方式，
-
-76
-00:06:04,000 --> 00:06:07,000
-including different shapes and ways of moving.
-其中包括不同的形状和运动方式。
-
-77
-00:06:07,000 --> 00:06:10,000
-So why are there no ants the size of horses?
-那么，为什么没有马那么大的蚂蚁？
-
-78
-00:06:10,000 --> 00:06:13,000
-Why no elephants the size of amoeba?
-又为什么没有变形虫那么小的大象？
-
-79
-00:06:13,000 --> 00:06:17,000
-Why? We'll discuss this in the next part.
-为什么会这样？我们会在下一部分讨论。
-
-80
-00:06:18,000 --> 00:06:20,000
-At the time, the channel also announced a newsletter.
-当时，频道也宣布推出一份更新邮件。
-
-81
-00:06:20,000 --> 00:06:22,000
-It said the newsletter would share updates about new videos
-原片说，这份邮件会分享新视频的动态，
-
-82
-00:06:22,000 --> 00:06:24,000
-and some bonus material.
-以及一些额外内容。
+00:06:18,480 --> 00:06:24,160
+We have a monthly newsletter now. Sign up if you don't want to miss new videos and for bonus videos.
+我们现在有了每月通讯。如果你不想错过新视频并希望看到额外视频，就订阅吧。
