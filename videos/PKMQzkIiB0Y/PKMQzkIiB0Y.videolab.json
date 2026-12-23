@@ -7,1230 +7,930 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 5000,
-      "en": "Are you alone in the universe, or connected to it in ways you don't normally notice?",
-      "zh": "【科学与哲学整理】你是孤身处在宇宙中，还是一直以平常不曾察觉的方式同它相连？",
-      "note": "ways 后省略了关系词 that；normally 限定通常的体验，小心别读成永远察觉不到。",
+      "endMs": 2000,
+      "en": "Are you alone in the universe?",
+      "zh": "在宇宙中，你是孤独的吗？",
+      "note": "alone 在此为关于人与宇宙联系的哲学问题。",
       "vocabs": [
         {
-          "word": "in ways you don't normally notice",
-          "meaning": "以你平常没留意的方式",
-          "example": "The room changes in ways you don't normally notice."
+          "word": "alone",
+          "meaning": "独自的；孤独的",
+          "example": "The spacecraft travels alone."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 9000,
-      "en": "Humans are a relatively young species of mammal.",
-      "zh": "在人类所属的哺乳动物中，人类是相对年轻的一个物种。",
-      "note": "relatively 表示要和参照对象比较，不说明确切起始年代。",
+      "startMs": 2740,
+      "endMs": 4420,
+      "en": "Or are you connected to anything?",
+      "zh": "或者，你与什么事物有着联系？",
+      "note": "be connected to 表示与……相连，可指物理、社会或抽象关联。",
       "vocabs": [
         {
-          "word": "a relatively young species",
-          "meaning": "一个相对年轻的物种",
-          "example": "The documentary describes a relatively young species."
+          "word": "connected to",
+          "meaning": "与……有关联",
+          "example": "The station is connected to a network."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 13000,
-      "en": "Yet we can make videos and build instruments to study elementary particles.",
-      "zh": "但我们已经能制作视频，还能造仪器来研究基本粒子。",
-      "note": "to study 说明造仪器的目的，前面的 Yet 引出反差。",
+      "startMs": 5320,
+      "endMs": 8600,
+      "en": "First of all, you're part of a group of mammals that's still very young,",
+      "zh": "首先，你属于一个仍然非常年轻的哺乳动物群体，",
+      "note": "group of mammals 在这里指人类及其进化背景；young 是演化时间上的比喻。",
       "vocabs": [
         {
-          "word": "build instruments to study",
-          "meaning": "制造仪器来研究……",
-          "example": "The lab can build instruments to study distant stars."
+          "word": "mammals",
+          "meaning": "哺乳动物",
+          "example": "Whales are mammals."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 13000,
-      "endMs": 16000,
-      "en": "We also make games, stories and many other things.",
-      "zh": "我们还会创作游戏、故事，以及其他许多东西。",
-      "note": "many other things 表明列举未尽；also 承接上一句，补充另一类创作。",
+      "startMs": 9060,
+      "endMs": 12560,
+      "en": "but we can make YouTube videos already and build large Hadron colliders.",
+      "zh": "但是我们已经能够制作 YouTube 视频，还能建造大型强子对撞机。",
+      "note": "原片对比人类相对年轻与技术成就；hadron collider 是粒子物理设备。",
       "vocabs": [
         {
-          "word": "games, stories and many other things",
-          "meaning": "游戏、故事和许多其他东西",
-          "example": "The archive includes games, stories and many other things."
+          "word": "Hadron colliders",
+          "meaning": "强子对撞机",
+          "example": "Hadron colliders are used to investigate particle physics."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 16000,
-      "endMs": 21000,
-      "en": "Our lineage extends back to much earlier life on Earth.",
-      "zh": "我们的演化谱系，可以追溯到地球上早得多的生命。",
-      "note": "extends back to 描述历史渊源；lineage 指谱系，不是说现存物种寿命如此之长。",
+      "startMs": 13200,
+      "endMs": 15760,
+      "en": "We've also split the atom and invented Pokémon.",
+      "zh": "我们还完成了原子裂变，并且发明了宝可梦。",
+      "note": "split the atom 是原片对原子核裂变的通俗表达；Pokémon 的并列有幽默效果。",
       "vocabs": [
         {
-          "word": "extends back to",
-          "meaning": "向前追溯至……",
-          "example": "The tradition extends back to the town's early years."
+          "word": "invented",
+          "meaning": "发明",
+          "example": "People invented many useful tools."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 21000,
-      "endMs": 25000,
-      "en": "Even so, we do not control everything that happens to our planet.",
-      "zh": "即便如此，我们也不能掌控地球上发生的一切。",
-      "note": "not … everything 表示并非一切都能控制，不表示毫无影响。",
+      "startMs": 16380,
+      "endMs": 20820,
+      "en": "We stem from an ancient life form that began living about 3.5 billion years ago.",
+      "zh": "我们源于一种大约三十五亿年前开始生活的古老生命形式。",
+      "note": "stem from 表示源于；原片给出生命演化历史的量级。",
       "vocabs": [
         {
-          "word": "we do not control everything",
-          "meaning": "我们不能控制一切",
-          "example": "We do not control everything that affects the schedule."
+          "word": "stem from",
+          "meaning": "源于",
+          "example": "Many differences stem from adaptation."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 25000,
-      "endMs": 30000,
-      "en": "Civilizations can be vulnerable to events outside their control.",
-      "zh": "文明也可能受到无法掌控的事件影响。",
-      "note": "outside 不一定是空间意义；此处说明超出控制范围，can 表可能。",
+      "startMs": 21560,
+      "endMs": 24560,
+      "en": "We feel like we're in control of this planet, but we aren't really.",
+      "zh": "我们觉得自己掌控着这个星球，但实际上并没有。",
+      "note": "in control of 表示掌控；原片反思人类影响力的边界。",
       "vocabs": [
         {
-          "word": "outside their control",
-          "meaning": "不在他们的掌控范围内",
-          "example": "The delays were caused by events outside their control."
+          "word": "in control of",
+          "meaning": "掌控",
+          "example": "The system is in control of the temperature."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 30000,
-      "endMs": 34000,
-      "en": "Human activity also changes ecosystems.",
-      "zh": "人类活动也在改变生态系统。",
-      "note": "activity 在这里是集合意义，指人类活动总体，不必添加某种具体方式。",
+      "startMs": 25220,
+      "endMs": 29980,
+      "en": "One little asteroid or one creative virus is really all it would take to kill us off for good.",
+      "zh": "一颗小小的小行星，或者一种有创意的病毒，就真的足以使我们人类永久消亡。",
+      "note": "creative virus 是原片拟人化的自然灾害假想；for good 表示永久，并非病毒设计、获取或传播方法。",
       "vocabs": [
         {
-          "word": "Human activity",
-          "meaning": "人类活动",
-          "example": "Human activity is one factor in the report."
+          "word": "for good",
+          "meaning": "永远；永久",
+          "example": "The old service closed for good."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 34000,
-      "endMs": 40000,
-      "en": "Damage to living systems is different from destroying the planet itself.",
-      "zh": "破坏生命系统，与毁掉地球这颗行星，不是一回事。",
-      "note": "different from 划清两个层面的影响；生态受损不等于行星本体被摧毁。",
+      "startMs": 30780,
+      "endMs": 39580,
+      "en": "Humanity credits itself with being able to destroy the planet, but even with all our nuclear toys, we would probably just cause a huge mass extinction at best.",
+      "zh": "人类自认为拥有摧毁地球的能力，但即使拥有全部核玩具，我们最多也可能只造成一次巨大的物种灭绝。",
+      "note": "credit oneself with 指自认为具有某能力；核玩具是原片反思人类影响的批评性用语，无武器构造或运用指导。",
       "vocabs": [
         {
-          "word": "is different from",
-          "meaning": "和……不同",
-          "example": "A delay is different from a cancellation."
+          "word": "mass extinction",
+          "meaning": "大灭绝",
+          "example": "A mass extinction affects biodiversity."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 40000,
-      "endMs": 45000,
-      "en": "It cannot be summed up with a single reliable extinction percentage.",
-      "zh": "这种破坏不能用一个可靠的物种灭绝比例来概括。",
-      "note": "sum up 指把复杂内容总结成简短表达；single 强调一项数字不足以概括。",
+      "startMs": 40080,
+      "endMs": 44700,
+      "en": "Maybe we could kill 90% of everything living on this planet. Big deal.",
+      "zh": "也许我们能使这个星球上百分之九十的生物死亡。那又怎么样呢？",
+      "note": "原片讽刺性讨论地质时间尺度；这是虚构的极端估算，而非已发生事件、预测或对生命价值的认可判断。",
       "vocabs": [
         {
-          "word": "summed up with",
-          "meaning": "用……概括",
-          "example": "The result cannot be summed up with one number."
+          "word": "big deal",
+          "meaning": "了不起的大事；反讽“那又怎样”",
+          "example": "Missing one practice session is not a big deal."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 45000,
-      "endMs": 49000,
-      "en": "Recovery after major disruptions can take very long periods",
-      "zh": "经历重大扰动之后，生态恢复可能需要极长时间，",
-      "note": "take 表示耗时；can 不保证必然恢复，very long 没有指定统一时长。本条原句尚待续。",
+      "startMs": 45540,
+      "endMs": 48540,
+      "en": "A few million years later, life would be back everywhere.",
+      "zh": "几百万年之后，生命可能又会遍布各处。",
+      "note": "would 表示原片假设下的远期恢复情形；实际恢复依事件与生态条件而异。",
       "vocabs": [
         {
-          "word": "can take very long periods",
-          "meaning": "可能需要极长的时间",
-          "example": "Recovery after a disruption can take very long periods."
+          "word": "later",
+          "meaning": "之后；后来",
+          "example": "The population recovered years later."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 49000,
-      "endMs": 55000,
-      "en": "and does not restore every lost species.",
-      "zh": "也不能让每个消失的物种都重新出现。",
-      "note": "restore 表示让某物恢复到原来的状态；not 和 every 一起表示并非所有都能恢复。",
+      "startMs": 49380,
+      "endMs": 54320,
+      "en": "Most microscopic life and life below the surface wouldn't even be disturbed that much, probably.",
+      "zh": "大多数微观生命以及地表下的生命，可能甚至不会受到那么大的影响。",
+      "note": "probably 在句末限定不确定性；原片假想灾害中的不同生态位。",
       "vocabs": [
         {
-          "word": "does not restore",
-          "meaning": "不能使……恢复",
-          "example": "The update does not restore every deleted setting."
+          "word": "microscopic",
+          "meaning": "微观的",
+          "example": "Microscopic organisms live in many environments."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 55000,
-      "endMs": 60000,
-      "en": "Geological time offers a different perspective on human history,",
-      "zh": "从地质时间尺度看，人类历史呈现出另一番样貌。",
-      "note": "perspective on 的 on 引出观察对象；地质尺度只是换角度，不是取消前后事件的影响。",
+      "startMs": 54780,
+      "endMs": 61900,
+      "en": "On a geological timescale, our impact on Earth is kind of laughable. We're actually not that powerful.",
+      "zh": "在地质时间尺度上，我们对地球的影响有些可笑。我们其实没有那么强大。",
+      "note": "geological timescale 指百万年、亿年尺度；不否认人类活动对现今生态和人类社会的严重影响。",
       "vocabs": [
         {
-          "word": "a different perspective on",
-          "meaning": "看待……的另一种视角",
-          "example": "The exhibit offers a different perspective on the city's history."
+          "word": "geological timescale",
+          "meaning": "地质时间尺度",
+          "example": "Mountains change on a geological timescale."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 60000,
-      "endMs": 62000,
-      "en": "but that does not make the consequences of our actions unimportant.",
-      "zh": "但这并不意味着我们行为的后果无关紧要。",
-      "note": "consequences of 说明后果由什么产生；does not make 强调不能由前文推出相反结论。",
+      "startMs": 62740,
+      "endMs": 67540,
+      "en": "We live on this tiny wet rock that speeds through space following a massive ball of burning plasma.",
+      "zh": "我们生活在这颗微小潮湿的岩石上，它在太空里飞驰，跟随着一颗巨大的燃烧等离子体球。",
+      "note": "wet rock 比喻地球；等离子体球指太阳，原片 burning 属于聚变的通俗比喻。",
       "vocabs": [
         {
-          "word": "the consequences of our actions",
-          "meaning": "我们行为的后果",
-          "example": "The discussion focused on the consequences of our actions."
+          "word": "plasma",
+          "meaning": "等离子体",
+          "example": "Stars are made largely of plasma."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 62000,
-      "endMs": 68000,
-      "en": "Earth is a small, water-rich planet orbiting a star.",
-      "zh": "地球是一颗体积较小、富含水的行星，绕着一颗恒星运行。",
-      "note": "orbit 可直接接所环绕的天体；此处的 planet 指行星，不是 asteroid（小行星）。",
+      "startMs": 67940,
+      "endMs": 73040,
+      "en": "One day, this ball of plasma will stop burning and most likely kill us in the process.",
+      "zh": "有一天，这颗等离子体球将停止燃烧，并很可能在过程中使我们无法生存。",
+      "note": "原片谈遥远未来恒星演化，并非当前风险；具体地球状况随阶段而变化。",
       "vocabs": [
         {
-          "word": "orbiting a star",
-          "meaning": "绕着一颗恒星运行",
-          "example": "The animation shows a planet orbiting a star."
+          "word": "in the process",
+          "meaning": "在这个过程中",
+          "example": "The material changes in the process."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 68000,
-      "endMs": 73000,
-      "en": "As the Sun evolves, the conditions on Earth will eventually change.",
-      "zh": "随着太阳演化，地球上的条件终将发生变化。",
-      "note": "as 连接同时推进的变化过程；eventually 指终有一天，不给具体日期。",
+      "startMs": 73360,
+      "endMs": 81260,
+      "en": "If we survive the death of the Sun and colonize the galaxy, theoretically we could survive until the last star in the universe goes out.",
+      "zh": "如果我们挺过太阳消亡并拓殖银河系，从理论上说，我们可能存活到宇宙中最后一颗恒星熄灭。",
+      "note": "theoretically 限定高度假设的远期愿景；未证实能实现。",
       "vocabs": [
         {
-          "word": "As the Sun evolves",
-          "meaning": "随着太阳演化",
-          "example": "In the model, the surrounding conditions change as the Sun evolves."
+          "word": "goes out",
+          "meaning": "熄灭",
+          "example": "The light goes out at midnight."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 73000,
-      "endMs": 77000,
-      "en": "What humans or their descendants might do then is speculative.",
-      "zh": "到那时，人类或其后代会怎么做，还只能推测。",
-      "note": "speculative 表示推测性质；might 与它一起强调行动尚不可知。",
+      "startMs": 81660,
+      "endMs": 83980,
+      "en": "After that, life becomes pretty impossible.",
+      "zh": "在那之后，生命就几乎不可能继续存在了。",
+      "note": "pretty 为口语程度副词，原片宇宙未来模型的概括。",
       "vocabs": [
         {
-          "word": "is speculative",
-          "meaning": "属于推测；尚无定论",
-          "example": "The proposed schedule is speculative until the site is approved."
+          "word": "impossible",
+          "meaning": "不可能的",
+          "example": "The result may be impossible under these conditions."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 77000,
-      "endMs": 81000,
-      "en": "The last ordinary stars will shine for a very long time in current models.",
-      "zh": "按目前的模型，最后一批普通恒星还会发光很长时间。",
-      "note": "模型给出的是预测，而不是直接观察过的未来；current 限定它属于当前的认识框架。",
+      "startMs": 84660,
+      "endMs": 89300,
+      "en": "Okay, so everything has an end. Where does this leave you as an individual?",
+      "zh": "好吧，一切都终有尽头。那么，这对作为个体的你意味着什么？",
+      "note": "where does this leave... 指前述讨论对某人的意义。",
       "vocabs": [
         {
-          "word": "in current models",
-          "meaning": "在当前模型中",
-          "example": "The two effects are shown separately in current models."
+          "word": "individual",
+          "meaning": "个体",
+          "example": "Each individual has a unique history."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 81000,
-      "endMs": 84000,
-      "en": "The fate of life that far into the future is unknown.",
-      "zh": "那么遥远的未来，生命会怎样，我们无从得知。",
-      "note": "that 在此表示程度，相当于“那么”；into the future 描写时间从现在向后延伸。",
+      "startMs": 96740,
+      "endMs": 105840,
+      "en": "At one point in your life, for about half an hour, you were only one single cell inside your mother's womb, a creature just 0.1 millimeters in diameter.",
+      "zh": "生命中的某个时刻，大约半小时时间里，你只是一颗位于母亲子宫内的单个细胞，是个直径只有零点一毫米的生命体。",
+      "note": "原片概括受精卵阶段；人类受精和早期发育时间、位置比此描述复杂，不把半小时当精确事实。",
       "vocabs": [
         {
-          "word": "that far into the future",
-          "meaning": "那么遥远的未来",
-          "example": "It is hard to plan that far into the future."
+          "word": "in diameter",
+          "meaning": "直径为",
+          "example": "The cell is measured in diameter."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 84000,
-      "endMs": 90000,
-      "en": "On a much smaller timescale, what makes you the person you are?",
-      "zh": "把时间尺度缩小很多，又是什么让你成为现在的你？",
-      "note": "on a timescale 是固定的表述框架；much 加强比较级 smaller。",
+      "startMs": 106740,
+      "endMs": 113900,
+      "en": "Today you consist of about 50 trillion cells, 50 trillion incredibly complex little biological machines",
+      "zh": "今天，你由大约五十万亿个细胞组成，是五十万亿台极其复杂的微小生物机器，",
+      "note": "consist of 表示组成；细胞数是原片 2014 年估算，实际个体不同，较新研究估算也可能不同。",
       "vocabs": [
         {
-          "word": "On a much smaller timescale",
-          "meaning": "在小得多的时间尺度上",
-          "example": "On a much smaller timescale, the pattern repeats each morning."
+          "word": "consist of",
+          "meaning": "由……组成",
+          "example": "The system consists of many components."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 97000,
-      "endMs": 102000,
-      "en": "Human development starts from a single cell.",
-      "zh": "人的发育从单个细胞开始。",
-      "note": "start from 引出起始状态；这里说明个体的发育起点。",
+      "startMs": 113900,
+      "endMs": 117560,
+      "en": "that are much bigger and more complex than the average bacteria.",
+      "zh": "它们比一般细菌大得多，也复杂得多。",
+      "note": "much 修饰比较级；原片概括真核细胞与细菌的尺寸和结构差别。",
       "vocabs": [
         {
-          "word": "starts from a single cell",
-          "meaning": "从单个细胞开始",
-          "example": "The diagram shows how development starts from a single cell."
+          "word": "bacteria",
+          "meaning": "细菌（复数）",
+          "example": "Bacteria are found in many environments."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 102000,
-      "endMs": 105000,
-      "en": "Later, a person develops into an organism made of many kinds of cells.",
-      "zh": "随后，人逐渐发育成由许多种细胞构成的生物体。",
-      "note": "made of 修饰 organism，说明组成；kinds 强调种类有别，不只是细胞数量多。",
+      "startMs": 117560,
+      "endMs": 127740,
+      "en": "They operate by the laws of physics and chemistry and use micromachines to build proteins, make energy usable, devour food, transport resources, transmit information or reproduce.",
+      "zh": "它们遵循物理和化学定律运作，利用微型机器制造蛋白质、让能量可用、摄取食物、运输资源、传递信息或复制自身。",
+      "note": "micromachines 指分子机器的比喻；并列动词列举细胞内各类基本功能。",
       "vocabs": [
         {
-          "word": "made of many kinds of cells",
-          "meaning": "由许多种细胞构成",
-          "example": "The classroom model represents a body made of many kinds of cells."
+          "word": "transmit information",
+          "meaning": "传递信息",
+          "example": "Cells can transmit information."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 105000,
-      "endMs": 109000,
-      "en": "An adult body contains tens of trillions of human cells,",
-      "zh": "成年人体内有数十万亿个人体细胞，",
-      "note": "one trillion 是一万亿；tens of 表示粗略的数量级，并非精确统计。",
+      "startMs": 128200,
+      "endMs": 138100,
+      "en": "They communicate, duplicate, commit suicide, fight off intruders and fulfill super-specialized duties for the greater good of keeping you alive, so you can have babies.",
+      "zh": "它们沟通、复制、进行自我消亡、抵御入侵者，并执行高度专门化的职责，为了维系你生命这一整体利益，使你能繁衍后代。",
+      "note": "这里 commit suicide 是原片对程序性细胞死亡的拟人说法，不是对个人自伤的讨论；不同细胞承担不同生理功能。",
       "vocabs": [
         {
-          "word": "tens of trillions",
-          "meaning": "数十万亿",
-          "example": "The chapter uses tens of trillions as a rough estimate."
+          "word": "fight off",
+          "meaning": "击退；抵御",
+          "example": "The immune system helps fight off infections."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 109000,
-      "endMs": 113000,
-      "en": "although the count varies from one person to another.",
-      "zh": "不过，具体数量因人而异。",
-      "note": "vary from A to B 用来说明存在差异；from one person to another 不必逐字翻成「从一个人到另一个人」。",
+      "startMs": 138600,
+      "endMs": 142800,
+      "en": "But where is the you part in this if you're made of trillions of little things?",
+      "zh": "但如果你由数万亿个小东西组成，这其中的“你”又在哪里呢？",
+      "note": "the you part 为作者关于自我概念的口语说法。",
       "vocabs": [
         {
-          "word": "varies from one person to another",
-          "meaning": "因人而异",
-          "example": "The time it takes to read the chapter varies from one person to another."
+          "word": "trillions",
+          "meaning": "数万亿",
+          "example": "There are trillions of cells in the body."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 113000,
-      "endMs": 117000,
-      "en": "Different cells carry out different tasks.",
-      "zh": "不同的细胞承担不同的任务。",
-      "note": "carry out 是「执行、完成」，并不是把物体拿出去；tasks 是它的宾语。",
+      "startMs": 143200,
+      "endMs": 152520,
+      "en": "The basic information for you is stored in the DNA, a molecule that encodes the genetic instructions used in the development and functioning of all known living things.",
+      "zh": "有关你的基本信息储存在 DNA 中，这种分子编码了所有已知生物用来发育和运作的遗传指令。",
+      "note": "encode 指编码；DNA 是遗传信息的主要载体，不等于个体全部信息或身份。",
       "vocabs": [
         {
-          "word": "carry out different tasks",
-          "meaning": "执行不同的任务",
-          "example": "The teams carry out different tasks during the event."
+          "word": "genetic instructions",
+          "meaning": "遗传指令",
+          "example": "DNA carries genetic instructions."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 117000,
-      "endMs": 122000,
-      "en": "Their activity follows physical and chemical processes.",
-      "zh": "细胞的活动遵循物理和化学过程。",
-      "note": "physical 与 chemical 并列修饰 processes；process 指一系列变化或活动。",
+      "startMs": 152980,
+      "endMs": 155800,
+      "en": "If you were to unravel it, it would be two meters long.",
+      "zh": "如果把它展开，会有两米长。",
+      "note": "were to 与 would 构成假设；这里通常指一个典型有人体细胞核的细胞中的 DNA 总长。",
       "vocabs": [
         {
-          "word": "physical and chemical processes",
-          "meaning": "物理和化学过程",
-          "example": "The textbook introduces physical and chemical processes separately."
+          "word": "unravel",
+          "meaning": "展开；解开",
+          "example": "The scientist tried to unravel the structure."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 122000,
-      "endMs": 127000,
-      "en": "They use energy, make proteins, move substances, and exchange signals.",
-      "zh": "细胞利用能量、制造蛋白质、转运物质，并交换信号。",
-      "note": "exchange 表示互相传递，与只向一个方向发送的 send 不同。",
+      "startMs": 156400,
+      "endMs": 163900,
+      "en": "If you combined all the little DNA strings in all your cells, you'd get a string so long that it would stretch to Pluto and back to Earth.",
+      "zh": "如果把你所有细胞中短小的 DNA 链连起来，就会得到一条长到可以伸至冥王星、再返回地球的链。",
+      "note": "so...that 表示结果；原片是长度量级类比，具体取决于细胞数量与是否含核。",
       "vocabs": [
         {
-          "word": "exchange signals",
-          "meaning": "交换信号",
-          "example": "The two devices exchange signals when connected."
+          "word": "stretch",
+          "meaning": "延伸",
+          "example": "The cable can stretch across the room."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 128000,
-      "endMs": 132000,
-      "en": "Some divide, some die, and others help defend or maintain tissues.",
-      "zh": "有些细胞进行分裂，有些会死亡，还有些帮助保护或维持组织。",
-      "note": "help 后面可以接动词原形；defend 和 maintain 并列，共用宾语 tissues。",
+      "startMs": 164540,
+      "endMs": 165660,
+      "en": "That's pretty long.",
+      "zh": "那相当长。",
+      "note": "pretty 为口语程度副词。",
       "vocabs": [
         {
-          "word": "help defend or maintain tissues",
-          "meaning": "帮助保护或维持组织",
-          "example": "The lecture discusses how different cells help defend or maintain tissues."
+          "word": "pretty long",
+          "meaning": "相当长",
+          "example": "The path is pretty long."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 132000,
-      "endMs": 138000,
-      "en": "Together, they help keep an organism functioning.",
-      "zh": "细胞共同协作，帮助生物体维持正常运作。",
-      "note": "keep 加宾语再加 -ing，表示让某种状态或活动持续下去。",
+      "startMs": 166460,
+      "endMs": 171540,
+      "en": "And your DNA is a direct connection to your very first ancestor.",
+      "zh": "你的 DNA 与你最早的祖先有直接联系。",
+      "note": "direct connection 在此为遗传连续性的比喻，不表示 DNA 分子本身一直没有变化。",
       "vocabs": [
         {
-          "word": "keep an organism functioning",
-          "meaning": "让生物体持续运作",
-          "example": "The diagram shows how different parts work together to keep an organism functioning."
+          "word": "ancestor",
+          "meaning": "祖先",
+          "example": "The species share a common ancestor."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 138000,
-      "endMs": 143000,
-      "en": "How does that collection of cells relate to your sense of self?",
-      "zh": "这么多细胞组成的身体，和你对自我的感受有什么关系？",
-      "note": "sense of self 是常用表达，指你如何感受和理解「我是谁」。",
+      "startMs": 172000,
+      "endMs": 173700,
+      "en": "Take a second to think about this.",
+      "zh": "花一点时间想想这件事。",
+      "note": "take a second 为口语，请读者稍作思考。",
       "vocabs": [
         {
-          "word": "your sense of self",
-          "meaning": "你的自我感；你对自我的认识",
-          "example": "The novel follows a character whose friendships influence her sense of self."
+          "word": "take a second",
+          "meaning": "花一点时间",
+          "example": "Take a second to check the result."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 143000,
-      "endMs": 147000,
-      "en": "DNA carries inherited information,",
-      "zh": "DNA 携带可遗传的信息，",
-      "note": "carry 在这里是抽象用法，表示承载信息；inherited 说明信息与遗传有关。",
+      "startMs": 174040,
+      "endMs": 181300,
+      "en": "In every cell of your body, there's a little string of stuff that's been there in various forms for 3.4 billion years.",
+      "zh": "在你身体每个细胞中，都有一小段以各种形式存在了三十四亿年的物质链。",
+      "note": "原片指遗传信息演化连续性的形象说法；成熟红细胞等没有细胞核，不能按字面推广至所有细胞。",
       "vocabs": [
         {
-          "word": "carries inherited information",
-          "meaning": "携带遗传信息",
-          "example": "The diagram labels the part that carries inherited information."
+          "word": "various forms",
+          "meaning": "各种形式",
+          "example": "The material appears in various forms."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 147000,
-      "endMs": 152000,
-      "en": "but it is not a complete description of your identity.",
-      "zh": "但这些信息并不能完整描述你是谁。",
-      "note": "complete 修饰 description；not a complete description 表示描述不完整，并非毫无关联。",
+      "startMs": 181700,
+      "endMs": 190020,
+      "en": "It evolved, it mutated, it duplicated trillions of times, but it directly connects you to the first living being on this planet.",
+      "zh": "它进化、突变、复制了数万亿次，但它把你与这个星球上的最早生命直接联系起来。",
+      "note": "mutate 指遗传序列变化；共同祖先与最初生命的具体历史不同，原片概述谱系联系。",
       "vocabs": [
         {
-          "word": "a complete description",
-          "meaning": "完整的描述",
-          "example": "The title is not a complete description of the book."
+          "word": "mutated",
+          "meaning": "发生突变",
+          "example": "Some genes mutated over time."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 152000,
-      "endMs": 155000,
-      "en": "The film next considers a rough scale comparison for the DNA in cells.",
-      "zh": "接下来，影片会粗略比较细胞内 DNA 的尺度。",
-      "note": "rough 表示近似，scale 说明比较的是尺度；本条预告下一段，不给出额外数字。",
+      "startMs": 190480,
+      "endMs": 195700,
+      "en": "We could say you touched every living being that came before you with your DNA.",
+      "zh": "可以说，你通过 DNA 接触到了先于你而存在的每一个生命。",
+      "note": "touched 为比喻共享演化历史，不是真实身体接触或拥有所有生物的 DNA。",
       "vocabs": [
         {
-          "word": "a rough scale comparison",
-          "meaning": "一个粗略的尺度比较",
-          "example": "The drawing offers a rough scale comparison of the two bridges."
+          "word": "came before",
+          "meaning": "先于……存在",
+          "example": "Many discoveries came before this one."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 155000,
-      "endMs": 161160,
-      "en": "Even a very small cell can contain a great deal of DNA.",
-      "zh": "即使一个很小的细胞，也可以含有大量 DNA。",
-      "note": "a great deal of 可修饰不可数名词，表示数量很多；even 强调反差。",
+      "startMs": 196600,
+      "endMs": 199120,
+      "en": "But you are more than your DNA.",
+      "zh": "但你不只是你的 DNA。",
+      "note": "more than 在此为超出某种单一成分的含义。",
       "vocabs": [
         {
-          "word": "a great deal of DNA",
-          "meaning": "大量 DNA",
-          "example": "The chapter discusses why a small cell can contain a great deal of DNA."
+          "word": "more than",
+          "meaning": "不止；超过",
+          "example": "A person is more than a list of characteristics."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 161160,
-      "endMs": 168359,
-      "en": "The film uses an astronomical analogy to convey the scale, not an exact distance measurement.",
-      "zh": "影片用天文尺度作类比，帮人感受数量级，而不是给出精确的距离测量。",
-      "note": "analogy 是借相似之处说明问题；不是实际测量或精确换算。",
+      "startMs": 199540,
+      "endMs": 206480,
+      "en": "Your body is made of seven octillion atoms. That's seven billion, billion, billions.",
+      "zh": "你的身体由 7 × 10²⁷ 个原子组成，也就是七十亿乘十亿再乘十亿。",
+      "note": "octillion 在英语短标度为 10 的 27 次方；原片用数量级概略描述人体原子数。",
       "vocabs": [
         {
-          "word": "an astronomical analogy",
-          "meaning": "天文尺度的类比",
-          "example": "The teacher used an astronomical analogy."
+          "word": "octillion",
+          "meaning": "10 的 27 次方",
+          "example": "An octillion contains twenty-seven zeros."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 168359,
-      "endMs": 175080,
-      "en": "Inherited information connects each generation to earlier generations.",
-      "zh": "遗传信息把每一代和更早的世代联系起来。",
-      "note": "connect A to B 表示联系两者；这里说的是信息传承。",
+      "startMs": 207660,
+      "endMs": 214780,
+      "en": "Roughly 93% of the mass of the human body is made up of just three elements, oxygen, carbon and hydrogen.",
+      "zh": "人体质量约百分之九十三由三种元素组成：氧、碳和氢。",
+      "note": "roughly 表近似；比例随个体和统计口径而异。",
       "vocabs": [
         {
-          "word": "connects each generation to earlier generations",
-          "meaning": "把每一代与早先的世代连起来",
-          "example": "The family archive connects each generation to earlier generations."
+          "word": "elements",
+          "meaning": "元素",
+          "example": "Water contains two chemical elements."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 175080,
-      "endMs": 180440,
-      "en": "The individual molecules in a person's cells are not billions of years old.",
-      "zh": "一个人细胞里的那些分子，并不是几十亿年前留下来的分子。",
-      "note": "not 否定分子的年龄，而非否认遗传信息有悠久历史。",
+      "startMs": 215620,
+      "endMs": 221860,
+      "en": "Oxygen and hydrogen are predominantly found in water, which makes up about 60% of the body by weight.",
+      "zh": "氧和氢主要存在于水中，水占人体重量约百分之六十。",
+      "note": "by weight 指按重量计；人体含水比例随年龄和身体组成变化。",
       "vocabs": [
         {
-          "word": "not billions of years old",
-          "meaning": "没有几十亿年的年龄",
-          "example": "The rock sample is not billions of years old."
+          "word": "predominantly",
+          "meaning": "主要地",
+          "example": "The region is predominantly rural."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 180440,
-      "endMs": 187240,
-      "en": "What persists over generations is a lineage, with information copied and changed over time.",
-      "zh": "代代延续的是谱系，信息在这一过程中不断被复制，也会变化。",
-      "note": "what 从句作主语；persist 指仍然延续，不意味着内容完全不变。",
+      "startMs": 222620,
+      "endMs": 225000,
+      "en": "Carbon is maybe the most important element for life.",
+      "zh": "碳可能是生命最重要的元素。",
+      "note": "maybe 明确表示原片强调碳的重要性，并非说其他元素不重要。",
       "vocabs": [
         {
-          "word": "What persists over generations",
-          "meaning": "跨越世代而延续下来的东西",
-          "example": "The course asks what persists over generations."
+          "word": "carbon",
+          "meaning": "碳",
+          "example": "Carbon forms many organic compounds."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 187240,
-      "endMs": 193240,
-      "en": "That is a historical connection, not a literal exchange with every past organism.",
-      "zh": "这是一种历史联系，不是说我们真的和过去每一个生物都发生过交换。",
-      "note": "historical 在此指出关系来自传承；not a literal exchange 否定字面交换。",
+      "startMs": 225600,
+      "endMs": 232740,
+      "en": "It can easily bond with other atoms, which allows for the building of long, complex chains of molecules which make up the solid part of you.",
+      "zh": "它很容易与其他原子成键，这使得长而复杂的分子链能够形成，而这些分子链构成你的固体部分。",
+      "note": "bond with 表示形成化学键；碳化学多样性是生命分子的重要基础。",
       "vocabs": [
         {
-          "word": "a historical connection",
-          "meaning": "一种历史联系",
-          "example": "The map suggests a historical connection between the towns."
+          "word": "bond with",
+          "meaning": "与……成键",
+          "example": "Carbon can bond with many elements."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 193240,
-      "endMs": 200760,
-      "en": "Your body is made of atoms as well as cells.",
-      "zh": "你的身体由细胞构成，也由原子构成。",
-      "note": "as well as 将不同层次的组成并列；并不是说原子和细胞是互不相干的材料。",
+      "startMs": 233020,
+      "endMs": 236960,
+      "en": "The remaining 7% is a tour of the periodic table of elements.",
+      "zh": "剩下的百分之七就像一次元素周期表之旅。",
+      "note": "tour 是比喻，指身体中还有多种其他元素。",
       "vocabs": [
         {
-          "word": "atoms as well as cells",
-          "meaning": "原子，也包括细胞",
-          "example": "The display discusses atoms as well as cells."
+          "word": "periodic table",
+          "meaning": "元素周期表",
+          "example": "The periodic table organizes chemical elements."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 200760,
-      "endMs": 209480,
-      "en": "The number of atoms is enormous and depends on the size and composition of the body.",
-      "zh": "身体的原子数量十分庞大，取决于身体的大小和组成。",
-      "note": "composition 指由哪些成分构成；depends on 提示数量没有固定值。",
+      "startMs": 237780,
+      "endMs": 243600,
+      "en": "Nitrogen, calcium, phosphorus, potassium, sulfur, sodium, chlorine, magnesium, iron, fluorine, zinc, copper, iodine,",
+      "zh": "氮、钙、磷、钾、硫、钠、氯、镁、铁、氟、锌、铜、碘，",
+      "note": "此处列举人体中不同元素；不意味着所有元素都应额外补充。",
       "vocabs": [
         {
-          "word": "the size and composition",
-          "meaning": "大小与组成",
-          "example": "The cost depends on the size and composition of the package."
+          "word": "phosphorus",
+          "meaning": "磷",
+          "example": "Phosphorus is found in many biological molecules."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 209480,
-      "endMs": 214760,
-      "en": "Oxygen, carbon, and hydrogen account for much of its mass.",
-      "zh": "氧、碳和氢占人体质量的很大一部分。",
-      "note": "account for 在这里表示占比；its 指前面提到的身体。",
+      "startMs": 243600,
+      "endMs": 249540,
+      "en": "selenium, chromium, manganese, molybdenum, cobalt, lithium, strontium, aluminium, silicon, lead, vanadium, arsenic and bromine.",
+      "zh": "硒、铬、锰、钼、钴、锂、锶、铝、硅、铅、钒、砷和溴。",
+      "note": "原片列举元素；人体可能含痕量的元素并非都对人体有益，某些元素有毒性。",
       "vocabs": [
         {
-          "word": "account for much of its mass",
-          "meaning": "占它的质量很大一部分",
-          "example": "The larger pieces account for much of its mass."
+          "word": "molybdenum",
+          "meaning": "钼",
+          "example": "Molybdenum is a chemical element."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 215480,
-      "endMs": 221480,
-      "en": "A large share of body mass is water, but the share varies from person to person.",
-      "zh": "水占人体质量很大一部分，不过这个比例因人而异。",
-      "note": "from person to person 强调不同个体之间的差异；不意味着固定比例。",
+      "startMs": 251120,
+      "endMs": 257460,
+      "en": "By the way, this also means you're about 0.5% metal, no matter what your favorite music is.",
+      "zh": "顺便说一句，这还意味着你大约百分之零点五是金属，不管你最喜欢哪种音乐。",
+      "note": "metal 同时指金属与金属音乐，作者用双关幽默；比例为原片估计。",
       "vocabs": [
         {
-          "word": "varies from person to person",
-          "meaning": "因人而异",
-          "example": "The time needed varies from person to person."
+          "word": "no matter what",
+          "meaning": "无论什么",
+          "example": "No matter what happens, we will review the evidence."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 221480,
-      "endMs": 226760,
-      "en": "Carbon atoms can form many different bonds,",
-      "zh": "碳原子能形成许多不同的化学键，",
-      "note": "bond 此处指化学键；can 表能力或可能性，不是每个碳原子同时形成多种键。",
+      "startMs": 257840,
+      "endMs": 267240,
+      "en": "Anyway, these elements perform various functions like enabling oxygen transport, building of bones and cell structures, carrying signals, driving chemical reactions and a lot more.",
+      "zh": "总之，这些元素执行各种功能，例如使氧气运输成为可能、构建骨骼与细胞结构、传递信号、推动化学反应等。",
+      "note": "perform functions 表示发挥作用；具体功能视元素化学形态而异。",
       "vocabs": [
         {
-          "word": "form many different bonds",
-          "meaning": "形成许多不同的化学键",
-          "example": "The chart shows how atoms can form many different bonds."
+          "word": "oxygen transport",
+          "meaning": "氧气运输",
+          "example": "Hemoglobin plays a role in oxygen transport."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 226760,
-      "endMs": 231560,
-      "en": "which makes carbon central to many biological molecules.",
-      "zh": "因此碳是许多生物分子的关键成分。",
-      "note": "central to 表示在某事中有核心作用；which 承接前条说明原因。",
+      "startMs": 267240,
+      "endMs": 270820,
+      "en": "Your body is in a constant state of transition.",
+      "zh": "你的身体处于不断变化的状态。",
+      "note": "constant state of transition 表示持续动态更新。",
       "vocabs": [
         {
-          "word": "central to many biological molecules",
-          "meaning": "对许多生物分子至关重要",
-          "example": "The lesson explains why carbon is central to many biological molecules."
+          "word": "transition",
+          "meaning": "变化；过渡",
+          "example": "The system is in transition."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 231560,
-      "endMs": 236920,
-      "en": "Other elements are present in smaller amounts.",
-      "zh": "其他元素的含量较低。",
-      "note": "present 在这里是形容词，表示存在；smaller 表示相对较少，并非不重要。",
+      "startMs": 271800,
+      "endMs": 280860,
+      "en": "Every 16 days, 75% of you has been replaced because a healthy human exchanges about 100% of their water in that time period.",
+      "zh": "每十六天，你百分之七十五的组成就已经被替换，因为健康人会在这段时间交换大约百分之百的体内水分。",
+      "note": "原片为体内水周转的简化数量估算；流入流出相同总量并不意味着全部原水分子都被替换。",
       "vocabs": [
         {
-          "word": "present in smaller amounts",
-          "meaning": "以较少的量存在",
-          "example": "Some minerals are present in smaller amounts."
+          "word": "replaced",
+          "meaning": "被替换的",
+          "example": "The damaged component has been replaced."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 237799,
-      "endMs": 242120,
-      "en": "Nitrogen, calcium and phosphorus are among them.",
-      "zh": "其中就有氮、钙和磷。",
-      "note": "among them 指属于前文所说的那组事物；这里举例，不作穷举。",
+      "startMs": 281260,
+      "endMs": 292200,
+      "en": "Each year, about 98% of your atoms are replaced by new ones, and every five years, close to all of the atoms that make up your body weren't there five years ago.",
+      "zh": "每年，你约百分之九十八的原子被新原子替换；每过五年，构成你身体的几乎全部原子都不是五年前那些。",
+      "note": "原片引用简化或历史估算，人体组织及不同分子的原子周转速率差异甚大，不能视为逐个个体的精确比例。",
       "vocabs": [
         {
-          "word": "are among them",
-          "meaning": "也在其中",
-          "example": "Several older maps are among them."
+          "word": "close to all",
+          "meaning": "几乎全部",
+          "example": "Close to all of the tests passed."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 242120,
-      "endMs": 246280,
-      "en": "Some elements occur in very small amounts,",
-      "zh": "有些元素的含量非常低，",
-      "note": "occur 在此表示“存在”，而不是某件事发生；in small amounts 描述含量。",
+      "startMs": 292400,
+      "endMs": 296160,
+      "en": "So you could call yourself a temporary collection of atoms.",
+      "zh": "所以你可以说自己是一组暂时聚集起来的原子。",
+      "note": "could 表明哲学表述；不等同个人身份或生命价值只取决于物质组成。",
       "vocabs": [
         {
-          "word": "occur in very small amounts",
-          "meaning": "以极少量存在",
-          "example": "These minerals occur in very small amounts in the samples."
+          "word": "temporary",
+          "meaning": "暂时的",
+          "example": "The structure is temporary."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 246280,
-      "endMs": 249480,
-      "en": "and their significance depends on how they occur in the body.",
-      "zh": "它们有何意义，要看它们在体内以什么形式存在。",
-      "note": "how 引出嵌入问句，使用 they occur 的陈述语序。",
+      "startMs": 296160,
+      "endMs": 298980,
+      "en": "But where did these atoms come from?",
+      "zh": "但是，这些原子从何而来？",
+      "note": "come from 问来源；引出宇宙元素演化。",
       "vocabs": [
         {
-          "word": "depends on how they occur",
-          "meaning": "取决于它们以什么形式存在",
-          "example": "The effect of these errors depends on how they occur."
+          "word": "come from",
+          "meaning": "来自",
+          "example": "Where do the materials come from?"
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 251480,
-      "endMs": 257400,
-      "en": "A chemical element and the materials we call metal in everyday life are not always the same thing.",
-      "zh": "化学上说的元素，与日常生活中所说的金属材料，并不总是一回事。",
-      "note": "not always 表示不总是，而不是绝对没有重合。",
+      "startMs": 300020,
+      "endMs": 303740,
+      "en": "In the beginning of the universe, there were mostly hydrogen and helium atoms.",
+      "zh": "在宇宙早期，主要存在氢和氦原子。",
+      "note": "原片简化早期宇宙核合成与复合过程；早期阶段并非始终为原子态。",
       "vocabs": [
         {
-          "word": "are not always the same thing",
-          "meaning": "并不总是一回事",
-          "example": "Being busy and being productive are not always the same thing."
+          "word": "helium",
+          "meaning": "氦",
+          "example": "Helium is a light element."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 257960,
-      "endMs": 262280,
-      "en": "Elements are components of molecules and structures with different functions,",
-      "zh": "元素是分子和结构的组成成分，这些分子和结构有不同的功能，",
-      "note": "component 指组成部分；of 后接它所组成的整体。",
+      "startMs": 304440,
+      "endMs": 312800,
+      "en": "Enormous gas clouds formed over millennia and grew denser and denser until they collapsed under their own gravity, giving birth to the first stars.",
+      "zh": "巨大的气体云经过数千年形成，并变得越来越密集，直到在自身引力作用下坍缩，诞生了第一批恒星。",
+      "note": "giving birth to 比喻产生；原片时间尺度是简化描述，恒星形成过程条件多样。",
       "vocabs": [
         {
-          "word": "components of molecules and structures",
-          "meaning": "分子和结构的组成成分",
-          "example": "The lesson covers components of molecules and structures found in rocks."
+          "word": "giving birth to",
+          "meaning": "孕育；产生",
+          "example": "The process gave birth to a new field."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 262280,
-      "endMs": 266439,
-      "en": "including transporting oxygen, supporting bones, and carrying signals.",
-      "zh": "例如输送氧气、支撑骨骼和传递信号。",
-      "note": "including 引出例子，后可接 -ing；后面几项采用并列形式。",
+      "startMs": 313440,
+      "endMs": 318600,
+      "en": "In the cores of these stars, hydrogen was converted into helium under extreme conditions.",
+      "zh": "在这些恒星的核心，氢在极端条件下转化成氦。",
+      "note": "be converted into 表示被转化为；原片讨论恒星自然聚变，不是工程操作。",
       "vocabs": [
         {
-          "word": "including transporting oxygen",
-          "meaning": "包括输送氧气",
-          "example": "The exhibit explains several functions of the blood, including transporting oxygen."
+          "word": "converted into",
+          "meaning": "转化为",
+          "example": "Energy can be converted into heat."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 266439,
-      "endMs": 270759,
-      "en": "The body's material also changes over time.",
-      "zh": "构成人体的物质也会随时间变化。",
-      "note": "over time 表示事情在一段时间内逐渐变化，不是某一特定时刻。",
+      "startMs": 319300,
+      "endMs": 324120,
+      "en": "After millions of years, the hydrogen became exhausted and the stars began dying.",
+      "zh": "数百万年后，氢逐渐耗尽，恒星开始走向消亡。",
+      "note": "exhausted 指用尽；恒星寿命取决于质量及其他条件。",
       "vocabs": [
         {
-          "word": "changes over time",
-          "meaning": "随时间发生变化",
-          "example": "The river's shape changes over time."
+          "word": "exhausted",
+          "meaning": "耗尽的",
+          "example": "The supply was exhausted."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 271560,
-      "endMs": 278920,
-      "en": "Water is regularly taken in and lost.",
-      "zh": "人体不断摄入水分，也不断失去水分。",
-      "note": "taken in 和 lost 共用被动助动词 is；regularly 在此表示这两件事反复发生。",
+      "startMs": 324120,
+      "endMs": 333460,
+      "en": "Under super-extreme conditions, all elements we know today were created a fraction of a second before they died and exploded in supernovas.",
+      "zh": "在极其极端的条件下，我们今天所知的所有元素都在恒星死亡并爆发为超新星前不到一秒钟形成。",
+      "note": "原片说 all，实为过度简化：元素来源包含早期宇宙核合成、恒星演化、超新星和致密天体并合等多个途径。",
       "vocabs": [
         {
-          "word": "is regularly taken in and lost",
-          "meaning": "会持续摄入，也会流失",
-          "example": "Water is regularly taken in and lost as the tank cycles throughout the day."
+          "word": "supernovas",
+          "meaning": "超新星（复数）",
+          "example": "Some massive stars end in supernovas."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 278920,
-      "endMs": 285159,
-      "en": "Material in different tissues turns over at different rates.",
-      "zh": "不同组织中的物质更新速度并不相同。",
-      "note": "turn over 在此指旧有物质被逐步更新；at 引出速率。",
+      "startMs": 333560,
+      "endMs": 338620,
+      "en": "They shot most of their contents into space while the cores collapsed and became black holes.",
+      "zh": "它们把自身的大部分物质抛入太空，同时核心坍缩形成黑洞。",
+      "note": "原片描述一种大质量恒星死亡情景，残余也可能是中子星或其他形式。",
       "vocabs": [
         {
-          "word": "turns over at different rates",
-          "meaning": "以不同速率更替",
-          "example": "Stock turns over at different rates in the two shops."
+          "word": "collapsed",
+          "meaning": "坍缩",
+          "example": "The cloud collapsed under gravity."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 285159,
-      "endMs": 290599,
-      "en": "There is no single reliable percentage that applies to every part of the body on one schedule.",
-      "zh": "并没有一个可靠的统一比例，能套用到同一时间尺度下的所有身体部位。",
-      "note": "apply to 在这里表示适用于某个范围，不是涂抹在身体上或申请。",
+      "startMs": 338980,
+      "endMs": 346720,
+      "en": "All these elements travelled through space for who knows how long, until they arrived at a different cloud that was slowly forming a new star, our Sun.",
+      "zh": "所有这些元素穿越太空，不知过了多久，直到它们抵达另一片正在缓慢形成新恒星的云团，也就是我们的太阳。",
+      "note": "who knows how long 口语强调时间未知；太阳由富含先前恒星演化产物的气体形成。",
       "vocabs": [
         {
-          "word": "applies to every part of the body",
-          "meaning": "适用于身体的每个部位",
-          "example": "The diagram explains whether the same term applies to every part of the body."
+          "word": "travelled",
+          "meaning": "穿越；旅行",
+          "example": "The light travelled a great distance."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 290599,
-      "endMs": 296120,
-      "en": "A person can persist as a recognizable individual while material is exchanged.",
-      "zh": "尽管身体里的物质在不断交换，一个人仍然是可以辨认的同一个人。",
-      "note": "persist 表示持续存在；as 引出延续的身份或状态。",
+      "startMs": 347120,
+      "endMs": 359400,
+      "en": "These elements that once were the insides of a star formed planets and found their way onto Earth, where they enabled life to begin. So we are directly connected to the first stars ever born in the universe.",
+      "zh": "这些曾是恒星内部物质的元素形成了行星，并来到地球，生命由此得以起源。因此，我们与宇宙中最早诞生的恒星有直接联系。",
+      "note": "find one's way to 表示逐渐来到；物质的宇宙来源是原片用来讨论联系的科学背景。",
       "vocabs": [
         {
-          "word": "persist as a recognizable individual",
-          "meaning": "作为可以辨认的同一个人延续下去",
-          "example": "The character can persist as a recognizable individual across different adaptations."
+          "word": "enabled",
+          "meaning": "使……成为可能",
+          "example": "The new tool enabled further research."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 296759,
-      "endMs": 301319,
-      "en": "Where did the atoms come from in the first place?",
-      "zh": "那么，这些原子最初是从哪里来的？",
-      "note": "句末的 in the first place 回到事情的起点，不是说顺序排名第一。",
+      "startMs": 359880,
+      "endMs": 361200,
+      "en": "We are part of the universe.",
+      "zh": "我们是宇宙的一部分。",
+      "note": "part of 表示属于整体；原片的哲学收束。",
       "vocabs": [
         {
-          "word": "in the first place",
-          "meaning": "最初；起初",
-          "example": "Where did the rumor start in the first place?"
+          "word": "part of",
+          "meaning": "……的一部分",
+          "example": "We are part of a larger community."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 301319,
-      "endMs": 306680,
-      "en": "The early universe contained mainly hydrogen and helium.",
-      "zh": "早期宇宙中主要是氢和氦。",
-      "note": "mainly 表示主要成分，不排除少量其他成分。",
+      "startMs": 361780,
+      "endMs": 367600,
+      "en": "The idea of being a deeply connected minuscule part of an enormous structure is really mind-blowing.",
+      "zh": "成为一个巨大结构中具有深刻联系的极小部分，这个想法实在令人震撼。",
+      "note": "minuscule 表示极微小，mind-blowing 为口语形容令人震撼。",
       "vocabs": [
         {
-          "word": "contained mainly hydrogen and helium",
-          "meaning": "主要含有氢和氦",
-          "example": "The model began with a cloud that contained mainly hydrogen and helium."
+          "word": "minuscule",
+          "meaning": "极小的",
+          "example": "The particles are minuscule."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 306680,
-      "endMs": 309800,
-      "en": "Over time, gravity drew gas together into denser regions that could form stars.",
-      "zh": "随着时间推移，引力让气体聚集成密度更高的区域，其中可能形成恒星。",
-      "note": "drew 是 draw 的过去式；draw together 在这里指吸引并聚拢。",
+      "startMs": 368540,
+      "endMs": 372560,
+      "en": "We don't know what all this means, or if it means anything at all.",
+      "zh": "我们不知道这一切意味着什么，甚至不知道它是否有任何意义。",
+      "note": "at all 强调不确定性；作者明确区分科学联系与哲学意义。",
       "vocabs": [
         {
-          "word": "gravity drew gas together",
-          "meaning": "引力使气体聚集",
-          "example": "The simulation showed how gravity drew gas together."
+          "word": "at all",
+          "meaning": "根本；到底",
+          "example": "We don't know if it matters at all."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 310000,
-      "endMs": 313520,
-      "en": "Among those regions were the places where the first stars formed.",
-      "zh": "最早的恒星，就在这些区域里的一些地方形成。",
-      "note": "where 引出修饰 places 的从句；句首 Among those regions 把地点提前。",
+      "startMs": 373180,
+      "endMs": 378900,
+      "en": "We know that we are made of little parts that connect us to everything in the universe, to the beginning of everything.",
+      "zh": "我们知道，我们由将我们与宇宙中一切、与一切的起点相连的微小部分组成。",
+      "note": "connect us to 为作者对物质和演化历史联系的总结。",
       "vocabs": [
         {
-          "word": "where the first stars formed",
-          "meaning": "第一批恒星形成的地方",
-          "example": "The exhibit shows where the first stars formed in the simulation."
+          "word": "connect",
+          "meaning": "联系；连接",
+          "example": "The findings connect different observations."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 313520,
-      "endMs": 319560,
-      "en": "Stellar fusion converted hydrogen into helium and produced other elements during later stages.",
-      "zh": "恒星内部的聚变将氢转化成氦，并在后续阶段生成其他元素。",
-      "note": "during 引出一段过程；later stages 指恒星演化中较晚的阶段，不意味着每颗恒星都会生成同样的元素。",
+      "startMs": 379600,
+      "endMs": 385680,
+      "en": "And this is kind of a nice thought. You are not alone, you never were, you never will be.",
+      "zh": "而这个想法多少令人欣慰。你并不孤独，从未孤独，将来也永远不会孤独。",
+      "note": "you never were 省略 alone；原片以宇宙物质联系作温暖的哲学比喻。",
       "vocabs": [
         {
-          "word": "during later stages",
-          "meaning": "在后续阶段",
-          "example": "The team added the labels during later stages of the project."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 319560,
-      "endMs": 325200,
-      "en": "Stars live for different lengths of time, depending in part on their mass.",
-      "zh": "恒星的寿命长短不同，这部分取决于它们的质量。",
-      "note": "in part 说明后面只列出一个影响因素，不表示完全由它决定。",
-      "vocabs": [
-        {
-          "word": "depending in part on",
-          "meaning": "部分取决于……",
-          "example": "The paint dries at different rates, depending in part on the weather."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 325200,
-      "endMs": 329719,
-      "en": "Several different processes produce elements heavier than helium.",
-      "zh": "比氦更重的元素可以通过几种不同的过程形成。",
-      "note": "heavier than helium 后置修饰 elements；several different processes 强调不只有一种形成途径。",
-      "vocabs": [
-        {
-          "word": "elements heavier than helium",
-          "meaning": "比氦更重的元素",
-          "example": "The chart groups elements heavier than helium by their places in the periodic table."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 329719,
-      "endMs": 334039,
-      "en": "Some elements form in stars, and some are made or dispersed in stellar explosions.",
-      "zh": "有些元素在恒星内部形成，有些则在恒星爆发中生成或散布到太空。",
-      "note": "两个过去分词并列；made 指形成，dispersed 指散开，二者并非同一件事。",
-      "vocabs": [
-        {
-          "word": "are made or dispersed",
-          "meaning": "被生成或扩散开来",
-          "example": "In the diagram, materials are made or dispersed at different stages."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 334039,
-      "endMs": 338280,
-      "en": "Other elements can be made in events such as neutron star mergers.",
-      "zh": "还有一些元素，也可能在中子星并合之类的事件中形成。",
-      "note": "such as 引出例子，不表示所列事件是唯一的形成途径。",
-      "vocabs": [
-        {
-          "word": "events such as",
-          "meaning": "诸如……的事件",
-          "example": "The museum tracks events such as lectures and evening tours."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 338280,
-      "endMs": 339440,
-      "en": "The outcome for the stellar remnant also varies.",
-      "zh": "恒星最终留下的残余天体，也会因情况而异。",
-      "note": "remnant 指原有事物留下的部分；varies 说明结果不尽相同。",
-      "vocabs": [
-        {
-          "word": "the stellar remnant",
-          "meaning": "恒星残骸、恒星演化后剩下的天体",
-          "example": "The exhibit labels the stellar remnant in the center of the image."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 339440,
-      "endMs": 343280,
-      "en": "Material from older generations of stars mixed into clouds in space.",
-      "zh": "前几代恒星留下的物质，混入了太空中的云团。",
-      "note": "mix into 强调进入并成为混合物的一部分；这里的空间云团不是地球上的水汽云。",
-      "vocabs": [
-        {
-          "word": "mixed into clouds",
-          "meaning": "混入云团",
-          "example": "In the animation, the particles mixed into clouds of dust."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 343280,
-      "endMs": 347520,
-      "en": "One such cloud was the source of the young Sun and solar system.",
-      "zh": "其中有一个云团，孕育了年轻的太阳和太阳系。",
-      "note": "such 放在单数名词前，指属于前文所说类型的一个例子。",
-      "vocabs": [
-        {
-          "word": "one such cloud",
-          "meaning": "其中一个这样的云团",
-          "example": "The guide describes several storm systems and follows one such cloud across the coast."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 347520,
-      "endMs": 351760,
-      "en": "Some of that material went into forming Earth and the other planets.",
-      "zh": "其中一部分物质参与形成了地球和其他行星。",
-      "note": "go into doing 在这里表示某些东西成为形成过程的一部分，而非字面上的走进去。",
-      "vocabs": [
-        {
-          "word": "went into forming",
-          "meaning": "参与形成、被用来构成",
-          "example": "Recycled glass went into forming the tiles in the new hallway."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 351760,
-      "endMs": 355560,
-      "en": "Elements from that history are part of all life on Earth.",
-      "zh": "经历了这段宇宙历史的元素，如今是地球上一切生命的组成部分。",
-      "note": "part of 表示组成关系；from that history 表明这些元素承接前面描述的宇宙演化历史。",
-      "vocabs": [
-        {
-          "word": "part of all life on Earth",
-          "meaning": "地球上一切生命的组成部分",
-          "example": "The exhibit explores why carbon is part of all life on Earth."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 355560,
-      "endMs": 359920,
-      "en": "That is a physical connection to earlier generations of stars.",
-      "zh": "这就是我们在物质上与早期恒星世代的联系。",
-      "note": "physical 强调联系建立在物质层面，不直接推出情感或哲学结论。",
-      "vocabs": [
-        {
-          "word": "a physical connection to earlier generations of stars",
-          "meaning": "在物质上与早期恒星世代的联系",
-          "example": "The exhibit describes a physical connection to earlier generations of stars."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 359920,
-      "endMs": 361840,
-      "en": "We are part of the universe.",
-      "zh": "我们是宇宙的一部分。",
-      "note": "part of 说明属于某个整体；此处承接上文的物质联系。",
-      "vocabs": [
-        {
-          "word": "part of the universe",
-          "meaning": "宇宙的一部分",
-          "example": "In the model, Earth is shown as part of the universe."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 361840,
-      "endMs": 366520,
-      "en": "The film uses that connection as an invitation",
-      "zh": "影片借这层联系邀请我们",
-      "note": "use A as B 表示拿 A 作 B；invitation 后接下一条的行动。",
-      "vocabs": [
-        {
-          "word": "uses that connection as an invitation",
-          "meaning": "借那层联系发出邀请",
-          "example": "The writer uses that connection as an invitation to reflect."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 366520,
-      "endMs": 368760,
-      "en": "to think about our place in a much larger system.",
-      "zh": "思考自己在一个更大系统中的位置。",
-      "note": "place 可比喻人所处的位置或角色；much 用来加强 larger。",
-      "vocabs": [
-        {
-          "word": "our place in a much larger system",
-          "meaning": "我们在一个大得多的系统中的位置",
-          "example": "The map helps us picture our place in a much larger system."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 368799,
-      "endMs": 373359,
-      "en": "It does not claim to settle what that connection means.",
-      "zh": "影片并没有声称能给这层联系的含义下定论。",
-      "note": "settle 在这里是让问题有定论；what 从句在动词后用陈述语序。",
-      "vocabs": [
-        {
-          "word": "settle what that connection means",
-          "meaning": "给那种联系的含义下定论",
-          "example": "The conversation did not settle what that connection means."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 373359,
-      "endMs": 377879,
-      "en": "The atoms and molecules in us have histories that reach beyond our individual lives.",
-      "zh": "组成我们的原子和分子，它们的来历远超我们个人的一生。",
-      "note": "reach beyond 表示时间范围超出；histories 指这些物质各自的经历或来历。",
-      "vocabs": [
-        {
-          "word": "histories that reach beyond our individual lives",
-          "meaning": "远超我们个人一生的来历",
-          "example": "The objects have histories that reach beyond our individual lives."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 377879,
-      "endMs": 379719,
-      "en": "Thinking about those histories can change how we see ourselves.",
-      "zh": "想一想这些来历，可能会改变我们看待自己的方式。",
-      "note": "can 只说明有这种可能，不代表每个人都会产生同样感受。",
-      "vocabs": [
-        {
-          "word": "can change how we see ourselves",
-          "meaning": "可能改变我们看待自己的方式",
-          "example": "A new perspective can change how we see ourselves."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 379719,
-      "endMs": 381879,
-      "en": "The film ends on that thought.",
-      "zh": "影片在这个念头上收尾。",
-      "note": "end on 后接收尾的想法、画面或语气；that 指上文的反思。",
-      "vocabs": [
-        {
-          "word": "ends on that thought",
-          "meaning": "以这一念头收尾",
-          "example": "The essay ends on that thought."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 381879,
-      "endMs": 383280,
-      "en": "Its closing message is about connection.",
-      "zh": "它最后想说的是「联系」。",
-      "note": "closing 在这里作定语，表示临结束时的；Its 回指影片。",
-      "vocabs": [
-        {
-          "word": "Its closing message",
-          "meaning": "它在结尾传达的信息",
-          "example": "Its closing message is deliberately brief."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 383280,
-      "endMs": 384840,
-      "en": "We belong to a larger physical world,",
-      "zh": "我们属于一个更大的物质世界，",
-      "note": "physical 仍指物质层面，不是在断言其他生命是否存在。",
-      "vocabs": [
-        {
-          "word": "a larger physical world",
-          "meaning": "一个更大的物质世界",
-          "example": "The course connects everyday observations to a larger physical world."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 384840,
-      "endMs": 386840,
-      "en": "even though the question of being alone remains a personal one.",
-      "zh": "但是否觉得孤单，仍然是个因人而异的问题。",
-      "note": "one 代替 question；personal 强调这不是每个人都必须有同一个答案的问题。",
-      "vocabs": [
-        {
-          "word": "remains a personal one",
-          "meaning": "仍是个个人问题",
-          "example": "For each participant, the question remains a personal one."
+          "word": "a nice thought",
+          "meaning": "美好的想法",
+          "example": "That's a nice thought."
         }
       ]
     }
