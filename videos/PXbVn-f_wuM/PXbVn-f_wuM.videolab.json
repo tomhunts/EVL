@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 7400,
+      "startMs": 740,
+      "endMs": 7440,
       "en": "Hey! Wake up! A.I. is rotting your brain. That's not an empty hook, but a real thing",
       "zh": "嘿！醒醒！AI 正在让你的大脑退化。这可不是为了吸引眼球随口一说，而是真有这么一回事……",
       "note": "hook 指抓住受众注意力的开场；「大脑退化」是创作者的警示性说法，不是对个人的诊断。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 7400,
-      "endMs": 13380,
+      "startMs": 7440,
+      "endMs": 13040,
       "en": "called cognitive atrophy. The loss of core skills like problem solving, critical thinking",
       "zh": "叫作「认知萎缩」，也就是解决问题、批判性思考……",
       "note": "atrophy 原可指组织萎缩，在这里指能力因缺乏练习而减弱；后面的短句在解释这个说法。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 13380,
-      "endMs": 19379,
+      "startMs": 13580,
+      "endMs": 19300,
       "en": "and even creativity. This is not only bad for you, but catastrophic for progress and",
       "zh": "甚至创造力等核心能力的减退。这不仅对你不利，还可能严重损害整个社会的进步……",
       "note": "not only ... but ... 把个人和社会影响连在一起；灾难性的后果是旁白的评价。",
@@ -51,7 +51,7 @@
     },
     {
       "id": 4,
-      "startMs": 19379,
+      "startMs": 19300,
       "endMs": 24320,
       "en": "innovation for our whole society. When we offload all mental work to these tools and",
       "zh": "和创新。当我们把所有动脑的活都交给这些工具，而且……",
@@ -67,10 +67,10 @@
     {
       "id": 5,
       "startMs": 24320,
-      "endMs": 28679,
-      "en": "stop questioning what they spit out, we stop being curious about the world around",
+      "endMs": 28880,
+      "en": "stop questioning what they spit out, we stop being curious about the world around us.",
       "zh": "不再质疑它们吐出来的东西，我们也就不再对周围的世界好奇。",
-      "note": "口语中可指程序迅速生成结果，带一点轻蔑；英文在 around 后截断，中文按上下文译为「周围」。",
+      "note": "spit out 本义是吐出；这里形容工具迅速产出结果，带一点轻蔑。the world around us 是我们周围的世界。",
       "vocabs": [
         {
           "word": "spit out",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 29440,
-      "endMs": 35640,
+      "startMs": 28880,
+      "endMs": 35360,
       "en": "Human ingenuity gets lost, creativity will decrease and we may lose what makes us human",
       "zh": "人的才智会逐渐流失，创造力会减弱，而我们可能失去那些让我们之所以为人的……",
       "note": "ingenuity 特别强调想出巧妙办法的能力；may 为旁白的推演保留不确定性。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 35640,
-      "endMs": 41679,
+      "startMs": 35360,
+      "endMs": 41680,
       "en": "in our core. Today, the number of A.I. written articles online is approaching the number",
       "zh": "核心特质。如今，网上 AI 写的文章数量正接近……",
       "note": "approach 可指接近某个数值；number 后的限定信息在下一条。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 41679,
-      "endMs": 48679,
+      "startMs": 41680,
+      "endMs": 48160,
       "en": "written by humans. Last year, hundreds of A.I. slop channels had over 40 billion views.",
       "zh": "人写的文章数量。去年，有数百个发布低质量 AI 内容的频道，播放量超过 400 亿次。",
       "note": "views 是观看次数，不是独立观众人数；数字和频道分类按影片说法转述。",
@@ -126,10 +126,10 @@
     },
     {
       "id": 9,
-      "startMs": 48679,
-      "endMs": 54960,
+      "startMs": 48340,
+      "endMs": 55000,
       "en": "That's 10 times 13 years of Kurzgesagt and it's likely even worse today. We",
-      "zh": "据他们说，这是 Kurzgesagt 十三年来总播放量的十倍，而如今情况可能更严重。我们……",
+      "zh": "这是 Kurzgesagt 十三年来总播放量的十倍，而且今天的情况很可能更糟。我们……",
       "note": "likely 让比较保持推测性；十三年是这里的比较跨度，不等于观看数据已独立核实。",
       "vocabs": [
         {
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 55039,
-      "endMs": 61439,
+      "startMs": 55000,
+      "endMs": 60620,
       "en": "can't even measure this anymore since detecting A.I. content with certainty has become impossible.",
-      "zh": "现在甚至都没法再统计，因为要确定一段内容是 AI 生成的，已经变得几乎不可能。",
+      "zh": "甚至再也没法衡量，因为确定内容是 AI 生成的，已经变得不可能。",
       "note": "该短语限定识别的把握程度；「不可能」是创作者对可靠统计难度的说法。",
       "vocabs": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 61439,
-      "endMs": 65439,
+      "startMs": 61360,
+      "endMs": 65420,
       "en": "It's harder and harder to compete with the massive wave of A.I. slop uploaded every",
       "zh": "每天上传的低质量 AI 内容铺天盖地，要在这股浪潮中竞争越来越难。",
       "note": "wave 比喻大量内容集中涌现；uploaded 是修饰前面内容的过去分词。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 65439,
-      "endMs": 71920,
+      "startMs": 65420,
+      "endMs": 71940,
       "en": "day and human creators across all platforms are struggling tremendously. But that will",
       "zh": "各个平台上，真人创作者都在苦苦支撑。但这……",
       "note": "tremendously 加强困难程度；But 引出下条的态度反转。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 71920,
-      "endMs": 77799,
+      "startMs": 71940,
+      "endMs": 77960,
       "en": "not stop us. Our mission at Kurzgesagt is to spark curiosity and encourage a",
       "zh": "不会阻止我们。Kurzgesagt 的使命是激发好奇心，并鼓励大家形成一种……",
       "note": "spark 本义是点燃，引申为引起兴趣或思考；and 后接另一项目标。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 77799,
-      "endMs": 83299,
+      "startMs": 78980,
+      "endMs": 83340,
       "en": "science-based, humanist and optimistic world view. That's the reason we don't",
       "zh": "以科学为基础、重视人的福祉、对未来乐观的世界观。这就是我们为什么不……",
       "note": "与 humanist 和 optimistic 并列修饰 world view；humanist 在这里是价值立场。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 83299,
-      "endMs": 87700,
+      "startMs": 83340,
+      "endMs": 87680,
       "en": "stop talking about topics important to us, investing the time and effort to",
       "zh": "停止讨论我们看重的话题，也持续投入时间和精力去……",
       "note": "invest 不只用于金钱；这里列举投入创作的资源。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 87700,
-      "endMs": 92780,
+      "startMs": 87680,
+      "endMs": 92760,
       "en": "research, illustrate and animate them to upload science videos for free and for",
       "zh": "做研究、画插图、制作动画，好把科学视频免费上传，供……",
       "note": "for free 说明不向观看者收费，并不表示制作过程不用花钱。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 92780,
-      "endMs": 98060,
+      "startMs": 92760,
+      "endMs": 98020,
       "en": "everyone. We live for that, but it's not easy to stay afloat. Sponsors and",
       "zh": "所有人观看。这就是我们的热爱，但要维持运转并不容易。仅靠赞助和……",
       "note": "本义是浮在水面上；这里比喻在财务上继续运营。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 98060,
-      "endMs": 104179,
+      "startMs": 98020,
+      "endMs": 104180,
       "en": "ads alone do not fund us. Animated videos are very expensive. That's why we",
       "zh": "广告收入，我们撑不下去。做动画视频很贵。所以，如果没有你们……",
       "note": "alone 是「仅仅」，与前条 sponsor 合读；资金状况来自工作室自述。",
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 104179,
-      "endMs": 108780,
+      "startMs": 104180,
+      "endMs": 108760,
       "en": "could never do all of this without you. For the last 10 years, the",
       "zh": "我们不可能做到这一切。过去十年里……",
       "note": "could never ... without ... 强调受众支持对工作室的重要性。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 108780,
-      "endMs": 113060,
+      "startMs": 109380,
+      "endMs": 113040,
       "en": "Kurzgesagt shop became the most important source of income. You can join",
       "zh": "Kurzgesagt 的商店成了最重要的收入来源。你也可以加入……",
       "note": "source 强调钱从哪里来；此处是工作室对商店作用的自述。",
@@ -306,11 +306,11 @@
     },
     {
       "id": 21,
-      "startMs": 113060,
+      "startMs": 113040,
       "endMs": 118500,
       "en": "our cause and get something valuable, science-y and pretty in return. The",
       "zh": "支持我们的事业，同时换来有价值、有科学趣味又好看的东西。",
-      "note": "return 在这里不是退货；science-y 是带口语色彩的「有点科学范儿」。",
+      "note": "in return 表示作为回报；science-y 是带口语色彩的「有点科学范儿」。此处是原视频发布时的产品口播。",
       "vocabs": [
         {
           "word": "in return",
@@ -322,9 +322,9 @@
     {
       "id": 22,
       "startMs": 118500,
-      "endMs": 123020,
+      "endMs": 123060,
       "en": "human-era calendar sales take the biggest part. It pays a huge chunk of",
-      "zh": "其中占比最大的是「人类纪元」日历的销售。据工作室说，它承担了……",
+      "zh": "「人类纪元」日历的销售占比最大。它承担了……",
       "note": "chunk 可指一大块，也可指预算或收入中的一大部分；这里没有给具体比例。",
       "vocabs": [
         {
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 123020,
-      "endMs": 126939,
+      "startMs": 123060,
+      "endMs": 126980,
       "en": "our team's salary, allows us to plan for next year and provides training",
       "zh": "团队工资的很大一部分，还让我们能安排下一年的工作，并提供培训……",
       "note": "allow somebody to do 表让某人可以做某事；下条补齐培训机会的目的。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 126939,
-      "endMs": 131659,
+      "startMs": 126980,
+      "endMs": 131700,
       "en": "opportunities to improve with every video we make. In a nutshell, every year",
       "zh": "机会，让我们每做一支视频都能进步。简而言之，每年……",
       "note": "是引出总结的习语，也呼应 Kurzgesagt 的英文品牌表达。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 131659,
-      "endMs": 135476,
+      "startMs": 132160,
+      "endMs": 134000,
       "en": "this calendar saves our ass.",
       "zh": "都是这本日历救了我们。",
       "note": "很口语且略粗俗；是团队夸张概括产品收入的重要性。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 135476,
-      "endMs": 139395,
+      "startMs": 135140,
+      "endMs": 138900,
       "en": "but it's also a passion project that celebrates all of humanity.",
       "zh": "但它也是我们倾注热情的作品，向全人类致意。",
       "note": "不只是商业产品，passion project 强调创作者的个人投入。",
@@ -396,8 +396,8 @@
     },
     {
       "id": 27,
-      "startMs": 139395,
-      "endMs": 142916,
+      "startMs": 139560,
+      "endMs": 142660,
       "en": "We reframe time itself by starting 12,000 years ago",
       "zh": "我们用另一种方式来理解时间：把起点放到一万两千年前，",
       "note": "reframe 是换一套视角；itself 强调连时间的框架都重设了。",
@@ -411,8 +411,8 @@
     },
     {
       "id": 28,
-      "startMs": 142916,
-      "endMs": 146755,
+      "startMs": 143100,
+      "endMs": 145920,
       "en": "instead of 2000, at the dawn of civilization.",
       "zh": "以文明初现为起点，而不是距今约两千年前。",
       "note": "dawn 从「黎明」引申为某个时代的开端；这里说的是纪年起点，不是公元 2000 年。",
@@ -426,8 +426,8 @@
     },
     {
       "id": 29,
-      "startMs": 146755,
-      "endMs": 150995,
+      "startMs": 145920,
+      "endMs": 150700,
       "en": "The calendar on your wall pays actual humans who debate topics,",
       "zh": "你挂在墙上的这本日历，能为真人创作者提供报酬。他们讨论选题、",
       "note": "calendar pays 是借商品指销售收入；这是团队对资金用途的说明。",
@@ -441,8 +441,8 @@
     },
     {
       "id": 30,
-      "startMs": 150995,
-      "endMs": 156355,
+      "startMs": 151080,
+      "endMs": 156360,
       "en": "research, find compositions, recolor and pour endless love into every little",
       "zh": "做研究、找构图、反复调色，把心血倾注在每一个小……",
       "note": "pour 本指倾倒，用来形容大量投入情感；后面连接 every little detail。",
@@ -456,8 +456,8 @@
     },
     {
       "id": 31,
-      "startMs": 156355,
-      "endMs": 159956,
+      "startMs": 156360,
+      "endMs": 159700,
       "en": "detail. Full of passion and dedication, AI",
       "zh": "细节里。这里面满是 AI……",
       "note": "passion 偏重情感，dedication 强调持续付出；第 32 条接完有关 AI 的定语。",
@@ -471,8 +471,8 @@
     },
     {
       "id": 32,
-      "startMs": 159956,
-      "endMs": 163956,
+      "startMs": 160360,
+      "endMs": 163980,
       "en": "can't imitate. This time our calendar explores the",
       "zh": "无法模仿的热情和投入。这一回，我们的日历探索的是……",
       "note": "转入本次日历的主题；前半句 can't imitate 是团队的观点。",
@@ -486,8 +486,8 @@
     },
     {
       "id": 33,
-      "startMs": 164035,
-      "endMs": 168835,
+      "startMs": 163980,
+      "endMs": 168260,
       "en": "dark tales and legends that helped us make sense of the world before science.",
       "zh": "在科学出现之前，曾帮助人们理解世界的那些幽暗故事与传说。",
       "note": "make sense of 是努力理解某事，区别于 单独使用的 make sense，即「说得通」。",
@@ -501,8 +501,8 @@
     },
     {
       "id": 34,
-      "startMs": 168835,
-      "endMs": 173716,
+      "startMs": 168580,
+      "endMs": 173260,
       "en": "These are stories about human curiosity and humans who kept asking questions.",
       "zh": "这些故事讲的是人的好奇心，以及那些不断提问的人。",
       "note": "keep 后接动名词，kept 表过去持续或反复做某事。",
@@ -516,8 +516,8 @@
     },
     {
       "id": 35,
-      "startMs": 173716,
-      "endMs": 176756,
+      "startMs": 173260,
+      "endMs": 176540,
       "en": "Each month takes you on a journey through forgotten worlds",
       "zh": "每个月都带你踏上旅程，穿越被遗忘的世界，",
       "note": "日历不能真的带人远行，这里用旅程比喻阅读和想象。",
@@ -531,8 +531,8 @@
     },
     {
       "id": 36,
-      "startMs": 176756,
-      "endMs": 181076,
+      "startMs": 176540,
+      "endMs": 180960,
       "en": "and human imagination. Dive into 12 magical artworks",
       "zh": "走进人类的想象。来看看这十二幅充满奇幻色彩的艺术作品，",
       "note": "dive 本指跳入水中；这里是宣传口吻，以比喻邀请观众细看。",
@@ -546,8 +546,8 @@
     },
     {
       "id": 37,
-      "startMs": 181076,
-      "endMs": 185316,
+      "startMs": 180960,
+      "endMs": 185320,
       "en": "like the taming of volcanoes, learn about mythical creatures that stem from",
       "zh": "比如驯服火山的故事，还可以了解那些源于……",
       "note": "这里跟在 mythical creatures 后的 that 从句交代这些传说形象可能从何而来。",
@@ -561,8 +561,8 @@
     },
     {
       "id": 38,
-      "startMs": 185316,
-      "endMs": 189236,
+      "startMs": 185320,
+      "endMs": 189220,
       "en": "early fossil finds, and many more legends. AI could",
       "zh": "早期化石发现的神话生物，以及更多传说。AI 那可真是……",
       "note": "finds 在这里是名词，泛指发现的化石或相关发现。",
@@ -576,8 +576,8 @@
     },
     {
       "id": 39,
-      "startMs": 189236,
-      "endMs": 193235,
+      "startMs": 189220,
+      "endMs": 192340,
       "en": "literally never! From the entire team at Kurzgesagt,",
       "zh": "绝对做不到！Kurzgesagt 全体团队在此……",
       "note": "could literally never 是省略式夸张，承接前文制作内容；这不是技术测试结论。",
@@ -591,8 +591,8 @@
     },
     {
       "id": 40,
-      "startMs": 193235,
-      "endMs": 197796,
+      "startMs": 193380,
+      "endMs": 197160,
       "en": "thank you for your support and for choosing human art and passion.",
       "zh": "感谢你们的支持，也感谢你们选择由人创作、饱含热情的艺术。",
       "note": "for 同时统领 your support 和 choosing，先感谢支持，再感谢观众的选择。",
