@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 8000,
+      "endMs": 7460,
       "en": "Here in the Kurzgesagt labs, we test very important ideas to see what happens when you blow things up or play with black holes.",
       "zh": "在虚构的 Kurzgesagt 实验室里，我们拿爆炸和黑洞做思想实验，检验一些“非常重要”的点子。",
       "note": "very important 带调侃语气；这是为科普设计的虚构实验室，不是操作说明。",
@@ -22,7 +22,7 @@
     {
       "id": 2,
       "startMs": 8000,
-      "endMs": 12000,
+      "endMs": 11700,
       "en": "Many of you suggested that we look into an idea that sounds reasonable.",
       "zh": "很多观众建议我们研究一个听上去颇有道理的点子。",
       "note": "look into 表进一步调查，不是字面朝里面看。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 12000,
-      "endMs": 15000,
+      "startMs": 12380,
+      "endMs": 14620,
       "en": "Shooting nuclear waste into space.",
       "zh": "把核废料送进太空。",
       "note": "into 表从外面进入某个空间；此处只是提出影片要审视的政策设想。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 15000,
-      "endMs": 21000,
+      "startMs": 15260,
+      "endMs": 20680,
       "en": "It's one of those concepts that seems like an easy fix for one of the main problems with nuclear energy.",
       "zh": "乍看之下，它像是核能一大难题的简单解法。",
       "note": "fix 作名词常指办法或修补方案；seems like 表示初看如此，并不保证可行。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 21000,
-      "endMs": 25000,
+      "startMs": 21200,
+      "endMs": 25020,
       "en": "But it turns out this idea is not just bad, but horribly bad.",
       "zh": "但后来一想，这点子不只是差，简直糟透了。",
       "note": "not just A, but B 用后项加强前项；horribly 在这里是程度副词。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 25000,
-      "endMs": 28000,
+      "startMs": 25500,
+      "endMs": 27500,
       "en": "And it gets worse the longer you think about it.",
       "zh": "而且越想，越觉得不靠谱。",
       "note": "搭配 gets worse 表随思考时间而增加的负面判断；the longer 可以译成“越久”。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 28000,
-      "endMs": 30000,
+      "startMs": 27980,
+      "endMs": 28640,
       "en": "Why is that?",
       "zh": "为什么呢？",
       "note": "that 回指前面整个判断；简短问题用来引出解释。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 37000,
-      "endMs": 40000,
+      "startMs": 37180,
+      "endMs": 38920,
       "en": "What is nuclear waste?",
       "zh": "什么是核废料？",
       "note": "waste 此处通常是不可数名词；分类还需看所采用的监管体系。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 40000,
-      "endMs": 45000,
+      "startMs": 39780,
+      "endMs": 44580,
       "en": "Nuclear waste is a fuzzy term and comes in categories which vary from country to country.",
       "zh": "“核废料”的定义不算一刀切，各国的分类也不一样。",
       "note": "vary from A to A 表不同单位之间有差异，不必把每个单位的规则列出来。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 45000,
-      "endMs": 48000,
+      "startMs": 45140,
+      "endMs": 47300,
       "en": "But in general, there are three broad levels.",
       "zh": "不过大体上，可以分成三个广义等级。",
       "note": "broad 表分类粗略、范围宽；片中分法不等于所有国家都采用完全相同的标准。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 48000,
-      "endMs": 58000,
+      "startMs": 48160,
+      "endMs": 57340,
       "en": "90% is low-level nuclear waste, tools, gloves or trash used at a nuclear facility that could be weakly contaminated with some short-lived radioactivity.",
       "zh": "按影片的估算，约九成属于低放废物，例如核设施用过的工具、手套或垃圾，可能带有少量较快衰减的放射性污染。",
       "note": "short-lived 要结合所涉核素理解；90% 为片内粗略比例，不表示任何给定物件都属于低放类别。",
@@ -171,23 +171,23 @@
     },
     {
       "id": 12,
-      "startMs": 58000,
-      "endMs": 61000,
-      "en": "[Safety clarification] Low-level radioactive waste still needs regulated handling and disposal.",
-      "zh": "【安全说明】低放射性废物仍需按规定处理和处置。",
-      "note": "regulated 表必须符合主管机构的规则；still 反驳“等级低就能随意处理”的误解。",
+      "startMs": 57340,
+      "endMs": 60800,
+      "en": "This stuff is generally safe for normal disposal.",
+      "zh": "这类东西通常可以安全地按常规方式处置。",
+      "note": "这是原片的通俗说法；低放射性废物仍须由合格人员依据适用法规分类处理，不能直接视为普通生活垃圾。",
       "vocabs": [
         {
-          "word": "regulated handling and disposal",
-          "meaning": "受监管的处理和处置",
-          "example": "The policy briefing distinguishes ordinary recycling from regulated handling and disposal."
+          "word": "normal disposal",
+          "meaning": "常规处置",
+          "example": "Normal disposal rules depend on the type of material."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 61000,
-      "endMs": 71000,
+      "startMs": 61780,
+      "endMs": 70300,
       "en": "7% is intermediate-level nuclear waste, mostly materials that have been in close proximity to a reactor core long enough to become dangerously radioactive.",
       "zh": "影片还估计，约 7% 属于中放废物，主要包括因长期接近反应堆堆芯而产生较高放射性的材料。",
       "note": "in close proximity to 是较正式的“接近”；片中例子不是中放废物的普遍判定标准。",
@@ -201,23 +201,23 @@
     },
     {
       "id": 14,
-      "startMs": 71000,
-      "endMs": 78000,
-      "en": "Approved treatment and disposal depend on the waste classification and local regulations.",
-      "zh": "获准的处理和处置安排，由废物类别和当地规定决定。",
-      "note": "depend on 引出影响条件；Approved 指受到相应监管批准，不是在推荐某种处理方式。",
+      "startMs": 70780,
+      "endMs": 77420,
+      "en": "With proper handling, it's either safely buried or melted down and mixed into glass or concrete and stored deep underground.",
+      "zh": "经过妥善处理，这类废物要么安全地掩埋，要么熔融后混入玻璃或混凝土，并储存在地下深处。",
+      "note": "either...or... 表示两种选项；原片仅概括受监管的工业处置方式，并非自行处理指南。",
       "vocabs": [
         {
-          "word": "depend on the waste classification",
-          "meaning": "取决于废物的分类",
-          "example": "The storage labels depend on the waste classification shown in the museum display."
+          "word": "With proper handling",
+          "meaning": "经过妥善处理",
+          "example": "With proper handling, the samples remain intact."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 78000,
-      "endMs": 83000,
+      "startMs": 78320,
+      "endMs": 83200,
       "en": "So 97% of nuclear waste is similar to toxic byproducts from other industries.",
       "zh": "所以按影片的类比，约 97% 的核废料，某些方面像其他行业的有害副产物。",
       "note": "byproduct 指主产品之外一同产生的东西；similar 是类比风险管理问题，不是说各类危害与规定相同。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 83000,
-      "endMs": 86000,
+      "startMs": 83640,
+      "endMs": 85520,
       "en": "Not great, not terrible.",
       "zh": "谈不上好，也不算最糟。",
       "note": "两个省略主语的形容词片段形成口语对照；是旁白简评，不是风险评估。",
@@ -247,7 +247,7 @@
     {
       "id": 17,
       "startMs": 86000,
-      "endMs": 88000,
+      "endMs": 86800,
       "en": "We can handle it.",
       "zh": "这类问题有办法应对。",
       "note": "handle 可泛指应对，不是说个人可以接触或处置废料；接上文，只谈制度层面的处理能力。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 88000,
-      "endMs": 91000,
+      "startMs": 87500,
+      "endMs": 90880,
       "en": "The remaining 3% is where our problems begin.",
       "zh": "片中所说剩下的约 3%，才是难题真正开始的地方。",
       "note": "remaining 是前置形容成分；与之前的比例配套使用，取决于分类和统计口径。",
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 91000,
-      "endMs": 97000,
+      "startMs": 91760,
+      "endMs": 97080,
       "en": "High-level nuclear waste is very concentrated spent fuel taken out of a reactor core.",
       "zh": "影片重点讲的高放废物，是从反应堆中卸出的高放射性乏燃料。",
       "note": "spent 在此表示已经使用过，不是完全不含可用物质；监管分类里高放废物并非总只指乏燃料一种。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 97000,
-      "endMs": 103000,
+      "startMs": 97800,
+      "endMs": 102820,
       "en": "Formerly uranium, it's now made of various dangerous and often highly radioactive elements.",
       "zh": "它原先是铀燃料，用过以后含有各种元素，其中有些危险且放射性很强。",
       "note": "highly 修饰 radioactive；影片说的是用后组成变化，并非原有的铀全部消失，也不是生产说明。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 103000,
-      "endMs": 108000,
+      "startMs": 103540,
+      "endMs": 107820,
       "en": "As a bonus, it's also incredibly hot and not easy to handle at all.",
       "zh": "更麻烦的是，它还会产生大量热，很难处置。",
       "note": "at all 加强否定；as a bonus 在原文是反讽，并非处理办法。",
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 108000,
-      "endMs": 111000,
+      "startMs": 108220,
+      "endMs": 110460,
       "en": "This is what we want to shoot into space.",
       "zh": "片中想要送上太空的，就是这一类。",
       "note": "shoot 在这里是很随意的“送上太空”，回指高放废物；这是讨论中的设想。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 111000,
-      "endMs": 119000,
+      "startMs": 111220,
+      "endMs": 118760,
       "en": "All in all, around 440 active nuclear reactors create about 11,000 tons of high-level nuclear waste each year.",
       "zh": "按影片当时的估算，约 440 座运行中的反应堆，每年产生约 1.1 万吨这类高放废物。",
       "note": "around 表近似；机组数和年产量均为原片历史口径，不是当前核实的数据。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 119000,
-      "endMs": 125000,
+      "startMs": 119300,
+      "endMs": 124520,
       "en": "Since 1954, we've accumulated 400,000 tons of dangerous radioactive waste.",
       "zh": "影片还说，自 1954 年以来，累积的危险放射性废物约有 40 万吨。",
       "note": "现在完成时表示截至叙述时的累计；原片在乏燃料与更宽泛的放射性废物表述之间切换，不应把吨数直接互换。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 125000,
-      "endMs": 130000,
+      "startMs": 125180,
+      "endMs": 129920,
       "en": "Most countries are dealing with it by not dealing with it and kicking the can towards the future.",
       "zh": "按旁白的批评，多数国家应对的办法，是先不彻底解决，把难题留给未来。",
       "note": "这是 kick the can down the road 的变体，指拖延而非解决；对各国做法是影片评论，并非现行政策综述。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 130000,
-      "endMs": 133000,
+      "startMs": 130700,
+      "endMs": 133060,
       "en": "Great, so let's launch it into space.",
       "zh": "行啊，那就送进太空好了。",
       "note": "let's 后接动词原形；这里是故意装作有简单解法的过渡，并不建议执行。",
@@ -396,8 +396,8 @@
     },
     {
       "id": 27,
-      "startMs": 133000,
-      "endMs": 142000,
+      "startMs": 133960,
+      "endMs": 141640,
       "en": "According to scientists, space is big and nobody lives there, so it seems perfect for yeeting away this mess.",
       "zh": "按旁白的玩笑说法，太空又大又没人住，好像正适合把这堆麻烦扔掉。",
       "note": "yeet 是网络口语，强调用力或随手扔开；旁白在讽刺“扔出去就没事”的想法。",
@@ -411,8 +411,8 @@
     },
     {
       "id": 28,
-      "startMs": 142000,
-      "endMs": 145000,
+      "startMs": 142100,
+      "endMs": 144560,
       "en": "There are a few tiny problems though.",
       "zh": "不过嘛，有几个“小问题”。",
       "note": "tiny 表很小，这里是反讽，用轻描淡写预告后面更大的困难。",
@@ -426,8 +426,8 @@
     },
     {
       "id": 29,
-      "startMs": 145000,
-      "endMs": 149000,
+      "startMs": 145720,
+      "endMs": 147760,
       "en": "Problem one, stuff ain't cheap.",
       "zh": "第一，这玩意儿可不便宜。",
       "note": "ain't 是非正式口语，在此相当于 isn't；stuff 泛指准备发射和运输所需的东西或成本。",
@@ -441,8 +441,8 @@
     },
     {
       "id": 30,
-      "startMs": 149000,
-      "endMs": 154000,
+      "startMs": 149220,
+      "endMs": 153760,
       "en": "Even though spaceflight is getting more affordable, it's still extremely expensive.",
       "zh": "虽然航天飞行越来越便宜，但代价依然极高。",
       "note": "getting 加比较级写变化趋势；Even though 写让步，可负担性有所提高不等于已经便宜。",
@@ -456,10 +456,10 @@
     },
     {
       "id": 31,
-      "startMs": 155000,
-      "endMs": 159799,
-      "en": "something into low Earth orbit costs on average about $4,000 per kilogram.",
-      "zh": "把物品送上近地轨道，按当时的估算，平均每公斤约需4000美元。",
+      "startMs": 154640,
+      "endMs": 159780,
+      "en": "Just to get something into low Earth orbit costs on average about $4,000 per kilogram.",
+      "zh": "光是把物品送入近地轨道，平均每千克就要花约4000美元。",
       "note": "on average 提示这不是每次发射的实际报价；此处沿用影片当时的成本假设。",
       "vocabs": [
         {
@@ -471,8 +471,8 @@
     },
     {
       "id": 32,
-      "startMs": 160440,
-      "endMs": 167080,
+      "startMs": 160620,
+      "endMs": 166980,
       "en": "Putting that into perspective, it costs about $1,600 to mine, separate and fabricate one kilogram",
       "zh": "对照一下：从原料开采到制造，按影片当时的估算，总成本约为1600美元一公斤，",
       "note": "分词短语在此用来引出比较基准；数字是影片给出的历史成本估算。",
@@ -486,8 +486,8 @@
     },
     {
       "id": 33,
-      "startMs": 167080,
-      "endMs": 173000,
+      "startMs": 166980,
+      "endMs": 172700,
       "en": "of nuclear fuel, so launching waste into space has suddenly made nuclear fuel for reactors",
       "zh": "说的是核燃料。这样一来，如果把废料发射到太空，反应堆所用核燃料的总成本就会",
       "note": "make 加宾语再接形容词，表示使某物变得怎样；所需形容词在下一条。",
@@ -501,8 +501,8 @@
     },
     {
       "id": 34,
-      "startMs": 173000,
-      "endMs": 177879,
+      "startMs": 172700,
+      "endMs": 178020,
       "en": "way more expensive and greatly increased the cost of the electricity they produce.",
       "zh": "贵得多，发电的成本也会大幅上升。",
       "note": "way 在口语中加强比较级；这里说的是加上设想处置费用后的成本，不是当前电价。",
@@ -516,8 +516,8 @@
     },
     {
       "id": 35,
-      "startMs": 178519,
-      "endMs": 184440,
+      "startMs": 178720,
+      "endMs": 184520,
       "en": "To launch one reactor's worth of nuclear waste would cost at least $100 million per year.",
       "zh": "把一座反应堆产生的核废料送上太空，每年至少要花一亿美元。",
       "note": "给出下限。这一条的估算单位是一座反应堆；一座电站可有多座反应堆。",
@@ -531,7 +531,7 @@
     },
     {
       "id": 36,
-      "startMs": 185160,
+      "startMs": 185080,
       "endMs": 190600,
       "en": "To deal with all the 440 operational nuclear power plants' high-level nuclear waste would cost",
       "zh": "如果要处理片中所说的440座在运核电站所产生的高放射性核废料，",
@@ -547,7 +547,7 @@
     {
       "id": 37,
       "startMs": 190600,
-      "endMs": 196840,
+      "endMs": 196900,
       "en": "some $44 billion per year for space launch before packaging, transport and security costs are added.",
       "zh": "仅发射每年估计就要440亿美元，还没算包装、运输和安保。",
       "note": "before 引出被动从句，列出尚未计入费用的部分。",
@@ -561,7 +561,7 @@
     },
     {
       "id": 38,
-      "startMs": 197719,
+      "startMs": 197400,
       "endMs": 202600,
       "en": "Okay, let's pretend we don't care. Currently, we couldn't shoot all the nuclear waste into",
       "zh": "好，就算我们不在乎花多少钱。按影片当时的情况，我们也不可能把所有核废料送上",
@@ -577,7 +577,7 @@
     {
       "id": 39,
       "startMs": 202600,
-      "endMs": 210439,
+      "endMs": 210100,
       "en": "space even if we wanted to. There just aren't enough rockets. In 2021, we saw a record 135",
       "zh": "太空，就算我们想也做不到，因为根本没那么多火箭。2021年的发射次数创下纪录，达到135次。",
       "note": "to 后省略前面提过的动作；2021年的数字是历史记录，不是当前发射水平。",
@@ -591,8 +591,8 @@
     },
     {
       "id": 40,
-      "startMs": 210439,
-      "endMs": 215719,
+      "startMs": 210100,
+      "endMs": 215720,
       "en": "launches into space. If we repurposed each of those rockets and filled them all with nuclear",
       "zh": "如果把那一年每枚火箭都改作他用，全部用来运送核",
       "note": "repurpose 强调赋予不同于原设计的用途；本句是假设全部运力都转用的极端对照。",
@@ -606,8 +606,8 @@
     },
     {
       "id": 41,
-      "startMs": 215719,
-      "endMs": 219799,
+      "startMs": 215720,
+      "endMs": 219780,
       "en": "waste, the total amount that could be lifted into a low Earth orbit, which is the closest",
       "zh": "废料，那么能送进近地轨道，也就是大气层上方最靠近地球的这一区域的总量，",
       "note": "amount 常指不可数物质的量；句子主语延续到下一条的数量。",
@@ -621,8 +621,8 @@
     },
     {
       "id": 42,
-      "startMs": 219799,
-      "endMs": 226280,
+      "startMs": 219780,
+      "endMs": 226320,
       "en": "orbit above the atmosphere, is nearly 800 tons. We'd need at least 14 times more rockets to",
       "zh": "也只有近800吨。按影片的估计，至少要有约14倍的发射运力，才能",
       "note": "nearly 表示接近、尚未达到上限；这里是影片基于那一年的发射假设推算的。",
@@ -636,8 +636,8 @@
     },
     {
       "id": 43,
-      "startMs": 226280,
-      "endMs": 230759,
+      "startMs": 226320,
+      "endMs": 230800,
       "en": "handle just today's nuclear waste, let alone get rid of the hundreds of thousands of tons",
       "zh": "处理当时新产生的废料，更别说暂存中的数十万吨",
       "note": "用来从已经难以做到的一件事推进到难度更高的一件事。",
@@ -651,8 +651,8 @@
     },
     {
       "id": 44,
-      "startMs": 230759,
-      "endMs": 236200,
+      "startMs": 230800,
+      "endMs": 236280,
       "en": "in temporary storage. We would need to create entire new space industries to keep up with the",
       "zh": "废料了。要跟上这种需求，我们得从头建立完整的新航天产业，",
       "note": "与需求搭配时，指供给能跟得上需求，下一条用 for 引出具体需求。",
@@ -666,8 +666,8 @@
     },
     {
       "id": 45,
-      "startMs": 236200,
-      "endMs": 244520,
+      "startMs": 236280,
+      "endMs": 244620,
       "en": "demand for giant toxic space trash trucks. And it gets worse. Problem two, space is hard.",
       "zh": "造出给有害废物用的巨型太空垃圾车。情况还会更糟。问题二：太空这一关不好过。",
       "note": "it 泛指前文的局面；此处是叙事转折，不是在介绍可行方案。",
@@ -681,8 +681,8 @@
     },
     {
       "id": 46,
-      "startMs": 245560,
-      "endMs": 249799,
+      "startMs": 245440,
+      "endMs": 249860,
       "en": "We only made the calculation for low Earth orbit, where we send most of our rockets and",
       "zh": "我们刚才只算了近地轨道，这是影片所说的大多数火箭和",
       "note": "make the calculation 是做一次具体的计算；此处回指前面的数量和成本估算。",
@@ -696,8 +696,8 @@
     },
     {
       "id": 47,
-      "startMs": 249799,
-      "endMs": 255159,
+      "startMs": 249860,
+      "endMs": 254940,
       "en": "satellites. Littering the space around Earth with thousands of casks of spent nuclear fuel",
       "zh": "卫星前往的区域。要是数以千计的乏燃料容器散落在地球周围，",
       "note": "around Earth 修饰 space；这里描述的是关于轨道环境的不可行设想。",
@@ -711,8 +711,8 @@
     },
     {
       "id": 48,
-      "startMs": 255159,
-      "endMs": 260920,
+      "startMs": 254940,
+      "endMs": 260700,
       "en": "would be a nightmare for space junk management and satellite collision avoidance. Worse still,",
       "zh": "那会给太空垃圾管理和防止卫星碰撞带来极大麻烦。更糟的是，",
       "note": "这个短语常放在句首，接着补充一个比前一项还严重的问题。",
@@ -726,10 +726,10 @@
     },
     {
       "id": 49,
-      "startMs": 260920,
-      "endMs": 265240,
-      "en": "at this altitude, there's still a little bit of atmosphere causing a tiny bit of drag,",
-      "zh": "这个高度仍有少量大气，会产生一点阻力，",
+      "startMs": 261180,
+      "endMs": 269280,
+      "en": "at this altitude, there's still a little bit of atmosphere causing a tiny bit of drag, so we might have nuclear waste raining down from space within just a few years.",
+      "zh": "这个高度仍有少量大气，会产生一点阻力，所以按影片这个假想场景，没准只过几年，核废料就可能从太空落回地面。",
       "note": "a tiny bit of 修饰不可数名词；drag 在这里指大气产生的阻力。",
       "vocabs": [
         {
@@ -741,22 +741,7 @@
     },
     {
       "id": 50,
-      "startMs": 265240,
-      "endMs": 269160,
-      "en": "so we might have nuclear waste raining down from space within just a few years.",
-      "zh": "所以按影片这个假想场景，没准只过几年，核废料就可能从太空落回地面。",
-      "note": "within 以结束时间为界；just 强调短，实际轨道衰减并无统一年限。",
-      "vocabs": [
-        {
-          "word": "within just a few years",
-          "meaning": "短短几年之内",
-          "example": "The saplings reached the fence within just a few years."
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "startMs": 269720,
+      "startMs": 269840,
       "endMs": 275480,
       "en": "Experts would call this a huge problem. Clearly, we have to launch our waste further.",
       "zh": "用专家的话讲，这可是个大问题。看来，按这套设想，废料还得送往更远处。",
@@ -770,12 +755,12 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 276040,
-      "endMs": 280760,
-      "en": "If we wanted to send it to perhaps the moon, we either need way more rockets,",
-      "zh": "假如目的是把废料送到月球，影片指出，要么得用多得多的火箭，",
-      "note": "用过去式设置假想情形，不一定指过去；either 引出的另一个选项接在下一条。",
+      "id": 51,
+      "startMs": 276200,
+      "endMs": 284680,
+      "en": "If we wanted to send it to perhaps the moon, we either need way more rockets, or we need to build much bigger ones, making it even more expensive.",
+      "zh": "假如目的是把废料送到月球，影片指出，要么得用多得多的火箭，要么得造大得多的火箭，成本还要再涨。",
+      "note": "用过去式设置假想情形，不一定指过去；either 引出的另一个选项接在后半句。",
       "vocabs": [
         {
           "word": "If we wanted to",
@@ -785,24 +770,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 280760,
-      "endMs": 284760,
-      "en": "or we need to build much bigger ones, making it even more expensive.",
-      "zh": "要么得造大得多的火箭，成本还要再涨。",
-      "note": "现在分词短语补充结果；even 加强比较级。",
-      "vocabs": [
-        {
-          "word": "making it even more expensive",
-          "meaning": "使成本进一步增加",
-          "example": "The extra luggage meant booking a taxi, making it even more expensive."
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "startMs": 285640,
-      "endMs": 291080,
+      "id": 52,
+      "startMs": 285540,
+      "endMs": 291120,
       "en": "A single Saturn V, the rocket used by the Apollo program, which cost around 1.5 billion",
       "zh": "阿波罗计划用过的土星五号，按影片采用的通胀调整口径，单次发射约花15亿",
       "note": "used by 是过去分词短语，修饰 the rocket；这里只是历史成本对照。",
@@ -815,9 +785,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 291160,
-      "endMs": 296040,
+      "id": 53,
+      "startMs": 291120,
+      "endMs": 296100,
       "en": "adjusted for inflation per launch, could get about 43.5 tons from the Earth to the moon.",
       "zh": "美元；从地球到月球的运力，影片估算约为43.5吨。",
       "note": "表示将不同时点的金额折算到统一口径；这里的历史成本和运力都不是现行报价。",
@@ -830,9 +800,9 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 297080,
-      "endMs": 302040,
+      "id": 54,
+      "startMs": 297240,
+      "endMs": 301780,
       "en": "So we'd need about 260 Saturn V rocket launches every year. And of course,",
       "zh": "这样算来，一年就得发射大约260次土星五号。当然，",
       "note": "every 后接单数 year；这是用退役火箭作单位的设想，不是实际发射计划。",
@@ -845,9 +815,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 302040,
-      "endMs": 307080,
+      "id": 55,
+      "startMs": 302440,
+      "endMs": 307200,
       "en": "using the moon as target practice for nuclear waste-tipped rockets kind of makes a huge mess.",
       "zh": "拿月球当核废料的堆放场，肯定会惹出一堆麻烦。",
       "note": "kind of 放在动词前口语化地缓和语气，与 huge 形成反差；影片这里在拿不可行的设想开玩笑。",
@@ -860,9 +830,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 308200,
-      "endMs": 309800,
+      "id": 56,
+      "startMs": 308000,
+      "endMs": 309940,
       "en": "So maybe don't aim for anything.",
       "zh": "那就也许哪儿都别送。",
       "note": "放在建议前可柔化语气，也可以像这里一样用来做带反讽的收尾。",
@@ -875,9 +845,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 310000,
-      "endMs": 313000,
+      "id": 57,
+      "startMs": 310460,
+      "endMs": 312660,
       "en": "Space is empty. Do we really need a target?",
       "zh": "太空空旷。我们真的需要指定目的地吗？",
       "note": "really 强调发问，也带有反问语气；target 在这段民用太空政策讨论里是设想中的目的地。",
@@ -890,9 +860,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 313000,
-      "endMs": 319000,
+      "id": 58,
+      "startMs": 313460,
+      "endMs": 318900,
       "en": "Shooting waste in any random direction is, you guessed it, also a bad idea.",
       "zh": "你猜到了，把废物随意往某个方向送，也不是个好主意。",
       "note": "这是解说里常见的插入语，用于揭晓一个听众可能已经预料到的答案。",
@@ -905,9 +875,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 319000,
-      "endMs": 324000,
+      "id": 59,
+      "startMs": 319620,
+      "endMs": 323760,
       "en": "Orbits are loops which means they have a tendency to come back to where they started.",
       "zh": "轨道可以是闭合的，也就是说，沿这类轨道运行的物体往往会回到原先的位置。",
       "note": "tendency 比 certainty 弱；影片说的“圈”是对闭合轨道的直观说明，并非所有太空运动都会回到起点。",
@@ -920,8 +890,8 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 324000,
+      "id": 60,
+      "startMs": 324720,
       "endMs": 329000,
       "en": "Put enough in the sky in random directions and you'll get one back eventually.",
       "zh": "按片中的设想，要是随意送出去的东西足够多，迟早可能有一个回来。",
@@ -935,11 +905,11 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 329000,
-      "endMs": 333000,
-      "en": "So we'd want to launch our nuclear waste deep into space,",
-      "zh": "照这个思路，我们就得把核废料送到深空，",
+      "id": 61,
+      "startMs": 329920,
+      "endMs": 336820,
+      "en": "So we'd want to launch our nuclear waste deep into space, which means we need even bigger rockets that would be even more expensive.",
+      "zh": "照这个思路，我们就得把核废料送到深空，也就需要更大的火箭，费用还会更高。",
       "note": "deep into 强调进入得远；we'd want to 是假设里要考虑的方向，不是行动倡议。",
       "vocabs": [
         {
@@ -950,24 +920,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 333000,
-      "endMs": 337000,
-      "en": "which means we need even bigger rockets that would be even more expensive.",
-      "zh": "也就需要更大的火箭，费用还会更高。",
-      "note": "even 加在比较级前，表示在原有差距上再进一步；费用高是原片的定性判断。",
-      "vocabs": [
-        {
-          "word": "even more expensive",
-          "meaning": "更加昂贵",
-          "example": "The larger room turned out to be even more expensive."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 338000,
-      "endMs": 340000,
+      "id": 62,
+      "startMs": 337600,
+      "endMs": 339920,
       "en": "Not that we would be completely safe then.",
       "zh": "不过，即便那样，也不代表我们就完全安全了。",
       "note": "Not that … 是口语中的补充限制语，用来防止听者从上文引申出过强的结论。",
@@ -980,11 +935,11 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 340000,
-      "endMs": 345000,
-      "en": "Earth might run into these interplanetary caskets at some time in the far future",
-      "zh": "在遥远未来的某个时候，地球或许会遇上这些装着废料的“行星际棺材”，",
+      "id": 63,
+      "startMs": 340640,
+      "endMs": 349060,
+      "en": "Earth might run into these interplanetary caskets at some time in the far future and experience a pretty meteor shower made from radioactive dust.",
+      "zh": "在遥远未来的某个时候，地球或许会遇上这些装着废料的“行星际棺材”，看到一场由放射性尘埃形成的、看似漂亮的流星雨。",
       "note": "some time 指未指定的某个时间；might 表示设想里的可能性，caskets 只是对容器的形象比喻。",
       "vocabs": [
         {
@@ -995,24 +950,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 345000,
-      "endMs": 350000,
-      "en": "and experience a pretty meteor shower made from radioactive dust.",
-      "zh": "看到一场由放射性尘埃形成的、看似漂亮的流星雨。",
-      "note": "made from 描述成分或原料；这里的流星雨是接续上一条的假想后果，不是天文预报。",
-      "vocabs": [
-        {
-          "word": "made from",
-          "meaning": "由……形成；由……制成",
-          "example": "The lamp shade is made from recycled paper."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 350000,
-      "endMs": 353000,
+      "id": 64,
+      "startMs": 349660,
+      "endMs": 352540,
       "en": "OK, how about we shoot it into the sun?",
       "zh": "那好，直接把它送进太阳怎么样？",
       "note": "how about 可用来试探性地提议；旁白在这里抛出问题供讨论，不是在给操作指令。",
@@ -1025,9 +965,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 353000,
-      "endMs": 357000,
+      "id": 65,
+      "startMs": 353620,
+      "endMs": 356500,
       "en": "Ironically, the sun is pretty hard to hit.",
       "zh": "讽刺的是，要让东西落入太阳其实挺难。",
       "note": "Ironically 在这里指出直觉与解释之间的反差，不必理解为在嘲讽某个人。",
@@ -1040,11 +980,11 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 357000,
-      "endMs": 362000,
-      "en": "While the sun has very strong gravity, everything on Earth is moving with respect to the sun,",
-      "zh": "虽然太阳的引力很强，但地球上的一切相对于太阳都在运动，",
+      "id": 66,
+      "startMs": 357360,
+      "endMs": 364080,
+      "en": "While the sun has very strong gravity, everything on Earth is moving with respect to the sun, including the rockets that we launch,",
+      "zh": "虽然太阳的引力很强，但地球上的一切相对于太阳都在运动，我们发射的火箭也在其中。",
       "note": "物理语境中用它指出参照对象；while 在本句表示让步，不是“在……期间”。",
       "vocabs": [
         {
@@ -1055,26 +995,11 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 362000,
-      "endMs": 364000,
-      "en": "including the rockets that we launch,",
-      "zh": "我们发射的火箭也在其中。",
-      "note": "including 把例子接到上一条的整体之中，提醒听众火箭也具有同样的初始运动背景。",
-      "vocabs": [
-        {
-          "word": "including the rockets",
-          "meaning": "包括那些火箭",
-          "example": "The poster shows the whole collection, including the rockets from the old exhibit."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 364000,
-      "endMs": 368000,
-      "en": "meaning a rocket would have to cancel out all the orbital motion it has around the sun",
-      "zh": "这意味着，按片中对直接落入太阳的简化解释，火箭原有的绕日运动要被抵消，",
+      "id": 67,
+      "startMs": 364440,
+      "endMs": 371180,
+      "en": "meaning a rocket would have to cancel out all the orbital motion it has around the sun so it can stop orbiting and fall in.",
+      "zh": "这意味着，按片中对直接落入太阳的简化解释，火箭原有的绕日运动要被抵消，这样它才会停止绕行，落进去。",
       "note": "orbital 是 orbit 的形容词。这里是直落设想的定性解释，不是关于所有绕日路径的通则。",
       "vocabs": [
         {
@@ -1085,26 +1010,11 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 368000,
-      "endMs": 371000,
-      "en": "so it can stop orbiting and fall in.",
-      "zh": "这样它才会停止绕行，落进去。",
-      "note": "stop 加动名词表示停止某项正在进行的动作；fall in 在这里承接前文，指在该假设中落向太阳。",
-      "vocabs": [
-        {
-          "word": "stop orbiting",
-          "meaning": "停止绕行",
-          "example": "In the cartoon, the toy planets stop orbiting when the music ends."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 371000,
-      "endMs": 376000,
-      "en": "Because of this, it's actually easier to launch a rocket entirely out of the solar system",
-      "zh": "所以按影片这个比较，把火箭完全送出太阳系，实际上还更容易，",
+      "id": 68,
+      "startMs": 371880,
+      "endMs": 378760,
+      "en": "Because of this, it's actually easier to launch a rocket entirely out of the solar system than it is to launch it into the sun.",
+      "zh": "所以按影片这个比较，把火箭完全送出太阳系，实际上还更容易，比把它直接送进太阳容易。",
       "note": "entirely 修饰 out of，强调不是只离开一部分或只移动一小段；比较依赖前文所说的直接落入设定。",
       "vocabs": [
         {
@@ -1115,26 +1025,11 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 376000,
-      "endMs": 379000,
-      "en": "than it is to launch it into the sun.",
-      "zh": "比把它直接送进太阳容易。",
-      "note": "than 从句接续前一条的 easier；it is to 补全比较的另一项，也可在口语里简化。",
-      "vocabs": [
-        {
-          "word": "than it is to",
-          "meaning": "比做……更……",
-          "example": "It's easier to start early than it is to catch up later."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 379000,
-      "endMs": 383000,
-      "en": "But to do either of these things we need even bigger rockets,",
-      "zh": "不过，要做这两件事中的任何一件，按影片的设想都需要更大的火箭，",
+      "id": 69,
+      "startMs": 378760,
+      "endMs": 385020,
+      "en": "But to do either of these things we need even bigger rockets, probably the biggest we've ever built.",
+      "zh": "不过，要做这两件事中的任何一件，按影片的设想都需要更大的火箭，没准得是我们造过的最大号。",
       "note": "either of 用于两者中的任意一个；these things 回指前两条并列的两种设想。",
       "vocabs": [
         {
@@ -1145,24 +1040,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 383000,
-      "endMs": 385000,
-      "en": "probably the biggest we've ever built.",
-      "zh": "没准得是我们造过的最大号。",
-      "note": "最高级后接现在完成时，表示截至说话时的经验范围；probably 仍是影片的估计。",
-      "vocabs": [
-        {
-          "word": "the biggest we've ever built",
-          "meaning": "我们造过的最大的",
-          "example": "This model is the biggest we've ever built for the school fair."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 385000,
-      "endMs": 388000,
+      "id": 70,
+      "startMs": 385740,
+      "endMs": 387980,
       "en": "Hmm, nothing works.",
       "zh": "嗯，看来都行不通。",
       "note": "nothing 作单数主语；此处是对已讨论选项的口语总结，并非对所有潜在方案下普遍结论。",
@@ -1175,9 +1055,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 388000,
-      "endMs": 392000,
+      "id": 71,
+      "startMs": 388960,
+      "endMs": 391400,
       "en": "The thing is, it gets even worse.",
       "zh": "问题是，情况还会更糟。",
       "note": "The thing is 常用于口语转折，引出尚未说到的关键因素，不是指眼前某件物品。",
@@ -1190,9 +1070,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 392000,
-      "endMs": 396000,
+      "id": 72,
+      "startMs": 392340,
+      "endMs": 395220,
       "en": "Problem 3. Rockets go brrr.",
       "zh": "第三个问题：火箭，轰隆隆。",
       "note": "go 后可接拟声词，brrr 在这里带网络玩笑和反讽意味，不是标准技术用语。",
@@ -1205,9 +1085,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 396000,
-      "endMs": 400000,
+      "id": 73,
+      "startMs": 396200,
+      "endMs": 399620,
       "en": "Rocket engineering has taken huge steps since the Apollo era.",
       "zh": "从阿波罗时代以来，火箭工程进步很大。",
       "note": "take huge steps 借迈大步形容进展；since 引出起点，和现在完成时搭配。",
@@ -1220,9 +1100,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 400000,
-      "endMs": 402000,
+      "id": 74,
+      "startMs": 400180,
+      "endMs": 401780,
       "en": "We've made them relatively safe.",
       "zh": "火箭现在已经相对安全了。",
       "note": "relatively 强调相对于以前或另一比较对象的安全程度，并非完全没有风险。",
@@ -1235,11 +1115,11 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 402000,
-      "endMs": 406000,
-      "en": "We've mostly replaced the toxic explosive cancer fuels of the past decades",
-      "zh": "过去几十年里那些有毒、易爆且带来致癌风险的燃料，大多已经被替换。",
+      "id": 75,
+      "startMs": 402080,
+      "endMs": 410720,
+      "en": "We've mostly replaced the toxic explosive cancer fuels of the past decades with much saner mixes of liquid oxygen and hydrogen or kerosene.",
+      "zh": "过去几十年里那些有毒、易爆且带来致癌风险的燃料，大多已经被替换。换成了更合理的液氧与氢或煤油组合。",
       "note": "mostly 表示大部分、不等于全部；原片用一串强烈修饰语比较不同时期的推进剂风险。",
       "vocabs": [
         {
@@ -1250,24 +1130,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 406000,
-      "endMs": 411000,
-      "en": "with much safer mixes of liquid oxygen and hydrogen or kerosene.",
-      "zh": "替代品包括相对更安全的液氧与氢或煤油的组合。",
-      "note": "much 用在比较级 safer 前加强比较；这里只转述片中相对安全的说法，并非认为这些组合没有危险。",
-      "vocabs": [
-        {
-          "word": "much safer mixes",
-          "meaning": "安全性高得多的组合",
-          "example": "The exhibit compares older materials with much safer mixes now used in classrooms."
-        }
-      ]
-    },
-    {
-      "id": 85,
+      "id": 76,
       "startMs": 411000,
-      "endMs": 415000,
+      "endMs": 415160,
       "en": "The newest designs even land themselves so that they can be reused.",
       "zh": "有些新型号甚至能自行着陆，从而可以重复使用。",
       "note": "so that 引出目的或预期结果；can be reused 是被动，主语是可重复使用的东西。",
@@ -1280,9 +1145,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 415000,
-      "endMs": 421000,
+      "id": 77,
+      "startMs": 416000,
+      "endMs": 421380,
       "en": "And yet, out of the 146 launches in 2021, there were 11 failures.",
       "zh": "即便如此，按片中引用的 2021 年统计，当年 146 次发射中仍有 11 次失败。",
       "note": "out of 引出总数，用来说明其中多少符合某项条件；数字只对应该片引用的年份，不是当前失败率。",
@@ -1295,11 +1160,11 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 421000,
-      "endMs": 426000,
-      "en": "Which means that a sizeable number of our rockets carrying high-level radioactive waste",
-      "zh": "因此，按影片的推演，装载高放射性废物的火箭也可能有相当一部分",
+      "id": 78,
+      "startMs": 422000,
+      "endMs": 429400,
+      "en": "Which means that a sizeable number of our rockets carrying high-level radioactive waste would be exploding on the launch pad or, in the worst case,",
+      "zh": "因此，按影片的推演，装载高放射性废物的火箭也可能有相当一部分在发射台上发生爆炸，最坏的情况下，",
       "note": "sizeable 表示数量可观；本句把历史数据用于说明假想方案的风险，不是专用运输系统的实际事故率。",
       "vocabs": [
         {
@@ -1310,24 +1175,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 426000,
-      "endMs": 429000,
-      "en": "would be exploding on the launch pad or, in the worst case,",
-      "zh": "在发射台上发生爆炸，最坏的情况下，",
-      "note": "worst case 是用来说明潜在后果上限的情景，不代表最常见的结果；句子接下一条。",
-      "vocabs": [
-        {
-          "word": "in the worst case",
-          "meaning": "最坏的情况下",
-          "example": "In the worst case, we'll postpone the outdoor concert by a day."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 429000,
-      "endMs": 434000,
+      "id": 79,
+      "startMs": 429820,
+      "endMs": 433560,
       "en": "disassembling at high altitude or crashing from hypersonic speeds.",
       "zh": "在高空解体，或在高超声速飞行时坠毁。",
       "note": "disassemble 平时可指有意拆卸，在事故语境要读作意外解体；at high altitude 指发生的位置。",
@@ -1340,39 +1190,24 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 434000,
-      "endMs": 437000,
-      "en": "[Safety clarification] A severe accident could release radioactive material.",
-      "zh": "【安全说明】严重事故可能导致放射性物质外泄。",
-      "note": "could 只表示可能；release 在事故语境中指失去约束、从封存中逸出。",
+      "id": 80,
+      "startMs": 433560,
+      "endMs": 441540,
+      "en": "Each failure would be at least equivalent to a mini-Chernobyl, but instead of being contained under a slab of concrete, spread throughout the atmosphere.",
+      "zh": "每次失败至少会相当于一次小型切尔诺贝利事故，但它不会被封存在混凝土板下方，而会散布到大气中。",
+      "note": "at least equivalent to 表至少相当于；这是影片对假想事故的修辞类比，不是经验证的事故后果估值。",
       "vocabs": [
         {
-          "word": "could release radioactive material",
-          "meaning": "可能导致放射性物质外泄",
-          "example": "The case study notes that a severe accident could release radioactive material."
+          "word": "equivalent to",
+          "meaning": "相当于",
+          "example": "The two measurements are equivalent to each other."
         }
       ]
     },
     {
-      "id": 91,
-      "startMs": 437000,
-      "endMs": 442000,
-      "en": "The impact would depend on the accident and whether containment failed.",
-      "zh": "影响有多大，要看事故的具体情况，以及封存是否失效。",
-      "note": "whether 引出一个有无发生的条件；containment 指把物质限制在封存范围内的防护状态。",
-      "vocabs": [
-        {
-          "word": "whether containment failed",
-          "meaning": "封存是否失效",
-          "example": "The report did not establish whether containment failed."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 442000,
-      "endMs": 447000,
+      "id": 81,
+      "startMs": 442380,
+      "endMs": 446640,
       "en": "Radioactive particles could make their way to faraway places by riding on the winds.",
       "zh": "放射性颗粒可能随风飘到远处。",
       "note": "make one's way to 可指移动到某处，主语也可以是物体；could 继续限定为可能后果。",
@@ -1385,9 +1220,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 447000,
-      "endMs": 452000,
+      "id": 82,
+      "startMs": 447260,
+      "endMs": 451460,
       "en": "Most would fall into the ocean, but some would land on the inhabited parts of the world.",
       "zh": "按影片设想，大部分会落进海洋，但也有一些会落到有人居住的地区。",
       "note": "inhabited 是「有人居住的」；most 是原片对假想事故的概括，不是各类事故的固定比例。",
@@ -1400,9 +1235,9 @@
       ]
     },
     {
-      "id": 94,
+      "id": 83,
       "startMs": 452000,
-      "endMs": 458000,
+      "endMs": 457280,
       "en": "They could cover farmlands and get concentrated into our food or enter our water supply.",
       "zh": "它们可能沉降在农田上，在食物中积累，或进入饮用水供应系统。",
       "note": "water supply 可指供水来源或系统；could 和 or 表示几种可能后果，并非都会发生。",
@@ -1415,9 +1250,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 458000,
-      "endMs": 460000,
+      "id": 84,
+      "startMs": 457680,
+      "endMs": 459260,
       "en": "Which is, well, bad.",
       "zh": "这，嗯，后果可不好。",
       "note": "well 在这里是犹豫和转折的语气词；用 understatement 故意把严重后果说轻，产生反讽。",
@@ -1430,9 +1265,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 460000,
-      "endMs": 463000,
+      "id": 85,
+      "startMs": 459660,
+      "endMs": 462420,
       "en": "Imagine regular large-scale nuclear disasters happening.",
       "zh": "想想看，如果大规模核灾害隔三差五就发生，会怎样。",
       "note": "large-scale 放在名词前作定语；Imagine 引出旁白用于强调风险的反事实情景，不是在预测发生频率。",
@@ -1445,9 +1280,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 463000,
-      "endMs": 465000,
+      "id": 86,
+      "startMs": 462720,
+      "endMs": 464120,
       "en": "People wouldn't be happy.",
       "zh": "人们可不会高兴。",
       "note": "wouldn't 延续假设，并以委婉说法暗示强烈反对或忧虑。",
@@ -1460,9 +1295,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 465000,
-      "endMs": 467000,
+      "id": 87,
+      "startMs": 465240,
+      "endMs": 466920,
       "en": "Conclusion and opinion part.",
       "zh": "结论和观点。",
       "note": "这是章节标签式名词短语；opinion 明示下段将加入创作者的判断。",
@@ -1475,9 +1310,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 467383,
-      "endMs": 472463,
+      "id": 88,
+      "startMs": 468180,
+      "endMs": 472480,
       "en": "Nuclear waste is scary but the fear of it and horrible ideas like shooting it",
       "zh": "核废料确实令人害怕。但这种恐惧，以及把废料发射",
       "note": "it 指核废料；后面的例子是旁白批评的设想，不是建议。",
@@ -1490,9 +1325,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 472463,
-      "endMs": 477662,
+      "id": 89,
+      "startMs": 472480,
+      "endMs": 477600,
       "en": "into space reveals how bad we are at understanding risk because the largest",
       "zh": "到太空之类的糟糕点子，暴露了我们有多不擅长理解风险。因为按影片的说法，",
       "note": "understanding 是介词 at 的宾语，说明不擅长的事。",
@@ -1505,9 +1340,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 477662,
-      "endMs": 481583,
+      "id": 90,
+      "startMs": 477600,
+      "endMs": 481640,
       "en": "amounts of radioactive elements like uranium and radon are actually released",
       "zh": "像铀和氡这些放射性元素，相当大的排放量其实来自",
       "note": "旁白在这里作来源比较；排放总量和人体实际受到的暴露并不是同一个指标。",
@@ -1520,9 +1355,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 481583,
-      "endMs": 486623,
+      "id": 91,
+      "startMs": 481640,
+      "endMs": 486660,
       "en": "by coal. Burning millions of tons of coal each year leaves ash as a waste",
       "zh": "煤炭。每年燃烧数百万吨煤，会留下煤灰这种废弃物，",
       "note": "leave 在这里指某个过程结束后留下副产物。",
@@ -1535,9 +1370,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 486623,
-      "endMs": 491983,
+      "id": 92,
+      "startMs": 486660,
+      "endMs": 492080,
       "en": "product that includes about 36,000 tons of radioactive materials. Less",
       "zh": "按影片估算，其中约有 3.6 万吨放射性物质。这些煤灰的放射性",
       "note": "about 表示约数；这是原片的估算，不是现时通用统计。",
@@ -1550,11 +1385,11 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 491983,
-      "endMs": 495902,
-      "en": "radioactive than high-level nuclear waste but there's also a lot more of",
-      "zh": "比高放射性核废料低，但数量多得多，",
+      "id": 93,
+      "startMs": 492080,
+      "endMs": 500840,
+      "en": "radioactive than high-level nuclear waste but there's also a lot more of it and it's handled way less carefully. Some of this ash is caught by filters",
+      "zh": "比高放射性核废料低，但数量多得多，处理得也没那么谨慎。一部分灰会被过滤装置截留，",
       "note": "high-level 是分类用语；这里对比的是不同类别，不是个人风险。",
       "vocabs": [
         {
@@ -1565,26 +1400,11 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 495902,
-      "endMs": 500862,
-      "en": "it and it's handled way less carefully. Some of this ash is caught by filters",
-      "zh": "处理得也没那么谨慎。一部分灰会被过滤装置截留，",
-      "note": "过去分词和前面的 is 构成被动；这是影片对历史做法的概括。",
-      "vocabs": [
-        {
-          "word": "caught by filters",
-          "meaning": "被过滤装置截留",
-          "example": "Most of the lint was caught by filters."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 500862,
-      "endMs": 505383,
-      "en": "but most is simply pushed back into leaky mines, shoved into piles exposed to",
-      "zh": "但旁白说，大部分被放回可能渗漏的矿井、堆在露天，任由",
+      "id": 94,
+      "startMs": 501300,
+      "endMs": 509820,
+      "en": "but most is simply pushed back into leaky mines, shoved into piles exposed to the wind or poured into ponds that regularly spill into rivers and lakes.",
+      "zh": "但旁白说，大部分被放回可能渗漏的矿井、堆在露天，任由风吹，或倒进可能外溢到河流和湖泊的灰池。",
       "note": "exposed to 是后置修饰；这里描述原片批评的处置情况，而非操作方法。",
       "vocabs": [
         {
@@ -1595,174 +1415,129 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 505383,
-      "endMs": 510023,
-      "en": "the wind or poured into ponds that regularly spill into rivers and lakes.",
-      "zh": "风吹，或倒进可能外溢到河流和湖泊的灰池。",
-      "note": "into 交代流向；各地设施与泄漏情况并不完全相同。",
+      "id": 95,
+      "startMs": 510420,
+      "endMs": 517900,
+      "en": "Living within 1.6 kilometers of an ash pile increases your cancer risk up to 2,000 times over the acceptable limit.",
+      "zh": "在距离灰堆1.6公里以内居住，会让你的癌症风险最多达到可接受上限的2000倍。",
+      "note": "up to 表示最大估值；这是原视频转述的风险比较，不能当作一般距离阈值或个人患癌预测。实际风险取决于暴露途径、剂量及具体地点。",
       "vocabs": [
         {
-          "word": "spill into",
-          "meaning": "溢出并流入",
-          "example": "Heavy rain can make water spill into the path."
+          "word": "over the acceptable limit",
+          "meaning": "超过可接受上限",
+          "example": "The reading was over the acceptable limit."
         }
       ]
     },
     {
-      "id": 108,
-      "startMs": 510023,
-      "endMs": 515422,
-      "en": "[Health clarification] Exposure to contaminants from coal ash can pose health risks.",
-      "zh": "【健康说明】接触煤灰中的污染物可能带来健康风险。",
-      "note": "can 表示可能；煤灰污染物风险应结合具体场地与暴露情况判断。",
+      "id": 96,
+      "startMs": 518020,
+      "endMs": 524480,
+      "en": "And this is on top of other toxic chemicals like heavy metals, and of course their massive CO2 emissions.",
+      "zh": "除此之外还有其他有毒化学物质，例如重金属，当然也有它们的大量二氧化碳排放。",
+      "note": "on top of 表额外加上先前提到的危害；此处回指燃煤污染。",
       "vocabs": [
         {
-          "word": "can pose health risks",
-          "meaning": "可能带来健康风险",
-          "example": "Poor ventilation can pose health risks."
+          "word": "on top of",
+          "meaning": "除此之外；在……之上",
+          "example": "The fee is on top of the original price."
         }
       ]
     },
     {
-      "id": 109,
-      "startMs": 515422,
-      "endMs": 520503,
-      "en": "The risk depends on the site and the level of exposure. Coal also releases toxic",
-      "zh": "风险大小取决于场地和暴露程度。燃煤还会释放有毒",
-      "note": "level 指接触的程度；本句不能据此预测某个人会不会受到伤害。",
-      "vocabs": [
-        {
-          "word": "the level of exposure",
-          "meaning": "暴露程度",
-          "example": "The report describes how the level of exposure was estimated."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 520503,
-      "endMs": 524863,
-      "en": "chemicals like heavy metals and of course their massive CO2 emissions. And",
-      "zh": "物质，例如重金属，当然还会产生大量二氧化碳排放。然而，",
-      "note": "emissions 指排放；massive 是原片用于强调数量的形容词。",
-      "vocabs": [
-        {
-          "word": "massive CO2 emissions",
-          "meaning": "大量二氧化碳排放",
-          "example": "The article examines ways to reduce CO2 emissions."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 525423,
-      "endMs": 529863,
-      "en": "yet while nuclear energy is flawed and its current form may only be a transitory",
-      "zh": "旁白认为，尽管核能有局限，目前的形式可能只是",
-      "note": "transitory 表示暂时存在，修饰下一条的 technology；这是旁白判断。",
-      "vocabs": [
-        {
-          "word": "a transitory",
-          "meaning": "一种过渡性的……",
-          "example": "The historian called it a transitory phase."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 529863,
-      "endMs": 535303,
-      "en": "technology, nuclear power plants are a harder sell than coal. Nuclear waste and",
-      "zh": "过渡技术，但核电站比燃煤电站更难获得认同。核废料和",
-      "note": "sell 在这里不是实际销售，而是说服别人接受；对比来自旁白。",
+      "id": 97,
+      "startMs": 525540,
+      "endMs": 533560,
+      "en": "And yet, while nuclear energy is flawed and its current form may only be a transitory technology, nuclear power plants are a harder sell than coal.",
+      "zh": "然而，尽管核能有缺陷，其当前形式或许只是过渡技术，核电站仍比燃煤电站更难让人接受。",
+      "note": "a harder sell 是更难使人接受的提案；转述作者观点，不是能源技术的定论。",
       "vocabs": [
         {
           "word": "a harder sell",
-          "meaning": "更难让人接受的事",
-          "example": "An earlier start was a harder sell for people with long commutes."
+          "meaning": "更难让人接受",
+          "example": "The expensive plan was a harder sell."
         }
       ]
     },
     {
-      "id": 113,
-      "startMs": 535303,
-      "endMs": 539423,
-      "en": "the lack of willingness to deal with it are a real issue. It's not",
-      "zh": "人们不愿面对如何处理它，确实是问题。但这并非",
-      "note": "lack of 后接所缺的东西；deal with 表示处理或面对。",
+      "id": 98,
+      "startMs": 534380,
+      "endMs": 538340,
+      "en": "Nuclear waste and the lack of willingness to deal with it are a real issue.",
+      "zh": "核废物和不愿处理它的问题，是真正的难题。",
+      "note": "lack of willingness 表意愿不足；to deal with it 修饰 willingness。",
       "vocabs": [
         {
           "word": "lack of willingness",
-          "meaning": "缺乏意愿；不愿意",
-          "example": "A lack of willingness to compromise slowed the discussion."
+          "meaning": "缺乏意愿",
+          "example": "The lack of willingness to cooperate caused delays."
         }
       ]
     },
     {
-      "id": 114,
-      "startMs": 539423,
-      "endMs": 544303,
-      "en": "insurmountable though. There are good methods to handle it like burying it",
-      "zh": "无法解决。原片指出，合规处置办法包括将其封存于",
-      "note": "与上一条 It's not 连读，表示还有可行办法；这里只提授权处置类别。",
+      "id": 99,
+      "startMs": 539180,
+      "endMs": 540680,
+      "en": "It's not insurmountable though.",
+      "zh": "不过，这并不是不可克服的。",
+      "note": "insurmountable 表无法克服；though 用于让步转折。",
       "vocabs": [
         {
-          "word": "insurmountable",
-          "meaning": "无法克服的",
-          "example": "The delay was frustrating but not insurmountable."
+          "word": "not insurmountable",
+          "meaning": "并非不可克服",
+          "example": "The obstacle is difficult but not insurmountable."
         }
       ]
     },
     {
-      "id": 115,
-      "startMs": 544303,
-      "endMs": 548943,
-      "en": "deep underground or reprocessing some of it into new fuel but however",
-      "zh": "地下深处，或将部分废料再处理为新燃料。但无论",
-      "note": "在这里只介绍再处理这一类别，不涉及工艺、材料取得或具体操作。",
+      "id": 100,
+      "startMs": 541740,
+      "endMs": 547660,
+      "en": "There are good methods to handle it, like burying it deep underground or reprocessing some of it into new fuel.",
+      "zh": "有很好的方法来处理它，比如深埋地下，或把一部分再处理成新燃料。",
+      "note": "这里概述受监管的废物处置类别，不涉及具体工艺或操作。",
       "vocabs": [
         {
           "word": "reprocessing some of it",
-          "meaning": "对其中一部分作再处理",
-          "example": "The documentary mentions reprocessing some of it as one policy option."
+          "meaning": "再处理其中一部分",
+          "example": "The proposal involves reprocessing some of it in a facility."
         }
       ]
     },
     {
-      "id": 116,
-      "startMs": 548943,
-      "endMs": 553303,
-      "en": "we ultimately deal with this issue we hope one thing is clear. Shooting",
-      "zh": "最终怎么处理这个问题，旁白都希望有一点说清楚：把",
-      "note": "常用来总结最想强调的结论。",
+      "id": 101,
+      "startMs": 547660,
+      "endMs": 552340,
+      "en": "But however we ultimately deal with this issue, we hope one thing is clear.",
+      "zh": "但无论最终如何处理这一问题，我们希望有一点是清楚的。",
+      "note": "however 引出让步；ultimately 表最终。",
       "vocabs": [
         {
           "word": "one thing is clear",
           "meaning": "有一点很清楚",
-          "example": "After reading both reports, one thing is clear."
+          "example": "One thing is clear: we need more information."
         }
       ]
     },
     {
-      "id": 117,
-      "startMs": 553303,
-      "endMs": 557343,
-      "en": "nuclear waste into space is one of the worst ideas ever.",
-      "zh": "核废料发射到太空，是旁白认为最糟糕的点子之一。",
-      "note": "one of 加最高级和复数名词；这是影片的结论性评价。",
+      "id": 102,
+      "startMs": 552980,
+      "endMs": 557720,
+      "en": "Shooting nuclear waste into space is one of the worst ideas ever.",
+      "zh": "把核废物发射到太空是有史以来最糟的主意之一。",
+      "note": "one of 后接最高级加复数名词；这是原片结论。",
       "vocabs": [
         {
           "word": "one of the worst ideas",
-          "meaning": "最糟糕的点子之一",
-          "example": "Taking the last bus without checking the timetable was one of the worst ideas."
+          "meaning": "最糟主意之一",
+          "example": "That was one of the worst ideas we considered."
         }
       ]
     },
     {
-      "id": 118,
-      "startMs": 559102,
-      "endMs": 563623,
+      "id": 103,
+      "startMs": 559280,
+      "endMs": 563620,
       "en": "Researching this crazy thing, conducting all of these important tests and of",
       "zh": "研究这个疯狂的点子、做完那些所谓的“重要测试”，再加上……",
       "note": "conduct 比 do 更正式；这里是创作团队的戏谑说法，不是指实际进行了危险发射。",
@@ -1775,9 +1550,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 563623,
-      "endMs": 568623,
+      "id": 104,
+      "startMs": 563620,
+      "endMs": 568640,
       "en": "course creating this video took us around 2,000 hours which is insane",
       "zh": "……制作视频，按团队自述一共花了约 2,000 小时，工作量大得惊人，",
       "note": "around 表示约数；took us 后接耗时。这是 2022 年视频里的团队自报。",
@@ -1790,11 +1565,11 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 568623,
-      "endMs": 574623,
-      "en": "for a YouTube video and we couldn't do it without you. If you like what",
-      "zh": "……对一支 YouTube 视频来说尤其如此。没有你们，我们做不成。如果你喜欢……",
+      "id": 105,
+      "startMs": 568640,
+      "endMs": 577640,
+      "en": "for a YouTube video and we couldn't do it without you. If you like what you just saw you can continue your science journey with one of our",
+      "zh": "……对一支 YouTube 视频来说尤其如此。没有你们，我们做不成。如果你喜欢刚才看到的内容，创作者介绍说，他们的一些作品也能让这段科学探索……",
       "note": "without 引出不可或缺的帮助者；这是常见的感谢表达。",
       "vocabs": [
         {
@@ -1805,26 +1580,11 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 574623,
-      "endMs": 577663,
-      "en": "you just saw you can continue your science journey with one of our",
-      "zh": "……刚才看到的内容，创作者介绍说，他们的一些作品也能让这段科学探索……",
-      "note": "journey 把持续学习比作旅行，并不是要真的前往某处。",
-      "vocabs": [
-        {
-          "word": "continue your science journey",
-          "meaning": "继续你的科学探索之旅",
-          "example": "The library's telescope exhibit is a chance to continue your science journey."
-        }
-      ]
-    },
-    {
-      "id": 122,
-      "startMs": 577663,
-      "endMs": 581383,
-      "en": "products. They're true pieces of Kurzgesagt you can take home and",
-      "zh": "……继续下去。这些是真正能带回家的 Kurzgesagt 作品，",
+      "id": 106,
+      "startMs": 577660,
+      "endMs": 585520,
+      "en": "products. They're true pieces of Kurzgesagt you can take home and touch and they're the best way to support this channel like our limited",
+      "zh": "……继续下去。这些是真正能带回家的 Kurzgesagt 作品，可以亲手摸到。创作者也把这些商品称为支持频道的最佳方式，比如他们的限量……",
       "note": "take 强调把物品带离原处，home 在此直接作方向副词，不用说 to home。",
       "vocabs": [
         {
@@ -1835,26 +1595,11 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 582262,
-      "endMs": 585702,
-      "en": "touch and they're the best way to support this channel like our limited",
-      "zh": "……可以亲手摸到。创作者也把这些商品称为支持频道的最佳方式，比如他们的限量……",
-      "note": "the best 是说话人的评价；to support 说明方式的目的，而非独立核实的结论。",
-      "vocabs": [
-        {
-          "word": "the best way to support",
-          "meaning": "支持……的最佳方式",
-          "example": "The coach said the best way to support the team was to show up on time."
-        }
-      ]
-    },
-    {
-      "id": 124,
-      "startMs": 585702,
-      "endMs": 590503,
-      "en": "edition human era calendar that will bring you a whole year of joy. Learn",
-      "zh": "……人类纪元日历。按当时的宣传，它能给你带来一整年的快乐。片中接着介绍了……",
+      "id": 107,
+      "startMs": 585520,
+      "endMs": 593260,
+      "en": "edition human era calendar that will bring you a whole year of joy. Learn more about the world with our carefully researched infographic",
+      "zh": "……人类纪元日历。按当时的宣传，它能给你带来一整年的快乐。片中接着介绍了经过团队仔细研究、用来帮人了解世界的信息图……",
       "note": "whole 强调整年；后面是宣传措辞，不是对个人体验的保证。",
       "vocabs": [
         {
@@ -1865,26 +1610,11 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 590503,
-      "endMs": 593383,
-      "en": "more about the world with our carefully researched infographic",
-      "zh": "……经过团队仔细研究、用来帮人了解世界的信息图……",
-      "note": "副词 carefully 修饰过去分词 researched；它们合起来修饰下一条的海报。",
-      "vocabs": [
-        {
-          "word": "carefully researched",
-          "meaning": "经仔细研究的",
-          "example": "The guide is carefully researched and easy to read."
-        }
-      ]
-    },
-    {
-      "id": 126,
-      "startMs": 593383,
-      "endMs": 597102,
-      "en": "posters, get our habit and gratitude journals to improve your life with",
-      "zh": "……海报，以及宣传为能用科学改善日常生活的习惯手账和感恩日记，",
+      "id": 108,
+      "startMs": 593260,
+      "endMs": 601360,
+      "en": "posters, get our habit and gratitude journals to improve your life with science or update your wardrobe with our new hoodie editions. If your",
+      "zh": "……海报，以及宣传为能用科学改善日常生活的习惯手账和感恩日记，还有当时新出的连帽衫款式。片中也提到了这样一种情形：如果你的……",
       "note": "habit 和 gratitude 共用 journals；improve your life 是口播所称的用途，不是经核实的效果。",
       "vocabs": [
         {
@@ -1895,26 +1625,11 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 597102,
-      "endMs": 601422,
-      "en": "science or update your wardrobe with our new hoodie editions. If your",
-      "zh": "……还有当时新出的连帽衫款式。片中也提到了这样一种情形：如果你的……",
-      "note": "wardrobe 不仅指衣柜，也能指一个人的整套衣物；update 指让搭配有些变化。",
-      "vocabs": [
-        {
-          "word": "update your wardrobe",
-          "meaning": "给衣橱添置新衣、换换穿搭",
-          "example": "A tailor can help you update your wardrobe without replacing everything."
-        }
-      ]
-    },
-    {
-      "id": 128,
-      "startMs": 601422,
-      "endMs": 605783,
-      "en": "room is in need of a literal glow up, get one of these posters. We've",
-      "zh": "……房间需要真正变亮，创作者就拿海报开了个“改头换面”的玩笑。他们……",
+      "id": 109,
+      "startMs": 601360,
+      "endMs": 605140,
+      "en": "room is in need of a literal glow up, get one of these posters.",
+      "zh": "……房间需要真正变亮，创作者就拿海报开了个“改头换面”的玩笑。",
       "note": "glow up 是口语，指外观显著变好；literal 把它和发亮的字面含义联系起来。",
       "vocabs": [
         {
@@ -1925,11 +1640,11 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 605783,
-      "endMs": 610743,
-      "en": "also got notebooks, plushes, mugs and more. All designed with love and",
-      "zh": "……还有笔记本、毛绒玩具、马克杯等商品，都是满怀热爱设计的，",
+      "id": 110,
+      "startMs": 605660,
+      "endMs": 610680,
+      "en": "We've also got notebooks, plushes, mugs and more. All designed with love and",
+      "zh": "我们还推出了笔记本、毛绒玩具、马克杯等商品，都满怀热爱地设计，",
       "note": "with 引出做事的态度；过去分词和下一条的 produced 共同描述周边商品。",
       "vocabs": [
         {
@@ -1940,11 +1655,11 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 610743,
-      "endMs": 615183,
-      "en": "produced with care by us at Kurzgesagt and if you sign up to our",
-      "zh": "……也由 Kurzgesagt 团队用心制作。片中还介绍了他们的邮件……",
+      "id": 111,
+      "startMs": 610680,
+      "endMs": 618420,
+      "en": "produced with care by us at Kurzgesagt and if you sign up to our newsletter we'll keep you up to date on everything happening in the",
+      "zh": "……也由 Kurzgesagt 团队用心制作。片中还介绍了他们的邮件通讯，说它会让订阅读者随时了解……",
       "note": "with care 强调做工认真；随后 if 引出的订阅条件属于原片宣传。",
       "vocabs": [
         {
@@ -1955,24 +1670,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 615183,
-      "endMs": 618423,
-      "en": "newsletter we'll keep you up to date on everything happening in the",
-      "zh": "……通讯，说它会让订阅读者随时了解……",
-      "note": "keep 后接宾语和状态短语；on 引出所跟进的主题，下一条把主题补完整。",
-      "vocabs": [
-        {
-          "word": "keep you up to date",
-          "meaning": "让你及时掌握最新消息",
-          "example": "The noticeboard will keep you up to date on changes to opening hours."
-        }
-      ]
-    },
-    {
-      "id": 132,
-      "startMs": 618423,
-      "endMs": 622623,
+      "id": 112,
+      "startMs": 618420,
+      "endMs": 623050,
       "en": "Kurzgesagt universe. Thank you so so much for your support.",
       "zh": "……Kurzgesagt 宇宙里发生的各种事。非常、非常感谢你们的支持。",
       "note": "口语把 so 重复一遍来加强谢意；Kurzgesagt universe 是对整个创作世界的俏皮称呼。",
