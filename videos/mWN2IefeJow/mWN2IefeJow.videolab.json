@@ -6,10 +6,10 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 640,
-      "endMs": 6080,
+      "startMs": 660,
+      "endMs": 6200,
       "en": "This village was struck by an invisible killer. The prime suspect was a lake.",
-      "zh": "一个村庄遭遇了看不见的致命灾害。最大的嫌疑对象，竟然是一座湖。",
+      "zh": "这个村庄遭到了一个隐形杀手的袭击。头号嫌疑对象是一座湖泊。",
       "note": "prime 表首要；suspect 在这里是名词。开场借破案语气讲自然灾害，不是说这里真的发生了犯罪。",
       "vocabs": [
         {
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 6799,
-      "endMs": 11359,
+      "startMs": 6980,
+      "endMs": 11460,
       "en": "Centuries before the crime happened, carbon dioxide slowly leaked from volcanic vents into",
-      "zh": "灾难发生前几百年，二氧化碳逐渐从火山通道渗入……",
+      "zh": "这起‘罪案’发生前几个世纪，二氧化碳从火山喷口缓缓渗入……",
       "note": "leak 可以描述液体或气体慢慢逸出，也可以指消息泄露。这里说的是深部地质来源。",
       "vocabs": [
         {
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 11359,
-      "endMs": 16399,
+      "startMs": 11460,
+      "endMs": 16300,
       "en": "the deepest layers below its surface. The gas remained dissolved because of the high pressure",
       "zh": "……湖面以下最深处的水层。压力很高，气体一直溶解在水中；",
       "note": "remain 加形容词或过去分词表一种状态持续存在，不只讲发生了一次溶解。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 16399,
-      "endMs": 20400,
+      "startMs": 16300,
+      "endMs": 20480,
       "en": "and the lack of mixing. This turned the lake into a geological time bomb.",
       "zh": "各水层也很少混合。这让湖泊成了一颗地质定时炸弹。",
       "note": "time bomb 是形象说法，表示风险持续积累、后果可能突然显现，并没有可读的倒计时。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 20960,
-      "endMs": 25440,
+      "startMs": 21200,
+      "endMs": 25460,
       "en": "Undisturbed, the lake remained like this for years, but it probably took just a small",
-      "zh": "无人打扰时，湖泊可以多年维持这种状态；但也许只要一次轻微的……",
+      "zh": "不受扰动时，湖泊多年保持这种状态，但也许只需一次轻微的……",
       "note": "like this 指向上一句的状态；probably 特意留出了不确定性。",
       "vocabs": [
         {
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 25440,
-      "endMs": 32240,
+      "startMs": 25460,
+      "endMs": 31940,
       "en": "tremor to trigger a limnic eruption. The trapped gas burst out in a fountain up to 120 meters high.",
       "zh": "……震动，就可能引发湖泊喷发。被困的气体喷涌出来，喷柱最高可达 120 米。",
       "note": "limnic 与湖泊有关。USGS 调查把确切触发原因视为未定；轻微震动是片中的推测，不是调查已经确认的结论。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 32240,
-      "endMs": 36799,
+      "startMs": 32460,
+      "endMs": 36400,
       "en": "The waters turned red as iron-rich deepwater surged to the surface.",
       "zh": "富含铁的深层水涌上湖面，湖水变红了。",
       "note": "surge 强调快速大量涌动；iron-rich 在铁含量的意义上修饰深层湖水。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 36799,
-      "endMs": 42400,
+      "startMs": 36940,
+      "endMs": 41980,
       "en": "A huge cloud of carbon dioxide rolls over the surrounding valleys 25 kilometers away.",
       "zh": "巨大的二氧化碳气团漫过周围的谷地，波及 25 千米外。",
       "note": "surrounding 是表示方位关系的形容词。具体距离是原片给出的事件估计。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 42400,
-      "endMs": 46799,
+      "startMs": 42500,
+      "endMs": 46620,
       "en": "Silent and heavier than air, it creeps on the ground. An invisible tsunami",
       "zh": "它悄无声息，密度又比空气大，贴着地面蔓延，就像一场看不见的海啸，",
       "note": "这里用 heavier 描述等体积气体相较周边空气的密度；tsunami 是比喻，不是说这是海水。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 46799,
-      "endMs": 51600,
+      "startMs": 46620,
+      "endMs": 51580,
       "en": "moving at up to 50 kilometers per hour, pushing away oxygen and suffocating anything",
       "zh": "以最高每小时 50 千米的速度推进，排挤含氧空气，使依赖空气呼吸的……",
       "note": "up to 表不超过某个上限，不等于事件全过程都维持这个速度。",
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 51600,
-      "endMs": 56719,
+      "startMs": 51580,
+      "endMs": 56760,
       "en": "that breathes air. This has only happened twice on record, but the same deadly setup",
-      "zh": "……生物窒息。按影片的说法，这种灾难有记录的只有两起；但同样的危险条件……",
+      "zh": "……呼吸空气的生物窒息。这种事有记录的只有两次，但同样致命的条件……",
       "note": "on record 指有记录可查，不排除更早发生过但没有被记录。这里说的是片中介绍的罕见湖泊灾害。",
       "vocabs": [
         {
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 56719,
-      "endMs": 60960,
+      "startMs": 56760,
+      "endMs": 60840,
       "en": "exists in other deep volcanic lakes. To stop the killings before they happen,",
       "zh": "……也存在于别的深水火山湖。为防止类似灾难再夺人性命，",
       "note": "volcanic 说明湖泊的地质背景，不等于灾难由火山直接喷发引起。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 60960,
-      "endMs": 65359,
+      "startMs": 61420,
+      "endMs": 65400,
       "en": "scientists are working on degassing the lakes and constantly monitoring the gas levels",
       "zh": "科学家正在给湖泊排气，并持续监测气体含量……",
       "note": "monitor 指持续监测而不是一次查看；degassing 此处是专业的灾害防控工作，不是可自行实施的操作。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 65359,
-      "endMs": 70079,
+      "startMs": 65400,
+      "endMs": 70160,
       "en": "and tiny quakes. We can lower the risk, but we can't predict the exact moment when",
       "zh": "……和微小震动。我们能降低风险，却无法准确预测……",
       "note": "lower 和 eliminate 不同，降风险不等于风险归零。转折强调科学监测也有预测限制。",
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 70079,
-      "endMs": 74000,
+      "startMs": 70160,
+      "endMs": 74040,
       "en": "a sleeping lake might exhale a wave of quiet death.",
-      "zh": "……这座沉睡的湖究竟何时会再吐出一股致命而无声的气浪。",
+      "zh": "……一座沉睡的湖泊何时可能吐出一股寂静的死亡浪潮。",
       "note": "把湖描写成能沉睡和呼气，是拟人。结尾回扣开头看不见的风险。",
       "vocabs": [
         {
