@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3000,
+      "endMs": 2800,
       "en": "How do antidepressants really work?",
       "zh": "抗抑郁药究竟是怎么起作用的？",
       "note": "really 在疑问句里强调想知道实际机制；work 指起作用，不是上班。",
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 8000,
+      "startMs": 3240,
+      "endMs": 7700,
       "en": "We're simplifying a lot, but depression messes with chemical signals across the whole brain,",
-      "zh": "简单来说，抑郁症会影响大脑各处的化学信号，",
+      "zh": "我们进行了很大的简化，但抑郁症会干扰整个大脑的化学信号，",
       "note": "mess with 比 disrupt 更口语；开头明确说明下文是简化模型。",
       "vocabs": [
         {
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 8000,
-      "endMs": 10000,
+      "startMs": 8040,
+      "endMs": 10180,
       "en": "including weakening your serotonin receptors.",
-      "zh": "包括影响血清素受体的反应。",
+      "zh": "包括削弱你的血清素受体。",
       "note": "受体是响应信号的结构，不是血清素本身。片中的 weakening 是简化，不代表抑郁症可归为一种受体异常。",
       "vocabs": [
         {
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 10000,
-      "endMs": 14000,
+      "startMs": 10760,
+      "endMs": 14320,
       "en": "The signals that give you negative emotions become easier to process,",
       "zh": "与负面情绪有关的信号变得更容易被处理，",
       "note": "become 后接比较级；to process 补充说明什么变得容易。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 14000,
-      "endMs": 17000,
+      "startMs": 14660,
+      "endMs": 17300,
       "en": "while signals tied to positive emotions go quiet.",
       "zh": "而与积极情绪有关的信号却变弱了。",
       "note": "tied to 等于 linked to；go quiet 用拟人化说法表达信号变弱。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 17000,
-      "endMs": 23000,
+      "startMs": 17840,
+      "endMs": 22700,
       "en": "This affects at least 5% of people worldwide and can have many different causes,",
       "zh": "全球至少有 5% 的人受到影响，抑郁症可能由多种因素共同造成，",
       "note": "at least 给出最低值；人数比例是片中估计，不是任何地区的固定比例。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 23000,
-      "endMs": 27000,
+      "startMs": 23060,
+      "endMs": 26560,
       "en": "from trauma and illness to genetics and chronic stress.",
       "zh": "例如心理创伤、疾病、遗传和长期压力。",
       "note": "from ... to ... 举例说明范围，并不把这些因素排成先后顺序。",
@@ -111,10 +111,10 @@
     },
     {
       "id": 8,
-      "startMs": 27000,
-      "endMs": 33000,
+      "startMs": 27180,
+      "endMs": 33260,
       "en": "Once you take antidepressants like SSRIs, they block the proteins that normally clean up serotonin.",
-      "zh": "以选择性血清素再摄取抑制剂（SSRI）为例，这类药物会阻断平时负责回收血清素的蛋白质。",
+      "zh": "当你服用 SSRIs 等抗抑郁药时，它们会阻断通常负责清除血清素的蛋白质。",
       "note": "clean up 此处是口语比喻，指回收血清素；本句讲 SSRI 的作用，不代表各类抗抑郁药都相同。",
       "vocabs": [
         {
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 33000,
-      "endMs": 38000,
+      "startMs": 33700,
+      "endMs": 38200,
       "en": "When more is available between brain cells, it makes messages easier to communicate,",
       "zh": "当脑细胞之间可利用的血清素增多，信号就更容易传递，",
       "note": "more 回指血清素；make + 宾语 + 形容词说明变化。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 38000,
-      "endMs": 41000,
+      "startMs": 38620,
+      "endMs": 40860,
       "en": "including signals tied to positive emotions.",
       "zh": "包括和积极情绪有关的信号。",
       "note": "包括在上一条提到的信号中；tied to 是过去分词短语，修饰 signals。",
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 41000,
-      "endMs": 47000,
+      "startMs": 41360,
+      "endMs": 46520,
       "en": "While side effects like nausea can appear quickly, you won't notice changes to your mood for a few weeks.",
-      "zh": "恶心等副作用可能很快出现，但情绪改善往往数周后才感觉得到。",
+      "zh": "虽然恶心等副作用可能很快出现，但你要过几周才会察觉情绪的变化。",
       "note": "while 引出对照；影片说的是常见时间差，起效速度因人和药物而异。",
       "vocabs": [
         {
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 47000,
-      "endMs": 50000,
+      "startMs": 47080,
+      "endMs": 50560,
       "en": "The nudge to your serotonin levels won't fix depression on its own,",
       "zh": "仅仅改变血清素水平，并不能自行解决抑郁症，",
       "note": "on its own 指单独起作用；nudge 比大幅变化的语气更轻。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 50000,
-      "endMs": 55000,
+      "startMs": 50820,
+      "endMs": 55340,
       "en": "but it seems to start a domino effect that makes the brain more adaptable and resilient,",
       "zh": "但这似乎会引发一连串变化，让大脑更善于适应和恢复，",
       "note": "seems to 表示科学解释仍有不确定性，不能读成每位患者都会发生同样变化。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 55000,
-      "endMs": 58000,
+      "startMs": 55680,
+      "endMs": 58360,
       "en": "allowing worn-down circuits to slowly reconnect.",
       "zh": "让功能减弱的神经回路逐渐重新建立联系。",
       "note": "worn-down 本义有磨损的意思，这里是比喻，不是说神经像电线一样真的磨断。",
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 58000,
-      "endMs": 63000,
+      "startMs": 59160,
+      "endMs": 63560,
       "en": "They don't work for everyone, but can help as many as 75% of people who take them.",
-      "zh": "它们并非对所有人都有效。片中说，在某些估计中，多达 75% 的服药者可能从中获益。",
+      "zh": "它们并非对每个人都有效，但能帮助多达 75% 的服用者。",
       "note": "can help 不等于治愈；比例会随研究人群、疗程和评估标准变化，不是对个人的疗效保证。",
       "vocabs": [
         {
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 63000,
-      "endMs": 67000,
+      "startMs": 63940,
+      "endMs": 67640,
       "en": "That's not bad for drugs that were discovered by accident in the 1950s,",
       "zh": "想想看，这些药物是在 20 世纪 50 年代偶然发现的，这已经不容易了。",
       "note": "by accident 指没有预先打算；that's not bad 是口语里带克制的肯定。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 67000,
-      "endMs": 71000,
+      "startMs": 67640,
+      "endMs": 71900,
       "en": "when a tuberculosis medication unexpectedly lifted patients' moods.",
       "zh": "当时，一种治疗结核病的药意外改善了患者的情绪。",
       "note": "lift one's mood 是使心情振作；这是历史观察，并非现在的治疗建议。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 71000,
-      "endMs": 76000,
+      "startMs": 72360,
+      "endMs": 76420,
       "en": "Since then, decades of research have led to drugs that have helped millions.",
       "zh": "此后，几十年的研究带来了多种药物，已帮助数以百万计的人。",
       "note": "have led to 是现在完成时，强调持续到现在的研究成果。",
