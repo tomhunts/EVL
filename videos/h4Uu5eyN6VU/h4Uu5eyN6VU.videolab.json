@@ -6,1666 +6,1126 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 1000,
+      "startMs": 1120,
       "endMs": 8000,
-      "en": "Being a citizen of the European Union means that EU rules affect many parts of daily life.",
-      "zh": "作为欧盟公民，日常生活中的许多方面都会受到欧盟规则的影响。",
-      "note": "parts of 强调影响涉及多个方面，并不是说所有事情都由同一套规则决定。",
+      "en": "Being a citizen of the European Union means that many aspects of our lives are regulated by a weird entity.",
+      "zh": "作为欧盟公民，意味着生活的许多方面都受到一个奇特机构的规管。",
+      "note": "entity 指具有独立存在的制度实体；weird 是作者的口语描述。",
       "vocabs": [
         {
-          "word": "many parts of daily life",
-          "meaning": "日常生活中的许多方面",
-          "example": "Public transport affects many parts of daily life."
+          "word": "entity",
+          "meaning": "实体；机构",
+          "example": "The organization is a separate legal entity."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 9000,
-      "endMs": 13000,
-      "en": "For some people, it can feel as though a distant bureaucracy is making decisions over their heads.",
-      "zh": "有些人会觉得，遥远的官僚机构绕过自己，替自己作了决定。",
-      "note": "over someone's head 在此指越过当事人，不是指事情太难以理解；feel as though 表个人感受。",
+      "startMs": 9300,
+      "endMs": 13200,
+      "en": "It feels like a huge bureaucracy is making decisions over our heads.",
+      "zh": "这感觉就像一个庞大的官僚机构越过我们替我们作决定。",
+      "note": "over our heads 表示未直接纳入我们的参与感；此处为作者描述的观感。",
       "vocabs": [
         {
-          "word": "making decisions over their heads",
-          "meaning": "绕过他们作决定",
-          "example": "The residents worried that the management was making decisions over their heads."
+          "word": "bureaucracy",
+          "meaning": "官僚体系；行政机构",
+          "example": "The process involves a large bureaucracy."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 14000,
-      "endMs": 20000,
-      "en": "Some Europeans question how much their vote counts in EU elections and how democratic the institutions are.",
-      "zh": "有些欧洲人想知道，自己在欧盟选举中的一票有多大作用，以及这些机构有多民主。",
-      "note": "count 此处表示有分量；how much 引出间接问句，使用陈述语序。",
+      "startMs": 14180,
+      "endMs": 20180,
+      "en": "Many Europeans think that their vote in the EU elections doesn't count and that the EU is not democratic.",
+      "zh": "许多欧洲人认为，他们在欧盟选举中所投的票没有分量，而且欧盟并不民主。",
+      "note": "many...think 表示一部分人的观点，并非所有欧洲人。",
       "vocabs": [
         {
-          "word": "how much their vote counts",
-          "meaning": "他们的一票有多大作用",
-          "example": "The discussion asks how much their vote counts under each model."
+          "word": "count",
+          "meaning": "有分量；有意义",
+          "example": "Every contribution counts."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 21000,
-      "endMs": 26000,
+      "startMs": 21440,
+      "endMs": 26180,
       "en": "How democratic is the EU really? And does your vote actually achieve anything?",
-      "zh": "欧盟到底有多民主？你投的票真能产生作用吗？",
-      "note": "actually 加强对实际效果的追问；anything 常见于这种开放式疑问句。",
+      "zh": "欧盟实际上有多民主？你的投票究竟能发挥什么作用？",
+      "note": "really 与 actually 加强对真实机制的追问。",
       "vocabs": [
         {
-          "word": "does your vote actually achieve anything?",
-          "meaning": "你的一票真的有作用吗？",
-          "example": "The civics exercise asks, “And does your vote actually achieve anything?”"
+          "word": "achieve",
+          "meaning": "实现；取得",
+          "example": "The project can achieve its goal."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 27000,
-      "endMs": 31000,
-      "en": "Democratic systems aim to make public policy accountable to citizens.",
-      "zh": "民主制度的目标，是让公共政策的制定能向公民负责。",
-      "note": "make 加宾语和形容词表达使某事具有某种性质；aim to 表目标，并非必然达成。",
+      "startMs": 26840,
+      "endMs": 31280,
+      "en": "In democratic states, public policies are based on the will of the people.",
+      "zh": "在民主国家，公共政策以人民的意愿为基础。",
+      "note": "be based on 表示以……为基础；作者概括民主制度理念。",
       "vocabs": [
         {
-          "word": "make public policy accountable to citizens",
-          "meaning": "让公共政策的制定向公民负责",
-          "example": "The chapter discusses ways to make public policy accountable to citizens."
+          "word": "public policies",
+          "meaning": "公共政策",
+          "example": "The course examines public policies."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 32000,
-      "endMs": 34000,
-      "en": "But citizens do not all have the same interests.",
-      "zh": "但公民并不都有相同的利益诉求。",
-      "note": "not all 是否定“全部”，不表示任何两个人都没有共同利益。",
+      "startMs": 31980,
+      "endMs": 34420,
+      "en": "But the people are not a coherent thing.",
+      "zh": "但人民并不是一个意见完全一致的整体。",
+      "note": "coherent 意为协调一致；说明公众内部存在不同利益。",
       "vocabs": [
         {
-          "word": "do not all have the same interests",
-          "meaning": "并非都有相同的利益诉求",
-          "example": "The members do not all have the same interests."
+          "word": "coherent",
+          "meaning": "一致的；连贯的",
+          "example": "The team developed a coherent plan."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 35000,
-      "endMs": 40000,
-      "en": "Groups compete to influence laws and public decisions.",
-      "zh": "不同群体相互竞争，希望影响法律和公共决策。",
-      "note": "compete to do 表竞相做某事；后面的法律和公共决策都是 influence 的对象。",
+      "startMs": 35200,
+      "endMs": 40660,
+      "en": "Countless different groups are battling for influence and power to establish laws and rules that benefit them.",
+      "zh": "无数不同群体都在争取影响力与权力，以制定对自己有利的法律和规则。",
+      "note": "battle 在此为政治意见和利益竞争的比喻。",
       "vocabs": [
         {
-          "word": "compete to influence",
-          "meaning": "竞相影响",
-          "example": "The clubs compete to influence how the space is used."
+          "word": "influence",
+          "meaning": "影响力",
+          "example": "The committee has influence."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 41000,
-      "endMs": 48000,
-      "en": "Checks and balances are intended to keep that competition fair and hold decision-makers accountable.",
-      "zh": "制衡的目的，是让这种竞争保持公平，并让决策者承担相应责任。",
-      "note": "固定复数短语，指通过相互约束避免单方面掌权；are intended to 表设计目的。",
+      "startMs": 41360,
+      "endMs": 48300,
+      "en": "In a working democracy, there are checks and balances that are supposed to create a fair environment where these battles can be fought.",
+      "zh": "在运行正常的民主体制中，存在制衡机制，旨在创造公平的环境，让这些竞争在其中进行。",
+      "note": "checks and balances 指权力制约和平衡；这是制度概念的介绍。",
       "vocabs": [
         {
-          "word": "Checks and balances",
-          "meaning": "制衡",
-          "example": "The lesson introduces checks and balances with a simple diagram."
+          "word": "checks and balances",
+          "meaning": "制衡机制",
+          "example": "The constitution provides checks and balances."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 49000,
-      "endMs": 52000,
-      "en": "Regular elections and limits on power can help prevent one group from dominating.",
-      "zh": "定期选举和对权力的限制，有助于防止某个群体独占主导地位。",
-      "note": "prevent A from doing B 表阻止 A 做 B；can help 不等于必然阻止。",
+      "startMs": 49620,
+      "endMs": 52540,
+      "en": "Term limits stop factions from dominating too much.",
+      "zh": "任期限制可防止某些派别过度占据主导地位。",
+      "note": "term limits 指任期上限；实际规则因制度不同。",
       "vocabs": [
         {
-          "word": "prevent one group from dominating",
-          "meaning": "防止某个群体独占主导地位",
-          "example": "The discussion rules help prevent one group from dominating."
+          "word": "term limits",
+          "meaning": "任期限制",
+          "example": "Some offices have term limits."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 53000,
-      "endMs": 55000,
-      "en": "Different arrangements apply beyond the borders of individual states.",
-      "zh": "跨出单一国家的国界，适用的制度安排就不同了。",
-      "note": "beyond 强调跨出某个范围；individual states 在此各指单独的国家。",
+      "startMs": 53480,
+      "endMs": 55440,
+      "en": "But all of this ends at our borders.",
+      "zh": "但所有这一切在国家边界处就结束了。",
+      "note": "作者由国内民主制度转向国际政治，以鲜明对比说明制度范围。",
       "vocabs": [
         {
-          "word": "beyond the borders of individual states",
-          "meaning": "超出单一国家的国界",
-          "example": "Some issues extend beyond the borders of individual states."
+          "word": "borders",
+          "meaning": "边界",
+          "example": "The map shows national borders."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 56000,
-      "endMs": 60000,
-      "en": "International politics has no world government, although it does have treaties and institutions.",
-      "zh": "国际政治中没有世界政府，但存在条约和国际机构。",
-      "note": "助动词 does 用来强调 have；although 引出与前半事实并存的情况。",
+      "startMs": 56440,
+      "endMs": 60600,
+      "en": "International politics are not democratic, but anarchic.",
+      "zh": "国际政治并不是民主式的，而是处于无政府状态。",
+      "note": "anarchic 在国际关系中可指缺乏全球统一的至高权威，非日常意义上处处混乱。",
       "vocabs": [
         {
-          "word": "although it does have",
-          "meaning": "虽然它确实有……",
-          "example": "The room has no balcony, although it does have a large window."
+          "word": "anarchic",
+          "meaning": "无政府状态的",
+          "example": "The theory describes an anarchic international system."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 61000,
-      "endMs": 69000,
-      "en": "Rules can be harder to enforce internationally; powerful states can have disproportionate influence.",
-      "zh": "国际规则可能更难执行，强国的影响力有时可能不成比例地大。",
-      "note": "disproportionate 指超出某个比较基准；can 表存在这种可能。",
+      "startMs": 61300,
+      "endMs": 69500,
+      "en": "No central authority is powerful enough to ensure fairness or enforce laws, so the only law is the tyranny of the strongest and anarchy.",
+      "zh": "没有哪个中央权威强大到足以确保公平或者执行法律，所以唯一的法则就是强者的暴政和无政府状态。",
+      "note": "tyranny of the strongest 是国际关系的修辞性概括，不是说国际规则完全不存在。",
       "vocabs": [
         {
-          "word": "disproportionate influence",
-          "meaning": "不成比例的影响力",
-          "example": "One reviewer had disproportionate influence over the final draft."
+          "word": "central authority",
+          "meaning": "中央权威",
+          "example": "The organization lacks a central authority."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 70000,
-      "endMs": 77000,
-      "en": "States have used both cooperation and pressure in pursuing their interests.",
-      "zh": "各国在追求自身利益时，既开展过合作，也施加过压力。",
-      "note": "in 加动名词说明情境；pursue 指争取或谋求，不一定是字面上的追赶。",
+      "startMs": 70340,
+      "endMs": 77280,
+      "en": "So for most of human history, powerful countries took what they wanted from others, either by extortion or by violence.",
+      "zh": "因此，在人类历史的大部分时间里，强国通过胁迫或者暴力从他国取得想要的东西。",
+      "note": "either...or... 表示二选一；此为宏观历史观点。",
       "vocabs": [
         {
-          "word": "in pursuing their interests",
-          "meaning": "在追求自身利益时",
-          "example": "The groups chose different approaches in pursuing their interests."
+          "word": "extortion",
+          "meaning": "胁迫；勒索",
+          "example": "The article discussed extortion."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 78000,
-      "endMs": 85000,
-      "en": "After World War II, states founded the United Nations to support peace and international cooperation.",
-      "zh": "第二次世界大战后，各国成立了联合国，以维护和平并促进国际合作。",
-      "note": "不定式说明成立该机构的目的，不是说所有目的都已实现。",
+      "startMs": 78260,
+      "endMs": 85740,
+      "en": "After World War II, the United Nations were founded to overcome this anarchy by establishing rules on how countries should behave.",
+      "zh": "第二次世界大战后，联合国成立，以建立国家行为规则来克服这种无政府状态。",
+      "note": "by establishing rules 表示所采取的制度方式；历史概述。",
       "vocabs": [
         {
-          "word": "to support peace and international cooperation",
-          "meaning": "维护和平并促进国际合作",
-          "example": "The exhibition discusses efforts to support peace and international cooperation."
+          "word": "United Nations",
+          "meaning": "联合国",
+          "example": "The United Nations is an international organization."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 86000,
-      "endMs": 93000,
-      "en": "The UN has limited powers, but some Security Council decisions are binding on member states.",
-      "zh": "联合国的权力有限，但安理会的某些决定对成员国有约束力。",
-      "note": "binding on 说明对谁有约束力；some 限定为其中某些决定。",
+      "startMs": 86020,
+      "endMs": 93400,
+      "en": "But since the UN has virtually no power, and its members often have opposing interests, it's usually politely ignored.",
+      "zh": "但由于联合国几乎没有力量，而其成员又往往拥有相互对立的利益，因此它经常被礼貌地无视。",
+      "note": "virtually no power 是原片强调国际执行难题的判断，并非对所有联合国机构权力的完整说明。",
       "vocabs": [
         {
-          "word": "binding on member states",
-          "meaning": "对成员国有约束力",
-          "example": "The exercise asks which decisions are binding on member states."
+          "word": "opposing interests",
+          "meaning": "对立的利益",
+          "example": "The parties had opposing interests."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 94000,
-      "endMs": 103000,
-      "en": "The EU can make binding rules within its treaty powers, and the Court of Justice of the European Union can interpret and enforce EU law.",
-      "zh": "欧盟可以在条约赋予的权限内制定有约束力的规则，欧盟法院则可以解释和执行欧盟法律。",
-      "note": "within 指不超出所给范围；这里的 powers 是法律赋予的权限。",
+      "startMs": 94340,
+      "endMs": 103380,
+      "en": "The EU is a construct that tries to have rules and laws for its member nations that are actually enforceable, as the European Court of Justice is able to make binding decisions.",
+      "zh": "欧盟是一个试图建立对成员国真正具有执行力的规则和法律的制度，因为欧洲联盟法院能够作出有约束力的裁决。",
+      "note": "binding decisions 即有法律约束力的决定；作者对欧盟制度的概括。",
       "vocabs": [
         {
-          "word": "within its treaty powers",
-          "meaning": "在条约赋予的权限内",
-          "example": "The chapter asks whether the institution acted within its treaty powers."
+          "word": "enforceable",
+          "meaning": "可执行的",
+          "example": "The agreement is enforceable."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 104000,
-      "endMs": 110000,
-      "en": "European integration was pursued in part to support peace and economic cooperation.",
-      "zh": "推动欧洲一体化，部分是为了维护和平并促进经济合作。",
-      "note": "was pursued 是被动；in part 说明后面的目标只是部分动机。",
+      "startMs": 104380,
+      "endMs": 110420,
+      "en": "Originally, the EU was founded to ensure peace between European nations and prosperity for the continent.",
+      "zh": "最初创建欧盟，是为了确保欧洲国家之间的和平与整个大陆的繁荣。",
+      "note": "was founded to 表示创建目的；原片简述欧洲一体化历史。",
       "vocabs": [
         {
-          "word": "was pursued in part",
-          "meaning": "推动它的部分原因是……",
-          "example": "The proposal was pursued in part to simplify the process."
+          "word": "prosperity",
+          "meaning": "繁荣",
+          "example": "The region enjoyed prosperity."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 111000,
-      "endMs": 114000,
-      "en": "It can also give member countries greater influence when acting together internationally.",
-      "zh": "成员国在国际上共同行动时，也可能因此获得更大的影响力。",
-      "note": "when 加 -ing 是缩略时间从句；together 提示重点在共同行动。",
+      "startMs": 110820,
+      "endMs": 114240,
+      "en": "But it's also an attempt to gain international power for its members.",
+      "zh": "但它也试图为成员国获得更大的国际影响力。",
+      "note": "an attempt to 意为一种尝试。",
       "vocabs": [
         {
-          "word": "when acting together internationally",
-          "meaning": "在国际上共同行动时",
-          "example": "The chapter discusses what countries can do when acting together internationally."
+          "word": "international power",
+          "meaning": "国际影响力；国际权力",
+          "example": "The text discusses international power."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 114000,
-      "endMs": 120000,
-      "en": "The EU is a union of states with shared institutions and arrangements for democratic representation.",
-      "zh": "欧盟由多个国家组成，有共同机构，也有民主代表机制。",
-      "note": "arrangements 在这里指制度安排；for 引出用途或所要实现的功能。",
+      "startMs": 114760,
+      "endMs": 120800,
+      "en": "It's like a super state, and it's striving to be democratic and legitimized by all of its citizens.",
+      "zh": "它就像一个超国家实体，努力变得民主，并得到所有公民的认可，取得正当性。",
+      "note": "super state 是作者形象比喻；欧盟并非通常意义上的单一国家。",
       "vocabs": [
         {
-          "word": "arrangements for democratic representation",
-          "meaning": "民主代表机制",
-          "example": "The guide compares different arrangements for democratic representation."
+          "word": "legitimized",
+          "meaning": "获得正当性",
+          "example": "The decision was legitimized through a vote."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 121000,
-      "endMs": 130000,
-      "en": "Its institutions have to balance different priorities among citizens, governments and other actors.",
-      "zh": "这些机构必须在公民、政府和其他参与者的不同优先事项之间作平衡。",
-      "note": "balance 作动词，指兼顾而非把所有需求视为相同。",
+      "startMs": 121820,
+      "endMs": 130220,
+      "en": "To do that, it has to solve the problem of different actors wanting different things, only that its members are countries with very different priorities.",
+      "zh": "为此，它必须解决不同参与者想要不同东西的问题，只不过这里的成员是优先事项十分不同的国家。",
+      "note": "actors 在政治学语境中指行动主体。",
       "vocabs": [
         {
-          "word": "balance different priorities",
-          "meaning": "平衡各不相同的优先事项",
-          "example": "The organizers have to balance different priorities."
+          "word": "priorities",
+          "meaning": "优先事项",
+          "example": "Different teams have different priorities."
         }
       ]
     },
     {
       "id": 21,
       "startMs": 131000,
-      "endMs": 132000,
+      "endMs": 132480,
       "en": "So how does this work?",
-      "zh": "那么，这套机制是怎么运作的？",
-      "note": "does 承担疑问形式，work 保持原形；this 指上一段所说的制度。",
+      "zh": "那么，它是怎样运行的呢？",
+      "note": "引出制度机制的解释。",
       "vocabs": [
         {
-          "word": "how does this work?",
-          "meaning": "这是怎么运作的？",
-          "example": "I've read the diagram, but how does this work?"
+          "word": "work",
+          "meaning": "运作",
+          "example": "How does the system work?"
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 133000,
-      "endMs": 142000,
-      "en": "The European Union has several institutions with similar names. We will simplify and focus on their main roles.",
-      "zh": "欧盟有几家名称相似的机构。这里我们简化一点，只谈它们的主要职责。",
-      "note": "focus on 后接关注对象；main 限定是核心职责，不是完整清单。",
+      "startMs": 133440,
+      "endMs": 142780,
+      "en": "Since the EU is ridiculously complex and politicians are even worse than scientists at naming things, we'll simplify massively and omit a lot of details.",
+      "zh": "由于欧盟复杂得惊人，而政治家在给事物命名方面甚至比科学家还糟糕，我们将大幅简化，并省略很多细节。",
+      "note": "omit 表示省略；作者明确视频是简化介绍。",
       "vocabs": [
         {
-          "word": "focus on their main roles",
-          "meaning": "聚焦于它们的主要职责",
-          "example": "The training will focus on their main roles."
+          "word": "omit",
+          "meaning": "省略",
+          "example": "We can omit unnecessary details."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 142000,
-      "endMs": 146000,
+      "startMs": 143160,
+      "endMs": 146280,
       "en": "You can find further reading and explanations in our sources document.",
-      "zh": "原片的参考资料文档中，有进一步的阅读材料和说明。",
-      "note": "further 表额外或更深入，此处不是物理距离；这句转述影片的资料提示。",
+      "zh": "你可以在我们的来源文档中找到进一步的阅读材料和解释。",
+      "note": "sources document 指原视频配套来源资料。",
       "vocabs": [
         {
-          "word": "further reading and explanations",
-          "meaning": "进一步的阅读材料和说明",
-          "example": "The handout includes further reading and explanations."
+          "word": "further reading",
+          "meaning": "拓展阅读",
+          "example": "The book provides further reading."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 147000,
-      "endMs": 153000,
-      "en": "A union of independent countries can bring in democratic representation in different ways. Here are two examples.",
-      "zh": "由独立国家组成的联盟，可以用不同方式落实民主代表机制。这里举两个例子。",
-      "note": "way 是可数名词，此处复数表形式不止一种；examples 也表举例而非穷尽。",
+      "startMs": 147340,
+      "endMs": 153560,
+      "en": "Okay, if you want to create a democratic union of independent nations, you have two options.",
+      "zh": "好吧，如果你想创建一个由独立国家组成的民主联盟，你有两种选择。",
+      "note": "options 为作者的简化分类，不表示制度实际上只有两种可能。",
       "vocabs": [
         {
-          "word": "in different ways",
-          "meaning": "以不同方式",
-          "example": "The two rooms can be used in different ways."
+          "word": "independent nations",
+          "meaning": "独立国家",
+          "example": "The treaty involved independent nations."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 154000,
-      "endMs": 159000,
-      "en": "One is indirect: citizens vote nationally, and their governments then take part in decisions at union level.",
-      "zh": "一种是间接方式：公民参加本国选举，再由各国政府参与联盟层面的决策。",
-      "note": "take part in 表参与；at union level 与本国层面形成对照。",
+      "startMs": 154300,
+      "endMs": 159920,
+      "en": "One, let everybody vote for national politicians who then make decisions for the union together.",
+      "zh": "第一，让每个人投票选出本国政治代表，然后由这些代表共同为联盟作决定。",
+      "note": "who then 修饰 national politicians，体现间接代表方式。",
       "vocabs": [
         {
-          "word": "take part in decisions at union level",
-          "meaning": "参与联盟层面的决策",
-          "example": "The text explains how governments take part in decisions at union level."
+          "word": "national politicians",
+          "meaning": "国家层面的政治家",
+          "example": "National politicians discussed the proposal."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 160000,
-      "endMs": 167000,
-      "en": "The other is direct: citizens elect representatives to a shared institution that takes part in binding decisions.",
-      "zh": "另一种是直接方式：公民选出代表进入一个共同机构，由该机构参与有约束力的决策。",
-      "note": "elect A to B 表选 A 进入某机构或职位；共同机构是参与决策，并非独自作所有决定。",
+      "startMs": 160360,
+      "endMs": 167640,
+      "en": "Or two, let every citizen vote directly for an independent institution that's able to make binding decisions.",
+      "zh": "或者第二种，让每位公民直接投票选出一个有能力作出有约束力决定的独立机构。",
+      "note": "directly 与上一种间接方式形成对比。",
       "vocabs": [
         {
-          "word": "elect representatives to a shared institution",
-          "meaning": "选举代表进入共同机构",
-          "example": "The model shows how citizens elect representatives to a shared institution."
+          "word": "binding decisions",
+          "meaning": "有约束力的决定",
+          "example": "The court can issue binding decisions."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 168040,
-      "endMs": 174040,
+      "startMs": 168360,
+      "endMs": 173280,
       "en": "Both approaches have their upsides and downsides, and the EU ended up with a mix of both of them.",
-      "zh": "两种办法各有利弊，而欧盟最终采用了兼有两者特点的做法。",
-      "note": "upside 和 downside 是口语里常用的成对表达，可以评价同一选项的两面。",
+      "zh": "两种方式各有优缺点，而欧盟最终采用了两者的混合模式。",
+      "note": "end up with 表示最终形成某种结果。",
       "vocabs": [
         {
           "word": "upsides and downsides",
-          "meaning": "优点和缺点；利弊",
-          "example": "Every timetable has its upsides and downsides."
+          "meaning": "优点与缺点",
+          "example": "The alternatives have upsides and downsides."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 174040,
-      "endMs": 179040,
-      "en": "Besides the Court of Justice, the film focuses on four institutions.",
-      "zh": "除了欧盟法院，影片主要介绍四个机构。",
-      "note": "focus on 表示把注意力集中在某处，不表示这一范围之外没有其他机构。",
+      "startMs": 173700,
+      "endMs": 178800,
+      "en": "Next to the European Court of Justice, there are four main institutions that we'll talk about today.",
+      "zh": "除了欧洲联盟法院之外，还有四个我们今天要讨论的主要机构。",
+      "note": "next to 在这里意为除此之外，不是空间相邻。",
       "vocabs": [
         {
-          "word": "focuses on four institutions",
-          "meaning": "重点介绍四个机构",
-          "example": "The chapter focuses on four institutions."
+          "word": "institutions",
+          "meaning": "机构",
+          "example": "Public institutions have different roles."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 179040,
-      "endMs": 185040,
-      "en": "The European Council brings together the heads of state or government of the member countries.",
-      "zh": "欧洲理事会由各成员国的国家元首或政府首脑组成。",
-      "note": "heads 是领导人的意思；or 区分各国来参加的是哪一类领导人。",
+      "startMs": 179860,
+      "endMs": 184320,
+      "en": "The European Council, which is made up of the heads of government or states of the member countries.",
+      "zh": "欧洲理事会，由成员国政府首脑或国家元首组成。",
+      "note": "European Council 与下文 Council of the EU 是不同机构。",
       "vocabs": [
         {
-          "word": "the heads of state or government",
-          "meaning": "国家元首或政府首脑",
-          "example": "The summit brought together the heads of state or government."
+          "word": "European Council",
+          "meaning": "欧洲理事会",
+          "example": "The European Council brings together member state leaders."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 185040,
-      "endMs": 189040,
-      "en": "The Council of the European Union is a different body, where ministers represent national governments.",
-      "zh": "欧盟理事会是另一个机构，成员国的部长在这里代表各自的政府。",
-      "note": "body 在此指组织机构，不是人体；注意欧盟理事会与欧洲理事会是两个机构。",
+      "startMs": 185220,
+      "endMs": 188280,
+      "en": "The Council of the EU, with ministers from the member countries.",
+      "zh": "欧盟理事会，由成员国部长组成。",
+      "note": "Council of the EU 为欧盟理事会，不同于欧洲理事会。",
       "vocabs": [
         {
-          "word": "a different body",
-          "meaning": "另一个不同的机构",
-          "example": "The licensing board is a different body from the advisory committee."
+          "word": "Council of the EU",
+          "meaning": "欧盟理事会",
+          "example": "The Council of the EU includes national ministers."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 189040,
-      "endMs": 196040,
-      "en": "The European Commission carries out executive and other functions, with a member from each EU country.",
-      "zh": "欧盟委员会行使行政等职能，每个欧盟成员国都有一名委员。",
-      "note": "carry out 表示执行或履行；executive 在这里讲行政职能，不是公司高管。",
+      "startMs": 189320,
+      "endMs": 195880,
+      "en": "The third one is the European Commission, which is the de facto government of the EU, having one commissioner for each member state.",
+      "zh": "第三个是欧盟委员会，被作者比作欧盟事实上的政府，每个成员国设有一名委员。",
+      "note": "de facto 意为事实上的；政府是作者简化比喻，法律职责与国家政府不同。",
       "vocabs": [
         {
-          "word": "carries out executive and other functions",
-          "meaning": "行使行政及其他职能",
-          "example": "The agency carries out executive and other functions listed in the handbook."
+          "word": "European Commission",
+          "meaning": "欧盟委员会",
+          "example": "The European Commission has executive functions."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 196040,
-      "endMs": 199040,
+      "startMs": 196620,
+      "endMs": 198720,
       "en": "And lastly, the European Parliament.",
-      "zh": "最后一个是欧洲议会。",
-      "note": "lastly 提示这是列举的最后一项，不是在评价这个机构的地位。",
+      "zh": "最后是欧洲议会。",
+      "note": "European Parliament 是单独的欧盟机构。",
       "vocabs": [
         {
-          "word": "And lastly",
-          "meaning": "最后是……",
-          "example": "And lastly, we'll review the layout."
+          "word": "European Parliament",
+          "meaning": "欧洲议会",
+          "example": "The European Parliament is an EU institution."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 199040,
-      "endMs": 206040,
-      "en": "The European Parliament is the EU institution whose members are directly elected by EU citizens.",
-      "zh": "欧洲议会的议员由欧盟公民直接选举产生。",
-      "note": "被动语态强调议员如何产生；directly 区分直接选举与间接任命或代表。",
+      "startMs": 199240,
+      "endMs": 205840,
+      "en": "The Parliament is the only part of the EU that is directly elected by you, dear citizen, in the European elections.",
+      "zh": "议会是欧盟唯一由公民在欧洲选举中直接选出的机构。",
+      "note": "directly elected 指直接选举；这是原片所述制度结构。",
       "vocabs": [
         {
-          "word": "are directly elected by EU citizens",
-          "meaning": "由欧盟公民直接选举产生",
-          "example": "The diagram shows which members are directly elected by EU citizens."
+          "word": "directly elected",
+          "meaning": "直接选举产生的",
+          "example": "The representative was directly elected."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 206040,
-      "endMs": 214040,
-      "en": "The other institutions get their authority through the treaties and through national representatives or other appointment procedures.",
-      "zh": "其他机构的权限来自条约，并通过成员国的代表或其他任命程序产生。",
-      "note": "appointment 指委任职务，不是约见；procedures 指正式程序。",
+      "startMs": 207000,
+      "endMs": 214520,
+      "en": "In principle, all of these institutions of the EU originate from your direct or indirect vote, be it at the national or EU level.",
+      "zh": "原则上，这些欧盟机构均源于公民的直接或间接投票，无论发生在国家层面还是欧盟层面。",
+      "note": "be it A or B 表示不论 A 还是 B；原片解释制度合法性的路径。",
       "vocabs": [
         {
-          "word": "appointment procedures",
-          "meaning": "任命程序",
-          "example": "The handbook describes the appointment procedures."
+          "word": "originate from",
+          "meaning": "源于",
+          "example": "The idea originates from earlier research."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 214040,
-      "endMs": 216040,
-      "en": "These routes provide different kinds of democratic accountability.",
-      "zh": "这些不同途径，各有相应的民主问责方式。",
-      "note": "accountability 指需要说明决定并对其负责；different kinds 表示不只有一种途径。",
+      "startMs": 215140,
+      "endMs": 216420,
+      "en": "But some do more than others.",
+      "zh": "但有些机构与公民选票的联系更直接。",
+      "note": "do 替代上一句中的 originate from vote；作者强调不同程度。",
       "vocabs": [
         {
-          "word": "different kinds of democratic accountability",
-          "meaning": "不同形式的民主问责",
-          "example": "The book compares different kinds of democratic accountability."
+          "word": "more than others",
+          "meaning": "比其他的更多",
+          "example": "Some tasks take more time than others."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 216040,
-      "endMs": 225040,
-      "en": "National governments, formed under their own electoral and constitutional rules, are represented in the two Councils in different ways.",
-      "zh": "各国政府按本国选举及宪法规则组成，再以不同方式参与这两个理事会。",
-      "note": "第一个 in 标明参与的机构，第二个 in 说明方式；此处的两者是欧洲理事会和欧盟理事会。",
+      "startMs": 217240,
+      "endMs": 225480,
+      "en": "For example, you vote for your national representative and therefore contribute to form a national government whose head of state has a seat in the European Council.",
+      "zh": "例如，你投票选出本国代表，从而参与组建本国政府，其国家元首在欧洲理事会中拥有席位。",
+      "note": "whose 引导定语从句；具体国家选举制度与首脑产生方式因国而异。",
       "vocabs": [
         {
-          "word": "in the two Councils in different ways",
-          "meaning": "在两个理事会中以不同方式",
-          "example": "The chart shows how governments are represented in the two Councils in different ways."
+          "word": "national representative",
+          "meaning": "本国代表",
+          "example": "The conference included a national representative."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 225040,
-      "endMs": 232040,
-      "en": "The European Council proposes a Commission president, whom Parliament elects. Parliament also votes on whether to consent to the proposed Commission as a body.",
-      "zh": "欧洲理事会提名欧盟委员会主席，由欧洲议会选举；欧洲议会还要表决是否同意拟议的委员会全体人选。",
-      "note": "consent to 表示同意；as a body 表示作为整体，要和选举委员会主席区分开。",
+      "startMs": 226160,
+      "endMs": 232460,
+      "en": "These leaders choose the president of the EU Commission and its fellow commissioners, who eventually are confirmed by the EU Parliament.",
+      "zh": "这些领导人选择欧盟委员会主席和其他委员，最终由欧洲议会确认。",
+      "note": "原片概述委员提名、选举与批准流程；实际程序较复杂。",
       "vocabs": [
         {
-          "word": "consent to the proposed Commission as a body",
-          "meaning": "同意拟议的委员会整体人选",
-          "example": "The lesson asks what it means to consent to the proposed Commission as a body."
+          "word": "commissioners",
+          "meaning": "委员会委员",
+          "example": "The commissioners attended the meeting."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 232040,
-      "endMs": 235040,
-      "en": "These are forms of indirect representation and oversight.",
-      "zh": "这些属于间接代表和监督的形式。",
-      "note": "indirect 修饰 representation；oversight 在这里是监督，不是“疏忽”。",
+      "startMs": 232980,
+      "endMs": 235600,
+      "en": "So this is a sort of indirect democracy.",
+      "zh": "所以这是一种间接民主。",
+      "note": "a sort of 表示近似归类。",
       "vocabs": [
         {
-          "word": "indirect representation and oversight",
-          "meaning": "间接代表与监督",
-          "example": "The course distinguishes indirect representation and oversight from direct voting."
+          "word": "indirect democracy",
+          "meaning": "间接民主",
+          "example": "The text compares direct and indirect democracy."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 235040,
-      "endMs": 242040,
-      "en": "Citizens do not directly elect individual commissioners, but their representatives take part in the selection and oversight processes.",
-      "zh": "欧盟公民不直接选举每一位委员，但他们的代表会参与遴选和监督。",
-      "note": "take part in 指参与某环节，不表示由这一方单独作出决定。",
+      "startMs": 235600,
+      "endMs": 242720,
+      "en": "You didn't vote for the Commission, but you voted for the people who appointed them and for those who confirmed and policed them.",
+      "zh": "公民没有直接投票选欧盟委员会，但投票选出了任命委员的人，以及确认和监督委员的人。",
+      "note": "police 在此作动词表示监督而非警务；原片概括制度链路。",
       "vocabs": [
         {
-          "word": "take part in the selection",
-          "meaning": "参与遴选",
-          "example": "Several department heads take part in the selection."
+          "word": "appointed",
+          "meaning": "任命的",
+          "example": "The board appointed a director."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 242040,
-      "endMs": 250040,
-      "en": "Both member-state governments and the European Parliament play roles, depending on the institution and the decision.",
-      "zh": "成员国政府和欧洲议会都会发挥作用，具体要看是哪个机构、哪项决定。",
-      "note": "depending on 说明前述关系还受条件限制，不能理解为所有情况都一样。",
+      "startMs": 242900,
+      "endMs": 250280,
+      "en": "So in effect, 2.5 of the four main European Union institutions depend on the member state governments.",
+      "zh": "因此实际上，四个主要欧盟机构中的二点五个依赖于成员国政府。",
+      "note": "2.5 是作者概括权力分配的修辞数量，并非正式机构分类。",
       "vocabs": [
         {
-          "word": "depending on the institution and the decision",
-          "meaning": "要看相关机构和决定",
-          "example": "The chart shows how the roles change depending on the institution and the decision."
+          "word": "in effect",
+          "meaning": "实际上",
+          "example": "The decision is in effect."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 250040,
-      "endMs": 257040,
-      "en": "At EU level, citizens directly elect members of Parliament. What powers does that give Parliament?",
-      "zh": "在欧盟层面，公民直接选举欧洲议会议员。那么，欧洲议会有哪些权力？",
-      "note": "powers 用复数表示各种权限；这是引入下文的设问。",
+      "startMs": 251140,
+      "endMs": 258160,
+      "en": "But since you, as a citizen, can only directly vote for the European Parliament, the question is, how powerful is it?",
+      "zh": "但由于公民只能直接投票选举欧洲议会，问题就是：它拥有多大的权力？",
+      "note": "since 表示原因；原片聚焦欧盟层面的直接选举。",
       "vocabs": [
         {
-          "word": "What powers does that give Parliament?",
-          "meaning": "这给了欧洲议会哪些权力？",
-          "example": "The class asked, “What powers does that give Parliament?”"
+          "word": "powerful",
+          "meaning": "有权力的",
+          "example": "The institution is powerful."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 257040,
-      "endMs": 261040,
-      "en": "And how can those powers affect policy?",
-      "zh": "这些权力又能怎样影响政策？",
-      "note": "affect 是动词，表示对某事产生影响；不同于通常作名词的 effect。",
+      "startMs": 258680,
+      "endMs": 260760,
+      "en": "How much influence does your vote have?",
+      "zh": "你的选票有多大影响力？",
+      "note": "how much 引出程度问题。",
       "vocabs": [
         {
-          "word": "affect policy",
-          "meaning": "影响政策",
-          "example": "The article considers how research can affect policy."
+          "word": "influence",
+          "meaning": "影响力",
+          "example": "The decision has influence."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 261040,
-      "endMs": 268040,
-      "en": "The Parliament gained powers through successive EU treaties, especially as co-legislation expanded.",
-      "zh": "欧洲议会通过历次欧盟条约获得了更多权力，尤其是在共同立法的范围扩大以后。",
-      "note": "successive 指一个接一个的；through 表示取得这些权限的途径。",
+      "startMs": 261940,
+      "endMs": 268500,
+      "en": "The European Parliament started out with very little influence but has become more and more powerful over the past two decades.",
+      "zh": "欧洲议会起初影响力很小，但在原片所述过去二十年中权力不断增长。",
+      "note": "start out 表示起初；时间范围以视频发表时点为参照。",
       "vocabs": [
         {
-          "word": "through successive EU treaties",
-          "meaning": "通过历次欧盟条约",
-          "example": "The timeline traces institutional changes through successive EU treaties."
+          "word": "started out",
+          "meaning": "起初",
+          "example": "The project started out small."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 268040,
-      "endMs": 273040,
-      "en": "In the ordinary legislative procedure, Parliament and the Council of the EU must agree on a text for it to become law.",
-      "zh": "在普通立法程序中，欧洲议会和欧盟理事会得就同一文本达成一致，才能使它成为法律。",
-      "note": "agree on 指就一件具体事情达成一致；这里特指所述普通立法程序。",
+      "startMs": 269120,
+      "endMs": 273540,
+      "en": "Today it has to approve new laws which can be binding for the member countries.",
+      "zh": "在原片当时，它必须批准可能对成员国具有约束力的新法律。",
+      "note": "原片概括共同立法过程；具体程序和适用范围依法律类型而定。",
       "vocabs": [
         {
-          "word": "agree on a text",
-          "meaning": "就一份文本达成一致",
-          "example": "The editors had to agree on a text before printing."
+          "word": "approve",
+          "meaning": "批准",
+          "example": "The committee must approve the proposal."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 273040,
-      "endMs": 279040,
-      "en": "Parliament shares authority over the EU budget with the Council and must consent to certain international agreements.",
-      "zh": "欧洲议会与欧盟理事会共享欧盟预算方面的权力，而且某些国际协议须经欧洲议会同意。",
-      "note": "share authority over 表示权力由多方共同拥有，并非由其中一个机构单独掌握。",
+      "startMs": 274620,
+      "endMs": 279420,
+      "en": "It also votes on how the EU budget is spent and on international treaties.",
+      "zh": "它还就欧盟预算的使用方式及国际条约进行表决。",
+      "note": "vote on 指就某事项投票。",
       "vocabs": [
         {
-          "word": "shares authority over the EU budget",
-          "meaning": "共同拥有对欧盟预算的权限",
-          "example": "The chart shows which institution shares authority over the EU budget."
+          "word": "treaties",
+          "meaning": "条约",
+          "example": "The countries signed treaties."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 279040,
-      "endMs": 286040,
-      "en": "These powers give the Parliament a substantial role, though the balance depends on the type of decision.",
-      "zh": "这些权力使欧洲议会发挥相当重要的作用，不过权力如何分配，要看决定的类型。",
-      "note": "substantial 强调作用很大，不表示拥有全部或最终决定权。",
+      "startMs": 280420,
+      "endMs": 286780,
+      "en": "All of this makes the Parliament very powerful, and thus your vote very influential even on an international level.",
+      "zh": "所有这些使议会拥有相当大的权力，也让选票甚至在国际层面具有相当影响力。",
+      "note": "thus 表示所以；这是作者从机构权力推导的评价。",
       "vocabs": [
         {
-          "word": "a substantial role",
-          "meaning": "相当重要的作用",
-          "example": "Volunteers played a substantial role in organizing the fair."
+          "word": "thus",
+          "meaning": "因此",
+          "example": "The data were incomplete and thus unreliable."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 286040,
-      "endMs": 291040,
-      "en": "Parliament does not have all the same powers as a typical national legislature.",
-      "zh": "欧洲议会的权力，并不完全等同于典型的国家立法机构。",
-      "note": "legislature 是负责立法的机构；typical 指典型情况，不表示所有国家制度一样。",
+      "startMs": 287660,
+      "endMs": 291880,
+      "en": "Compared to national parliaments, one major power is still missing, though.",
+      "zh": "不过，与各国议会相比，还有一项主要权力缺失。",
+      "note": "though 在句末表示转折。",
       "vocabs": [
         {
-          "word": "a typical national legislature",
-          "meaning": "典型的国家立法机构",
-          "example": "The course starts with the structure of a typical national legislature."
+          "word": "compared to",
+          "meaning": "与……相比",
+          "example": "The new design is lighter compared to the old one."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 291040,
-      "endMs": 303040,
-      "en": "It usually cannot formally introduce legislation on its own, but it can ask the Commission to submit proposals and has some specific initiative powers under the treaties.",
-      "zh": "欧洲议会通常不能单独正式提出立法案，但可以请求欧盟委员会提交提案，也拥有条约规定的部分特定提案权。",
-      "note": "ask A to do B 表示请求另一方行动；这和欧洲议会自己作为正式提案者不同。",
+      "startMs": 292940,
+      "endMs": 303200,
+      "en": "The EU Parliament officially can't propose new laws on its own, which is often the core of the argument that the EU is not democratic enough and that the European Parliament should be given more influence.",
+      "zh": "欧盟议会在正式制度下不能独自提出新法律，这通常是认为欧盟不够民主、欧洲议会应获得更大影响力这一论点的核心。",
+      "note": "原片对立法倡议权的简化讨论，议会还具有请求提出立法等不同制度程序；不作当前法律意见。",
       "vocabs": [
         {
-          "word": "ask the Commission to submit proposals",
-          "meaning": "请求欧盟委员会提交提案",
-          "example": "The explainer shows when members can ask the Commission to submit proposals."
+          "word": "core of the argument",
+          "meaning": "论点核心",
+          "example": "They identified the core of the argument."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 304040,
-      "endMs": 309040,
-      "en": "National governments retain a substantial say, especially through the two Councils.",
-      "zh": "成员国政府仍有相当大的发言权，尤其是通过这两个理事会。",
-      "note": "say 在这里作名词，指参与决策或产生影响的权利，而不是发言次数。",
+      "startMs": 304540,
+      "endMs": 308700,
+      "en": "Right now, the member states' governments pretty much control the European Union.",
+      "zh": "就视频当时而言，成员国政府基本掌握了欧盟的主要权力。",
+      "note": "pretty much 表示大致、基本；这是作者概括 2019 年政治结构。",
       "vocabs": [
         {
-          "word": "retain a substantial say",
-          "meaning": "仍有相当大的发言权",
-          "example": "Local teams retain a substantial say in the schedule."
+          "word": "pretty much",
+          "meaning": "大致；基本",
+          "example": "The task is pretty much complete."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 309040,
-      "endMs": 316040,
-      "en": "Giving Parliament more power would shift the balance toward directly elected representatives and away from member-state governments in the affected areas.",
-      "zh": "如果赋予欧洲议会更多权力，受影响领域的决策权就会更多地转向直接当选的代表，相应减少成员国政府的影响。",
-      "note": "shift the balance 强调相对分量变化；toward 指明方向，would 说明这是设想。",
+      "startMs": 309600,
+      "endMs": 315900,
+      "en": "Giving the Parliament more power would make the EU as a whole more democratic, but it would also take power from member states.",
+      "zh": "赋予欧洲议会更多权力，可能使欧盟作为整体更加民主，但也将削弱成员国的权力。",
+      "note": "would 为作者假设制度变化的评价；并非对民主的唯一衡量方式。",
       "vocabs": [
         {
-          "word": "shift the balance toward",
-          "meaning": "使权力平衡偏向……",
-          "example": "The proposal would shift the balance toward smaller venues."
+          "word": "as a whole",
+          "meaning": "作为整体",
+          "example": "The system works well as a whole."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 316040,
-      "endMs": 319040,
-      "en": "People disagree about how best to balance those forms of representation.",
-      "zh": "至于怎样平衡这几种代表形式，人们有不同看法。",
-      "note": "how best to 是“怎样做最合适”的简洁表达；不预设只有一个答案。",
+      "startMs": 316580,
+      "endMs": 318540,
+      "en": "It's not clear which approach is better.",
+      "zh": "哪一种方式更好，并不明确。",
+      "note": "which 引导间接疑问句；承认制度权衡。",
       "vocabs": [
         {
-          "word": "how best to balance",
-          "meaning": "怎样才能最好地平衡",
-          "example": "We debated how best to balance comfort and cost."
+          "word": "approach",
+          "meaning": "方式；方法",
+          "example": "Both approaches have strengths."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 319040,
-      "endMs": 323040,
-      "en": "Changing that balance may involve changes to treaties, subject to national approval procedures.",
-      "zh": "要改变这种平衡，可能需要修改条约，而这要经过各国的批准程序。",
-      "note": "subject to 表示受到某个条件或程序约束；may 表明并非所有改变都必然涉及修约。",
+      "startMs": 319400,
+      "endMs": 324760,
+      "en": "Ultimately, it's for the member states and us as citizens to decide how the Union should develop.",
+      "zh": "最终，联盟应如何发展，要由成员国和身为公民的人们来决定。",
+      "note": "ultimately 表示最终；是作者对民主制度选择的看法。",
       "vocabs": [
         {
-          "word": "subject to national approval procedures",
-          "meaning": "须遵循各国批准程序",
-          "example": "The chapter labels the proposal as subject to national approval procedures."
+          "word": "ultimately",
+          "meaning": "最终",
+          "example": "The decision is ultimately yours."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 323040,
-      "endMs": 326040,
-      "en": "Those decisions shape how the Union develops.",
-      "zh": "这些决定会影响欧盟的发展方向。",
-      "note": "shape 作动词可表示塑造或影响方向；how 引出 develops 的方式，而不是问发展了多少。",
+      "startMs": 325920,
+      "endMs": 328280,
+      "en": "Okay, so can we draw a conclusion here?",
+      "zh": "好吧，我们能在这里得出结论吗？",
+      "note": "draw a conclusion 是得出结论。",
       "vocabs": [
         {
-          "word": "shape how the Union develops",
-          "meaning": "影响欧盟怎样发展",
-          "example": "Earlier agreements shape how the Union develops in the documentary."
+          "word": "draw a conclusion",
+          "meaning": "得出结论",
+          "example": "We need more evidence to draw a conclusion."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 326040,
-      "endMs": 329040,
-      "en": "Okay, so can we draw a conclusion here?",
-      "zh": "那么，我们能得出什么结论吗？",
-      "note": "draw 在这里是从资料中归纳，而不是用笔画；can we …? 用来打开接下来的总结。",
+      "startMs": 329320,
+      "endMs": 335240,
+      "en": "As a whole, the EU is not as democratic as most of its member states, but it is democratic.",
+      "zh": "总体而言，欧盟不如其大多数成员国那样民主，但它是民主的。",
+      "note": "这是视频作者的制度评价，不是唯一公认的政治测量结论。",
       "vocabs": [
         {
-          "word": "draw a conclusion",
-          "meaning": "得出结论",
-          "example": "We need more evidence before we draw a conclusion."
+          "word": "democratic",
+          "meaning": "民主的",
+          "example": "The article compares democratic institutions."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 329040,
-      "endMs": 332040,
-      "en": "The film argues that democratic control at EU level is less direct",
-      "zh": "影片认为，欧盟层面的民主监督",
-      "note": "argue 在这里指陈述并支持一种观点，不是与人吵架；主张的比较对象接在下一条。",
+      "startMs": 336160,
+      "endMs": 343480,
+      "en": "If you don't like decisions they make, regarding copyright, for example, you can look up what your representatives voted for and vote them out.",
+      "zh": "如果不喜欢他们作出的某些决定，例如关于版权的决定，公民可以查询代表的投票记录，并在选举中不再支持他们。",
+      "note": "vote them out 表示通过选举更换代表；这里忠实呈现原片关于政治问责的说明。",
       "vocabs": [
         {
-          "word": "The film argues",
-          "meaning": "影片主张；影片提出的看法是",
-          "example": "The film argues that the building changed how people used the square."
+          "word": "look up",
+          "meaning": "查询",
+          "example": "You can look up the information."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 332040,
-      "endMs": 334040,
-      "en": "than in many of its member countries,",
-      "zh": "不像许多成员国国内那样直接，",
-      "note": "many of 指其中许多，并非全部成员国；its 回指欧盟，than 承接前一条的 less direct。",
+      "startMs": 344240,
+      "endMs": 349660,
+      "en": "The struggle to make it more democratic is closely tied to who holds power over what.",
+      "zh": "让它变得更加民主的争论，与谁对哪些事务拥有权力紧密相关。",
+      "note": "be tied to 表示关联；权力范围是原片讨论主题。",
       "vocabs": [
         {
-          "word": "many of its member countries",
-          "meaning": "它的许多成员国",
-          "example": "The report compares the Union with many of its member countries."
+          "word": "closely tied to",
+          "meaning": "与……紧密相关",
+          "example": "The outcome is closely tied to the budget."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 334040,
-      "endMs": 336040,
-      "en": "while still recognising the Union’s democratic institutions.",
-      "zh": "但它同时也承认，欧盟有自己的民主机构。",
-      "note": "while still 表示同时承认另一面；这一条和前两条都是在转述原片的立场。",
+      "startMs": 350660,
+      "endMs": 352020,
+      "en": "The EU keeps changing.",
+      "zh": "欧盟一直在变化。",
+      "note": "keep doing 表示持续发生某事。",
       "vocabs": [
         {
-          "word": "recognising the Union’s democratic institutions",
-          "meaning": "承认欧盟的民主机构",
-          "example": "The author discusses reform while still recognising the Union’s democratic institutions."
+          "word": "keeps changing",
+          "meaning": "不断变化",
+          "example": "The weather keeps changing."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 336040,
-      "endMs": 338040,
-      "en": "On decisions such as laws about copyright,",
-      "zh": "例如，在版权立法之类的决定上，",
-      "note": "about 表示法律所针对的主题；such as 是举例，并非只讨论版权这一领域。",
+      "startMs": 352680,
+      "endMs": 358620,
+      "en": "You, dear citizen, are not only voting on the current politics, but also on what the system will look like in the future.",
+      "zh": "亲爱的公民，投票不仅涉及当时的政治事务，也涉及这个制度未来会是什么模样。",
+      "note": "not only...but also... 连接当前事务与制度发展两个层面。",
       "vocabs": [
         {
-          "word": "laws about copyright",
-          "meaning": "有关版权的法律",
-          "example": "The textbook has a chapter on laws about copyright."
+          "word": "current politics",
+          "meaning": "当时的政治事务",
+          "example": "The course studies current politics."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 338040,
-      "endMs": 340040,
-      "en": "Parliament’s records can show how representatives voted,",
-      "zh": "可以通过欧洲议会的记录看出议员如何投票，",
-      "note": "how 引出的间接疑问用 representatives voted 的陈述语序；can show 表明记录能提供的信息。",
+      "startMs": 359540,
+      "endMs": 364680,
+      "en": "There are many partisan politicians that vowed to make the EU Parliament and therefore your vote stronger.",
+      "zh": "许多党派政治家曾承诺加强欧洲议会的权力，从而增强公民选票的影响力。",
+      "note": "vow to 表示郑重承诺；原片当时政治观点的介绍。",
       "vocabs": [
         {
-          "word": "show how representatives voted",
-          "meaning": "显示代表是如何投票的",
-          "example": "The archive can show how representatives voted on the proposal."
+          "word": "vowed to",
+          "meaning": "承诺要",
+          "example": "They vowed to finish the work."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 340040,
-      "endMs": 342040,
-      "en": "while European elections determine who holds seats in Parliament.",
-      "zh": "而欧洲议会选举决定谁能取得议会席位。",
-      "note": "hold a seat 指担任议会成员，不是占着某张椅子；who 从句充当 determine 的宾语。",
+      "startMs": 365460,
+      "endMs": 368340,
+      "en": "Many others want to keep it as it is, or even diminish it.",
+      "zh": "还有许多人想保持现状，甚至削弱其权力。",
+      "note": "diminish 表示减弱；与前一句不同政治主张相对应。",
       "vocabs": [
         {
-          "word": "who holds seats in Parliament",
-          "meaning": "谁在议会拥有席位",
-          "example": "The chart shows who holds seats in Parliament for the selected year."
+          "word": "diminish",
+          "meaning": "减弱；减少",
+          "example": "The light began to diminish."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 342040,
-      "endMs": 344040,
-      "en": "How votes translate into seats depends on the electoral system in each country.",
-      "zh": "选票如何转化为议席，要看各国各自的选举制度。",
-      "note": "translate into 在这里说一种结果如何由另一种量产生，不是语言翻译；制度随国家而异，本句不提供个别投票规则。",
+      "startMs": 368840,
+      "endMs": 372600,
+      "en": "It's for you to decide what you think is better for the future of the Union.",
+      "zh": "联盟未来怎样才更好，应由公民根据自身判断来决定。",
+      "note": "it's for you to decide 强调独立判断；是原片观点。",
       "vocabs": [
         {
-          "word": "translate into seats",
-          "meaning": "转化为议席",
-          "example": "The lesson explains how points translate into seats in the classroom exercise."
+          "word": "decide",
+          "meaning": "决定",
+          "example": "You can decide which option fits."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 344040,
-      "endMs": 347040,
-      "en": "Debates about democratic accountability",
-      "zh": "关于民主问责的讨论，",
-      "note": "accountability 强调有关人员或机构需要为自己的决定负责、作出解释；主句接下一条。",
+      "startMs": 373740,
+      "endMs": 382760,
+      "en": "Currently, it's equally important for the EU who you vote for at home, because these are the people who have the most influence in the European Union right now.",
+      "zh": "在视频发表时，对于欧盟而言，公民在本国投票选谁同样重要，因为当时在欧盟最有影响力的恰恰是这些人。",
+      "note": "currently 与 right now 均指原片时代；作者对政治影响力的概括。",
       "vocabs": [
         {
-          "word": "democratic accountability",
-          "meaning": "民主问责；民主体系中的问责",
-          "example": "The seminar opened with a discussion of democratic accountability."
+          "word": "at home",
+          "meaning": "在本国",
+          "example": "Many voters follow politics at home."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 347040,
-      "endMs": 350040,
-      "en": "often come down to which institution holds which powers.",
-      "zh": "往往归结为一个问题：哪些机构掌握哪些权力。",
-      "note": "come down to 用于找出争论或问题的核心；which institution 与 which powers 构成两组对应。",
+      "startMs": 384380,
+      "endMs": 385020,
+      "en": "Opinion.",
+      "zh": "观点。",
+      "note": "本片中明确划分作者意见段落。",
       "vocabs": [
         {
-          "word": "come down to",
-          "meaning": "归结为；说到底取决于",
-          "example": "The choice may come down to how many people can attend."
+          "word": "opinion",
+          "meaning": "观点",
+          "example": "That is one opinion."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 350040,
-      "endMs": 352040,
-      "en": "Those arrangements have changed over time.",
-      "zh": "这类权力安排也随着时间发生过变化。",
-      "note": "现在完成时说明变化从过去延续到讨论时点；arrangements 回指前面的机构权力分配。",
+      "startMs": 385940,
+      "endMs": 390120,
+      "en": "At home is also where the EU is often used as a scapegoat.",
+      "zh": "在各成员国内部，欧盟也往往被当作替罪羊。",
+      "note": "scapegoat 指被不公平归咎的人或机构；这是作者表达的政治评价。",
       "vocabs": [
         {
-          "word": "have changed over time",
-          "meaning": "随着时间发生了变化",
-          "example": "The opening hours have changed over time."
+          "word": "scapegoat",
+          "meaning": "替罪羊",
+          "example": "They refused to use someone as a scapegoat."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 352040,
-      "endMs": 354040,
-      "en": "Elections determine who represents citizens in institutions",
-      "zh": "选举决定由谁在相关机构中代表公民，",
-      "note": "who 在从句中是主语，后接 represents；in institutions 补充代表履职的场所。",
+      "startMs": 390620,
+      "endMs": 399360,
+      "en": "Politicians, especially before national elections, like to pretend the EU is all-powerful and makes up rules and laws over the heads of the governments and citizens,",
+      "zh": "政治家们，尤其是在本国选举之前，喜欢把欧盟说成无所不能的机构，仿佛它能越过各国政府和公民制定规则和法律，",
+      "note": "pretend 表示原片的批评立场，而非事实归因适用于所有政治家。",
       "vocabs": [
         {
-          "word": "who represents citizens",
-          "meaning": "谁代表公民",
-          "example": "The display explains who represents citizens at different levels."
+          "word": "all-powerful",
+          "meaning": "无所不能的",
+          "example": "No single institution is all-powerful."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 354040,
-      "endMs": 356040,
-      "en": "that deal with current policies",
-      "zh": "处理当前的政策，",
-      "note": "deal with 表示负责应对或处理；that 引导的从句修饰上一条的 institutions。",
+      "startMs": 399760,
+      "endMs": 403600,
+      "en": "although often they were directly responsible for what the EU did.",
+      "zh": "尽管很多时候他们本身就对欧盟的决定直接负有责任。",
+      "note": "although 表示让步与反差；作者讨论责任归属。",
       "vocabs": [
         {
-          "word": "deal with current policies",
-          "meaning": "处理当前政策；负责现行政策事务",
-          "example": "The committee meets twice a week to deal with current policies."
+          "word": "responsible for",
+          "meaning": "对……负责",
+          "example": "They are responsible for the decision."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 356040,
-      "endMs": 359040,
-      "en": "and may also influence future debates about institutional reform.",
-      "zh": "也可能影响以后关于机构改革的讨论。",
-      "note": "debate 作名词表示讨论与争论；may 表示可能影响，不等于选举已决定改革结果。",
+      "startMs": 404380,
+      "endMs": 412640,
+      "en": "Democracy is annoying and complicated, and often very boring, in the European Union even more so than in the member states.",
+      "zh": "民主令人烦恼、复杂，而且经常非常无聊，在欧盟甚至比在成员国内更是如此。",
+      "note": "even more so 比较程度；这是作者主观幽默。",
       "vocabs": [
         {
-          "word": "future debates about institutional reform",
-          "meaning": "今后关于机构改革的讨论",
-          "example": "The report may inform future debates about institutional reform."
+          "word": "annoying",
+          "meaning": "让人烦恼的",
+          "example": "The delay was annoying."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 359040,
-      "endMs": 361040,
-      "en": "Some political groups support",
-      "zh": "有些政治团体支持",
-      "note": "some 不代表全部；support 后直接接下一条的动名词短语，说明支持的具体事项。",
+      "startMs": 413820,
+      "endMs": 422480,
+      "en": "But voting and caring about how our political institutions change and develop is one of the most powerful things we can do as citizens.",
+      "zh": "但投票以及关心政治机构如何改变和发展，是我们作为公民能够做的最有力量的事情之一。",
+      "note": "caring about 为并列动名词；原片关于公民参与的观点。",
       "vocabs": [
         {
-          "word": "Some political groups support",
-          "meaning": "一些政治团体支持……",
-          "example": "Some political groups support the proposal, while others want to revise it."
+          "word": "political institutions",
+          "meaning": "政治机构",
+          "example": "The course examines political institutions."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 361040,
-      "endMs": 363040,
-      "en": "giving the European Parliament greater powers",
-      "zh": "赋予欧洲议会更多权力，",
-      "note": "give 人或机构 + 事物是双宾语结构；powers 在此指法定权限，不是能力大小的泛称。",
+      "startMs": 422760,
+      "endMs": 427320,
+      "en": "The last few years have shown that extreme things can happen through elections.",
+      "zh": "过去几年显示，一些重大而极端的变化可以通过选举发生。",
+      "note": "last few years 以原片发表时间为准，而非当前新闻评论。",
       "vocabs": [
         {
-          "word": "giving the European Parliament greater powers",
-          "meaning": "赋予欧洲议会更多权力",
-          "example": "The proposal discusses giving the European Parliament greater powers."
+          "word": "elections",
+          "meaning": "选举",
+          "example": "The report reviews elections."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 363040,
-      "endMs": 365040,
-      "en": "to strengthen its role in representing voters.",
-      "zh": "以加强它代表选民的作用。",
-      "note": "strengthen 指使某方面作用更强；to 开头的不定式说明支持更多权力者所看重的目的。",
+      "startMs": 427860,
+      "endMs": 431960,
+      "en": "We have to decide if we want to be an active part of this process.",
+      "zh": "我们必须决定是否想积极参与这一过程。",
+      "note": "active part 表示主动参与；为原片广泛的公民参与倡议。",
       "vocabs": [
         {
-          "word": "strengthen its role",
-          "meaning": "加强它的作用",
-          "example": "Better funding could strengthen its role in the community."
+          "word": "active part",
+          "meaning": "积极参与者",
+          "example": "She played an active part in the discussion."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 365040,
-      "endMs": 367040,
-      "en": "Others prefer the current balance",
-      "zh": "也有人更愿意维持现有的权力平衡，",
-      "note": "prefer 表示比较后的倾向；current balance 在此指影片讨论时的机构权力关系。",
+      "startMs": 432380,
+      "endMs": 440560,
+      "en": "If we don't take part in the struggle for power that is politics, others will, and we might not like what they decide for us.",
+      "zh": "如果我们不参与被称为政治的权力争论，其他人就会参与，而我们可能不喜欢他们代我们作出的决定。",
+      "note": "take part in 即参加；照录作者观点，不作个性化政治选择建议。",
       "vocabs": [
         {
-          "word": "prefer the current balance",
-          "meaning": "更倾向于维持现有平衡",
-          "example": "Several members prefer the current balance between study and practice."
+          "word": "take part in",
+          "meaning": "参加",
+          "example": "Many people take part in a debate."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 367040,
-      "endMs": 369040,
-      "en": "or advocate reducing some of Parliament’s powers.",
-      "zh": "或主张削减欧洲议会的一些权力。",
-      "note": "advocate 后可以直接接动名词；some 限定一部分权力，并非全部。",
+      "startMs": 442060,
+      "endMs": 448480,
+      "en": "Because Europe is an important topic for us, we've translated this video into as many European languages as possible.",
+      "zh": "因为欧洲是我们十分重视的话题，所以我们已将这部视频翻译成尽可能多的欧洲语言。",
+      "note": "as many...as possible 表示尽可能多。",
       "vocabs": [
         {
-          "word": "advocate reducing",
-          "meaning": "主张减少；倡议削减",
-          "example": "Some residents advocate reducing traffic near the school."
+          "word": "translated",
+          "meaning": "翻译",
+          "example": "The book was translated into several languages."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 369040,
-      "endMs": 371040,
-      "en": "These are different positions",
-      "zh": "这些是不同的立场，",
-      "note": "position 这里指对问题的观点，不是物理位置；on 引出这些观点所针对的问题。",
+      "startMs": 449300,
+      "endMs": 454020,
+      "en": "A couple of European YouTubers narrated it and uploaded it to their own channels.",
+      "zh": "几位欧洲 YouTube 创作者为它配音，并将视频上传到各自的频道。",
+      "note": "narrate 表示为视频讲述或配音。",
       "vocabs": [
         {
-          "word": "different positions",
-          "meaning": "不同立场",
-          "example": "The article presents different positions without endorsing one."
+          "word": "narrated",
+          "meaning": "配音；旁白",
+          "example": "The actor narrated the documentary."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 371040,
-      "endMs": 373040,
-      "en": "on how the Union should develop.",
-      "zh": "分别回应欧盟应该如何发展的问题。",
-      "note": "should 在这里表达各方关于“应该”的规范判断，不是在预测实际发展。",
+      "startMs": 454820,
+      "endMs": 457500,
+      "en": "Thank you to Funk and all YouTubers who helped us.",
+      "zh": "感谢 Funk 以及所有帮助我们的 YouTube 创作者。",
+      "note": "Funk 是原片鸣谢名称。",
       "vocabs": [
         {
-          "word": "how the Union should develop",
-          "meaning": "欧盟应该如何发展",
-          "example": "The panel discussed different ideas about how the Union should develop."
+          "word": "helped",
+          "meaning": "提供帮助",
+          "example": "Many people helped us."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 373040,
-      "endMs": 376040,
-      "en": "National elections also have an indirect effect on the EU",
-      "zh": "成员国的全国性选举也会对欧盟产生间接影响，",
-      "note": "effect on 后接受到影响的对象；indirect 表明这种影响要通过下一条所述的中间环节。",
-      "vocabs": [
-        {
-          "word": "an indirect effect on",
-          "meaning": "对……的间接影响",
-          "example": "The new bus schedule had an indirect effect on library attendance."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 376040,
-      "endMs": 378040,
-      "en": "through the national governments that are formed,",
-      "zh": "这种影响通过选举后组成的各国政府传导，",
-      "note": "that are formed 是被动关系从句，修饰 national governments；through 引出影响所经由的渠道。",
-      "vocabs": [
-        {
-          "word": "the national governments that are formed",
-          "meaning": "组建起来的各成员国政府",
-          "example": "The chart shows the national governments that are formed after the election."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 378040,
-      "endMs": 380040,
-      "en": "because those governments take part in",
-      "zh": "因为这些政府会参与",
-      "note": "take part in 是固定搭配，后面接所参与的活动；这条的宾语在下一条。",
-      "vocabs": [
-        {
-          "word": "take part in",
-          "meaning": "参加；参与",
-          "example": "Several volunteers take part in the weekly reading group."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 380040,
-      "endMs": 382040,
-      "en": "the decisions of the two Councils.",
-      "zh": "欧盟两个理事会的决策。",
-      "note": "of 表明决定由哪些机构作出；the two Councils 承接片中区分的欧洲理事会与欧盟理事会。",
-      "vocabs": [
-        {
-          "word": "the decisions of the two Councils",
-          "meaning": "两个理事会的决策",
-          "example": "The chapter compares the decisions of the two Councils."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 386040,
-      "endMs": 388040,
-      "en": "National debates sometimes describe a decision as something",
-      "zh": "各国国内的讨论有时会把某项决定说成一件",
-      "note": "describe A as B 表示用某种说法来描述 A；B 在下一条补充为“欧盟自己作出的决定”。",
-      "vocabs": [
-        {
-          "word": "describe a decision as",
-          "meaning": "把一项决定描述为……",
-          "example": "The speakers describe a decision as final only after the vote."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 388040,
-      "endMs": 390040,
-      "en": "that the EU did on its own.",
-      "zh": "欧盟独自作出的决定。",
-      "note": "on its own 表示不靠别的主体参与；that 从句承接上条，并不是说欧盟事实上独立作出这些决定。",
-      "vocabs": [
-        {
-          "word": "did on its own",
-          "meaning": "独自做的",
-          "example": "The report explains what the committee did on its own."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 390040,
-      "endMs": 393040,
-      "en": "When assessing such claims, it is useful to distinguish",
-      "zh": "判断这类说法时，最好先分清楚，",
-      "note": "when 后的 assessing 省略了与主句语境一致的主语；such 回指上文这一类说法。",
-      "vocabs": [
-        {
-          "word": "When assessing such claims",
-          "meaning": "在评估这类说法时",
-          "example": "When assessing such claims, we check which documents they are based on."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 393040,
-      "endMs": 395040,
-      "en": "which institution proposed a measure,",
-      "zh": "由哪个机构提出措施，",
-      "note": "propose 指把方案提出来；measure 在公共事务语境下表示措施，提出不等于通过。",
-      "vocabs": [
-        {
-          "word": "proposed a measure",
-          "meaning": "提出了一项措施",
-          "example": "The committee proposed a measure to improve access to the museum."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 395040,
-      "endMs": 397040,
-      "en": "which institutions adopted it",
-      "zh": "由哪些机构通过措施，",
-      "note": "adopt 在决策语境下表示正式通过；it 回指前条的 measure。",
-      "vocabs": [
-        {
-          "word": "which institutions adopted it",
-          "meaning": "哪些机构通过了它",
-          "example": "The article identifies which institutions adopted it."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 397040,
-      "endMs": 399040,
-      "en": "and what role national governments had in the decision.",
-      "zh": "以及各国政府在决定中扮演了什么角色。",
-      "note": "have a role in 表示在某个过程中起作用；what role 引出的间接疑问使用陈述语序。",
-      "vocabs": [
-        {
-          "word": "what role national governments had",
-          "meaning": "各国政府扮演了什么角色",
-          "example": "The class discussed what role national governments had in the agreement."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 399040,
-      "endMs": 402040,
-      "en": "In some cases, those governments helped make the decision",
-      "zh": "在一些情况下，这些政府也参与了决策，",
-      "note": "help 后可直接接动词原形 make；helped 表示参与并起了一定作用，不一定是唯一决策方。",
-      "vocabs": [
-        {
-          "word": "helped make the decision",
-          "meaning": "参与作出决定",
-          "example": "Several volunteers helped make the decision."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 402040,
-      "endMs": 404040,
-      "en": "through their representatives in the Council.",
-      "zh": "参与方式是派代表出席欧盟理事会。",
-      "note": "representative 指代表某方发言或参与的人；此处 Council 指欧盟理事会。",
-      "vocabs": [
-        {
-          "word": "their representatives in the Council",
-          "meaning": "它们在欧盟理事会的代表",
-          "example": "The guide explains the role of their representatives in the Council."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 404040,
-      "endMs": 407040,
-      "en": "Democratic procedures can be complicated",
-      "zh": "民主程序可能很复杂，",
-      "note": "procedure 指按特定步骤办理事情的程序；can be 表示可能如此，不是一概而论。",
-      "vocabs": [
-        {
-          "word": "Democratic procedures",
-          "meaning": "民主程序",
-          "example": "The textbook compares democratic procedures in several institutions."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 407040,
-      "endMs": 409040,
-      "en": "even when the questions at stake are important.",
-      "zh": "即使有待决定的问题很重要，也是如此。",
-      "note": "at stake 常指某事的利害攸关；questions 在这里指议题，而不是单纯提问。",
-      "vocabs": [
-        {
-          "word": "the questions at stake",
-          "meaning": "事关决策的那些问题",
-          "example": "The introduction sets out the questions at stake in the discussion."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 409040,
-      "endMs": 411040,
-      "en": "The EU has several levels of government",
-      "zh": "欧盟有多层治理架构，",
-      "note": "level 表示组织层级；government 在这里指不同层级的治理安排，不单指某一届政府。",
-      "vocabs": [
-        {
-          "word": "several levels of government",
-          "meaning": "多层治理架构",
-          "example": "The map shows responsibilities shared across several levels of government."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 411040,
-      "endMs": 413040,
-      "en": "and forms of representation, which adds complexity.",
-      "zh": "还有多种代表机制，这也增加了复杂性。",
-      "note": "form 可指某种制度形式；which 回指上文所说的多层治理和多种代表机制。",
-      "vocabs": [
-        {
-          "word": "forms of representation",
-          "meaning": "代表机制的形式",
-          "example": "The lecture introduces different forms of representation."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 413040,
-      "endMs": 416040,
-      "en": "As a conclusion, the film presents voting",
-      "zh": "作为结语，2019 年的影片把投票，",
-      "note": "as 在这里说明这一段的功能；下文是原片的公民参与表述，并非代听众作决定。",
-      "vocabs": [
-        {
-          "word": "As a conclusion",
-          "meaning": "作为结语；作为总结",
-          "example": "As a conclusion, the guide reviews the main terms."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 416040,
-      "endMs": 419040,
-      "en": "and following the development of political institutions",
-      "zh": "以及关注政治机构如何发展，",
-      "note": "follow 在这里指持续关注，不是跟在什么后面；following 与上一条 voting 并列。",
-      "vocabs": [
-        {
-          "word": "following the development of political institutions",
-          "meaning": "关注政治机构的发展",
-          "example": "The course involves following the development of political institutions over time."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 419040,
-      "endMs": 421040,
-      "en": "as ways for citizens to participate in public life.",
-      "zh": "列为公民参与公共生活的方式。",
-      "note": "participate 通常与 in 搭配；public life 泛指公共事务和社会参与。",
-      "vocabs": [
-        {
-          "word": "participate in public life",
-          "meaning": "参与公共生活",
-          "example": "The museum asked residents what it means to participate in public life."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 421040,
-      "endMs": 423040,
-      "en": "That is the film’s civic message.",
-      "zh": "这就是影片想传达的公民参与理念。",
-      "note": "civic 说明与公民和公共生活有关；message 是影片想传达的观点，而非指令。",
-      "vocabs": [
-        {
-          "word": "the film’s civic message",
-          "meaning": "影片的公民参与理念",
-          "example": "The review describes the film’s civic message in neutral terms."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 423040,
-      "endMs": 425040,
-      "en": "Elections can have major consequences for policy",
-      "zh": "选举可能对政策产生重大影响，",
-      "note": "consequences for 指某个决定对相关对象带来的后果；can 不保证具体结果。",
-      "vocabs": [
-        {
-          "word": "major consequences for policy",
-          "meaning": "对政策的重大影响",
-          "example": "The proposal could have major consequences for policy."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 425040,
-      "endMs": 428040,
-      "en": "and for the people whose interests are represented.",
-      "zh": "也可能影响那些有代表为自身利益发声的人。",
-      "note": "whose 引出所属关系；are represented 是被动，强调谁的利益被代表。",
-      "vocabs": [
-        {
-          "word": "whose interests are represented",
-          "meaning": "其利益得到代表的",
-          "example": "The report asks whose interests are represented in the process."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 428040,
-      "endMs": 430040,
-      "en": "People can decide what kind of participation",
-      "zh": "人们可以自行决定，什么样的参与方式",
-      "note": "what kind of 问类别；participation 是指参与，而非某种固定形式。",
-      "vocabs": [
-        {
-          "word": "what kind of participation",
-          "meaning": "哪种参与方式",
-          "example": "The coordinator asked what kind of participation would work for the group."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 430040,
-      "endMs": 432040,
-      "en": "fits their own situation.",
-      "zh": "适合自己的情况。",
-      "note": "fit 在这里表示合适而非穿得下；own 强调个人的情况各异。",
-      "vocabs": [
-        {
-          "word": "fits their own situation",
-          "meaning": "适合他们自己的处境",
-          "example": "Everyone can choose an arrangement that fits their own situation."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 432040,
-      "endMs": 434040,
-      "en": "Those who take part",
-      "zh": "参与其中的人，",
-      "note": "Those who 指符合某条件的那群人；take part 相当于 participate，宾语可省略。",
-      "vocabs": [
-        {
-          "word": "Those who take part",
-          "meaning": "那些参与其中的人",
-          "example": "Those who take part can submit a short reflection."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 434040,
-      "endMs": 436040,
-      "en": "can express their priorities in public decisions.",
-      "zh": "可以在公共决策中表达自己看重什么。",
-      "note": "priority 可以指最重视或排在前面的事项；express 强调把它说出来。",
-      "vocabs": [
-        {
-          "word": "express their priorities",
-          "meaning": "表达自己优先考虑的事项",
-          "example": "The meeting gave residents space to express their priorities."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 436040,
-      "endMs": 437040,
-      "en": "Others may express different priorities,",
-      "zh": "别人也可能表达不同的关注重点，",
-      "note": "may 为可能性留余地；different 指观点有差异，不预设哪一方正确。",
-      "vocabs": [
-        {
-          "word": "may express different priorities",
-          "meaning": "可能表达不同的关注重点",
-          "example": "Different teams may express different priorities."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 437040,
-      "endMs": 440040,
-      "en": "and these differences are part of how democratic debate works.",
-      "zh": "这些差异，也是民主讨论的一部分。",
-      "note": "how…works 指过程怎样运行；part of 表明差异并非整个过程。",
-      "vocabs": [
-        {
-          "word": "part of how democratic debate works",
-          "meaning": "民主讨论运作的一部分",
-          "example": "The lecture looks at disagreement as part of how democratic debate works."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 441040,
-      "endMs": 444040,
-      "en": "Because Europe is an important topic for us,",
-      "zh": "因为欧洲是我们看重的话题，",
-      "note": "for us 交代评价出自创作者；此处开始回顾原片的制作与发行。",
-      "vocabs": [
-        {
-          "word": "an important topic for us",
-          "meaning": "一个我们看重的话题",
-          "example": "Language access is an important topic for us."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 444040,
-      "endMs": 446040,
-      "en": "we've translated this video into",
-      "zh": "我们把这支视频翻译成了",
-      "note": "translate A into B 的 into 后接目标语言；本句的语言范围在下一条。",
-      "vocabs": [
-        {
-          "word": "translated this video into",
-          "meaning": "把这支视频翻译成……",
-          "example": "The volunteers translated this video into Spanish."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 446040,
-      "endMs": 448040,
-      "en": "as many European languages as possible.",
-      "zh": "尽可能多的欧洲语言。",
-      "note": "as many…as possible 用于可数复数；possible 表示能力允许范围，不声称涵盖全部。",
-      "vocabs": [
-        {
-          "word": "as many European languages as possible",
-          "meaning": "尽可能多的欧洲语言",
-          "example": "The team hoped to offer captions in as many European languages as possible."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 448040,
-      "endMs": 451040,
-      "en": "A couple of European YouTubers narrated it",
-      "zh": "有几位欧洲的 YouTube 创作者为它配了旁白，",
-      "note": "narrate 可指讲述故事，也可指为影片配旁白；it 指本视频的语言版本。",
-      "vocabs": [
-        {
-          "word": "narrated it",
-          "meaning": "为它配了旁白",
-          "example": "The author narrated it herself for the recording."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 451040,
-      "endMs": 454040,
-      "en": "and uploaded it to their own channels.",
-      "zh": "并上传到了各自的频道。",
-      "note": "own 强调频道归创作者自己所有；上传是原片当时所述的发行安排。",
-      "vocabs": [
-        {
-          "word": "their own channels",
-          "meaning": "各自的频道",
-          "example": "The musicians shared the performances on their own channels."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 454040,
-      "endMs": 457040,
-      "en": "Thank you to Funk and all YouTubers who helped us.",
-      "zh": "感谢 Funk，也感谢所有伸出援手的 YouTube 创作者。",
-      "note": "who 从句限定感谢对象；Funk 是原片称呼的专名，保留不译。",
-      "vocabs": [
-        {
-          "word": "all YouTubers who helped us",
-          "meaning": "所有帮助我们的 YouTube 创作者",
-          "example": "The credits thank all YouTubers who helped us record the event."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 457040,
-      "endMs": 459040,
-      "en": "You can find the playlist with all",
-      "zh": "视频简介里的播放列表，汇集了",
-      "note": "with 补充说明列表中含有哪些内容；all 的具体对象在下一条。",
-      "vocabs": [
-        {
-          "word": "the playlist with all",
-          "meaning": "收录全部……的播放列表",
-          "example": "The lesson includes the playlist with all the practice clips."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 459040,
-      "endMs": 461040,
-      "en": "language versions in the description.",
-      "zh": "各个语言版本。",
-      "note": "language 作前置名词修饰 versions；in the description 指原片所述的位置。",
+      "startMs": 457860,
+      "endMs": 460880,
+      "en": "You can find the playlist with all language versions in the description.",
+      "zh": "你可以在视频简介中找到包含所有语言版本的播放列表。",
+      "note": "playlist 为播放列表，description 指视频简介。",
       "vocabs": [
         {
           "word": "language versions",
-          "meaning": "不同语言的版本",
-          "example": "Several language versions are available in the archive."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 467040,
-      "endMs": 469040,
-      "en": "Thank you for watching!",
-      "zh": "感谢观看！",
-      "note": "thank you for 后可接动名词，说明感谢的缘由；这是常见片尾用语。",
-      "vocabs": [
-        {
-          "word": "Thank you for watching",
-          "meaning": "感谢观看",
-          "example": "Thank you for watching our short film."
+          "meaning": "语言版本",
+          "example": "The article has several language versions."
         }
       ]
     }
