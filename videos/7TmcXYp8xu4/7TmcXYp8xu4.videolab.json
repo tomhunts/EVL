@@ -6,1516 +6,1261 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5000,
-      "en": "Genetically modified organisms are the subject of public debate, especially in food and agriculture.",
-      "zh": "转基因生物一直是公共讨论的议题，在食品和农业领域尤其如此。",
-      "note": "the subject of 指被讨论或研究的对象；这里不表示所有争议已有一致结论。",
+      "startMs": 1080,
+      "endMs": 4520,
+      "en": "GMOs are one of the most controversial areas of science.",
+      "zh": "转基因生物是科学中最具争议的领域之一。",
+      "note": "GMO 是 genetically modified organism 的缩写；one of 后接复数名词。",
       "vocabs": [
         {
-          "word": "the subject of public debate",
-          "meaning": "公共讨论的议题",
-          "example": "The proposed library hours became the subject of public debate."
+          "word": "controversial",
+          "meaning": "有争议的",
+          "example": "The proposal was controversial."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 12000,
-      "en": "Applications differ. For example, some medicines, including insulin, are made using biotechnology,",
-      "zh": "这类技术用途各不相同。例如，包括胰岛素在内的一些药品是利用生物技术生产的，",
-      "note": "are made 把焦点放在产品上；using 引出所用技术，而非制作步骤。",
+      "startMs": 5440,
+      "endMs": 11800,
+      "en": "Genetic engineering is used in many fields, but even though medical applications like GM insulin are widely accepted,",
+      "zh": "基因工程应用于很多领域，但尽管转基因胰岛素等医疗应用受到广泛认可，",
+      "note": "even though 引导让步；GM insulin 指借助基因工程生产的胰岛素。",
       "vocabs": [
         {
-          "word": "are made using biotechnology",
-          "meaning": "利用生物技术生产",
-          "example": "The article notes which products are made using biotechnology."
+          "word": "genetic engineering",
+          "meaning": "基因工程",
+          "example": "Genetic engineering is a field of research."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 12000,
-      "endMs": 16000,
+      "startMs": 12620,
+      "endMs": 15380,
       "en": "the debate heats up when it comes to food and agriculture.",
-      "zh": "但话题一转到食品和农业，争论就激烈起来。",
-      "note": "heat up 在这里是比喻，也可表示讨论或竞争变得更激烈。",
+      "zh": "一涉及食物和农业，争论就会变得激烈。",
+      "note": "heat up 为比喻，指争论升温；when it comes to 表谈及。",
       "vocabs": [
         {
-          "word": "the debate heats up",
-          "meaning": "争论变得激烈",
-          "example": "The debate heats up whenever the seating plan comes up."
+          "word": "heats up",
+          "meaning": "变得激烈",
+          "example": "The discussion heats up."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 16000,
-      "endMs": 20000,
-      "en": "Why are these uses assessed and debated differently?",
-      "zh": "为什么这些用途得到的评估、引起的讨论会有所不同？",
-      "note": "assessed 与 debated 共用被动结构；differently 说明处理方式不同。",
+      "startMs": 16260,
+      "endMs": 19660,
+      "en": "Why is that? Why is the same thing treated so differently?",
+      "zh": "这是为什么？为什么同样的事物受到如此不同的对待？",
+      "note": "be treated 为被动语态；so 修饰 differently 强调差异。",
       "vocabs": [
         {
-          "word": "assessed and debated differently",
-          "meaning": "评估和讨论的方式不同",
-          "example": "The two bids were assessed and debated differently."
+          "word": "treated",
+          "meaning": "被对待",
+          "example": "Everyone should be treated fairly."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 20000,
-      "endMs": 28000,
-      "en": "The video reviews the evidence, concerns and possible uses of genetically engineered crops.",
-      "zh": "本片回顾了基因工程作物的相关证据、引发的担忧以及可能的用途。",
-      "note": "evidence 通常不可数；possible 限定用途的性质，不等于已确认或已采用。",
+      "startMs": 20360,
+      "endMs": 27100,
+      "en": "Let's try to get to the bottom of this and explore the facts, the fears, and the future of GMOs.",
+      "zh": "让我们试着弄清问题的根源，来探究转基因生物的事实、担忧以及未来。",
+      "note": "get to the bottom of 是查明真相、找到根源的习语。",
       "vocabs": [
         {
-          "word": "the evidence, concerns and possible uses",
-          "meaning": "证据、担忧以及可能的用途",
-          "example": "The report reviews the evidence, concerns and possible uses of the new display."
+          "word": "get to the bottom of",
+          "meaning": "弄清……的真相",
+          "example": "We need to get to the bottom of the problem."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 31000,
-      "endMs": 36000,
-      "en": "Genetic Engineering",
-      "zh": "基因工程",
-      "note": "标题采用两个词首字母大写；普通行文中通常写成小写 genetic engineering。",
+      "startMs": 42080,
+      "endMs": 46100,
+      "en": "Humans have been genetically modifying plants and animals for thousands of years.",
+      "zh": "数千年来，人类一直在改变植物和动物的遗传特性。",
+      "note": "现在完成进行时表持续到叙述当时的行为；这里泛指传统选育等遗传变化。",
       "vocabs": [
         {
-          "word": "Genetic Engineering",
-          "meaning": "基因工程",
-          "example": "The lecture on genetic engineering is part of the history-of-science course."
+          "word": "genetically modifying",
+          "meaning": "改变遗传特性",
+          "example": "The text discusses genetically modifying plants."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 42000,
-      "endMs": 46000,
-      "en": "Humans have shaped inherited traits in plants and animals through domestication for thousands of years.",
-      "zh": "几千年来，人类通过驯化改变了动植物的遗传性状。",
-      "note": "through 可以引出形成某个结果的过程，不是字面上的「穿过」。",
+      "startMs": 46540,
+      "endMs": 51680,
+      "en": "Maybe a few of your crops had very good yields, maybe one of your wolves was especially loyal.",
+      "zh": "也许你的几种作物产量很高，也许你的一只狼特别忠诚。",
+      "note": "yield 作名词指产量；两个 maybe 用于假想举例。",
       "vocabs": [
         {
-          "word": "through domestication",
-          "meaning": "通过驯化",
-          "example": "The museum traces changes in crop traits through domestication."
+          "word": "yields",
+          "meaning": "产量",
+          "example": "Good soil can improve crop yields."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 46000,
-      "endMs": 52000,
-      "en": "Maybe a few of your crops had very good yields, maybe one of your wolves was especially loyal.",
-      "zh": "也许你种的作物里有几株产量很高；也许你养的狼里，有一只格外忠诚。",
-      "note": "yield 作可数名词可指产量或收成；两个 maybe 是旁白为说明概念而设想的例子。",
+      "startMs": 52160,
+      "endMs": 56620,
+      "en": "So you did the smart thing and bred the plants and animals that had traits beneficial to you.",
+      "zh": "于是你做了件聪明的事，选育具有对你有利性状的动植物。",
+      "note": "bred 为 breed 的过去式；beneficial to 表对……有益。",
       "vocabs": [
         {
-          "word": "had very good yields",
-          "meaning": "产量很高",
-          "example": "According to the old records, both orchards had very good yields."
+          "word": "traits",
+          "meaning": "性状；特征",
+          "example": "Plants inherit traits from their parents."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 52000,
-      "endMs": 57000,
-      "en": "People often bred plants and animals that showed traits they found useful.",
-      "zh": "人们常挑选表现出有用性状的动植物来繁育。",
-      "note": "traits 后省略关系词 that；find A useful 表示认为 A 有用，不是发现某个物件。",
+      "startMs": 56620,
+      "endMs": 63860,
+      "en": "Traits are just an expression of genes. So with each generation, those genes got more pronounced.",
+      "zh": "性状就是基因的表达。于是随着世代更替，那些基因的表现变得越来越明显。",
+      "note": "with each generation 表每经历一代；pronounced 表明显。",
       "vocabs": [
         {
-          "word": "traits they found useful",
-          "meaning": "他们认为有用的性状",
-          "example": "The archivist listed the traits they found useful in a filing system."
+          "word": "pronounced",
+          "meaning": "明显的；显著的",
+          "example": "The difference became more pronounced."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 57000,
-      "endMs": 65000,
-      "en": "Many traits reflect both inherited differences and environmental conditions.",
-      "zh": "很多性状既反映遗传差异，也受环境条件的影响。",
-      "note": "both A and B 强调同时考虑两类因素，不能只归因于其中一个。",
+      "startMs": 65940,
+      "endMs": 72420,
+      "en": "After thousands of years, almost every single plant and animal around us is vastly different from its pre-domesticated state.",
+      "zh": "经过数千年，我们身边几乎每一种动植物都与驯化前的状态有着巨大差异。",
+      "note": "vastly 修饰 different；pre- 表之前，domesticated 表被驯化。",
       "vocabs": [
         {
-          "word": "both inherited differences and environmental conditions",
-          "meaning": "遗传差异和环境条件两方面",
-          "example": "The chart compares both initial costs and ongoing expenses."
+          "word": "pre-domesticated",
+          "meaning": "驯化前的",
+          "example": "Researchers study the pre-domesticated forms of crops."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 65000,
-      "endMs": 73000,
-      "en": "Over generations, breeding changed many domesticated populations.",
-      "zh": "一代代下来，育种改变了许多驯化种群。",
-      "note": "over 在此表示变化跨越一段较长时间，而不是下一代立刻完成。",
+      "startMs": 73360,
+      "endMs": 79780,
+      "en": "If humans have been changing genes for millennia, what makes a so-called genetically modified organism or GMO different?",
+      "zh": "如果人类已改变基因数千年，那么所谓的转基因生物，简称GMO，有什么不同呢？",
+      "note": "what makes...different 为疑问结构；millennia 是 millennium 的复数。",
       "vocabs": [
         {
-          "word": "Over generations",
-          "meaning": "经过许多代；一代代下来",
-          "example": "Over generations, the two stories grew apart."
+          "word": "millennia",
+          "meaning": "数千年",
+          "example": "The region has been inhabited for millennia."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 73000,
-      "endMs": 80000,
-      "en": "So how does conventional breeding differ from what regulators call genetic modification?",
-      "zh": "那么，相比监管机构所说的基因改造，常规育种有什么不同？",
-      "note": "conventional 指按照既有惯例归类；what regulators call 引出监管语境中的叫法。",
+      "startMs": 81040,
+      "endMs": 86600,
+      "en": "Selective breeding is basically hoping for lucky hits. Genetic engineering eliminates this factor.",
+      "zh": "选择性育种基本上是期待碰巧出现理想结果。基因工程消除了这一因素。",
+      "note": "selective breeding 为选择性育种；此处用 lucky hits 比喻偶然得到目标性状。",
       "vocabs": [
         {
-          "word": "conventional breeding",
-          "meaning": "常规育种",
-          "example": "The chapter introduces conventional breeding in its historical context."
+          "word": "Selective breeding",
+          "meaning": "选择性育种",
+          "example": "Selective breeding can change crop traits."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 80000,
-      "endMs": 84000,
-      "en": "Selective breeding makes use of variation among offspring.",
-      "zh": "选择性育种利用的是后代之间已有的变异。",
-      "note": "make use of 表示利用已有条件；variation 在此泛指个体间的差异。",
+      "startMs": 86600,
+      "endMs": 92920,
+      "en": "We can choose the traits we want, make fruit grow bigger, immune to pests and so on.",
+      "zh": "我们可以选择想要的性状，让果实更大、免受害虫侵害等等。",
+      "note": "make + 名词 + 动词原形是使役结构；and so on 表等等。",
       "vocabs": [
         {
-          "word": "makes use of variation",
-          "meaning": "利用差异或变异",
-          "example": "The design makes use of variation in color and texture."
+          "word": "immune to",
+          "meaning": "对……免疫；不受影响",
+          "example": "The material is immune to rust."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 84000,
-      "endMs": 93000,
-      "en": "Genetic engineering can change particular genetic material more directly. Whether a desired trait works still requires testing.",
-      "zh": "基因工程能更直接地改变特定的遗传物质。但目标性状能否发挥预期作用，仍需要检验。",
-      "note": "still 指即便前面有所改变，这个要求依然存在；不能把修改等同于效果已经证实。",
+      "startMs": 93540,
+      "endMs": 96080,
+      "en": "So why are people concerned about them?",
+      "zh": "那么，人们为什么担心它们呢？",
+      "note": "be concerned about 意为对某事担忧。",
       "vocabs": [
         {
-          "word": "still requires testing",
-          "meaning": "仍需要检验",
-          "example": "The revised booking form still requires testing."
+          "word": "concerned about",
+          "meaning": "担心",
+          "example": "She is concerned about the environment."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 93000,
-      "endMs": 96000,
-      "en": "So why are people concerned about them?",
-      "zh": "那么，人们为什么会担心这类作物呢？",
-      "note": "be concerned about 后接担忧的对象；them 回指前面讨论的作物。",
+      "startMs": 100160,
+      "endMs": 103340,
+      "en": "Let's start with one of the most common objections to GMOs.",
+      "zh": "让我们从最常见的反对转基因生物的理由之一说起。",
+      "note": "objection to 是反对……的意见。",
       "vocabs": [
         {
-          "word": "concerned about them",
-          "meaning": "对它们感到担忧",
-          "example": "The unexplained delays made passengers concerned about their connections."
+          "word": "objections",
+          "meaning": "反对意见",
+          "example": "He raised several objections."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 100000,
-      "endMs": 104000,
-      "en": "Let's start with one of the most common objections to GMOs.",
-      "zh": "先说人们反对转基因生物时最常提到的一项理由。",
-      "note": "one of 后接复数；objection to 表示针对某事提出反对，不能读成所有人的意见。",
+      "startMs": 104320,
+      "endMs": 110600,
+      "en": "Gene flow, meaning GM crops could mix with traditional crops and introduce unwanted new characteristics into them.",
+      "zh": "基因流动，也就是说转基因作物可能与传统作物发生杂交，并将不希望出现的新性状引入其中。",
+      "note": "meaning 为分词短语进一步解释；gene flow 指基因在种群间的流动。",
       "vocabs": [
         {
-          "word": "one of the most common objections",
-          "meaning": "最常见的反对理由之一",
-          "example": "Noise was one of the most common objections to the proposed venue."
+          "word": "Gene flow",
+          "meaning": "基因流动",
+          "example": "Gene flow can occur between populations."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 104000,
-      "endMs": 111000,
-      "en": "Gene flow is the movement of genetic variants between populations. It can occur with conventional and genetically engineered crops.",
-      "zh": "基因流动是遗传变异在种群间的转移。常规作物和基因工程作物都可能发生这种情况。",
-      "note": "population 在生物语境中指种群；between 指转移发生在不同群体之间。",
+      "startMs": 111440,
+      "endMs": 119260,
+      "en": "There is a method that might guarantee complete prevention, but is a big anti-GMO argument by itself. Terminator seeds.",
+      "zh": "有一种可能保证完全防止这一现象的方法，但它本身却是一个重要的反转基因论据：终结者种子。",
+      "note": "but is 与 might guarantee 并列修饰 method；Terminator seeds 是原视频讨论的概念。",
       "vocabs": [
         {
-          "word": "between populations",
-          "meaning": "在不同种群之间",
-          "example": "The study compares average leaf size between populations."
+          "word": "by itself",
+          "meaning": "其本身",
+          "example": "The evidence is insufficient by itself."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 111000,
-      "endMs": 118000,
-      "en": "One historical proposal to limit seed reproduction itself drew criticism.",
-      "zh": "过去曾有人提出限制种子繁殖，这一提议本身就遭到批评。",
-      "note": "historical 提示是历史上的提案；proposal 本身不表示已经获准或实施。",
+      "startMs": 120500,
+      "endMs": 125760,
+      "en": "The idea is that they could produce sterile plants, requiring farmers to buy new seeds every year.",
+      "zh": "这种构想是让它们产生不育植株，使农民不得不每年购买新种子。",
+      "note": "sterile 在植物语境指不育；requiring 表可能产生的结果。",
       "vocabs": [
         {
-          "word": "One historical proposal",
-          "meaning": "过去的一项提议",
-          "example": "One historical proposal called for a public reading room inside the station."
+          "word": "sterile",
+          "meaning": "不育的；无菌的",
+          "example": "Some hybrid plants are sterile."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 118000,
-      "endMs": 120000,
-      "en": "The video calls these controversial proposals terminator seeds.",
-      "zh": "本片把这些有争议提议涉及的种子称为「终结者种子」。",
-      "note": "controversial 表示存在公开争议；这里的说法属于片中提到的历史提案。",
+      "startMs": 126780,
+      "endMs": 131860,
+      "en": "The very concept of this, however, caused a public outcry, stopping the technology being put to use.",
+      "zh": "然而，这一概念本身就引起公众强烈抗议，使该技术未被投入应用。",
+      "note": "very 强调概念本身；public outcry 指公众强烈反对。",
       "vocabs": [
         {
-          "word": "these controversial proposals",
-          "meaning": "这些有争议的提议",
-          "example": "The council set aside time to discuss these controversial proposals."
+          "word": "public outcry",
+          "meaning": "公众强烈抗议",
+          "example": "The decision caused a public outcry."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 120000,
-      "endMs": 126000,
-      "en": "They raised concerns about farmers needing to buy new seed each season.",
-      "zh": "这些提议引发了一种担忧：农民可能每个种植季都得买新种子。",
-      "note": "raise concerns about 报告担忧，后接所担心的情形，不等于说它已发生。",
+      "startMs": 133460,
+      "endMs": 137520,
+      "en": "This brings us back to the unintentional spreading of engineered DNA.",
+      "zh": "这让我们回到经工程改造的DNA意外传播的问题上。",
+      "note": "bring us back to 用于回到论述前面的一点。",
       "vocabs": [
         {
-          "word": "raised concerns about",
-          "meaning": "引发了对……的担忧",
-          "example": "The schedule raised concerns about having too little time for rehearsal."
+          "word": "unintentional",
+          "meaning": "无意的；非故意的",
+          "example": "The mistake was unintentional."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 126000,
-      "endMs": 133000,
-      "en": "The original video describes public opposition, not an established farming practice.",
-      "zh": "原片描述的是公众的反对，并不是已经确立的农业做法。",
-      "note": "not 与前面的 public opposition 形成对照；established 表示已形成并落实为惯例。",
+      "startMs": 138720,
+      "endMs": 144480,
+      "en": "There have been cases of GMOs growing where they weren't planted and traces of modified genes found in foreign crops.",
+      "zh": "已有转基因生物在未被种植的地方生长、以及其他作物中发现改造基因痕迹的案例。",
+      "note": "there have been 引入既有案例；traces of 表微量痕迹。",
       "vocabs": [
         {
-          "word": "not an established farming practice",
-          "meaning": "并非已确立的农业做法",
-          "example": "The idea remained a proposal, not an established practice."
+          "word": "traces",
+          "meaning": "痕迹；微量",
+          "example": "The sample contained traces of salt."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 133000,
-      "endMs": 138000,
-      "en": "That brings us back to unintended movement of traits.",
-      "zh": "这就回到了性状意外传播的问题。",
-      "note": "bring us back to 常用来接回前面的主题，不是说人回到某个地方。",
+      "startMs": 145620,
+      "endMs": 152740,
+      "en": "But GM plants can't run wild entirely. Many crops pollinate themselves, and all crops have to be related to mingle.",
+      "zh": "但转基因植物并不能完全不受控制地到处生长。许多作物会自花授粉，而作物之间必须有亲缘关系才可能杂交。",
+      "note": "pollinate 指授粉；mingle 在此口语化描述植物间杂交。",
       "vocabs": [
         {
-          "word": "brings us back to",
-          "meaning": "把话题带回到……",
-          "example": "That example brings us back to our original question."
+          "word": "pollinate",
+          "meaning": "授粉",
+          "example": "Bees pollinate many flowering plants."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 138000,
-      "endMs": 145000,
-      "en": "A trait can spread outside a planting area in some cases.",
-      "zh": "某些情况下，一种性状可能扩散到种植区之外。",
-      "note": "outside 表示越出范围；前后的 can 和 in some cases 都限制结论，不表示每次都会发生。",
+      "startMs": 153620,
+      "endMs": 157740,
+      "en": "There are also cultural methods like buffer zones to keep unintentional crossing at a minimum.",
+      "zh": "也有诸如设置缓冲区的栽培方法，可以将意外杂交控制在最低程度。",
+      "note": "cultural 在农业语境可指栽培措施；at a minimum 表尽量少。",
       "vocabs": [
         {
-          "word": "outside a planting area",
-          "meaning": "在种植区之外",
-          "example": "The signs are posted outside a planting area."
+          "word": "buffer zones",
+          "meaning": "缓冲区",
+          "example": "Buffer zones separate the two areas."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 145000,
-      "endMs": 149000,
-      "en": "Whether it persists depends on the crop and the environment.",
-      "zh": "它能否持续存在，取决于作物和环境。",
-      "note": "whether 引出的整段作主语；depends on 后并列两项影响因素。",
+      "startMs": 158460,
+      "endMs": 165460,
+      "en": "But if it's possible in principle that a GMO could unintentionally cross with a non-GMO, there's actually a more important question.",
+      "zh": "但如果从原理上说，转基因生物可能无意间与非转基因生物杂交，其实还有一个更重要的问题。",
+      "note": "in principle 表从理论或原则上；cross with 表与……杂交。",
       "vocabs": [
         {
-          "word": "depends on the crop and the environment",
-          "meaning": "取决于作物和环境",
-          "example": "Whether the display can stay outdoors depends on the frame and the weather."
+          "word": "in principle",
+          "meaning": "原则上；理论上",
+          "example": "The proposal is possible in principle."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 149000,
-      "endMs": 153000,
-      "en": "Cross-pollination depends on biological compatibility and how the crop reproduces.",
-      "zh": "能否发生异花授粉，取决于生物上的相容性以及作物的繁殖方式。",
-      "note": "在本句讲的是能否发生授粉的生物条件；depend on 同时连到后面的 how 从句。",
+      "startMs": 166040,
+      "endMs": 170660,
+      "en": "Is food that comes from GM crops different to food from non-GM crops?",
+      "zh": "来自转基因作物的食物，与来自非转基因作物的食物有区别吗？",
+      "note": "different to 在英式英语中可表示不同于；that 定语从句限定 food。",
       "vocabs": [
         {
-          "word": "biological compatibility",
-          "meaning": "生物相容性",
-          "example": "The glossary defines biological compatibility in the context of pollination."
+          "word": "non-GM",
+          "meaning": "非转基因的",
+          "example": "The study compared GM and non-GM crops."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 153000,
-      "endMs": 155000,
-      "en": "Environmental assessments consider crop biology and management.",
-      "zh": "环境评估会考虑作物的生物学特性和管理情况。",
-      "note": "用复数作泛指；consider 表示纳入评估，并不预设评估结果。",
+      "startMs": 171540,
+      "endMs": 175220,
+      "en": "This question has been a major concern from the very beginning.",
+      "zh": "从一开始，这个问题就是一个主要的担忧。",
+      "note": "现在完成时表示从起点延续到当时；very 强调最初。",
       "vocabs": [
         {
-          "word": "Environmental assessments",
-          "meaning": "环境评估",
-          "example": "Environmental assessments consider the surroundings as well as the planned construction."
+          "word": "from the very beginning",
+          "meaning": "从最初开始",
+          "example": "We discussed safety from the very beginning."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 155000,
-      "endMs": 159320,
-      "en": "The chance of unintended crossing depends on the circumstances.",
-      "zh": "会不会发生非预期的杂交，要看具体情况。",
-      "note": "chance 表示概率或可能性；unintended 强调这不是原本计划的结果。",
+      "startMs": 175900,
+      "endMs": 182220,
+      "en": "GM plants that are destined to be eaten are checked for possible dangers and the results are evaluated by multiple agencies.",
+      "zh": "用于食用的转基因植物会接受潜在危险检查，结果由多个机构评估。",
+      "note": "两个被动结构说明检测与评估；原作者描述食用作物安全评估。",
       "vocabs": [
         {
-          "word": "chance of unintended crossing",
-          "meaning": "发生非预期杂交的可能性",
-          "example": "The report evaluates the chance of unintended crossing in each case."
+          "word": "evaluated",
+          "meaning": "评估",
+          "example": "The results were evaluated carefully."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 159320,
-      "endMs": 163279,
-      "en": "Gene flow is one environmental question.",
-      "zh": "基因流动是其中一个环境问题。",
-      "note": "one 表示只列举一项；question 指需要评估的议题，不等于已有负面结论。",
+      "startMs": 183360,
+      "endMs": 186760,
+      "en": "After more than 30 years and thousands of studies, the science is in.",
+      "zh": "经过三十多年和数千项研究，科学研究已经给出了结果。",
+      "note": "the science is in 是口语化表达，指已有相关研究结论；时间以2017年为参照。",
       "vocabs": [
         {
-          "word": "one environmental question",
-          "meaning": "一个环境方面的问题",
-          "example": "The report starts with one environmental question."
+          "word": "studies",
+          "meaning": "研究",
+          "example": "Several studies examined the issue."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 163279,
-      "endMs": 167919,
-      "en": "Food safety is a separate question:",
-      "zh": "食品安全则是另一个问题：",
-      "note": "separate 强调这两类评估需要区分；冒号引出接下来的具体问法。",
+      "startMs": 187580,
+      "endMs": 191040,
+      "en": "Eating GMO plants is no more risky than their non-GMO equivalent.",
+      "zh": "食用转基因植物并不比食用对应的非转基因植物风险更高。",
+      "note": "no more...than 表并不比……更；原视频讨论经过安全评估的食品，不能推广至未经评估的所有产品。",
       "vocabs": [
         {
-          "word": "a separate question",
-          "meaning": "一个独立的问题",
-          "example": "Cost is a separate question."
+          "word": "equivalent",
+          "meaning": "对应物；等价物",
+          "example": "The two devices have equivalent functions."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 167919,
-      "endMs": 173080,
-      "en": "what changes, if any, are present in the food?",
-      "zh": "食品本身究竟有没有变化？如果有，是什么变化？",
-      "note": "if any 是插入语，明确保留可能没有变化的情况。",
+      "startMs": 191980,
+      "endMs": 196180,
+      "en": "But don't just take our word for it. Sources for this and other claims are in the video description.",
+      "zh": "但别只听我们的一面之词。这项及其他论断的来源都在视频简介中。",
+      "note": "take someone's word for it 意为仅凭对方说法而相信。",
       "vocabs": [
         {
-          "word": "what changes, if any",
-          "meaning": "如果有变化，是什么变化",
-          "example": "The editor asked what changes, if any, were needed."
+          "word": "take our word for it",
+          "meaning": "只凭我们的话相信",
+          "example": "You don't have to take our word for it."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 173080,
-      "endMs": 177600,
-      "en": "Foods from engineered crops can be evaluated for specific safety concerns,",
-      "zh": "可以针对来自经基因工程改良作物的食品，评估具体的安全问题，",
-      "note": "被动形式强调可评估的对象；for 引出所要检查的问题。",
+      "startMs": 197000,
+      "endMs": 202500,
+      "en": "But what about plants that have been engineered to be toxic? For example, Bt crops.",
+      "zh": "但那些经工程改造而具有毒性的植物呢？比如Bt作物。",
+      "note": "what about 提出潜在反例；Bt 是苏云金芽孢杆菌的缩写。",
       "vocabs": [
         {
-          "word": "can be evaluated for",
-          "meaning": "可以针对……进行评估",
-          "example": "Each design can be evaluated for clarity."
+          "word": "toxic",
+          "meaning": "有毒的",
+          "example": "Some substances are toxic to insects."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 177600,
-      "endMs": 181719,
-      "en": "such as changes in composition or potential allergens. Requirements vary by jurisdiction.",
-      "zh": "比如成分是否有变化，或是否含有潜在过敏原。各司法辖区的要求不同。",
-      "note": "vary by 引出差异依据；jurisdiction 指有各自管辖权限的地区。",
+      "startMs": 202500,
+      "endMs": 211900,
+      "en": "A gene borrowed from the bacterium Bacillus thuringiensis lets engineered plants produce a protein that destroys the digestive system of specific insect pests.",
+      "zh": "借自苏云金芽孢杆菌的一个基因，让转基因植物产生一种破坏特定害虫消化系统的蛋白质。",
+      "note": "学名规范写作 Bacillus thuringiensis；let 为使役动词，specific 限定目标害虫。",
       "vocabs": [
         {
-          "word": "Requirements vary by jurisdiction",
-          "meaning": "要求因司法辖区而异",
-          "example": "Requirements vary by jurisdiction, so the report specifies its scope."
+          "word": "specific",
+          "meaning": "特定的",
+          "example": "The study focused on specific insects."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 181719,
-      "endMs": 186799,
-      "en": "[Evidence note] Broad reviews of commercially used engineered crops have not found evidence of greater human health risk from foods already assessed.",
-      "zh": "【证据说明】对商业化应用的经基因工程改良作物所做的广泛综述，没有发现已接受评估的相关食品会增加人体健康风险的证据。",
-      "note": "already assessed 后置修饰 foods，限定综述结论不自动覆盖未来产品。 本条是有证据和范围标注的学习版，非逐字字幕。美国国家科学院证据报告：https://www.nationalacademies.org/news/genetically-engineered-crops-experiences-and-prospects-new-report",
+      "startMs": 212300,
+      "endMs": 219280,
+      "en": "The plant makes its own pesticide. Insects that eat it die. That sounds alarming.",
+      "zh": "植物自己产生杀虫物质。吃了它的昆虫会死亡。这听起来令人不安。",
+      "note": "that eat it 定语从句限定昆虫；上下文针对特定敏感害虫。",
       "vocabs": [
         {
-          "word": "foods already assessed",
-          "meaning": "已经接受评估的食品",
-          "example": "The table lists foods already assessed."
+          "word": "alarming",
+          "meaning": "令人不安的",
+          "example": "The news sounded alarming."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 186799,
-      "endMs": 192479,
-      "en": "That conclusion is not a blanket safety guarantee for any future crop.",
-      "zh": "这个结论并不等于给未来所有作物开出一张安全保证书。",
-      "note": "blanket 作定语强调覆盖全部情况；此处否定把已有评估结果推广到任何未来作物。",
+      "startMs": 220140,
+      "endMs": 225000,
+      "en": "Pesticide sprays can be washed off, while the poison in Bt crops is inside the plant.",
+      "zh": "喷洒的农药可以被洗掉，而Bt作物的杀虫物质存在于植物内部。",
+      "note": "while 表对比；can be washed off 为情态动词被动语态，原文为概括说法。",
       "vocabs": [
         {
-          "word": "a blanket safety guarantee",
-          "meaning": "一概适用的安全保证",
-          "example": "A single inspection is not a blanket safety guarantee."
+          "word": "washed off",
+          "meaning": "被洗掉",
+          "example": "Dirt can be washed off with water."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 192479,
-      "endMs": 195759,
-      "en": "The product and trait still need evaluation.",
-      "zh": "具体产品和性状仍需要评估。",
-      "note": "still 表示这一要求依然存在；evaluation 在这里是逐项评估的过程。",
+      "startMs": 226080,
+      "endMs": 234180,
+      "en": "But actually, it's not a big deal. Poison is really just a question of different perspectives. What's harmless to one species might kill another.",
+      "zh": "但实际上，这并不是什么大问题。毒性其实涉及观察角度的不同。对一个物种无害的东西可能杀死另一个物种。",
+      "note": "what 引导主语从句；毒性与物种、暴露量等有关，这里为原作者举例的铺垫。",
       "vocabs": [
         {
-          "word": "still need evaluation",
-          "meaning": "仍然需要评估",
-          "example": "The proposed changes still need evaluation."
+          "word": "perspectives",
+          "meaning": "角度；观点",
+          "example": "Consider different perspectives."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 195759,
-      "endMs": 201120,
-      "en": "Consider crops developed to resist particular insect pests.",
-      "zh": "比如，为抵抗特定农业害虫而培育的作物。",
-      "note": "particular 限定目标范围，不是所有昆虫；consider 用来引出案例。",
+      "startMs": 235020,
+      "endMs": 238640,
+      "en": "Coffee, for example, is a poison that kills insects but is harmless to us.",
+      "zh": "例如，咖啡对昆虫是致死的毒物，但对我们无害。",
+      "note": "for example 引入比喻；原文是简化比较，不意味着咖啡在所有情形和剂量下都无害。",
       "vocabs": [
         {
-          "word": "particular insect pests",
-          "meaning": "特定的害虫",
-          "example": "The report discusses particular insect pests rather than all insects."
+          "word": "harmless",
+          "meaning": "无害的",
+          "example": "The substance is generally harmless in this setting."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 201120,
-      "endMs": 206120,
-      "en": "Some insect-resistant crops are described as Bt crops.",
-      "zh": "有些抗虫作物被称为 Bt 作物。",
-      "note": "be described as 引出名称；some 限定只有部分抗虫作物属于此类。",
+      "startMs": 239440,
+      "endMs": 243340,
+      "en": "Or take chocolate. It's dangerous for dogs, but a pleasure for humans.",
+      "zh": "或者以巧克力为例。它对狗很危险，却是人类的享受。",
+      "note": "take... 为举例；but 表转折。",
       "vocabs": [
         {
-          "word": "are described as Bt crops",
-          "meaning": "被称为 Bt 作物",
-          "example": "Some varieties in the report are described as Bt crops."
+          "word": "a pleasure",
+          "meaning": "一种享受",
+          "example": "Reading is a pleasure for her."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 206120,
-      "endMs": 210000,
-      "en": "Their trait targets certain crop pests.",
-      "zh": "这类作物的抗虫性状针对某些危害作物的害虫。",
-      "note": "certain 在这里是“某些特定的”，不是“确定无疑”。",
+      "startMs": 244700,
+      "endMs": 249980,
+      "en": "Bt crops produce a protein that is tailored to the specific design of the digestive tract of certain insects.",
+      "zh": "Bt作物产生一种蛋白质，它与某些昆虫消化道的特定结构相匹配。",
+      "note": "be tailored to 指针对某对象定制或适配。",
       "vocabs": [
         {
-          "word": "certain crop pests",
-          "meaning": "某些危害作物的害虫",
-          "example": "The publication tracks the spread of certain crop pests."
+          "word": "digestive tract",
+          "meaning": "消化道",
+          "example": "The digestive tract processes food."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 210000,
-      "endMs": 215679,
-      "en": "That can change the need for some types of insect control.",
-      "zh": "这可能改变对某些害虫防治方式的需求。",
-      "note": "need for 引出所需手段；can 表示可能，并未断定需求会如何变化。",
+      "startMs": 250500,
+      "endMs": 251940,
+      "en": "It's completely harmless for us.",
+      "zh": "它对我们完全无害。",
+      "note": "completely 表强调；原作者对前述特定Bt蛋白的表述，不据此推断任何相关产品的个人适用性。",
       "vocabs": [
         {
-          "word": "change the need for",
-          "meaning": "改变对……的需求",
-          "example": "A better layout can change the need for additional signs."
+          "word": "completely",
+          "meaning": "完全地",
+          "example": "The two designs are completely different."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 215679,
-      "endMs": 221680,
-      "en": "It also raises questions about effects on other organisms and the evolution of pest resistance.",
-      "zh": "同时也带来一些需要研究的问题：会怎样影响其他生物，害虫是否会逐渐产生抗性？",
-      "note": "evolution 指随时间变化的过程；整句是在提出评估问题，不是说结局已确定。",
+      "startMs": 252820,
+      "endMs": 258080,
+      "en": "There's also the opposite approach. Plants that are engineered to be resistant to certain weed killers.",
+      "zh": "还有相反的做法：使植物能够抵抗某些除草剂。",
+      "note": "resistant to 表对某物有抵抗性；第二句为省略式说明。",
       "vocabs": [
         {
-          "word": "the evolution of pest resistance",
-          "meaning": "害虫抗性的演化",
-          "example": "The review discusses the evolution of pest resistance."
+          "word": "weed killers",
+          "meaning": "除草剂",
+          "example": "Some weed killers are restricted."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 221680,
-      "endMs": 227000,
-      "en": "Those questions are evaluated separately from whether a crop is safe to eat.",
-      "zh": "这些问题要单独评估，不能用一项作物能否安全食用的判断来代替。",
-      "note": "separately from 强调评估维度不同；食品结论不直接回答环境问题。",
+      "startMs": 258580,
+      "endMs": 264380,
+      "en": "This way, farmers can use them widely, killing the other plants competing for resources without harming the crop.",
+      "zh": "这样，农民就能广泛使用这些药剂，清除争夺资源的其他植物，而不伤害作物。",
+      "note": "competing for resources 修饰 plants；without doing 表不发生某动作。",
       "vocabs": [
         {
-          "word": "are evaluated separately from",
-          "meaning": "和……分开评估",
-          "example": "Accessibility and cost are evaluated separately from appearance."
+          "word": "competing for",
+          "meaning": "争夺；竞争",
+          "example": "Plants are competing for sunlight."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 227000,
-      "endMs": 232120,
-      "en": "A substance's effects depend on the organism and how much it is exposed to.",
-      "zh": "一种物质的影响取决于接触它的是哪种生物，以及接触了多少。",
-      "note": "depend on 表示结论随对象而变；后面还有暴露量这一项，并非只由生物类别决定。",
+      "startMs": 265160,
+      "endMs": 271220,
+      "en": "Here we get to the dark underbelly of GMOs. For the pesticide industry, they are big business.",
+      "zh": "这里我们就谈到转基因生物不光彩的一面了。对农药行业来说，它们是大生意。",
+      "note": "dark underbelly 是比喻，指出隐藏的负面一面。",
       "vocabs": [
         {
-          "word": "depend on the organism",
-          "meaning": "取决于生物本身",
-          "example": "The changes depend on the organism described in the chart."
+          "word": "dark underbelly",
+          "meaning": "隐藏的阴暗面",
+          "example": "The report explores the dark underbelly of the industry."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 232120,
-      "endMs": 236159,
-      "en": "A trait affecting one species does not automatically affect every other species in the same way.",
-      "zh": "对一个物种有影响的性状，不一定以同样方式影响其他所有物种。",
-      "note": "in 引出方式；does not automatically 强调不能直接推广，不表示其他物种绝对不受影响。",
+      "startMs": 272080,
+      "endMs": 280900,
+      "en": "Over 90% of all cash crops in the US are herbicide resistant, mostly to glyphosate. As a result, the use of glyphosate has increased greatly.",
+      "zh": "美国超过百分之九十的经济作物具有耐除草剂性，主要针对草甘膦。由此，草甘膦的使用量大增。",
+      "note": "as a result 引出结果；百分比为2017年视频所述，范围和分母不应扩大。",
       "vocabs": [
         {
-          "word": "in the same way",
-          "meaning": "以同样的方式",
-          "example": "Readers do not all respond in the same way."
+          "word": "glyphosate",
+          "meaning": "草甘膦",
+          "example": "Glyphosate is a herbicide."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 236200,
-      "endMs": 240840,
-      "en": "But that principle by itself does not establish the safety of a crop.",
-      "zh": "但是，单凭这条原则，也不能证明某种作物就是安全的。",
-      "note": "by itself 限定单一证据；establish 在这里指足以证实某项结论。",
+      "startMs": 281900,
+      "endMs": 286560,
+      "en": "That isn't only bad. Glyphosate is much less harmful to humans than many other herbicides.",
+      "zh": "这并非只有坏处。草甘膦对人类的危害比许多其他除草剂小得多。",
+      "note": "much 修饰比较级 less harmful；这是原视频的相对比较，实际风险取决于暴露及评估条件。",
       "vocabs": [
         {
-          "word": "by itself does not establish",
-          "meaning": "单凭这一点并不能确立",
-          "example": "One observation by itself does not establish a pattern."
+          "word": "herbicides",
+          "meaning": "除草剂",
+          "example": "Herbicides are used to control weeds."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 240840,
-      "endMs": 246239,
-      "en": "Food and environmental assessment therefore look at the specific product,",
-      "zh": "因此，食品与环境评估会考察具体的产品，",
-      "note": "look at 在这里是评估或考察；specific 表明结论要落实到单个产品，句子继续往下说。",
+      "startMs": 287320,
+      "endMs": 294580,
+      "en": "Still, this means farmers have a strong incentive to rely on this one method only, casting more balanced ways of managing weeds aside.",
+      "zh": "即便如此，这也意味着农民有很强的动机只依靠这一种方法，将较均衡的杂草管理方式抛到一边。",
+      "note": "incentive 表动机；cast aside 表弃置。",
       "vocabs": [
         {
-          "word": "look at the specific product",
-          "meaning": "考察具体产品",
-          "example": "The reviewers look at the specific product rather than the label alone."
+          "word": "incentive",
+          "meaning": "动机；激励",
+          "example": "The reward gives students an incentive."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 246239,
-      "endMs": 249959,
-      "en": "its intended effects and possible unintended effects.",
-      "zh": "它预期带来的效果，以及可能出现的非预期影响。",
-      "note": "unintended 表示不在原先目标之内，未必都是有害的；这段名词短语承接上一条。",
+      "startMs": 295540,
+      "endMs": 298260,
+      "en": "That's one of the most fundamental problems with the GMO debate.",
+      "zh": "这是转基因争论中最根本的问题之一。",
+      "note": "one of the most 后接复数；fundamental 表根本性的。",
       "vocabs": [
         {
-          "word": "possible unintended effects",
-          "meaning": "可能的非预期影响",
-          "example": "The review considers possible unintended effects."
+          "word": "fundamental",
+          "meaning": "根本的",
+          "example": "We discussed a fundamental question."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 249959,
-      "endMs": 254479,
-      "en": "Another common category is herbicide tolerance.",
-      "zh": "另一个常见的性状类别，是耐除草剂性。",
-      "note": "tolerance 在这里指作物能耐受某种除草剂，不是人际语境里的“宽容”；这个名称不说明具体产品。",
+      "startMs": 298960,
+      "endMs": 307260,
+      "en": "Much of the criticism of this technology is actually criticism of modern agriculture and the business practice of the huge corporations that control our food supply.",
+      "zh": "对这项技术的许多批评，其实是在批评现代农业，以及那些控制我们食物供应的大型企业的商业做法。",
+      "note": "much of 修饰不可数 criticism；that 定语从句限定 corporations。",
       "vocabs": [
         {
-          "word": "herbicide tolerance",
-          "meaning": "耐除草剂性",
-          "example": "The textbook lists herbicide tolerance as one crop trait."
+          "word": "criticism",
+          "meaning": "批评",
+          "example": "The policy attracted criticism."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 254479,
-      "endMs": 259079,
-      "en": "Some crops have been developed to tolerate a particular weed-control product.",
-      "zh": "有些作物被培育成能够耐受某一种除草产品。",
-      "note": "particular 把范围限定在特定产品；原句的 have been developed 概述结果，不讲培育过程。",
+      "startMs": 307960,
+      "endMs": 315080,
+      "en": "This criticism is not only valid, it's also important. We need to change agriculture to a more sustainable model.",
+      "zh": "这种批评不仅合理，而且重要。我们需要让农业转变为更可持续的模式。",
+      "note": "not only...also... 表递进；sustainable 指可持续。",
       "vocabs": [
         {
-          "word": "a particular weed-control product",
-          "meaning": "一种特定的除草产品",
-          "example": "The report discusses a particular weed-control product without naming it."
+          "word": "sustainable",
+          "meaning": "可持续的",
+          "example": "We need a sustainable food system."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 259079,
-      "endMs": 262719,
-      "en": "That changes the choices farmers have for managing weeds.",
-      "zh": "这会改变农民管理杂草时可选的做法。",
-      "note": "farmers have 是省去 that 的关系从句；choices 指可选的做法，并未表明某种做法必定更好。",
+      "startMs": 316100,
+      "endMs": 320500,
+      "en": "GMOs as a technology are actually an ally and not an enemy in that fight,",
+      "zh": "作为一项技术，转基因生物其实是这场斗争中的盟友而非敌人，",
+      "note": "ally 与 enemy 是对照，表达作者观点。",
       "vocabs": [
         {
-          "word": "the choices farmers have",
-          "meaning": "农民可作的选择；农民手上的选项",
-          "example": "The panel discussed the choices farmers have."
+          "word": "ally",
+          "meaning": "盟友",
+          "example": "Technology can be an ally in education."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 262719,
-      "endMs": 267439,
-      "en": "It can also change the economics and environmental effects of farming.",
-      "zh": "它还可能改变农业生产的经济条件和环境影响。",
-      "note": "economics 在这里指成本、收入等经济因素，并非经济学课程；can 表明影响可能发生。",
+      "startMs": 321060,
+      "endMs": 325080,
+      "en": "helping to save and protect nature and minimize our impact on the environment.",
+      "zh": "有助于拯救和保护自然，尽量减少我们对环境的影响。",
+      "note": "分词短语说明作者所认为的潜在作用。",
       "vocabs": [
         {
-          "word": "the economics and environmental effects of farming",
-          "meaning": "农业的经济条件及环境影响",
-          "example": "The review discusses the economics and environmental effects of farming."
+          "word": "minimize",
+          "meaning": "尽量减少",
+          "example": "We should minimize waste."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 267439,
-      "endMs": 273560,
-      "en": "Herbicide-tolerant varieties are widely used in some major U.S. crops.",
-      "zh": "在美国的一些主要作物中，耐除草剂品种使用得比较广泛。",
-      "note": "这是被动语态；some 把范围限于部分作物，不能把普及程度推广到所有作物或地区。",
+      "startMs": 330280,
+      "endMs": 332260,
+      "en": "Let's look at some positive examples.",
+      "zh": "让我们看一些正面的例子。",
+      "note": "look at 意为看看或分析，是过渡句。",
       "vocabs": [
         {
-          "word": "are widely used",
-          "meaning": "得到广泛使用",
-          "example": "These templates are widely used in the workshop."
+          "word": "positive examples",
+          "meaning": "正面例子",
+          "example": "The teacher provided positive examples."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 273560,
-      "endMs": 278120,
-      "en": "Usage figures depend on the crop and year.",
-      "zh": "具体使用数据因作物种类和年份而异。",
-      "note": "depend on 引出数据不同的条件；figure 在这里是统计数字而非图画。",
+      "startMs": 333080,
+      "endMs": 337800,
+      "en": "Eggplant is an important crop in Bangladesh, but often whole harvests are destroyed by pests.",
+      "zh": "茄子是孟加拉国的一种重要作物，但常常整季收成都被害虫毁掉。",
+      "note": "harvest 指收成或收获；被动语态强调损失。",
       "vocabs": [
         {
-          "word": "depend on the crop and year",
-          "meaning": "取决于作物与年份；因作物和年份而异",
-          "example": "The survey results depend on the crop and year."
+          "word": "harvests",
+          "meaning": "收成",
+          "example": "The farmers had two successful harvests."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 278120,
-      "endMs": 282759,
-      "en": "Changes in the use of a herbicide can have different effects,",
-      "zh": "除草剂使用方式发生变化，可能带来不同影响，",
-      "note": "can 保留可能性；different effects 不预先指定结果是变好还是变坏。",
+      "startMs": 338720,
+      "endMs": 345280,
+      "en": "Farmers had to rely heavily on pesticides. Not only was this very expensive, farmers also frequently got sick.",
+      "zh": "农民不得不严重依赖农药。这不仅成本很高，农民还频繁生病。",
+      "note": "not only 置于句首触发部分倒装；had to 表不得不。",
       "vocabs": [
         {
-          "word": "can have different effects",
-          "meaning": "可能产生不同影响",
-          "example": "The same schedule change can have different effects in different teams."
+          "word": "rely heavily on",
+          "meaning": "严重依赖",
+          "example": "Small farms rely heavily on rainfall."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 282759,
-      "endMs": 286840,
-      "en": "depending on exposure, environmental conditions and what other practices it replaces.",
-      "zh": "具体取决于接触情况、环境条件，以及它替代了哪些其他做法。",
-      "note": "what 引出间接疑问，用 it replaces 的陈述语序；比较要看替代前后，而不是只看一个因素。",
+      "startMs": 345780,
+      "endMs": 349780,
+      "en": "The introduction of a new GM eggplant in 2013 stopped this.",
+      "zh": "2013年引入的一种新转基因茄子终止了这种情况。",
+      "note": "introduction 指引入技术或品种；stopped this 指前述案例中的变化。",
       "vocabs": [
         {
-          "word": "what other practices it replaces",
-          "meaning": "它替代了哪些其他做法",
-          "example": "The impact also depends on what other practices it replaces."
+          "word": "introduction",
+          "meaning": "引入",
+          "example": "The introduction of new equipment saved time."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 286840,
-      "endMs": 291079,
-      "en": "Repeated reliance on one approach can favor resistant weeds.",
-      "zh": "反复依赖同一种做法，可能使有抗性的杂草更占优势。",
-      "note": "reliance on 后接所依赖的对象；can favor 表示可能使某类杂草相对占优，不等于所有杂草都会如此。",
+      "startMs": 349780,
+      "endMs": 356940,
+      "en": "The same Bt protein we talked about before, an effective killer of insects but harmless to humans, was engineered into them.",
+      "zh": "我们之前谈到的同一种Bt蛋白，一种能有效杀死昆虫而对人类无害的蛋白质，被引入了这些茄子中。",
+      "note": "插入性同位语解释 Bt protein；此处指特定作物和蛋白，原文为概括说明。",
       "vocabs": [
         {
-          "word": "Repeated reliance on one approach",
-          "meaning": "反复依赖同一种做法",
-          "example": "Repeated reliance on one approach can narrow the options."
+          "word": "effective",
+          "meaning": "有效的",
+          "example": "The method was effective in the trial."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 291120,
-      "endMs": 295960,
-      "en": "A broader range of weed-management options may reduce overreliance.",
-      "zh": "可选做法更多，或许就能减少过度依赖单一做法的情况。",
-      "note": "over- 表示超过合适程度；may 保留可能性，并不是在推荐某个具体的杂草处理方法。",
+      "startMs": 357460,
+      "endMs": 364880,
+      "en": "This reduced insecticide use on eggplants by more than 80%. The health of farmers improved, and their income rose dramatically.",
+      "zh": "这使茄子种植中的杀虫剂使用量减少了百分之八十以上。农民的健康状况改善，收入也显著增长。",
+      "note": "reduce by 表减少量；比例为原视频的特定案例，不代表所有作物。",
       "vocabs": [
         {
-          "word": "may reduce overreliance",
-          "meaning": "可能减少过度依赖",
-          "example": "A wider range of sources may reduce overreliance on one account."
+          "word": "dramatically",
+          "meaning": "显著地",
+          "example": "Sales rose dramatically."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 295960,
-      "endMs": 300040,
-      "en": "The GMO debate can mix together questions about certain crop traits,",
-      "zh": "有关转基因生物的争论，有时会把作物的特定性状问题、",
-      "note": "mix together 强调原本可分开的议题被一并讨论；后两条补全有哪些议题。",
+      "startMs": 365940,
+      "endMs": 368640,
+      "en": "And sometimes, a GM approach is the only option.",
+      "zh": "有时，转基因方案是唯一的选择。",
+      "note": "approach 指解决问题的方法；原作者对此后案例的概括。",
       "vocabs": [
         {
-          "word": "mix together questions",
-          "meaning": "把不同问题混在一起",
-          "example": "The discussion began to mix together questions that needed separate answers."
+          "word": "approach",
+          "meaning": "方法；方案",
+          "example": "We tested a different approach."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 300040,
-      "endMs": 303800,
-      "en": "about farming practices,",
-      "zh": "农业生产方式问题，",
-      "note": "practices 指日常采用的做法，不是“练习”；about 继续修饰上一条的 questions。",
+      "startMs": 369660,
+      "endMs": 376900,
+      "en": "In the 1990s, the papaya industry in Hawaii was under attack from the ringspot virus, which threatened to wipe out Hawaiian papaya.",
+      "zh": "20世纪90年代，夏威夷木瓜产业受到环斑病毒的侵袭，这种病毒威胁着要使夏威夷木瓜消失。",
+      "note": "ringspot virus 在此指木瓜环斑病毒；wipe out 指彻底消灭。",
       "vocabs": [
         {
-          "word": "about farming practices",
-          "meaning": "关于农业生产做法",
-          "example": "The group collected records about farming practices."
+          "word": "wipe out",
+          "meaning": "彻底消灭",
+          "example": "The storm wiped out the harvest."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 303800,
-      "endMs": 306840,
-      "en": "and about corporate control and seed markets.",
-      "zh": "以及企业控制和种子市场的问题混在一起。",
-      "note": "corporate 指企业层面；这两项是制度和经济议题，和作物某一性状不属于同一个问题。",
+      "startMs": 376900,
+      "endMs": 382120,
+      "en": "The solution was a papaya genetically modified to be vaccinated against the virus.",
+      "zh": "解决方案是一种经基因改造、具有类似接种疫苗后抗病毒能力的木瓜。",
+      "note": "vaccinated 在此是将遗传抗病性类比接种疫苗，并非真正给植物注射疫苗。",
       "vocabs": [
         {
-          "word": "corporate control and seed markets",
-          "meaning": "企业控制与种子市场",
-          "example": "The lecture separates questions about corporate control and seed markets."
+          "word": "vaccinated",
+          "meaning": "接种疫苗的",
+          "example": "The dog was vaccinated last week."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 306840,
-      "endMs": 312600,
-      "en": "Those questions can be examined separately.",
-      "zh": "这些问题可以分别考察。",
-      "note": "examined 是过去分词，与 can be 组成被动；separately 强调用各自适当的标准比较。",
+      "startMs": 382800,
+      "endMs": 385380,
+      "en": "Without it, the state's papaya industry would have collapsed.",
+      "zh": "如果没有它，该州的木瓜产业就会崩溃。",
+      "note": "without + 名词相当于假设条件；would have collapsed 为对过去的反事实推测。",
       "vocabs": [
         {
-          "word": "examined separately",
-          "meaning": "分别考察",
-          "example": "The two claims should be examined separately."
+          "word": "collapsed",
+          "meaning": "崩溃；倒塌",
+          "example": "The old structure collapsed."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 312600,
-      "endMs": 317599,
-      "en": "Genetic engineering is one agricultural tool, not a substitute for sustainable practice.",
-      "zh": "基因工程是农业中的一项工具，不能取代可持续的生产做法。",
-      "note": "substitute for 说明能否替代另一样事物；这里区分一项工具与整体生产方式。",
+      "startMs": 390240,
+      "endMs": 393320,
+      "en": "All these stories show a very narrow application.",
+      "zh": "这些故事展示的都是十分狭窄的应用。",
+      "note": "narrow 表范围有限，呼应前面的案例。",
       "vocabs": [
         {
-          "word": "not a substitute for",
-          "meaning": "不是……的替代品；不能取代……",
-          "example": "A diagram is not a substitute for a full explanation."
+          "word": "application",
+          "meaning": "应用",
+          "example": "The technology has a practical application."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 317599,
-      "endMs": 321799,
-      "en": "Its environmental consequences can differ by crop, trait and use.",
-      "zh": "它带来的环境影响，因作物种类、性状和用途而异。",
-      "note": "differ by 引出划分差异的依据；can 表示结果不能用一个结论概括。",
+      "startMs": 393940,
+      "endMs": 400040,
+      "en": "99% of all GMOs we use right now produce pesticides or are resistant against them.",
+      "zh": "当时使用的转基因生物有百分之九十九产生农药成分或对农药有抗性。",
+      "note": "right now 是2017年原视频时间；数字为原作者当时所述，并非当前统计。",
       "vocabs": [
         {
-          "word": "differ by crop, trait and use",
-          "meaning": "因作物、性状和用途而异",
-          "example": "The findings may differ by crop, trait and use."
+          "word": "resistant",
+          "meaning": "有抗性的",
+          "example": "Some plants are resistant to disease."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 321799,
-      "endMs": 327039,
-      "en": "Benefits and drawbacks should be evaluated in those contexts.",
-      "zh": "应结合这些具体情况，评估可能的收益和代价。",
-      "note": "两个复数名词并列，提示评估兼顾两面；in those contexts 回指上一条的作物、性状和用途。",
+      "startMs": 400460,
+      "endMs": 402420,
+      "en": "There is so much more we could do.",
+      "zh": "我们还可以做更多事情。",
+      "note": "so much more 表大量更多可能。",
       "vocabs": [
         {
-          "word": "Benefits and drawbacks",
-          "meaning": "好处与弊端；收益与代价",
-          "example": "The report compares the benefits and drawbacks of both designs."
+          "word": "so much more",
+          "meaning": "多得多；还有很多",
+          "example": "There is so much more to learn."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 329091,
-      "endMs": 335691,
-      "en": "The video gives examples in particular places. One is eggplant grown in Bangladesh.",
-      "zh": "影片列举了特定地区的例子，其中一个是孟加拉国种植的茄子。",
-      "note": "particular 强调具体地区；例子不能直接推广到所有地方。",
+      "startMs": 403060,
+      "endMs": 409420,
+      "en": "Scientists are working on GMOs that could improve our diet. Plants that produce more or different nutrients,",
+      "zh": "科学家正在研究可能改善我们饮食的转基因生物，即能够产生更多或不同营养成分的植物，",
+      "note": "could 表潜在可能；第二个名词短语解释研究方向。",
       "vocabs": [
         {
-          "word": "examples in particular places",
-          "meaning": "发生在特定地方的例子",
-          "example": "The guide gives examples in particular places along the river."
+          "word": "nutrients",
+          "meaning": "营养成分",
+          "example": "Plants need several nutrients."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 335691,
-      "endMs": 341891,
-      "en": "Insect pests can damage this crop and increase reliance on insecticides.",
-      "zh": "害虫会损害这种作物，也可能使种植者更依赖杀虫剂。",
-      "note": "reliance 常与 on 搭配；can 表示风险，不表示每块田地都相同。",
+      "startMs": 410260,
+      "endMs": 415200,
+      "en": "like fruit with higher antioxidant levels that help to fight diseases or rice with additional vitamins.",
+      "zh": "比如抗氧化物质含量更高、有助于对抗疾病的水果，或额外含有维生素的稻米。",
+      "note": "like 引出示例；原视频介绍研究愿景，不是特定食品的医疗功效保证。",
       "vocabs": [
         {
-          "word": "increase reliance on",
-          "meaning": "增加对……的依赖",
-          "example": "A shorter schedule may increase reliance on temporary staff."
+          "word": "antioxidant",
+          "meaning": "抗氧化物质",
+          "example": "Researchers measure antioxidant levels."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 341891,
-      "endMs": 348331,
-      "en": "Those sprays can be costly and can also pose exposure risks.",
-      "zh": "这些喷洒用药可能价格不菲，也可能带来接触风险。",
-      "note": "pose 在这里意为带来某种风险；exposure 指接触，不表示已经发生伤害。",
+      "startMs": 416060,
+      "endMs": 420140,
+      "en": "On a larger scale, we're trying to engineer plants that are more resilient to climate change.",
+      "zh": "在更大范围内，我们正尝试改造能够更好抵御气候变化的植物。",
+      "note": "resilient to 表对不利变化具有韧性。",
       "vocabs": [
         {
-          "word": "pose exposure risks",
-          "meaning": "带来接触风险",
-          "example": "The review considers whether the old materials pose exposure risks."
+          "word": "resilient",
+          "meaning": "有韧性的",
+          "example": "The plants are resilient to stress."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 348331,
-      "endMs": 353790,
-      "en": "An insect-resistant eggplant variety was introduced there.",
-      "zh": "当地引入了一个抗虫的茄子品种。",
-      "note": "insect-resistant 描述品种的特性，variety 指一个品种；本句不说明如何获得该特性。",
+      "startMs": 420800,
+      "endMs": 426860,
+      "en": "Plants that can better adapt to erratic weather and adverse soil conditions, making them resistant to droughts or floods.",
+      "zh": "能够更好适应反复无常的天气和不利土壤条件的植物，从而让它们具备抗旱或耐涝能力。",
+      "note": "erratic 指不稳定；making 是结果状语；此处说明研究目标。",
       "vocabs": [
         {
-          "word": "an insect-resistant eggplant variety",
-          "meaning": "一个抗虫茄子品种",
-          "example": "The exhibit mentions an insect-resistant eggplant variety."
+          "word": "adverse",
+          "meaning": "不利的",
+          "example": "The workers faced adverse conditions."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 353790,
-      "endMs": 359710,
-      "en": "Research on farms found changes in insecticide use for the crop,",
-      "zh": "农场研究发现，这种作物的杀虫剂使用情况发生了变化，",
-      "note": "changes in 后接发生变化的方面；found 表示特定研究中的发现。",
+      "startMs": 428300,
+      "endMs": 433880,
+      "en": "GMOs could also not only reduce agriculture's impact on the environment, but actively help to protect it.",
+      "zh": "转基因生物还可能不仅减少农业对环境的影响，而且主动帮助保护环境。",
+      "note": "not only...but... 表递进；could 表可能性。",
       "vocabs": [
         {
-          "word": "changes in insecticide use",
-          "meaning": "杀虫剂使用情况的变化",
-          "example": "The report records changes in insecticide use."
+          "word": "actively",
+          "meaning": "积极地；主动地",
+          "example": "Volunteers actively help the community."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 359710,
-      "endMs": 366071,
-      "en": "although actual effects on costs, health and income depended on the setting.",
-      "zh": "但对成本、健康和收入的实际影响，取决于具体情境。",
-      "note": "setting 包括地点和实施条件；三个结果不能从同一变化直接推出。 孟加拉国试验结果：https://onlinelibrary.wiley.com/doi/10.1111/ajae.12162",
+      "startMs": 434700,
+      "endMs": 438660,
+      "en": "Scientists are working on crops that can draw nitrogen from the air like microbes.",
+      "zh": "科学家在研究能像微生物一样从空气获取氮的作物。",
+      "note": "draw...from 表从……获取；属于原视频讨论的研究方向。",
       "vocabs": [
         {
-          "word": "depended on the setting",
-          "meaning": "取决于具体情境",
-          "example": "The value of the workshop depended on the setting."
+          "word": "microbes",
+          "meaning": "微生物",
+          "example": "Microbes play roles in soil ecosystems."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 366071,
-      "endMs": 372591,
-      "en": "Another historical example comes from papaya farming in Hawaii.",
-      "zh": "另一个历史例子来自夏威夷的木瓜种植。",
-      "note": "farming 指农业种植；historical 提示这里引用的是过去的特定案例。",
+      "startMs": 439400,
+      "endMs": 444800,
+      "en": "Nitrogen is a common fertilizer, but its buildup pollutes the groundwater and speeds up climate change.",
+      "zh": "氮是常见肥料养分，但其积累会污染地下水，并加速气候变化。",
+      "note": "buildup 表逐渐积累；speed up 表加速；此处指农业中过量的氮及相关排放。",
       "vocabs": [
         {
-          "word": "papaya farming in Hawaii",
-          "meaning": "夏威夷的木瓜种植",
-          "example": "The archive includes photographs of papaya farming in Hawaii."
+          "word": "buildup",
+          "meaning": "积累",
+          "example": "A buildup of dust can block the filter."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 372591,
-      "endMs": 377871,
-      "en": "A plant disease harmed papaya production there in the 1990s.",
-      "zh": "20 世纪 90 年代，当地的一种植物病害影响了木瓜生产。",
-      "note": "harm 可直接接受影响的事物；there 回指夏威夷。",
+      "startMs": 445900,
+      "endMs": 449580,
+      "en": "Plants that collect their own nitrogen could fix two problems at once.",
+      "zh": "自行获取氮的植物可能同时解决两个问题。",
+      "note": "could 表可能性；at once 指同时。",
       "vocabs": [
         {
-          "word": "harmed papaya production",
-          "meaning": "损害木瓜生产",
-          "example": "The article describes a disease that harmed papaya production."
+          "word": "at once",
+          "meaning": "同时；立刻",
+          "example": "She solved two problems at once."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 377871,
-      "endMs": 383051,
-      "en": "A disease-resistant variety helped farmers respond.",
-      "zh": "一个抗病品种帮助种植者应对这一问题。",
-      "note": "help 后可直接接动词原形；respond 在这里没有另外说实现方式。 美国农业部对历史案例的说明：https://www.ars.usda.gov/news-events/news/research-news/2002/papaya-research-garners-alexander-von-humboldt-award/",
+      "startMs": 450260,
+      "endMs": 455540,
+      "en": "The overuse of fertilizers in the developed world, as well as the shortage of it in developing countries.",
+      "zh": "发达地区过量使用肥料，以及发展中国家的肥料短缺。",
+      "note": "as well as 表并列；该句承接前一句的两个问题。",
       "vocabs": [
         {
-          "word": "helped farmers respond",
-          "meaning": "帮助种植者应对",
-          "example": "The early warning helped farmers respond."
+          "word": "shortage",
+          "meaning": "短缺",
+          "example": "The town faced a water shortage."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 383051,
-      "endMs": 392331,
-      "en": "That is a specific example of an agricultural benefit,",
-      "zh": "这是一个具体的农业收益案例，",
-      "note": "specific 强调单独的案例而非一般原则；下一条说明不能据此外推。",
+      "startMs": 456380,
+      "endMs": 464220,
+      "en": "We could even modify plants to become super-effective carbon collectors like the American chestnut tree, to mitigate and actually reverse climate change.",
+      "zh": "我们甚至可能改造植物，使其像美洲栗树一样成为超高效的碳收集者，减缓甚至逆转气候变化。",
+      "note": "mitigate 指缓解；原文为面向未来的设想，不是已经得到保证的效果。",
       "vocabs": [
         {
-          "word": "a specific example",
-          "meaning": "一个具体例子",
-          "example": "The instructor gave a specific example."
+          "word": "mitigate",
+          "meaning": "减缓；缓解",
+          "example": "Trees can help mitigate heat in cities."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 392331,
-      "endMs": 399271,
-      "en": "not evidence that all engineered crops have the same outcomes.",
-      "zh": "却不能证明所有经过工程改造的作物都会带来同样的结果。",
-      "note": "outcomes 指采用后的结果；not evidence that 限定从例子能推出什么。",
+      "startMs": 465200,
+      "endMs": 468400,
+      "en": "With the tools we have today, our imagination is the limit.",
+      "zh": "凭借我们当时拥有的工具，唯一的限制是我们的想象力。",
+      "note": "the limit 是修辞性夸张，强调可能性，并非现实没有技术限制。",
       "vocabs": [
         {
-          "word": "have the same outcomes",
-          "meaning": "产生相同的结果",
-          "example": "The two courses may not have the same outcomes."
+          "word": "imagination",
+          "meaning": "想象力",
+          "example": "Imagination helps us solve problems."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 399271,
-      "endMs": 405051,
-      "en": "Researchers have proposed other uses, including changes to the nutritional composition of crops.",
-      "zh": "研究人员也提出了别的用途，包括改变作物的营养组成。",
-      "note": "composition 指整体由什么成分构成；proposed 提醒这里陈述的是研究方向。",
+      "startMs": 473140,
+      "endMs": 476620,
+      "en": "The world eats 11 million pounds of food every day.",
+      "zh": "全世界每天吃掉一千一百万磅食物。",
+      "note": "原视频口播及其字幕所述数值，照录保留；该全球总量未经独立核实，不作为当前统计数据使用。",
       "vocabs": [
         {
-          "word": "the nutritional composition of crops",
-          "meaning": "作物的营养组成",
-          "example": "The report compares the nutritional composition of crops from two regions."
+          "word": "pounds",
+          "meaning": "磅",
+          "example": "The box weighs ten pounds."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 405051,
-      "endMs": 410670,
-      "en": "Some projects aim to add nutrients to staple foods.",
-      "zh": "有些项目着眼于提高主食中某些营养素的含量。",
-      "note": "staple foods 指日常饮食中占主要地位的食物；aim to 表示目标，不等于全部实现。",
+      "startMs": 477300,
+      "endMs": 481280,
+      "en": "A UN estimate suggests we'll need 70% more by 2050.",
+      "zh": "联合国的一项估算表明，到2050年，我们需要多百分之七十的食物。",
+      "note": "estimate suggests 表估算显示；这是2017年视频引述的预测，非当前验证结果。",
       "vocabs": [
         {
-          "word": "add nutrients to staple foods",
-          "meaning": "在主食中增加营养素",
-          "example": "The panel discussed efforts to add nutrients to staple foods."
+          "word": "estimate",
+          "meaning": "估算",
+          "example": "The estimate may change."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 410670,
-      "endMs": 415130,
-      "en": "A change in the nutrient content of one food alone does not establish a health benefit in every setting.",
-      "zh": "单凭一种食品的营养含量发生变化，不能证明在所有情境中都有健康收益。",
-      "note": "in every setting 强调泛化范围；does not establish 表示单一证据尚不足。",
+      "startMs": 481960,
+      "endMs": 488200,
+      "en": "We could grow that food by clearing more and more forests to create fields and pastures and by using more pesticides.",
+      "zh": "我们可以通过清除越来越多森林来开辟农田和牧场，并使用更多农药，从而生产这些食物。",
+      "note": "两个 by doing 并列，描述作者列举的选项。",
       "vocabs": [
         {
-          "word": "a health benefit in every setting",
-          "meaning": "在每种情境中的健康收益",
-          "example": "The trial does not establish a health benefit in every setting."
+          "word": "pastures",
+          "meaning": "牧场",
+          "example": "Cattle graze on pastures."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 415130,
-      "endMs": 419970,
-      "en": "Crop researchers are also interested in resilience to changing weather.",
-      "zh": "作物研究人员还关注作物怎样适应天气变化。",
-      "note": "resilience to 表示对变化或扰动的适应能力，不表示不受影响。",
+      "startMs": 488600,
+      "endMs": 493960,
+      "en": "Or we find a way to do it on the land we've got right now with more effective methods like GM crops.",
+      "zh": "或者，我们设法在当时已有土地上，利用转基因作物等更有效的方法做到这一点。",
+      "note": "find a way to do 指找到做事的办法；like 引出例子。",
       "vocabs": [
         {
-          "word": "resilience to changing weather",
-          "meaning": "应对天气变化的韧性",
-          "example": "The survey examines resilience to changing weather."
+          "word": "effective methods",
+          "meaning": "有效的方法",
+          "example": "The team explored effective methods."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 419970,
-      "endMs": 424371,
-      "en": "Traits suited to drought or poor soil may be useful in some places,",
-      "zh": "能适应干旱或贫瘠土壤的性状，在有些地方可能有用，",
-      "note": "suited to 是过去分词短语，表示与某种条件相适应；may 表示可能性。",
+      "startMs": 494980,
+      "endMs": 500340,
+      "en": "Intensifying farming instead of expanding it means GMOs could become the new organic.",
+      "zh": "加强农业集约化而不是扩大农业用地，意味着转基因生物可能成为新的有机农业理念。",
+      "note": "intensify 与 expand 对照；new organic 是修辞性主张，并非有机认证定义改变。",
       "vocabs": [
         {
-          "word": "Traits suited to drought",
-          "meaning": "适应干旱的性状",
-          "example": "Traits suited to drought are the focus of the report."
+          "word": "Intensifying",
+          "meaning": "加强；集约化",
+          "example": "Intensifying production has trade-offs."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 424371,
-      "endMs": 430050,
-      "en": "but results depend on local conditions and on the crop.",
-      "zh": "但实际结果取决于当地条件，也取决于作物种类。",
-      "note": "depend on 引出决定结果的因素；后面的 on the crop 补充第二个因素。",
+      "startMs": 501280,
+      "endMs": 509320,
+      "en": "In a nutshell, GMOs have the potential to not only drastically change agriculture, but to also dampen the effects of our own irresponsible behavior.",
+      "zh": "简而言之，转基因生物不仅可能彻底改变农业，还可能减轻我们自身不负责任行为造成的影响。",
+      "note": "in a nutshell 指简而言之；dampen 表减弱。",
       "vocabs": [
         {
-          "word": "depend on local conditions",
-          "meaning": "取决于当地条件",
-          "example": "Opening hours depend on local conditions."
+          "word": "dampen",
+          "meaning": "减弱；抑制",
+          "example": "The measures could dampen the impact."
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 430050,
-      "endMs": 435390,
-      "en": "Reducing agriculture's environmental impact is another goal.",
-      "zh": "另一个目标，是减轻农业对环境的影响。",
-      "note": "所有格 agriculture's 指农业带来的影响；这里说目标，不代表已经减轻。",
+      "startMs": 510500,
+      "endMs": 515680,
+      "en": "GMOs could be our most powerful weapon to save our biosphere.",
+      "zh": "转基因生物可能成为我们拯救生物圈最强有力的工具。",
+      "note": "weapon 此处是比喻性的手段；could 保留原作者观点的不确定性。",
       "vocabs": [
         {
-          "word": "agriculture's environmental impact",
-          "meaning": "农业的环境影响",
-          "example": "The course discusses agriculture's environmental impact."
+          "word": "biosphere",
+          "meaning": "生物圈",
+          "example": "Life depends on the biosphere."
         }
       ]
     },
     {
       "id": 82,
-      "startMs": 435390,
-      "endMs": 440310,
-      "en": "For example, some projects aim to use nitrogen fertilizer more efficiently.",
-      "zh": "例如，有些项目试图提高氮肥利用效率。",
-      "note": "more efficiently 修饰 use；原句只交代方向，没有给出具体做法。",
+      "startMs": 519120,
+      "endMs": 525540,
+      "en": "This video took more than 600 hours to make, which would be impossible without viewer support on Patreon.com.",
+      "zh": "这部视频花了六百多个小时制作，如果没有Patreon.com上的观众支持，这是不可能的。",
+      "note": "which 指整个制作投入；without 引出假设条件。",
       "vocabs": [
         {
-          "word": "use nitrogen fertilizer more efficiently",
-          "meaning": "更高效地利用氮肥",
-          "example": "The review asks whether farms can use nitrogen fertilizer more efficiently."
+          "word": "viewer support",
+          "meaning": "观众支持",
+          "example": "The channel depends on viewer support."
         }
       ]
     },
     {
       "id": 83,
-      "startMs": 440310,
-      "endMs": 444630,
-      "en": "Excess nitrogen can pollute water and contribute to greenhouse gas emissions.",
-      "zh": "过量的氮可能污染水体，并增加温室气体排放。",
-      "note": "contribute to 表示是其中一个影响因素，并非唯一成因。",
+      "startMs": 525820,
+      "endMs": 533060,
+      "en": "If you'd like to support carefully researched content made with love, it's really very helpful, and you can get your own bird as a reward.",
+      "zh": "如果你愿意支持用心制作、经过仔细研究的内容，这真的非常有帮助，你还可以得到自己的一只小鸟作为奖励。",
+      "note": "carefully researched 过去分词修饰 content；as a reward 表作为奖励。",
       "vocabs": [
         {
-          "word": "contribute to greenhouse gas emissions",
-          "meaning": "促成温室气体排放",
-          "example": "The audit identifies activities that contribute to greenhouse gas emissions."
+          "word": "as a reward",
+          "meaning": "作为奖励",
+          "example": "They received a badge as a reward."
         }
       ]
     },
     {
       "id": 84,
-      "startMs": 444630,
-      "endMs": 451050,
-      "en": "Potential benefits depend on whether an approach works under farm conditions",
-      "zh": "潜在收益取决于这种方法在实际农场条件下能否奏效，",
-      "note": "work 在这里是奏效；under 引出检验的实际条件。",
+      "startMs": 533460,
+      "endMs": 541100,
+      "en": "If you want to learn more about genetic modification, we have more videos explaining the opportunities and risks of the technology and how it could impact our future.",
+      "zh": "如果你想了解更多基因改造知识，我们还有其他视频解释这项技术的机遇与风险，以及它可能如何影响我们的未来。",
+      "note": "explaining 修饰 videos；并列名词和 how 从句为 explain 的宾语。",
       "vocabs": [
         {
-          "word": "works under farm conditions",
-          "meaning": "在农场条件下奏效",
-          "example": "The report asks whether the proposal works under farm conditions."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 451050,
-      "endMs": 455530,
-      "en": "and on farmers' access to suitable resources.",
-      "zh": "也取决于农户能不能获得合适的资源。",
-      "note": "access to 表示有机会取得；是否有技术和是否实际可获得资源是两回事。",
-      "vocabs": [
-        {
-          "word": "access to suitable resources",
-          "meaning": "获得合适资源的渠道或机会",
-          "example": "The programme aims to improve access to suitable resources."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 455530,
-      "endMs": 460651,
-      "en": "Researchers also study ways for agricultural landscapes to store more carbon.",
-      "zh": "研究人员也在探讨，农业用地怎样能储存更多的碳。",
-      "note": "store 指将某物留存；study ways 表明还在研究，不能当成已经达到的效果。",
-      "vocabs": [
-        {
-          "word": "store more carbon",
-          "meaning": "储存更多的碳",
-          "example": "The students compare landscapes that may store more carbon."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 460651,
-      "endMs": 466271,
-      "en": "That cannot substitute for reducing greenhouse gas emissions.",
-      "zh": "但这并不能替代减少温室气体排放。",
-      "note": "substitute for 表示用一件事替代另一件事；这里把增加碳储存与减少排放分开。",
-      "vocabs": [
-        {
-          "word": "cannot substitute for",
-          "meaning": "不能替代",
-          "example": "A map cannot substitute for clear signs."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 466331,
-      "endMs": 476491,
-      "en": "Future food demand is uncertain and depends on population, diet, waste and distribution.",
-      "zh": "未来需要多少食物并不确定，要看人口、饮食、浪费和分配情况。",
-      "note": "demand 指需求量；uncertain 表明多个因素可改变估算。",
-      "vocabs": [
-        {
-          "word": "Future food demand is uncertain",
-          "meaning": "未来的食物需求并不确定",
-          "example": "The report opens by explaining that future food demand is uncertain."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 476491,
-      "endMs": 484091,
-      "en": "The video asks how to meet that demand without clearing more land.",
-      "zh": "影片问的是：怎样满足这些需求，又不再开垦更多土地？",
-      "note": "without 后接动名词表示排除某种做法；这是待讨论的问题，不是已验证的解决方案。",
-      "vocabs": [
-        {
-          "word": "without clearing more land",
-          "meaning": "在不再开垦更多土地的情况下",
-          "example": "The plan explores whether output can grow without clearing more land."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 484091,
-      "endMs": 488970,
-      "en": "Expanding farmland can replace habitats and raise other environmental costs.",
-      "zh": "扩大耕地可能挤占自然栖息地，也可能带来其他环境成本。",
-      "note": "raise 在这里是及物动词，表示增加；can 保留结果的不确定性。",
-      "vocabs": [
-        {
-          "word": "raise other environmental costs",
-          "meaning": "增加其他环境成本",
-          "example": "Increased traffic can raise other environmental costs."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 488970,
-      "endMs": 492850,
-      "en": "More efficient use of existing land is one alternative among several.",
-      "zh": "提高现有土地的使用效率，是若干备选方案之一。",
-      "note": "among 表示在多个事物之间；one 强调并非唯一选择。",
-      "vocabs": [
-        {
-          "word": "one alternative among several",
-          "meaning": "几个方案中的一个",
-          "example": "A shared timetable is one alternative among several."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 492850,
-      "endMs": 495091,
-      "en": "Some engineered crops may contribute, alongside other farming and food-system changes.",
-      "zh": "有些转基因作物可能有帮助，同时还可以调整其他种植和食物供应方式。",
-      "note": "may 保留可能性；alongside 表示与其他做法并行，而非替代。",
-      "vocabs": [
-        {
-          "word": "may contribute",
-          "meaning": "可能有所帮助",
-          "example": "Better signs may contribute to a smoother visit."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 495091,
-      "endMs": 501351,
-      "en": "Using less land, following organic standards and changing crop traits are distinct questions.",
-      "zh": "少用土地、符合有机标准、改变作物性状，是三个不同的问题。",
-      "note": "distinct 强调不该混为一谈，并未暗示它们毫无关系。",
-      "vocabs": [
-        {
-          "word": "are distinct questions",
-          "meaning": "是不同的问题",
-          "example": "Affordability and durability are distinct questions."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 501351,
-      "endMs": 506150,
-      "en": "Genetic engineering can alter particular agricultural traits.",
-      "zh": "基因工程可以改变某些具体的农业性状。",
-      "note": "particular 限定范围；trait 是生物可观察到或遗传的特征。",
-      "vocabs": [
-        {
-          "word": "particular agricultural traits",
-          "meaning": "具体的农业性状",
-          "example": "The exhibit compares particular agricultural traits across crops."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 506150,
-      "endMs": 510091,
-      "en": "Its effects depend on the crop, the trait and how it is used.",
-      "zh": "它带来的影响取决于作物、性状和使用方式。",
-      "note": "how 引出方式；is used 是被动，强调实际应用而非工具名称。",
-      "vocabs": [
-        {
-          "word": "how it is used",
-          "meaning": "它的使用方式",
-          "example": "The value of the notebook depends on how it is used."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 510091,
-      "endMs": 516091,
-      "en": "It is one of several tools for addressing food and environmental problems.",
-      "zh": "在应对食品和环境问题时，它是几种工具中的一种。",
-      "note": "one of 后接复数，表明答案并非只有一个。",
-      "vocabs": [
-        {
-          "word": "one of several tools",
-          "meaning": "几种工具之一",
-          "example": "A map is one of several tools for planning the walk."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 519091,
-      "endMs": 526091,
-      "en": "The original creators thanked viewers for helping fund the production.",
-      "zh": "原片创作者感谢观众为视频制作提供资金支持。",
-      "note": "helping fund 是 help 加动词原形的用法；这里只是回顾片尾致谢。",
-      "vocabs": [
-        {
-          "word": "helping fund the production",
-          "meaning": "帮助为制作筹资",
-          "example": "The director thanked the school for helping fund the production."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 526091,
-      "endMs": 531091,
-      "en": "They described that support as important to their research and production.",
-      "zh": "他们说，这份支持对研究和视频制作都很重要。",
-      "note": "important to 引出受到重视或影响的一方；their 指上文创作者。",
-      "vocabs": [
-        {
-          "word": "important to their research and production",
-          "meaning": "对他们的研究与制作很重要",
-          "example": "The archive was important to their research and production."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 531091,
-      "endMs": 533091,
-      "en": "The closing also mentioned an illustrated bird as a supporter reward.",
-      "zh": "原片片尾还提到，支持者当时可以得到一只插画小鸟作为回馈。",
-      "note": "illustrated 是形容词，指用图画呈现；这里转述当时的片尾内容。",
-      "vocabs": [
-        {
-          "word": "an illustrated bird",
-          "meaning": "一只插画小鸟",
-          "example": "The booklet pairs each poem with an illustrated bird."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 533091,
-      "endMs": 538091,
-      "en": "The channel referred viewers to related videos about genetic modification,",
-      "zh": "频道在原片里还提到了讨论基因改造的其他视频，",
-      "note": "related 是形容词；about 说明话题，完整内容延续到下一条。",
-      "vocabs": [
-        {
-          "word": "related videos about",
-          "meaning": "关于……的相关视频",
-          "example": "The library lists related videos about village history."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 538091,
-      "endMs": 542091,
-      "en": "including potential benefits and risks.",
-      "zh": "内容包括可能的益处和风险。",
-      "note": "potential 修饰并列的 benefits 和 risks，都不是保证会发生。",
-      "vocabs": [
-        {
-          "word": "potential benefits and risks",
-          "meaning": "潜在的益处和风险",
-          "example": "The guide weighs potential benefits and risks before presenting examples."
+          "word": "opportunities",
+          "meaning": "机会；机遇",
+          "example": "The new field offers many opportunities."
         }
       ]
     }
