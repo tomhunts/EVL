@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 6000,
+      "endMs": 5200,
       "en": "Today, we are answering an age-old very scientific and important question.",
       "zh": "今天，我们要来回答一个由来已久、非常科学而且十分重要的问题。",
       "note": "age-old 带连字符，表示已存在很久；“非常重要”在此带有一本正经的玩笑语气。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 8839,
+      "startMs": 5880,
+      "endMs": 7820,
       "en": "What if the Moon crashes into Earth?",
       "zh": "如果月球撞上地球，会怎样？",
       "note": "crash into 表猛烈相撞；What if ...? 提出想象情景，不暗示现实中的月球正要撞过来。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 8839,
-      "endMs": 13280,
+      "startMs": 8620,
+      "endMs": 12120,
       "en": "It's more interesting and weird than you probably think.",
       "zh": "这比你想的可能更有意思，也更古怪。",
       "note": "than 引出比较基准，省略了前文可理解的部分；probably 强调对听者预期的推测。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 13280,
-      "endMs": 15280,
+      "startMs": 13060,
+      "endMs": 14280,
       "en": "Let's start with the basics.",
       "zh": "我们从最基本的说起。",
       "note": "start with 指先从什么着手；the basics 表某个话题的基础知识。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 15280,
-      "endMs": 25379,
+      "startMs": 15200,
+      "endMs": 17680,
       "en": "Why isn't the Moon on its way to crash into us already?",
       "zh": "为什么月球现在没在直接撞向我们的路上？",
       "note": "on one's way to 可接目的地，也可用来表示某事正朝一个结果发展。",
@@ -81,11 +81,11 @@
     },
     {
       "id": 6,
-      "startMs": 25379,
-      "endMs": 30399,
-      "en": "We know that Earth's gravity pulls everything towards it, including the Moon, but somehow",
-      "zh": "我们知道，地球引力会把物体拉向地球，月球也不例外，可它却",
-      "note": "gravity 作主语，pulls 是第三人称单数；最后的 but somehow 要接下一条才能完成转折。",
+      "startMs": 24800,
+      "endMs": 33600,
+      "en": "We know that Earth's gravity pulls everything towards it, including the Moon, but somehow it stays up, as if suspended by some opposite force.",
+      "zh": "我们知道，地球引力会把物体拉向地球，月球也不例外，可它却一直没有掉下来，好像有某种反向的力把它吊在那里。",
+      "note": "gravity 作主语，pulls 是第三人称单数；最后的 but somehow 要接后半句才能完成转折。",
       "vocabs": [
         {
           "word": "Earth's gravity pulls",
@@ -96,23 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 30399,
-      "endMs": 34659,
-      "en": "it stays up, as if suspended by some opposite force.",
-      "zh": "一直没有掉下来，好像有某种反向的力把它吊在那里。",
-      "note": "as if 加省略结构表示外观上的比喻，不等于真的存在悬挂或抵消引力的东西。",
-      "vocabs": [
-        {
-          "word": "as if suspended",
-          "meaning": "仿佛被吊着",
-          "example": "The cloud looked as if suspended beneath the ridge."
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "startMs": 34659,
-      "endMs": 37259,
+      "startMs": 34100,
+      "endMs": 36940,
       "en": "But there is no other force countering gravity.",
       "zh": "但并没有另一种力抵消地球引力。",
       "note": "countering 是现在分词，修饰 force；简单轨道模型不需要额外反向力来“托住”月球。",
@@ -125,9 +110,9 @@
       ]
     },
     {
-      "id": 9,
-      "startMs": 37259,
-      "endMs": 43120,
+      "id": 8,
+      "startMs": 37360,
+      "endMs": 42160,
       "en": "Instead, the trick to staying up is a sideways motion that we call an orbit.",
       "zh": "真正让它不落到地面的是横向运动：它一边受引力作用，一边沿着轨道运行。",
       "note": "sideways 在这里形容速度有横向分量；轨道不是一种力，而是物体在引力下走出的路径。",
@@ -140,9 +125,9 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 43120,
-      "endMs": 44659,
+      "id": 9,
+      "startMs": 43000,
+      "endMs": 44200,
       "en": "You see orbits every day.",
       "zh": "日常生活里，就能看到轨道运动的近似例子。",
       "note": "every day 分写是时间短语；everyday 连写通常作名词前的形容词。",
@@ -155,9 +140,9 @@
       ]
     },
     {
-      "id": 11,
-      "startMs": 44659,
-      "endMs": 47679,
+      "id": 10,
+      "startMs": 44600,
+      "endMs": 46740,
       "en": "When you throw a ball, it makes a tiny little orbit.",
       "zh": "比如你抛出去的球，会划出一小段弧线，很像轨道的一小部分。",
       "note": "tiny 和 little 叠用加强“很小”；普通抛球只走一小段抛物线近似的弧，不是完整绕地一周。",
@@ -170,12 +155,12 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 47679,
-      "endMs": 51799,
-      "en": "The only difference between the ball's orbit and the Moon's is that the ball eventually",
-      "zh": "在这个简化对比中，球和月球的运动有个关键差别：球最终会",
-      "note": "eventually 表漫长或经过一段时间后的结果，不是“可能”；谓语接在下一条。",
+      "id": 11,
+      "startMs": 47620,
+      "endMs": 52740,
+      "en": "The only difference between the ball's orbit and the Moon's is that the ball eventually hits the ground.",
+      "zh": "在这个简化对比中，球和月球的运动有个关键差别：球最终会碰到地面。",
+      "note": "eventually 表漫长或经过一段时间后的结果，不是“可能”；谓语接在后半句。",
       "vocabs": [
         {
           "word": "the ball eventually",
@@ -185,24 +170,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 51799,
-      "endMs": 53299,
-      "en": "hits the ground.",
-      "zh": "碰到地面。",
-      "note": "hit 接接触的对象，不需要介词；这里接上一条主语，不能另加新主语。",
-      "vocabs": [
-        {
-          "word": "hits the ground",
-          "meaning": "落到地面；碰到地面",
-          "example": "The shadow changes as the ball hits the ground."
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "startMs": 53500,
-      "endMs": 57100,
+      "id": 12,
+      "startMs": 53540,
+      "endMs": 56040,
       "en": "Basically, the reason is speed.",
       "zh": "根本差别在于速度。",
       "note": "is 后用名词说明原因；影片强调的是横向速度和相应轨迹，不是速度任意增加都能成同一轨道。",
@@ -215,11 +185,11 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 57100,
-      "endMs": 61140,
-      "en": "If you could throw your ball fast enough, it would bend around the world and come back",
-      "zh": "在这个想象中，如果把球横向抛得足够快，它就会沿着弧线绕过地球，再回到",
+      "id": 13,
+      "startMs": 56760,
+      "endMs": 61260,
+      "en": "If you could throw your ball fast enough, it would bend around the world and come back to you.",
+      "zh": "在这个想象中，如果把球横向抛得足够快，它就会沿着弧线绕过地球，再回到你身边。",
       "note": "bend 在这里形容运动路径弯曲，并非物体本身弯曲；if ... could ... would ... 是假设结构。",
       "vocabs": [
         {
@@ -230,24 +200,9 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 61140,
-      "endMs": 62140,
-      "en": "to you.",
-      "zh": "你身边。",
-      "note": "与上一条 come back 连读；to 表回到的方向和终点。",
-      "vocabs": [
-        {
-          "word": "to you",
-          "meaning": "回到你身边",
-          "example": "The letter may come back to you."
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "startMs": 62140,
-      "endMs": 65900,
+      "id": 14,
+      "startMs": 61840,
+      "endMs": 65060,
       "en": "If there were no air slowing it down, it could orbit forever.",
       "zh": "在没有空气阻力、也没有障碍和其他扰动的理想情形里，它就能一直绕行下去。",
       "note": "if there were 属假设用法；“一直”只适用于这个简化情景，并非真实条件下的永久保证。",
@@ -260,9 +215,9 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 65900,
-      "endMs": 68020,
+      "id": 15,
+      "startMs": 65740,
+      "endMs": 67120,
       "en": "And this is what the Moon does.",
       "zh": "月球做的就是这件事。",
       "note": "what the Moon does 整体作表语，指上面持续绕行的图景。",
@@ -275,9 +230,9 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 68020,
-      "endMs": 72620,
+      "id": 16,
+      "startMs": 67680,
+      "endMs": 71860,
       "en": "Falling sideways around Earth, very fast, with no air slowing it down.",
       "zh": "它以很快的横向速度不断向地球“下落”，于是绕着地球走；沿途没有显著的空气阻力。",
       "note": "falling 说的是引力不断改变运动方向，而横向速度让轨迹不直接撞向地面；不是说空间完全没有物质。",
@@ -290,10 +245,10 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 72620,
-      "endMs": 77860,
-      "en": "Orbiting Earth every 27 days at 3,600 km an hour.",
+      "id": 17,
+      "startMs": 72320,
+      "endMs": 76860,
+      "en": "Orbiting Earth every 27 days at 3,600 kilometers an hour.",
       "zh": "它大约每 27 天绕地球一周，时速约 3600 公里。",
       "note": "这里指相对远星的恒星月，约 27 天；从一次同样月相到下一次的周期更长，约 29.5 天。",
       "vocabs": [
@@ -305,11 +260,11 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 77860,
-      "endMs": 81680,
-      "en": "So for the Moon to just stop in its orbit and plummet to the Earth would break",
-      "zh": "所以，如果假想月球突然失去轨道速度，径直落向地球，那会违反",
+      "id": 18,
+      "startMs": 77380,
+      "endMs": 83980,
+      "en": "So for the Moon to just stop in its orbit and plummet to the Earth would break more laws of physics than we have time to explain.",
+      "zh": "所以，如果假想月球突然失去轨道速度，径直落向地球，那会违反一大串物理定律，多到这里都讲不完。",
       "note": "just 在这里带有“无缘无故就这样”的意味；是反事实设定，不是预测月球真的会停。",
       "vocabs": [
         {
@@ -320,24 +275,9 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 81680,
-      "endMs": 84860,
-      "en": "more laws of physics than we have time to explain.",
-      "zh": "一大串物理定律，多到这里都讲不完。",
-      "note": "more ... than ... 表数量超出所能处理的范围；旁白用夸张指出无缘无故停止违背正常物理，而不是枚举定律。",
-      "vocabs": [
-        {
-          "word": "more laws of physics than we have time to explain",
-          "meaning": "多到没有时间逐一解释的物理定律",
-          "example": "The fairy tale ignores more laws of physics than we have time to explain."
-        }
-      ]
-    },
-    {
-      "id": 23,
-      "startMs": 84860,
-      "endMs": 87840,
+      "id": 19,
+      "startMs": 84400,
+      "endMs": 86720,
       "en": "So how do we crash it into Earth?",
       "zh": "那么，在这个荒诞的假想故事里，月球怎么才会撞上地球？",
       "note": "crash A into B 表示使A与B猛烈相撞；it 指月球，这里是在设置虚构情节。",
@@ -350,11 +290,11 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 87840,
-      "endMs": 92840,
-      "en": "In a nutshell, to change an object's orbit, you need to change its speed, which changes",
-      "zh": "简单说，物体的速度一变，轨道就会跟着变，引力会把它带往",
+      "id": 20,
+      "startMs": 86720,
+      "endMs": 94160,
+      "en": "In a nutshell, to change an object's orbit, you need to change its speed, which changes where gravity takes it.",
+      "zh": "简单说，物体的速度一变，轨道就会跟着变，引力会把它带往不同的地方。",
       "note": "句首固定表达，提示接下来只讲核心原理，不展开具体做法。",
       "vocabs": [
         {
@@ -365,26 +305,11 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 92840,
-      "endMs": 95080,
-      "en": "where gravity takes it.",
-      "zh": "不同的地方。",
-      "note": "where 引导作宾语的从句，跟上一条的 changes 连读；it 指被谈论的天体。",
-      "vocabs": [
-        {
-          "word": "where gravity takes it",
-          "meaning": "引力把它带到哪里",
-          "example": "The cartoon marble rolls downhill wherever gravity takes it."
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "startMs": 95080,
-      "endMs": 99680,
-      "en": "But even small changes require enormous forces, which is why all the large objects in the",
-      "zh": "但哪怕一点点改变也需要巨大的力。这就是太阳系里的大型天体",
+      "id": 21,
+      "startMs": 94940,
+      "endMs": 102000,
+      "en": "But even small changes require enormous forces, which is why all the large objects in the solar system are so stable nowadays.",
+      "zh": "但哪怕一点点改变也需要巨大的力。这就是太阳系里的大型天体现在能如此稳定的原因。",
       "note": "even 表示连最轻微的情况也包括在内；此处强调设想中运动状态变化的尺度。",
       "vocabs": [
         {
@@ -395,24 +320,9 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 99680,
-      "endMs": 103240,
-      "en": "solar system are so stable nowadays.",
-      "zh": "现在能如此稳定的原因。",
-      "note": "nowadays 意为“如今”，与别的时期相对；stable 说的是相对稳定，并非永不变化。",
-      "vocabs": [
-        {
-          "word": "so stable nowadays",
-          "meaning": "如今如此稳定",
-          "example": "Why are the old walls so stable nowadays?"
-        }
-      ]
-    },
-    {
-      "id": 28,
-      "startMs": 103240,
-      "endMs": 106960,
+      "id": 22,
+      "startMs": 103160,
+      "endMs": 106020,
       "en": "According to science, the Moon is big and very massive.",
       "zh": "按科学的说法，月球不仅大，质量也很大。",
       "note": "天文学里 massive 强调质量；big 更常侧重尺寸。",
@@ -425,10 +335,10 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 106960,
-      "endMs": 112220,
-      "en": "But igniting billions of rocket engines all over its surface would barely move the Moon.",
+      "id": 23,
+      "startMs": 106660,
+      "endMs": 111260,
+      "en": "Even igniting billions of rocket engines all over its surface would barely move the Moon.",
       "zh": "就算想象月球表面遍布火箭发动机，哪怕有几十亿台同时点火，也几乎动不了它。",
       "note": "barely 表示效果极小，would 标记这是反事实想象，不是可实施方案。",
       "vocabs": [
@@ -440,8 +350,8 @@
       ]
     },
     {
-      "id": 30,
-      "startMs": 112220,
+      "id": 24,
+      "startMs": 111680,
       "endMs": 116640,
       "en": "It looks like nothing short of magic will make the Moon fall, so we'll use a magic",
       "zh": "看来只有魔法才能让月球掉下来。那我们就用一道魔法",
@@ -455,11 +365,11 @@
       ]
     },
     {
-      "id": 31,
+      "id": 25,
       "startMs": 116640,
-      "endMs": 121540,
-      "en": "spell that slows down the Moon so much that it changes its orbit and spirals",
-      "zh": "咒语，让月球大幅减速、改变轨道，沿螺旋形轨迹",
+      "endMs": 122420,
+      "en": "spell that slows down the Moon so much that it changes its orbit and spirals towards Earth.",
+      "zh": "咒语，让月球大幅减速、改变轨道，沿螺旋形轨迹向地球靠近。",
       "note": "slow down 作及物短语时表示让某物变慢；咒语是故事前提，不是现实方法。",
       "vocabs": [
         {
@@ -470,26 +380,11 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 121540,
-      "endMs": 123200,
-      "en": "towards Earth.",
-      "zh": "向地球靠近。",
-      "note": "towards 指运动的方向，不单独说明是否最终到达；toward 是常见美式写法。",
-      "vocabs": [
-        {
-          "word": "towards Earth",
-          "meaning": "朝向地球",
-          "example": "The animated comet appeared to drift towards Earth."
-        }
-      ]
-    },
-    {
-      "id": 33,
-      "startMs": 123200,
-      "endMs": 127400,
-      "en": "To get the most from the experience, the Moon will take exactly one year before",
-      "zh": "为了让这个虚构体验更尽兴，月球会花整整一年才",
+      "id": 26,
+      "startMs": 123140,
+      "endMs": 128220,
+      "en": "To get the most from the experience, the Moon will take exactly one year before it hits Earth.",
+      "zh": "为了让这个虚构体验更尽兴，月球会花整整一年才撞上地球。",
       "note": "get the most from 意为从一段经历中最大限度地获得乐趣或收益；一年是人为设定。",
       "vocabs": [
         {
@@ -500,24 +395,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 127400,
-      "endMs": 129200,
-      "en": "it hits Earth.",
-      "zh": "撞上地球。",
-      "note": "hit 直接接撞到的对象；这里只是对前文虚构倒计时结局的预设。",
-      "vocabs": [
-        {
-          "word": "hits Earth",
-          "meaning": "撞上地球",
-          "example": "In the novel, a small comet hits Earth in the opening chapter."
-        }
-      ]
-    },
-    {
-      "id": 35,
-      "startMs": 129200,
-      "endMs": 130200,
+      "id": 27,
+      "startMs": 129220,
+      "endMs": 129420,
       "en": "Ready?",
       "zh": "准备好了吗？",
       "note": "口语中省略 Are you，直接用形容词疑问句即可。",
@@ -530,9 +410,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 130200,
-      "endMs": 131200,
+      "id": 28,
+      "startMs": 130020,
+      "endMs": 130500,
       "en": "Three.",
       "zh": "三。",
       "note": "倒计时可以直接说基数词；three 在这里不是第三。",
@@ -545,9 +425,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 131200,
-      "endMs": 132200,
+      "id": 29,
+      "startMs": 131400,
+      "endMs": 131600,
       "en": "Two.",
       "zh": "二。",
       "note": "用基数词 two 计数；读音和 too 相同，含义不同。",
@@ -560,9 +440,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 132200,
-      "endMs": 133200,
+      "id": 30,
+      "startMs": 132520,
+      "endMs": 132840,
       "en": "One.",
       "zh": "一。",
       "note": "倒计时里读作 one；这里没有加序数 first。",
@@ -575,9 +455,9 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 133200,
-      "endMs": 136200,
+      "id": 31,
+      "startMs": 133980,
+      "endMs": 134440,
       "en": "Magic.",
       "zh": "魔法开始。",
       "note": "可作为一个独立感叹，标记故事里魔法生效。",
@@ -590,9 +470,9 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 136199,
-      "endMs": 138639,
+      "id": 32,
+      "startMs": 135660,
+      "endMs": 136740,
       "en": "Month one.",
       "zh": "第一个月。",
       "note": "用名词加基数词标记时间段或章节；在这里开启故事的首月。",
@@ -605,9 +485,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 138639,
-      "endMs": 141280,
+      "id": 33,
+      "startMs": 138020,
+      "endMs": 140820,
       "en": "For the first few days, nothing really changes.",
       "zh": "头几天，基本没有什么变化。",
       "note": "for 表示持续时段；the first few 指开始阶段的一小段，不是确切天数。",
@@ -620,11 +500,11 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 141280,
-      "endMs": 145819,
-      "en": "The Moon gets a tiny bit brighter, and scientists get confused, but the rest of us don't notice",
-      "zh": "月球亮了一点点，科学家有些摸不着头脑，但我们其他人并没有发现",
+      "id": 34,
+      "startMs": 141200,
+      "endMs": 146520,
+      "en": "The Moon gets a tiny bit brighter, and scientists get confused, but the rest of us don't notice anything different.",
+      "zh": "月球亮了一点点，科学家有些摸不着头脑，但我们其他人并没有发现有什么不同。",
       "note": "a tiny bit 可以减弱比较级，强调变化很小。",
       "vocabs": [
         {
@@ -635,24 +515,9 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 145819,
-      "endMs": 147659,
-      "en": "anything different.",
-      "zh": "有什么不同。",
-      "note": "形容词放在 anything 等不定代词后；承接上一条的否定动词。",
-      "vocabs": [
-        {
-          "word": "anything different",
-          "meaning": "任何不同之处",
-          "example": "Did you notice anything different about the entrance?"
-        }
-      ]
-    },
-    {
-      "id": 44,
-      "startMs": 147659,
-      "endMs": 151919,
+      "id": 35,
+      "startMs": 147160,
+      "endMs": 150940,
       "en": "The only noticeable real effect of the Moon on the Earth are the tides.",
       "zh": "月球对地球的影响中，平时最容易察觉的就是潮汐。",
       "note": "noticeable 指容易察觉，不等于客观上没有别的影响；这是影片为接入潮汐所作的简化。",
@@ -665,12 +530,12 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 151919,
-      "endMs": 154959,
-      "en": "Tides exist because while Earth pulls on the Moon, the Moon's gravity",
-      "zh": "潮汐的形成，是因为地球吸引月球的同时，月球的引力",
-      "note": "while 表示两个过程同时发生；后半句还未说完，延续到下一条。",
+      "id": 36,
+      "startMs": 151500,
+      "endMs": 159040,
+      "en": "Tides exist because while Earth pulls on the Moon, the Moon's gravity pulls back on the Earth. Since the strength of gravity gets weaker with",
+      "zh": "潮汐的形成，是因为地球吸引月球的同时，月球的引力也反过来牵引地球。由于引力会随",
+      "note": "while 表示两个过程同时发生。",
       "vocabs": [
         {
           "word": "while Earth pulls on the Moon",
@@ -680,26 +545,11 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 155000,
-      "endMs": 159080,
-      "en": "pulls back on the Earth. Since the strength of gravity gets weaker with",
-      "zh": "也反过来牵引地球。由于引力会随",
-      "note": "back 在这里说明相互作用是双向的；主语是上一条提到的月球引力。",
-      "vocabs": [
-        {
-          "word": "pulls back on",
-          "meaning": "反过来牵引；也对……施加拉力",
-          "example": "The elastic cord pulls back on the handle."
-        }
-      ]
-    },
-    {
-      "id": 47,
-      "startMs": 159080,
-      "endMs": 163199,
-      "en": "distance, different parts of the Earth feel a slightly different pull, which",
-      "zh": "距离增加而减弱，地球不同部位受到的拉力略有差别，这",
+      "id": 37,
+      "startMs": 159040,
+      "endMs": 167180,
+      "en": "distance, different parts of the Earth feel a slightly different pull, which causes the Earth, especially the oceans, to bulge when the moon is above them and",
+      "zh": "距离增加而减弱，地球不同部位受到的拉力略有差别，这会使地球稍稍隆起，海洋尤其明显；按图示，月球位于其上方时就是如此，",
       "note": "pull 在这里是名词，slightly 限定差异的程度，而非指完全不同的力量。",
       "vocabs": [
         {
@@ -710,26 +560,11 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 163199,
-      "endMs": 166919,
-      "en": "causes the Earth, especially the oceans, to bulge when the moon is above them and",
-      "zh": "会使地球稍稍隆起，海洋尤其明显；按图示，月球位于其上方时就是如此，",
-      "note": "cause something to do 强调导致变化；这是潮汐的简化示意，不能仅凭月球是否在当地头顶判断高潮。",
-      "vocabs": [
-        {
-          "word": "to bulge",
-          "meaning": "鼓起；隆起",
-          "example": "Too many papers caused the folder to bulge."
-        }
-      ]
-    },
-    {
-      "id": 49,
-      "startMs": 166919,
-      "endMs": 171519,
-      "en": "contract a little on the sides when it's not. As Earth rotates every day",
-      "zh": "侧面则会稍稍缩回。地球每天",
+      "id": 38,
+      "startMs": 167180,
+      "endMs": 175420,
+      "en": "contract a little on the sides when it's not. As Earth rotates every day underneath the moon, the moon's influence fluctuates, causing the water level of",
+      "zh": "侧面则会稍稍缩回。地球每天在月球下方自转时，月球的影响随之变化，使海洋",
       "note": "contract 在此是动词“收缩”；图示省略了太阳的潮汐作用与海盆、海岸地形造成的差异。",
       "vocabs": [
         {
@@ -740,24 +575,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 171519,
-      "endMs": 175440,
-      "en": "underneath the moon, the moon's influence fluctuates, causing the water level of",
-      "zh": "在月球下方自转时，月球的影响随之变化，使海洋",
-      "note": "fluctuate 表示随条件起伏；此处说的是在简化示意下，一个地点随地球自转所经历的变化。",
-      "vocabs": [
-        {
-          "word": "the moon's influence fluctuates",
-          "meaning": "月球的影响随位置而波动",
-          "example": "The exhibit explains why the moon's influence fluctuates in the diagram."
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "startMs": 175440,
-      "endMs": 179980,
+      "id": 39,
+      "startMs": 175420,
+      "endMs": 180000,
       "en": "the oceans to rise and fall by about half a meter twice a day. But with the",
       "zh": "水位大约每天两次上下波动半米。不过，随着",
       "note": "两个相反动词并列；这里的半米和两次只是片中示意，真实潮差和频率因地点、太阳与地理条件而异。",
@@ -770,9 +590,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 179980,
-      "endMs": 185500,
+      "id": 40,
+      "startMs": 180000,
+      "endMs": 185540,
       "en": "moon drawing ever closer, high tide gets higher every day. At first, barely",
       "zh": "月球越靠越近，高潮水位一天比一天高。刚开始，这几乎",
       "note": "ever 加比较级强调趋势持续；这里进入月球持续靠拢的虚构模拟。",
@@ -785,11 +605,11 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 185500,
-      "endMs": 189100,
-      "en": "noticeable, within a month the moon has covered half the distance to the Earth",
-      "zh": "察觉不到，可在模拟里，不到一个月，月球就走过了到地球距离的一半，",
+      "id": 41,
+      "startMs": 185540,
+      "endMs": 194200,
+      "en": "noticeable, within a month the moon has covered half the distance to the Earth and ocean tides have grown to four meters. Every day high tide comes and",
+      "zh": "察觉不到，可在模拟里，不到一个月，月球就走过了到地球距离的一半，海洋的潮汐起伏也已增至四米。每天一到高潮，",
       "note": "within 指最迟不超过给定时段；此处月份与距离是虚构模拟参数，不是天文预测。",
       "vocabs": [
         {
@@ -800,24 +620,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 189100,
-      "endMs": 194100,
-      "en": "and ocean tides have grown to four meters. Every day high tide comes and",
-      "zh": "海洋的潮汐起伏也已增至四米。每天一到高潮，",
-      "note": "grow to 后接达到的值，而 grow by 后接增量；四米是模拟数值。",
-      "vocabs": [
-        {
-          "word": "have grown to",
-          "meaning": "已经增至；已达到",
-          "example": "The seedlings have grown to nearly twice their original height."
-        }
-      ]
-    },
-    {
-      "id": 55,
-      "startMs": 194100,
-      "endMs": 199260,
+      "id": 42,
+      "startMs": 194200,
+      "endMs": 199280,
       "en": "waves flood coastal cities. And there's no end in sight. With the moon",
       "zh": "海水就涌入沿海城市。而且看不到尽头。随着月球",
       "note": "in sight 是看得见的，整个短语常比喻暂时看不出事情何时会结束。",
@@ -830,11 +635,11 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 199260,
-      "endMs": 203659,
-      "en": "drawing ever closer, tides rise ever higher, inundating another city and",
-      "zh": "越来越近，潮位也越来越高，天天都有新的城市和",
+      "id": 43,
+      "startMs": 199280,
+      "endMs": 207740,
+      "en": "drawing ever closer, tides rise ever higher, inundating another city and more inhabited land with salty water every day.",
+      "zh": "越来越近，潮位也越来越高，天天都有新的城市和更多有人居住的陆地被盐水淹没。",
       "note": "inundating 是分词，说明前述潮位继续上升带来的后果；another 表示又一个。",
       "vocabs": [
         {
@@ -845,26 +650,26 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 203660,
-      "endMs": 207500,
-      "en": "more inhabited land with salty water every day.",
-      "zh": "更多有人居住的陆地被盐水淹没。",
-      "note": "inhabited 强调已经有人住；habitable 则只指具备可居住的条件。",
+      "id": 44,
+      "startMs": 208100,
+      "endMs": 208760,
+      "en": "Month two.",
+      "zh": "第二个月。",
+      "note": "月份标题由独立模型和作者轨共同确认；属于假想故事的阶段。",
       "vocabs": [
         {
-          "word": "inhabited land",
-          "meaning": "有人居住的土地",
-          "example": "The map uses darker shading for inhabited land."
+          "word": "Month two",
+          "meaning": "第二个月",
+          "example": "The second chapter is called Month two."
         }
       ]
     },
     {
-      "id": 58,
-      "startMs": 207500,
-      "endMs": 213740,
-      "en": "By the end of month two, the moon has covered two-thirds of the",
-      "zh": "到第二个月底，月球已经走过了到地球距离的三分之二，",
+      "id": 45,
+      "startMs": 210120,
+      "endMs": 217580,
+      "en": "By the end of month two, the moon has covered two-thirds of the distance to Earth and global infrastructure is crumbling as tides",
+      "zh": "到第二个月底，月球已经走过了到地球距离的三分之二，潮水越过十米，全球基础设施也随之开始失灵，",
       "note": "by 表示不晚于某时；时间和比例均属片中假想进度。",
       "vocabs": [
         {
@@ -875,24 +680,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 213740,
-      "endMs": 217420,
-      "en": "distance to Earth and global infrastructure is crumbling as tides",
-      "zh": "潮水越过十米，全球基础设施也随之开始失灵，",
-      "note": "crumble 字面为碎裂，也可比喻系统逐步失效；这里不表示每个地方的设施都同时受损。",
-      "vocabs": [
-        {
-          "word": "infrastructure is crumbling",
-          "meaning": "基础设施逐步失灵或崩溃",
-          "example": "In the novel, the town's infrastructure is crumbling after years of neglect."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 217420,
-      "endMs": 221939,
+      "id": 46,
+      "startMs": 217580,
+      "endMs": 222000,
       "en": "rise above 10 meters, displacing up to a billion people who happen to live",
       "zh": "最多可能让十亿恰好住在",
       "note": "displace 指迫使离开原住处；up to 指设想中的上限，而非确定人数。",
@@ -905,12 +695,12 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 221939,
-      "endMs": 226500,
-      "en": "near the coastlines. As ports become inoperable, shipping grinds to a",
-      "zh": "海岸线附近的人离开家园。随着港口无法使用，海运逐渐",
-      "note": "inoperable 意为不能正常使用；本条的 grinds to a 要和下一条 halt 连起来读。",
+      "id": 47,
+      "startMs": 222000,
+      "endMs": 230660,
+      "en": "near the coastlines. As ports become inoperable, shipping grinds to a halt. Not only will it slow down the delivery of Kurzgesagt products,",
+      "zh": "海岸线附近的人离开家园。随着港口无法使用，海运逐渐停摆。不光是 Kurzgesagt 商品的配送变慢，",
+      "note": "inoperable 意为不能正常使用；本条的 grinds to a 要和后半句 halt 连起来读。",
       "vocabs": [
         {
           "word": "ports become inoperable",
@@ -920,24 +710,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 226500,
-      "endMs": 230659,
-      "en": "halt. Not only will it slow down the delivery of Kurzgesagt products,",
-      "zh": "停摆。不光是 Kurzgesagt 商品的配送变慢，",
-      "note": "Not only 置于句首时，will 提到主语前；下一条的 but also 引出更重要的另一个对象。",
-      "vocabs": [
-        {
-          "word": "it slow down the delivery",
-          "meaning": "使配送放慢",
-          "example": "How much will it slow down the delivery if the road is closed?"
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 230659,
-      "endMs": 235459,
+      "id": 48,
+      "startMs": 230980,
+      "endMs": 235440,
       "en": "but also less exciting things like food. Global communications fall into",
       "zh": "食品之类没那么抢眼的东西也会受影响。全球通信陷入",
       "note": "less exciting 是旁白拿周边商品和必需品做的反讽比较，不是说食物不重要。",
@@ -950,11 +725,11 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 235459,
-      "endMs": 239859,
-      "en": "disarray. 95% of the Internet is carried by ocean crossing cables and",
-      "zh": "混乱。按影片所引的粗略说法，约 95% 的跨洋网络流量经由海底通信电缆传输，",
+      "id": 49,
+      "startMs": 235440,
+      "endMs": 244120,
+      "en": "disarray. 95% of the Internet is carried by ocean crossing cables and while these largely don't mind the water, their terminals on land do.",
+      "zh": "混乱。按影片所引的粗略说法，约 95% 的跨洋网络流量经由海底通信电缆传输，电缆本身大多不怕水，但它们的陆上终端就不一样了。",
       "note": "在通信语境里 carry 表示承载并传送信号；这个比例大致指跨洋或国际数据流量，并不是所有本地互联网使用。",
       "vocabs": [
         {
@@ -965,26 +740,11 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 239859,
-      "endMs": 244420,
-      "en": "while these largely don't mind the water, their terminals on land do.",
-      "zh": "电缆本身大多不怕水，但它们的陆上终端就不一样了。",
-      "note": "mind 在这里是把设施拟人化；句尾 do 代替前面被否定的 mind the water，表示陆上部分会受影响。",
-      "vocabs": [
-        {
-          "word": "largely don't mind",
-          "meaning": "大多不受……影响；大多不在意",
-          "example": "The regular readers largely don't mind the temporary room."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 244420,
-      "endMs": 249579,
-      "en": "Living inland doesn't guarantee safety either. Tidal bores cause rivers to",
-      "zh": "住在内陆也不一定安全。涌潮会让河水",
+      "id": 50,
+      "startMs": 245080,
+      "endMs": 253880,
+      "en": "Living inland doesn't guarantee safety either. Tidal bores cause rivers to flow backwards, carrying salt water to contaminate surface and groundwater",
+      "zh": "住在内陆也不一定安全。涌潮会让河水倒流，把盐水带进地表水与地下水，影响",
       "note": "guarantee 强调确定的保证；否定不表示内陆处处不安全，而是说明虚构情境还波及某些内陆地区。",
       "vocabs": [
         {
@@ -995,24 +755,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 249579,
-      "endMs": 253859,
-      "en": "flow backwards, carrying salt water to contaminate surface and groundwater",
-      "zh": "倒流，把盐水带进地表水与地下水，影响",
-      "note": "backwards 作副词修饰 flow；这里说明假想潮汐变化造成的倒流和盐分影响。",
-      "vocabs": [
-        {
-          "word": "flow backwards",
-          "meaning": "倒流；反向流动",
-          "example": "The animator made the stream flow backwards for the dream sequence."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 253859,
-      "endMs": 258379,
+      "id": 51,
+      "startMs": 253880,
+      "endMs": 258460,
       "en": "supplies. Gas shortages follow as oil refineries near the coast are",
       "zh": "供水。靠海的炼油厂停止使用后，燃油也会短缺。",
       "note": "gas 在美式用法可指汽油；与 refinery 连读即可明白不是泛指所有类型的气体。",
@@ -1025,9 +770,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 258420,
-      "endMs": 262699,
+      "id": 52,
+      "startMs": 258460,
+      "endMs": 263180,
       "en": "abandoned. Countries are left with the supplies they had on their shelves and",
       "zh": "各国只剩现有库存可用，",
       "note": "be left with 强调某种变化或损失之后余下什么；on their shelves 是对可用库存的比喻。",
@@ -1040,12 +785,12 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 262699,
-      "endMs": 267739,
-      "en": "strict rationing will begin. In the cities, chaos reigns during the",
-      "zh": "严格的配给就会开始。在城市里，每当",
-      "note": "reign 本指统治，此处拟人化地表示混乱主导场面；during 后的时间语义要接下一条。",
+      "id": 53,
+      "startMs": 263180,
+      "endMs": 271760,
+      "en": "strict rationing will begin. In the cities, chaos reigns during the scavenging hours of low tide, while survivors take refuge in high-rises",
+      "zh": "严格的配给就会开始。在城市里，每当人们趁低潮外出寻找物资，场面便混乱不堪；幸存者则躲进高楼，",
+      "note": "reign 本指统治，此处拟人化地表示混乱主导场面；during 后的时间语义要接后半句。",
       "vocabs": [
         {
           "word": "chaos reigns",
@@ -1055,24 +800,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 267739,
-      "endMs": 271819,
-      "en": "scavenging hours of low tide, while survivors take refuge in high-rises",
-      "zh": "人们趁低潮外出寻找物资，场面便混乱不堪；幸存者则躲进高楼，",
-      "note": "refuge 是能提供保护的处所；这里转述虚构故事中的行为，不是现实应急指引。",
-      "vocabs": [
-        {
-          "word": "take refuge in",
-          "meaning": "躲避到……；在……避难",
-          "example": "During the sudden downpour, the walkers take refuge in a café."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 271819,
-      "endMs": 273939,
+      "id": 54,
+      "startMs": 271760,
+      "endMs": 273080,
       "en": "when the water returns.",
       "zh": "等海水再次涌来。",
       "note": "when 引出某事发生的时间；是在片中潮汐循环的假想场景中。",
@@ -1085,11 +815,26 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 275939,
-      "endMs": 278500,
-      "en": "Three months in and the moon is close enough to disrupt",
-      "zh": "三个月过去，月球已经近到足以干扰",
+      "id": 55,
+      "startMs": 274380,
+      "endMs": 275000,
+      "en": "Month three.",
+      "zh": "第三个月。",
+      "note": "月份标题，故事的阶段说明。",
+      "vocabs": [
+        {
+          "word": "Month three",
+          "meaning": "第三个月",
+          "example": "Month three begins in the next chapter."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 276040,
+      "endMs": 283180,
+      "en": "Three months in and the moon is close enough to disrupt communication and navigation satellites. While it's normally far too distant",
+      "zh": "三个月过去，月球已经近到足以干扰通信和导航卫星。平时，月球离得太远，",
       "note": "时长加 in 指某过程进行到那个时点；月份是虚构模拟设定，不是预报。",
       "vocabs": [
         {
@@ -1100,26 +845,11 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 278500,
-      "endMs": 283180,
-      "en": "communication and navigation satellites. While it's normally far too distant",
-      "zh": "通信和导航卫星。平时，月球离得太远，",
-      "note": "communication 与 navigation 都作定语，说明两类用途；此处只讲天文假设中的一般影响。",
-      "vocabs": [
-        {
-          "word": "communication and navigation satellites",
-          "meaning": "通信和导航卫星",
-          "example": "The classroom poster labels communication and navigation satellites."
-        }
-      ]
-    },
-    {
-      "id": 75,
+      "id": 57,
       "startMs": 283180,
-      "endMs": 286379,
-      "en": "for its gravity to cause any major problems for our satellites, the",
-      "zh": "它的引力不足以给我们的卫星造成大的麻烦；但",
+      "endMs": 290960,
+      "en": "for its gravity to cause any major problems for our satellites, the closer it gets, the more warped their orbits become. As their fuel for",
+      "zh": "它的引力不足以给我们的卫星造成大的麻烦；但月球越靠近，卫星的轨道受扰动就越大。随着用于",
       "note": "too … for … to do 说明条件不足以让后面的结果发生；这里说的是影片讨论的引力扰动情境。",
       "vocabs": [
         {
@@ -1130,24 +860,9 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 286379,
-      "endMs": 290979,
-      "en": "closer it gets, the more warped their orbits become. As their fuel for",
-      "zh": "月球越靠近，卫星的轨道受扰动就越大。随着用于",
-      "note": "the closer …, the more … 构成“越……就越……”；warped 是形象说法，指轨道相较原状态被扰动，并非精确计算。",
-      "vocabs": [
-        {
-          "word": "the more warped their orbits become",
-          "meaning": "它们的轨道就越偏离原状",
-          "example": "The cartoon jokes that the more crowded the map gets, the more warped their orbits become."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 290979,
-      "endMs": 295180,
+      "id": 58,
+      "startMs": 290960,
+      "endMs": 295940,
       "en": "orbital corrections runs out, satellites careen out of control.",
       "zh": "修正轨道的燃料耗尽，卫星便失去控制。",
       "note": "run out 可直接以资源作主语，如 fuel runs out；也可以用人或组织加 run out of something。",
@@ -1160,9 +875,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 296180,
-      "endMs": 297539,
+      "id": 59,
+      "startMs": 296280,
+      "endMs": 297460,
       "en": "Months four and five.",
       "zh": "第四和第五个月。",
       "note": "月份编号直接放在 Months 之后，是简洁的阶段标签，指模拟相对进程而非日历月份。",
@@ -1175,9 +890,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 299659,
-      "endMs": 303859,
+      "id": 60,
+      "startMs": 299200,
+      "endMs": 303780,
       "en": "On Earth, the tides are rapidly growing to about 30 meters and",
       "zh": "在地球上，模拟中的潮水迅速升到约三十米，",
       "note": "to 引出达到的数值；这里的数字不代表真实潮位水平或预报。",
@@ -1190,12 +905,12 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 303859,
-      "endMs": 308379,
-      "en": "will be reaching 100 meters in height in a few short weeks. At low",
-      "zh": "短短几周后，潮水高度就将达到一百米。到了",
-      "note": "short 不指一周少于七天，而是强调这段时间感觉很短；句尾 at low 要接下一条。",
+      "id": 61,
+      "startMs": 303780,
+      "endMs": 310100,
+      "en": "will be reaching 100 meters in height in a few short weeks. At low tide, the ocean recedes hundreds",
+      "zh": "短短几周后，潮水高度就将达到一百米。到了低潮时，海水会向外退去",
+      "note": "short 不指一周少于七天，而是强调这段时间感觉很短；句尾 at low 要接后半句。",
       "vocabs": [
         {
           "word": "in a few short weeks",
@@ -1205,24 +920,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 308379,
-      "endMs": 310000,
-      "en": "tide, the ocean recedes hundreds",
-      "zh": "低潮时，海水会向外退去",
-      "note": "这里的 recede 指海岸线向外退，距离接在下一条；不是水位继续垂直下降。",
-      "vocabs": [
-        {
-          "word": "the ocean recedes",
-          "meaning": "海水退去；海水水位回落",
-          "example": "The path becomes visible as the ocean recedes."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 310000,
-      "endMs": 314639,
+      "id": 62,
+      "startMs": 310100,
+      "endMs": 314700,
       "en": "of kilometers exposing the continental shelf like vast deserts while at high",
       "zh": "数百公里，露出像茫茫荒漠一样的大陆架。",
       "note": "exposing 说明海水退去的结果；continental shelf 是大陆边缘较浅缓的海底部分，这里的范围属于虚构情景。",
@@ -1235,9 +935,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 314639,
-      "endMs": 320919,
+      "id": 63,
+      "startMs": 314700,
+      "endMs": 320920,
       "en": "tide walls of water drown agriculture houses and skyscrapers and now almost",
       "zh": "而到了涨潮时，水墙淹没农田、房屋和摩天楼。如今已经快",
       "note": "wall of water 形容浪头看上去像一堵墙；tide 要和上句 high 连读。",
@@ -1250,11 +950,11 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 320919,
-      "endMs": 325800,
-      "en": "five months in the apocalypse has finished its warm-up act since the",
-      "zh": "五个月，这场末日灾难的“暖场”到此结束。由于",
+      "id": 64,
+      "startMs": 320920,
+      "endMs": 329540,
+      "en": "five months in the apocalypse has finished its warm-up act since the oceans are on average only three kilometers deep the tides have reached",
+      "zh": "五个月，这场末日灾难的“暖场”到此结束。由于按影片的粗略说法，海洋平均只有约三公里深，潮汐已达到",
       "note": "warm-up act 原指正式演出前的节目，这里比喻灾难序幕；月份是虚构时间线。",
       "vocabs": [
         {
@@ -1265,26 +965,11 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 325800,
-      "endMs": 329480,
-      "en": "oceans are on average only three kilometers deep the tides have reached",
-      "zh": "按影片的粗略说法，海洋平均只有约三公里深，潮汐已达到",
-      "note": "on average 不代表各海域一样深；现实全球海洋平均深度约 3.7 公里，影片用粗略数值支撑假设。",
-      "vocabs": [
-        {
-          "word": "on average",
-          "meaning": "平均而言",
-          "example": "The boats stay in port for two days on average."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 329480,
-      "endMs": 334280,
-      "en": "their maximum up until now the water in the oceans could flow absorbing",
-      "zh": "设想中的极限。此前，海水还能流动，缓冲",
+      "id": 65,
+      "startMs": 329540,
+      "endMs": 338060,
+      "en": "their maximum up until now the water in the oceans could flow absorbing most of the moon's gravitational squeezing but now the earth itself is",
+      "zh": "设想中的极限。此前，海水还能流动，缓冲月球引力拉扯的大部分影响。但现在，地球本身也",
       "note": "up until now 以叙事当时为界，指影片模拟进程中的“现在”；并无普适的全球潮高上限定律由此得出。",
       "vocabs": [
         {
@@ -1295,23 +980,8 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 334280,
-      "endMs": 338039,
-      "en": "most of the moon's gravitational squeezing but now the earth itself is",
-      "zh": "月球引力拉扯的大部分影响。但现在，地球本身也",
-      "note": "squeezing 是影片对差异引力造成变形的通俗比喻；不宜理解成海水屏蔽月球引力。",
-      "vocabs": [
-        {
-          "word": "gravitational squeezing",
-          "meaning": "引力造成的挤压和拉扯",
-          "example": "The animation uses gravitational squeezing to explain a change in shape."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 338039,
+      "id": 66,
+      "startMs": 338060,
       "endMs": 342280,
       "en": "really feeling the squeeze of the ever-approaching moon these aren't so",
       "zh": "切实感受到了那轮不断逼近的月球的挤压。这与其说是",
@@ -1325,9 +995,9 @@
       ]
     },
     {
-      "id": 89,
+      "id": 67,
       "startMs": 342280,
-      "endMs": 347679,
+      "endMs": 347600,
       "en": "much tides of water but tides of rock the squeezing of the planet combined",
       "zh": "海水的潮汐，不如说是岩石的潮汐。行星受到的挤压，再加上",
       "note": "上一条 not so 与本条 much A but B 连读表示“与其说 A，不如说 B”；tides of rock 泛指固体部分的潮汐变形。",
@@ -1340,11 +1010,11 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 347679,
-      "endMs": 351320,
-      "en": "with the weight of quintillions of tons of water sloshing on and off the",
-      "zh": "数量以 10¹⁸ 吨计的海水反复漫上又退下，压在",
+      "id": 68,
+      "startMs": 347600,
+      "endMs": 355520,
+      "en": "with the weight of quintillions of tons of water sloshing on and off the tectonic plates creates enormous stresses below and begins to cause",
+      "zh": "数量以 10¹⁸ 吨计的海水反复漫上又退下，压在构造板块上，在下方产生巨大应力，并开始引发",
       "note": "quintillion 按英语短数制是 10¹⁸；这是影片描述的情景量级，不能作为真实海水质量的精确表达。",
       "vocabs": [
         {
@@ -1355,26 +1025,11 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 351320,
-      "endMs": 355480,
-      "en": "tectonic plate creates enormous stresses below and begins to cause",
-      "zh": "构造板块上，在下方产生巨大应力，并开始引发",
-      "note": "stress 在地质中指使材料变形的应力，不是情绪压力；具体因果和规模属于影片的虚构推演。",
-      "vocabs": [
-        {
-          "word": "creates enormous stresses",
-          "meaning": "产生巨大的应力",
-          "example": "The story imagines a load that creates enormous stresses beneath the bridge."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 355480,
-      "endMs": 360299,
-      "en": "earthquakes of increasing magnitude and intensity it's impossible to say how",
-      "zh": "震级和烈度不断上升的地震。至于",
+      "id": 69,
+      "startMs": 355520,
+      "endMs": 364140,
+      "en": "earthquakes of increasing magnitude and intensity it's impossible to say how serious these earthquakes might be or where they occur but like a child",
+      "zh": "震级和烈度不断上升的地震。至于这些地震究竟多严重、会在哪里发生，无法判断。但这就像小孩",
       "note": "地震 magnitude 指释放能量对应的震级，intensity 指某地感到的摇晃或影响程度，不能混为一谈。",
       "vocabs": [
         {
@@ -1385,24 +1040,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 360299,
-      "endMs": 364079,
-      "en": "serious these earthquakes might be or where they occur but like a child",
-      "zh": "这些地震究竟多严重、会在哪里发生，无法判断。但这就像小孩",
-      "note": "where 引出间接疑问，用陈述语序；未知地点和强度都提醒这不是实际地震预报。",
-      "vocabs": [
-        {
-          "word": "where they occur",
-          "meaning": "它们发生在哪里",
-          "example": "The map marks where they occur, but not how often."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 364079,
-      "endMs": 369079,
+      "id": 70,
+      "startMs": 364140,
+      "endMs": 369060,
       "en": "jumping on their bed until it breaks no good can come of it strong tidal",
       "zh": "在床上一直跳到床塌，肯定没什么好结果。强大的潮汐",
       "note": "come of 意为由某事产生；跳床是反复受力的拟人类比，强潮汐的谓语在下一条。",
@@ -1415,11 +1055,11 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 369079,
-      "endMs": 373359,
-      "en": "forces lead to volcanism on other planets and moons on earth squeezing",
-      "zh": "力在其他行星和卫星上会促成火山活动。到了地球，这种挤压",
+      "id": 71,
+      "startMs": 369060,
+      "endMs": 377300,
+      "en": "forces lead to volcanism on other planets and moons on earth squeezing the planet disrupts the magma reservoirs inside the crust triggering",
+      "zh": "力在其他行星和卫星上会促成火山活动。到了地球，这种挤压在片中会扰动地壳内的岩浆储库，进而触发",
       "note": "lead to 表示可导致后果；volcanism 泛指地质火山活动，不表示每颗受潮汐拉扯的天体都会爆发。",
       "vocabs": [
         {
@@ -1430,24 +1070,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 373359,
-      "endMs": 377319,
-      "en": "the planet disrupts the magma reservoirs inside the crust triggering",
-      "zh": "在片中会扰动地壳内的岩浆储库，进而触发",
-      "note": "crust 在行星科学中指外层地壳；triggering 强调情景中的连锁后果，不说明实际地点的因果已识别。",
-      "vocabs": [
-        {
-          "word": "inside the crust",
-          "meaning": "在地壳内部",
-          "example": "The diagram labels several layers inside the crust."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 377319,
-      "endMs": 382039,
+      "id": 72,
+      "startMs": 377300,
+      "endMs": 382300,
       "en": "sizable climate altering eruptions in Chile New Zealand Yellowstone and",
       "zh": "可影响气候的大规模喷发，影片举了智利、新西兰和黄石",
       "note": "climate altering 作定语常写有连字符；这些地点是虚构情景举例，并非当地喷发预报。",
@@ -1460,9 +1085,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 382039,
-      "endMs": 389000,
+      "id": 73,
+      "startMs": 382300,
+      "endMs": 388980,
       "en": "elsewhere meanwhile watching patiently above is the moon still no bigger in",
       "zh": "等地。与此同时，月球仍像在上方耐心旁观，在天上看起来",
       "note": "watching patiently 是给月球赋予人的动作；句尾大小比较接下一条。",
@@ -1475,9 +1100,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 389000,
-      "endMs": 394480,
+      "id": 74,
+      "startMs": 388980,
+      "endMs": 394520,
       "en": "the sky than a small cloud within 75,000 kilometers of earth it is bright",
       "zh": "还不比一朵小云大。进入距地球 75,000 千米的范围后，它亮到",
       "note": "within 保留“在该距离以内”的含义，不是精确到某一点；影片距离和视亮度属于虚构轨迹。",
@@ -1490,9 +1115,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 394480,
-      "endMs": 400620,
+      "id": 75,
+      "startMs": 394520,
+      "endMs": 400560,
       "en": "enough to illuminate the night sky like twilight months six and seven after",
       "zh": "能把夜空照得像黄昏。第六、第七个月：过了",
       "note": "illuminate 是较书面的「照亮」；twilight 可指晨昏过渡光线，这里借指亮度。",
@@ -1505,11 +1130,11 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 400620,
-      "endMs": 404680,
-      "en": "half a year the moon is entering the space once occupied by geosynchronous",
-      "zh": "半年，月球进入原先由地球同步",
+      "id": 76,
+      "startMs": 400560,
+      "endMs": 409560,
+      "en": "half a year the moon is entering the space once occupied by geosynchronous satellites where it orbits earth every 24 hours it appears to float at one",
+      "zh": "半年，月球进入原先由地球同步卫星所在的区域，此时它大约每 24 小时绕地球一周。从地面看，它仿佛悬在",
       "note": "过去分词短语修饰 space，once 在这里意为“曾经”；地球同步与地球静止并非完全同义。",
       "vocabs": [
         {
@@ -1520,26 +1145,11 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 404680,
-      "endMs": 409519,
-      "en": "satellites where it orbits earth every 24 hours it appears to float at one",
-      "zh": "卫星所在的区域，此时它大约每 24 小时绕地球一周。从地面看，它仿佛悬在",
-      "note": "24 小时是叙事近似；地球同步按恒星日约 23 小时 56 分，固定于天上还要假设圆形赤道顺行轨道。",
-      "vocabs": [
-        {
-          "word": "it orbits earth every 24 hours",
-          "meaning": "它每 24 小时绕地球一周",
-          "example": "In the model, it orbits Earth every 24 hours."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 409519,
-      "endMs": 413319,
-      "en": "spot in the sky unmoving cycling through a full set of phases every",
-      "zh": "天空中一个固定位置，不再移动，并在每",
+      "id": 77,
+      "startMs": 409560,
+      "endMs": 418480,
+      "en": "spot in the sky unmoving cycling through a full set of phases every day but only visible to half the planet with the moon stationary above",
+      "zh": "天空中一个固定位置，不再移动，并在每一天经历完整的月相循环，却只有半个地球能看到它。月球仿佛定在",
       "note": "phases 指月相，取决于太阳、地球与月球的相对几何；这里的一天循环是影片设定。",
       "vocabs": [
         {
@@ -1550,24 +1160,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 413319,
-      "endMs": 418519,
-      "en": "day but only visible to half the planet with the moon stationary above",
-      "zh": "一天经历完整的月相循环，却只有半个地球能看到它。月球仿佛定在",
-      "note": "visible to 指对某处的观测者可见；约半球可见依赖情景几何，非一般地球同步物体的精确表述。",
-      "vocabs": [
-        {
-          "word": "only visible to half the planet",
-          "meaning": "只有半个地球能看到",
-          "example": "In this diagram, the distant object is only visible to half the planet."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 418519,
-      "endMs": 423599,
+      "id": 78,
+      "startMs": 418480,
+      "endMs": 423580,
       "en": "the earth the tides seem to freeze in place half the world flooded half with",
       "zh": "地球上方，潮汐仿佛也停在原地：半个地球被淹，另半边的",
       "note": "freeze 在这里比喻停住，不是结冰；seem 表明观察印象，地表潮态属于影片设想。",
@@ -1580,11 +1175,11 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 423599,
-      "endMs": 427640,
-      "en": "its water seemingly returned to the sea as if earth is holding its breath to",
-      "zh": "水似乎都退回海洋，仿佛地球屏住了呼吸，准备",
+      "id": 79,
+      "startMs": 423580,
+      "endMs": 432280,
+      "en": "its water seemingly returned to the sea as if earth is holding its breath to prepare for the worst as the moon sinks further you might wonder if its",
+      "zh": "水似乎都退回海洋，仿佛地球屏住了呼吸，准备迎接最坏的情况。月球继续逼近，你也许会想，它的",
       "note": "hold one's breath 可指真的屏息，或比喻紧张期待；its 指拟人化的地球。",
       "vocabs": [
         {
@@ -1595,26 +1190,11 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 427640,
-      "endMs": 432280,
-      "en": "prepare for the worst as the moon sinks further you might wonder if its",
-      "zh": "迎接最坏的情况。月球继续逼近，你也许会想，它的",
-      "note": "the worst 是名词化的最高级；moon sinks 是从地球上观察的画面，不是说月球沉进流体。",
-      "vocabs": [
-        {
-          "word": "prepare for the worst",
-          "meaning": "为最糟的情况做准备",
-          "example": "The characters prepare for the worst while hoping for good news."
-        }
-      ]
-    },
-    {
-      "id": 108,
+      "id": 80,
       "startMs": 432280,
-      "endMs": 436319,
-      "en": "gravity would overpower Earth's pulling you up and ending your misery",
-      "zh": "引力会不会压过地球的引力，把你拉起来，让你不再受苦？",
+      "endMs": 441200,
+      "en": "gravity would overpower Earth's pulling you up and ending your misery fortunately not the earth's surface gravity is about six times stronger",
+      "zh": "引力会不会压过地球的引力，把你拉起来，让你不再受苦？幸好不会。地球表面的重力加速度大约是",
       "note": "Earth's 后省略前面出现的 gravity；整句是提问而非物理结论，两天体表面重力也不能用来直接衡量潮汐。",
       "vocabs": [
         {
@@ -1625,26 +1205,11 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 436319,
-      "endMs": 441199,
-      "en": "fortunately not the earth's surface gravity is about six times stronger",
-      "zh": "幸好不会。地球表面的重力加速度大约是",
-      "note": "surface gravity 指该天体表面附近的重力加速度；它和月球在地球上施加的引力或潮汐效应不是同一回事。",
-      "vocabs": [
-        {
-          "word": "the earth's surface gravity",
-          "meaning": "地球表面的重力加速度",
-          "example": "The lesson distinguishes the Earth's surface gravity from its tidal effect on the moon."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 441199,
-      "endMs": 444599,
-      "en": "than the moons so even if the moon were hovering right on top of you",
-      "zh": "月球表面的六倍，所以即使月球仿佛悬在你头顶正上方，",
+      "id": 81,
+      "startMs": 441200,
+      "endMs": 449880,
+      "en": "than the moons so even if the moon were hovering right on top of you you would still stay on the ground on the moon things are different though the",
+      "zh": "月球表面的六倍，所以即使月球仿佛悬在你头顶正上方，你还是会留在地面上。不过，月球上的情况不同。月球",
       "note": "right 这里加强方位，不是“正确”；六倍比较的是两个天体各自表面上的数值。",
       "vocabs": [
         {
@@ -1655,26 +1220,11 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 444599,
-      "endMs": 449879,
-      "en": "you would still stay on the ground on the moon things are different though the",
-      "zh": "你还是会留在地面上。不过，月球上的情况不同。月球",
-      "note": "stay + 介词短语说明位置持续不变；这里是原片对所设轨道阶段的解释，不是对任意距离的推导。",
-      "vocabs": [
-        {
-          "word": "stay on the ground",
-          "meaning": "留在地面",
-          "example": "The bright kite made the spectators want to stay on the ground and watch."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 449879,
-      "endMs": 453799,
-      "en": "near side of the moon is more strongly affected by Earth's gravity so during",
-      "zh": "朝向地球的一面受地球引力的作用更强，因此在",
+      "id": 82,
+      "startMs": 449880,
+      "endMs": 457360,
+      "en": "near side of the moon is more strongly affected by Earth's gravity so during the next few months it starts to stretch forward towards the earth into",
+      "zh": "朝向地球的一面受地球引力的作用更强，因此在接下来的几个月里，影片设想它开始朝地球伸长，变成",
       "note": "near side 指面向地球的一面，不等同于常亮的一面；这里描述月球本体两端的差异引力。",
       "vocabs": [
         {
@@ -1685,26 +1235,11 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 453799,
-      "endMs": 457439,
-      "en": "the next few months it starts to stretch forward towards the earth into",
-      "zh": "接下来的几个月里，影片设想它开始朝地球伸长，变成",
-      "note": "stretch 在此指天体形变，不是整体飞行轨迹；后面的形状类比接下一条。",
-      "vocabs": [
-        {
-          "word": "stretch forward towards the earth",
-          "meaning": "朝地球方向伸长",
-          "example": "The model shows what it might mean to stretch forward towards the Earth."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 457439,
-      "endMs": 461459,
-      "en": "something of an egg triggering deep moonquakes as the lunar rock flexes",
-      "zh": "有点像一颗蛋。月岩弯曲变形，引发深处的月震，",
+      "id": 83,
+      "startMs": 457360,
+      "endMs": 464620,
+      "en": "something of an egg triggering deep moonquakes as the lunar rock flexes and changes shape though barely noticeable now",
+      "zh": "有点像一颗蛋。月岩弯曲变形，引发深处的月震，形状也随之改变，不过此时还几乎看不出来。",
       "note": "something of a/an 弱化分类，表示大致有些相像；这里是简化的虚构形状示意。",
       "vocabs": [
         {
@@ -1715,24 +1250,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 461459,
-      "endMs": 466759,
-      "en": "and changes shape though barely noticeable now",
-      "zh": "形状也随之改变，不过此时还几乎看不出来。",
-      "note": "barely 表示勉强或几乎不，now 指虚构时间线上的此刻。",
-      "vocabs": [
-        {
-          "word": "barely noticeable now",
-          "meaning": "现在还几乎察觉不到",
-          "example": "The difference is barely noticeable now."
-        }
-      ]
-    },
-    {
-      "id": 116,
+      "id": 84,
       "startMs": 465000,
-      "endMs": 469000,
+      "endMs": 468760,
       "en": "This squish will grow to hundreds of kilometers in a matter of months.",
       "zh": "按这个设想，挤压造成的变形会在短短几个月内增至数百公里。",
       "note": "a matter of 加时长，强调只需这么久；数字属于影片的虚构情景。",
@@ -1745,9 +1265,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 470000,
-      "endMs": 472000,
+      "id": 85,
+      "startMs": 470080,
+      "endMs": 471480,
       "en": "Months 8 to 11.",
       "zh": "第八到第十一个月。",
       "note": "标题用复数 Months 标记月份范围；不是现实时间预报。",
@@ -1760,11 +1280,11 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 472000,
-      "endMs": 475000,
-      "en": "At this point, the apocalypse has arrived,",
-      "zh": "到这时，末日景象已经出现了。",
+      "id": 86,
+      "startMs": 471900,
+      "endMs": 480360,
+      "en": "At this point, the apocalypse has arrived, and we can summarize the months before the crash as everybody left has a really bad time.",
+      "zh": "到这时，末日景象已经出现了。撞击前的几个月可以这样概括：剩下的人都非常不好过。",
       "note": "现在完成时表示事情已发生；这里是虚构叙事的夸张。",
       "vocabs": [
         {
@@ -1775,41 +1295,11 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 475000,
-      "endMs": 478000,
-      "en": "and we can summarize the months before the crash as",
-      "zh": "撞击前的几个月可以这样概括：",
-      "note": "before 引出参照事件；crash 指影片假设中的天体撞击。",
-      "vocabs": [
-        {
-          "word": "the months before the crash",
-          "meaning": "撞击前的几个月",
-          "example": "The report examined the months before the crash in sales."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 478000,
-      "endMs": 481000,
-      "en": "everybody left has a really bad time.",
-      "zh": "剩下的人都非常不好过。",
-      "note": "have a bad time 是朴素的口语；与虚构场景的严重程度形成反差。",
-      "vocabs": [
-        {
-          "word": "has a really bad time",
-          "meaning": "过得非常不好",
-          "example": "The camper has a really bad time when the tent leaks."
-        }
-      ]
-    },
-    {
-      "id": 121,
-      "startMs": 481000,
-      "endMs": 485000,
-      "en": "The tides sweeping over the Earth slow down and then reverse their direction",
-      "zh": "按影片设想，扫过地球的潮水慢下来，随后改变流向，",
+      "id": 87,
+      "startMs": 481320,
+      "endMs": 488880,
+      "en": "The tides sweeping over the Earth slow down and then reverse their direction because the Moon now orbits Earth faster than it rotates.",
+      "zh": "按影片设想，扫过地球的潮水慢下来，随后改变流向，因为此时月球绕地运动的角速度已超过地球自转的角速度。",
       "note": "reverse 在此作动词；their 指上一部分所说的潮汐流动。",
       "vocabs": [
         {
@@ -1820,24 +1310,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 485000,
-      "endMs": 489000,
-      "en": "because the Moon now orbits Earth faster than it rotates.",
-      "zh": "因为此时月球绕地运动的角速度已超过地球自转的角速度。",
-      "note": "orbit 作及物动词，不需要 around；it 按上下文指地球。",
-      "vocabs": [
-        {
-          "word": "orbits Earth",
-          "meaning": "绕地球运行",
-          "example": "The model shows how the Moon orbits Earth."
-        }
-      ]
-    },
-    {
-      "id": 123,
-      "startMs": 490000,
-      "endMs": 494000,
+      "id": 88,
+      "startMs": 489700,
+      "endMs": 493980,
       "en": "The planet will experience an abundance of earthquakes and volcanism.",
       "zh": "影片设想，地球将出现大量地震和火山活动。",
       "note": "后接丰富或数量很多的事物；此处不是地质灾害预报。",
@@ -1850,11 +1325,11 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 494000,
-      "endMs": 498000,
-      "en": "Massive amounts of volcanic aerosols rise high into the stratosphere,",
-      "zh": "大量火山气溶胶升上平流层高处，",
+      "id": 89,
+      "startMs": 494220,
+      "endMs": 500860,
+      "en": "Massive amounts of volcanic aerosols rise high into the stratosphere, shiny enough to reflect sunlight back into space.",
+      "zh": "大量火山气溶胶升上平流层高处，把部分阳光反射回太空。",
       "note": "rise 是不及物动词；into 指进入的区域。",
       "vocabs": [
         {
@@ -1865,24 +1340,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 498000,
-      "endMs": 501000,
-      "en": "shiny enough to reflect sunlight back into space.",
-      "zh": "把部分阳光反射回太空。",
-      "note": "reflect 指把入射光反射出去；这里描述虚构情景中的大气效果。",
-      "vocabs": [
-        {
-          "word": "reflect sunlight",
-          "meaning": "反射阳光",
-          "example": "The lake can reflect sunlight onto the wall."
-        }
-      ]
-    },
-    {
-      "id": 126,
-      "startMs": 501000,
-      "endMs": 506000,
+      "id": 90,
+      "startMs": 501500,
+      "endMs": 506280,
       "en": "What little light gets through is rust red and is periodically diminished by daily eclipses.",
       "zh": "少量透过的光呈铁锈红，还因每日的日食而不时变暗。",
       "note": "what little 表示数量很少；此处的每日频率只属于影片情景。",
@@ -1895,11 +1355,11 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 506000,
-      "endMs": 509000,
-      "en": "The result is a rapid global cooling,",
-      "zh": "按这套推演，全球会迅速降温，",
+      "id": 91,
+      "startMs": 506640,
+      "endMs": 512380,
+      "en": "The result is a rapid global cooling, with acid rains and summer snows killing even the hardiest plants.",
+      "zh": "按这套推演，全球会迅速降温，酸雨和夏季降雪甚至会让最耐寒的植物都枯死。",
       "note": "rapid 说明速度；不是现有观测或气候预测。",
       "vocabs": [
         {
@@ -1910,24 +1370,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 509000,
-      "endMs": 513000,
-      "en": "with acid rains and summer snows killing even the hardiest plants.",
-      "zh": "酸雨和夏季降雪甚至会让最耐寒的植物都枯死。",
-      "note": "hardy 形容能承受严酷条件；后果是原片的极端假设。",
-      "vocabs": [
-        {
-          "word": "even the hardiest plants",
-          "meaning": "甚至最耐寒、最坚韧的植物",
-          "example": "Even the hardiest plants need some water."
-        }
-      ]
-    },
-    {
-      "id": 129,
-      "startMs": 513000,
-      "endMs": 516000,
+      "id": 92,
+      "startMs": 513160,
+      "endMs": 515180,
       "en": "The clock runs out on civilization.",
       "zh": "文明能撑下去的时间也耗尽了。",
       "note": "用倒计时比喻承受危机的时间用完。",
@@ -1940,12 +1385,12 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 516000,
-      "endMs": 520000,
-      "en": "Billions have perished, while an X-shaped Moon is still drawing closer.",
-      "zh": "在这个虚构情景里，已有数十亿人丧生，而变成 X 形的月球依然在逼近。",
-      "note": "draw closer 表示逐渐接近；死亡数字和形状都是影片设定。",
+      "id": 93,
+      "startMs": 516080,
+      "endMs": 519980,
+      "en": "Billions have perished, while an egg-shaped Moon is still drawing closer.",
+      "zh": "数十亿人已经丧生，而蛋形的月球仍在不断逼近。",
+      "note": "egg-shaped 表示蛋形；drawing closer 是逐渐接近。人数和外形均是影片虚构设定。",
       "vocabs": [
         {
           "word": "still drawing closer",
@@ -1955,9 +1400,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 520000,
-      "endMs": 523000,
+      "id": 94,
+      "startMs": 520860,
+      "endMs": 522540,
       "en": "Let's get ready for the grand finale.",
       "zh": "接下来就是最后一幕。",
       "note": "finale 指一个过程的收尾部分；这里是叙事过渡。",
@@ -1970,9 +1415,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 523000,
-      "endMs": 525000,
+      "id": 95,
+      "startMs": 523400,
+      "endMs": 524660,
       "en": "Month 12.",
       "zh": "第十二个月。",
       "note": "用 Month 加数字标记情景进程，不对应现实日历。",
@@ -1985,9 +1430,9 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 525000,
-      "endMs": 530000,
+      "id": 96,
+      "startMs": 525460,
+      "endMs": 529540,
       "en": "Finally, at the end of the year, the Moon has reached the Roche limit.",
       "zh": "到了年底，按影片设想，月球抵达了洛希极限。",
       "note": "指在给定模型中，潮汐效应足以破坏卫星自引力维系的临界距离。",
@@ -2000,11 +1445,11 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 530000,
-      "endMs": 533000,
-      "en": "That's the point where Earth's gravitational pull on the Moon",
-      "zh": "通俗地说，到了这个距离，地球在月球不同部位施加的引力差",
+      "id": 97,
+      "startMs": 530460,
+      "endMs": 535800,
+      "en": "That's the point where Earth's gravitational pull on the Moon is stronger than the Moon's own gravity.",
+      "zh": "通俗地说，到了这个距离，地球在月球不同部位施加的引力差产生的潮汐作用，强到能压过月球把自身维系在一起的引力。",
       "note": "判断关键是引力在卫星两端的差异，即潮汐作用，而不是地球总引力有多大。",
       "vocabs": [
         {
@@ -2015,26 +1460,11 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 533000,
-      "endMs": 536000,
-      "en": "is stronger than the Moon's own gravity.",
-      "zh": "产生的潮汐作用，强到能压过月球把自身维系在一起的引力。",
-      "note": "自身引力使月球物质聚在一起；临界距离还取决于卫星的密度、组成和刚性等。",
-      "vocabs": [
-        {
-          "word": "the Moon's own gravity",
-          "meaning": "月球自身的引力",
-          "example": "The model includes the Moon's own gravity."
-        }
-      ]
-    },
-    {
-      "id": 136,
-      "startMs": 536000,
-      "endMs": 539000,
-      "en": "Things on the lunar surface start falling towards Earth,",
-      "zh": "影片想象，月表的物质开始向地球落去，",
+      "id": 98,
+      "startMs": 536500,
+      "endMs": 544220,
+      "en": "Things on the lunar surface start falling towards Earth, and by the time it crosses 10,000 kilometers, the entire Moon disintegrates into rubble,",
+      "zh": "影片想象，月表的物质开始向地球落去，等月球越过片中设定的一万公里这道界线，整个月球就会裂成碎块，",
       "note": "towards 说明方向；这一幕是极端条件下的动画推演。",
       "vocabs": [
         {
@@ -2045,39 +1475,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 539000,
-      "endMs": 541000,
-      "en": "and by the time it crosses 10,000 kilometers,",
-      "zh": "等月球越过片中设定的一万公里这道界线，",
-      "note": "这是影片里的情景取值，不是适用于所有情况下的固定洛希边界。",
-      "vocabs": [
-        {
-          "word": "10,000 kilometers",
-          "meaning": "一万公里",
-          "example": "The map shows a route of roughly 10,000 kilometers."
-        }
-      ]
-    },
-    {
-      "id": 138,
-      "startMs": 541000,
-      "endMs": 544000,
-      "en": "the entire Moon disintegrates into rubble,",
-      "zh": "整个月球就会裂成碎块，",
-      "note": "disintegrate 强调整体失去结构、碎成许多部分。",
-      "vocabs": [
-        {
-          "word": "disintegrates into rubble",
-          "meaning": "解体成一堆碎块",
-          "example": "In the animation, the old wall disintegrates into rubble."
-        }
-      ]
-    },
-    {
-      "id": 139,
-      "startMs": 544000,
-      "endMs": 548000,
+      "id": 99,
+      "startMs": 544680,
+      "endMs": 547900,
       "en": "smearing itself into a massive ring system around the Earth.",
       "zh": "沿轨道散开，在地球周围形成巨大的环系。",
       "note": "ring system 指由环状分布的碎屑形成的一组环。",
@@ -2090,9 +1490,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 548000,
-      "endMs": 552000,
+      "id": 100,
+      "startMs": 548780,
+      "endMs": 552520,
       "en": "Fortunately, the Moon's disintegration means the misery on Earth has ended.",
       "zh": "旁白打趣说，“幸好”，月球解体后，地球眼下那一连串苦难算是停了。",
       "note": "fortunately 是黑色幽默；以下缓和只是该情景里的暂时变化。",
@@ -2105,9 +1505,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 552000,
-      "endMs": 557000,
+      "id": 101,
+      "startMs": 553560,
+      "endMs": 557640,
       "en": "No Moon means the general apocalyptic nature of things comes to a halt.",
       "zh": "按这个设想，没有了月球，先前那种末日般的状态就告一段落。",
       "note": "halt 指停止；这里不表示所有风险都永久结束。",
@@ -2120,9 +1520,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 557000,
-      "endMs": 561000,
+      "id": 102,
+      "startMs": 558440,
+      "endMs": 562040,
       "en": "The oceans recede, flowing off the land one last time.",
       "zh": "海水退去，最后一次从陆地流回海里。",
       "note": "recede 表示向后退或水平下降；这里描写影片中的退潮一幕。",
@@ -2135,11 +1535,11 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 561000,
-      "endMs": 567000,
-      "en": "Any survivors are treated to a view of tremendous arches spanning the sky,",
-      "zh": "假如有人幸存，他们会看见巨大的弧形环横跨天际，",
+      "id": 103,
+      "startMs": 562920,
+      "endMs": 569640,
+      "en": "Any survivors are treated to a view of tremendous arches spanning the sky, glimmering in the sunlight,",
+      "zh": "假如有人幸存，他们会看见巨大的弧形环横跨天际，在阳光下闪闪发光，",
       "note": "spanning 表示延伸横跨；any survivors 没有保证会有人存活。",
       "vocabs": [
         {
@@ -2150,26 +1550,11 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 567000,
-      "endMs": 569000,
-      "en": "glimmering in the sunlight,",
-      "zh": "在阳光下闪闪发光，",
-      "note": "glimmer 常指轻微或若隐若现的闪光。",
-      "vocabs": [
-        {
-          "word": "glimmering in the sunlight",
-          "meaning": "在阳光下闪烁",
-          "example": "We could see leaves glimmering in the sunlight."
-        }
-      ]
-    },
-    {
-      "id": 145,
-      "startMs": 569000,
-      "endMs": 573000,
-      "en": "illuminating the night sky more brilliantly than any full Moon ever could,",
-      "zh": "把夜空照得比任何一次满月都亮，",
+      "id": 104,
+      "startMs": 570040,
+      "endMs": 576880,
+      "en": "illuminating the night sky more brilliantly than any full Moon ever could, while meteor showers of Moon dust fill the sky.",
+      "zh": "把夜空照得比任何一次满月都亮，月尘形成的流星雨也铺满天空。",
       "note": "副词比较级修饰照亮的方式或程度；这是画面的推想。",
       "vocabs": [
         {
@@ -2180,24 +1565,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 573000,
-      "endMs": 576000,
-      "en": "while meteor showers of Moon dust fill the sky.",
-      "zh": "月尘形成的流星雨也铺满天空。",
-      "note": "fill 在此是视觉描写，不表示真的占满全部空间。",
-      "vocabs": [
-        {
-          "word": "fill the sky",
-          "meaning": "铺满天空",
-          "example": "On clear nights, stars seem to fill the sky."
-        }
-      ]
-    },
-    {
-      "id": 147,
-      "startMs": 576000,
-      "endMs": 581000,
+      "id": 105,
+      "startMs": 577600,
+      "endMs": 581520,
       "en": "It's hard to say what happens next, but the tranquility may be short-lived.",
       "zh": "接下来怎样很难说，这份平静可能维持不了多久。",
       "note": "short-lived 意为短暂；may 标明接下去的结果不确定。",
@@ -2210,11 +1580,11 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 581000,
-      "endMs": 585000,
-      "en": "If too much Moon dust rains down, friction heats the atmosphere,",
-      "zh": "在一种假想中，如果有太多月尘落下，大气就可能因摩擦而升温，",
+      "id": 106,
+      "startMs": 581520,
+      "endMs": 587520,
+      "en": "If too much Moon dust rains down, friction heats the atmosphere, possibly boiling the oceans.",
+      "zh": "在一种假想中，如果有太多月尘落下，大气就可能因摩擦而升温，甚至可能让海洋沸腾。",
       "note": "if 限定情景；影片没有给可验证的精确界限。",
       "vocabs": [
         {
@@ -2225,26 +1595,11 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 585000,
-      "endMs": 587000,
-      "en": "possibly boiling the oceans.",
-      "zh": "甚至可能让海洋沸腾。",
-      "note": "possibly 明确只是叙事中的极端推测，不是必然结局。",
-      "vocabs": [
-        {
-          "word": "possibly boiling the oceans",
-          "meaning": "甚至可能使海洋沸腾",
-          "example": "The novel describes extreme heating, possibly boiling the oceans."
-        }
-      ]
-    },
-    {
-      "id": 150,
-      "startMs": 587000,
-      "endMs": 591000,
-      "en": "If not, the enormous shadows cast by the rings,",
-      "zh": "另一种设想是，如果没发生那种升温，环系投下的巨大阴影，",
+      "id": 107,
+      "startMs": 588440,
+      "endMs": 596240,
+      "en": "If not, the enormous shadows cast by the rings, combined with all the volcanic and meteoric aerosols, block even more sunlight,",
+      "zh": "另一种设想是，如果没发生那种升温，环系投下的巨大阴影，再加上火山和流星带来的气溶胶，可能会挡掉更多阳光，",
       "note": "cast by 是过去分词结构，修饰 shadows；if not 引出另一条假想分支。",
       "vocabs": [
         {
@@ -2255,39 +1610,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 591000,
-      "endMs": 594000,
-      "en": "combined with all the volcanic and meteoric aerosols,",
-      "zh": "再加上火山和流星带来的气溶胶，",
-      "note": "过去分词短语补充两个因素一起作用的情景。",
-      "vocabs": [
-        {
-          "word": "combined with",
-          "meaning": "再加上；与……结合",
-          "example": "Heavy rain combined with strong winds delayed the event."
-        }
-      ]
-    },
-    {
-      "id": 152,
-      "startMs": 594000,
-      "endMs": 596000,
-      "en": "block even more sunlight,",
-      "zh": "可能会挡掉更多阳光，",
-      "note": "even 加强 more；接着上一种假想的因果条件说。",
-      "vocabs": [
-        {
-          "word": "block even more sunlight",
-          "meaning": "挡住更多阳光",
-          "example": "The taller trees block even more sunlight in winter."
-        }
-      ]
-    },
-    {
-      "id": 153,
-      "startMs": 596000,
-      "endMs": 602000,
+      "id": 108,
+      "startMs": 596240,
+      "endMs": 601960,
       "en": "and a period of runaway cooling could begin that freezes much of Earth's surface solid.",
       "zh": "引发不断加剧的降温，让地表大片区域冻得结结实实。",
       "note": "runaway 指变化不断自我加剧；could 表示这是虚构的可能结果。",
@@ -2300,11 +1625,11 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 604000,
-      "endMs": 607000,
-      "en": "In any case, at some point, people will emerge again,",
-      "zh": "无论哪种假想走向，旁白都设想某个时候会有人重新出现，",
+      "id": 109,
+      "startMs": 604360,
+      "endMs": 610690,
+      "en": "In any case, at some point, people will emerge again, from submarines or bunkers or mountaintops.",
+      "zh": "无论哪种假想走向，旁白都设想某个时候会有人重新出现，或从潜艇里出来，或来自掩体或山顶。",
       "note": "不指特定时点；幸存的前提仍只是影片叙事。",
       "vocabs": [
         {
@@ -2315,26 +1640,11 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 607000,
-      "endMs": 611000,
-      "en": "from submarines or bunkers or mountaintops.",
-      "zh": "或从潜艇里出来，或来自掩体或山顶。",
-      "note": "from 指出现的地方；这里只列举片中虚构场景，不提供避险建议。",
-      "vocabs": [
-        {
-          "word": "from submarines",
-          "meaning": "从潜艇里出来；来自潜艇",
-          "example": "The museum displays photographs taken from submarines."
-        }
-      ]
-    },
-    {
-      "id": 156,
-      "startMs": 611000,
-      "endMs": 615000,
-      "en": "They will not have a great time before rebuilding civilization,",
-      "zh": "重建文明之前，他们不会好过，",
+      "id": 110,
+      "startMs": 612330,
+      "endMs": 617830,
+      "en": "They will not have a great time before rebuilding civilization, and their success is not guaranteed,",
+      "zh": "重建文明之前，他们不会好过，能不能成功也说不准。",
       "note": "before 作介词时可以接动名词；这是片尾设想。",
       "vocabs": [
         {
@@ -2345,24 +1655,9 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 615000,
-      "endMs": 618000,
-      "en": "and their success is not guaranteed,",
-      "zh": "能不能成功也说不准。",
-      "note": "被动结构明确保留不确定性。",
-      "vocabs": [
-        {
-          "word": "their success is not guaranteed",
-          "meaning": "不能保证他们会成功",
-          "example": "They have a strong plan, but their success is not guaranteed."
-        }
-      ]
-    },
-    {
-      "id": 158,
-      "startMs": 618000,
-      "endMs": 622000,
+      "id": 111,
+      "startMs": 618890,
+      "endMs": 622110,
       "en": "but at least they'll be trying to do so with beautiful rings in the sky.",
       "zh": "但至少，他们能在美丽天环下努力重建。",
       "note": "是对影片假想天象的收束；so 回指重建文明。",
