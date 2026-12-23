@@ -6,1591 +6,1276 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5000,
-      "en": "Early human relatives ate a mix of foods, and evidence of regular use of animal foods reaches back millions of years.",
-      "zh": "人类的早期近亲会吃多种食物。经常食用动物性食物的证据，可以追溯到数百万年前。",
-      "note": "reach back 写时间上往前追溯；主语是 evidence，不是说所有人都吃同一种东西。",
+      "startMs": 960,
+      "endMs": 5080,
+      "en": "When our vegetarian ancestors started eating meat around 2 million years ago,",
+      "zh": "大约两百万年前，当我们原本以植物为食的祖先开始吃肉时，",
+      "note": "vegetarian ancestors 是视频对早期人类饮食演化的简化描述；around 表约数。",
       "vocabs": [
         {
-          "word": "reaches back millions of years",
-          "meaning": "可追溯到数百万年前",
-          "example": "The geological record reaches back millions of years."
+          "word": "ancestors",
+          "meaning": "祖先",
+          "example": "Our ancestors lived in different environments."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 9000,
-      "en": "What was available, including plants and animals, varied by place and time.",
-      "zh": "能找到哪些动植物，会随地点和时期而变。",
-      "note": "vary by 后接变化所依据的类别；过去时对应本段的历史语境。",
+      "startMs": 5620,
+      "endMs": 9060,
+      "en": "it wasn't just because animals taste great, it was pure necessity.",
+      "zh": "那不仅因为动物肉味道好，更是纯粹为了生存的需要。",
+      "note": "not just because 表不只是因为；necessity 指必要性。",
       "vocabs": [
         {
-          "word": "varied by place and time",
-          "meaning": "因地点和时间而异",
-          "example": "The materials used for roofs varied by place and time."
+          "word": "necessity",
+          "meaning": "必要性",
+          "example": "It became a necessity during the journey."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 14000,
-      "en": "Changes in climate could affect the foods early humans could find,",
-      "zh": "气候变化可能影响早期人类能找到哪些食物，",
-      "note": "early humans could find 修饰 foods，省略了关系词 that。",
+      "startMs": 10000,
+      "endMs": 16620,
+      "en": "Climate change made many of the plants our ancestors relied on less available, and meat bridged that gap.",
+      "zh": "气候变化让祖先赖以生存的许多植物变得不那么容易获得，而肉类弥补了这一缺口。",
+      "note": "rely on 是依赖；bridge the gap 是弥补不足的比喻。",
       "vocabs": [
         {
-          "word": "the foods early humans could find",
-          "meaning": "早期人类能找到的食物",
-          "example": "The display describes the foods early humans could find."
+          "word": "bridged that gap",
+          "meaning": "弥补了缺口",
+          "example": "The new supply bridged that gap."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 14000,
-      "endMs": 17000,
-      "en": "and animal foods were one way some groups met their needs.",
-      "zh": "有些群体会借助动物性食物来满足所需。",
-      "note": "meet 在这里是满足要求或需求，不是与某人见面；some 限定了范围。",
+      "startMs": 17380,
+      "endMs": 22540,
+      "en": "From the discovery of fire at the latest, meat became a staple of the human diet.",
+      "zh": "最迟从发现火开始，肉类就成了人类饮食的重要组成部分。",
+      "note": "at the latest 表最迟；staple 是经常食用的基本食品。",
       "vocabs": [
         {
-          "word": "met their needs",
-          "meaning": "满足了自身需要",
-          "example": "The school chose a timetable that met their needs."
+          "word": "staple",
+          "meaning": "主要食物，基本食品",
+          "example": "Rice is a staple in many diets."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 17000,
-      "endMs": 23000,
-      "en": "Cooking and hunting played important roles in many diets, but humans have never all eaten the same foods.",
-      "zh": "烹饪和狩猎在许多群体的饮食中发挥过重要作用，但人类从来不是全都吃同样的东西。",
-      "note": "play a role in 表在某个过程中起作用；复数 roles 可对应多种活动。",
+      "startMs": 23380,
+      "endMs": 32740,
+      "en": "But over the last few years, eating meat has increasingly been associated with health risks like heart disease, certain cancers and an early death.",
+      "zh": "但在近几年里，食用肉类越来越多地与心脏病、某些癌症和早逝等健康风险联系起来。",
+      "note": "be associated with 表统计关联，不自动证明因果；时间以2019年视频语境为准。",
       "vocabs": [
         {
-          "word": "played important roles",
-          "meaning": "发挥过重要作用",
-          "example": "Volunteers played important roles in restoring the garden."
+          "word": "associated with",
+          "meaning": "与……相关联",
+          "example": "The study found factors associated with the outcome."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 23000,
-      "endMs": 27000,
-      "en": "Research has linked higher consumption of certain kinds of meat, especially processed meat,",
-      "zh": "研究发现，某些肉类，尤其是加工肉类，摄入量较高时，",
-      "note": "especially 强调其中一类；不要把加工肉类的研究结论直接套到所有肉类。",
+      "startMs": 33780,
+      "endMs": 36140,
+      "en": "So, how unhealthy is meat really?",
+      "zh": "那么，肉类到底有多不健康呢？",
+      "note": "how 后接形容词询问程度；视频随后区分肉类类别和研究证据。",
       "vocabs": [
         {
-          "word": "especially processed meat",
-          "meaning": "尤其是加工肉类",
-          "example": "The chapter separates several types of food, especially processed meat."
+          "word": "unhealthy",
+          "meaning": "不健康的",
+          "example": "The article discusses unhealthy habits."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 27000,
-      "endMs": 33000,
-      "en": "with some long-term health risks, and the associations differ by food and outcome.",
-      "zh": "与一些长期健康风险有关，具体关联随食物种类和健康结局而异。",
-      "note": "association 表研究中的关联；相关证据要看具体类别和结局，不能用来预测个人结果。",
+      "startMs": 46160,
+      "endMs": 48700,
+      "en": "In this video, we'll only talk about meat.",
+      "zh": "在这个视频中，我们只讨论肉类。",
+      "note": "only 限定讨论范围。",
       "vocabs": [
         {
-          "word": "the associations differ by food and outcome",
-          "meaning": "这些关联因食物和结局而异",
-          "example": "The review asks whether the associations differ by food and outcome."
+          "word": "only",
+          "meaning": "仅仅",
+          "example": "The survey focuses only on adults."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 33000,
-      "endMs": 36000,
-      "en": "So how unhealthy is meat really?",
-      "zh": "那么，吃肉到底有多不健康？",
-      "note": "how 加形容词问程度，really 加强追问；这句提出问题，不是答案。",
+      "startMs": 49280,
+      "endMs": 51600,
+      "en": "Dairy products deserve a video of their own.",
+      "zh": "乳制品值得专门制作一期视频。",
+      "note": "of their own 表单独属于它们；deserve 表值得。",
       "vocabs": [
         {
-          "word": "how unhealthy is meat really?",
-          "meaning": "肉到底有多不健康？",
-          "example": "The discussion begins with the question, “So how unhealthy is meat really?”"
+          "word": "dairy products",
+          "meaning": "乳制品",
+          "example": "Dairy products include milk and yogurt."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 46000,
-      "endMs": 49000,
-      "en": "In this video, we'll only talk about meat.",
-      "zh": "这期视频，我们只谈肉类。",
-      "note": "only 限定本期范围；will 在这里预告接下来要讲的内容。",
+      "startMs": 52360,
+      "endMs": 54740,
+      "en": "Biologically, we need to eat for three reasons.",
+      "zh": "从生物学角度说，我们需要进食有三个原因。",
+      "note": "biologically 作为评注副词，提出生物功能的分类。",
       "vocabs": [
         {
-          "word": "we'll only talk about meat",
-          "meaning": "我们只谈肉类",
-          "example": "For the first part, we'll only talk about meat."
+          "word": "biologically",
+          "meaning": "从生物学角度",
+          "example": "Biologically, organisms need energy."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 49000,
-      "endMs": 52000,
-      "en": "Dairy products deserve a video of their own.",
-      "zh": "乳制品值得另外做一期。",
-      "note": "of their own 强调单独留给该主题；deserve 表值得投入篇幅。",
+      "startMs": 55240,
+      "endMs": 62000,
+      "en": "For energy, to acquire materials to fabricate our cells, and to get special molecules that our bodies can't make themselves.",
+      "zh": "为了获取能量，为了获取构建细胞的材料，以及获得身体无法自行制造的特殊分子。",
+      "note": "acquire 表获取；三个并列短语说明进食的目的。",
       "vocabs": [
         {
-          "word": "deserve a video of their own",
-          "meaning": "值得单独做一期视频",
-          "example": "The older recipes deserve a video of their own."
+          "word": "acquire",
+          "meaning": "获取",
+          "example": "Plants acquire nutrients from their environment."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 52000,
-      "endMs": 55000,
-      "en": "Food has several basic jobs in the body.",
-      "zh": "食物在体内有几项基本作用。",
-      "note": "job 在这里指功能或职责，并不是职业。",
+      "startMs": 63040,
+      "endMs": 69560,
+      "en": "The energy and most of the materials come from the three macronutrients: fats, carbohydrates and proteins.",
+      "zh": "能量和大部分材料来自三种宏量营养素：脂肪、碳水化合物和蛋白质。",
+      "note": "冒号列举 macronutrients，即以较大量摄取的营养素。",
       "vocabs": [
         {
-          "word": "several basic jobs",
-          "meaning": "几项基本作用",
-          "example": "The small tool has several basic jobs around the house."
+          "word": "macronutrients",
+          "meaning": "宏量营养素",
+          "example": "Macronutrients provide energy and building materials."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 55000,
-      "endMs": 58000,
-      "en": "It supplies energy and materials to build and maintain our tissues,",
-      "zh": "食物提供能量，也提供构建和维持身体组织所需的材料，",
-      "note": "build 和 maintain 共用宾语，分别强调形成与维持。",
+      "startMs": 70440,
+      "endMs": 75520,
+      "en": "Proteins are the most important resource for repairing and replenishing our cell structures.",
+      "zh": "蛋白质是修复和补充细胞结构最重要的资源。",
+      "note": "replenish 表补充消耗掉的材料；视频概括蛋白质功能。",
       "vocabs": [
         {
-          "word": "build and maintain our tissues",
-          "meaning": "构建并维持我们的组织",
-          "example": "The lesson describes the materials used to build and maintain our tissues."
+          "word": "replenishing",
+          "meaning": "补充",
+          "example": "The system requires replenishing its supplies."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 58000,
-      "endMs": 62000,
-      "en": "and it provides essential nutrients our bodies cannot make in sufficient amounts.",
-      "zh": "还提供身体自身无法充分制造的必需营养素。",
-      "note": "in sufficient amounts 表数量达到需要；不是说所提物质一定完全不能由身体制造。",
+      "startMs": 76500,
+      "endMs": 82380,
+      "en": "The special molecules are a large variety of vitamins and minerals we need to drive metabolic processes.",
+      "zh": "这些特殊分子是我们推动代谢过程所需的各种维生素和矿物质。",
+      "note": "a large variety of 表多种；metabolic processes 指机体中的代谢过程。",
       "vocabs": [
         {
-          "word": "cannot make in sufficient amounts",
-          "meaning": "无法自行制造到足量",
-          "example": "The guide lists nutrients the body cannot make in sufficient amounts."
+          "word": "metabolic processes",
+          "meaning": "代谢过程",
+          "example": "Enzymes are involved in many metabolic processes."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 62000,
-      "endMs": 70000,
-      "en": "The energy and most of the materials come from the three macronutrients, fats, carbohydrates, and proteins.",
-      "zh": "这里说的能量和大部分材料来自三类宏量营养素：脂肪、碳水化合物和蛋白质。",
-      "note": "macro- 表相对大量；后面三个名词是对这三类的列举。",
+      "startMs": 83180,
+      "endMs": 85660,
+      "en": "Meat provides us with most of these things.",
+      "zh": "肉类可以给我们提供其中的大部分。",
+      "note": "provide somebody with something 是给某人提供某物。",
       "vocabs": [
         {
-          "word": "the three macronutrients",
-          "meaning": "三种宏量营养素",
-          "example": "The chart gives a brief overview of the three macronutrients."
+          "word": "provides",
+          "meaning": "提供",
+          "example": "The diet provides a variety of nutrients."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 70000,
-      "endMs": 76000,
-      "en": "Proteins provide amino acids used to build and repair tissues, among other functions.",
-      "zh": "蛋白质提供氨基酸，可用来构建和修复组织，也有其他用途。",
-      "note": "这个短语提示前面列举的功能不是全部。",
+      "startMs": 85660,
+      "endMs": 92040,
+      "en": "It contains all essential amino acids our body needs and a lot of minerals like iron, zinc,",
+      "zh": "它含有人体所需的全部必需氨基酸，以及大量矿物质，例如铁、锌，",
+      "note": "essential amino acids 是身体需要通过饮食获得的氨基酸。",
       "vocabs": [
         {
-          "word": "among other functions",
-          "meaning": "另有其他用途",
-          "example": "The small room serves as a reading space, among other functions."
+          "word": "essential amino acids",
+          "meaning": "必需氨基酸",
+          "example": "Proteins contain essential amino acids."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 76000,
-      "endMs": 80000,
-      "en": "Vitamins and minerals are also needed",
-      "zh": "维生素和矿物质也不可缺少，",
-      "note": "两个复数名词并列，所以用 are；这里的医学营养名词按类别泛指。",
+      "startMs": 92660,
+      "endMs": 97680,
+      "en": "and essential vitamins, some of which are barely found in plants like vitamin B12.",
+      "zh": "还有必需维生素，其中有些几乎不见于植物，例如维生素B12。",
+      "note": "some of which 补充前述维生素；barely 表几乎没有。",
       "vocabs": [
         {
-          "word": "Vitamins and minerals",
-          "meaning": "维生素和矿物质",
-          "example": "The booklet has a section on vitamins and minerals."
+          "word": "barely",
+          "meaning": "几乎没有",
+          "example": "The sample barely contained the substance."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 80000,
-      "endMs": 83000,
-      "en": "for many processes that keep the body working.",
-      "zh": "身体的许多正常运作过程都需要它们。",
-      "note": "keep + 宾语 + -ing 表使某过程持续；that 从句修饰 processes。",
+      "startMs": 98120,
+      "endMs": 103220,
+      "en": "Only one essential nutrient is missing in most of the meat we consume: vitamin C.",
+      "zh": "我们吃的大多数肉类缺少一种必需营养素：维生素C。",
+      "note": "冒号指明成分；这里是原片的概括，不表示肉类饮食可满足全部其他需求。",
       "vocabs": [
         {
-          "word": "keep the body working",
-          "meaning": "让身体继续正常运作",
-          "example": "The lesson reviews the basic processes that keep the body working."
+          "word": "essential nutrient",
+          "meaning": "必需营养素",
+          "example": "An essential nutrient must be obtained from the diet."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 83000,
-      "endMs": 86000,
-      "en": "Meat can provide some of these nutrients.",
-      "zh": "肉可以提供其中一部分营养素。",
-      "note": "some of 表部分；can 说明可以提供，不表示只能从肉类获得。",
+      "startMs": 103700,
+      "endMs": 110240,
+      "en": "It appears in almost all plants and supports our immune system as well as the development of connective tissues.",
+      "zh": "它存在于几乎所有植物中，并支持我们的免疫系统以及结缔组织的发育。",
+      "note": "as well as 表并列补充；it 指维生素C。",
       "vocabs": [
         {
-          "word": "some of these nutrients",
-          "meaning": "其中一些营养素",
-          "example": "The chart shows which foods provide some of these nutrients."
+          "word": "connective tissues",
+          "meaning": "结缔组织",
+          "example": "Connective tissues support body structures."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 86000,
-      "endMs": 89000,
-      "en": "It contains all essential amino acids our body needs,",
-      "zh": "它含有身体所需的各种必需氨基酸，",
-      "note": "essential 在这里是营养学术语，指人体需要而不能充分合成的成分。",
+      "startMs": 110740,
+      "endMs": 113820,
+      "en": "After a few months without it, you'd get scurvy.",
+      "zh": "缺乏它几个月后，你就会患坏血病。",
+      "note": "you'd 为 you would；原片指出长期缺乏维生素C的风险，并非具体诊断时间。",
       "vocabs": [
         {
-          "word": "all essential amino acids",
-          "meaning": "所有必需氨基酸",
-          "example": "The table lists all essential amino acids."
+          "word": "scurvy",
+          "meaning": "坏血病",
+          "example": "Scurvy is associated with vitamin C deficiency."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 89000,
-      "endMs": 93000,
-      "en": "It can also supply minerals such as iron and zinc, and vitamins",
-      "zh": "也能提供铁、锌等矿物质，以及",
-      "note": "such as 引出例子，不表示只包含这两种；句尾的 vitamins 接下一条。",
+      "startMs": 114480,
+      "endMs": 118800,
+      "en": "But meat has another big advantage: its high bioavailability.",
+      "zh": "但肉类还有另一个很大的优势：生物利用度高。",
+      "note": "bioavailability 指营养或物质可被机体利用的程度；具体情况依成分和来源而异。",
       "vocabs": [
         {
-          "word": "minerals such as iron and zinc",
-          "meaning": "铁和锌等矿物质",
-          "example": "The catalog lists minerals such as iron and zinc."
+          "word": "bioavailability",
+          "meaning": "生物利用度",
+          "example": "The studies compare nutrient bioavailability."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 93000,
-      "endMs": 98000,
-      "en": "including vitamin B12. B12 can also come from other animal foods, fortified foods or supplements.",
-      "zh": "维生素 B12 等维生素。B12 也可来自其他动物性食物、强化食品或补充剂。",
-      "note": "fortified 表额外添加了营养素；这是列举原片谈到的来源，并非使用建议。",
+      "startMs": 119880,
+      "endMs": 124700,
+      "en": "Some of the nutrients in meat are broken down faster and available quicker than those from plants.",
+      "zh": "肉类中的某些营养物质分解得更快，也比植物来源的营养物质更快可供利用。",
+      "note": "some of 限定部分成分；those 代指 nutrients。",
       "vocabs": [
         {
-          "word": "other animal foods, fortified foods or supplements",
-          "meaning": "其他动物性食物、强化食品或补充剂",
-          "example": "The handout lists other animal foods, fortified foods or supplements as possible sources."
+          "word": "broken down",
+          "meaning": "被分解",
+          "example": "Food is broken down during digestion."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 98000,
-      "endMs": 104000,
-      "en": "Most commonly eaten meats are not important sources of vitamin C or dietary fibre.",
-      "zh": "大多数常见肉类，并不是维生素 C 或膳食纤维的重要来源。",
-      "note": "not important 说明贡献通常不大，不必理解为绝对一点都没有。",
+      "startMs": 125640,
+      "endMs": 132680,
+      "en": "Spinach, for example, contains more iron than meat, but it's absorbed much slower and the body needs more energy to digest it.",
+      "zh": "例如菠菜的铁含量比肉更高，但吸收速度慢得多，而且身体需要更多能量消化它。",
+      "note": "原片采用菠菜与肉类的概括比较；具体含量、吸收程度取决于食品和比较口径。",
       "vocabs": [
         {
-          "word": "not important sources of",
-          "meaning": "不是……的重要来源",
-          "example": "The smaller streams are not important sources of drinking water for the town."
+          "word": "absorbed",
+          "meaning": "被吸收的",
+          "example": "Different nutrients are absorbed in different ways."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 104000,
-      "endMs": 108000,
-      "en": "Vitamin C is found in many fruits and vegetables and supports normal immune function",
-      "zh": "许多水果和蔬菜都含有维生素 C。它有助于维持正常免疫功能，",
-      "note": "support 表起支持作用；normal 是正常状态，不是预防或治疗疾病的承诺。",
+      "startMs": 133240,
+      "endMs": 137960,
+      "en": "Several health benefits have also been observed in communities that rely solely on meat.",
+      "zh": "在人们完全依赖肉类的群体中，也曾观察到一些健康益处。",
+      "note": "have been observed 是现在完成时被动；原片描述特定群体观察，不能直接普遍化。",
       "vocabs": [
         {
-          "word": "supports normal immune function",
-          "meaning": "支持正常免疫功能",
-          "example": "The exhibit explains how vitamin C supports normal immune function."
+          "word": "solely",
+          "meaning": "仅仅，完全地",
+          "example": "The result does not depend solely on one factor."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 108000,
-      "endMs": 111000,
-      "en": "and the formation of connective tissue.",
-      "zh": "也参与结缔组织的形成。",
-      "note": "formation 是 form 的名词形式；本条接上一条说明维生素 C 的另一项作用。",
+      "startMs": 138600,
+      "endMs": 145440,
+      "en": "The Inuit, for example, are able to survive in extreme climate conditions on a purely meat-based diet if necessary.",
+      "zh": "例如，因纽特人在必要时能够依靠纯肉饮食，在极端气候条件下生存。",
+      "note": "if necessary 表必要时；原片讨论特定生存方式，不是个体饮食建议。",
       "vocabs": [
         {
-          "word": "the formation of connective tissue",
-          "meaning": "结缔组织的形成",
-          "example": "The diagram illustrates the formation of connective tissue."
+          "word": "meat-based",
+          "meaning": "以肉类为主的",
+          "example": "The article discusses traditional meat-based diets."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 111000,
-      "endMs": 114000,
-      "en": "A severe, persistent shortage of vitamin C can cause scurvy.",
-      "zh": "维生素 C 长期严重不足，可能引起坏血病。",
-      "note": "severe 说明程度，persistent 说明持续时间；can 表潜在后果而非诊断。",
+      "startMs": 146040,
+      "endMs": 152500,
+      "en": "Since they consume the whole animal, including the organs, they get every single nutrient they need, including vitamin C.",
+      "zh": "由于他们食用动物的各个部分，包括内脏，因此能获得所需营养素，包括维生素C。",
+      "note": "since 表原因；这里保留视频对传统饮食的概述，不推荐仅靠肉类饮食。",
       "vocabs": [
         {
-          "word": "A severe, persistent shortage",
-          "meaning": "严重而持续的不足",
-          "example": "A severe, persistent shortage forced the workshop to change its schedule."
+          "word": "organs",
+          "meaning": "器官，内脏",
+          "example": "Organs perform different functions in the body."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 114000,
-      "endMs": 119000,
-      "en": "Another consideration is bioavailability: how much of a nutrient the body can absorb and use.",
-      "zh": "还有一点要考虑：生物利用度，也就是身体能吸收并利用一种营养素的程度。",
-      "note": "how much 问数量或比例；bioavailability 是“生物利用度”，不仅仅指食物含量。",
+      "startMs": 153280,
+      "endMs": 156820,
+      "en": "So meat itself is definitely not dangerous for us.",
+      "zh": "所以，肉类本身对我们绝对没有危险。",
+      "note": "definitely not 是原作者的强调说法；紧接着指出来源、加工与摄入方式的差异，此句并非对所有肉类或个体作无风险保证。",
       "vocabs": [
         {
-          "word": "how much of a nutrient",
-          "meaning": "一种营养素有多少",
-          "example": "The chart asks how much of a nutrient the body can use."
+          "word": "itself",
+          "meaning": "本身",
+          "example": "The material itself is not the main issue."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 119000,
-      "endMs": 125000,
-      "en": "Some nutrients, like the iron in many meats, are generally absorbed more readily in certain forms.",
-      "zh": "某些营养素以特定形式存在时，通常更容易被吸收，例如许多肉类中的铁。",
-      "note": "readily 意为较容易，而不是“已经准备好”；generally 说明只是总体趋势。",
+      "startMs": 157340,
+      "endMs": 162480,
+      "en": "But its health effects vary, depending on how it's prepared and what animal it comes from.",
+      "zh": "但其健康影响因准备方式以及动物来源而异。",
+      "note": "vary depending on 表取决于因素的差异；两个嵌入式问句并列。",
       "vocabs": [
         {
-          "word": "absorbed more readily",
-          "meaning": "更容易被吸收",
-          "example": "The review explains why some forms are absorbed more readily."
+          "word": "vary",
+          "meaning": "有所不同",
+          "example": "The results vary depending on conditions."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 125000,
-      "endMs": 128000,
-      "en": "Plant foods such as spinach provide non-heme iron, whereas meat can provide heme iron.",
-      "zh": "菠菜等植物性食物提供非血红素铁，而肉可以提供血红素铁。",
-      "note": "whereas 引出对比；heme iron 和 non-heme iron 区分铁的形式。",
+      "startMs": 163400,
+      "endMs": 169760,
+      "en": "When talking about meat in the Western world, we generally mean muscle tissues that have a high nutrient density,",
+      "zh": "在西方谈论肉类时，我们通常指营养密度很高的肌肉组织，",
+      "note": "nutrient density 指一定食物数量或能量所包含营养的程度。",
       "vocabs": [
         {
-          "word": "whereas meat can provide heme iron",
-          "meaning": "而肉可以提供血红素铁",
-          "example": "The chart contrasts plant foods with sources of heme iron."
+          "word": "nutrient density",
+          "meaning": "营养密度",
+          "example": "The analysis compares nutrient density."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 128000,
-      "endMs": 133000,
-      "en": "Non-heme iron is generally less readily absorbed, but other foods in the same meal can affect absorption.",
-      "zh": "非血红素铁通常不那么容易吸收，不过同一餐里的其他食物也会影响吸收。",
-      "note": "in the same meal 限定同一餐；affect 只说会影响，没有预先说明影响方向。",
+      "startMs": 170200,
+      "endMs": 174140,
+      "en": "but also lack some of the vitamins that make it possible to survive on meat alone.",
+      "zh": "但这些组织也缺少一些仅靠肉类生存所需的维生素。",
+      "note": "lack 作动词直接带宾语；meat alone 指单靠肉。",
       "vocabs": [
         {
-          "word": "other foods in the same meal",
-          "meaning": "同一餐里的其他食物",
-          "example": "The analysis accounts for other foods in the same meal."
+          "word": "lack",
+          "meaning": "缺少",
+          "example": "The sample may lack some components."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 133000,
-      "endMs": 138000,
-      "en": "Traditional Arctic diets varied between communities and seasons.",
-      "zh": "传统北极地区的饮食，不同社群、不同季节各有不同。",
-      "note": "between 在这里说明比较的两个维度：不同社群之间，以及不同季节之间。",
+      "startMs": 175300,
+      "endMs": 178180,
+      "en": "The most healthy animals to eat are probably fish.",
+      "zh": "最健康的动物类食物可能是鱼。",
+      "note": "probably 表可能；是2019年影片的广义评估，不是对个体或所有鱼类的健康结论。",
       "vocabs": [
         {
-          "word": "varied between communities and seasons",
-          "meaning": "因社群和季节而异",
-          "example": "The availability of transport varied between communities and seasons."
+          "word": "probably",
+          "meaning": "可能",
+          "example": "The result will probably differ by context."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 138000,
-      "endMs": 142000,
-      "en": "Some Inuit communities relied heavily on fish and other animal foods in a cold climate,",
-      "zh": "在寒冷的气候里，一些因纽特社群很依赖鱼类和其他动物性食物，",
-      "note": "rely 要搭配 on；heavily 加强依赖程度，some 限定并非所有社群。",
+      "startMs": 179280,
+      "endMs": 188260,
+      "en": "Fish contains polyunsaturated fatty acids like omega-3, which may lower the risk of cardiovascular diseases and support anti-inflammatory immune functions.",
+      "zh": "鱼含有欧米伽-3等多不饱和脂肪酸，可能降低心血管疾病风险，并支持抗炎免疫功能。",
+      "note": "may 保留可能性；which 指所描述的营养成分。",
       "vocabs": [
         {
-          "word": "relied heavily on",
-          "meaning": "很大程度依赖……",
-          "example": "The island relied heavily on the ferry."
+          "word": "polyunsaturated fatty acids",
+          "meaning": "多不饱和脂肪酸",
+          "example": "The study examines polyunsaturated fatty acids."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 142000,
-      "endMs": 145000,
-      "en": "but describing all of these diets as purely meat-based is misleading.",
-      "zh": "但把这些饮食一概说成纯粹吃肉，就容易误导。",
-      "note": "misleading 描述说法可能给出不准确印象；all 指被这句话概括的各种饮食。",
+      "startMs": 189540,
+      "endMs": 193700,
+      "en": "As part of a balanced diet, fish can be eaten regularly without worries.",
+      "zh": "作为均衡饮食的一部分，鱼可以经常食用而不必担忧。",
+      "note": "as part of 限定于整体饮食；这是原视频一般观点，具体健康限制因人和鱼种而异。",
       "vocabs": [
         {
-          "word": "is misleading",
-          "meaning": "会造成误解；有误导性",
-          "example": "The label is misleading without the date."
+          "word": "balanced diet",
+          "meaning": "均衡饮食",
+          "example": "A balanced diet includes varied foods."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 145000,
-      "endMs": 148000,
-      "en": "Particular traditional foods and preparations supplied nutrients in ways that reflected local circumstances.",
-      "zh": "特定的传统食物和制备方式，能够按当地的实际情况提供各种营养。",
-      "note": "reflect 表体现；local circumstances 包括当时当地的条件，不是可以普遍套用的模式。",
+      "startMs": 194620,
+      "endMs": 201160,
+      "en": "Eating fish comes with its own bag of complications, though, like overfishing and the destruction of the oceans.",
+      "zh": "不过，吃鱼也伴随自身的一系列复杂问题，例如过度捕捞和海洋破坏。",
+      "note": "come with 指伴随；bag of complications 是形象表达。",
       "vocabs": [
         {
-          "word": "reflected local circumstances",
-          "meaning": "反映了当地的实际情况",
-          "example": "The buildings reflected local circumstances."
+          "word": "overfishing",
+          "meaning": "过度捕捞",
+          "example": "Overfishing can affect marine ecosystems."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 148000,
-      "endMs": 153000,
-      "en": "That does not establish a meat-only diet as nutritionally adequate for everyone.",
-      "zh": "这并不能证明，只吃肉的饮食就能满足每个人的营养需要。",
-      "note": "adequate 表足够，不等于最优；does not establish 表证据不足以支持这个普遍结论。",
+      "startMs": 201400,
+      "endMs": 203720,
+      "en": "We'll talk about that in another video.",
+      "zh": "我们会在另一个视频里谈论这个问题。",
+      "note": "that 指海洋环境问题；是视频当时的频道安排。",
       "vocabs": [
         {
-          "word": "nutritionally adequate for everyone",
-          "meaning": "在营养上足以满足每个人的需要",
-          "example": "The report does not assume a single plan is nutritionally adequate for everyone."
+          "word": "another",
+          "meaning": "另一个",
+          "example": "We can discuss that another time."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 153000,
-      "endMs": 155000,
-      "en": "So meat can be nutritious…",
-      "zh": "所以，肉可以有营养……",
-      "note": "can 说明可能有营养价值，不直接决定整体健康影响；句子留到下一条接完。",
+      "startMs": 204820,
+      "endMs": 207400,
+      "en": "A close second is the most popular meat, chicken.",
+      "zh": "紧随其后的是最受欢迎的肉类：鸡肉。",
+      "note": "a close second 表差距不大的第二；排名是作者讨论的概括。",
       "vocabs": [
         {
-          "word": "meat can be nutritious",
-          "meaning": "肉可以有营养",
-          "example": "The introduction notes that meat can be nutritious."
+          "word": "a close second",
+          "meaning": "紧随其后的第二",
+          "example": "The second design was a close second."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 155000,
-      "endMs": 160000,
-      "en": "but the health implications depend on the type, amount, preparation",
-      "zh": "不过，对健康有什么影响，要看吃的是哪种、吃多少、怎样做，",
-      "note": "implications 可指潜在后果；这里不只说一种确定的好处或坏处。",
+      "startMs": 208140,
+      "endMs": 210700,
+      "en": "It's regarded as the meat with the fewest health risks.",
+      "zh": "它被视为健康风险最少的肉类。",
+      "note": "be regarded as 表被认为；该评价来自原片概述，而非无风险保证。",
       "vocabs": [
         {
-          "word": "the health implications",
-          "meaning": "对健康可能产生的影响",
-          "example": "The review discusses the health implications of different eating patterns."
+          "word": "regarded as",
+          "meaning": "被认为是",
+          "example": "The method is regarded as useful."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 160000,
-      "endMs": 165320,
-      "en": "and the rest of the eating pattern. When talking about meat, people often mean",
-      "zh": "还要看整套饮食里有哪些其他食物。人们平时说的肉，往往指",
-      "note": "the rest of 表示除当前谈论的部分以外的其他内容，而不是剩菜。",
+      "startMs": 211520,
+      "endMs": 215680,
+      "en": "The only negative health effect of poultry is a bit controversial: fat.",
+      "zh": "家禽肉唯一的负面健康影响有些争议，那就是脂肪。",
+      "note": "controversial 表有争议；only 是作者原话的简化概括。",
       "vocabs": [
         {
-          "word": "the rest of the eating pattern",
-          "meaning": "饮食模式中的其余部分",
-          "example": "The survey asks whether that item fits with the rest of the eating pattern."
+          "word": "poultry",
+          "meaning": "家禽肉",
+          "example": "Poultry includes chicken and turkey."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 165320,
-      "endMs": 169359,
-      "en": "the muscle tissue of an animal, which can be nutrient dense",
-      "zh": "动物的肌肉组织。它的营养密度可以很高，",
-      "note": "of an animal 说明组织属于什么；nutrient dense 强调营养素含量相对集中。",
+      "startMs": 216580,
+      "endMs": 222840,
+      "en": "Its high content of saturated fats is associated with a higher cholesterol level and cardiovascular disease.",
+      "zh": "它较高的饱和脂肪含量与较高胆固醇水平及心血管疾病相关。",
+      "note": "associated with 表关联；不同家禽部位和烹饪方式的成分不同。",
       "vocabs": [
         {
-          "word": "the muscle tissue of an animal",
-          "meaning": "动物的肌肉组织",
-          "example": "The illustration labels the muscle tissue of an animal."
+          "word": "saturated fats",
+          "meaning": "饱和脂肪",
+          "example": "The label reports the amount of saturated fats."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 169359,
-      "endMs": 172960,
-      "en": "but differs in nutrients from the animal’s organs and other foods.",
-      "zh": "但所含的营养和动物内脏及其他食物并不相同。",
-      "note": "differ in 交代在哪一方面不同，from 则引出比较对象。",
+      "startMs": 223520,
+      "endMs": 232260,
+      "en": "But this idea has also been criticized by a large number of scientists, arguing high cholesterol levels might be inherited and not caused by nutrition.",
+      "zh": "但这一观点也受到许多科学家批评，他们认为高胆固醇水平可能是遗传的，而不是由营养摄入造成的。",
+      "note": "might 指视频转述的观点；遗传和饮食并不是必然互斥的单一解释。",
       "vocabs": [
         {
-          "word": "differs in nutrients from",
-          "meaning": "在营养成分上与……不同",
-          "example": "The first sample differs in nutrients from the second."
+          "word": "inherited",
+          "meaning": "遗传的",
+          "example": "Some traits are inherited."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 172960,
-      "endMs": 179420,
-      "en": "No single food supplies everything. Fish, for example, can be a useful source of nutrients.",
-      "zh": "没有哪一种食物能提供所需的一切。例如，鱼可以提供一些有用的营养素。",
-      "note": "source of 指提供某种事物的来源，不等于能单独满足全部需求。",
+      "startMs": 233020,
+      "endMs": 238700,
+      "en": "So, in general, if you want meat and are concerned about your health, go for chicken.",
+      "zh": "所以，一般而言，如果你想吃肉并且关心健康，可以选择鸡肉。",
+      "note": "go for 表选择；原片一般观点，不是针对个人情况的专业建议。",
       "vocabs": [
         {
-          "word": "a useful source of nutrients",
-          "meaning": "有用的营养来源",
-          "example": "The booklet describes beans as a useful source of nutrients."
+          "word": "go for",
+          "meaning": "选择",
+          "example": "If you prefer a lighter option, go for the smaller model."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 179420,
-      "endMs": 183960,
-      "en": "Some fish provide omega-3 polyunsaturated fatty acids,",
-      "zh": "有些鱼含有欧米伽-3多不饱和脂肪酸，",
-      "note": "poly- 表示多个，unsaturated 表示不饱和；some 限定为部分鱼类。",
+      "startMs": 240140,
+      "endMs": 247760,
+      "en": "Things start to get problematic with high intakes of red meat like beef, veal, pork, lamb, horse and goat.",
+      "zh": "大量摄入红肉时问题就开始出现了，例如牛肉、小牛肉、猪肉、羊羔肉、马肉和山羊肉。",
+      "note": "high intakes 表较高摄入量；like 列举例子。",
       "vocabs": [
         {
-          "word": "polyunsaturated fatty acids",
-          "meaning": "多不饱和脂肪酸",
-          "example": "The handout introduces the term polyunsaturated fatty acids."
+          "word": "intakes",
+          "meaning": "摄入量",
+          "example": "The survey compares nutrient intakes."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 184000,
-      "endMs": 189920,
-      "en": "and eating patterns that include fish are associated with some cardiovascular benefits.",
-      "zh": "而包含鱼的饮食模式，与某些心血管方面的益处有关。",
-      "note": "be associated with 表示观察到关联，不能单凭这句话确定因果或个人效果。",
+      "startMs": 248820,
+      "endMs": 257120,
+      "en": "A recently published study recommends, for example, a maximum of 23 grams of red meat per day, which is a very small steak per week.",
+      "zh": "例如，当时一项新发表的研究建议每天最多食用23克红肉，相当于每周一块非常小的牛排。",
+      "note": "是2019年原片转述的特定研究建议，不代表每个人或所有机构适用的固定限值。",
       "vocabs": [
         {
-          "word": "are associated with",
-          "meaning": "与……有关联",
-          "example": "The study asks whether the two changes are associated with each other."
+          "word": "a maximum of",
+          "meaning": "最多",
+          "example": "The container holds a maximum of ten liters."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 189920,
-      "endMs": 195600,
-      "en": "Species and source matter, including because methylmercury levels vary.",
-      "zh": "鱼的种类和来源也很重要，一个原因是甲基汞含量并不相同。",
-      "note": "levels 表示含量水平，vary 说明不同种类或来源之间会有差异。",
+      "startMs": 257880,
+      "endMs": 263600,
+      "en": "However, large-scale meta-analysis studies have shown that eating 100 grams of red meat every day",
+      "zh": "不过，大规模荟萃分析研究显示，每天食用100克红肉",
+      "note": "meta-analysis 综合多项研究；本句继续到下一条，区分相对风险与绝对风险。",
       "vocabs": [
         {
-          "word": "methylmercury levels vary",
-          "meaning": "甲基汞含量有所不同",
-          "example": "The report notes that methylmercury levels vary across samples."
+          "word": "meta-analysis",
+          "meaning": "荟萃分析",
+          "example": "A meta-analysis combines results of several studies."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 195600,
-      "endMs": 200100,
-      "en": "There are environmental questions as well, including overfishing",
-      "zh": "另外还有环境方面的问题，包括过度捕捞，",
-      "note": "questions 在这里指有待考虑的议题，不一定以问句的形式出现。",
+      "startMs": 263600,
+      "endMs": 272500,
+      "en": "increases the relative risk of diabetes by 19%, of strokes by 11% and of colorectal cancer by 17%.",
+      "zh": "会使糖尿病相对风险增加19%、中风增加11%、结直肠癌增加17%。",
+      "note": "relative risk 是与基准风险相比的比例变化，不是患病绝对概率增加相同百分点；数字保留原片转述。",
       "vocabs": [
         {
-          "word": "environmental questions",
-          "meaning": "环境方面的问题",
-          "example": "The project raised several environmental questions."
+          "word": "relative risk",
+          "meaning": "相对风险",
+          "example": "Relative risk compares rates between groups."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 200100,
-      "endMs": 205079,
-      "en": "and effects on marine ecosystems.",
-      "zh": "以及对海洋生态系统的影响。",
-      "note": "effect on 引出受影响的对象；marine 指与海洋有关。",
+      "startMs": 273840,
+      "endMs": 279120,
+      "en": "This sounds alarming, but before we panic, let's have a look at how these studies were conducted.",
+      "zh": "这听起来令人担忧，但在恐慌之前，让我们看看这些研究是如何开展的。",
+      "note": "have a look at 表查看；conduct a study 表开展研究。",
       "vocabs": [
         {
-          "word": "effects on marine ecosystems",
-          "meaning": "对海洋生态系统的影响",
-          "example": "The exhibit compares several possible effects on marine ecosystems."
+          "word": "conducted",
+          "meaning": "开展的",
+          "example": "The study was conducted over several years."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 205079,
-      "endMs": 209560,
-      "en": "Poultry, such as chicken, is another common source of protein.",
-      "zh": "鸡肉之类的禽肉，是另一种常见的蛋白质来源。",
-      "note": "another 表示在已经提到的例子之外再加一个。",
+      "startMs": 280080,
+      "endMs": 285960,
+      "en": "Because this brings us to the second big problem when trying to answer the question of whether meat is unhealthy or not.",
+      "zh": "因为这让我们触及在试图回答肉类是否不健康时遇到的第二个大问题。",
+      "note": "bring somebody to 指引至下一话题；whether...or not 表是否。",
       "vocabs": [
         {
-          "word": "another common source of protein",
-          "meaning": "另一种常见的蛋白质来源",
-          "example": "The guide lists another common source of protein."
+          "word": "brings us to",
+          "meaning": "引出",
+          "example": "This brings us to the next question."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 209679,
-      "endMs": 214120,
-      "en": "Its nutritional profile depends on the cut and how it was prepared.",
-      "zh": "它具体含有哪些营养，则要看是哪个部位，以及怎么烹制。",
-      "note": "cut 在肉类语境指切出的部位；depend on 引出影响结果的因素。",
+      "startMs": 287080,
+      "endMs": 291560,
+      "en": "Most studies that linked health risks to eating red meat were case-control studies,",
+      "zh": "大多数将健康风险与食用红肉联系起来的研究是病例对照研究，",
+      "note": "link A to B 表联系；病例对照研究通常比较有病与无病者的既往暴露，原片概述了其中一部分。",
       "vocabs": [
         {
-          "word": "depends on the cut",
-          "meaning": "取决于所用部位",
-          "example": "The menu notes that the cooking time depends on the cut."
+          "word": "case-control studies",
+          "meaning": "病例对照研究",
+          "example": "Case-control studies compare exposure patterns."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 214120,
-      "endMs": 219799,
-      "en": "Saturated fat content can differ between lean cuts, skin and prepared products.",
-      "zh": "瘦肉部位、禽皮和加工制品的饱和脂肪含量，可能并不一样。",
-      "note": "content 在这里指所含的量；句中的 can differ 强调存在差异而不是固定排序。",
+      "startMs": 292240,
+      "endMs": 297080,
+      "en": "which means taking a group of people with a disease and classifying them by their eating habits.",
+      "zh": "即选取一组患病的人，按照他们的饮食习惯分类。",
+      "note": "which 引出作者对研究方式的简化解释；实际设计还需适当对照组。",
       "vocabs": [
         {
-          "word": "Saturated fat content",
-          "meaning": "饱和脂肪含量",
-          "example": "Saturated fat content appears in a separate column on the worksheet."
+          "word": "classifying",
+          "meaning": "分类",
+          "example": "The researchers are classifying the samples."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 219799,
-      "endMs": 224680,
-      "en": "The effect of saturated fat on LDL cholesterol also depends on what replaces it in the diet.",
-      "zh": "饱和脂肪对低密度脂蛋白胆固醇的影响，也取决于饮食中用什么来替代它。",
-      "note": "LDL 是 low-density lipoprotein 的缩写；what replaces it 提醒读者比较要说明替代项。",
+      "startMs": 297480,
+      "endMs": 302140,
+      "en": "The more red meat they consume, the more likely they were to contract certain diseases.",
+      "zh": "他们摄入的红肉越多，就越可能患某些疾病。",
+      "note": "the more..., the more likely... 是比较关联结构，不必然说明因果。",
       "vocabs": [
         {
-          "word": "LDL cholesterol",
-          "meaning": "低密度脂蛋白胆固醇",
-          "example": "The glossary gives the full name for LDL cholesterol."
+          "word": "contract",
+          "meaning": "感染，患病",
+          "example": "The term contract can mean to acquire a disease."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 224680,
-      "endMs": 228760,
-      "en": "Genes can influence cholesterol levels,",
-      "zh": "遗传因素可以影响胆固醇水平，",
-      "note": "influence 作动词表示影响，不表示完全决定；can 也留有余地。",
+      "startMs": 303000,
+      "endMs": 305880,
+      "en": "The problem is that it's very hard to eliminate other factors.",
+      "zh": "问题在于，很难排除其他因素的影响。",
+      "note": "eliminate other factors 指控制可能影响结果的混杂因素。",
       "vocabs": [
         {
-          "word": "can influence cholesterol levels",
-          "meaning": "可能影响胆固醇水平",
-          "example": "The chapter discusses factors that can influence cholesterol levels."
+          "word": "eliminate",
+          "meaning": "排除，消除",
+          "example": "It is hard to eliminate measurement error."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 228760,
-      "endMs": 234000,
-      "en": "but dietary patterns and other factors still matter.",
-      "zh": "但整体饮食和其他因素仍然重要。",
-      "note": "matter 在这里作动词，表示有影响或值得考虑。",
+      "startMs": 306580,
+      "endMs": 310600,
+      "en": "People who eat less meat tend to live a healthier lifestyle in general.",
+      "zh": "较少吃肉的人总体上往往拥有更健康的生活方式。",
+      "note": "tend to 表倾向，而非适用于所有人；是原视频提出的混杂因素。",
       "vocabs": [
         {
-          "word": "other factors still matter",
-          "meaning": "其他因素仍然重要",
-          "example": "Convenience is important, but other factors still matter."
+          "word": "lifestyle",
+          "meaning": "生活方式",
+          "example": "Lifestyle factors can differ among groups."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 234000,
-      "endMs": 238359,
-      "en": "For meat more generally, consider the form of the food and what else is in the diet.",
-      "zh": "说回肉类，既要看食物以什么形式吃，也要看整套饮食里还有什么。",
-      "note": "what else 强调当前所谈食物之外的项目；diet 在此是日常饮食，不限于减重饮食。",
+      "startMs": 311180,
+      "endMs": 316060,
+      "en": "They tend to eat more vegetables and fruit and are less likely to smoke and drink alcohol.",
+      "zh": "他们倾向于多吃蔬菜和水果，也较少吸烟和饮酒。",
+      "note": "less likely 表可能性较低；并非断言所有少肉饮食者的行为。",
       "vocabs": [
         {
-          "word": "what else is in the diet",
-          "meaning": "饮食里还有什么",
-          "example": "The questionnaire asks what else is in the diet."
+          "word": "tend to",
+          "meaning": "倾向于",
+          "example": "People tend to develop routines."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 238359,
-      "endMs": 243079,
-      "en": "Research on red meat looks at meats such as beef, veal, pork, lamb and goat.",
-      "zh": "红肉研究会考察牛肉、小牛肉、猪肉、绵羊肉和山羊肉等。",
-      "note": "research 通常不可数，on 引出研究主题；such as 列出例子而非完整清单。",
+      "startMs": 316940,
+      "endMs": 322460,
+      "en": "Most studies try to eliminate these factors, but it's extremely hard to make definitive statements.",
+      "zh": "大多数研究尝试排除这些因素，但很难做出确定性的结论。",
+      "note": "definitive statement 表明确而确定的结论；强调研究限制。",
       "vocabs": [
         {
-          "word": "Research on red meat",
-          "meaning": "关于红肉的研究",
-          "example": "Research on red meat often distinguishes several different products."
+          "word": "definitive",
+          "meaning": "确定性的",
+          "example": "The evidence is not definitive."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 243079,
-      "endMs": 250120,
-      "en": "Some guidelines suggest limiting red meat, and they generally distinguish it from processed meat.",
-      "zh": "有些指南提出限制红肉摄入，一般也会把红肉和加工肉分开讨论。",
-      "note": "distinguish A from B 表示分清两类；it 回指红肉，原条在转述指南而非给个人建议。",
+      "startMs": 323500,
+      "endMs": 326880,
+      "en": "Things get worse when we look at processed meat, though.",
+      "zh": "不过，当我们来看加工肉时，情况变得更糟了。",
+      "note": "processed meat 指经过加工处理的肉类；though 转折。",
       "vocabs": [
         {
-          "word": "distinguish it from processed meat",
-          "meaning": "把它和加工肉区分开",
-          "example": "The glossary defines red meat to distinguish it from processed meat."
+          "word": "processed meat",
+          "meaning": "加工肉类",
+          "example": "The report distinguishes red meat from processed meat."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 250120,
-      "endMs": 255420,
-      "en": "Recommendations vary by organisation and do not imply a single daily limit appropriate for everyone.",
-      "zh": "不同机构的建议并不一样，不能据此得出一个适合所有人的统一每日限量。",
-      "note": "vary by 说明差异依据；organisation 是英式拼法，美式常写 organization。",
+      "startMs": 328020,
+      "endMs": 335580,
+      "en": "Processing meat means adding certain chemicals by curing, smoking, salting or fermenting, or in other words, making it delicious.",
+      "zh": "加工肉类意味着通过腌制、烟熏、盐渍或发酵等方式加入某些化学物质，换句话说，就是使它美味可口。",
+      "note": "in other words 表换句话说；curing 在食品语境指腌制保存处理。",
       "vocabs": [
         {
-          "word": "vary by organisation",
-          "meaning": "因机构而异",
-          "example": "Application requirements vary by organisation."
+          "word": "curing",
+          "meaning": "腌制",
+          "example": "The book discusses traditional food curing."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 255420,
-      "endMs": 260439,
-      "en": "Some large studies have reported associations",
-      "zh": "有些大型研究报告说，",
-      "note": "some 限定研究范围；large 多指样本规模较大，不表示研究结论一定正确。",
+      "startMs": 336440,
+      "endMs": 341420,
+      "en": "Bacon, ham, salami, sausages and hot dogs contain chemicals that are harmful for us,",
+      "zh": "培根、火腿、萨拉米香肠、香肠和热狗含有对人体有害的化学物质，",
+      "note": "that 修饰 chemicals；是原片有关加工肉的总体描述，风险与成分和摄入相关。",
       "vocabs": [
         {
-          "word": "Some large studies",
-          "meaning": "一些大型研究",
-          "example": "Some large studies used a longer observation period."
+          "word": "salami",
+          "meaning": "萨拉米香肠",
+          "example": "Salami is a type of cured sausage."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 260439,
-      "endMs": 264680,
-      "en": "between higher long-term red meat consumption and several health outcomes.",
-      "zh": "长期摄入较多红肉，与几种健康结局之间存在关联。",
-      "note": "higher 表示在研究组之间作相对比较，不在这里设定统一摄入阈值。",
+      "startMs": 341960,
+      "endMs": 347540,
+      "en": "like nitrates and nitrites that can damage the DNA in our digestive system and lead to cancer.",
+      "zh": "例如硝酸盐和亚硝酸盐，它们可能损伤消化系统中的DNA并导致癌症。",
+      "note": "nitrate 与 nitrite 分别为硝酸盐和亚硝酸盐；原片简化呈现机制，不是所有来源与暴露风险都相同。",
       "vocabs": [
         {
-          "word": "higher long-term red meat consumption",
-          "meaning": "长期摄入较多红肉",
-          "example": "The review explains how the studies defined higher long-term red meat consumption."
+          "word": "nitrites",
+          "meaning": "亚硝酸盐",
+          "example": "Researchers study nitrates and nitrites in food."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 264680,
-      "endMs": 271000,
-      "en": "These can include type 2 diabetes or colorectal cancer, depending on the kind of meat and the study.",
-      "zh": "这些结局可能包括2型糖尿病或结直肠癌，具体要看肉的种类和研究本身。",
-      "note": "depending on 给前面的说法加上条件，不能把各项结果推广到所有肉类。",
+      "startMs": 348720,
+      "endMs": 356720,
+      "en": "The WHO reviewed 800 studies over 20 years and concluded that processed meat is strongly linked to an increased risk of colorectal cancer.",
+      "zh": "世界卫生组织审查了二十年来的800项研究，并得出加工肉与结直肠癌风险上升密切相关的结论。",
+      "note": "strongly linked 表密切关联；这里是原视频转述致癌性评估背景。",
       "vocabs": [
         {
-          "word": "depending on the kind of meat and the study",
-          "meaning": "取决于肉类种类和所看的研究",
-          "example": "The findings differed depending on the kind of meat and the study."
+          "word": "colorectal cancer",
+          "meaning": "结直肠癌",
+          "example": "The paper examines colorectal cancer incidence."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 271000,
-      "endMs": 277800,
-      "en": "A relative risk estimate compares two groups. It does not by itself tell us how many people will be affected.",
-      "zh": "相对风险估计比较的是两组人。只看这个数字，并不知道会有多少人受影响。",
-      "note": "相对风险比较两组的风险比例；判断多少人受影响，还要知道基线风险和人群规模。",
+      "startMs": 357380,
+      "endMs": 364000,
+      "en": "Each extra 50 grams of processed meat per day increases your relative risk of cancer by 18%.",
+      "zh": "每天额外食用50克加工肉，会使患癌相对风险增加18%。",
+      "note": "这是视频所述加工肉与结直肠癌的相对风险估计，不表示任何癌症的个体绝对概率增加18个百分点。",
       "vocabs": [
         {
-          "word": "A relative risk estimate",
-          "meaning": "一项相对风险估计",
-          "example": "A relative risk estimate appears next to the baseline figure."
+          "word": "each extra",
+          "meaning": "每额外的",
+          "example": "Each extra hour changes the total."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 277800,
-      "endMs": 282240,
-      "en": "That is why we should look at how these studies were conducted.",
-      "zh": "所以，我们还要看这些研究是怎么做的。",
-      "note": "how 引导间接问句，被动结构强调研究方法而非执行者。",
+      "startMs": 364240,
+      "endMs": 371200,
+      "en": "When it comes to cancer risk, processed meat is now in the same category as plutonium, asbestos and smoking.",
+      "zh": "就癌症风险而言，加工肉与钚、石棉和吸烟被划入同一类别。",
+      "note": "same category 指有关致癌证据的类别，不代表危险程度相同；原片下一句专门澄清。",
       "vocabs": [
         {
-          "word": "how these studies were conducted",
-          "meaning": "这些研究是怎样开展的",
-          "example": "The appendix explains how these studies were conducted."
+          "word": "same category",
+          "meaning": "同一类别",
+          "example": "Two items can belong to the same category without being identical."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 282240,
-      "endMs": 285680,
-      "en": "A big challenge is working out whether an association is causal.",
-      "zh": "其中一个大难题，是判断所见关联是否真有因果关系。",
-      "note": "whether 引出有或没有的判断；causal 表示一个因素确实带来另一个结果。",
+      "startMs": 371980,
+      "endMs": 379900,
+      "en": "The WHO highlights that its research is only about the question of whether or not something causes cancer and not to what extent.",
+      "zh": "世卫组织强调，其研究只关注某物是否致癌，而不是致癌程度有多大。",
+      "note": "whether or not 是是否；to what extent 表程度，区别于分类依据。",
       "vocabs": [
         {
-          "word": "whether an association is causal",
-          "meaning": "某种关联是否具有因果关系",
-          "example": "The review asks whether an association is causal."
+          "word": "to what extent",
+          "meaning": "达到什么程度",
+          "example": "The study asks to what extent the variables are related."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 285680,
-      "endMs": 290599,
-      "en": "Researchers use several types of studies, including cohorts and case-control studies.",
-      "zh": "研究人员会采用不同类型的研究，比如队列研究和病例对照研究。",
-      "note": "cohort 指一组被共同观察的人；case-control 指按有无相关状况划分组别再比较。",
+      "startMs": 380880,
+      "endMs": 387740,
+      "en": "But processed meat may also significantly increase the chance of suffering from diabetes, strokes and coronary heart diseases.",
+      "zh": "但加工肉也可能显著增加患糖尿病、中风及冠心病的可能性。",
+      "note": "may 表可能；这是原片研究概述，不是个体疾病预测。",
       "vocabs": [
         {
-          "word": "cohorts and case-control studies",
-          "meaning": "队列和病例对照研究",
-          "example": "The methods course covers cohorts and case-control studies."
+          "word": "coronary heart diseases",
+          "meaning": "冠心病",
+          "example": "The study discusses coronary heart diseases."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 290599,
-      "endMs": 294799,
-      "en": "Cohort studies often track what people eat and what happens to their health over time.",
-      "zh": "队列研究往往长期追踪人们吃些什么，以及他们的健康状况怎样变化。",
-      "note": "over 加时间表示一段持续过程，不只是某次单独测量。",
+      "startMs": 388920,
+      "endMs": 393340,
+      "en": "It also makes a difference what sort of life our meat lived when it was still part of a living being.",
+      "zh": "我们所吃的肉在还是活体的一部分时经历过怎样的生活，也会产生影响。",
+      "note": "make a difference 表产生影响；our meat lived 是拟人化表达。",
       "vocabs": [
         {
-          "word": "over time",
-          "meaning": "随着时间推移",
-          "example": "The table shows how the results changed over time."
+          "word": "makes a difference",
+          "meaning": "产生影响",
+          "example": "The context makes a difference."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 294799,
-      "endMs": 299659,
-      "en": "Case-control studies compare people with and without a condition and look at earlier differences in exposure.",
-      "zh": "病例对照研究比较有某种状况和没有这种状况的人，再回看他们过去的暴露是否不同。",
-      "note": "exposure 在研究中泛指接触了什么或接触多少，不只指有害因素。",
+      "startMs": 394140,
+      "endMs": 401480,
+      "en": "It's common to feed large amounts of antibiotics to livestock in order to prevent diseases which can spread antibiotic resistance.",
+      "zh": "当时，给牲畜使用大量抗生素预防疾病很常见，而这可能促使抗生素耐药性传播。",
+      "note": "livestock 指家畜；原片谈畜牧业耐药性风险，实际管理规范会因时代和地域而异。",
       "vocabs": [
         {
-          "word": "earlier differences in exposure",
-          "meaning": "先前暴露情况的差异",
-          "example": "The worksheet asks readers to compare earlier differences in exposure."
+          "word": "antibiotic resistance",
+          "meaning": "抗生素耐药性",
+          "example": "Antibiotic resistance is a public health concern."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 299659,
-      "endMs": 303759,
-      "en": "Both approaches can be affected by differences between groups apart from their meat intake.",
-      "zh": "这两类研究的结果，都可能受到肉类摄入量以外的组间差异影响。",
-      "note": "apart from 在此意为“除了”；这些额外差异会增加解释关联的难度。",
+      "startMs": 402760,
+      "endMs": 410340,
+      "en": "Combined, a high consumption of both red and processed meat could increase your chance of premature death by up to 29%.",
+      "zh": "综合而言，大量食用红肉和加工肉可能使早逝的概率增加高达29%。",
+      "note": "could 与 up to 表研究估算的条件和上限；相对风险不是个人绝对死亡概率。",
       "vocabs": [
         {
-          "word": "apart from their meat intake",
-          "meaning": "除肉类摄入量之外",
-          "example": "The groups differed in several ways apart from their meat intake."
+          "word": "premature death",
+          "meaning": "早逝",
+          "example": "The research examines factors associated with premature death."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 303759,
-      "endMs": 308680,
-      "en": "For example, people who eat different amounts of meat can differ in",
-      "zh": "比如，肉类摄入量不同的人，可能也有不同的",
-      "note": "amounts of 可描述不同数量；后面的 differ in 还要接下一条的比较项目。",
+      "startMs": 411160,
+      "endMs": 416240,
+      "en": "This means if your chance of dying is 3% this year, it's now 4%.",
+      "zh": "这意味着如果你今年死亡的概率原为3%，现在就约为4%。",
+      "note": "举例：3%×1.29=3.87%，约4%；这是数学示意，不是对观众今年死亡概率的估计。",
       "vocabs": [
         {
-          "word": "eat different amounts of meat",
-          "meaning": "吃的肉量不同",
-          "example": "The survey included people who eat different amounts of meat."
+          "word": "chance",
+          "meaning": "概率，可能性",
+          "example": "The chance depends on the starting assumptions."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 308680,
-      "endMs": 311450,
-      "en": "smoking, activity or other foods they eat.",
-      "zh": "吸烟习惯、活动量，或也会吃不同的其他食物。",
-      "note": "they eat 修饰 other foods；列出这些差异是为了说明可能的混杂因素，不是归因结论。",
+      "startMs": 417020,
+      "endMs": 422460,
+      "en": "This might not sound like a lot, but tiny percentages have a huge impact on societies of millions.",
+      "zh": "这听起来可能不多，但对于数百万人组成的社会，微小百分比也会产生巨大影响。",
+      "note": "tiny 与 huge 对比个体比例与大群体结果。",
       "vocabs": [
         {
-          "word": "other foods they eat",
-          "meaning": "他们吃的其他食物",
-          "example": "The interviewer asked about other foods they eat during the week."
+          "word": "tiny",
+          "meaning": "极小的",
+          "example": "A tiny change can affect the total."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 311450,
-      "endMs": 315280,
-      "en": "Other differences can include income, physical activity or access to healthcare.",
-      "zh": "其他差别还可能包括收入、身体活动量或获得医疗服务的机会。",
-      "note": "access to 指能否获得或使用某项服务；这里举例说明研究对象之间可能还有饮食之外的差别。",
+      "startMs": 423100,
+      "endMs": 426300,
+      "en": "They also seem harmless until they affect you.",
+      "zh": "而且，在影响到你之前，它们似乎也都无关紧要。",
+      "note": "until 表直到；they 回指风险百分比。",
       "vocabs": [
         {
-          "word": "access to healthcare",
-          "meaning": "获得医疗服务的机会；医疗服务的可及性",
-          "example": "The report looks at factors that affect access to healthcare."
+          "word": "harmless",
+          "meaning": "无害的",
+          "example": "The difference seemed harmless at first."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 315280,
-      "endMs": 321040,
-      "en": "Studies try to account for those differences, but they cannot always remove their effects.",
-      "zh": "研究会尽量把这些差别考虑进去，但不一定能完全排除它们的影响。",
-      "note": "account for 在这里指分析时考虑某因素，不是只解释它为什么存在，也不保证能完全消除影响。",
+      "startMs": 427400,
+      "endMs": 430040,
+      "en": "To blame meat alone for bad health would be wrong, though.",
+      "zh": "不过，仅仅把健康不佳归咎于肉类是不对的。",
+      "note": "blame A for B 表因 B 归咎于 A；作者强调多因素。",
       "vocabs": [
         {
-          "word": "account for those differences",
-          "meaning": "考虑这些差别；把差别纳入分析",
-          "example": "The ticket comparison needs to account for those differences in travel time."
+          "word": "blame",
+          "meaning": "归咎于",
+          "example": "It is wrong to blame one factor alone."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 321040,
-      "endMs": 328480,
-      "en": "For processed meat, the evidence for colorectal cancer is stronger than for unprocessed red meat.",
-      "zh": "就结直肠癌而言，加工肉的相关证据比未经加工的红肉更强。",
-      "note": "evidence 通常不可数；stronger 比较证据强度，不能单由这句推断实际风险的大小。",
+      "startMs": 430680,
+      "endMs": 438820,
+      "en": "There is no evidence that the very essence of meat has any negative effect beyond its high fat content, and even this point is highly contentious.",
+      "zh": "没有证据表明，肉类本质本身在高脂肪含量之外还具有任何负面影响，甚至这一点也存在很大争议。",
+      "note": "beyond 表超出；此处是2019年视频作者对证据的概括，并不否定前述加工、摄入及具体风险研究。",
       "vocabs": [
         {
-          "word": "the evidence for colorectal cancer",
-          "meaning": "有关结直肠癌的证据",
-          "example": "The review has a section titled “the evidence for colorectal cancer.”"
+          "word": "contentious",
+          "meaning": "有争议的",
+          "example": "The interpretation remains contentious."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 328480,
-      "endMs": 333780,
-      "en": "Processed meat has been altered for preservation or flavour, for example by curing, smoking or salting.",
-      "zh": "加工肉是为了保存或调味而经过处理的肉类，例如通过腌制、烟熏或盐渍处理。",
-      "note": "for 引出用途；flavour 为英式拼写，美式写 flavor。",
+      "startMs": 439900,
+      "endMs": 445060,
+      "en": "Just like with many other pleasures in life, sometimes too much of a good thing is harmful.",
+      "zh": "就像生活中许多其他乐趣一样，有时好东西过量也会有害。",
+      "note": "too much of a good thing 是强调过量反而不利的习语。",
       "vocabs": [
         {
-          "word": "for preservation or flavour",
-          "meaning": "为了保存或调味",
-          "example": "The book explains why herbs were used for preservation or flavour in different dishes."
+          "word": "too much of a good thing",
+          "meaning": "好东西过量",
+          "example": "Too much of a good thing can be harmful."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 333780,
-      "endMs": 339260,
-      "en": "Examples include many types of bacon, ham, salami, sausage and hot dogs.",
-      "zh": "例如，许多培根、火腿、萨拉米香肠、香肠和热狗都属于加工肉。",
-      "note": "include 列举集合里的一些成员，不等于给出完整清单；many types 表示具体取决于制品类型。",
+      "startMs": 445720,
+      "endMs": 450700,
+      "en": "Most public health agencies suggest cutting meat consumption to 500 grams a week,",
+      "zh": "大多数公共卫生机构建议将肉类摄入量降到每周500克，",
+      "note": "cut...to 表降至目标数量；原视频2019年的概括，非当前普遍适用的个人饮食处方。",
       "vocabs": [
         {
-          "word": "Examples include",
-          "meaning": "例子包括……；例如有……",
-          "example": "Examples include short stories, poems, and letters."
+          "word": "consumption",
+          "meaning": "消费，摄入量",
+          "example": "The survey tracks food consumption."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 339260,
-      "endMs": 344539,
-      "en": "Researchers have examined several possible explanations for the link with cancer,",
-      "zh": "研究人员考察过几种可能解释肉类与癌症关联的说法，",
-      "note": "possible 限定这些还只是可能；link 表示所讨论的关联，不代表一个解释已被证明。",
+      "startMs": 451160,
+      "endMs": 454520,
+      "en": "while studies suggest cutting down processed meat as much as possible.",
+      "zh": "另一些研究建议尽可能减少加工肉的摄入。",
+      "note": "while 可连接补充或对比观点；cut down 表减少。",
       "vocabs": [
         {
-          "word": "several possible explanations",
-          "meaning": "几种可能的解释",
-          "example": "The historian considered several possible explanations for the missing page."
+          "word": "cutting down",
+          "meaning": "减少",
+          "example": "The program focuses on cutting down waste."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 344539,
-      "endMs": 351219,
-      "en": "but assessing the evidence is not the same as blaming a single ingredient.",
-      "zh": "但评估证据，不等于把责任归给某一种配料。",
-      "note": "blame 指归责；is not the same as 明确区分评估证据和断认单一成因。",
+      "startMs": 455540,
+      "endMs": 460000,
+      "en": "So if you feast on meat no more than once or twice a week, you should be good.",
+      "zh": "所以，如果你每周吃肉大餐不超过一两次，应该就没太大问题。",
+      "note": "feast on 指大吃、享用；原作者的概括不能代替根据份量、总体饮食和个人状况作判断。",
       "vocabs": [
         {
-          "word": "blaming a single ingredient",
-          "meaning": "把原因归咎于单一配料",
-          "example": "The baker warned us against blaming a single ingredient for every failed loaf."
+          "word": "feast on",
+          "meaning": "大吃，享用",
+          "example": "The guests feasted on a variety of dishes."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 351219,
-      "endMs": 355659,
-      "en": "[Health clarification] IARC concluded that eating processed meat can cause colorectal cancer.",
-      "zh": "【健康说明】国际癌症研究机构（IARC）的结论是，食用加工肉可导致结直肠癌。",
-      "note": "conclude that 后接论证所得的结论；这里准确归因于 IARC 的证据评估，不等于每个食用者必然患病。",
+      "startMs": 460740,
+      "endMs": 464780,
+      "en": "For most people, this already means a drastic change in their diets, though.",
+      "zh": "不过，对大多数人而言，这已经意味着饮食习惯的剧烈变化。",
+      "note": "drastic change 表显著或剧烈改变；句尾 though 转折。",
       "vocabs": [
         {
-          "word": "IARC concluded that",
-          "meaning": "国际癌症研究机构得出结论说……",
-          "example": "The news summary explains what IARC concluded that year."
+          "word": "drastic change",
+          "meaning": "剧烈变化",
+          "example": "The new plan requires a drastic change."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 355659,
-      "endMs": 361660,
-      "en": "Its analysis estimated that 50 grams of processed meat eaten daily was associated with roughly",
-      "zh": "在该机构分析的资料中，每日食用 50 克加工肉与",
-      "note": "be associated with 常用于统计关联；这里的用量是研究比较口径，不是个人饮食建议。",
+      "startMs": 464780,
+      "endMs": 470260,
+      "en": "The average American consumes around almost 1,600 grams of meat a week,",
+      "zh": "美国人平均每周食用将近1,600克肉类，",
+      "note": "around almost 是口语中的近似表述；数字保留2019年视频所述统计。",
       "vocabs": [
         {
-          "word": "was associated with",
-          "meaning": "与……存在关联",
-          "example": "Longer daylight was associated with more visitors to the park."
+          "word": "average",
+          "meaning": "平均的",
+          "example": "The report gives an average value."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 361660,
-      "endMs": 367460,
-      "en": "an 18 percent higher relative risk of colorectal cancer, not an increase of 18 percentage points.",
-      "zh": "结直肠癌相对风险约高 18% 有关，并不是说风险增加了 18 个百分点。",
-      "note": "relative risk 以基线风险作参照；高 18% 是乘以 1.18，不是在原有百分比上直接加 18 个百分点。",
+      "startMs": 471120,
+      "endMs": 476980,
+      "en": "the average German 1,100 grams a week, and many of us eat much, much more.",
+      "zh": "德国人平均每周食用1,100克，而我们中很多人吃得远远更多。",
+      "note": "the average German 后省略 consumes；重复 much 加强程度。",
       "vocabs": [
         {
-          "word": "higher relative risk",
-          "meaning": "较高的相对风险",
-          "example": "The report distinguishes higher relative risk from a large absolute change."
+          "word": "much, much more",
+          "meaning": "远远更多",
+          "example": "The second task will take much, much more time."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 367460,
-      "endMs": 375180,
-      "en": "IARC’s Group 1 means the evidence that it can cause cancer is strong.",
-      "zh": "IARC 的第 1 类，表示能致癌这一判断有很强的证据支持。",
-      "note": "that 从句交代 evidence 的内容；第 1 类说的是证据强度，不是致癌危险大小的级别。",
+      "startMs": 477300,
+      "endMs": 482000,
+      "en": "If you're not really sure, make a small note whenever you eat meat for a week or two.",
+      "zh": "如果你不太确定，可以用一两周的时间，每次吃肉时都做个简短记录。",
+      "note": "whenever 表每当；make a note 表记录。",
       "vocabs": [
         {
-          "word": "the evidence that it can cause cancer",
-          "meaning": "它有致癌性的证据",
-          "example": "The article discusses the evidence that it can cause cancer without comparing the size of the risks."
+          "word": "make a small note",
+          "meaning": "做个小记录",
+          "example": "Make a small note of each observation."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 375180,
-      "endMs": 380960,
-      "en": "It does not say that different agents in that group have the same level of risk.",
-      "zh": "这并不表示划进这一类的不同因素风险都一样大。",
-      "note": "the same level of 用于比较程度；有同等级的因果证据，不等同于不同因素带来同量风险。",
+      "startMs": 482440,
+      "endMs": 484740,
+      "en": "You'll be surprised how much it really is.",
+      "zh": "你会惊讶于实际吃下的数量。",
+      "note": "be surprised how much 隐含对数量的疑问和惊讶。",
       "vocabs": [
         {
-          "word": "the same level of risk",
-          "meaning": "同等程度的风险；风险水平相同",
-          "example": "The two routes do not carry the same level of risk in winter."
+          "word": "surprised",
+          "meaning": "惊讶的",
+          "example": "She was surprised by the result."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 380960,
-      "endMs": 385900,
-      "en": "Some studies also report associations with other conditions, such as type 2 diabetes and cardiovascular disease,",
-      "zh": "还有些研究报告了它与 2 型糖尿病、心血管疾病等其他健康问题的关联，",
-      "note": "association 指资料中观察到的关系；report associations with 不表示证实单向因果。",
+      "startMs": 485460,
+      "endMs": 489640,
+      "en": "So most people watching this video would benefit from cutting down on meat.",
+      "zh": "所以，大多数观看这个视频的人，减少肉类摄入都会获益。",
+      "note": "benefit from 表从……中获益；would 是原作者的概括性判断，非针对个人。",
       "vocabs": [
         {
-          "word": "report associations with",
-          "meaning": "报告与……的关联",
-          "example": "Several surveys report associations with the age of the buildings."
+          "word": "benefit from",
+          "meaning": "受益于",
+          "example": "Readers benefit from clear explanations."
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 385900,
-      "endMs": 390900,
-      "en": "but the evidence and magnitude differ by outcome.",
-      "zh": "不过，证据强度和影响幅度会随健康结局而不同。",
-      "note": "by 指按哪种结果来划分；magnitude 是影响幅度，和证据的可靠程度是两回事。",
+      "startMs": 490620,
+      "endMs": 496660,
+      "en": "Aside from health concerns, there's still the fact that the meat industry is one of the largest contributors to climate change",
+      "zh": "除了健康方面的担忧，还有一个事实是肉类生产产业是气候变化的重要贡献来源之一，",
+      "note": "aside from 表除……之外；contributors 指造成某结果的因素。",
       "vocabs": [
         {
-          "word": "differ by outcome",
-          "meaning": "因所考察的结果而异",
-          "example": "The results differ by outcome in the final table."
+          "word": "contributors",
+          "meaning": "贡献因素",
+          "example": "The study identifies contributors to emissions."
         }
       ]
     },
     {
       "id": 82,
-      "startMs": 390900,
-      "endMs": 395099,
-      "en": "How animals are raised can raise separate public-health issues.",
-      "zh": "动物的养殖方式，还可能带来另一类公共卫生问题。",
-      "note": "public-health 作名词前的复合定语；这里说的是面向群体的另类风险，不是某个人的健康结论。",
+      "startMs": 496660,
+      "endMs": 503220,
+      "en": "and has reached a scale where it's impossible to deliver millions of tons of meat and still treat animals with dignity.",
+      "zh": "而且它的规模已达到难以在供应数百万吨肉类的同时仍有尊严地对待动物的程度。",
+      "note": "a scale where 表规模达到某种条件；with dignity 涉及动物福利评价。",
       "vocabs": [
         {
-          "word": "public-health issues",
-          "meaning": "公共卫生问题",
-          "example": "The seminar brings together speakers on several public-health issues."
+          "word": "dignity",
+          "meaning": "尊严",
+          "example": "The discussion emphasizes dignity."
         }
       ]
     },
     {
       "id": 83,
-      "startMs": 395140,
-      "endMs": 400100,
-      "en": "Overuse of antibiotics in livestock can contribute to antimicrobial resistance.",
-      "zh": "畜牧业中过度使用抗生素，可能助长抗微生物药物耐药性。",
-      "note": "overuse 指过度使用；can contribute to 表示可能是成因之一，而不是唯一原因。",
+      "startMs": 503620,
+      "endMs": 506920,
+      "en": "We've already discussed that in detail in another video.",
+      "zh": "我们已经在另一个视频中详细讨论过这个问题。",
+      "note": "in detail 表详尽地；that 回指环境和动物福利。",
       "vocabs": [
         {
-          "word": "Overuse of antibiotics in livestock",
-          "meaning": "畜牧业中过度使用抗生素",
-          "example": "The report includes a short section on overuse of antibiotics in livestock."
+          "word": "in detail",
+          "meaning": "详细地",
+          "example": "The report explains the issue in detail."
         }
       ]
     },
     {
       "id": 84,
-      "startMs": 400100,
-      "endMs": 407100,
-      "en": "Studies linking high meat intake with earlier death report associations at a population level.",
-      "zh": "将高肉类摄入和较早死亡联系起来的研究，报告的是人群层面上的关联。",
-      "note": "population level 强调统计对象是一组人；观察到的关联不能直接变成对某个人的预测。",
+      "startMs": 507100,
+      "endMs": 516440,
+      "en": "All in all, in moderation, meat is not unhealthy and you don't need to become vegetarian overnight to have a real impact on your health and the planet.",
+      "zh": "总的来说，在适量食用的情况下，肉类并非不健康，而且你不必一夜之间变成素食者，才能对健康和地球产生实际影响。",
+      "note": "in moderation 表适度；overnight 比喻在极短时间内。是原片总结的一般观点。",
       "vocabs": [
         {
-          "word": "at a population level",
-          "meaning": "在人群层面；以整体人群而言",
-          "example": "The survey reports its findings at a population level."
+          "word": "in moderation",
+          "meaning": "适度地",
+          "example": "The phrase in moderation means avoiding excess."
         }
       ]
     },
     {
       "id": 85,
-      "startMs": 407100,
-      "endMs": 414140,
-      "en": "The figures vary and cannot tell an individual their exact chance of dying.",
-      "zh": "不同研究的数字并不相同，也不能告诉一个人其确切的死亡风险。",
-      "note": "figures 在这里是统计数值，不是图片或人物；vary 说明不能把某一项估计当作固定且普遍的答案。",
+      "startMs": 517040,
+      "endMs": 522340,
+      "en": "But your lifestyle choices do matter, for yourself and for others.",
+      "zh": "但你的生活方式选择确实重要，无论对你自己还是对其他人。",
+      "note": "do matter 用助动词加强语气；结尾从个人影响扩展到他人。",
       "vocabs": [
         {
-          "word": "The figures vary",
-          "meaning": "数字不一；各项数值有所变化",
-          "example": "The figures vary depending on which survey year you choose."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 414140,
-      "endMs": 420180,
-      "en": "For example, an 18 percent relative increase from a hypothetical 1 percent baseline",
-      "zh": "举个假设的例子：如果基线风险设为 1%，相对增加 18%，",
-      "note": "hypothetical 表示为演示而设的数字；1% 不是片中对真实人群或个人作出的风险预测。",
-      "vocabs": [
-        {
-          "word": "a hypothetical 1 percent baseline",
-          "meaning": "假设为百分之一的基线",
-          "example": "The teacher used a hypothetical 1 percent baseline to illustrate the calculation."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 420180,
-      "endMs": 426260,
-      "en": "would be about 1.18 percent, an absolute increase of 0.18 percentage points.",
-      "zh": "结果约为 1.18%，也就是绝对增加 0.18 个百分点。",
-      "note": "absolute increase 用新旧百分比直接相减来算，单位是百分点；本例只用于展示相对风险和绝对风险的区别。",
-      "vocabs": [
-        {
-          "word": "an absolute increase of",
-          "meaning": "绝对增加了……；相差……",
-          "example": "The new total shows an absolute increase of two percentage points."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 426260,
-      "endMs": 432100,
-      "en": "Meat is one part of an entire eating pattern.",
-      "zh": "肉类只是整体饮食模式中的一部分。",
-      "note": "eating pattern 指平时怎样组合各种食物，而不只是某一餐吃了什么；entire 强调整体背景。",
-      "vocabs": [
-        {
-          "word": "an entire eating pattern",
-          "meaning": "整个饮食模式",
-          "example": "A single meal does not describe an entire eating pattern."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 432100,
-      "endMs": 437100,
-      "en": "Different kinds of meat and different ways of eating them have different effects and trade-offs.",
-      "zh": "不同种类的肉、不同的吃法，带来的影响和取舍也不一样。",
-      "note": "trade-off 指一方面改变伴随另一方面代价或收益；这里提醒不能把所有肉类合成一个结论。",
-      "vocabs": [
-        {
-          "word": "different effects and trade-offs",
-          "meaning": "不同的影响与取舍",
-          "example": "The two schedules offer different effects and trade-offs."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 437100,
-      "endMs": 443260,
-      "en": "Amount and frequency matter,",
-      "zh": "吃多少、多久吃一次，都会影响结果。",
-      "note": "amount 是每次或一段时间内的量；frequency 是发生的频密程度，两者不能互相替代。",
-      "vocabs": [
-        {
-          "word": "Amount and frequency",
-          "meaning": "摄入量和频率",
-          "example": "Amount and frequency are measured separately on the form."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 443260,
-      "endMs": 449180,
-      "en": "but there is no universal cutoff where every kind of meat suddenly becomes harmful or safe.",
-      "zh": "但没有一条普适界线，可以说所有种类的肉到了那里就突然有害，或突然安全。",
-      "note": "cutoff 是划线区分的点；没有统一界线不意味着所有摄入量的风险相等。",
-      "vocabs": [
-        {
-          "word": "no universal cutoff",
-          "meaning": "没有普适的分界点；没有统一阈值",
-          "example": "There is no universal cutoff for deciding when a tour is too long."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 449180,
-      "endMs": 454260,
-      "en": "Many evidence-based guidelines suggest limiting processed meat and moderating red meat.",
-      "zh": "影片提到，许多以证据为基础的指南建议限制加工肉摄入，并适度控制红肉摄入。",
-      "note": "evidence-based 作复合定语，强调依据证据制订；此处是转述片中的指南概括，不是给个体开处方。",
-      "vocabs": [
-        {
-          "word": "evidence-based guidelines",
-          "meaning": "以证据为基础的指南",
-          "example": "The committee reviews evidence-based guidelines before revising its summary."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 454260,
-      "endMs": 461540,
-      "en": "What replaces them in the diet also matters.",
-      "zh": "在饮食中用什么来代替它们，也很重要。",
-      "note": "what replaces … 是作主语的名词性从句；them 回指上一条的加工肉和红肉。",
-      "vocabs": [
-        {
-          "word": "What replaces them in the diet",
-          "meaning": "饮食中用什么来替代它们",
-          "example": "What replaces them in the diet is the subject of the next chart."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 461540,
-      "endMs": 464740,
-      "en": "For many people, changing an established eating pattern takes time.",
-      "zh": "对很多人来说，改变已经形成的饮食习惯需要时间。",
-      "note": "established 表示已经稳定存在；For many people 并不把这种经历说成人人都一样。",
-      "vocabs": [
-        {
-          "word": "an established eating pattern",
-          "meaning": "已经形成的饮食模式",
-          "example": "The interview describes how an established eating pattern can change after a move."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 465000,
-      "endMs": 471000,
-      "en": "The 2019 film illustrated how much meat may be consumed in places such as the United States.",
-      "zh": "2019 年的原片以美国等地为例，说明人们可能会吃多少肉。",
-      "note": "such as 用来举例而非列出全部对象；这里回顾 2019 年影片的例子，不代表当前数据。",
-      "vocabs": [
-        {
-          "word": "in places such as the United States",
-          "meaning": "在美国这样的地方",
-          "example": "The exhibit describes street markets in places such as the United States."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 471000,
-      "endMs": 474000,
-      "en": "National estimates differ, and figures for food supply are not always the same as what people eat.",
-      "zh": "各国的估算不尽相同，食物供应量也不总等于实际吃下的量。",
-      "note": "figures 在这里指统计数字；food supply 表示供应端数量，不能直接当成个人摄入量。",
-      "vocabs": [
-        {
-          "word": "figures for food supply",
-          "meaning": "食物供应量数据",
-          "example": "The report lists figures for food supply separately from survey results."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 474000,
-      "endMs": 477000,
-      "en": "People within the same country can also eat very different amounts.",
-      "zh": "即使在同一个国家，不同人吃的量也可能相差很大。",
-      "note": "within 强调在同一范围内；句子提醒全国数据不能代表每一个人。",
-      "vocabs": [
-        {
-          "word": "within the same country",
-          "meaning": "在同一个国家内部",
-          "example": "Regional recipes can vary within the same country."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 477000,
-      "endMs": 482000,
-      "en": "Keeping a simple food record for a short time is one way to notice what a person usually eats.",
-      "zh": "短时间做一份简单的饮食记录，是了解自己平时吃什么的一种方法。",
-      "note": "one way 强调这只是可选方式之一；for a short time 表示一段不指定长度的时间。",
-      "vocabs": [
-        {
-          "word": "one way to notice",
-          "meaning": "留意……的一种方法",
-          "example": "Taking a walk is one way to notice how the neighborhood has changed."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 482000,
-      "endMs": 485000,
-      "en": "What we remember eating is not always what we actually ate.",
-      "zh": "我们记得自己吃了什么，不总是和实际吃过的一样。",
-      "note": "actually 强调真正发生的事；两个 what 从句将记忆和实际情况作对比。",
-      "vocabs": [
-        {
-          "word": "what we actually ate",
-          "meaning": "我们实际吃过的东西",
-          "example": "The old menu reminded us of what we actually ate during the trip."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 485000,
-      "endMs": 490000,
-      "en": "Whether a change would benefit someone depends on their existing eating pattern and what they would eat instead.",
-      "zh": "改变饮食是否对一个人有益，取决于原来怎么吃，以及改了之后用什么替代。",
-      "note": "depend on 引出决定结果的条件；eating pattern 指习惯性的整体搭配，不只是某一餐。",
-      "vocabs": [
-        {
-          "word": "depends on their existing eating pattern",
-          "meaning": "取决于他们现在的饮食方式",
-          "example": "The survey asks how meal timing depends on their existing eating pattern."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 490000,
-      "endMs": 496000,
-      "en": "Livestock production contributes to greenhouse gas emissions, with impacts that vary by animal and production system.",
-      "zh": "畜牧生产会产生温室气体排放，具体影响随所养动物和生产方式而变。",
-      "note": "vary by 指以某种分类为条件而变化，不表示所有肉类生产具有相同排放。",
-      "vocabs": [
-        {
-          "word": "vary by animal and production system",
-          "meaning": "因动物种类和生产方式而异",
-          "example": "The figures vary by animal and production system in the comparison."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 496000,
-      "endMs": 503000,
-      "en": "Animal welfare is a separate concern, and conditions differ between production systems.",
-      "zh": "动物福利是另一个独立问题，不同生产体系的饲养条件也不同。",
-      "note": "separate 强调这项指标应独立考虑；具体动物福利条件随生产和当地情形而不同，不能从排放判断。",
-      "vocabs": [
-        {
-          "word": "a separate concern",
-          "meaning": "需要另行考量的问题",
-          "example": "Accessibility is a separate concern from the price of admission."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 503000,
-      "endMs": 507000,
-      "en": "A different video discusses some of these issues in more detail.",
-      "zh": "这些问题中的一部分，会在另一支视频里讲得更详细。",
-      "note": "in more detail 描述讨论的深入程度；这里只转述原片的内容预告。",
-      "vocabs": [
-        {
-          "word": "in more detail",
-          "meaning": "更详细地",
-          "example": "The next chapter explains the process in more detail."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 507000,
-      "endMs": 511000,
-      "en": "Meat can fit into some balanced diets,",
-      "zh": "在一些均衡的饮食中，肉类可以是其中一部分。",
-      "note": "fit into 在这里不是放进容器，而是与整体搭配相容；can 和 some 保留个体差异。",
-      "vocabs": [
-        {
-          "word": "can fit into",
-          "meaning": "可以纳入；可以成为一部分",
-          "example": "A short walk can fit into a busy afternoon."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 511000,
-      "endMs": 517000,
-      "en": "but the type, amount and wider pattern matter more than calling all meat healthy or unhealthy.",
-      "zh": "不过，比起把所有肉类一概说成健康或不健康，种类、分量和整体饮食搭配更重要。",
-      "note": "三个名词并列强调判断的多个维度；wider pattern 指整体饮食，而不是给单种食物贴标签。",
-      "vocabs": [
-        {
-          "word": "the type, amount and wider pattern",
-          "meaning": "种类、分量与更广泛的模式",
-          "example": "The survey records the type, amount and wider pattern of travel."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 517000,
-      "endMs": 523000,
-      "en": "Food choices can matter for both health and the environment.",
-      "zh": "食物选择可能同时影响健康和环境。",
-      "note": "matter for 表示与某结果相关；both A and B 并列两个方面，并不构成个体饮食建议。",
-      "vocabs": [
-        {
-          "word": "matter for both health and the environment",
-          "meaning": "对健康和环境都重要",
-          "example": "The panel discussed decisions that matter for both health and the environment."
+          "word": "matter",
+          "meaning": "重要，有关系",
+          "example": "Small decisions do matter."
         }
       ]
     }
