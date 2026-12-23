@@ -6,1381 +6,1186 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6080,
-      "en": "Human existence can feel scary and confusing. Long before modern science,",
-      "zh": "作为人活在世上，有时会觉得害怕又迷茫。早在现代科学出现以前，",
-      "note": "long 修饰 before，拉长时间距离；短语本身不给出具体年代。",
+      "startMs": 640,
+      "endMs": 3460,
+      "en": "Human existence is scary and confusing.",
+      "zh": "人类的存在既令人害怕又令人困惑。",
+      "note": "existence 指存在本身，开场设置哲学思考的语气。",
       "vocabs": [
         {
-          "word": "Long before modern science",
-          "meaning": "远在现代科学之前",
-          "example": "Long before modern science, people kept careful records of the seasons."
+          "word": "existence",
+          "meaning": "存在",
+          "example": "The question concerns human existence."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 6080,
-      "endMs": 10560,
-      "en": "our ancestors encountered a world filled with other beings.",
-      "zh": "我们的祖先面对的是一个到处都有其他生灵的世界。",
-      "note": "filled with 作后置定语，省略了 which was；being 在这里指生灵。",
+      "startMs": 4200,
+      "endMs": 8740,
+      "en": "A few hundred thousand years ago we became conscious and found ourselves in a strange place.",
+      "zh": "几十万年前，我们产生了意识，发现自己置身于一个陌生的地方。",
+      "note": "find oneself in 表示发现自己处于某种境地；人类意识的起源时间并非精确可知。",
       "vocabs": [
         {
-          "word": "a world filled with other beings",
-          "meaning": "一个充满其他生灵的世界",
-          "example": "The novel opens in a world filled with other beings."
+          "word": "conscious",
+          "meaning": "有意识的",
+          "example": "She remained conscious during the event."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 10560,
-      "endMs": 16160,
-      "en": "We could eat some, some could eat us. There was liquid stuff we could",
-      "zh": "有些生灵我们能吃，有些却能吃掉我们。还有液体可以",
-      "note": "第二个 some 的范围从上文取得；could 在这里指可能性，前后对调宾语形成叙述反差。",
+      "startMs": 9420,
+      "endMs": 13540,
+      "en": "It was filled with other beings. We could eat some, some could eat us.",
+      "zh": "这里有许多其他生物。有些我们可以吃，有些则会吃掉我们。",
+      "note": "some 同时指前面提及的其他生物。",
       "vocabs": [
         {
-          "word": "some could eat us",
-          "meaning": "有些能吃掉我们",
-          "example": "We found a pile of spare keys, and some could open the side door."
+          "word": "beings",
+          "meaning": "生物；存在者",
+          "example": "The story features imaginary beings."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 16160,
-      "endMs": 20699,
-      "en": "drink, things we could use to make more things. The daytime sky had a",
-      "zh": "喝，有些东西还能拿来做出更多东西。白天的天空中有个",
-      "note": "we could use 修饰前面的 things，省略了关系词 that；to make 说明用途。",
+      "startMs": 14740,
+      "endMs": 18820,
+      "en": "There was liquid stuff we could drink, things we could use to make more things.",
+      "zh": "这里有我们可以喝的液体，也有可以用来制造更多东西的物品。",
+      "note": "两个省略关系代词的定语从句描述可利用资源。",
       "vocabs": [
         {
-          "word": "things we could use to make more things",
-          "meaning": "能拿来做更多东西的东西",
-          "example": "The box held fabrics and other things we could use to make more things."
+          "word": "liquid",
+          "meaning": "液体",
+          "example": "Water is a liquid at room temperature."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 20699,
-      "endMs": 24240,
-      "en": "tiny yellow ball that warmed our skin. The night sky was filled with lights.",
-      "zh": "黄色的小圆球，让皮肤暖乎乎的。夜空则满是光点。",
-      "note": "warm 在此作及物动词；tiny 描写从地面看起来的样子，不是天体实际尺寸。",
+      "startMs": 19620,
+      "endMs": 22520,
+      "en": "The daytime sky had a tiny yellow ball that warmed our skin.",
+      "zh": "白天的天空有个温暖我们皮肤的小黄色球体。",
+      "note": "以原始体验的视角描述太阳。",
       "vocabs": [
         {
-          "word": "warmed our skin",
-          "meaning": "让皮肤暖起来",
-          "example": "The afternoon sun warmed our skin."
+          "word": "daytime",
+          "meaning": "白天",
+          "example": "The street is busy in the daytime."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 24240,
-      "endMs": 28740,
-      "en": "It could seem as if this place had been made for us.",
-      "zh": "那时，这里可能让人觉得仿佛是专为我们造的。",
-      "note": "could 与 seem 双重标明是可能的感受；as if 补出主观印象，不是在陈述世界的来历。",
+      "startMs": 23100,
+      "endMs": 24920,
+      "en": "The night sky was filled with beautiful lights.",
+      "zh": "夜空布满美丽的光点。",
+      "note": "be filled with 表示充满。",
       "vocabs": [
         {
-          "word": "It could seem as if",
-          "meaning": "可能看起来就好像",
-          "example": "It could seem as if the empty hallway went on forever."
+          "word": "filled with",
+          "meaning": "充满",
+          "example": "The room was filled with music."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 28740,
-      "endMs": 33579,
-      "en": "Thinking that someone was watching over us could make it feel like home,",
-      "zh": "想到也许有人在守护自己，可能会让这里有家的感觉，",
-      "note": "watch over 指照料、守护，不等于盯着看；前面的 Thinking that 将整件事放在设想框架里。",
+      "startMs": 25540,
+      "endMs": 30700,
+      "en": "This place was obviously made for us. Something was watching over us. We were home.",
+      "zh": "这个地方显然是为我们而造的。有某种东西守护着我们。我们到家了。",
+      "note": "此处模拟人类早期以自身为中心的直觉，并非作者科学断言。",
       "vocabs": [
         {
-          "word": "watching over us",
-          "meaning": "照看或守护我们",
-          "example": "It felt as though someone was watching over us during the trip."
+          "word": "watching over",
+          "meaning": "守护",
+          "example": "A guardian was watching over the child."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 33579,
-      "endMs": 38540,
-      "en": "but as people learned more, their picture of the universe changed.",
-      "zh": "可随着人们了解得越来越多，他们对宇宙的想象也变了。",
-      "note": "picture 在这里指心中的图景或认识；as 引出与主句同步发生的变化。",
+      "startMs": 31400,
+      "endMs": 34080,
+      "en": "This made everything much less scary and confusing.",
+      "zh": "这让一切都不那么可怕和令人困惑了。",
+      "note": "less 加形容词比较级，表示程度降低。",
       "vocabs": [
         {
-          "word": "their picture of the universe changed",
-          "meaning": "他们对宇宙的认识变了",
-          "example": "As the historian found more records, her picture of the town changed."
+          "word": "less scary",
+          "meaning": "没那么可怕",
+          "example": "The situation seemed less scary in daylight."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 38540,
-      "endMs": 42440,
-      "en": "We learned that the twinkling lights are not shining beautifully for us, they",
-      "zh": "我们认识到，那些闪烁的光点并不是为了我们才那样美丽地闪耀；它们",
-      "note": "twinkling 指细碎的闪烁感；not … for us 否定的是「为了我们」这一目的。",
+      "startMs": 34820,
+      "endMs": 38500,
+      "en": "But the older we got, the more we learned about the world and ourselves.",
+      "zh": "但随着我们逐渐长大，我们对世界和自身的了解也越来越多。",
+      "note": "the older...the more... 表示相关变化。",
       "vocabs": [
         {
-          "word": "the twinkling lights",
-          "meaning": "闪烁的光点",
-          "example": "The twinkling lights reflected in the windows."
+          "word": "the more",
+          "meaning": "越多",
+          "example": "The more we read, the more we learn."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 42440,
-      "endMs": 46180,
-      "en": "just are. We learned that we're not at the center of what we now call the",
-      "zh": "就只是存在着。我们还知道，我们并不在如今所谓的",
-      "note": "at the center of 在此指空间位置；what we now call … 表示「我们如今称为……的东西」。",
+      "startMs": 38820,
+      "endMs": 42980,
+      "en": "We learned that the twinkling lights are not shining beautifully for us, they just are.",
+      "zh": "我们发现，那些闪烁的光并非为了我们而美丽地发亮，它们只是如此存在。",
+      "note": "they just are 省略后面的表语，强调客观存在。",
       "vocabs": [
         {
-          "word": "at the center of",
-          "meaning": "处在……的中心",
-          "example": "The fountain sits at the center of the square."
+          "word": "twinkling",
+          "meaning": "闪烁的",
+          "example": "Twinkling lights covered the tree."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 46180,
-      "endMs": 50859,
-      "en": "universe and that it is much much older than we thought. We learned that",
-      "zh": "宇宙的中心，而且宇宙比我们想象的古老得多。我们认识到，",
-      "note": "口语重复 much 加强比较级；than we thought 中省略了重复的年龄描述。",
+      "startMs": 43460,
+      "endMs": 49380,
+      "en": "We learned that we're not at the center of what we now call the universe, and that it is much, much older than we thought.",
+      "zh": "我们发现，我们并不处在如今称为宇宙的事物的中心，而它比我们想象的要古老得多。",
+      "note": "两个 that 从句并列，强调认识更新。",
       "vocabs": [
         {
-          "word": "much much older than we thought",
-          "meaning": "比我们原先想的古老得多",
-          "example": "The old station was much older than we thought."
+          "word": "at the center of",
+          "meaning": "在……的中心",
+          "example": "The fountain is at the center of the square."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 50859,
-      "endMs": 54300,
-      "en": "we're made of many little dead things which make up bigger things that are",
-      "zh": "我们由许许多多没有生命的微小事物组成，它们组合成更大的、",
-      "note": "make up 在此表示构成，不是编造；后置的 that are 连到下一条。",
+      "startMs": 50020,
+      "endMs": 55360,
+      "en": "We learned that we're made of many little dead things, which make up bigger things that are not dead for some reason,",
+      "zh": "我们发现，自己由许多不具生命的小东西组成，它们又构成一些不知为何具有生命的较大事物，",
+      "note": "dead things 是对非生命物质的通俗说法，并非指细胞都已死亡。",
       "vocabs": [
         {
-          "word": "make up bigger things",
-          "meaning": "组成更大的东西",
-          "example": "Small printed dots make up bigger things in the final image."
+          "word": "make up",
+          "meaning": "组成",
+          "example": "Small pieces make up the model."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 54300,
-      "endMs": 58020,
-      "en": "alive. We are also one brief chapter in",
-      "zh": "有生命的整体。我们也只是地球生命史中短短的一章，",
-      "note": "chapter 比喻漫长历史中的一段，并不是把演化划分成一本书的真实章节。",
+      "startMs": 55360,
+      "endMs": 60360,
+      "en": "and that we're just another temporary stage in a history going back over a billion years.",
+      "zh": "我们只是延续十多亿年历史中的又一个暂时阶段。",
+      "note": "temporary stage 与长久历史形成对比。",
       "vocabs": [
         {
-          "word": "one brief chapter",
-          "meaning": "短短的一章",
-          "example": "That summer was one brief chapter in the theater's history."
+          "word": "temporary",
+          "meaning": "暂时的",
+          "example": "This is a temporary arrangement."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 58020,
-      "endMs": 63300,
-      "en": "a history of life on Earth going back billions of years.",
-      "zh": "而这段历史可以追溯到几十亿年前。",
-      "note": "go back 加时间跨度，表示历史可上溯多远；billions of 不给出精确年代。",
+      "startMs": 61140,
+      "endMs": 68820,
+      "en": "We learned in awe that we live on a moist speck of dust moving around a medium-sized star in a quiet region of one arm of an average galaxy,",
+      "zh": "我们惊叹地发现，自己生活在一颗潮湿的尘埃上，它绕一颗中等大小的恒星运行，而恒星位于一座普通星系的某条旋臂的安静区域，",
+      "note": "a speck of dust 用宇宙尺度反衬地球之小，是比喻。",
       "vocabs": [
         {
-          "word": "going back billions of years",
-          "meaning": "追溯到几十亿年前",
-          "example": "The archive holds records going back hundreds of years."
+          "word": "in awe",
+          "meaning": "惊叹地",
+          "example": "We stood in awe of the mountain."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 63300,
-      "endMs": 67460,
-      "en": "Earth is a moist speck of dust moving around a medium-sized star in a quiet region of",
-      "zh": "地球就像一粒潮湿的微尘，绕着一颗中等大小的恒星转，位于银河系一条旋臂中相对安静的",
-      "note": "speck 强调相对于大尺度的微小；比喻地球在宇宙中的尺度，并非字面组成。",
+      "startMs": 69160,
+      "endMs": 71400,
+      "en": "which is part of a galaxy group that we will never leave.",
+      "zh": "这一星系属于一个我们永远不会离开的星系群。",
+      "note": "原片对本星系群的绝对边界是早期科普概括，不应视为严格物理结论。",
       "vocabs": [
         {
-          "word": "a moist speck of dust",
-          "meaning": "一小粒潮湿的尘埃",
-          "example": "A moist speck of dust stuck to the glass."
+          "word": "galaxy group",
+          "meaning": "星系群",
+          "example": "The Milky Way belongs to a galaxy group."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 67460,
-      "endMs": 70820,
-      "en": "one arm of the Milky Way, which lies in a group of galaxies.",
-      "zh": "区域，而银河系又位于一个星系群中。",
-      "note": "lie 在这里指位于，主语是银河系；这里不是 lie 的「说谎」义。",
+      "startMs": 71760,
+      "endMs": 76160,
+      "en": "And this group is only one of thousands that together make up a galaxy supercluster.",
+      "zh": "而这一星系群只是构成一个超星系团的数千个星系群之一。",
+      "note": "one of thousands 构成尺度递进。",
       "vocabs": [
         {
-          "word": "lies in a group of galaxies",
-          "meaning": "位于一个星系群之中",
-          "example": "The galaxy lies in a group of galaxies rather than on its own."
+          "word": "supercluster",
+          "meaning": "超星系团",
+          "example": "Astronomers map the local supercluster."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 70820,
-      "endMs": 75020,
-      "en": "The Local Group belongs to larger structures,",
-      "zh": "本星系群又属于更大的结构，",
-      "note": "belong to 在这里表示归属关系和尺度层级，不是说某物归谁所有。",
+      "startMs": 76600,
+      "endMs": 82080,
+      "en": "But even our supercluster is only one in thousands that make up what we call the observable universe.",
+      "zh": "但即使我们的超星系团，也只是构成所谓可观测宇宙的数千个中的一个。",
+      "note": "observable universe 指能够观测到的范围；数量为原片概括。",
       "vocabs": [
         {
-          "word": "belongs to larger structures",
-          "meaning": "属于更大的结构",
-          "example": "The wing belongs to a larger structure built around a courtyard."
+          "word": "observable universe",
+          "meaning": "可观测宇宙",
+          "example": "Light carries information across the observable universe."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 75020,
-      "endMs": 79820,
-      "en": "and those occupy only a small part of the observable universe.",
-      "zh": "而那些结构也只占可观测宇宙的一小部分。",
-      "note": "observable 指原则上能被观测到的范围，和「整个宇宙」不必相同；only 指比例小。",
+      "startMs": 82740,
+      "endMs": 86760,
+      "en": "The universe might be a million times bigger, but we will never know.",
+      "zh": "宇宙可能还要大上一百万倍，但我们永远不会知道。",
+      "note": "might 表示不确定的设想。",
       "vocabs": [
         {
-          "word": "a small part of the observable universe",
-          "meaning": "可观测宇宙的一小部分",
-          "example": "The chart shows just a small part of the observable universe."
+          "word": "a million times",
+          "meaning": "一百万倍",
+          "example": "The value is a million times larger."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 79820,
-      "endMs": 84060,
-      "en": "The entire universe could extend much farther than the part we can observe.",
-      "zh": "整个宇宙可能比我们能观测到的那一部分延伸得远得多。",
-      "note": "much 加强比较级 farther；could 表示可能，而非已经量出整个宇宙范围。",
+      "startMs": 87700,
+      "endMs": 95200,
+      "en": "We could throw words around like 200 billion galaxies, or trillions of stars, or bazillions of planets, but all of these numbers mean nothing.",
+      "zh": "我们可以随口说出两千亿个星系、数万亿颗恒星，或者多到数不清的行星，但这些数字对我们而言很难有实感。",
+      "note": "bazillions 是口语夸张，形容极多；天体数量为原片时代估计。",
       "vocabs": [
         {
-          "word": "extend much farther",
-          "meaning": "延伸得远得多",
-          "example": "The path may extend much farther than the map shows."
+          "word": "throw words around",
+          "meaning": "随口抛出词语",
+          "example": "It's easy to throw words around without explaining them."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 84060,
-      "endMs": 88700,
-      "en": "Its total size is unknown.",
-      "zh": "它究竟有多大，我们还不知道。",
-      "note": "its 指整个宇宙，total 区分整体与可观测范围。",
+      "startMs": 95720,
+      "endMs": 97800,
+      "en": "Our brains can't comprehend these concepts.",
+      "zh": "我们的大脑无法真正理解这些概念。",
+      "note": "comprehend 强调充分理解。",
       "vocabs": [
         {
-          "word": "Its total size is unknown",
-          "meaning": "它的总大小尚不清楚",
-          "example": "The archive is still being catalogued, so its total size is unknown."
+          "word": "comprehend",
+          "meaning": "理解",
+          "example": "The scale is hard to comprehend."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 88700,
-      "endMs": 93780,
-      "en": "We can talk about billions of galaxies and far more stars and planets,",
-      "zh": "我们可以说有数十亿个星系，还有多得多的恒星和行星，",
-      "note": "far 加强 more，强调数量差距；不是在说这些天体离得更远。",
+      "startMs": 98560,
+      "endMs": 101320,
+      "en": "The universe is too big. There is too much of it.",
+      "zh": "宇宙太大了。它实在太浩瀚。",
+      "note": "too 表示超出可把握的范围。",
       "vocabs": [
         {
-          "word": "far more stars and planets",
-          "meaning": "多得多的恒星和行星",
-          "example": "The revised chart includes far more stars and planets."
+          "word": "too much",
+          "meaning": "过多",
+          "example": "There is too much information."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 93780,
-      "endMs": 97299,
-      "en": "but numbers of that scale are hard to picture.",
-      "zh": "但这样量级的数字，很难在脑子里形成画面。",
-      "note": "scale 在此指数值的数量级；that 回指上一条所举的巨大数目。",
+      "startMs": 102060,
+      "endMs": 108860,
+      "en": "But size is not the most troubling concept we have to deal with. It's time, or more precisely, the time we have.",
+      "zh": "但大小并不是我们必须面对的最困扰人的概念。那是时间，更准确地说，是我们拥有的时间。",
+      "note": "or more precisely 表示进一步明确概念。",
       "vocabs": [
         {
-          "word": "numbers of that scale",
-          "meaning": "这种量级的数字",
-          "example": "It takes a chart to make sense of numbers of that scale."
+          "word": "troubling",
+          "meaning": "令人困扰的",
+          "example": "The results were troubling."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 97299,
-      "endMs": 103180,
-      "en": "concepts. The universe is too big, there is too much of it. But size is",
-      "zh": "宇宙太大了，实在大得让人难以想象。不过，大小",
-      "note": "too 在这里加强超出直观理解的程度，并未给出宇宙总大小的结论；开头承接前面的概念。",
+      "startMs": 109800,
+      "endMs": 114740,
+      "en": "If you're lucky enough to live to 100, you have 5,200 weeks at your disposal.",
+      "zh": "如果你足够幸运，活到一百岁，那么你就有五千二百周可以支配。",
+      "note": "at your disposal 表示可供支配；计算按一年约52周。",
       "vocabs": [
         {
-          "word": "The universe is too big",
-          "meaning": "宇宙实在太大了",
-          "example": "The narrator jokes that the universe is too big to fit on one page."
+          "word": "at your disposal",
+          "meaning": "供你支配",
+          "example": "The tools are at your disposal."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 103180,
-      "endMs": 106939,
-      "en": "not the most troubling concept we have to deal with. It's time or more",
-      "zh": "还不是我们最难面对的概念。更让人困扰的是时间，更",
-      "note": "troubling 指心理上让人难以面对，不一定表示技术上最难。",
+      "startMs": 114740,
+      "endMs": 119420,
+      "en": "If you're 25 now, then you have 3,900 weeks left.",
+      "zh": "如果你现在二十五岁，那么你还剩三千九百周。",
+      "note": "left 表示剩余；沿用前句活到一百岁的假设。",
       "vocabs": [
         {
-          "word": "the most troubling concept",
-          "meaning": "最让人困扰的概念",
-          "example": "The essay saves the most troubling concept for the final section."
+          "word": "left",
+          "meaning": "剩余的",
+          "example": "We have ten minutes left."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 106939,
-      "endMs": 112500,
-      "en": "precisely the time we have. If you're lucky enough to live to 100 you have",
-      "zh": "准确地说，是我们自己拥有的时间。假如能活到100岁，你大约有",
-      "note": "live to 引出假设寿命的终点；这里只是给下一条换算设定条件，不是寿命预测。",
+      "startMs": 120300,
+      "endMs": 128360,
+      "en": "If you're going to die at 70, then there are 2,340 weeks left. A lot of time, but also not really.",
+      "zh": "如果假设你会在七十岁去世，那么就还剩两千三百四十周。时间很多，但好像也并没有那么多。",
+      "note": "用假设年龄换算时间，不是对个人寿命的预测。",
       "vocabs": [
         {
-          "word": "live to 100",
-          "meaning": "活到100岁",
-          "example": "The book asks how a calendar would look if someone could live to 100."
+          "word": "not really",
+          "meaning": "也并非如此",
+          "example": "Is it easy? Not really."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 112500,
-      "endMs": 119299,
-      "en": "5200 weeks at your disposal. If you're 25 now then you have 3,900 weeks left.",
-      "zh": "5200周可用。如果你现在25岁，在同一个假设下，就还剩约3900周。",
-      "note": "at your disposal 指可以使用；数字用一年约52周换算，并非个体预期寿命。",
+      "startMs": 129560,
+      "endMs": 130120,
+      "en": "And then what?",
+      "zh": "然后呢？",
+      "note": "承接时间有限的主题，转入生死思考。",
       "vocabs": [
         {
-          "word": "weeks at your disposal",
-          "meaning": "可供你支配的周数",
-          "example": "The schedule leaves three weeks at your disposal."
+          "word": "then",
+          "meaning": "然后",
+          "example": "We can talk then."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 119299,
-      "endMs": 126540,
-      "en": "In a hypothetical life to 70, a 25-year-old would have roughly 2,340 weeks remaining.",
-      "zh": "如果假设活到70岁，一个25岁的人还会剩下约2340周。",
-      "note": "hypothetical 表明是为演算设定的情景；roughly 再次提醒结果是约数。",
+      "startMs": 130860,
+      "endMs": 140120,
+      "en": "Your biological processes will break down, and the dynamic pattern that is you will stop being dynamic. It will dissolve until there is no you left.",
+      "zh": "你的生物过程会瓦解，构成你的动态模式将不再是动态的。它会消散，直至你不复存在。",
+      "note": "dynamic pattern 是作者借用系统过程来描述生命；这里讨论自然生命终结，不是关于行动的建议。",
       "vocabs": [
         {
-          "word": "In a hypothetical life to 70",
-          "meaning": "在假设活到70岁的情况下",
-          "example": "In a hypothetical life to 70, the chart marks the remaining years in a different color."
+          "word": "biological processes",
+          "meaning": "生物过程",
+          "example": "Biological processes sustain living organisms."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 126540,
-      "endMs": 133259,
-      "en": "That can feel like much time or very little. What happens when a life ends?",
-      "zh": "这时间可能感觉很长，也可能感觉很短。生命结束时，会发生什么？",
-      "note": "very little 省略了重复的不可数名词 time；feel like 说的是主观感受。",
+      "startMs": 140580,
+      "endMs": 145860,
+      "en": "Some believe that there is a part of us we can't see or measure, but we have no way to find out.",
+      "zh": "有些人相信，我们有一个看不见或无法测量的部分，但我们无从探明。",
+      "note": "some believe 区分信念与可验证的知识。",
       "vocabs": [
         {
-          "word": "much time or very little",
-          "meaning": "时间很多，或是很少",
-          "example": "The same interval can seem like much time or very little."
+          "word": "find out",
+          "meaning": "查明",
+          "example": "We want to find out what happened."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 133259,
-      "endMs": 137740,
-      "en": "From a biological standpoint, the processes that sustain an individual stop.",
-      "zh": "从生物学角度看，维持个体生命的过程停止了。",
-      "note": "standpoint 限定叙述角度，不代表下一条中的哲学或信仰问题也已得到解答。",
+      "startMs": 146100,
+      "endMs": 152740,
+      "en": "So this life might be it, and we might end up dead forever. This is less scary than it sounds, though.",
+      "zh": "因此，这一生或许就是全部，我们可能最终永远离世。不过，这没有听起来那么可怕。",
+      "note": "might 保留作者的哲学假设；语境是理解生命有限性，不是对死亡的鼓励。",
       "vocabs": [
         {
-          "word": "From a biological standpoint",
-          "meaning": "从生物学角度看",
-          "example": "From a biological standpoint, the chapter treats the processes separately."
+          "word": "end up",
+          "meaning": "最终处于",
+          "example": "They ended up at the same hotel."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 137740,
-      "endMs": 142300,
-      "en": "People hold different beliefs about what, if anything, follows.",
-      "zh": "至于此后是否还有什么，以及那会是什么，人们有不同的信念。",
-      "note": "if anything 插在从句中，保留也许什么都没有的可能；不替不同信仰作判断。",
+      "startMs": 153300,
+      "endMs": 157580,
+      "en": "If you don't remember the 13.75 billion years that went by before you existed,",
+      "zh": "如果你不记得你存在之前流逝的一百三十七点五亿年，",
+      "note": "go by 表示时间流逝；宇宙年龄为原片当时表述。",
       "vocabs": [
         {
-          "word": "what, if anything, follows",
-          "meaning": "接下来若有的话，会是什么",
-          "example": "The note does not say what, if anything, follows the final scene."
+          "word": "went by",
+          "meaning": "过去；流逝",
+          "example": "The years went by quickly."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 142300,
-      "endMs": 147740,
-      "en": "Science does not settle every philosophical or spiritual question about that.",
-      "zh": "关于这些问题，科学并不能裁定每一个哲学或信仰上的疑问。",
-      "note": "not every 是部分否定；settle 在这里是使问题有定论，而非安顿下来。",
+      "startMs": 157980,
+      "endMs": 163440,
+      "en": "then the trillions and trillions and trillions of years that come after will pass in no time once you're gone.",
+      "zh": "那么当你不复存在时，之后的无数万亿年也会转瞬而过。",
+      "note": "in no time 表示很快；这是主观体验的思想实验。",
       "vocabs": [
         {
-          "word": "does not settle every",
-          "meaning": "不能解决每一个……",
-          "example": "A new source does not settle every historical question."
+          "word": "in no time",
+          "meaning": "转瞬间",
+          "example": "We'll be there in no time."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 147740,
-      "endMs": 152260,
-      "en": "The video offers one way of thinking about the fear of death.",
-      "zh": "影片提供了一种思考死亡恐惧的方式。",
-      "note": "one way 表示众多角度之一；of 后接动名词说明方式是什么。",
+      "startMs": 164120,
+      "endMs": 169160,
+      "en": "Close your eyes. Count to one. That's how long forever feels.",
+      "zh": "闭上眼睛，数到一。永远在感受上就是那样长。",
+      "note": "作者用一个普通的思想实验比喻没有时间感受的状态，不是鼓励缩短生命。",
       "vocabs": [
         {
-          "word": "one way of thinking about",
-          "meaning": "一种看待……的方式",
-          "example": "The story offers one way of thinking about change."
+          "word": "count to",
+          "meaning": "数到",
+          "example": "Count to ten slowly."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 152260,
-      "endMs": 156580,
-      "en": "It compares the time before our birth with the time after our lives.",
-      "zh": "它把出生前的时间，与生命结束后的时间作了比较。",
-      "note": "before 给出比较的一端；影片用这一对照展开哲学观点，而不是宣布实证结果。",
+      "startMs": 169780,
+      "endMs": 175460,
+      "en": "And as far as we know, in the end, the universe itself will die, and nothing will ever change again.",
+      "zh": "而就我们所知，最终宇宙本身也会走向终结，一切将再也不会改变。",
+      "note": "as far as we know 限定当前认识；宇宙终局属于物理理论推测。",
       "vocabs": [
         {
-          "word": "the time before our birth",
-          "meaning": "我们出生前的时间",
-          "example": "The exhibit places the painting in the time before our birth."
+          "word": "as far as we know",
+          "meaning": "就我们所知",
+          "example": "As far as we know, the plan is unchanged."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 156580,
-      "endMs": 160660,
-      "en": "On this view, neither is something we experience as a passage of time.",
-      "zh": "按照这种观点，这两段时间都不是我们自己体验过的时间流逝。",
-      "note": "用于标明接下来的判断只属于所述立场，不代表所有人或所有传统都认同。",
+      "startMs": 176660,
+      "endMs": 181340,
+      "en": "Our videos induce existential dread in many people, and the last few minutes probably haven't helped.",
+      "zh": "我们的视频让许多人产生存在主义焦虑，而刚才这几分钟可能也没能缓解它。",
+      "note": "existential dread 指有关存在、意义与有限性的焦虑。",
       "vocabs": [
         {
-          "word": "On this view",
-          "meaning": "按照这种观点",
-          "example": "On this view, the two examples serve different purposes."
+          "word": "existential dread",
+          "meaning": "存在性焦虑",
+          "example": "The novel explores existential dread."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 160660,
-      "endMs": 164939,
-      "en": "That is a philosophical perspective,",
-      "zh": "这是一种哲学观点，",
-      "note": "perspective 表示理解问题的角度；单数 a 提示这不是唯一可能看法。",
+      "startMs": 182240,
+      "endMs": 190260,
+      "en": "So, for once, we want to offer a different way of looking at these things, an unscientific, subjective point of view, the philosophy of Kurzgesagt, if you want.",
+      "zh": "所以这一次，我们想提供另一种看待这些事物的方式，一种非科学、主观的观点，如果你愿意，也可以称为 Kurzgesagt 的哲学。",
+      "note": "subjective 明确是个人哲学立场，而非科学事实。",
       "vocabs": [
         {
-          "word": "a philosophical perspective",
-          "meaning": "一种哲学观点",
-          "example": "The book approaches memory from a philosophical perspective."
+          "word": "subjective",
+          "meaning": "主观的",
+          "example": "Taste is subjective."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 164939,
-      "endMs": 169745,
-      "en": "not an observation about what follows death.",
-      "zh": "而不是对死亡之后会发生什么的实际观测。",
-      "note": "和上条的 perspective 对照，区分思考框架与可观测证据。",
+      "startMs": 191020,
+      "endMs": 194920,
+      "en": "Please take it with a grain of salt. We don't know any more about human existence than you do.",
+      "zh": "请带着保留态度看待它。关于人类存在，我们知道的并不比你多。",
+      "note": "take it with a grain of salt 是习语，表示不要全盘相信。",
       "vocabs": [
         {
-          "word": "not an observation",
-          "meaning": "不是一项观测",
-          "example": "That is a hypothesis, not an observation."
+          "word": "with a grain of salt",
+          "meaning": "有所保留地",
+          "example": "Take rumors with a grain of salt."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 169745,
-      "endMs": 175745,
-      "en": "Some models predict an eventual heat death of the universe, but that is not a known future.",
-      "zh": "有些模型推演出宇宙最终会走向热寂，但未来究竟如何，尚无定论。",
-      "note": "eventual 指如果到了这种长期终态，它在最终会出现；some models 与 but 明确这不是已知或注定的未来。",
+      "startMs": 195700,
+      "endMs": 199140,
+      "en": "We counter existential dread with optimistic nihilism.",
+      "zh": "我们以乐观虚无主义来应对存在性焦虑。",
+      "note": "optimistic nihilism 是原片提出的哲学视角。",
       "vocabs": [
         {
-          "word": "an eventual heat death of the universe",
-          "meaning": "宇宙最终可能走向的热寂",
-          "example": "The lesson discusses an eventual heat death of the universe as one possible scenario."
+          "word": "optimistic nihilism",
+          "meaning": "乐观虚无主义",
+          "example": "Optimistic nihilism is a philosophical framing."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 175745,
-      "endMs": 181745,
-      "en": "Our videos induce existential dread in many people, and the last few minutes probably haven't helped.",
-      "zh": "我们的视频让不少人感到存在层面的恐惧，刚才这几分钟恐怕也没缓解这种感觉。",
-      "note": "induce 是“引发”；existential 指有关存在处境的感受，此处是旁白的描述，不是诊断。",
+      "startMs": 199720,
+      "endMs": 207740,
+      "en": "What do we mean by that? Well, to summarize, it seems very unlikely that 200 trillion trillion stars have been made for us.",
+      "zh": "我们是什么意思呢？嗯，总结而言，两百万亿乘以一万亿颗恒星似乎极不可能是专为我们而造的。",
+      "note": "to summarize 表示概括；极大数字用作哲学尺度比喻，不是精确测量。",
       "vocabs": [
         {
-          "word": "induce existential dread",
-          "meaning": "引起存在层面的恐惧或不安",
-          "example": "The film's empty landscapes can induce existential dread."
+          "word": "to summarize",
+          "meaning": "总结而言",
+          "example": "To summarize, we need more time."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 181745,
-      "endMs": 185745,
-      "en": "So, for once, we want to offer a different way of looking at these things.",
-      "zh": "所以这一次，我们想换个角度来看这些事。",
-      "note": "way of 后接动名词；for once 表示这次不同于平常的做法。",
+      "startMs": 208380,
+      "endMs": 212020,
+      "en": "In a way it feels like the cruelest joke in existence has been played on us.",
+      "zh": "在某种程度上，这就像宇宙把最残酷的玩笑开在我们身上。",
+      "note": "play a joke on someone 表示捉弄某人。",
       "vocabs": [
         {
-          "word": "a different way of looking at these things",
-          "meaning": "看待这些事的另一种方式",
-          "example": "The illustration offers a different way of looking at these things."
+          "word": "in a way",
+          "meaning": "从某种程度上",
+          "example": "In a way, both sides are right."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 185745,
-      "endMs": 188745,
-      "en": "An unscientific, subjective point of view.",
-      "zh": "这是一个主观的、不属于科学结论的视角。",
-      "note": "subjective 表示立足于个人看法；这里与前文的科学讨论分开，并非说这个看法能被当作科学证据。 本条为标明观点与事实边界的英语学习版，不是逐字字幕。",
+      "startMs": 212040,
+      "endMs": 216120,
+      "en": "We became self-aware only to realize this story is not about us.",
+      "zh": "我们拥有了自我意识，却发现这个故事并非关于我们。",
+      "note": "only to do 表示出乎意料的结果。",
       "vocabs": [
         {
-          "word": "subjective point of view",
-          "meaning": "一个主观的观点或视角",
-          "example": "The essay is written from a subjective point of view."
+          "word": "self-aware",
+          "meaning": "具有自我意识的",
+          "example": "The character becomes more self-aware."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 188745,
-      "endMs": 190745,
-      "en": "The philosophy of Kurzgesagt, if you want.",
-      "zh": "你愿意的话，也可以称它为 Kurzgesagt 自己的哲学。",
-      "note": "这个口语补充语软化提议，保留听众不接受这个称法的空间。",
+      "startMs": 216720,
+      "endMs": 222880,
+      "en": "While it is great to know about electrons and the powerhouse of the cell, science doesn't do a lot to make this less depressing.",
+      "zh": "虽然了解电子和细胞的能量工厂很不错，但科学并不能让这一切变得不那么令人沮丧。",
+      "note": "powerhouse of the cell 是线粒体的常见科普比喻；while 表示让步。",
       "vocabs": [
         {
-          "word": "if you want",
-          "meaning": "你愿意的话；如果你喜欢这么说",
-          "example": "We can call it a first draft, if you want."
+          "word": "powerhouse",
+          "meaning": "动力中心",
+          "example": "The engine is the powerhouse of the machine."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 190745,
-      "endMs": 192745,
-      "en": "Please take it with a grain of salt.",
-      "zh": "请别把它全当成定论。",
-      "note": "这是习语，不是真的加盐；在这里提醒观众把接下来的说法当作一家之见。",
+      "startMs": 223820,
+      "endMs": 224980,
+      "en": "Okay, but so what?",
+      "zh": "好吧，但那又怎样？",
+      "note": "so what 是口语反问，转向积极意义。",
       "vocabs": [
         {
-          "word": "take it with a grain of salt",
-          "meaning": "不全盘接受；保留一点判断",
-          "example": "It's an interesting rumor, but I'd take it with a grain of salt."
+          "word": "so what",
+          "meaning": "那又怎样",
+          "example": "So what if it takes longer?"
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 192745,
-      "endMs": 195745,
-      "en": "We don't know any more about human existence than you do.",
-      "zh": "关于人为何存在，我们知道的并不比你多。",
-      "note": "any more 在否定句里修饰比较程度；than you do 里的 do 代替前面的 know。",
+      "startMs": 225580,
+      "endMs": 229760,
+      "en": "You only get one shot at life, which is scary, but it also sets you free.",
+      "zh": "你的人生只有一次机会，这令人害怕，但也让你获得自由。",
+      "note": "one shot 意为一次机会，强调珍视生命。",
       "vocabs": [
         {
-          "word": "We don't know any more about",
-          "meaning": "我们并不比别人更了解……",
-          "example": "We don't know any more about the missing file than you do."
+          "word": "one shot",
+          "meaning": "一次机会",
+          "example": "We have one shot to get this right."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 195745,
-      "endMs": 199745,
-      "en": "We counter existential dread with optimistic nihilism.",
-      "zh": "面对存在带来的不安，我们给出的回应是“乐观虚无主义”。",
-      "note": "这是旁白为自身看法选用的哲学称呼；counter X with Y 指用后一种思路回应前一种感受。",
+      "startMs": 230200,
+      "endMs": 235140,
+      "en": "If the universe ends in heat death, every humiliation you suffer in your life will be forgotten.",
+      "zh": "如果宇宙最终走向热寂，你一生中遭遇的每一次羞辱都将被遗忘。",
+      "note": "heat death 是宇宙热寂理论情景；后半是作者哲学推想。",
       "vocabs": [
         {
-          "word": "optimistic nihilism",
-          "meaning": "乐观虚无主义",
-          "example": "The essay presents optimistic nihilism as one possible perspective."
+          "word": "heat death",
+          "meaning": "热寂",
+          "example": "Heat death is a hypothetical cosmic future."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 199745,
-      "endMs": 201745,
-      "en": "What do we mean by that?",
-      "zh": "这是什么意思呢？",
-      "note": "mean by 问的是某个词或说法背后的具体含义；that 回指刚提出的观点名称。",
+      "startMs": 235920,
+      "endMs": 240660,
+      "en": "Every mistake you made will not matter in the end. Every bad thing you did will be voided.",
+      "zh": "你犯的每一个错误最终都将无足轻重。你做过的每一件坏事也将归于虚无。",
+      "note": "这是从极遥远宇宙尺度出发的哲学感想，并不意味着现实中的行为后果、道德或责任不重要。",
       "vocabs": [
         {
-          "word": "What do we mean by that",
-          "meaning": "我们这么说是什么意思",
-          "example": "If we call the design fair, what do we mean by that?"
+          "word": "in the end",
+          "meaning": "最终",
+          "example": "In the end, we found a solution."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 201745,
-      "endMs": 207745,
-      "en": "The starting thought is that the stars do not appear to have been made for us.",
-      "zh": "出发点是这样一个想法：星辰看起来并不是为我们而存在的。",
-      "note": "appear 让判断保留“看来如此”的语气；have been made 是完成式被动，原句从人的视角讨论宇宙目的。",
+      "startMs": 241340,
+      "endMs": 245820,
+      "en": "If our life is all we get to experience, then it's the only thing that matters.",
+      "zh": "如果这一生是我们能体验的全部，那么它就是唯一重要的东西。",
+      "note": "get to experience 表示有机会体验；强调现实人生的价值。",
       "vocabs": [
         {
-          "word": "do not appear to have been made for us",
-          "meaning": "看起来不是为我们造的",
-          "example": "The installations do not appear to have been made for us alone."
+          "word": "matters",
+          "meaning": "重要",
+          "example": "Every minute matters."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 207745,
-      "endMs": 211745,
-      "en": "In a way, it feels like the cruelest joke in existence has been played on us.",
-      "zh": "从某种角度看，这像是我们中了一个残酷得无以复加的玩笑。",
-      "note": "play a joke on somebody 是固定搭配；宇宙开玩笑是旁白的拟人比喻，并不暗示有人在背后安排。",
+      "startMs": 246380,
+      "endMs": 251160,
+      "en": "If the universe has no principles, the only principles relevant are the ones we decide on.",
+      "zh": "如果宇宙没有自身的原则，那么唯一相关的原则就是我们决定遵循的原则。",
+      "note": "decide on 意为选定；作者哲学主张并非否认人与人之间的责任。",
       "vocabs": [
         {
-          "word": "has been played on us",
-          "meaning": "有人拿我们开了玩笑；这个玩笑落在我们身上",
-          "example": "The cast wondered whether a joke has been played on us."
+          "word": "decide on",
+          "meaning": "选定",
+          "example": "We need to decide on a date."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 211745,
-      "endMs": 216745,
-      "en": "We became self-aware only to realize this story is not about us.",
-      "zh": "我们获得了自我意识，却发现故事的主角并不是我们。",
-      "note": "only to 可以引出意料之外或令人失望的后果；this story 指旁白用来思考宇宙处境的比喻。",
+      "startMs": 251740,
+      "endMs": 255640,
+      "en": "If the universe has no purpose, then we get to dictate what its purpose is.",
+      "zh": "如果宇宙没有目的，那么我们便可以决定它的目的是什么。",
+      "note": "dictate 表示决定或规定；此处主张由人创造生活意义。",
       "vocabs": [
         {
-          "word": "only to realize",
-          "meaning": "却发现；结果才意识到",
-          "example": "I opened the folder, only to realize that I had saved the wrong draft."
+          "word": "dictate",
+          "meaning": "决定；规定",
+          "example": "The weather will dictate our plans."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 216745,
-      "endMs": 219745,
-      "en": "Learning how things work can be fascinating,",
-      "zh": "弄清事物是怎么运作的，可能很让人着迷，",
-      "note": "how 引导间接疑问，保持 things work 的陈述语序；整组 Learning how … 作主语。",
+      "startMs": 256440,
+      "endMs": 262220,
+      "en": "Humans will most certainly cease to exist at some point. But before we do, we get to explore",
+      "zh": "人类几乎可以肯定终有一天会不再存在。但在那之前，我们可以探索",
+      "note": "cease to exist 表示不再存在；讨论物种长远未来，而非个人行为。",
       "vocabs": [
         {
-          "word": "how things work",
-          "meaning": "事物如何运作；事情的原理",
-          "example": "This guide helps beginners understand how things work."
+          "word": "cease to exist",
+          "meaning": "不复存在",
+          "example": "The old system ceased to exist."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 219745,
-      "endMs": 223745,
-      "en": "but it does not automatically settle how we feel about our place in the world.",
-      "zh": "但这并不能自动解答，我们会怎样看待自己在世界中的位置。",
-      "note": "place 在此不只是地理位置，也指身份和处境；原片把事实知识和人怎么感受区分开。",
+      "startMs": 262240,
+      "endMs": 266240,
+      "en": "ourselves and the world around us. We get to experience feelings.",
+      "zh": "自己和周围世界。我们可以体验各种感受。",
+      "note": "get to 表示拥有机会。",
       "vocabs": [
         {
-          "word": "our place in the world",
-          "meaning": "我们在世界中的位置；我们的处境与角色",
-          "example": "The novel asks us to think about our place in the world."
+          "word": "experience",
+          "meaning": "体验",
+          "example": "Travel lets us experience different cultures."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 223745,
-      "endMs": 225745,
-      "en": "Okay, but so what?",
-      "zh": "好吧，可那又意味着什么？",
-      "note": "so what 有时像在挑战某说法，这里是自问接下来该赋予它什么含义。",
+      "startMs": 266740,
+      "endMs": 270540,
+      "en": "We get to experience food, books, sunrises and being with each other.",
+      "zh": "我们可以品尝食物、阅读书籍、欣赏日出、与彼此相伴。",
+      "note": "列举日常可珍视的经历。",
       "vocabs": [
         {
-          "word": "but so what",
-          "meaning": "那又怎样；那又有什么意义",
-          "example": "The number doubled, but so what if the starting point was tiny?"
+          "word": "sunrises",
+          "meaning": "日出",
+          "example": "We watched several beautiful sunrises."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 225745,
-      "endMs": 228745,
-      "en": "On this view, a finite life can feel daunting.",
-      "zh": "从这个角度看，生命有限，可能让人有些望而生畏。",
-      "note": "finite 表示有终点、有范围；can feel 指某种可能的体会，并不是每个人都这样感觉。",
+      "startMs": 271300,
+      "endMs": 275260,
+      "en": "The fact that we're even able to think about these things is already kind of incredible.",
+      "zh": "仅仅是我们能够思考这些事情，就已经相当不可思议。",
+      "note": "that 从句解释 fact 的具体内容。",
       "vocabs": [
         {
-          "word": "a finite life",
-          "meaning": "有限的一生",
-          "example": "The poem reflects on a finite life."
+          "word": "incredible",
+          "meaning": "不可思议的",
+          "example": "The view was incredible."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 228745,
-      "endMs": 230745,
-      "en": "It also gives choices a particular kind of freedom.",
-      "zh": "但有限的人生，也可以让选择带有一种特别的自由感。",
-      "note": "a kind of 说明是一种特定意义上的自由，不是没有现实约束；这里仍是旁白的哲学理解。",
+      "startMs": 276100,
+      "endMs": 280420,
+      "en": "It's easy to think of ourselves as separated from everything, but this is not true.",
+      "zh": "我们很容易认为自己与所有其他事物彼此分离，但事实并非如此。",
+      "note": "think of A as B 意为把 A 看作 B。",
       "vocabs": [
         {
-          "word": "a particular kind of freedom",
-          "meaning": "某种特别的自由",
-          "example": "Working with a blank notebook gives her a particular kind of freedom."
+          "word": "separated from",
+          "meaning": "与……分离",
+          "example": "The two rooms are separated from each other."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 230745,
-      "endMs": 235745,
-      "en": "The narrator suggests that looking at an enormous timescale can put some embarrassments in perspective.",
-      "zh": "旁白认为，把眼光放到非常漫长的时间尺度上，或许能重新看待某些尴尬时刻。",
-      "note": "put X in perspective 表示换到更广的背景里重新衡量；some 和 can 使之成为可能的视角，不是人人适用的建议。",
+      "startMs": 281040,
+      "endMs": 285500,
+      "en": "We are as much the universe as a neutron star or a black hole or a nebula.",
+      "zh": "我们和中子星、黑洞或星云一样，都是宇宙的一部分。",
+      "note": "as much ... as... 表示同等程度；是关于归属的哲学比喻。",
       "vocabs": [
         {
-          "word": "put some embarrassments in perspective",
-          "meaning": "用更大的背景看待某些尴尬",
-          "example": "Looking through my old diary helped put some embarrassments in perspective."
+          "word": "nebula",
+          "meaning": "星云",
+          "example": "The telescope captured a nebula."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 235745,
-      "endMs": 238745,
-      "en": "That can make an old mistake feel less overwhelming.",
-      "zh": "这样一来，过去犯过的错可能没那么沉重了。",
-      "note": "overwhelming 形容让人有些招架不住的感受；less 说程度可能变轻，不是错误从此不重要。",
+      "startMs": 286060,
+      "endMs": 291200,
+      "en": "Even better, actually, we are its thinking and feeling part, the sensory organs of the universe.",
+      "zh": "实际上，更妙的是，我们是宇宙中能够思考和感受的部分，是宇宙的感觉器官。",
+      "note": "sensory organs 是将人类认知比作宇宙自我感知的比喻。",
       "vocabs": [
         {
-          "word": "feel less overwhelming",
-          "meaning": "感觉没那么难以承受",
-          "example": "Sorting the papers into small piles can make the task feel less overwhelming."
+          "word": "sensory organs",
+          "meaning": "感觉器官",
+          "example": "Sensory organs detect changes around us."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 238745,
-      "endMs": 241745,
-      "en": "It does not remove what our actions mean for people here and now.",
-      "zh": "这并不会抹去我们的行动对当下的人们所产生的影响。",
-      "note": "here and now 强调此时此地；前面的 what 从句说明行动对现实中的人意味着什么。",
+      "startMs": 291880,
+      "endMs": 299860,
+      "en": "We are truly free in a universe-sized playground, so we might as well aim to be happy and to build some kind of utopia in the stars.",
+      "zh": "在这个宇宙大小的游乐场里，我们真正拥有自由，因此不妨追求幸福，并在星辰之间建造某种乌托邦。",
+      "note": "might as well 表示不妨；utopia 是理想社会设想。",
       "vocabs": [
         {
-          "word": "for people here and now",
-          "meaning": "对当下、此地的人们而言",
-          "example": "The exhibit asks what the old story means for people here and now."
+          "word": "utopia",
+          "meaning": "乌托邦；理想世界",
+          "example": "The novel describes a utopia."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 241745,
-      "endMs": 246745,
-      "en": "For the narrator, the immediacy of lived experience is a reason to value it.",
-      "zh": "在旁白看来，亲身经历就在眼前，这本身就是珍惜它的理由。",
-      "note": "immediacy 指直接感或切身性；For the narrator 说明这是说话者的价值看法。",
+      "startMs": 300460,
+      "endMs": 303060,
+      "en": "It's not as if we found out everything there is to know.",
+      "zh": "我们也并不是已经弄清了所有可以知道的事情。",
+      "note": "it's not as if 表示否认某种设想。",
       "vocabs": [
         {
-          "word": "the immediacy of lived experience",
-          "meaning": "亲身体验的直接性",
-          "example": "The diary captures the immediacy of lived experience."
+          "word": "found out",
+          "meaning": "弄清",
+          "example": "We found out the answer."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 246745,
-      "endMs": 251745,
-      "en": "Even without a universal rulebook, people can choose values",
-      "zh": "哪怕没有一本适用于所有人的规则手册，人们也可以选择自己的价值观，",
-      "note": "rulebook 原指规则汇编；这里比喻一套现成、适用于所有人的价值准则。",
+      "startMs": 303600,
+      "endMs": 309080,
+      "en": "We don't know why the rules of the universe are as they are, how life came into existence, what life is.",
+      "zh": "我们不知道宇宙规则为何如此、生命是如何出现的，甚至不知道生命究竟是什么。",
+      "note": "连续间接疑问句列举尚未解决的问题。",
       "vocabs": [
         {
-          "word": "without a universal rulebook",
-          "meaning": "没有一本普适的规则手册",
-          "example": "The group had to make decisions without a universal rulebook."
+          "word": "came into existence",
+          "meaning": "开始存在",
+          "example": "The organization came into existence in June."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 251745,
-      "endMs": 255745,
-      "en": "and decide what they want their lives to be about.",
-      "zh": "决定自己希望把人生用来做什么。",
-      "note": "be about 某事可表示以它为中心；what 引导间接问句。",
+      "startMs": 309580,
+      "endMs": 316620,
+      "en": "We have no idea what consciousness is, or if we are alone in the universe, but we can try to find some answers.",
+      "zh": "我们不知道意识是什么，也不知道我们是否在宇宙中孤独存在，但可以努力寻找一些答案。",
+      "note": "have no idea 意为不知道。",
       "vocabs": [
         {
-          "word": "what they want their lives to be about",
-          "meaning": "希望自己的人生围绕什么",
-          "example": "The characters are deciding what they want their lives to be about."
+          "word": "consciousness",
+          "meaning": "意识",
+          "example": "The seminar explored consciousness."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 255745,
-      "endMs": 259745,
-      "en": "Humanity's future is uncertain,",
-      "zh": "人类的未来并不确定，",
-      "note": "所有格 Humanity's 指整个人类；uncertain 表示不能确定走向，不预示必然的结果。",
+      "startMs": 317360,
+      "endMs": 325280,
+      "en": "There are billions of stars to visit, diseases to cure, people to help, happy feelings to be experienced, and video games to finish.",
+      "zh": "有数十亿颗恒星等待探索，有疾病等待治愈，有人等待帮助，有快乐的感受等待体验，还有电子游戏等待通关。",
+      "note": "一系列不定式描述尚有许多值得做的事情。",
       "vocabs": [
         {
-          "word": "Humanity's future is uncertain",
-          "meaning": "人类的未来并不确定",
-          "example": "Humanity's future is uncertain in the novel."
+          "word": "to be experienced",
+          "meaning": "有待体验",
+          "example": "There are new things to be experienced."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 259745,
-      "endMs": 264745,
-      "en": "but while we are here, we can explore ourselves and the world around us.",
-      "zh": "但只要我们还在这里，就可以探索自己，也可以探索周围的世界。",
-      "note": "while 表示在这段时间里；句子从遥远未来转回当下的体验和行动。",
+      "startMs": 326040,
+      "endMs": 327420,
+      "en": "There is so much to do.",
+      "zh": "我们还有那么多事情可以做。",
+      "note": "so much to do 强调可探索和投入的机会。",
       "vocabs": [
         {
-          "word": "while we are here",
-          "meaning": "趁我们还在这里",
-          "example": "Let's see the old station while we are here."
+          "word": "so much",
+          "meaning": "如此之多",
+          "example": "There is so much to learn."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 264745,
-      "endMs": 266745,
-      "en": "We get to experience feelings.",
-      "zh": "我们有机会体验情感。",
-      "note": "get to do 强调有机会做某事，不是“必须”；experience 在这里作动词。",
+      "startMs": 328400,
+      "endMs": 332480,
+      "en": "So wrapping up, you've probably used up a good chunk of the time available to you.",
+      "zh": "那么总结一下，你大概已经用掉了相当一部分可支配的时间。",
+      "note": "wrapping up 表示即将结束话题；不指责时间使用。",
       "vocabs": [
         {
-          "word": "get to experience feelings",
-          "meaning": "有机会体会各种情感",
-          "example": "The performers get to experience feelings from the character's point of view."
+          "word": "a good chunk",
+          "meaning": "相当一部分",
+          "example": "A good chunk of our budget went to rent."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 266745,
-      "endMs": 270745,
-      "en": "We get to experience food, books, sunrises, and being with each other.",
-      "zh": "也能品尝食物、阅读书籍、看日出，还能彼此相伴。",
-      "note": "being 是动名词，和前面几项体验并列；each other 强调相互陪伴。",
+      "startMs": 333080,
+      "endMs": 338380,
+      "en": "If this is our one shot at life, there is no reason not to have fun and live as happily as possible.",
+      "zh": "如果这一生是我们唯一的机会，就没有理由不去享受生活，尽可能快乐地活着。",
+      "note": "双重否定强调充分体验和珍惜现实生活。",
       "vocabs": [
         {
-          "word": "being with each other",
-          "meaning": "彼此相伴",
-          "example": "They enjoyed being with each other during the long trip."
+          "word": "as happily as possible",
+          "meaning": "尽可能快乐地",
+          "example": "They lived as happily as possible."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 270745,
-      "endMs": 275745,
-      "en": "The fact that we're even able to think about these things is already kind of incredible.",
-      "zh": "光是我们竟然能思考这些事，就已经挺不可思议了。",
-      "note": "kind of 是口语中的语气缓和词；even 强调“连这件事本身也值得惊叹”。",
+      "startMs": 339560,
+      "endMs": 341920,
+      "en": "Bonus points if you made the life of other people better.",
+      "zh": "如果你能让其他人的生活变得更好，那就更值得加分。",
+      "note": "bonus points 为游戏评分比喻，强调助人的意义。",
       "vocabs": [
         {
-          "word": "kind of incredible",
-          "meaning": "有点不可思议",
-          "example": "It's kind of incredible how quickly the room came together."
+          "word": "bonus points",
+          "meaning": "额外加分",
+          "example": "Bonus points if you explain your answer."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 275745,
-      "endMs": 280745,
-      "en": "It is easy to think of ourselves as separate from everything around us.",
-      "zh": "我们很容易把自己看成与周遭一切相分离。",
-      "note": "think of A as B 表示把 A 看作 B；ourselves 回指说话的我们。",
+      "startMs": 342520,
+      "endMs": 345880,
+      "en": "More bonus points if you help build a galactic human empire.",
+      "zh": "如果你帮助建造一个人类银河帝国，就再多加点分。",
+      "note": "galactic human empire 是原片夸张的科幻玩笑。",
       "vocabs": [
         {
-          "word": "think of ourselves as separate",
-          "meaning": "把自己看成分离的",
-          "example": "We sometimes think of ourselves as separate from the community."
+          "word": "galactic",
+          "meaning": "银河的；星系的",
+          "example": "The story takes place in a galactic civilization."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 280745,
-      "endMs": 285745,
-      "en": "Yet we are part of the universe we study.",
-      "zh": "但我们本来就是自己所研究的宇宙的一部分。",
-      "note": "universe 后省略关系代词 that；Yet 将感觉上的分离和实际属于同一整体作对比。",
+      "startMs": 346360,
+      "endMs": 351380,
+      "en": "Do the things that make you feel good. You get to decide whatever this means for you.",
+      "zh": "去做能让你感到快乐的事情。对你而言这究竟意味着什么，由你自己决定。",
+      "note": "承接作者关于自我创造意义的哲学主张，不是忽略他人权益或现实责任。",
       "vocabs": [
         {
-          "word": "part of the universe we study",
-          "meaning": "我们所研究的宇宙的一部分",
-          "example": "The exhibit reminds us that we are part of the universe we study."
+          "word": "feel good",
+          "meaning": "感到愉快",
+          "example": "Reading makes me feel good."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 285745,
-      "endMs": 291745,
-      "en": "The narrator calls thinking and feeling beings the universe's sensory organs as a metaphor.",
-      "zh": "旁白把能思考、有感受的生命比作宇宙的“感官”。",
-      "note": "sensory organ 指感官；这里明确是比喻，不主张宇宙字面上拥有器官或意识。",
+      "startMs": 353600,
+      "endMs": 357060,
+      "en": "It's time to reveal our darkest secret.",
+      "zh": "是时候揭晓我们最不为人知的秘密了。",
+      "note": "揭密式幽默开头引出片尾介绍。",
       "vocabs": [
         {
-          "word": "the universe's sensory organs",
-          "meaning": "宇宙的感觉器官",
-          "example": "The poem calls the stars the universe's sensory organs as a metaphor."
+          "word": "reveal",
+          "meaning": "揭晓",
+          "example": "The author will reveal the ending."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 291745,
-      "endMs": 295745,
-      "en": "That perspective makes the world feel like a place to explore.",
-      "zh": "从这个角度看，世界就像是一个值得探索的地方。",
-      "note": "to explore 修饰 place；feel like 表达视角带来的感受，不是客观分类。",
+      "startMs": 357900,
+      "endMs": 364300,
+      "en": "This may come as a surprise to you, but Kurzgesagt is not actually run by birbs, but by humans.",
+      "zh": "这可能会让你惊讶，但 Kurzgesagt 实际并不是由鸟儿运营，而是由人类运营的。",
+      "note": "run by 意为由……经营；鸟儿是频道吉祥物的玩笑。",
       "vocabs": [
         {
-          "word": "a place to explore",
-          "meaning": "一个可以探索的地方",
-          "example": "The old town felt like a place to explore."
+          "word": "come as a surprise",
+          "meaning": "令人惊讶",
+          "example": "The change came as a surprise."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 295745,
-      "endMs": 300745,
-      "en": "It gives us reasons to seek joy and try to build a better future.",
-      "zh": "它也让我们有理由去寻找快乐，并试着创造更好的未来。",
-      "note": "try to 强调尝试而不是保证成功；build 在这里比喻逐步创造。",
+      "startMs": 365320,
+      "endMs": 367480,
+      "en": "Now you might wonder, how's this possible?",
+      "zh": "现在你可能会想，这怎么做到的？",
+      "note": "wonder 在此表示好奇并想知道。",
       "vocabs": [
         {
-          "word": "try to build a better future",
-          "meaning": "试着创造更好的未来",
-          "example": "The volunteers try to build a better future for the neighborhood."
+          "word": "wonder",
+          "meaning": "想知道",
+          "example": "I wonder how it works."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 300745,
-      "endMs": 303745,
-      "en": "It's not as if we found out everything there is to know.",
-      "zh": "我们又不是已经弄明白了所有值得知道的事。",
-      "note": "这个句式反驳一个不成立的预设，常带口语强调。",
+      "startMs": 368480,
+      "endMs": 375940,
+      "en": "So many people spending hundreds of hours on research, writing and animating the Kurzgesagt videos that are then released for free.",
+      "zh": "有这么多人花费数百小时来研究、撰写和制作 Kurzgesagt 视频，随后又免费发布这些视频。",
+      "note": "spend time on 表示时间投入。",
       "vocabs": [
         {
-          "word": "It's not as if",
-          "meaning": "又不是说……；并非好像……",
-          "example": "It's not as if we have already read every book in the library."
+          "word": "released for free",
+          "meaning": "免费发布",
+          "example": "The recording was released for free."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 303745,
-      "endMs": 309745,
-      "en": "We still have questions about physical laws, the origin of life and how to define it.",
-      "zh": "物理定律、生命如何起源，以及怎样定义生命，都仍有待解答。",
-      "note": "origin 指事物的开端；how to define it 中的 it 指 life。",
+      "startMs": 376320,
+      "endMs": 380520,
+      "en": "Well, the answer is simple. It's possible because of our shop.",
+      "zh": "嗯，答案很简单。因为我们的商店，这才成为可能。",
+      "note": "because of 后接名词短语说明原因。",
       "vocabs": [
         {
-          "word": "the origin of life",
-          "meaning": "生命的起源",
-          "example": "The museum introduces several ideas about the origin of life."
+          "word": "because of",
+          "meaning": "因为",
+          "example": "The trip was delayed because of snow."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 309745,
-      "endMs": 314745,
-      "en": "Consciousness and the possibility of life elsewhere leave open questions too.",
-      "zh": "意识是什么、别处有没有生命，也都还是开放的问题。",
-      "note": "open question 指仍待解答的问题；leave 表示问题目前保留，而非断定答案。",
+      "startMs": 381280,
+      "endMs": 386260,
+      "en": "Our products are a piece of Kurzgesagt that you can touch, read and have around you.",
+      "zh": "我们的产品是你能触摸、阅读并放在身边的 Kurzgesagt 的一部分。",
+      "note": "a piece of 在此指品牌作品的实物延伸。",
       "vocabs": [
         {
-          "word": "leave open questions",
-          "meaning": "留下一些尚未解答的问题",
-          "example": "The early results leave open questions about the timeline."
+          "word": "a piece of",
+          "meaning": "一部分；一件",
+          "example": "She saved a piece of art."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 314745,
-      "endMs": 317745,
-      "en": "But we can try to find some answers.",
-      "zh": "但我们可以试着找到一些答案。",
-      "note": "try to 表示尝试；some 限定只追求某些问题的答案，不宣称能解决全部。",
+      "startMs": 386880,
+      "endMs": 391820,
+      "en": "Just like our videos, they're a vital part of our dream to inspire people all around the world.",
+      "zh": "就像我们的视频一样，它们是我们激励世界各地人们这一梦想的重要组成部分。",
+      "note": "vital 表示至关重要。",
       "vocabs": [
         {
-          "word": "try to find some answers",
-          "meaning": "试着找出一些答案",
-          "example": "The team will try to find some answers in the archive."
+          "word": "vital",
+          "meaning": "至关重要的",
+          "example": "Trust is vital to a team."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 317745,
-      "endMs": 324745,
-      "en": "There is more to explore, people to help, diseases to study, and joy to find, including in video games.",
-      "zh": "还有更多事物可探索，有人可以帮助，有疾病值得研究，也有快乐可以寻找，比如在电子游戏里。",
-      "note": "一连串名词加不定式并列，列出可做的事情；游戏是旁白轻松的收尾例子。",
+      "startMs": 392520,
+      "endMs": 400660,
+      "en": "Our carefully researched infographic posters are now part of so many people's homes, teaching them about evolution, black holes and the night sky.",
+      "zh": "我们经过认真研究制作的信息图海报如今已成为许多人家中的一部分，让他们了解进化、黑洞和夜空。",
+      "note": "infographic 指用图表传递信息。",
       "vocabs": [
         {
-          "word": "joy to find",
-          "meaning": "可以找到的快乐",
-          "example": "There is still joy to find in the small details."
+          "word": "infographic",
+          "meaning": "信息图",
+          "example": "The infographic summarizes the data."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 324745,
-      "endMs": 331385,
-      "en": "The video closes by reflecting on how much there still is to do.",
-      "zh": "影片最后回过头来想：还有多少事情可以做。",
-      "note": "close by doing 表示以某项动作结束；reflect on 表示回想或认真思考。",
+      "startMs": 401360,
+      "endMs": 404820,
+      "en": "While our gratitude journal helps improve lives every day.",
+      "zh": "而我们的感恩日记每天都在帮助改善生活。",
+      "note": "gratitude journal 为频道商品；此处为原片宣传语。",
       "vocabs": [
         {
-          "word": "closes by reflecting on",
-          "meaning": "以思考……收尾",
-          "example": "The essay closes by reflecting on what the writer learned from her first job."
+          "word": "gratitude",
+          "meaning": "感恩",
+          "example": "She expressed gratitude for their help."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 331385,
-      "endMs": 336985,
-      "en": "If time is limited, finding enjoyment and meaning can be worthwhile on their own.",
-      "zh": "如果时间有限，找到乐趣和意义本身就可能值得。",
-      "note": "on their own 表示不靠别的理由也成立；worthwhile 指值得投入时间或精力。",
+      "startMs": 405540,
+      "endMs": 409860,
+      "en": "A special thanks goes out to everyone who appreciates our weirder product ideas.",
+      "zh": "特别感谢每一个喜欢我们那些更古怪的产品创意的人。",
+      "note": "goes out to 是向某人表达感谢的习惯语。",
       "vocabs": [
         {
-          "word": "worthwhile on their own",
-          "meaning": "本身就值得",
-          "example": "A walk and a good conversation can be worthwhile on their own."
+          "word": "appreciates",
+          "meaning": "欣赏；感谢",
+          "example": "She appreciates thoughtful design."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 336985,
-      "endMs": 342424,
-      "en": "Helping other people can be part of that meaning.",
-      "zh": "帮助别人也可以成为这种意义的一部分。",
-      "note": "can 与 be part of 连用，表示这是可能的组成部分，不是必要条件。",
+      "startMs": 410600,
+      "endMs": 419760,
+      "en": "Every Kurzgesagt product you buy directly funds another moment we get to spend working on our videos, and you get a special piece of Kurzgesagt in return.",
+      "zh": "你购买的每件 Kurzgesagt 产品都直接资助我们再投入一段时间制作视频，而作为回报，你也得到一件特别的 Kurzgesagt 作品。",
+      "note": "in return 表示作为交换或回报。",
       "vocabs": [
         {
-          "word": "be part of",
-          "meaning": "成为……的一部分",
-          "example": "Learning a song can be part of the class project."
+          "word": "in return",
+          "meaning": "作为回报",
+          "example": "They gave us advice and asked nothing in return."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 342424,
-      "endMs": 345865,
-      "en": "The narrator ends the thought with a joke about a future among the stars.",
-      "zh": "旁白最后以一个关于星际未来的笑话收住了这个话题。",
-      "note": "end A with B 表示用 B 给 A 收尾，这里的 thought 指一段思路。",
+      "startMs": 420600,
+      "endMs": 425280,
+      "en": "Thank you so much for being a part of our story and for making this channel possible.",
+      "zh": "非常感谢你成为我们故事的一部分，并让这个频道得以存在。",
+      "note": "make ... possible 表示使某事成为可能。",
       "vocabs": [
         {
-          "word": "ends the thought with a joke",
-          "meaning": "以一个笑话结束这番思考",
-          "example": "The speaker ends the thought with a joke about the crowded morning train."
+          "word": "making this channel possible",
+          "meaning": "让这个频道得以存在",
+          "example": "Viewers help make this channel possible."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 346584,
-      "endMs": 350825,
-      "en": "Its point is that people can decide what a meaningful life looks like for them.",
-      "zh": "这番话的意思是，有意义的生活是什么样子，可以由人们自己决定。",
-      "note": "what 引出嵌入的问句，用陈述语序 a meaningful life looks，不倒装。",
+      "startMs": 426080,
+      "endMs": 429760,
+      "en": "The birb humans of Kurzgesagt are eternally grateful.",
+      "zh": "Kurzgesagt 的鸟人们永远心怀感激。",
+      "note": "birb 是 bird 的网络俏皮拼写；此处是频道以鸟形吉祥物自嘲的幽默称呼。",
       "vocabs": [
         {
-          "word": "what a meaningful life looks like",
-          "meaning": "有意义的生活是什么样子",
-          "example": "They discussed what a meaningful life looks like after retirement."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 350825,
-      "endMs": 359625,
-      "en": "It's time to reveal our darkest secret. This may come as a surprise to you,",
-      "zh": "是时候揭开我们最深藏的秘密了。这也许会让你吃惊，",
-      "note": "come as a surprise 是固定搭配，表示某件事发生或揭晓时令人吃惊。",
-      "vocabs": [
-        {
-          "word": "come as a surprise to you",
-          "meaning": "让你意外",
-          "example": "It may come as a surprise to you that the bakery opens before dawn."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 359625,
-      "endMs": 365945,
-      "en": "but Kurzgesagt is run by humans, not its illustrated birds.",
-      "zh": "不过，Kurzgesagt 是由真人运营的，不是由画里的小鸟运营的。",
-      "note": "run 在这里是“运营、管理”，不是“跑步”；by 引出运营者。",
-      "vocabs": [
-        {
-          "word": "is run by humans",
-          "meaning": "由人类运营",
-          "example": "The station is run by volunteers."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 366585,
-      "endMs": 371544,
-      "en": "The closing describes the research,",
-      "zh": "片尾介绍了制作视频所需的调研、",
-      "note": "closing 可以作名词，指作品或讲话的结尾部分。",
-      "vocabs": [
-        {
-          "word": "The closing describes",
-          "meaning": "片尾介绍了……",
-          "example": "The closing describes how the town changed after the railway arrived."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 371544,
-      "endMs": 377225,
-      "en": "writing and animation involved in making the videos.",
-      "zh": "撰稿和动画制作。",
-      "note": "involved in 作后置修饰，说明前面列举的工作属于制作流程。",
-      "vocabs": [
-        {
-          "word": "involved in making the videos",
-          "meaning": "参与或包含在视频制作中的",
-          "example": "He described the work involved in preparing the exhibition."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 377225,
-      "endMs": 383305,
-      "en": "The team credits its shop with helping fund production at the time.",
-      "zh": "团队说，自家商店在当时帮助提供了制作经费。",
-      "note": "credit A with doing B 表示认可 A 对 B 的贡献，不是给 A 发放贷款。",
-      "vocabs": [
-        {
-          "word": "credits its shop with helping fund production",
-          "meaning": "把部分制作经费归功于自家商店",
-          "example": "The theater credits its volunteers with keeping the festival affordable."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 383305,
-      "endMs": 389225,
-      "en": "It describes the products as tangible versions of its illustrations.",
-      "zh": "团队把这些商品称为插画的实体版本。",
-      "note": "tangible 在这里指实实在在、可以触摸，与数字画面相对。",
-      "vocabs": [
-        {
-          "word": "tangible versions",
-          "meaning": "有形的实体版本",
-          "example": "The studio made tangible versions of the digital models for the exhibit."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 389225,
-      "endMs": 395225,
-      "en": "The video mentions science posters intended to spark curiosity,",
-      "zh": "视频提到了一些旨在激发好奇心的科学海报，",
-      "note": "intended to 表示设计目的，不保证达成；spark 在这里比喻引起兴趣。",
-      "vocabs": [
-        {
-          "word": "intended to spark curiosity",
-          "meaning": "旨在激发好奇心",
-          "example": "The display was intended to spark curiosity about local history."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 395225,
-      "endMs": 399785,
-      "en": "including illustrations about evolution, black holes,",
-      "zh": "其中有关于演化、黑洞",
-      "note": "including 引出所列类别中的若干例子，通常不表示罗列已穷尽。",
-      "vocabs": [
-        {
-          "word": "including illustrations about",
-          "meaning": "包括关于……的插画",
-          "example": "The book has several foldouts, including illustrations about weather."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 399785,
-      "endMs": 405945,
-      "en": "and the night sky. It also references a journal.",
-      "zh": "和夜空的插图。视频还提到一本手账。",
-      "note": "reference 可作动词，表示提到；journal 此处指用于记录的本子，不是学术期刊。",
-      "vocabs": [
-        {
-          "word": "references a journal",
-          "meaning": "提到一本手账",
-          "example": "The letter references a journal that belonged to her aunt."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 405945,
-      "endMs": 411785,
-      "en": "The team thanks viewers who enjoyed its more unusual ideas.",
-      "zh": "团队感谢那些喜欢他们较为另类创意的观众。",
-      "note": "more unusual 是比较级，表示比平常更出人意料，不一定是在贬低。",
-      "vocabs": [
-        {
-          "word": "more unusual ideas",
-          "meaning": "比较不寻常的点子",
-          "example": "Some of the more unusual ideas came from the youngest students."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 411785,
-      "endMs": 417385,
-      "en": "It says that purchases helped support the making of the videos.",
-      "zh": "团队说，观众当时购买商品，帮助支持了视频制作。",
-      "note": "help 后可直接接动词原形；过去式 helped 将贡献定位在已叙述的时期。",
-      "vocabs": [
-        {
-          "word": "helped support",
-          "meaning": "帮助支持",
-          "example": "Ticket sales helped support the school play."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 417385,
-      "endMs": 423385,
-      "en": "The studio thanks the audience for being part of the channel's story",
-      "zh": "工作室感谢观众成为这个频道故事的一部分，",
-      "note": "thank someone for 后可接 -ing 形式说明感谢的缘由；story 指频道的发展历程。",
-      "vocabs": [
-        {
-          "word": "being part of the channel's story",
-          "meaning": "成为这个频道故事的一部分",
-          "example": "The organizers thanked everyone for being part of the neighborhood's story."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 423385,
-      "endMs": 440824,
-      "en": "and for helping make the channel possible.",
-      "zh": "也感谢他们让这个频道得以办起来。",
-      "note": "make 加宾语和形容词 possible，表示使某事得以实现。",
-      "vocabs": [
-        {
-          "word": "helping make the channel possible",
-          "meaning": "为频道能够办起来出了一份力",
-          "example": "The librarian thanked the staff for helping make the event possible."
+          "word": "grateful",
+          "meaning": "感激的",
+          "example": "We are grateful for your help."
         }
       ]
     }
