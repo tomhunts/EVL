@@ -7,1170 +7,1020 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3000,
+      "endMs": 2540,
       "en": "Mom, can I have a Kurzgesagt?",
-      "zh": "妈妈，能给我买个 Kurzgesagt 吗？",
-      "note": "常用于开口要东西；把频道说成可以购买的物件，是在铺垫网络梗。",
+      "zh": "妈妈，我能要一个 Kurzgesagt 吗？",
+      "note": "can I have... 为请求表达；这是原片开头的模仿梗。",
       "vocabs": [
         {
           "word": "can I have",
-          "meaning": "能给我……吗",
-          "example": "Can I have a larger cup, please?"
+          "meaning": "我能要……吗",
+          "example": "Can I have a glass of water?"
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 6000,
+      "startMs": 3020,
+      "endMs": 5420,
       "en": "No, we have a Kurzgesagt at home.",
-      "zh": "不行，家里已经有 Kurzgesagt 了。",
-      "note": "套用「家里已经有」的模因话术，暗示家里那个是差强人意的替代品。",
+      "zh": "不行，我们家里已经有一个 Kurzgesagt 了。",
+      "note": "at home 指在家；这是互联网“家里有同款”梗的第二句。",
       "vocabs": [
         {
           "word": "at home",
-          "meaning": "在家里",
-          "example": "We don't need batteries; we have some at home."
+          "meaning": "在家",
+          "example": "We have a printer at home."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 6000,
-      "endMs": 8000,
+      "startMs": 5860,
+      "endMs": 8500,
       "en": "The Kurzgesagt at home.",
-      "zh": "家里的 Kurzgesagt：",
-      "note": "这是模因的揭晓文字；定冠词指前一句提到的那个替代品。",
+      "zh": "家里的那个 Kurzgesagt。",
+      "note": "以名词短语作独立句，通常在梗中展示质量较差的替代品。",
       "vocabs": [
         {
-          "word": "The Kurzgesagt at home",
-          "meaning": "家里那个 Kurzgesagt",
-          "example": "The meme labels the imitation “The Kurzgesagt at home.”"
+          "word": "at home",
+          "meaning": "在家；家里的",
+          "example": "The coffee at home."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 8000,
-      "endMs": 10000,
-      "en": "Er...",
-      "zh": "呃……",
-      "note": "停顿声表示犹豫或尴尬，并不需要补出一句完整评价。",
+      "startMs": 8680,
+      "endMs": 10780,
+      "en": "Uh, lovely.",
+      "zh": "呃，真可爱啊。",
+      "note": "lovely 在此为反讽，配合原片前面模仿画面。",
       "vocabs": [
         {
-          "word": "Er",
-          "meaning": "呃；嗯",
-          "example": "Er, I think we opened the wrong file."
+          "word": "lovely",
+          "meaning": "可爱的；美好的",
+          "example": "That's a lovely picture."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 10000,
-      "endMs": 11000,
-      "en": "Lovely.",
-      "zh": "真不错啊。",
-      "note": "单词本身是夸赞，但前面有尴尬停顿，这里带反讽。",
+      "startMs": 11640,
+      "endMs": 21380,
+      "en": "The AI Slop Industrial Complex is finally openly and shamelessly advertising AI slop machines to automate Kurzgesagt videos.",
+      "zh": "AI 垃圾内容产业复合体终于公开而无耻地宣传 AI 垃圾内容生成机器，用来自动制作 Kurzgesagt 视频。",
+      "note": "AI slop 是贬义用语，指大量低质量 AI 生成内容；这里明确保留 Kurzgesagt 2026 年视频的批评立场，并非独立调查结论。",
       "vocabs": [
         {
-          "word": "Lovely",
-          "meaning": "真不错；真好",
-          "example": "Lovely. The printer has jammed again."
+          "word": "shamelessly",
+          "meaning": "无耻地；不知羞耻地",
+          "example": "The columnist described the promotion as shamelessly misleading."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 11000,
-      "endMs": 22000,
-      "en": "The AI Slop Industrial Complex is finally openly and shamelessly advertising AI Slop machines to automate Kurzgesagt videos.",
-      "zh": "生产 AI 垃圾内容的产业集团，终于开始公然兜售自动制作 Kurzgesagt 视频的 AI 垃圾内容生产工具了，连遮掩都懒得遮掩。",
-      "note": "沿用常带批判色彩的说法；AI slop 是创作者贬称低质生成内容的用语，不是客观分类。",
+      "startMs": 22180,
+      "endMs": 32200,
+      "en": "Yes, Hyperframe Studios, why would we be so dumb to put 1,200 hours into one video if you can just create an AI slop Kurzgesagt version in two hours?",
+      "zh": "没错，Hyperframe Studios，要是你只需两小时就能制作一个 AI 垃圾版 Kurzgesagt，我们为什么会蠢到为一段视频投入一千二百小时？",
+      "note": "反讽问句对比时间投入，原片指名评论该公司；时数是作者的声称和比较，不是独立核验的结论。",
       "vocabs": [
         {
-          "word": "Industrial Complex",
-          "meaning": "产业集团；产业复合体",
-          "example": "The essay criticizes what it calls the wellness industrial complex."
+          "word": "put",
+          "meaning": "投入",
+          "example": "They put considerable effort into the work."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 22000,
-      "endMs": 32000,
-      "en": "Yes, Hyperframe Studios, why would we be so dumb to put 1200 hours into one video if you can just create an AI Slop Kurzgesagt version in two hours?",
-      "zh": "是啊，Hyperframe Studios，要是两小时就能做个低质 AI 版的 Kurzgesagt 视频，我们还傻乎乎地花 1200 小时做一支干嘛？",
-      "note": "put 时间 into 表投入；反问是创作者的讽刺，数字与比较按其口述保留，不作独立核实。",
+      "startMs": 32740,
+      "endMs": 37420,
+      "en": "Research, fact-checking, human effort, creativity, or love.",
+      "zh": "研究、事实核查、人类的努力、创造力，或者热爱。",
+      "note": "连续列举作者重视的创作环节；fact-checking 指核实事实。",
       "vocabs": [
         {
-          "word": "put 1200 hours into",
-          "meaning": "投入 1200 小时做……",
-          "example": "The crew put 1200 hours into restoring the old boat."
+          "word": "fact-checking",
+          "meaning": "事实核查",
+          "example": "Fact-checking is part of editorial work."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 32000,
-      "endMs": 37000,
-      "en": "Research, fact-checking, human effort, creativity, or love.",
-      "zh": "研究、事实核查、人的努力、创造力，还有热爱。",
-      "note": "这一串名词本身不是完整句，下条用反问讽刺轻视这些投入的态度。",
+      "startMs": 38060,
+      "endMs": 39480,
+      "en": "Who needs any of that anyways?",
+      "zh": "反正谁需要这些东西呢？",
+      "note": "anyways 是口语，配合反问表现作者的讽刺，而非真正否定研究等工作。",
       "vocabs": [
         {
-          "word": "fact-checking",
-          "meaning": "事实核查",
-          "example": "Good fact-checking takes time and attention."
+          "word": "anyways",
+          "meaning": "反正；总之（口语）",
+          "example": "I decided to try it anyways."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 37000,
-      "endMs": 39000,
-      "en": "Who needs any of that anyways?",
-      "zh": "反正谁需要这些呢？",
-      "note": "这是反问；any of that 一起指前一句列出的创作投入。",
+      "startMs": 40260,
+      "endMs": 48240,
+      "en": "It's incredibly disheartening to see the worst people threatening our existence with literal garbage, but this is much bigger than Kurzgesagt.",
+      "zh": "看到最糟糕的人拿实实在在的垃圾威胁我们的生存，令人极其沮丧，但这个问题远不止 Kurzgesagt 自身。",
+      "note": "disheartening 表示令人泄气；worst people 和 garbage 是原片作者强烈评价，并非独立事实陈述。",
       "vocabs": [
         {
-          "word": "Who needs any of that",
-          "meaning": "谁需要那些东西呢",
-          "example": "Who needs any of that when a simple checklist will do?"
+          "word": "disheartening",
+          "meaning": "令人沮丧的",
+          "example": "The repeated setbacks were disheartening."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 39000,
-      "endMs": 48000,
-      "en": "It's incredibly disheartening to see the worst people threatening our existence with literal garbage, but this is much bigger than Kurzgesagt.",
-      "zh": "看到最差劲的人拿这种货色威胁我们的生存，真的让人心寒。但这件事远不只关系到 Kurzgesagt。",
-      "note": "英文在 garbage 后连接不顺，按上下文拆成两个意思；贬义和威胁判断都是创作者的立场。",
+      "startMs": 48720,
+      "endMs": 54500,
+      "en": "Generative AI is threatening to destroy something that we all can't easily get back again.",
+      "zh": "生成式 AI 正威胁着毁掉某种我们所有人都很难重新得到的东西。",
+      "note": "get back 指恢复或找回；这里是作者对创作文化的担忧，而非确定预测。",
       "vocabs": [
         {
-          "word": "incredibly disheartening",
-          "meaning": "让人极其灰心；非常令人心寒",
-          "example": "It was incredibly disheartening to see the same mistake repeated."
+          "word": "generative AI",
+          "meaning": "生成式人工智能",
+          "example": "Generative AI can produce text and images."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 49000,
-      "endMs": 54000,
-      "en": "Generative AI is threatening to destroy something that we all can't easily get back again.",
-      "zh": "生成式 AI 可能毁掉某些东西，而一旦失去，我们大家都很难再找回来。",
-      "note": "get back 说的是恢复，并非回到某个地点；这是旁白对创作环境的担忧。",
+      "startMs": 55320,
+      "endMs": 57200,
+      "en": "The pain of creation.",
+      "zh": "创作之痛。",
+      "note": "pain 在原片为创作过程中困难和挫折的比喻。",
       "vocabs": [
         {
-          "word": "get back again",
-          "meaning": "重新拿回；重新找回",
-          "example": "Some habits are surprisingly hard to get back again."
+          "word": "creation",
+          "meaning": "创作",
+          "example": "The process of creation takes practice."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 58000,
-      "endMs": 64000,
+      "startMs": 57840,
+      "endMs": 63860,
       "en": "One of the hardest parts of becoming good as a creative is this cruel phase of disconnection.",
-      "zh": "做创作，最难熬的一关，是经历那段残酷的落差期。",
-      "note": "这里的脱节是审美判断和实际创作能力对不上，不指网络断线。",
+      "zh": "成为优秀创作者的过程中，最难的部分之一是这种残酷的脱节阶段。",
+      "note": "a creative 指从事创意工作的人；disconnection 指个人审美与实际创作能力之间的落差。",
       "vocabs": [
         {
-          "word": "phase of disconnection",
-          "meaning": "脱节阶段；存在落差的一段时间",
-          "example": "The diary describes a phase of disconnection between ambition and ability."
+          "word": "disconnection",
+          "meaning": "脱节",
+          "example": "There was a disconnection between goals and results."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 64000,
-      "endMs": 71000,
+      "startMs": 63860,
+      "endMs": 71040,
       "en": "You have enough taste and understanding of what good looks or feels like, but you're not able to create it yourself yet.",
-      "zh": "你有足够的审美，也知道好的作品看起来或感受起来是什么样，可暂时还做不出来。",
-      "note": "good 在这里笼统指好作品；yet 表能力尚未跟上，并不说明永远做不出来。",
+      "zh": "你有了足够的审美，也理解优秀作品看起来或感受起来是什么样，但你还无法亲手创作出它。",
+      "note": "what good looks or feels like 是名词性从句；good 指优质作品的特征。",
       "vocabs": [
         {
-          "word": "what good looks or feels like",
-          "meaning": "好东西看起来或感受起来是什么样",
-          "example": "A beginner may know what good looks or feels like before being able to produce it."
+          "word": "taste",
+          "meaning": "审美；品味",
+          "example": "Practice can develop your taste."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 71000,
-      "endMs": 76000,
-      "en": "You draw, animate, paint, or write, and you know it's only okay.",
-      "zh": "你画画、做动画、绘画或写作，心里清楚自己的东西也就还行。",
-      "note": "only 压低评价；okay 不是夸好，而是说勉强过得去。",
+      "startMs": 71520,
+      "endMs": 78200,
+      "en": "You draw, animate, paint or write, and you know it's only okay, maybe not even that.",
+      "zh": "你画画、做动画、绘画或者写作，你知道作品只能算还行，也许甚至连还行都算不上。",
+      "note": "only okay 表示勉强过得去；maybe not even that 加强自我怀疑。",
       "vocabs": [
         {
-          "word": "it's only okay",
-          "meaning": "也就还行",
-          "example": "I tried the first recipe, but it's only okay."
+          "word": "animate",
+          "meaning": "制作动画",
+          "example": "She learned to animate characters."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 76000,
-      "endMs": 78000,
-      "en": "Maybe not even that.",
-      "zh": "也许连还行都算不上。",
-      "note": "that 指上一句的 okay；省略主语和动词，形成短促的自我否定。",
+      "startMs": 78600,
+      "endMs": 82400,
+      "en": "This is a painful sting and an insult to your ego.",
+      "zh": "这是一种刺痛，也是对你自尊的冒犯。",
+      "note": "sting 为刺痛的比喻；ego 是自我认同、自尊。",
       "vocabs": [
         {
-          "word": "not even that",
-          "meaning": "甚至连那样也达不到",
-          "example": "“Was the room warm?” “Not even that.”"
+          "word": "ego",
+          "meaning": "自我；自尊",
+          "example": "Criticism can bruise someone's ego."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 78000,
-      "endMs": 82000,
-      "en": "This is a painful sting and an insult to your ego.",
-      "zh": "这会刺痛你，也会伤到你的自尊。",
-      "note": "ego 在这里指对自己的评价或自尊，不指某个临床诊断。",
+      "startMs": 82900,
+      "endMs": 93240,
+      "en": "But it's also critically important, because in this space between knowing what good is supposed to be and your inability to produce it, your creative growth is happening.",
+      "zh": "但它也至关重要，因为在你知道优秀作品应该是什么样和你无法创作出它之间的这段距离上，你的创造力正在成长。",
+      "note": "space between 为抽象差距比喻；作者以个人创作经验讨论练习的重要性。",
       "vocabs": [
         {
-          "word": "an insult to your ego",
-          "meaning": "对自尊的打击",
-          "example": "Losing that contest felt like an insult to your ego."
+          "word": "inability",
+          "meaning": "无力；不能做到",
+          "example": "He recognized his inability to finish without help."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 82000,
-      "endMs": 93000,
-      "en": "But it's also critically important because in this space between knowing what good is supposed to be and your inability to produce it, your creative growth is happening.",
-      "zh": "但它也非常重要：你知道什么样才算好，却还做不出来，而创作能力正是在这道落差里成长。",
-      "note": "between A and B 把审美和动手能力放在两端；is happening 强调成长正在进行。",
+      "startMs": 93960,
+      "endMs": 95300,
+      "en": "It's here where you get better.",
+      "zh": "你正是在这里取得进步。",
+      "note": "it's here where 为强调所处阶段的口语结构。",
       "vocabs": [
         {
-          "word": "your inability to produce it",
-          "meaning": "你还做不出它的状态",
-          "example": "Don't confuse your inability to produce it today with a permanent limit."
+          "word": "get better",
+          "meaning": "变得更好",
+          "example": "You get better through practice."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 93000,
-      "endMs": 95000,
-      "en": "It's here where you get better.",
-      "zh": "你就是在这里进步的。",
-      "note": "It's here ... 加重对「这个阶段」的强调；get 加比较级表示过程中的变化。",
+      "startMs": 95760,
+      "endMs": 100880,
+      "en": "You can't become great at anything if you don't experience and power through these unpleasant emotions.",
+      "zh": "如果你不经历这些令人不快的情绪并努力挺过去，你就不可能在任何事情上做到卓越。",
+      "note": "power through 意为艰难时坚持完成；这是原片的个人创作观点。",
       "vocabs": [
         {
-          "word": "you get better",
-          "meaning": "你变得更好；你在进步",
-          "example": "You get better when someone points out where you can improve."
+          "word": "power through",
+          "meaning": "坚持挺过",
+          "example": "They powered through a difficult period."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 95000,
-      "endMs": 100000,
-      "en": "You can't become great at anything if you don't experience and power through these unpleasant emotions.",
-      "zh": "如果你不经历这些难受的情绪，也不咬牙撑过去，就很难把任何事情做到出色。",
-      "note": "不是用力量穿过物体，而是在难受或费力的时候仍坚持。",
+      "startMs": 101560,
+      "endMs": 108220,
+      "en": "You smash your head against a project, look at your art, sigh in disappointment, and occasionally feel like a fraud.",
+      "zh": "你为一个项目苦苦挣扎，看着自己的作品，失望地叹息，偶尔觉得自己像个冒牌货。",
+      "note": "smash your head against 是夸张比喻，指困难中反复尝试，并非真的伤害自己。",
       "vocabs": [
         {
-          "word": "power through",
-          "meaning": "咬牙熬过去；顶住并继续",
-          "example": "We had to power through the last hour of the hike."
+          "word": "feel like a fraud",
+          "meaning": "觉得自己像个冒牌货",
+          "example": "New artists sometimes feel like a fraud."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 101000,
-      "endMs": 108000,
-      "en": "You smash your head against a project, look at your art, sigh in disappointment, and occasionally feel like a fraud.",
-      "zh": "你在一个项目上拼得头破血流，看着自己的作品失望叹气，偶尔觉得自己根本是个冒牌货。",
-      "note": "smash your head 是夸张描述反复碰壁；fraud 在此形容自我怀疑，并不承认欺诈行为。",
+      "startMs": 108740,
+      "endMs": 110540,
+      "en": "You don't know if you'll ever get there.",
+      "zh": "你不知道自己是否终有一天能做到。",
+      "note": "get there 非字面到达地点，表示实现目标。",
       "vocabs": [
         {
-          "word": "feel like a fraud",
-          "meaning": "觉得自己是个冒牌货",
-          "example": "Even experienced performers sometimes feel like a fraud before stepping on stage."
+          "word": "get there",
+          "meaning": "达到目标",
+          "example": "Keep practicing and you may get there."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 108000,
-      "endMs": 110000,
-      "en": "You don't know if you'll ever get there.",
-      "zh": "你不知道自己到底能不能达到那个水平。",
-      "note": "get there 指达到想要的水准；ever 把可能性拉到整个未来。",
+      "startMs": 110780,
+      "endMs": 116220,
+      "en": "And then, suddenly, everything clicks into place, and you feel it.",
+      "zh": "然后突然间，一切都豁然贯通，而你感受到了它。",
+      "note": "click into place 比喻各部分突然相互吻合、事情一下明白了。",
       "vocabs": [
         {
-          "word": "ever get there",
-          "meaning": "究竟能不能达到那个目标",
-          "example": "I wondered whether I'd ever get there without more practice."
+          "word": "clicks into place",
+          "meaning": "豁然贯通；变得顺畅",
+          "example": "After more practice, everything clicks into place."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 110000,
-      "endMs": 114000,
-      "en": "And then, suddenly, everything clicks into place.",
-      "zh": "然后突然间，一切都对上了。",
-      "note": "原可形容部件严丝合缝地卡好；这里比喻能力和判断突然接得上。",
+      "startMs": 116220,
+      "endMs": 120480,
+      "en": "A rush you can barely describe to anyone who's never experienced it.",
+      "zh": "一种兴奋感，你几乎无法向从未经历过这种感觉的人描述。",
+      "note": "rush 指突然涌现的强烈感受；barely 表示几乎不能。",
       "vocabs": [
         {
-          "word": "clicks into place",
-          "meaning": "突然对上；一下子想通",
-          "example": "Once you see the pattern, everything clicks into place."
+          "word": "a rush",
+          "meaning": "一阵兴奋",
+          "example": "She felt a rush of excitement."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 114000,
-      "endMs": 116000,
-      "en": "And you feel it.",
-      "zh": "你能感觉到。",
-      "note": "短句把焦点放回体验；it 指前句突然贯通的感觉。",
+      "startMs": 120980,
+      "endMs": 124220,
+      "en": "You lock in and your art comes out good.",
+      "zh": "你专注进去，作品终于做得不错。",
+      "note": "lock in 为口语，指高度专注进入状态。",
       "vocabs": [
         {
-          "word": "you feel it",
-          "meaning": "你能感觉到它",
-          "example": "When the timing is right, you feel it."
+          "word": "lock in",
+          "meaning": "进入专注状态",
+          "example": "I need to lock in and finish the draft."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 116000,
-      "endMs": 120000,
-      "en": "A rush you can barely describe to anyone who's never experienced it.",
-      "zh": "那种一下子涌上来的兴奋，没经历过的人很难听你讲明白。",
-      "note": "barely 表几乎做不到；who's never experienced it 限定听你描述的人。",
+      "startMs": 124780,
+      "endMs": 127320,
+      "en": "You did better than before, and you know it.",
+      "zh": "你做得比以前更好，而且你自己知道。",
+      "note": "better than before 为比较级，强调对比自身过去的表现。",
       "vocabs": [
         {
-          "word": "can barely describe",
-          "meaning": "几乎无法描述",
-          "example": "I can barely describe how quiet the city felt that morning."
+          "word": "better than before",
+          "meaning": "比以前更好",
+          "example": "The second attempt was better than before."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 120000,
-      "endMs": 124000,
-      "en": "You lock in, and your art comes out good.",
-      "zh": "你全神贯注，最后作品真的做得不错。",
-      "note": "lock in 在口语中可指集中注意力；comes out good 说的是作品最后呈现得好。",
+      "startMs": 127780,
+      "endMs": 129760,
+      "en": "A real sense of pride and achievement.",
+      "zh": "一种真正的自豪感和成就感。",
+      "note": "a sense of 表示某种感觉、意识。",
       "vocabs": [
         {
-          "word": "You lock in",
-          "meaning": "你完全进入专注状态",
-          "example": "Once you lock in, the noise around you matters less."
+          "word": "achievement",
+          "meaning": "成就",
+          "example": "Completing the project was an achievement."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 124000,
-      "endMs": 127000,
-      "en": "You did better than before, and you know it.",
-      "zh": "你比上次做得更好，而且自己也知道。",
-      "note": "than before 不需要说出完整参照句；比的是创作者自身的进步。",
+      "startMs": 130120,
+      "endMs": 131540,
+      "en": "It was all worth it.",
+      "zh": "这一切都是值得的。",
+      "note": "worth it 为口语，指值得所投入的时间与精力。",
       "vocabs": [
         {
-          "word": "better than before",
-          "meaning": "比以前更好",
-          "example": "The second version sounds better than before."
+          "word": "worth it",
+          "meaning": "值得",
+          "example": "The long practice was worth it."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 127000,
-      "endMs": 129000,
-      "en": "A real sense of pride and achievement.",
-      "zh": "那是真切的自豪感和成就感。",
-      "note": "sense of 后面可并列 pride 和 achievement；本条用名词短语突出感受。",
+      "startMs": 132000,
+      "endMs": 137780,
+      "en": "If you care about becoming good or better, you need to feel the pain of creation and survive it.",
+      "zh": "如果你在意变得优秀或变得更好，就需要感受创作之痛并挺过去。",
+      "note": "survive it 是比喻克服创作挫折；原片表达作者的训练理念。",
       "vocabs": [
         {
-          "word": "a real sense of pride",
-          "meaning": "真切的自豪感",
-          "example": "Finishing the mural gave her a real sense of pride."
+          "word": "care about",
+          "meaning": "在意",
+          "example": "If you care about quality, review the details."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 129000,
-      "endMs": 131000,
-      "en": "It was all worth it.",
-      "zh": "这一切都值了。",
-      "note": "it 总括前面的努力与不快，表示结果配得上这些代价。",
+      "startMs": 138300,
+      "endMs": 139440,
+      "en": "Pick yourself up again.",
+      "zh": "重新振作起来。",
+      "note": "pick oneself up 指经历失败后重新开始。",
       "vocabs": [
         {
-          "word": "worth it",
-          "meaning": "值得；没白费",
-          "example": "The walk was long, but the view made it worth it."
+          "word": "pick yourself up",
+          "meaning": "振作起来",
+          "example": "After a setback, pick yourself up and try again."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 131000,
-      "endMs": 137000,
-      "en": "If you care about becoming good or better, you need to feel the pain of creation and survive it.",
-      "zh": "如果你在乎把事情做好、做得更好，就得经历创作的痛苦，还要挺过来。",
-      "note": "survive it 是比喻熬过挫折，不是在说创作会造成生命危险。",
+      "startMs": 140020,
+      "endMs": 144400,
+      "en": "Create your next thing, inching slowly towards the artist you want to be.",
+      "zh": "创作下一件作品，一点一点靠近你想成为的艺术家。",
+      "note": "inch towards 为逐渐接近目标的比喻。",
       "vocabs": [
         {
-          "word": "the pain of creation",
-          "meaning": "创作过程的痛苦",
-          "example": "The essay is about the pain of creation and the joy of finishing."
+          "word": "inching",
+          "meaning": "缓慢前进",
+          "example": "The project is inching towards completion."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 137000,
-      "endMs": 139000,
-      "en": "Pick yourself up again.",
-      "zh": "再振作起来。",
-      "note": "反身短语原指跌倒后站起来，此处比喻从挫败中恢复。",
+      "startMs": 144400,
+      "endMs": 152180,
+      "en": "The pain makes you try again and again, find your own creative language and seek novel ways to make better art.",
+      "zh": "这种痛苦促使你一次次尝试，找到自己的创作语言，并寻找新颖的方法，创作出更好的艺术。",
+      "note": "creative language 指个人的表达方式；novel 作形容词意为新颖。",
       "vocabs": [
         {
-          "word": "Pick yourself up",
-          "meaning": "振作起来；重新站起来",
-          "example": "Pick yourself up and try a different approach."
+          "word": "novel",
+          "meaning": "新颖的",
+          "example": "The team tried a novel approach."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 139000,
-      "endMs": 141000,
-      "en": "Create your next thing.",
-      "zh": "再去做下一件作品。",
-      "note": "thing 是随口说法，重点是不停在一件成败上。",
+      "startMs": 152680,
+      "endMs": 161080,
+      "en": "This is why, no matter what prompt-generating AI “artists” tell themselves, they're neither creators nor artists.",
+      "zh": "这就是为什么，无论那些靠提示词生成作品的 AI 艺术家怎样对自己说，他们既不是创作者，也不是艺术家。",
+      "note": "neither...nor 并列否定；这是原片作者就创作劳动提出的价值判断，而非通用身份定义。",
       "vocabs": [
         {
-          "word": "your next thing",
-          "meaning": "你的下一件作品；你接下来要做的事",
-          "example": "Give yourself a day off before starting your next thing."
+          "word": "neither",
+          "meaning": "两者都不",
+          "example": "Neither option meets the requirement."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 141000,
-      "endMs": 144000,
-      "en": "Inching slowly towards the artist you want to be.",
-      "zh": "一点一点接近你想成为的创作者。",
-      "note": "inch 作动词表示挪动极小的距离；artist you want to be 里省略了关系词。",
+      "startMs": 161860,
+      "endMs": 168620,
+      "en": "They avoid the hard parts that mold your brain, that mold your hands, your eyes, your taste.",
+      "zh": "他们避开了那些塑造你的大脑、双手、双眼及审美的困难环节。",
+      "note": "mold 表示塑造；作者认为练习能形成技能。",
       "vocabs": [
         {
-          "word": "Inching slowly towards",
-          "meaning": "一点点向……靠近",
-          "example": "We're inching slowly towards a plan everyone can accept."
+          "word": "mold",
+          "meaning": "塑造",
+          "example": "Experience can mold our judgment."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 144000,
-      "endMs": 152000,
-      "en": "The pain makes you try again and again, find your own creative language, and seek novel ways to make better art.",
-      "zh": "正是这种痛苦让你反复尝试，找到自己的创作语言，还去寻找新办法，把作品做得更好。",
-      "note": "language 指表达风格，不是只能用口头语言；seek 比 look for 稍正式。",
+      "startMs": 169020,
+      "endMs": 172860,
+      "en": "They avoid pain that gives you intuition and skill.",
+      "zh": "他们避开了带给你直觉和技能的痛苦。",
+      "note": "give you intuition and skill 表示获得凭经验形成的能力；原片观点。",
       "vocabs": [
         {
-          "word": "creative language",
-          "meaning": "创作语言；个人表达方式",
-          "example": "She developed a creative language rooted in everyday sounds."
+          "word": "intuition",
+          "meaning": "直觉",
+          "example": "Practice develops intuition."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 152000,
-      "endMs": 155000,
-      "en": "This is why, no matter what prompt-generation",
-      "zh": "所以，不管那些靠提示词生成作品的……",
-      "note": "字幕切在意思还没说完的地方，下一段才承接关于提示词生成的判断。",
+      "startMs": 172860,
+      "endMs": 179760,
+      "en": "AI slop producers are taking this from young artists, from you, by offering speed and mediocracy.",
+      "zh": "AI 垃圾内容生产者正在借提供速度和平庸的模式，从年轻艺术家那里、从你这里夺走这些。",
+      "note": "mediocracy 是对平庸占主导的贬义表达；保留原片发音所对应的词，作者批评自动化创作模式，并非所有 AI 工具效果相同的结论。",
       "vocabs": [
         {
-          "word": "no matter what",
-          "meaning": "不管……怎么说，接下文构成让步从句",
-          "example": "No matter what, keep a copy of your first draft."
+          "word": "mediocracy",
+          "meaning": "平庸者主导的状态；平庸主义",
+          "example": "The critic described the culture as a mediocracy."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 155000,
-      "endMs": 161000,
-      "en": "AI artists tell themselves, they're neither creators nor artists.",
-      "zh": "……「AI 艺术家」怎么说服自己，作者认为他们既不是创作者，也不是艺术家。",
-      "note": "neither A nor B 同时否定两项；这是节目表达的立场，不是中立定义。",
+      "startMs": 180460,
+      "endMs": 184020,
+      "en": "AI slop machines make you feel like you did something, but you didn't.",
+      "zh": "AI 垃圾内容机器让你感觉自己做了什么，但实际上你并没有。",
+      "note": "make you feel like 为使人感觉好像；作者批评自动化替代练习的体验。",
       "vocabs": [
         {
-          "word": "neither creators nor artists",
-          "meaning": "既不是创作者，也不是艺术家",
-          "example": "The program was designed for neither doctors nor patients, but for hospital administrators."
+          "word": "feel like",
+          "meaning": "感觉好像",
+          "example": "It feels like we are making progress."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 161000,
-      "endMs": 169000,
-      "en": "They avoid the hard parts that mould your brain, that mould your hands, your eyes, your taste.",
-      "zh": "他们跳过了那些能锻炼大脑、双手、眼力和审美的困难环节。",
-      "note": "mould 是英式拼写，美式常写 mold；重复的 mould 强调练习塑造多项能力。",
+      "startMs": 184220,
+      "endMs": 186620,
+      "en": "Nothing good in life comes for free.",
+      "zh": "生活里没有什么好东西是毫无代价得到的。",
+      "note": "come for free 指不付出代价获得；这是作者的价值格言，并非普遍客观定律。",
       "vocabs": [
         {
-          "word": "mould your brain",
-          "meaning": "塑造你的思维",
-          "example": "The books you read as a child can mould your brain in subtle ways."
+          "word": "for free",
+          "meaning": "免费地；不付代价地",
+          "example": "The museum offers entry for free on Sundays."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 169000,
-      "endMs": 173000,
-      "en": "They avoid pain that gives you intuition and skill.",
-      "zh": "他们避开了那种能让人培养直觉和技艺的痛苦。",
-      "note": "intuition 指经验积累后不必逐步推理也能作判断的能力。",
+      "startMs": 186940,
+      "endMs": 191800,
+      "en": "You didn't learn, you didn't create, you didn't grow, you didn't share anything real.",
+      "zh": "你没有学习，没有创作，没有成长，也没有分享任何真正的东西。",
+      "note": "重复 didn't 形成排比，强化作者批评。",
       "vocabs": [
         {
-          "word": "intuition and skill",
-          "meaning": "直觉与技艺",
-          "example": "Working with a range of materials develops both intuition and skill."
+          "word": "grow",
+          "meaning": "成长",
+          "example": "We grow through experience."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 173000,
-      "endMs": 180000,
-      "en": "AI slop producers are taking this from young artists, from you, by offering speed and mediocrity.",
-      "zh": "制作 AI 劣质内容的人用速度和平庸的成品作诱饵，从年轻创作者手中，也从你手中，拿走了这种历练。",
-      "note": "slop 是旁白对粗制滥造内容的贬称；by offering 说明他们所批评的取舍。",
+      "startMs": 192720,
+      "endMs": 196680,
+      "en": "Kurzgesagt started out, well, bad. Very bad.",
+      "zh": "Kurzgesagt 刚起步时，嗯，做得不好。非常不好。",
+      "note": "start out 指起步时的状况；well 为停顿语气词。",
       "vocabs": [
         {
-          "word": "speed and mediocrity",
-          "meaning": "速度与平庸",
-          "example": "The editor warned that deadlines can create an unhappy mix of speed and mediocrity."
+          "word": "started out",
+          "meaning": "起步时",
+          "example": "We started out with a simple sketch."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 180000,
-      "endMs": 184000,
-      "en": "AI slot machines make you feel like you did something, but you didn't.",
-      "zh": "AI 就像老虎机，让你觉得自己做成了什么，可你并没有。",
-      "note": "slot machines 是有意使用的老虎机比喻，与前句对低质内容的 slop 不同。",
+      "startMs": 197240,
+      "endMs": 202800,
+      "en": "Our first sketches were funny, our first experiments in Illustrator horrifying and amateurish.",
+      "zh": "我们最初的草图很滑稽，最初在 Illustrator 中的尝试令人惊骇，而且十分业余。",
+      "note": "第二分句省略 were；Illustrator 是原片提及的绘图软件。",
       "vocabs": [
         {
-          "word": "make you feel like",
-          "meaning": "让你觉得像是……",
-          "example": "A good welcome can make you feel like you belong."
+          "word": "amateurish",
+          "meaning": "业余的；不专业的",
+          "example": "The first draft looked amateurish."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 184000,
-      "endMs": 192000,
-      "en": "Nothing good in life comes for free. You didn't learn, you didn't create, you didn't grow, you didn't share anything real.",
-      "zh": "生活里，美好的东西不会白白到手。你没有学习、创作或成长，也没分享任何真切的东西。",
-      "note": "for free 本指免费，这里也指无须时间和努力；后面排比加强语气。",
+      "startMs": 202860,
+      "endMs": 208740,
+      "en": "But by powering through it, we found our own unique creative language, our own style.",
+      "zh": "但通过努力挺过去，我们找到了自己独特的创作语言，自己的风格。",
+      "note": "by doing 说明方式；原片自述团队成长过程。",
       "vocabs": [
         {
-          "word": "comes for free",
-          "meaning": "无需付出就能得到",
-          "example": "A ticket comes for free with every annual membership."
+          "word": "powering through",
+          "meaning": "坚持挺过",
+          "example": "They made progress by powering through."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 192000,
-      "endMs": 197000,
-      "en": "Kurzgesagt started out, well, bad. Very bad.",
-      "zh": "Kurzgesagt 刚起步时，怎么说呢，表现很糟。非常糟。",
-      "note": "well 在句中用来稍作停顿，后面的 very bad 是自嘲式强调。",
+      "startMs": 209580,
+      "endMs": 213040,
+      "en": "And yes, we still have to go through the pain of creation.",
+      "zh": "没错，我们仍然要经历创作之痛。",
+      "note": "go through 指经历某种境况。",
       "vocabs": [
         {
-          "word": "started out",
-          "meaning": "起初是；一开始",
-          "example": "The group started out with three volunteers and one borrowed camera."
+          "word": "go through",
+          "meaning": "经历",
+          "example": "Everyone may go through setbacks."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 197000,
-      "endMs": 203000,
-      "en": "Our first sketches were funny, our first experiments in Illustrator, horrifying and amateurish.",
-      "zh": "最早的草图挺滑稽，最初在 Illustrator 里试做的东西，简直惨不忍睹，一看就是业余的。",
-      "note": "两个形容词省略重复的 were；horrifying 在自嘲中有夸张意味。",
+      "startMs": 213860,
+      "endMs": 218700,
+      "en": "Every new script or illustration starts out shitty. This script did.",
+      "zh": "每一份新稿或插图起初都糟透了。这份稿件也是。",
+      "note": "shitty 是粗俗口语，表达很糟；did 代替前一句谓语。",
       "vocabs": [
         {
-          "word": "horrifying and amateurish",
-          "meaning": "糟得吓人，而且很业余",
-          "example": "Looking back, the club joked that its first poster was horrifying and amateurish."
+          "word": "shitty",
+          "meaning": "糟透的（粗俗口语）",
+          "example": "The term is informal and can sound rude."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 203000,
-      "endMs": 209000,
-      "en": "But by powering through it, we found our own unique creative language, our own style.",
-      "zh": "但我们坚持熬过去，找到了自己的创作语言、自己的风格。",
-      "note": "by 加动名词交代实现结果的方式；it 回指难熬的初学阶段。",
+      "startMs": 219360,
+      "endMs": 221980,
+      "en": "Every time we need to overcome our self-doubt.",
+      "zh": "每一次，我们都需要克服自我怀疑。",
+      "note": "overcome 指克服；self-doubt 为缺乏对自身能力的信心。",
       "vocabs": [
         {
-          "word": "powering through it",
-          "meaning": "咬牙撑过去；坚持做完",
-          "example": "The last mile felt endless, but she kept powering through it."
+          "word": "self-doubt",
+          "meaning": "自我怀疑",
+          "example": "She learned to manage self-doubt."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 209000,
-      "endMs": 213000,
-      "en": "And yes, we still have to go through the pain of creation.",
-      "zh": "没错，我们现在依然得经历创作的痛苦。",
-      "note": "still 强调即便有了经验，艰难的阶段也并未消失。",
+      "startMs": 222800,
+      "endMs": 227140,
+      "en": "How hard it must be for young creatives not to give in to the allure of AI.",
+      "zh": "年轻创作者要不屈服于 AI 的诱惑，该有多难啊。",
+      "note": "how hard 为感叹句；give in to 指对诱惑或压力让步。",
       "vocabs": [
         {
-          "word": "go through",
-          "meaning": "经历；熬过",
-          "example": "Most writers go through several drafts before they are satisfied."
+          "word": "allure",
+          "meaning": "诱惑；吸引力",
+          "example": "The allure of a quick solution is strong."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 213000,
-      "endMs": 217000,
-      "en": "Every new script or illustration starts out shitty.",
-      "zh": "每一篇新脚本、每一张新插画，刚起头时都烂透了。",
-      "note": "shitty 是粗俗口语；不给初稿贴永久标签，starts out 将评价限制在开头。",
+      "startMs": 227720,
+      "endMs": 235860,
+      "en": "To have your writing streamlined, auto-generate an illustration to trace it, save hours on a project that would have cost you a whole night.",
+      "zh": "让你的写作更加顺畅，自动生成插图来临摹，在本来要花一整夜的项目上节省数小时。",
+      "note": "列举作者所描述的 AI 便捷之处；would have cost 为反事实过去结果。",
       "vocabs": [
         {
-          "word": "starts out shitty",
-          "meaning": "一开始很烂",
-          "example": "He jokes that every first draft starts out shitty, so he never expects perfection."
+          "word": "streamlined",
+          "meaning": "精简；优化",
+          "example": "The workflow was streamlined."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 217000,
-      "endMs": 222000,
-      "en": "This script did. Every time we need to overcome our self-doubt.",
-      "zh": "这篇脚本也是。每一次，我们都得克服自我怀疑。",
-      "note": "did 代替上一句 starts out shitty；此处跨句承接，避免重复。",
+      "startMs": 236760,
+      "endMs": 243040,
+      "en": "If you're a creative, especially if you want to get better and feel something real, please do it the hard way.",
+      "zh": "如果你是一位创作者，特别是如果你想变得更好、感受一些真正的东西，请走那条更艰难的路。",
+      "note": "the hard way 表示通过较费力的途径；作者建议重视实践过程。",
       "vocabs": [
         {
-          "word": "overcome our self-doubt",
-          "meaning": "克服我们的自我怀疑",
-          "example": "Sharing early work helped us overcome our self-doubt."
+          "word": "the hard way",
+          "meaning": "通过艰难方式",
+          "example": "He learned the lesson the hard way."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 222000,
-      "endMs": 227000,
-      "en": "How hard it must be for young creatives not to give in to the allure of AI.",
-      "zh": "对年轻创作者来说，要抵住 AI 的诱惑，一定很难吧。",
-      "note": "How hard 表感叹，must be 在这里推测感受，并非命令。",
+      "startMs": 243620,
+      "endMs": 247740,
+      "en": "Art doesn't need to be suffering, but growing creatively is not free.",
+      "zh": "艺术不必等同于受苦，但创造力的成长并非没有代价。",
+      "note": "not free 在这里指需要付出练习、时间等，不是说必须遭受痛苦。",
       "vocabs": [
         {
-          "word": "give in to the allure",
-          "meaning": "向诱惑屈服；抵不住吸引",
-          "example": "It's easy to give in to the allure of a quick fix."
+          "word": "creatively",
+          "meaning": "创造性地",
+          "example": "The team solved the problem creatively."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 227000,
-      "endMs": 236000,
-      "en": "To have your writing streamlined, auto-generate an illustration to trace it, save hours on a project that would have cost you a whole night.",
-      "zh": "让写作更省力，自动生成插画再沿着描，把原本要熬一整晚的项目省下好几个小时。",
-      "note": "cost 可以用时间作宾语；would have cost 表假设下本来会付出的代价。",
+      "startMs": 248320,
+      "endMs": 255980,
+      "en": "The pain of creation is necessary, and it makes the reward on the other side so, so much better and meaningful.",
+      "zh": "创作之痛是必要的，它使走到另一端后得到的回报好得多，也更有意义。",
+      "note": "on the other side 比喻度过困难后；作者的经验观点，不能把痛苦当作所有创作的先决条件。",
       "vocabs": [
         {
-          "word": "would have cost you a whole night",
-          "meaning": "原本会耗掉你整整一晚",
-          "example": "Without the new lighting setup, filming would have cost you a whole night."
+          "word": "reward",
+          "meaning": "回报",
+          "example": "The finished work was a reward for the effort."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 236000,
-      "endMs": 243000,
-      "en": "If you're a creative, especially if you want to get better and feel something real, please do it the hard way.",
-      "zh": "如果你是创作者，特别是如果你想进步，想感受到些真实的东西，请走那条更难的路。",
-      "note": "平时也可带批评意味，此处却是积极肯定费力过程。",
+      "startMs": 256740,
+      "endMs": 260500,
+      "en": "Any sort of achievement feels so much better if you earn it.",
+      "zh": "任何一种成就，如果是靠自己挣来的，感受都会好得多。",
+      "note": "earn 指通过努力获得；if 引出条件。",
       "vocabs": [
         {
-          "word": "do it the hard way",
-          "meaning": "选择费力的做法；不走捷径",
-          "example": "She chose to do it the hard way because she wanted to understand each step."
+          "word": "earn",
+          "meaning": "赢得；挣得",
+          "example": "Practice can help you earn confidence."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 243000,
-      "endMs": 248000,
-      "en": "Art doesn't need to be suffering, but growing creatively is not free.",
-      "zh": "艺术不必等于受苦，但创作能力的成长不会毫无代价。",
-      "note": "creatively 修饰 growing，强调成长的是创作能力，不是年龄。",
+      "startMs": 261040,
+      "endMs": 262700,
+      "en": "Don't take that from yourself.",
+      "zh": "不要从自己这里夺走这种感受。",
+      "note": "that 指上文靠努力获得的成就感。",
       "vocabs": [
         {
-          "word": "growing creatively",
-          "meaning": "在创作上成长",
-          "example": "Growing creatively can mean trying ideas that might not work."
+          "word": "take",
+          "meaning": "拿走；夺走",
+          "example": "Don't take away someone else's opportunity."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 248000,
-      "endMs": 256000,
-      "en": "The pain of creation is necessary, and it makes the reward on the other side so, so much better and meaningful.",
-      "zh": "旁白认为，创作中的艰难不可少，也正因为这些艰难，熬过去后的收获才更好、更有意义。",
-      "note": "the other side 比喻难关过后；so 重复用于口语强调。",
+      "startMs": 262860,
+      "endMs": 267340,
+      "en": "Maybe the slop industrial complex will destroy Kurzgesagt.",
+      "zh": "也许，垃圾内容产业复合体会摧毁 Kurzgesagt。",
+      "note": "maybe 表示作者担忧的可能未来，并非已证实的经营状态。",
       "vocabs": [
         {
-          "word": "the reward on the other side",
-          "meaning": "走过难关之后的收获",
-          "example": "After months of rehearsal, the reward on the other side was a performance we were proud of."
+          "word": "industrial complex",
+          "meaning": "产业复合体",
+          "example": "The term describes an interconnected industry."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 256000,
-      "endMs": 263000,
-      "en": "Any sort of achievement feels so much better if you earn it. Don't take that from yourself.",
-      "zh": "任何一种成就，如果是你亲手挣来的，感受都会好得多。别让自己失去这种感受。",
-      "note": "earn 不只指挣钱，也指凭行动换来的成果或信任。",
+      "startMs": 267740,
+      "endMs": 271220,
+      "en": "Animation creators like us are under very real pressure right now.",
+      "zh": "像我们这样的动画创作者眼下正承受十分真实的压力。",
+      "note": "under pressure 指处在压力之下；right now 指原片 2026 年 12 月的状态。",
       "vocabs": [
         {
-          "word": "if you earn it",
-          "meaning": "如果那是你靠努力得来的",
-          "example": "Praise means more if you earn it."
+          "word": "under very real pressure",
+          "meaning": "承受切实的压力",
+          "example": "Small teams can be under pressure."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 263000,
-      "endMs": 267000,
-      "en": "Maybe the slop industrial complex will destroy Kurzgesagt.",
-      "zh": "也许这个批量生产劣质内容的产业，会毁掉 Kurzgesagt。",
-      "note": "industrial complex 原指关联紧密的产业体系；这里是旁白带讽刺意味的称呼。",
+      "startMs": 271500,
+      "endMs": 274280,
+      "en": "But we're drawing a line in the sand here.",
+      "zh": "但我们在这里划出了一条不能越过的底线。",
+      "note": "draw a line in the sand 为习语，指明确不可逾越的原则。",
       "vocabs": [
         {
-          "word": "the slop industrial complex",
-          "meaning": "批量生产低质内容的产业体系",
-          "example": "The essay uses “the slop industrial complex” as a critical label for industrial-scale low-effort content."
+          "word": "drawing a line in the sand",
+          "meaning": "划定底线",
+          "example": "The team is drawing a line in the sand."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 267000,
-      "endMs": 271000,
-      "en": "Animation creators like us are under very real pressure right now.",
-      "zh": "像我们这样的动画创作者，现在确实承受着很大的压力。",
-      "note": "real 强调压力不是想象出来的；under pressure 是固定搭配。",
+      "startMs": 274540,
+      "endMs": 277760,
+      "en": "We are doubling down on human creativity,",
+      "zh": "我们正在进一步坚定对人类创造力的投入，",
+      "note": "double down on 指加倍坚持或投入。",
       "vocabs": [
         {
-          "word": "under very real pressure",
-          "meaning": "面临非常现实的压力",
-          "example": "Small venues are under very real pressure when rent rises."
+          "word": "doubling down",
+          "meaning": "加倍坚持",
+          "example": "They are doubling down on quality."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 271000,
-      "endMs": 274000,
-      "en": "But we're drawing a line in the sand here.",
-      "zh": "但我们在这里划下一条不能越过的线。",
-      "note": "这个习语表示明确说出不能接受或妥协的界限。",
+      "startMs": 278420,
+      "endMs": 284600,
+      "en": "on the self-doubt, the hard moments and the pride that you experience once you get to the other side.",
+      "zh": "投入于自我怀疑、困难时刻，以及当你走到另一端时所体验到的自豪感。",
+      "note": "on 承接上一句 double down on；get to the other side 比喻挺过困难。",
       "vocabs": [
         {
-          "word": "drawing a line in the sand",
-          "meaning": "划定立场底线",
-          "example": "The library is drawing a line in the sand against selling readers' data."
+          "word": "pride",
+          "meaning": "自豪",
+          "example": "The workers took pride in the result."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 274000,
-      "endMs": 278000,
-      "en": "We are doubling down on human creativity.",
-      "zh": "我们决定更加坚定地投入人类创作。",
-      "note": "double down on 指在受质疑或承压时更坚决投入，不一定真增加一倍。",
+      "startMs": 284880,
+      "endMs": 291560,
+      "en": "So next year, we'll dive deep into the pain of creation again and try to be even better.",
+      "zh": "所以明年，我们将再次深入创作之痛，努力做得更好。",
+      "note": "dive deep into 指深入投入；next year 依原片发表日指 2027 年。",
       "vocabs": [
         {
-          "word": "doubling down on",
-          "meaning": "加倍投入；更坚定地坚持",
-          "example": "The paper is doubling down on local reporting."
+          "word": "dive deep into",
+          "meaning": "深入探索",
+          "example": "We will dive deep into the topic."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 278000,
-      "endMs": 285000,
-      "en": "On the self-doubt, the hard moments and the pride that you experience once you get to the other side.",
-      "zh": "我们仍愿意面对自我怀疑、艰难时刻，以及终于熬过去后感受到的自豪。",
-      "note": "once 表一旦到了那个阶段；接上一条 on，续列创作过程中的体验。",
+      "startMs": 292980,
+      "endMs": 298100,
+      "en": "A new space art book or anything else from our shop is the best way to support us.",
+      "zh": "一本新的太空艺术画册，或者商店中的任何其他产品，是支持我们的最好方式。",
+      "note": "原片当时销售宣传内容，只作为字幕，不是本课直接购买建议。",
       "vocabs": [
         {
-          "word": "once you get to the other side",
-          "meaning": "一旦你熬过难关",
-          "example": "The steep climb feels worth it once you get to the other side."
+          "word": "support",
+          "meaning": "支持",
+          "example": "Readers can support the work."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 285000,
-      "endMs": 292000,
-      "en": "So next year, we'll dive deep into the pain of creation again and try to be even better.",
-      "zh": "所以明年，我们会再次投入艰难的创作过程，努力做得更好。",
-      "note": "dive 是潜入水中的比喻，这里指再次投入创作。",
+      "startMs": 298720,
+      "endMs": 310540,
+      "en": "Retrace our journey of becoming good at illustrating and explaining space across 200 elaborately designed pages that take you through the creative process behind our most iconic space videos.",
+      "zh": "通过两百页精心设计的内容，回顾我们逐渐擅长描绘和解释太空的历程，这些页面带你走进我们最具代表性的太空视频背后的创作过程。",
+      "note": "retrace one's journey 表示回溯历程；页数及产品描述为原片发布者宣传。",
       "vocabs": [
         {
-          "word": "dive deep into",
-          "meaning": "深入投入；全身心钻研",
-          "example": "Next term, the class will dive deep into documentary storytelling."
+          "word": "elaborately",
+          "meaning": "精心地；复杂地",
+          "example": "The book is elaborately designed."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 293000,
-      "endMs": 295000,
-      "en": "Thanks for watching!",
-      "zh": "感谢观看！",
-      "note": "thanks for 后接动名词，是视频结尾常见说法。",
+      "startMs": 310960,
+      "endMs": 318400,
+      "en": "Get an exclusive look at our early sketches, a few very interesting confessions and reveal some of our hidden Easter eggs.",
+      "zh": "独家查看我们早期的草图、一些有趣的坦诚自述，并发现我们隐藏的几个彩蛋。",
+      "note": "Easter eggs 在作品里指隐藏的小秘密或趣味细节。",
       "vocabs": [
         {
-          "word": "thanks for watching",
-          "meaning": "感谢观看",
-          "example": "Thanks for watching, and I'll see you in the next lesson."
+          "word": "exclusive look",
+          "meaning": "独家一窥",
+          "example": "The documentary offers an exclusive look behind the scenes."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 293048,
-      "endMs": 298807,
-      "en": "A new space art book or anything else from our shop is the best way to support us.",
-      "zh": "按节目里的说法，买他们的新太空画册或商店里的其他商品，是支持团队的一种好办法。",
-      "note": "best 是最高级，表达创作者自己的推广观点，不是本课程的购买推荐。",
+      "startMs": 319020,
+      "endMs": 324140,
+      "en": "Or do none of that and just flip through the book and get lost in the hundreds of high-quality illustrations.",
+      "zh": "或者什么都不做，只翻翻这本书，沉浸在数百幅高质量插图之中。",
+      "note": "flip through 表示快速翻阅；get lost in 表示沉浸。",
       "vocabs": [
         {
-          "word": "the best way to support us",
-          "meaning": "支持我们的最好办法，原视频宣传语",
-          "example": "The best way to support us right now is to share the event."
+          "word": "flip through",
+          "meaning": "翻阅",
+          "example": "I like to flip through art books."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 298807,
-      "endMs": 305048,
-      "en": "We trace our journey of becoming good at illustrating and explaining space across 200 elaborately",
-      "zh": "我们在 200 页精心设计的内容里，回顾自己如何逐渐学会绘制和讲解太空……",
-      "note": "trace 在此指按时间回看发展脉络；后面的 elaborately 接下一条的 designed。",
+      "startMs": 324920,
+      "endMs": 332940,
+      "en": "Get our new space video art book now and take home a true piece of Kurzgesagt history created by hand and with lots of love.",
+      "zh": "现在获取我们新的太空视频画册，把一件手工制作、满怀热爱的真正 Kurzgesagt 历史作品带回家。",
+      "note": "原片宣传邀请，不是当前交易承诺；by hand 表示手工。",
       "vocabs": [
         {
-          "word": "trace our journey",
-          "meaning": "回顾、梳理我们的历程",
-          "example": "The exhibition traces our journey from a small workshop to a public museum."
+          "word": "by hand",
+          "meaning": "手工地",
+          "example": "The illustration was drawn by hand."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 305048,
-      "endMs": 310008,
-      "en": "designed pages that take you through the creative process behind our most iconic space",
-      "zh": "……并带你走过那些最有代表性的太空……",
-      "note": "behind 不表示物理位置，而是“作品背后的”。下一条才出现被修饰的 videos。",
+      "startMs": 333560,
+      "endMs": 339940,
+      "en": "Every purchase directly funds everything we do on this channel and supports our team of over 70 creatives",
+      "zh": "每一笔购买都直接资助我们在这个频道所做的一切，并支持我们超过七十位创作者的团队，",
+      "note": "fund 作动词指资助；团队人数是视频发表时自述。",
       "vocabs": [
         {
-          "word": "the creative process",
-          "meaning": "创作过程",
-          "example": "The rough drafts reveal a lot about the creative process."
+          "word": "funds",
+          "meaning": "资助",
+          "example": "The grant funds the research."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 310008,
-      "endMs": 311368,
-      "en": "videos.",
-      "zh": "……视频背后的创作过程。",
-      "note": "接前面的 our most iconic space，iconic 在此是“标志性的、最有代表性的”。",
+      "startMs": 339940,
+      "endMs": 344360,
+      "en": "that always pour their heart and soul into creating your favorite videos.",
+      "zh": "他们总是全心全意地投入制作你最喜爱的视频。",
+      "note": "pour one's heart and soul into 表示全身心投入。",
       "vocabs": [
         {
-          "word": "videos",
-          "meaning": "视频作品，这里指频道的太空科普视频",
-          "example": "The team added subtitles to its most popular videos."
+          "word": "heart and soul",
+          "meaning": "全心全意",
+          "example": "She put her heart and soul into the design."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 311368,
-      "endMs": 316648,
-      "en": "Get an exclusive look at our early sketches, a few very interesting confessions and reveal",
-      "zh": "你可以独家看到早期草图、几段有意思的幕后坦白，还能揭开……",
-      "note": "get a look at 是“看一看”；exclusive 强调这些素材不易从其他地方看到。",
+      "startMs": 344900,
+      "endMs": 349120,
+      "en": "The art book is also the ideal present for a Kurzgesagt burb in your life.",
+      "zh": "这本艺术画册也是送给你身边 Kurzgesagt 小鸟的理想礼物。",
+      "note": "burb 是原片的吉祥物或粉丝昵称（bird 的俏皮写法）；present 此处为礼物。",
       "vocabs": [
         {
-          "word": "an exclusive look",
-          "meaning": "独家一瞥；平常不容易看到的幕后内容",
-          "example": "The director gave us an exclusive look at the unfinished set."
+          "word": "ideal present",
+          "meaning": "理想礼物",
+          "example": "A handmade card can be an ideal present."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 316648,
-      "endMs": 319288,
-      "en": "some of our hidden Easter eggs.",
-      "zh": "……一些藏起来的彩蛋。",
-      "note": "Easter egg 字面是复活节彩蛋，数字作品里常指留给细心观众的惊喜。",
+      "startMs": 349340,
+      "endMs": 354640,
+      "en": "And if you've been around for a while, you know that we always put together some amazing deals for you.",
+      "zh": "如果你已经关注我们一段时间，你就会知道，我们总会给你们准备一些超棒的优惠。",
+      "note": "been around for a while 指已在这里关注一段时间，优惠说法为原片广告。",
       "vocabs": [
         {
-          "word": "hidden Easter eggs",
-          "meaning": "隐藏的彩蛋；创作者刻意埋下的小细节",
-          "example": "The designer hid three Easter eggs in the opening credits."
+          "word": "put together",
+          "meaning": "准备；组合",
+          "example": "We put together a useful guide."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 319288,
-      "endMs": 322968,
-      "en": "Or do none of that and just flip through the book and get lost in the hundreds of high",
-      "zh": "你也可以什么都不研究，就随手翻翻书，沉浸在几百幅高……",
-      "note": "flip through 不表示逐字读完；get lost in 是进入沉浸状态，并不是真的迷路。",
+      "startMs": 355240,
+      "endMs": 358400,
+      "en": "If you order now, you can still get your art book in time for the holidays.",
+      "zh": "如果你现在订购，仍然可以在节日之前收到画册。",
+      "note": "in time for 表示赶得上；原片当时促销口播，不是现在的发货保证。",
       "vocabs": [
         {
-          "word": "flip through",
-          "meaning": "随手翻阅、快速翻看",
-          "example": "I like to flip through an old magazine while waiting for the train."
+          "word": "in time for",
+          "meaning": "及时赶上",
+          "example": "We arrived in time for the show."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 322968,
-      "endMs": 324968,
-      "en": "quality illustrations.",
-      "zh": "……质量的插画里。",
-      "note": "high-quality 放在名词前常写作带连字符的复合形容词。",
+      "startMs": 359100,
+      "endMs": 362040,
+      "en": "Now is your chance to save human-made art.",
+      "zh": "现在是你拯救人类创作艺术的机会。",
+      "note": "作者以宣传口吻呼吁支持其倡导的创作方式。",
       "vocabs": [
         {
-          "word": "quality illustrations",
-          "meaning": "优质插画，和上条 high 连读",
-          "example": "The guide combines brief explanations with quality illustrations."
+          "word": "human-made",
+          "meaning": "人类制作的",
+          "example": "The exhibition features human-made art."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 324968,
-      "endMs": 330288,
-      "en": "Get our new space video art book now and take home a true piece of Kurzgesagt history",
-      "zh": "这是他们新出的太空视频画册，按片中的推介，收藏它就像带走一块 Kurzgesagt 的历史。",
-      "note": "take home a piece of history 是博物馆和出版宣传里常见的修辞，不是说历史能被带走。",
-      "vocabs": [
-        {
-          "word": "a true piece of",
-          "meaning": "货真价实的一部分；一件有代表性的东西",
-          "example": "The signed poster felt like a true piece of theater history."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 330288,
-      "endMs": 333868,
-      "en": "created by hand and with lots of love.",
-      "zh": "这些内容由团队亲手做成，也倾注了很多心血。",
-      "note": "这是过去分词短语，补充描述上一条所说的作品。with lots of love 在此指投入情感和心力。",
-      "vocabs": [
-        {
-          "word": "created by hand",
-          "meaning": "亲手制作",
-          "example": "The small wooden toys were created by hand."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 333868,
-      "endMs": 338568,
-      "en": "Every purchase directly funds everything we do on this channel and supports our team",
-      "zh": "按他们自己的介绍，每笔购买都会支持频道的制作和他们的团队……",
-      "note": "fund 在这里是动词；Every purchase 是单数主语，所以用 funds。资助方式是广告中的说法。",
-      "vocabs": [
-        {
-          "word": "directly funds",
-          "meaning": "为……直接提供资金",
-          "example": "Ticket revenue directly funds the library's weekend workshops."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 338568,
-      "endMs": 343328,
-      "en": "of over 70 creatives that always pour their heart and soul into creating your",
-      "zh": "……团队有 70 多位创意工作者，都把自己的心血倾注在……",
-      "note": "into 接名词或动名词；heart and soul 合起来强调投入程度，不是字面身体部位。",
-      "vocabs": [
-        {
-          "word": "pour their heart and soul into",
-          "meaning": "为……倾注全部心力",
-          "example": "The volunteers poured their heart and soul into rebuilding the theater."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 343328,
-      "endMs": 345127,
-      "en": "favorite videos.",
-      "zh": "……你最喜欢的视频里。",
-      "note": "接上一条 creating your，favorite 表示最喜欢，口语里不必再加 most。",
-      "vocabs": [
-        {
-          "word": "favorite videos",
-          "meaning": "最喜欢的视频",
-          "example": "She saved her favorite videos to a private playlist."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 345167,
-      "endMs": 349887,
-      "en": "The art book is also the ideal present for a Kurzgesagt burb in your life.",
-      "zh": "旁白还说，它很适合送给你身边喜欢 Kurzgesagt 的“小鸟”。",
-      "note": "present 在这里是名词“礼物”；burb 是视频对自家观众的俏皮称呼，和频道的小鸟形象相关。",
-      "vocabs": [
-        {
-          "word": "the ideal present",
-          "meaning": "理想的礼物",
-          "example": "The watercolor set was the ideal present for my niece."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 349887,
-      "endMs": 353447,
-      "en": "And if you've been around for a while, you know that we always put together some",
-      "zh": "老观众都知道，他们通常还会准备一些……",
-      "note": "在视频语境里指关注频道很久，不是说听众年纪大。",
-      "vocabs": [
-        {
-          "word": "been around for a while",
-          "meaning": "待过一段时间、来这里有一阵了",
-          "example": "If you've been around for a while, you'll remember the old logo."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 353447,
-      "endMs": 355347,
-      "en": "amazing deals for you.",
-      "zh": "……优惠。",
-      "note": "deal 在商业语境可指优惠条件；amazing 属于广告语气，不代表当前价格还有效。",
-      "vocabs": [
-        {
-          "word": "amazing deals",
-          "meaning": "很划算的优惠，原视频宣传措辞",
-          "example": "The old flyer claimed the store had amazing deals that weekend."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 355347,
-      "endMs": 359168,
-      "en": "If you order now, you can still get your art book in time for the holidays.",
-      "zh": "按当时的宣传，马上下单，还有机会在假日前收到画册。",
-      "note": "in time 强调没错过期限；此处是视频发布时的时效性广告，不是当前物流承诺。",
-      "vocabs": [
-        {
-          "word": "in time for the holidays",
-          "meaning": "及时赶上节假日",
-          "example": "They hoped the parcel would arrive in time for the holidays."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 359168,
-      "endMs": 362728,
-      "en": "Now is your chance to save human made art.",
-      "zh": "旁白把这称为一次支持人类创作的机会。",
-      "note": "human-made 常用连字符作定语；save 在本句是视频围绕“保护人类创作”的宣传语。",
-      "vocabs": [
-        {
-          "word": "human made art",
-          "meaning": "人类创作的艺术",
-          "example": "The gallery shows human-made art alongside computer-generated images."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 362728,
-      "endMs": 367927,
+      "startMs": 362700,
+      "endMs": 367240,
       "en": "Who knows, it might inspire you to create something truly unique.",
-      "zh": "说不定，它也会给你灵感，让你创作出真正独特的东西。",
-      "note": "inspire + 人 + to do 表示激发别人行动；Who knows 是“说不定”，并非真的在问谁知道。",
+      "zh": "谁知道呢，它或许会激发你创作出真正独一无二的东西。",
+      "note": "who knows 用作口语插入语，表示不确定的可能性。",
       "vocabs": [
         {
-          "word": "inspire you to create",
-          "meaning": "激发你去创作",
-          "example": "A long walk can inspire you to create something unexpected."
+          "word": "inspire",
+          "meaning": "激发灵感",
+          "example": "The book may inspire new ideas."
         }
       ]
     }
