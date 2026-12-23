@@ -6,1216 +6,1066 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6000,
+      "startMs": 640,
+      "endMs": 6140,
       "en": "Health is the most valuable thing we have in life, but we tend to forget that until we lose it.",
-      "zh": "健康是人生最宝贵的东西，可我们往往等到失去它才想起来。",
-      "note": "tend to 加动词原形表示一种倾向，不是无一例外；until 引出这一倾向何时改变。",
+      "zh": "健康是我们生命中最宝贵的东西，但我们往往直到失去健康才想起这一点。",
+      "note": "tend to 表示常有的倾向；until 引出认识发生变化的时间。",
       "vocabs": [
         {
-          "word": "we tend to forget",
-          "meaning": "我们往往会忘记",
-          "example": "We tend to forget how quiet this street used to be."
+          "word": "valuable",
+          "meaning": "宝贵的",
+          "example": "Time is valuable."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 9000,
-      "en": "Life expectancy has risen over the long run in much of the world.",
-      "zh": "从长期来看，世界许多地方的人均预期寿命已经提高。",
-      "note": "强调时间拉长后的趋势，不要求每一年都朝同一方向变化。",
+      "startMs": 6680,
+      "endMs": 9480,
+      "en": "We're living longer than ever before, which is great.",
+      "zh": "我们的寿命比以往任何时候都长，这当然很好。",
+      "note": "which 评论前面整件事。",
       "vocabs": [
         {
-          "word": "over the long run",
-          "meaning": "从长期来看",
-          "example": "Over the long run, the new schedule saved the team time."
+          "word": "than ever before",
+          "meaning": "比以往任何时候",
+          "example": "People can communicate faster than ever before."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 16000,
-      "en": "Living longer and staying healthy for longer are not the same outcome.",
-      "zh": "活得更久，和健康地生活更久，不是同一个结果。",
-      "note": "outcome 指最终结果；两个动名词结构并列，更容易看出活得久和健康得久的区别。",
+      "startMs": 10040,
+      "endMs": 16080,
+      "en": "But an unforeseen consequence of this is that we also spend a larger and larger portion of our lives being sick.",
+      "zh": "但其中一个意想不到的后果是，我们人生中处于患病状态的时间比例也越来越大。",
+      "note": "a larger and larger portion 表示比例逐渐扩大；此为原片的概括性观点。",
       "vocabs": [
         {
-          "word": "not the same outcome",
-          "meaning": "并非同一个结果",
-          "example": "Finishing sooner and doing better are not the same outcome."
+          "word": "unforeseen",
+          "meaning": "未预见的",
+          "example": "The trip had unforeseen delays."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 16000,
-      "endMs": 20000,
-      "en": "Health in older age varies widely by individual and population.",
-      "zh": "老年时的健康状况，因个人和群体而有很大差异。",
-      "note": "widely 修饰 vary，强调差异的范围大；by 对应产生差异的分类维度。",
+      "startMs": 17020,
+      "endMs": 20460,
+      "en": "Getting old currently means spending more time in pain.",
+      "zh": "目前，变老意味着要花更多时间忍受痛苦。",
+      "note": "mean + 动名词 表示意味着。",
       "vocabs": [
         {
-          "word": "varies widely",
-          "meaning": "差异很大",
-          "example": "The price varies widely by season and location."
+          "word": "in pain",
+          "meaning": "处于疼痛中",
+          "example": "She was in pain after the fall."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 20000,
-      "endMs": 29000,
-      "en": "Researchers study healthspan alongside lifespan.",
-      "zh": "研究人员既研究寿命，也研究健康寿命。",
-      "note": "alongside 指并行关注，不是把二者当作同一个指标。",
+      "startMs": 21500,
+      "endMs": 29220,
+      "en": "So scientists are trying to shift the attention of the medical community from optimizing lifespans to optimizing healthspans,",
+      "zh": "因此，科学家正试图让医学界的关注点从优化寿命转向优化健康寿命，",
+      "note": "shift A from B to C 表示把关注点由 B 转至 C。",
       "vocabs": [
         {
-          "word": "healthspan alongside lifespan",
-          "meaning": "健康寿命和寿命一并考虑",
-          "example": "The seminar discussed healthspan alongside lifespan."
+          "word": "healthspans",
+          "meaning": "健康寿命",
+          "example": "Researchers distinguish healthspans from lifespans."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 29000,
-      "endMs": 32000,
-      "en": "Healthspan generally means the years a person spends in relatively good health.",
-      "zh": "健康寿命通常指一个人处于相对良好健康状态的那些年。",
-      "note": "in good health 是固定说法；relatively 加上相对限定，不要求完全没有健康问题。",
+      "startMs": 29220,
+      "endMs": 32060,
+      "en": "the part of our lives during which we're disease-free.",
+      "zh": "也就是人生中不受疾病困扰的那段时期。",
+      "note": "during which 引导时间性质的定语从句。",
       "vocabs": [
         {
-          "word": "in relatively good health",
-          "meaning": "处于相对良好的健康状态",
-          "example": "The biography describes her as being in relatively good health in her seventies."
+          "word": "disease-free",
+          "meaning": "无疾病的",
+          "example": "The study tracked disease-free years."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 32000,
-      "endMs": 38000,
-      "en": "The idea is to study age-related biological changes that contribute to several conditions.",
-      "zh": "这里的思路是研究随年龄出现、可能与多种健康问题有关的生物变化。",
-      "note": "contribute to 表示是众多影响因素之一，而非唯一原因。",
+      "startMs": 33340,
+      "endMs": 38340,
+      "en": "To do this, we need to attack the root cause of almost all bodily defects, aging itself.",
+      "zh": "为此，我们需要针对几乎所有身体机能缺陷的根本原因：衰老本身。",
+      "note": "attack 在此是解决问题的比喻；是视频的科研观点，不是临床判断。",
       "vocabs": [
         {
-          "word": "that contribute to several conditions",
-          "meaning": "对多种健康问题有一定影响的",
-          "example": "Poor lighting can contribute to several problems in a reading room."
+          "word": "root cause",
+          "meaning": "根本原因",
+          "example": "We examined the root cause of the error."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 38000,
-      "endMs": 46000,
-      "en": "[Historical context] This video was made in 2017. Some ideas were then based on animal studies or early human research.",
-      "zh": "【历史背景】本片制作于 2017 年。当时有些想法源自动物研究或早期人体研究。",
-      "note": "then 放在被动结构里，明确指当年已有的研究基础，不是现在的证据状况。 本条为带证据和范围注释的学习版，并非逐字字幕，不提供治疗建议。",
+      "startMs": 39380,
+      "endMs": 46520,
+      "en": "Unbeknown to most people, the science of aging has made enormous progress in the last few years, with human trials about to begin in the near future.",
+      "zh": "大多数人不知道，衰老科学在过去几年取得了巨大进展，人体试验也即将在不久的将来开展。",
+      "note": "unbeknown to 表示不为某人所知；此处时间表属于该历史视频发表时。",
       "vocabs": [
         {
-          "word": "were then based on",
-          "meaning": "当时以……为基础",
-          "example": "The projections were then based on a small set of records."
+          "word": "unbeknown to",
+          "meaning": "不为……所知",
+          "example": "Unbeknown to us, the meeting had moved."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 46000,
-      "endMs": 52000,
-      "en": "The three topics are research directions, not proven treatments for aging.",
-      "zh": "这三个主题是研究方向，不是已证实能干预衰老的疗法。",
-      "note": "proven 强调已有充分证据支持；not 后的内容与前面的研究方向形成对照。",
+      "startMs": 47400,
+      "endMs": 52800,
+      "en": "Let's look at three examples of discoveries that might benefit people who are alive right now.",
+      "zh": "让我们看看三个可能惠及现今在世人群的发现实例。",
+      "note": "might 表示可能性，不能解读为已经证实疗效。",
       "vocabs": [
         {
-          "word": "not proven treatments for aging",
-          "meaning": "不是已证实的抗衰老疗法",
-          "example": "These proposals are research topics, not proven solutions."
+          "word": "benefit",
+          "meaning": "使受益",
+          "example": "The program may benefit students."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 60000,
-      "endMs": 65000,
+      "startMs": 62840,
+      "endMs": 64900,
       "en": "One, senescent cells.",
       "zh": "第一，衰老细胞。",
-      "note": "senescent 是形容词，这里指进入特定状态的细胞，不只是存在了很久。",
+      "note": "senescent 是 senescence 的形容词。",
       "vocabs": [
         {
           "word": "senescent cells",
           "meaning": "衰老细胞",
-          "example": "The glossary has an entry for senescent cells."
+          "example": "Senescent cells are studied in aging research."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 65000,
-      "endMs": 69000,
-      "en": "Some cells respond to age-related changes or stress by entering a state called senescence.",
-      "zh": "有些细胞遇到与年龄有关的变化或受到应激，会进入一种叫作细胞衰老的状态。",
-      "note": "respond to 引出触发反应的事物；age-related 表示和年龄有关，并不等于由年龄单独造成。",
+      "startMs": 66840,
+      "endMs": 69340,
+      "en": "Your cells have an expiration date.",
+      "zh": "你的细胞也有一张到期日。",
+      "note": "expiration date 借用商品有效期比喻细胞寿命。",
       "vocabs": [
         {
-          "word": "respond to age-related changes",
-          "meaning": "对与年龄相关的变化作出反应",
-          "example": "Public services may need to respond to age-related changes in the local population."
+          "word": "expiration date",
+          "meaning": "到期日",
+          "example": "Check the expiration date on the label."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 69000,
-      "endMs": 73000,
-      "en": "When dividing cells copy their chromosomes,",
-      "zh": "分裂中的细胞复制染色体时，",
-      "note": "dividing 是现在分词，修饰 cells；When 引出的时间从句要接下一条。",
+      "startMs": 70020,
+      "endMs": 72980,
+      "en": "Each time one of your cells divides, it copies its chromosomes.",
+      "zh": "每当你的一个细胞分裂时，它就会复制自身的染色体。",
+      "note": "each time 引导时间状语。",
       "vocabs": [
         {
-          "word": "dividing cells",
-          "meaning": "正在分裂的细胞",
-          "example": "The biology diagram labels dividing cells in the root tip."
+          "word": "chromosomes",
+          "meaning": "染色体",
+          "example": "Chromosomes contain genetic information."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 73000,
-      "endMs": 77000,
-      "en": "the protective ends can shorten in many cell types.",
-      "zh": "在许多类型的细胞中，染色体上起保护作用的末端可能会缩短。",
-      "note": "shorten 可作不及物动词，表示自身变短；can 只说明可能发生。",
+      "startMs": 74020,
+      "endMs": 77800,
+      "en": "Because of the way this works, they lose a tiny bit of DNA at the ends.",
+      "zh": "由于这一机制的运作方式，染色体每次会在末端损失少量 DNA。",
+      "note": "a tiny bit of 表示极少量。",
       "vocabs": [
         {
-          "word": "can shorten",
-          "meaning": "可能缩短",
-          "example": "The new trail can shorten the walk to the station."
+          "word": "a tiny bit of",
+          "meaning": "一点点",
+          "example": "Add a tiny bit of salt."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 77000,
-      "endMs": 86000,
-      "en": "These ends are called telomeres. The video compares them to the tips of shoelaces.",
-      "zh": "这些末端称为端粒。本片把它们比作鞋带头。",
-      "note": "compare A to B 在此用于打比方；them 回指前句的端粒。",
+      "startMs": 78240,
+      "endMs": 86800,
+      "en": "This could be catastrophic, so to protect themselves, we have long segments of DNA called telomeres that sort of act like the stiff bits at the end of shoelaces.",
+      "zh": "这可能带来严重后果，所以为了自我保护，我们拥有被称为端粒的长段 DNA，有点像鞋带末端的硬塑料头。",
+      "note": "端粒是保护染色体末端的结构；鞋带头是形象比喻。",
       "vocabs": [
         {
-          "word": "compares them to",
-          "meaning": "把它们比作……",
-          "example": "The guide compares them to tiny bookmarks."
+          "word": "telomeres",
+          "meaning": "端粒",
+          "example": "Telomeres protect chromosome ends."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 86000,
-      "endMs": 89000,
-      "en": "The pattern varies across cell types and circumstances.",
-      "zh": "这种变化在不同的细胞类型和情形下并不一样。",
-      "note": "across 强调跨类别比较；circumstances 此处指发生变化的具体情形。",
+      "startMs": 87180,
+      "endMs": 89200,
+      "en": "But they shrink with every cell division.",
+      "zh": "但它们会随着每次细胞分裂而缩短。",
+      "note": "shrink 表示尺寸变小；实际细胞中的端粒变化与细胞类型有关。",
       "vocabs": [
         {
-          "word": "varies across cell types and circumstances",
-          "meaning": "因细胞类型和具体情形而异",
-          "example": "The policy varies across locations and circumstances."
+          "word": "shrink",
+          "meaning": "缩短；缩小",
+          "example": "Some fabrics shrink in hot water."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 89000,
-      "endMs": 95000,
-      "en": "Short telomeres are one of several signals that can make some cells stop dividing.",
-      "zh": "端粒较短是可能使某些细胞停止分裂的几种信号之一。",
-      "note": "one of 后接复数；several 加上后面的 can，排除了「这是唯一原因」的读法。",
+      "startMs": 89800,
+      "endMs": 96920,
+      "en": "In some cells, after a number of divisions, the telomeres are gone and the cell becomes a zombie, a senescent cell.",
+      "zh": "有些细胞经过多次分裂后，端粒耗尽，细胞成为所谓的僵尸细胞，也就是衰老细胞。",
+      "note": "zombie 是对衰老细胞的通俗比喻；并非死亡细胞。",
       "vocabs": [
         {
-          "word": "one of several signals",
-          "meaning": "几种信号之一",
-          "example": "A raised hand is one of several signals that someone wants to speak."
+          "word": "a number of",
+          "meaning": "若干；多个",
+          "example": "A number of people joined the discussion."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 95000,
-      "endMs": 97000,
-      "en": "One possible outcome is cellular senescence.",
-      "zh": "一种可能的结果是细胞进入衰老状态。",
-      "note": "possible 限定 outcome，提示结果之一，并非所有细胞都会如此。",
+      "startMs": 97900,
+      "endMs": 100460,
+      "en": "Senescent cells stay around and don't die.",
+      "zh": "衰老细胞会继续存留，并不死亡。",
+      "note": "stay around 意为停留在某处。",
       "vocabs": [
         {
-          "word": "One possible outcome",
-          "meaning": "一种可能的结果",
-          "example": "One possible outcome is that both events will share a venue."
+          "word": "stay around",
+          "meaning": "继续存留",
+          "example": "You can stay around after class."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 97000,
-      "endMs": 100000,
-      "en": "A senescent cell stops dividing but can stay metabolically active.",
-      "zh": "衰老细胞不再分裂，但仍可能保持代谢活性。",
-      "note": "stay 加副词修饰的形容词表示状态继续；不再分裂并不等同于失去所有活动。",
+      "startMs": 101160,
+      "endMs": 103700,
+      "en": "The older you get, the more of them there are inside you.",
+      "zh": "你的年纪越大，体内这类细胞就越多。",
+      "note": "the ...er, the more... 表示两个量随彼此变化。",
       "vocabs": [
         {
-          "word": "stay metabolically active",
-          "meaning": "保持代谢活性",
-          "example": "The diagram shows cells that can stay metabolically active."
+          "word": "the older",
+          "meaning": "年纪越大",
+          "example": "The older a tree gets, the more rings it has."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 100000,
-      "endMs": 103000,
-      "en": "The abundance of these cells can change with age and tissue.",
-      "zh": "这类细胞的多少可能随年龄和组织而变化。",
-      "note": "abundance 描述一个群体有多常见或有多少，不表示每处含量都很高。",
+      "startMs": 104440,
+      "endMs": 111100,
+      "en": "They harm tissue around them and are linked to many diseases that accompany old age, like diabetes and kidney failure.",
+      "zh": "它们会损害周围组织，并与伴随老龄化的许多疾病相关，比如糖尿病和肾衰竭。",
+      "note": "be linked to 表示相关，并不自动证明因果关系。",
       "vocabs": [
         {
-          "word": "The abundance of these cells",
-          "meaning": "这些细胞的丰度或数量",
-          "example": "The abundance of these shells varies along the beach."
+          "word": "accompany",
+          "meaning": "伴随",
+          "example": "Clouds often accompany rain."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 103000,
-      "endMs": 111000,
-      "en": "They may play useful roles in some settings and contribute to tissue problems in others.",
-      "zh": "它们在一些情形下可能有用，在另一些情形下则可能造成组织问题。",
-      "note": "play a role in 常用来讲事物所起的作用；前面的 may 同时限定两类结果。",
+      "startMs": 112140,
+      "endMs": 113620,
+      "en": "But what if you could kill them off?",
+      "zh": "但如果能够将它们清除掉呢？",
+      "note": "what if 引出假设研究方向；非个人治疗建议。",
       "vocabs": [
         {
-          "word": "play useful roles",
-          "meaning": "起到有用的作用",
-          "example": "Simple labels play useful roles in a busy workshop."
+          "word": "kill them off",
+          "meaning": "将它们清除",
+          "example": "The cold can kill them off."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 111000,
-      "endMs": 113000,
-      "en": "Could selectively reducing harmful senescent cells improve health?",
-      "zh": "如果有针对性地减少有害的衰老细胞，健康状况会改善吗？",
-      "note": "Could 提出可能性问题，主语是 reducing 开头的动名词短语，不是提出应当做什么。",
+      "startMs": 114980,
+      "endMs": 119940,
+      "en": "Scientists genetically engineered mice so that they could destroy their senescent cells as they pleased.",
+      "zh": "科学家对小鼠进行基因工程改造，使其衰老细胞可以按研究需要被清除。",
+      "note": "so that 说明目的；原句描述动物实验，并不是人类治疗方案。",
       "vocabs": [
         {
-          "word": "Could selectively reducing",
-          "meaning": "有选择地减少……是否可能",
-          "example": "Could selectively reducing meeting time leave more room for focused work?"
+          "word": "genetically engineered",
+          "meaning": "经基因工程改造",
+          "example": "The researchers studied genetically engineered plants."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 114000,
-      "endMs": 120000,
-      "en": "Animal studies have examined this question in laboratory mice.",
-      "zh": "动物研究在实验室小鼠身上考察过这个问题。",
-      "note": "examine 在研究语境中指探讨、检验；后面的 in laboratory mice 限定研究对象。",
+      "startMs": 120800,
+      "endMs": 127440,
+      "en": "Older mice without senescent cells were more active, their hearts and kidneys worked better, and they were less prone to cancer.",
+      "zh": "没有衰老细胞的老年小鼠更活跃，心脏与肾脏功能更好，也较不容易患癌。",
+      "note": "less prone to 意为较不容易发生；结果仅指原片所述小鼠研究。",
       "vocabs": [
         {
-          "word": "examined this question",
-          "meaning": "考察过这个问题",
-          "example": "Two independent reviews examined this question."
+          "word": "prone to",
+          "meaning": "容易遭受",
+          "example": "This area is prone to flooding."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 120000,
-      "endMs": 127000,
-      "en": "In specific experiments, the animals showed improvements in some measures of function.",
-      "zh": "在一些具体实验中，这些动物的某些功能指标有所改善。",
-      "note": "some measures 缩小到部分指标，不能据此推断所有功能改善。",
+      "startMs": 128080,
+      "endMs": 132500,
+      "en": "Overall, they lived up to 30% longer and in better health than average mice.",
+      "zh": "总体而言，它们比普通小鼠最多多活了三成，而且健康状况更好。",
+      "note": "up to 指最高值，不能换成平均值，也不能推断对人的延寿效果。",
       "vocabs": [
         {
-          "word": "improvements in some measures of function",
-          "meaning": "某些功能指标有所改善",
-          "example": "The assessment looked for improvements in some measures of function."
+          "word": "up to",
+          "meaning": "最多达到",
+          "example": "The box can hold up to ten books."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 127000,
-      "endMs": 133000,
-      "en": "[Evidence note] Positive results in mice do not establish the same health or lifespan benefit in people.",
-      "zh": "【证据说明】小鼠的正面结果不能证明人也会获得同样的健康或寿命收益。",
-      "note": "establish 指用证据确立结论；本句否定从小鼠结果直接推到同样的人体收益。 美国国家老龄研究所证据概览：https://www.nia.nih.gov/news/does-cellular-senescence-hold-secrets-healthier-aging",
+      "startMs": 133500,
+      "endMs": 139800,
+      "en": "Since we can't genetically engineer all of the cells in the human body, we need to find another way to get rid of our senescent cells.",
+      "zh": "由于我们不能对人体所有细胞进行基因改造，因此需要找到另一种清除衰老细胞的方法。",
+      "note": "since 在此表示原因；此为原片提出的研究问题。",
       "vocabs": [
         {
-          "word": "do not establish the same",
-          "meaning": "不能证实同样的……",
-          "example": "Matching totals do not establish the same pattern of activity."
+          "word": "get rid of",
+          "meaning": "去除",
+          "example": "We need to get rid of the clutter."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 133000,
-      "endMs": 140000,
-      "en": "Researchers are still investigating what can be translated to humans.",
-      "zh": "研究人员还在探讨，哪些发现可以应用于人体。",
-      "note": "translate to 在研究中可指把发现转化到另一对象，不是做语言翻译；what 引出宾语从句。",
+      "startMs": 140460,
+      "endMs": 142880,
+      "en": "But how do we kill them without harming healthy cells?",
+      "zh": "但怎样才能清除它们，同时不损害健康细胞呢？",
+      "note": "without + 动名词 表示不发生某事的条件。",
       "vocabs": [
         {
-          "word": "what can be translated to humans",
-          "meaning": "哪些发现可以应用于人体",
-          "example": "The panel discussed what can be translated to humans without assuming that every result applies."
+          "word": "harming",
+          "meaning": "损害",
+          "example": "Move the plant without harming its roots."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 140000,
-      "endMs": 143000,
-      "en": "A key challenge is distinguishing harmful effects from useful functions.",
-      "zh": "一项关键难题，是区分有害影响与有用作用。",
-      "note": "distinguish A from B 表示把 A 与 B 区分开，不是只列举 A 和 B。",
+      "startMs": 143740,
+      "endMs": 150700,
+      "en": "Most cells in the body commit a programmed cell suicide when they're damaged, but senescent cells don't.",
+      "zh": "身体中大多数细胞在受损时会发生程序性细胞死亡，但衰老细胞不会。",
+      "note": "programmed cell suicide 在此指细胞程序性死亡过程；是生物学比喻。",
       "vocabs": [
         {
-          "word": "distinguishing harmful effects from useful functions",
-          "meaning": "区分有害影响和有用作用",
-          "example": "The editor is good at distinguishing facts from opinions."
+          "word": "programmed",
+          "meaning": "程序性的",
+          "example": "The device follows a programmed sequence."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 143000,
-      "endMs": 148000,
-      "en": "Some damaged cells undergo a regulated form of cell death.",
-      "zh": "有些受损细胞会经历一种受调控的细胞死亡过程。",
-      "note": "regulated 表示受某种过程调控；a form of 说明这里只说其中一种形式。",
+      "startMs": 150760,
+      "endMs": 155340,
+      "en": "It turns out that they underproduce a protein that tells them when it's time to die.",
+      "zh": "事实证明，它们产生一种指示细胞何时死亡的蛋白质不足。",
+      "note": "underproduce 表示产量不足；保留原片简化解释，不作为现实机制完整表述。",
       "vocabs": [
         {
-          "word": "a regulated form of cell death",
-          "meaning": "一种受调控的细胞死亡形式",
-          "example": "The glossary defines a regulated form of cell death."
+          "word": "underproduce",
+          "meaning": "生产不足",
+          "example": "A factory may underproduce when parts are scarce."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 148000,
-      "endMs": 150000,
-      "en": "Some senescent cells persist instead.",
-      "zh": "而有些衰老细胞却会继续存在。",
-      "note": "persist 表示在一段时间里继续存在；instead 放句尾，与上一条的结果作对照。",
+      "startMs": 155840,
+      "endMs": 160380,
+      "en": "So, in a late 2016 study, mice were given an injection of this protein.",
+      "zh": "因此，在一项 2016 年末的研究中，小鼠接受了这种蛋白质的注射。",
+      "note": "were given 是被动语态；历史动物实验，不是使用说明。",
       "vocabs": [
         {
-          "word": "persist instead",
-          "meaning": "却持续存在",
-          "example": "Some formatting errors disappear after an update, but others persist instead."
+          "word": "injection",
+          "meaning": "注射",
+          "example": "The report described the injection."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 150000,
-      "endMs": 155000,
-      "en": "Researchers study the biological reasons why they persist.",
-      "zh": "研究人员正在探究它们持续存在的生物学原因。",
-      "note": "reasons why 后接陈述语序；they 回指前一句继续存在的部分衰老细胞。",
+      "startMs": 160960,
+      "endMs": 166480,
+      "en": "It killed 80% of all their senescent cells, while causing almost no harm to healthy cells.",
+      "zh": "它清除了这些小鼠体内百分之八十的衰老细胞，同时几乎没有伤害健康细胞。",
+      "note": "while 表示同时发生；数据为原片所述实验结果，不是人体安全性证据。",
       "vocabs": [
         {
-          "word": "the biological reasons why they persist",
-          "meaning": "它们持续存在的生物学原因",
-          "example": "The archivist studied the reasons why these documents persist in multiple copies."
+          "word": "almost no",
+          "meaning": "几乎没有",
+          "example": "There was almost no traffic."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 155000,
-      "endMs": 162200,
-      "en": "The video describes an early experiment in mice.",
-      "zh": "影片介绍了一项早期的小鼠实验。",
-      "note": "in mice 指研究对象是小鼠；early 提示这是较早的实验，不能直接当成人体研究。",
+      "startMs": 167300,
+      "endMs": 171340,
+      "en": "The treated mice became generally healthier and even regrew lost hair.",
+      "zh": "接受处理的小鼠总体变得更健康，甚至重新长出了脱落的毛发。",
+      "note": "treated mice 与 untreated mice 相对；此处是动物研究描述。",
       "vocabs": [
         {
-          "word": "an early experiment in mice",
-          "meaning": "一项早期的小鼠实验",
-          "example": "The review describes an early experiment in mice."
+          "word": "regrew",
+          "meaning": "重新长出",
+          "example": "The grass regrew after the rain."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 162200,
-      "endMs": 168439,
-      "en": "Researchers reported a reduction in some markers of senescence",
-      "zh": "研究人员报告，一些细胞衰老指标有所降低，",
-      "note": "some 限定为部分指标；senescence 在这里指细胞衰老，不等于整个人的老化程度。",
+      "startMs": 172080,
+      "endMs": 179840,
+      "en": "As a result, there are a number of new companies looking at treatments involving senescent cells, and the first human trials will start soon.",
+      "zh": "因此，出现了一些研究衰老细胞相关疗法的新公司，而首批人体试验即将启动。",
+      "note": "as a result 引出结果；这里的 soon 是原视频年代的预测，不是当前进度。",
       "vocabs": [
         {
-          "word": "some markers of senescence",
-          "meaning": "某些细胞衰老指标",
-          "example": "The chapter explains why researchers measure some markers of senescence."
+          "word": "as a result",
+          "meaning": "因此",
+          "example": "It rained, and as a result the game stopped."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 168439,
-      "endMs": 174839,
-      "en": "and changes in some measures of physical function.",
-      "zh": "一些反映身体机能的测量结果也发生了变化。",
-      "note": "measure 在此是名词，指评估指标；changes 本身没说明所有指标都改善了。",
+      "startMs": 180880,
+      "endMs": 183020,
+      "en": "Two, NAD+.",
+      "zh": "第二，NAD+。",
+      "note": "NAD+ 是辅酶的名称，读作 NAD plus；这里只作相关表达辨识。",
       "vocabs": [
         {
-          "word": "measures of physical function",
-          "meaning": "身体机能测量指标",
-          "example": "The report compares several measures of physical function."
+          "word": "NAD+",
+          "meaning": "氧化型烟酰胺腺嘌呤二核苷酸",
+          "example": "NAD+ participates in cellular metabolism."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 174839,
-      "endMs": 179560,
-      "en": "Small human trials have since examined some approaches. These do not establish a treatment to slow human aging.",
-      "zh": "后来，小规模人体试验也研究过其中一些方法，但还不能据此确认有能延缓人类衰老的疗法。",
-      "note": "establish 在此表示凭证据证实；否定的是结论已成立，而非研究毫无价值。",
+      "startMs": 183860,
+      "endMs": 186780,
+      "en": "Cells are made from hundreds of millions of parts.",
+      "zh": "细胞由数亿个组成部分构成。",
+      "note": "be made from 指由……构成。",
       "vocabs": [
         {
-          "word": "do not establish",
-          "meaning": "不能确立；不足以证实",
-          "example": "The early findings do not establish that the change will last."
+          "word": "hundreds of millions",
+          "meaning": "数以亿计",
+          "example": "The archive contains hundreds of millions of records."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 179560,
-      "endMs": 188120,
-      "en": "The second topic is NAD+, a molecule used in cell metabolism.",
-      "zh": "第二个话题是 NAD+，一种参与细胞代谢的分子。",
-      "note": "used in 是后置分词短语，说明分子参与的过程，而不是给出使用方法。",
+      "startMs": 187300,
+      "endMs": 192380,
+      "en": "They're the structures, machines, messages, and the catalysts that make reactions happen.",
+      "zh": "它们有结构、机器、信息，以及让反应得以发生的催化剂。",
+      "note": "这一串名词是细胞内分工的科普比喻。",
       "vocabs": [
         {
-          "word": "a molecule used in cell metabolism",
-          "meaning": "一种用于细胞代谢的分子",
-          "example": "The diagram labels a molecule used in cell metabolism."
+          "word": "catalysts",
+          "meaning": "催化剂",
+          "example": "Catalysts speed up chemical reactions."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 188120,
-      "endMs": 194800,
-      "en": "Cells depend on many proteins, signals and molecules to function.",
-      "zh": "细胞要正常运作，需要许多蛋白质、信号和分子。",
-      "note": "depend on 引出必需的支持因素；to function 说明这些因素用来维持什么。",
+      "startMs": 193420,
+      "endMs": 197120,
+      "en": "All these parts constantly need to be destroyed, cleaned up and rebuilt.",
+      "zh": "所有这些组成部分都需要不断被分解、清理和重建。",
+      "note": "三个并列过去分词表达细胞的更新过程。",
       "vocabs": [
         {
-          "word": "depend on",
-          "meaning": "依赖；取决于",
-          "example": "The small garden beds depend on a reliable supply of water."
+          "word": "rebuilt",
+          "meaning": "重建",
+          "example": "The bridge was rebuilt."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 194800,
-      "endMs": 200520,
-      "en": "Those components are continually maintained and replaced.",
-      "zh": "这些组成成分一直在得到维护和更新。",
-      "note": "两个过去分词共用 are；continually 表示过程持续或反复发生。",
+      "startMs": 197900,
+      "endMs": 208320,
+      "en": "As we age, this process becomes less effective and so parts become crumpled, bunched up, or are removed slower, or they are no longer produced in the quantities we need.",
+      "zh": "随着我们衰老，这一过程变得效率更低，有些部件随之褶皱、聚集，清除速度变慢，或者不再按我们所需的数量产生。",
+      "note": "as we age 表示随着年龄增长；细胞零件是比喻。",
       "vocabs": [
         {
-          "word": "are continually maintained and replaced",
-          "meaning": "不断得到维护和更换",
-          "example": "The records are continually maintained and replaced as needed."
+          "word": "bunched up",
+          "meaning": "聚集在一起",
+          "example": "The papers were bunched up."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 200520,
-      "endMs": 206359,
-      "en": "Some of these processes change with age, differently across tissues.",
-      "zh": "其中一些过程会随年龄变化，而且各组织的变化并不相同。",
-      "note": "across 表示跨不同组织作比较；some 表示并非所有过程都这样。",
+      "startMs": 209160,
+      "endMs": 214420,
+      "en": "One of these parts is NAD+, a coenzyme that tells our cells to look after themselves.",
+      "zh": "这些部件之一是 NAD+，一种让细胞照料自身的辅酶。",
+      "note": "look after 意为照顾；原片对辅酶作用采用拟人化解释。",
       "vocabs": [
         {
-          "word": "differently across tissues",
-          "meaning": "在不同组织中变化不同",
-          "example": "The report notes that the changes occur differently across tissues."
+          "word": "coenzyme",
+          "meaning": "辅酶",
+          "example": "A coenzyme assists an enzyme."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 206439,
-      "endMs": 212840,
-      "en": "NAD+ is a coenzyme that helps reactions move electrons and produce usable energy.",
-      "zh": "NAD+ 是一种辅酶，有助于反应传递电子并产生可利用的能量。",
-      "note": "usable 强调可以被细胞利用；此处描述自然代谢作用，不是产品功效。",
+      "startMs": 215420,
+      "endMs": 220100,
+      "en": "At age 50, we only have about half as much in our bodies as we do at age 20.",
+      "zh": "到五十岁时，体内的含量大约只有二十岁时的一半。",
+      "note": "half as much as 是倍数比较；这是原片历史概括而非个人测量标准。",
       "vocabs": [
         {
-          "word": "produce usable energy",
-          "meaning": "产生可利用的能量",
-          "example": "The diagram shows how cells produce usable energy."
+          "word": "half as much",
+          "meaning": "一半那么多",
+          "example": "This bottle holds half as much."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 212840,
-      "endMs": 218759,
-      "en": "Its levels can vary with age, health and the tissue measured.",
-      "zh": "它的水平会随年龄、健康状况和测量的组织而异。",
-      "note": "measured 后置修饰 tissue，指出实际比较的是哪种组织里的读数。",
+      "startMs": 220720,
+      "endMs": 228560,
+      "en": "Low amounts of it are linked to a whole bunch of diseases, from skin cancer to Alzheimer's, cardiovascular disease and multiple sclerosis.",
+      "zh": "它的低水平与许多疾病相关，从皮肤癌到阿尔茨海默病、心血管疾病和多发性硬化。",
+      "note": "a whole bunch of 为口语表达；相关性不能直接等同于因果或治疗有效性。",
       "vocabs": [
         {
-          "word": "the tissue measured",
-          "meaning": "所测量的组织",
-          "example": "The result depends in part on the tissue measured."
+          "word": "cardiovascular disease",
+          "meaning": "心血管疾病",
+          "example": "The study examined cardiovascular disease."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 218759,
-      "endMs": 223719,
-      "en": "An association between a level and a disease does not establish the direction of causation.",
-      "zh": "某个指标水平与某种疾病相关，不代表我们已经知道是哪一方影响了另一方。",
-      "note": "direction 指哪一方是原因、哪一方是结果；而关联本身还可能另有解释。",
+      "startMs": 229480,
+      "endMs": 233260,
+      "en": "But NAD+ can't enter cells, so we can't get it as a pill.",
+      "zh": "但 NAD+ 不能进入细胞，因此我们无法通过药片的形式获得它。",
+      "note": "此处是原片历史性简化表达，不用于当前补充剂或药品选择。",
       "vocabs": [
         {
-          "word": "the direction of causation",
-          "meaning": "因果作用的方向",
-          "example": "The data cannot tell us the direction of causation."
+          "word": "pill",
+          "meaning": "药片",
+          "example": "She asked about the pill."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 223719,
-      "endMs": 230760,
-      "en": "The role of NAD+ in cell biology does not establish that taking a product prevents disease.",
-      "zh": "NAD+ 在细胞中发挥作用，并不能证明服用某种产品就能预防疾病。",
-      "note": "role in 指参与的作用；天然存在的功能与摄入某个产品的效果要分别验证。",
+      "startMs": 233760,
+      "endMs": 240320,
+      "en": "But scientists noticed that other more flexible substances could enter cells and would then turn into NAD+ inside.",
+      "zh": "但科学家注意到，其他更灵活的物质可以进入细胞，然后在细胞内转化为 NAD+。",
+      "note": "turn into 表示转化为；并未证明此类物质具有临床延寿效果。",
       "vocabs": [
         {
-          "word": "role of NAD+ in cell biology",
-          "meaning": "NAD+ 在细胞生物学中的作用",
-          "example": "The course introduces the role of NAD+ in cell biology."
+          "word": "turn into",
+          "meaning": "转化为",
+          "example": "Water can turn into ice."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 230760,
-      "endMs": 236280,
-      "en": "[Health note] A marketed product is not proved to reverse aging just because it can affect a biomarker.",
-      "zh": "【健康说明】一种上市产品能影响生物标志物，并不证明它能逆转衰老。",
-      "note": "biomarker 指可测量的生物指标；一个指标发生变化，不等于人的临床结果已获改善。 早期人体研究的血液指标变化不是延寿证明：https://www.nature.com/articles/s41467-018-03421-7",
+      "startMs": 241200,
+      "endMs": 248160,
+      "en": "In 2016, multiple trials on mice showed that they boosted the multiplication of skin, brain and muscle stem cells.",
+      "zh": "2016 年，多项小鼠实验表明，这些物质促进了皮肤、脑部和肌肉干细胞的增殖。",
+      "note": "multiplication 在此指细胞数量增加；结果是小鼠研究。",
       "vocabs": [
         {
-          "word": "affect a biomarker",
-          "meaning": "影响一项生物标志物",
-          "example": "The review asks whether the change could affect a biomarker."
+          "word": "multiplication",
+          "meaning": "增殖；倍增",
+          "example": "Cell multiplication occurs during growth."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 236280,
-      "endMs": 243800,
-      "en": "Researchers have studied related compounds in animal experiments and in people.",
-      "zh": "研究人员在动物实验和人体研究里，都考察过相关化合物。",
-      "note": "并列的是两类证据来源，不表示它们有相同结果或可相互替代。",
+      "startMs": 248600,
+      "endMs": 254780,
+      "en": "They were rejuvenated, had a higher ability to repair their DNA and had a slightly increased lifespan.",
+      "zh": "它们恢复了一些年轻状态，DNA 修复能力增强，寿命也略有增加。",
+      "note": "rejuvenated 为恢复年轻状态的表达，不能由动物结果外推到人体。",
       "vocabs": [
         {
-          "word": "in animal experiments and in people",
-          "meaning": "在动物实验和人体研究中",
-          "example": "The review separates evidence gathered in animal experiments and in people."
+          "word": "rejuvenated",
+          "meaning": "恢复活力的",
+          "example": "The garden looked rejuvenated after rain."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 243800,
-      "endMs": 249240,
-      "en": "Animal studies have reported changes in several biological measures.",
-      "zh": "动物研究报告了若干生物学指标的变化。",
-      "note": "changes in 引出有变化的指标；不说明变化就是好处。",
+      "startMs": 255320,
+      "endMs": 264060,
+      "en": "This even got NASA interested, which is looking for a way to minimize the DNA damage astronauts would be exposed to from cosmic radiation on Mars missions.",
+      "zh": "这甚至引起了 NASA 的兴趣，因为它正在寻找方法，尽量减少宇航员在火星任务中受到宇宙辐射所造成的 DNA 损伤。",
+      "note": "minimize 表示尽量减小；所述是科研目标，不是已证实的防护方案。",
       "vocabs": [
         {
-          "word": "changes in several biological measures",
-          "meaning": "多项生物学指标的变化",
-          "example": "The paper describes changes in several biological measures."
+          "word": "minimize",
+          "meaning": "尽量减少",
+          "example": "We try to minimize waste."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 249240,
-      "endMs": 254680,
-      "en": "Their results do not show that the same interventions extend human life.",
-      "zh": "这些结果并不能表明，同样的干预能延长人的寿命。",
-      "note": "extend 强调把持续时间拉长；主语结果来自动物研究，不能直接外推。",
+      "startMs": 264060,
+      "endMs": 271000,
+      "en": "There are human trials being planned right now, but it's too soon to say if this will boost our healthspan or even lifespan.",
+      "zh": "目前正有人体试验在计划中，但现在就说它能提高我们的健康寿命甚至寿命还为时过早。",
+      "note": "too soon to say 强调证据不足；right now 指原片当时。",
       "vocabs": [
         {
-          "word": "extend human life",
-          "meaning": "延长人的寿命",
-          "example": "The lecture asks what evidence would be needed to show that a method can extend human life."
+          "word": "too soon to say",
+          "meaning": "为时过早",
+          "example": "It's too soon to say who will win."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 255560,
-      "endMs": 260280,
-      "en": "The original video also mentioned radiation research for space travel.",
-      "zh": "原片还提到了太空旅行中的辐射研究。",
-      "note": "for 指研究所针对的用途；这是接下来要区分的另一个研究话题。",
+      "startMs": 271460,
+      "endMs": 277140,
+      "en": "But NAD+ is a serious candidate and could become the first human anti-aging pill.",
+      "zh": "不过，NAD+ 是一个值得认真研究的候选方向，可能成为第一种人类抗衰老药片。",
+      "note": "could become 是当时的可能性判断，不代表已获证实或批准。",
       "vocabs": [
         {
-          "word": "radiation research for space travel",
-          "meaning": "面向太空旅行的辐射研究",
-          "example": "The museum includes a section on radiation research for space travel."
+          "word": "candidate",
+          "meaning": "候选对象",
+          "example": "This material is a candidate for further research."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 260280,
-      "endMs": 265400,
-      "en": "That is a separate research question, not evidence for a human anti-aging treatment.",
-      "zh": "那是另一个研究问题，并不是人类抗衰老疗法有效的证据。",
-      "note": "separate 提醒不同问题需要各自的证据；不能把另一领域的发现直接移用。",
+      "startMs": 278620,
+      "endMs": 280480,
+      "en": "Three, stem cells.",
+      "zh": "第三，干细胞。",
+      "note": "stem cell 指具有一定自我更新和分化潜力的细胞。",
       "vocabs": [
         {
-          "word": "a separate research question",
-          "meaning": "一个独立的研究问题",
-          "example": "The cost of the equipment is a separate research question."
+          "word": "stem cells",
+          "meaning": "干细胞",
+          "example": "Scientists study stem cells."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 265400,
-      "endMs": 269960,
-      "en": "Human studies need to establish meaningful benefits as well as safety.",
-      "zh": "人体研究不仅要证实安全性，也要证实有实际意义的益处。",
-      "note": "as well as 表示两项都重要；meaningful 强调人实际获得的益处，不只是某个指标变化。",
+      "startMs": 281640,
+      "endMs": 289580,
+      "en": "Stem cells are like cell blueprints that sit at various places in the body and copy themselves to produce a steady flow of fresh young cells.",
+      "zh": "干细胞像细胞的蓝图，存在于身体不同部位，并复制自身，持续产生新鲜、年轻的细胞。",
+      "note": "blueprint 是蓝图的比喻；不同类型干细胞能力不同。",
       "vocabs": [
         {
-          "word": "meaningful benefits as well as safety",
-          "meaning": "有实际意义的益处，以及安全性",
-          "example": "The panel looks for meaningful benefits as well as safety."
+          "word": "a steady flow",
+          "meaning": "源源不断的供应",
+          "example": "The shop saw a steady flow of visitors."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 269960,
-      "endMs": 276120,
-      "en": "There is no proven NAD-based pill that reverses human aging.",
-      "zh": "目前没有哪种基于 NAD 的药丸被证实能逆转人类衰老。",
-      "note": "reverse 指使过程倒转；原句否定的是已有证据证明这类药丸能做到。",
+      "startMs": 289780,
+      "endMs": 293300,
+      "en": "But they decline as we age, and so we decline too.",
+      "zh": "但它们随着我们变老而衰退，我们也随之衰退。",
+      "note": "decline 可表示数量、质量或能力下降。",
       "vocabs": [
         {
-          "word": "reverses human aging",
-          "meaning": "逆转人类衰老",
-          "example": "The review rejects the unsupported claim that the product reverses human aging."
+          "word": "decline",
+          "meaning": "衰退；下降",
+          "example": "Sales decline in winter."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 276120,
-      "endMs": 284920,
-      "en": "The third topic is stem cells. Stem cells can renew themselves and produce some specialized cell types.",
-      "zh": "第三个话题是干细胞。干细胞可以自我更新，也能产生某些特化类型的细胞。",
-      "note": "themselves 强调维持自己的细胞群；some 限定不是什么细胞都能产生。",
+      "startMs": 293300,
+      "endMs": 296740,
+      "en": "Without new parts, human bodies break.",
+      "zh": "没有新的部件，人体就会衰败。",
+      "note": "parts 为原片的机器比喻。",
       "vocabs": [
         {
-          "word": "renew themselves",
-          "meaning": "实现自我更新",
-          "example": "The textbook explains how certain cells renew themselves."
+          "word": "without",
+          "meaning": "没有",
+          "example": "We can't finish without the tools."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 284920,
-      "endMs": 289560,
-      "en": "Different tissues contain different kinds of stem cells with different capacities.",
-      "zh": "不同组织有不同类型的干细胞，它们能做的事也不同。",
-      "note": "capacity 在这里指能力范围，不是数量或容积；with 补充描述干细胞。",
+      "startMs": 297860,
+      "endMs": 303880,
+      "en": "In mice, scientists observed that as the stem cells in their brains disappeared, they started to develop diseases.",
+      "zh": "科学家在小鼠中观察到，随着脑中的干细胞消失，它们开始患病。",
+      "note": "observe that 引导研究观察；不等于证实人体机制。",
       "vocabs": [
         {
-          "word": "with different capacities",
-          "meaning": "具有不同能力",
-          "example": "The toolkit includes batteries with different capacities."
+          "word": "develop diseases",
+          "meaning": "患上疾病",
+          "example": "The researchers tracked whether the animals would develop diseases."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 290120,
-      "endMs": 296680,
-      "en": "Some tissues' regenerative capacity changes with age.",
-      "zh": "有些组织的再生能力会随年龄改变。",
-      "note": "change with age 表示与年龄变化相伴；some 限定只说某些组织。",
+      "startMs": 304900,
+      "endMs": 311260,
+      "en": "So they took stem cells from baby mice's brains and injected them directly into the brains of middle-aged mice.",
+      "zh": "于是，他们取出幼年小鼠脑中的干细胞，并将它们直接注入中年小鼠的大脑。",
+      "note": "这是已描述的动物研究，不是可用于人类的操作建议。",
       "vocabs": [
         {
-          "word": "regenerative capacity changes with age",
-          "meaning": "再生能力随年龄改变",
-          "example": "The diagram illustrates how regenerative capacity changes with age."
+          "word": "middle-aged",
+          "meaning": "中年的",
+          "example": "The survey included middle-aged adults."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 297720,
-      "endMs": 302200,
-      "en": "The source discusses animal studies of changes in the brain",
-      "zh": "原资料谈到了一些观察脑部变化的动物研究，",
-      "note": "of 引出研究主题；animal studies 标出证据对象并非人。",
+      "startMs": 311880,
+      "endMs": 317360,
+      "en": "More specifically, the hypothalamus, a part that's involved in regulating a lot of bodily functions.",
+      "zh": "更确切地说，是下丘脑，一个参与调节许多身体功能的部位。",
+      "note": "more specifically 衔接更准确的对象；下丘脑是脑的一部分。",
       "vocabs": [
         {
-          "word": "animal studies of changes in the brain",
-          "meaning": "研究脑部变化的动物研究",
-          "example": "The course includes animal studies of changes in the brain as background."
+          "word": "hypothalamus",
+          "meaning": "下丘脑",
+          "example": "The hypothalamus helps regulate body functions."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 302200,
-      "endMs": 307480,
-      "en": "and how those changes relate to function.",
-      "zh": "以及这些变化与功能之间有什么关系。",
-      "note": "relate to 表示有联系，不单凭这句话确定因果；those changes 回指前面的脑部变化。",
+      "startMs": 318240,
+      "endMs": 324560,
+      "en": "The fresh stem cells reinvigorated older brain cells by secreting microRNAs that regulated their metabolism.",
+      "zh": "新鲜干细胞通过分泌调节代谢的微小 RNA，使较老的脑细胞重新焕发活力。",
+      "note": "by + 动名词 表示机制；是原片所述实验解释。",
       "vocabs": [
         {
-          "word": "relate to function",
-          "meaning": "与功能有关",
-          "example": "The report asks how changes in design relate to function."
+          "word": "secreting",
+          "meaning": "分泌",
+          "example": "Glands are capable of secreting substances."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 307480,
-      "endMs": 309960,
-      "en": "[Scope note] These experiments are not instructions for treatment.",
-      "zh": "【范围说明】这些实验并不是治疗操作指南。",
-      "note": "instructions for 指如何执行某事的指引；not 划清实验讨论与治疗指导的范围。 另见美国 FDA 对未经批准再生医学产品的消费者说明：https://www.fda.gov/vaccines-blood-biologics/consumers-biologics/consumer-alert-regenerative-medicine-products-including-stem-cells-and-exosomes",
+      "startMs": 325120,
+      "endMs": 332200,
+      "en": "After four months, brain and muscles worked better than those of untreated mice, and on average, they lived 10% longer.",
+      "zh": "四个月后，它们的脑和肌肉表现好于未接受处理的小鼠，平均寿命也延长了一成。",
+      "note": "untreated 是未接受该实验干预；平均值仅指原片动物组。",
       "vocabs": [
         {
-          "word": "not instructions for treatment",
-          "meaning": "不是治疗操作指南",
-          "example": "These sample forms are for discussion, not instructions for treatment."
+          "word": "on average",
+          "meaning": "平均而言",
+          "example": "The walk takes ten minutes on average."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 310000,
-      "endMs": 315320,
-      "en": "One line of mouse research concerned a region of the brain",
-      "zh": "有一类小鼠研究关注脑中的某个区域，",
-      "note": "line 在这里表示研究方向，不是某一行文字；mouse 明确研究对象是小鼠。",
+      "startMs": 332960,
+      "endMs": 338960,
+      "en": "Another study took stem cells from mice embryos and injected them directly into the hearts of older mice.",
+      "zh": "另一项研究从小鼠胚胎中取出干细胞，并将它们直接注入老年小鼠的心脏。",
+      "note": "继续描述另一项动物研究，不能作为人体治疗依据。",
       "vocabs": [
         {
-          "word": "One line of mouse research",
-          "meaning": "小鼠研究的一个方向；一类小鼠研究",
-          "example": "One line of mouse research appears in the review's historical timeline."
+          "word": "embryos",
+          "meaning": "胚胎",
+          "example": "The class studied animal embryos."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 315320,
-      "endMs": 320240,
-      "en": "involved in regulating several body functions.",
-      "zh": "它参与调节身体的几项功能。",
-      "note": "involved in 后接动名词，表示参与调节；several 指部分功能，并非全部。",
+      "startMs": 339560,
+      "endMs": 347860,
+      "en": "As a consequence, they had improved heart function, could exercise 20% longer, and, weirdly enough, their hair regrew faster.",
+      "zh": "结果是它们的心脏功能改善，运动时间可延长两成，而且有些奇怪的是，它们的毛发重新生长得也更快。",
+      "note": "weirdly enough 引出出乎意料的观察；百分比来自原片小鼠实验。",
       "vocabs": [
         {
-          "word": "regulating several body functions",
-          "meaning": "调节身体的几项功能",
-          "example": "The diagram shows one part of the system involved in regulating several body functions."
+          "word": "as a consequence",
+          "meaning": "因此",
+          "example": "The road flooded; as a consequence, traffic stopped."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 320240,
-      "endMs": 324679,
-      "en": "It studied communication between cells and age-related changes in function.",
-      "zh": "研究考察了细胞间的交流，以及功能随年龄发生的变化。",
-      "note": "age-related 表示与年龄相关，不等于仅由年龄造成；in function 指变化发生在功能上。",
+      "startMs": 352700,
+      "endMs": 357660,
+      "en": "What all of this tells us is that there is not a single magic bullet with which to cure aging.",
+      "zh": "这一切告诉我们，治疗衰老并不存在单一的灵丹妙药。",
+      "note": "magic bullet 比喻简单而万能的解决方案。",
       "vocabs": [
         {
-          "word": "age-related changes in function",
-          "meaning": "随年龄发生的功能变化",
-          "example": "The report describes age-related changes in function."
+          "word": "magic bullet",
+          "meaning": "万能解决方案",
+          "example": "There is no magic bullet for learning a language."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 324679,
-      "endMs": 328960,
-      "en": "The researchers reported changes in some measures in mice.",
-      "zh": "研究人员在小鼠的某些测量指标中报告了变化。",
-      "note": "measure 在这里指所用的测量指标；some 限定有变化的是其中一部分。",
+      "startMs": 358220,
+      "endMs": 360840,
+      "en": "It requires a complex array of different therapies.",
+      "zh": "它需要一整套复杂的不同疗法。",
+      "note": "array of 表示一系列；这仍是研究展望。",
       "vocabs": [
         {
-          "word": "changes in some measures",
-          "meaning": "某些指标的变化",
-          "example": "The review notes changes in some measures but not in others."
+          "word": "array of",
+          "meaning": "一系列",
+          "example": "The museum displays an array of artifacts."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 328960,
-      "endMs": 334800,
-      "en": "A separate animal study investigated possible effects on heart function.",
-      "zh": "另一项动物研究考察了心脏功能可能受到怎样的影响。",
-      "note": "effect on 引出受影响的对象；possible 界定这是研究的问题，不是已确证的人体疗效。",
+      "startMs": 361680,
+      "endMs": 370800,
+      "en": "We can kill off senescent cells to clear away the junk, give ourselves fresh new stem cells to fill the gap, all while regulating the metabolism of the other cells using medication.",
+      "zh": "我们可以清除衰老细胞以清理这些废物，用新的干细胞填补空缺，同时用药物调节其他细胞的代谢。",
+      "note": "原片推测性的多路径科研构想，尚不构成确立的人体疗法，也不应自行实施。",
       "vocabs": [
         {
-          "word": "possible effects on heart function",
-          "meaning": "对心脏功能可能产生的影响",
-          "example": "The paper discusses possible effects on heart function."
+          "word": "fill the gap",
+          "meaning": "填补空缺",
+          "example": "A new employee will fill the gap."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 334800,
-      "endMs": 339160,
-      "en": "Neither study established that giving people stem cells would rejuvenate them.",
-      "zh": "这两项研究都没有证明，给人使用干细胞就能使人恢复年轻。",
-      "note": "neither 指两者都不；established 是确立了结论的强表达，这里明确否定从动物研究外推至人体。",
+      "startMs": 371900,
+      "endMs": 374220,
+      "en": "This video comes with a big caveat.",
+      "zh": "这部视频有一个重要的前提提醒。",
+      "note": "caveat 指声明的限制或保留条件。",
       "vocabs": [
         {
-          "word": "Neither study established",
-          "meaning": "两项研究都没有证明",
-          "example": "Neither study established that the two groups responded in the same way."
+          "word": "caveat",
+          "meaning": "限制条件；提醒",
+          "example": "The offer comes with a caveat."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 339160,
-      "endMs": 344560,
-      "en": "Mouse measures of organ function and activity do not translate directly to human outcomes.",
-      "zh": "在小鼠身上测到的器官功能和活动情况，不能直接对应到人体结果。",
-      "note": "translate to 在这里不是翻译，而是能不能外推到另一种情境；directly 强调不能自动等同。",
+      "startMs": 374840,
+      "endMs": 377520,
+      "en": "After all, these studies have been carried out on mice.",
+      "zh": "毕竟，这些研究都是在小鼠身上开展的。",
+      "note": "have been carried out 为现在完成时的被动语态；限定了证据对象。",
       "vocabs": [
         {
-          "word": "do not translate directly to human outcomes",
-          "meaning": "不能直接对应到人体结果",
-          "example": "The authors caution that animal findings do not translate directly to human outcomes."
+          "word": "carried out",
+          "meaning": "开展；实施",
+          "example": "The survey was carried out last year."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 344560,
-      "endMs": 348560,
-      "en": "Safety and possible benefits must be evaluated separately for each application.",
-      "zh": "每一种应用都必须分别评估安全性和可能的益处。",
-      "note": "separately 修饰 evaluated，强调不能用一次结果替代所有应用的验证。",
+      "startMs": 378200,
+      "endMs": 383820,
+      "en": "There's no guarantee the same therapies would work in us to the same extent, but they are proof of concepts.",
+      "zh": "无法保证同样的疗法在人类身上也能达到相同程度的效果，但它们属于概念验证。",
+      "note": "proof of concept 意为初步验证思路可行，不等于临床疗效或安全性。",
       "vocabs": [
         {
-          "word": "evaluated separately for each application",
-          "meaning": "按每一种应用分别评估",
-          "example": "The proposals were evaluated separately for each application."
+          "word": "no guarantee",
+          "meaning": "没有保证",
+          "example": "There is no guarantee of success."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 352560,
-      "endMs": 357560,
-      "en": "There is no single established treatment that reverses aging.",
-      "zh": "目前没有哪一种已经确立的疗法能够逆转衰老。",
-      "note": "established 指经验证或已确立，不只是被提出；原句的 there is no 对这种疗法明确作了否定。",
+      "startMs": 384860,
+      "endMs": 389040,
+      "en": "To learn more about how we can modify our own healthspan, we need human trials.",
+      "zh": "为了进一步了解如何改变我们自己的健康寿命，我们需要开展人体试验。",
+      "note": "human trials 指在人类受试者中进行的研究。",
       "vocabs": [
         {
-          "word": "established treatment",
-          "meaning": "一种已经确立的疗法",
-          "example": "The review distinguishes an established treatment from an early idea."
+          "word": "human trials",
+          "meaning": "人体试验",
+          "example": "Human trials evaluate interventions under protocols."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 357560,
-      "endMs": 361560,
-      "en": "The video discusses several experimental approaches.",
-      "zh": "影片谈到了几种实验性研究思路。",
-      "note": "experimental 强调还处于研究验证阶段，不是已经推荐的治疗方式。",
+      "startMs": 389620,
+      "endMs": 395540,
+      "en": "We've only covered a tiny part of the research that's being done right now and only scratched the surface of these ideas.",
+      "zh": "我们仅介绍了目前正在开展的一小部分研究，而且对这些想法也只是浅尝辄止。",
+      "note": "scratch the surface 表示只涉及表面。",
       "vocabs": [
         {
-          "word": "several experimental approaches",
-          "meaning": "几种实验性思路",
-          "example": "The exhibit describes several experimental approaches."
+          "word": "scratched the surface",
+          "meaning": "仅触及表面",
+          "example": "We have only scratched the surface of the subject."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 361560,
-      "endMs": 364560,
-      "en": "One direction studies senescent cells.",
-      "zh": "其中一个方向研究衰老细胞。",
-      "note": "senescent 是衰老状态的术语；本句仅列研究方向，并不说明实际干预做法。",
+      "startMs": 395940,
+      "endMs": 399400,
+      "en": "The field of healthspan extension needs more attention and funding.",
+      "zh": "健康寿命延长研究领域需要更多关注和资金。",
+      "note": "funding 是研究资金。",
       "vocabs": [
         {
-          "word": "senescent cells",
-          "meaning": "衰老细胞；细胞衰老状态下的细胞",
-          "example": "The textbook has a chapter on senescent cells."
+          "word": "funding",
+          "meaning": "资金支持",
+          "example": "The project received new funding."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 364560,
-      "endMs": 367560,
-      "en": "Another investigates whether tissue regeneration can be improved.",
-      "zh": "另一个方向考察组织再生能力是否能有所改善。",
-      "note": "whether 引出尚待检验的问题；can be improved 是被动，不能据此声称某种益处已经实现。",
+      "startMs": 400020,
+      "endMs": 404600,
+      "en": "If it gets it, all of us might enjoy growing old without pain.",
+      "zh": "如果它获得这些支持，我们所有人或许都能享受无痛地老去。",
+      "note": "might 表示希望与不确定性，不是承诺。",
       "vocabs": [
         {
-          "word": "whether tissue regeneration can be improved",
-          "meaning": "组织再生是否能改善",
-          "example": "The seminar asks whether tissue regeneration can be improved."
+          "word": "growing old",
+          "meaning": "逐渐变老",
+          "example": "Growing old is part of life."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 367560,
-      "endMs": 371560,
-      "en": "A third asks how cellular metabolism changes over time.",
-      "zh": "第三个方向关注细胞代谢如何随时间变化。",
-      "note": "how 引出间接疑问，保持主语和动词的陈述语序；over time 强调逐渐变化。",
+      "startMs": 408060,
+      "endMs": 417780,
+      "en": "If you now want to support the research on aging directly, you can do so at Lifespan.io, a community of people actively supporting the scientists working to cure aging.",
+      "zh": "如果你现在想直接支持衰老研究，可以通过 Lifespan.io，一个积极支持研究衰老疗法科学家的社区。",
+      "note": "do so 替代前面的 support the research；这是原片的支持倡议。",
       "vocabs": [
         {
-          "word": "how cellular metabolism changes over time",
-          "meaning": "细胞代谢如何随时间变化",
-          "example": "The review asks how cellular metabolism changes over time."
+          "word": "do so",
+          "meaning": "这样做",
+          "example": "If you want to join, you can do so online."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 371560,
-      "endMs": 377560,
-      "en": "An important caveat is that many results discussed here come from mice.",
-      "zh": "一个重要的限制是，这里谈到的许多结果来自小鼠。",
-      "note": "caveat 用来提醒读者某个结论的适用边界；many 指许多，并非所有研究。",
+      "startMs": 418640,
+      "endMs": 423460,
+      "en": "Check them out to learn about the latest advances and visit their blog or group on Facebook.",
+      "zh": "去看看他们，了解最新进展，也可以访问他们的博客或 Facebook 群组。",
+      "note": "原片的资源邀请；latest 指视频发表时。",
       "vocabs": [
         {
-          "word": "An important caveat",
-          "meaning": "一个重要的限制条件；重要保留事项",
-          "example": "An important caveat is that the records are incomplete."
+          "word": "advances",
+          "meaning": "进展",
+          "example": "The journal reports scientific advances."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 377560,
-      "endMs": 381560,
-      "en": "They do not establish that a treatment is safe or effective in people.",
-      "zh": "这些结果不能证明一种疗法对人来说安全或有效。",
-      "note": "safe 与 effective 是两类不同问题；前面的 do not establish 对二者都有限定。",
+      "startMs": 424080,
+      "endMs": 429520,
+      "en": "The Lifespan team also kindly supported the creation of this video with a donation and their expertise.",
+      "zh": "Lifespan 团队还慷慨地通过捐款和专业知识支持了这部视频的制作。",
+      "note": "expertise 指专门知识和经验。",
       "vocabs": [
         {
-          "word": "safe or effective in people",
-          "meaning": "对人安全或有效",
-          "example": "The review asks whether the proposal is safe or effective in people."
+          "word": "expertise",
+          "meaning": "专业知识",
+          "example": "Her expertise helped the team."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 381560,
-      "endMs": 384560,
-      "en": "An animal proof of concept is a step in research, not a treatment recommendation.",
-      "zh": "动物研究中的概念验证是科研的一步，不是治疗建议。",
-      "note": "proof of concept 即概念验证，只说明某个研究念头在特定条件下值得进一步考察，并非临床批准。",
+      "startMs": 430580,
+      "endMs": 435460,
+      "en": "If you want to help us make more of our videos, you can do so on Patreon.com.",
+      "zh": "如果你想帮助我们制作更多视频，可以通过 Patreon.com 提供支持。",
+      "note": "do so 为避免重复而使用的代动词短语。",
       "vocabs": [
         {
-          "word": "a step in research",
-          "meaning": "研究过程中的一步",
-          "example": "The prototype was a step in research, not a finished product."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 384560,
-      "endMs": 389560,
-      "en": "Controlled human trials would need to assess long-term safety and meaningful patient outcomes.",
-      "zh": "还需要有对照的人体试验，来评估长期安全性和对患者真正重要的结果。",
-      "note": "meaningful 说明考察的不只是数值上有变化的指标；would need to 表示要得出结论所需的证据条件。",
-      "vocabs": [
-        {
-          "word": "meaningful patient outcomes",
-          "meaning": "对患者有实际意义的结局",
-          "example": "The committee asked for meaningful patient outcomes in the final report."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 389560,
-      "endMs": 392560,
-      "en": "The video covers a few areas of a much larger field,",
-      "zh": "影片只涉及这个广阔领域中的几个方面，",
-      "note": "a few 指有几个；much 修饰比较级 larger，强调涵盖范围有限。",
-      "vocabs": [
-        {
-          "word": "a few areas of a much larger field",
-          "meaning": "一个更大领域中的几个方面",
-          "example": "The course introduces a few areas of a much larger field."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 392560,
-      "endMs": 395560,
-      "en": "and its examples reflect the evidence available in 2017.",
-      "zh": "所举的例子反映的是 2017 年当时已有的证据。",
-      "note": "available in 2017 作后置修饰，限定证据的时间范围；不能据此推断其后没有变化。",
-      "vocabs": [
-        {
-          "word": "the evidence available in 2017",
-          "meaning": "2017 年当时可以获得的证据",
-          "example": "The archive preserves the evidence available in 2017."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 395560,
-      "endMs": 399560,
-      "en": "Studying healthspan may help researchers understand age-related conditions.",
-      "zh": "研究健康寿命，或许有助于了解与年龄相关的健康问题。",
-      "note": "healthspan 强调处于良好健康状态的时间，而不只说总寿命；may help 表示研究的潜在作用。",
-      "vocabs": [
-        {
-          "word": "Studying healthspan",
-          "meaning": "研究健康寿命",
-          "example": "Studying healthspan is one theme of the lecture."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 399560,
-      "endMs": 404560,
-      "en": "A longer period of good health is a research goal, not a guaranteed outcome.",
-      "zh": "延长健康生活的时间，是研究目标，不是有保证的结果。",
-      "note": "goal 表示想达到的目标；和 guaranteed outcome 对照，区分愿景与保证。",
-      "vocabs": [
-        {
-          "word": "a research goal",
-          "meaning": "一个研究目标",
-          "example": "Improving the measurement is a research goal."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 408560,
-      "endMs": 413560,
-      "en": "The 2017 video closed by mentioning an organization that funds research on aging.",
-      "zh": "这部 2017 年的视频在结尾提到一个资助衰老研究的组织。",
-      "note": "that 从句修饰 organization；fund 在这里作动词指为研究提供资金，这里是对原片结尾的历史记述。",
-      "vocabs": [
-        {
-          "word": "an organization that funds research on aging",
-          "meaning": "一个资助衰老研究的组织",
-          "example": "The exhibit mentions an organization that funds research on aging."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 413560,
-      "endMs": 418560,
-      "en": "It described the organization as a community supporting research.",
-      "zh": "片中把这个组织介绍为一个支持科研的社群。",
-      "note": "supporting research 是修饰 community 的后置分词短语；described as 指原片用这样的措辞介绍它。",
-      "vocabs": [
-        {
-          "word": "a community supporting research",
-          "meaning": "一个支持科研的社群",
-          "example": "The archive describes the group as a community supporting research."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 418560,
-      "endMs": 423560,
-      "en": "The mention was part of the original video, not clinical guidance or a current endorsement.",
-      "zh": "这只是原视频里的一段介绍，并非临床指导，也不代表目前的背书。",
-      "note": "original 限定为最初发布的版本；not … or … 并列否定当前背书和医学指导这两种解读。",
-      "vocabs": [
-        {
-          "word": "part of the original video",
-          "meaning": "原视频的一部分",
-          "example": "The closing interview was part of the original video."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 423560,
-      "endMs": 429560,
-      "en": "The video credited the Lifespan team for funding and expertise.",
-      "zh": "原片还注明，Lifespan 团队提供了资金和专业支持。",
-      "note": "credit X for Y 表示在署名或致谢中肯定 X 带来的 Y；这里是对历史资助的交代。",
-      "vocabs": [
-        {
-          "word": "funding and expertise",
-          "meaning": "资金和专业知识方面的支持",
-          "example": "The catalogue credits the group for funding and expertise."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 429560,
-      "endMs": 435560,
-      "en": "It also acknowledged the channel's audience support at the time.",
-      "zh": "视频也感谢了当时支持频道的观众。",
-      "note": "audience 在这里修饰 support，指支持来源于观众；at the time 把致谢限定在当时。",
-      "vocabs": [
-        {
-          "word": "the channel's audience support",
-          "meaning": "频道观众的支持",
-          "example": "The archive includes a note about the channel's audience support."
+          "word": "Patreon.com",
+          "meaning": "Patreon 创作者支持网站",
+          "example": "The creator mentions Patreon.com."
         }
       ]
     }
