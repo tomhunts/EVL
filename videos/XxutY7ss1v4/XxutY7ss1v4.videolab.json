@@ -8,1559 +8,974 @@
       "id": 1,
       "startMs": 0,
       "endMs": 5000,
-      "en": "Do you think the European Union is worth it? Or should we end it?",
-      "zh": "你觉得欧盟值得保留吗？还是该让它走到终点？",
-      "note": "worth it 用来问收益是否值得相应投入或代价；这里是视频抛出的问题。",
+      "en": "Do you think the European Union is worth it, or should we end it?",
+      "zh": "你认为欧盟值得存在吗？还是我们应该结束它？",
+      "note": "worth it 表示值得；这是 2017 年视频设置的开放性政治讨论问题。",
       "vocabs": [
         {
-          "word": "is worth it",
-          "meaning": "值得；有这个价值",
-          "example": "Do you think the extra train fare is worth it?"
+          "word": "worth it",
+          "meaning": "值得",
+          "example": "The long trip was worth it."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 11000,
-      "en": "Many people feel a strong disconnect with the EU, while others praise its achievements.",
-      "zh": "很多人觉得欧盟离自己很远，也有人称赞它的成就。",
-      "note": "disconnect 在此作名词，表示缺乏联系感；while 对照两种看法。",
+      "startMs": 5760,
+      "endMs": 10780,
+      "en": "Many people feel a strong disconnect with the EU while others praise its achievements.",
+      "zh": "许多人觉得自己与欧盟存在很强的疏离感，而其他人赞扬其成就。",
+      "note": "while 对比两类观点；作者描述当时的讨论。",
       "vocabs": [
         {
-          "word": "feel a strong disconnect with",
-          "meaning": "强烈感到与……脱节",
-          "example": "Some readers feel a strong disconnect with the narrator."
+          "word": "disconnect",
+          "meaning": "疏离；脱节",
+          "example": "There is a disconnect between the plans and the results."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 12000,
-      "endMs": 17000,
-      "en": "The 2017 video weighs some achievements and criticisms of European integration.",
-      "zh": "这部 2017 年的视频，权衡了欧洲一体化的一些成就以及它受到的批评。",
-      "note": "weigh 作动词可指比较不同方面的分量，而非称重量；some 限定讨论范围。",
+      "startMs": 12020,
+      "endMs": 16620,
+      "en": "Everything considered, is its existence good or bad for Europeans?",
+      "zh": "综合考虑，欧盟的存在对欧洲人而言究竟是好还是坏？",
+      "note": "everything considered 表示综合权衡。",
       "vocabs": [
         {
-          "word": "weighs some achievements and criticisms",
-          "meaning": "权衡一些成就和批评",
-          "example": "The review weighs the plan's advantages against its drawbacks."
+          "word": "existence",
+          "meaning": "存在",
+          "example": "The existence of the institution is debated."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 17000,
-      "endMs": 22000,
-      "en": "The European Union",
-      "zh": "欧洲联盟",
-      "note": "正式名称用大写，常缩写为 EU；Union 是联盟，不是单一国家。",
+      "startMs": 26980,
+      "endMs": 32580,
+      "en": "Since it looks like the UK is leaving the EU, we'll mostly treat it as if it's no longer part of the club.",
+      "zh": "由于当时英国看起来将退出欧盟，我们主要按它已不是成员的情况来讨论。",
+      "note": "as if 表示仿佛；视频发表于英国正式退出欧盟前，以下统计采用作者预先扣除英国的口径。",
       "vocabs": [
         {
-          "word": "The European Union",
-          "meaning": "欧洲联盟；欧盟",
-          "example": "The course includes an overview of the European Union."
+          "word": "as if",
+          "meaning": "仿佛",
+          "example": "It looked as if it might rain."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 27000,
-      "endMs": 32000,
-      "en": "[Historical context] This video was made while the United Kingdom was negotiating its departure. It left the EU in 2020.",
-      "zh": "【历史背景】本片制作时，英国正就退出欧盟进行谈判。英国于 2020 年退出欧盟。",
-      "note": "过去进行时交代拍摄时在进行的事；下句用一般过去时给出后来发生的结果。 本条是回顾 2017 年视频的学习注释版，非逐字字幕。",
+      "startMs": 33620,
+      "endMs": 43800,
+      "en": "The European Union, combining its 27 member countries, has a population of about 450 million people, making it the third most populous sort of country in the world.",
+      "zh": "由二十七个成员国组成的欧盟拥有大约四亿五千万人口，若把它勉强看作一个国家，将是世界人口第三多的国家。",
+      "note": "sort of 表示近似；欧盟不是单一国家，数字为原片历史口径。",
       "vocabs": [
         {
-          "word": "was negotiating its departure",
-          "meaning": "正在就退出一事谈判",
-          "example": "At the time, the club was negotiating its departure from the league."
+          "word": "populous",
+          "meaning": "人口众多的",
+          "example": "It is a populous region."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 33000,
-      "endMs": 43000,
-      "en": "The EU is a union of 27 member countries, not a single country. Eurostat estimated its population at about 450 million at the start of 2025.",
-      "zh": "欧盟由 27 个成员国组成，不是一个国家。欧洲统计局估算，2025 年初欧盟人口约为 4.5 亿。",
-      "note": "at the start of 指统计时点；estimated 和 about 提醒读者这是估计值，不是实时数字。 Eurostat：https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250711-1",
+      "startMs": 44360,
+      "endMs": 50080,
+      "en": "It's the world's second largest economy by GDP and has the biggest single market in the world.",
+      "zh": "按 GDP 计算，它是世界第二大经济体，并拥有全球最大的单一市场。",
+      "note": "by GDP 表示按国内生产总值衡量；这是原片统计，不代表现在的排名。",
       "vocabs": [
         {
-          "word": "at the start of 2025",
-          "meaning": "在 2025 年初",
-          "example": "At the start of 2025, the library reviewed its opening hours."
+          "word": "single market",
+          "meaning": "单一市场",
+          "example": "The single market facilitates trade."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 44000,
-      "endMs": 50000,
-      "en": "Its single market is one of the largest in the world.",
-      "zh": "欧盟单一市场的规模位居世界前列。",
-      "note": "one of 表示位列其间，不等于断言排第一；省略的比较对象是市场。",
+      "startMs": 51220,
+      "endMs": 56260,
+      "en": "But originally, the creation of the European Union was all about one thing: peace.",
+      "zh": "但最初创建欧盟的核心目标只有一个：和平。",
+      "note": "be all about 表示核心在于……；作者概括欧洲一体化初衷。",
       "vocabs": [
         {
-          "word": "one of the largest in the world",
-          "meaning": "世界上最大的……之一",
-          "example": "The collection is one of the largest in the world."
+          "word": "originally",
+          "meaning": "最初",
+          "example": "The building was originally a school."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 51000,
-      "endMs": 56000,
-      "en": "One major motivation for European integration after World War II was peace.",
-      "zh": "第二次世界大战后，推动欧洲一体化的一项主要动机是维护和平。",
-      "note": "motivation for 引出所推动的行动；one major 明确不是唯一动机。",
+      "startMs": 57500,
+      "endMs": 63120,
+      "en": "Europeans are really good at war, so they were embroiled in bloody conflicts for basically all their history.",
+      "zh": "欧洲人十分擅长战争，以至于几乎整个历史都陷在流血冲突中。",
+      "note": "原片为夸张历史修辞，不是对所有欧洲人的事实刻画。",
       "vocabs": [
         {
-          "word": "One major motivation for",
-          "meaning": "……的一项主要动机",
-          "example": "One major motivation for the move was having more space."
+          "word": "embroiled in",
+          "meaning": "卷入",
+          "example": "The company became embroiled in a dispute."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 57000,
-      "endMs": 63000,
-      "en": "European states had a long history of rivalry and conflict.",
-      "zh": "欧洲国家长期以来存在竞争与冲突。",
-      "note": "a long history of 强调一种情况历时较长；rivalry 和 conflict 并不完全同义。",
+      "startMs": 64360,
+      "endMs": 73560,
+      "en": "A century-long rivalry between Germany and France alone cost millions of lives and ran so deeply that Germans invented their own word for it, Erbfeindschaft.",
+      "zh": "仅仅德国与法国的百年宿敌关系就夺走数百万人的生命，而且根深蒂固，以至于德国人创造了专门形容它的词：Erbfeindschaft。",
+      "note": "Erbfeindschaft 是德语，意为世仇；原片是对历史国家冲突的概述，并非具体袭击事件。",
       "vocabs": [
         {
-          "word": "a long history of rivalry and conflict",
-          "meaning": "长期竞争与冲突的历史",
-          "example": "The two orchestras have a long history of rivalry."
+          "word": "rivalry",
+          "meaning": "竞争；敌对关系",
+          "example": "The two teams have a longstanding rivalry."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 63000,
-      "endMs": 73000,
-      "en": "One example was the recurring rivalry between France and Germany.",
-      "zh": "法国和德国之间反复出现的竞争，就是一例。",
-      "note": "recurring 指一再出现，不意味着从来没有间断。",
+      "startMs": 74740,
+      "endMs": 81900,
+      "en": "After the Second World War, Europeans decided they wanted lasting peace that was not based on a balance of military power.",
+      "zh": "第二次世界大战之后，欧洲人决定追求不依赖军事力量平衡的持久和平。",
+      "note": "lasting peace 指持续和平；概述战后欧洲一体化思想。",
       "vocabs": [
         {
-          "word": "the recurring rivalry",
-          "meaning": "反复出现的竞争",
-          "example": "The play explores the recurring rivalry between two fictional shops."
+          "word": "lasting peace",
+          "meaning": "持久和平",
+          "example": "The talks sought lasting peace."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 74000,
-      "endMs": 81000,
-      "en": "After World War II, some European governments chose closer cooperation to reduce the risk of future conflict.",
-      "zh": "二战后，一些欧洲国家的政府选择加强合作，以降低未来发生冲突的风险。",
-      "note": "closer 表示合作程度更高；to reduce 说明目标，而不是保证完全消除风险。",
+      "startMs": 82240,
+      "endMs": 91580,
+      "en": "Instead, the economies, politics and peoples of Europe should become so closely interconnected that war would become both impractical and unthinkable.",
+      "zh": "相反，欧洲各国的经济、政治和民众应紧密联系起来，使战争变得既不现实又难以想象。",
+      "note": "so...that... 表示程度与结果；原片讨论政治整合愿景。",
       "vocabs": [
         {
-          "word": "chose closer cooperation",
-          "meaning": "选择更密切的合作",
-          "example": "The libraries chose closer cooperation to share their collections."
+          "word": "interconnected",
+          "meaning": "相互联系的",
+          "example": "The systems are interconnected."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 82000,
-      "endMs": 91000,
-      "en": "The plan was to make their economies and institutions more closely connected.",
-      "zh": "这项计划旨在让各国的经济和制度联系得更紧密。",
-      "note": "closely 修饰 connected；make 加宾语再接过去分词，表示使两者形成更紧密的关系。",
+      "startMs": 92860,
+      "endMs": 97480,
+      "en": "The plan worked. Between EU members, we've had over 70 years of peace.",
+      "zh": "这一计划奏效了。欧盟成员之间已有七十多年的和平。",
+      "note": "over 70 years 是原片以战后历史为参照的概括，范围只限其所述成员间而非整个欧洲。",
       "vocabs": [
         {
-          "word": "more closely connected",
-          "meaning": "联系更紧密",
-          "example": "The new walkways make the two buildings more closely connected."
+          "word": "members",
+          "meaning": "成员",
+          "example": "The members meet every month."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 92000,
-      "endMs": 97000,
-      "en": "The video credits European integration with helping sustain peace among member countries; there were other contributing factors.",
-      "zh": "视频认为，欧洲一体化有助于维持成员国之间的和平；其他因素也起了作用。",
-      "note": "credit A with doing B 表示把某种贡献归给 A；helping 不等于说 A 是唯一原因。",
+      "startMs": 98760,
+      "endMs": 103880,
+      "en": "Okay, peace is great and all, but what are the European Union's achievements and problems?",
+      "zh": "好吧，和平确实很好，但欧盟又有哪些成就和问题呢？",
+      "note": "great and all 为口语让步表达。",
       "vocabs": [
         {
-          "word": "helping sustain peace among member countries",
-          "meaning": "有助于维持成员国之间的和平",
-          "example": "The historian credits dialogue with helping sustain peace among member countries."
+          "word": "achievements",
+          "meaning": "成就",
+          "example": "The report lists achievements."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 98000,
-      "endMs": 103000,
-      "en": "Okay, peace is great and all, but what are the European Union's achievements and problems?",
-      "zh": "好吧，和平当然是好事，可欧盟取得了哪些成就，又有哪些问题呢？",
-      "note": "and all 是口语化让步，通常先承认一项优点，随后用 but 引出还要考虑的事。",
+      "startMs": 105140,
+      "endMs": 108560,
+      "en": "Today, EU citizens benefit from many individual freedoms.",
+      "zh": "在当时，欧盟公民享有许多个人自由。",
+      "note": "benefit from 表示从……受益；today 指 2017 年的语境。",
       "vocabs": [
         {
-          "word": "peace is great and all",
-          "meaning": "和平当然是好事",
-          "example": "The free ticket is great and all, but how will we get there?"
+          "word": "benefit from",
+          "meaning": "受益于",
+          "example": "Students benefit from feedback."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 104000,
-      "endMs": 118000,
-      "en": "EU rules support freedom of movement and set standards in some areas, including consumer protection and roaming.",
-      "zh": "欧盟规则支持人员自由流动，也在消费者保护、漫游服务等某些领域设定标准。",
-      "note": "including 引出举例，不是完整清单；roaming 这里指移动通信漫游。",
+      "startMs": 109140,
+      "endMs": 118380,
+      "en": "EU treaties and regulations ensure easy travel, cheap telecommunications, a great variety of goods and services, as well as very strong health and safety standards.",
+      "zh": "欧盟条约和规章确保便利旅行、低价通信、多样的商品与服务，以及相当严格的健康和安全标准。",
+      "note": "as well as 表示还有；原片介绍当年的政策成果。",
       "vocabs": [
         {
-          "word": "including consumer protection and roaming",
-          "meaning": "包括消费者保护和漫游服务",
-          "example": "The guide covers several topics, including consumer protection and roaming."
+          "word": "regulations",
+          "meaning": "规章",
+          "example": "The regulations apply to the industry."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 118000,
-      "endMs": 127000,
-      "en": "EU institutions have taken action on matters involving competition, taxation and privacy, within their respective legal powers.",
-      "zh": "欧盟各机构也在各自的法定权限内，就竞争、税收和隐私相关事务采取过行动。",
-      "note": "respective 表示各自对应的；within 明确权限边界，不是所有机构都能采取相同措施。",
+      "startMs": 119000,
+      "endMs": 127960,
+      "en": "European institutions are not afraid to pick a fight with companies such as Microsoft, Apple or Facebook about fair competition, tax evasion or data protection.",
+      "zh": "欧洲的相关机构并不畏惧就公平竞争、逃税或数据保护等问题与微软、苹果或 Facebook 等公司展开争论。",
+      "note": "pick a fight 在此比喻监管争议，不等同于断言各公司在所有列举事项中违法。",
       "vocabs": [
         {
-          "word": "within their respective legal powers",
-          "meaning": "在各自的法定权限内",
-          "example": "The agencies operated within their respective legal powers."
+          "word": "fair competition",
+          "meaning": "公平竞争",
+          "example": "The policy promotes fair competition."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 128000,
-      "endMs": 135000,
-      "en": "EU research programs also fund collaboration across countries.",
-      "zh": "欧盟的科研项目也为跨国合作提供资金。",
-      "note": "fund 作动词指出资；across countries 强调合作跨越国界。",
+      "startMs": 129020,
+      "endMs": 136060,
+      "en": "Through the EU science programs, the European countries became a collaborative engine that serves as a hub of science in the wider world.",
+      "zh": "通过欧盟科研项目，欧洲各国形成了合作引擎，成为更广泛世界中的科研枢纽。",
+      "note": "hub 指中心或枢纽；作者总结科研合作。",
       "vocabs": [
         {
-          "word": "fund collaboration across countries",
-          "meaning": "为跨国合作提供资金",
-          "example": "The foundation hopes to fund collaboration across countries."
+          "word": "collaborative",
+          "meaning": "协作的",
+          "example": "The project was collaborative."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 136000,
-      "endMs": 144000,
-      "en": "Mobility rights and grants can make some partnerships easier, subject to relevant rules and eligibility.",
-      "zh": "在符合相关规定和资格条件的前提下，流动权利和资助能让某些合作更容易开展。",
-      "note": "subject to 在这里指受条件约束；不是每个申请或合作自然都符合条件。",
+      "startMs": 136940,
+      "endMs": 144480,
+      "en": "Unrestricted travel and the right to work anywhere makes it easy to apply for funds and set up international teams of experts with the best equipment.",
+      "zh": "自由旅行及在各地工作的权利，让申请资金和建立具备优良设备的国际专家团队变得容易。",
+      "note": "apply for funds 表示申请资金；原片表述为概括，各项权利有适用条件。",
       "vocabs": [
         {
-          "word": "subject to relevant rules and eligibility",
-          "meaning": "须符合相关规则和资格要求",
-          "example": "Places are offered subject to relevant rules and eligibility."
+          "word": "unrestricted",
+          "meaning": "不受限制的",
+          "example": "The pass offers unrestricted access."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 144000,
-      "endMs": 154000,
-      "en": "The video sees international research cooperation as one of the benefits of joining forces.",
-      "zh": "本片认为，国际科研合作是各方携手的一项好处。",
-      "note": "join forces 意为合力做事，不只用于军事语境；The video sees 表明这是视频的评价。",
+      "startMs": 144860,
+      "endMs": 156200,
+      "en": "In turn, the EU became the world leader in terms of its global share of science researchers and produces more than 25% of the world's research output with only 5% of its population.",
+      "zh": "相应地，欧盟在科研人员占全球比例的意义上成为领先者，并以仅占全球百分之五的人口，产出世界四分之一以上的研究成果。",
+      "note": "in terms of 表示从某指标来看；比例为视频当时引用的统计口径。",
       "vocabs": [
         {
-          "word": "one of the benefits of joining forces",
-          "meaning": "携手合作的好处之一",
-          "example": "Sharing equipment is one of the benefits of joining forces."
+          "word": "research output",
+          "meaning": "科研产出",
+          "example": "The university tracks research output."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 155000,
-      "endMs": 157720,
-      "en": "That is one part of a wider balance sheet.",
-      "zh": "这只是更全面的利弊比较中的一部分。",
-      "note": "balance sheet 原指资产负债表，这里借指把多方面的利弊放在一起比较。",
+      "startMs": 156980,
+      "endMs": 160540,
+      "en": "But many citizens feel distrust towards the EU.",
+      "zh": "但许多公民对欧盟抱有不信任感。",
+      "note": "作者描述当时公众争论，并非断言所有公民都如此。",
       "vocabs": [
         {
-          "word": "one part of a wider balance sheet",
-          "meaning": "更全面的利弊账中的一部分",
-          "example": "That figure is one part of a wider balance sheet."
+          "word": "distrust",
+          "meaning": "不信任",
+          "example": "Distrust can damage cooperation."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 157720,
-      "endMs": 161640,
-      "en": "However, some citizens say they do not trust EU institutions.",
-      "zh": "不过，有些公民说，他们并不信任欧盟机构。",
-      "note": "some citizens 限定这是部分公民的说法，不能代表所有人的态度。",
+      "startMs": 161600,
+      "endMs": 167760,
+      "en": "Brussels seems far away and untransparent, technocratic and difficult to understand.",
+      "zh": "布鲁塞尔似乎很遥远，不够透明，具有技术官僚色彩，而且难以理解。",
+      "note": "Brussels 在此代指欧盟机构；seems 体现当时观感。",
       "vocabs": [
         {
-          "word": "do not trust EU institutions",
-          "meaning": "不信任欧盟机构",
-          "example": "The survey records why some people do not trust EU institutions."
+          "word": "technocratic",
+          "meaning": "技术官僚化的",
+          "example": "The report described a technocratic process."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 161640,
-      "endMs": 168839,
-      "en": "They may find decisions made in Brussels difficult to follow.",
-      "zh": "他们可能觉得，布鲁塞尔作出的决策不太容易弄明白。",
-      "note": "follow 此处表示弄清进展或内容，不是字面上的跟在后面；Brussels 代指相关欧盟机构。",
+      "startMs": 168760,
+      "endMs": 173260,
+      "en": "It doesn't help that the EU is terrible at outreach and explaining what it actually does.",
+      "zh": "而欧盟在公众沟通，以及解释自己究竟在做什么这方面表现糟糕，也让情况更不利。",
+      "note": "it doesn't help that 表示某因素使情况更困难；为作者批评意见。",
       "vocabs": [
         {
-          "word": "difficult to follow",
-          "meaning": "难以跟进或理解",
-          "example": "The instructions were difficult to follow."
+          "word": "outreach",
+          "meaning": "公众沟通；外展",
+          "example": "The museum expanded its outreach."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 168839,
-      "endMs": 172839,
-      "en": "The video criticizes the way EU institutions communicated their work",
-      "zh": "影片批评的是，欧盟机构当时向公众说明自己工作的",
-      "note": "communicate 可直接接要传达的内容；to the public 在下一条给出对象。",
+      "startMs": 174310,
+      "endMs": 178740,
+      "en": "This disconnect has also led to an ever-shrinking voter turnout over the decades.",
+      "zh": "这一脱节还导致过去几十年的投票率持续下降。",
+      "note": "ever-shrinking 为不断下降的；是 2017 年作者描述的历史趋势，不作为后来选举数据。",
       "vocabs": [
         {
-          "word": "communicated their work",
-          "meaning": "向外界说明自己的工作",
-          "example": "The volunteers communicated their work through a weekly newsletter."
+          "word": "voter turnout",
+          "meaning": "投票率",
+          "example": "The election report includes voter turnout."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 172839,
-      "endMs": 174600,
-      "en": "to the public at the time.",
-      "zh": "方式。",
-      "note": "to 引出接收信息的对象；at the time 明确限定是影片所谈的那个时期。",
+      "startMs": 179560,
+      "endMs": 186520,
+      "en": "More transparency and accountability are desperately needed if the EU institutions want the trust of their citizens.",
+      "zh": "如果欧盟机构希望获得公民信任，便迫切需要更高的透明度和问责性。",
+      "note": "accountability 指机构对其行为承担责任；作者主张。",
       "vocabs": [
         {
-          "word": "to the public at the time",
-          "meaning": "当时向公众",
-          "example": "The archive shows what was available to the public at the time."
+          "word": "accountability",
+          "meaning": "问责性",
+          "example": "The new rules emphasize accountability."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 174600,
-      "endMs": 179719,
-      "en": "[Data update] Turnout fell over several elections, then rose in 2019 and stood at about 51% in 2024.",
-      "zh": "【数据更新】投票率曾连续几届下降，后来在2019年回升，2024年约为51%。",
-      "note": "stand at 常用于报告数值；这里指2024年欧洲议会选举的投票率，不是某项政策的支持率。 欧洲议会投票率时序：https://www.results.elections.europa.eu/en/turnout/",
+      "startMs": 187220,
+      "endMs": 191680,
+      "en": "Currently, the EU is still shaken by the refugee crisis of 2015.",
+      "zh": "视频发表时，欧盟仍受到 2015 年难民危机的冲击。",
+      "note": "currently 指原片当时，不是当前国际局势。",
       "vocabs": [
         {
-          "word": "stood at about 51%",
-          "meaning": "约为51%",
-          "example": "By the end of the survey, participation stood at about 51%."
+          "word": "refugee crisis",
+          "meaning": "难民危机",
+          "example": "The article discusses the refugee crisis."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 179719,
-      "endMs": 185640,
-      "en": "In the creators' view, transparency and accountability",
-      "zh": "创作者认为，透明度和问责",
-      "note": "in someone's view 引出观点归属，不把对政策的判断当成已验证结论。",
+      "startMs": 192540,
+      "endMs": 199840,
+      "en": "Some countries have accepted far greater numbers of asylum seekers than others, while the border countries are overwhelmed and feel left alone.",
+      "zh": "一些国家接收的寻求庇护者数量远多于其他国家，而边境国家不堪重负，觉得自己孤立无援。",
+      "note": "asylum seekers 指寻求庇护的人；原片比较当时成员国的情况。",
       "vocabs": [
         {
-          "word": "In the creators' view",
-          "meaning": "在创作者看来",
-          "example": "In the creators' view, the final design was easier to use."
+          "word": "asylum seekers",
+          "meaning": "寻求庇护者",
+          "example": "The report studied asylum seekers' access to services."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 185640,
-      "endMs": 187240,
-      "en": "are important to rebuilding trust.",
-      "zh": "对于重建信任很重要。",
-      "note": "to 在此作介词，后面接动名词；rebuild 指使已经受损的信任重新建立。",
+      "startMs": 200380,
+      "endMs": 209000,
+      "en": "Other countries are shocked by the initially unregulated mass immigration and closed their borders, effectively shutting down the largest route into Europe.",
+      "zh": "其他国家对起初缺乏统一管控的大规模移民感到震惊，并关闭边境，实际上阻断了当时进入欧洲的最大路线。",
+      "note": "原片描述历史政策争论；不代表对所有移民个体作评价。",
       "vocabs": [
         {
-          "word": "important to rebuilding trust",
-          "meaning": "对于重建信任很重要",
-          "example": "Honest feedback is important to rebuilding trust."
+          "word": "effectively",
+          "meaning": "实际上；有效地",
+          "example": "The change effectively ended the delay."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 187240,
-      "endMs": 192719,
-      "en": "In 2017, member governments were still debating their response to the uneven arrivals and asylum pressures of 2015.",
-      "zh": "2017年，各成员国政府仍在讨论，如何应对2015年各地抵达人数不均及庇护方面的压力。",
-      "note": "过去进行时与 still 交代2017年的讨论状态，不是概括当前政策。",
+      "startMs": 209560,
+      "endMs": 216200,
+      "en": "The EU's wealth and freedom make it an attractive destination, and this is unlikely to change.",
+      "zh": "欧盟的财富和自由使它成为具有吸引力的目的地，而且这种情况不太可能改变。",
+      "note": "unlikely 表示作者预测，非当前核验事实。",
       "vocabs": [
         {
-          "word": "were still debating their response",
-          "meaning": "当时仍在讨论如何应对",
-          "example": "The teams were still debating their response when the meeting ended."
+          "word": "attractive destination",
+          "meaning": "有吸引力的目的地",
+          "example": "The city became an attractive destination."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 192719,
-      "endMs": 196640,
-      "en": "Some countries received more asylum claims than others.",
-      "zh": "有些国家收到的庇护申请比其他国家多。",
-      "note": "asylum claim 指庇护申请，并非已批准庇护；more 用来比较数量。",
+      "startMs": 216800,
+      "endMs": 219860,
+      "en": "The population is split on how to react to that.",
+      "zh": "人们对如何应对这一情况意见分歧。",
+      "note": "be split on 指对某问题存在分歧。",
       "vocabs": [
         {
-          "word": "received more asylum claims",
-          "meaning": "收到更多庇护申请",
-          "example": "The report shows which regions received more asylum claims that year."
+          "word": "split on",
+          "meaning": "在……上意见分歧",
+          "example": "The committee is split on the proposal."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 196640,
-      "endMs": 201039,
-      "en": "Countries at the EU's external borders faced particular pressures.",
-      "zh": "位于欧盟外部边界的国家面临一些特有的压力。",
-      "note": "particular 指这一位置带来的具体压力，并未说每个国家的情况相同。",
+      "startMs": 220500,
+      "endMs": 226040,
+      "en": "Some argue that Europe let in too many immigrants with a different culture without strictly demanding integration,",
+      "zh": "一些人认为，欧洲允许过多具有不同文化的移民入境，却未严格要求他们融入社会，",
+      "note": "Some argue 引入一方观点而非事实断言；保留原片与下一句的对照。",
       "vocabs": [
         {
-          "word": "faced particular pressures",
-          "meaning": "面临特定压力",
-          "example": "Rural schools faced particular pressures during the change."
+          "word": "integration",
+          "meaning": "融入；整合",
+          "example": "The program supports community integration."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 201039,
-      "endMs": 205599,
-      "en": "Several governments also tightened border controls",
-      "zh": "一些政府也收紧了边境管控，",
-      "note": "tighten 在这里比喻让规则或执行更严格；several 只指部分政府。",
+      "startMs": 226540,
+      "endMs": 233040,
+      "en": "while others argue that immigration is not the problem, but that racism and discrimination of immigrants is preventing integration.",
+      "zh": "而另一些人认为，移民本身不是问题，种族主义以及对移民的歧视才阻碍了社会融合。",
+      "note": "while others argue 呈现另一方观点；与前句一起理解。",
       "vocabs": [
         {
-          "word": "tightened border controls",
-          "meaning": "收紧边境管控",
-          "example": "The historical chapter discusses the period when governments tightened border controls."
+          "word": "discrimination",
+          "meaning": "歧视",
+          "example": "The law addresses discrimination."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 205759,
-      "endMs": 210240,
-      "en": "or changed policies affecting routes into the EU.",
-      "zh": "或调整了会影响进入欧盟路线的政策。",
-      "note": "affecting 短语修饰 policies；此处只说对路线的影响，不提供出入境操作建议。",
+      "startMs": 233780,
+      "endMs": 244920,
+      "en": "To strike a balance between helping refugees, turning illegal immigrants away and successfully integrating the ones that stay remains one of the most difficult and controversial challenges of the Union.",
+      "zh": "在帮助难民、拒绝非法移民以及成功帮助留下者融入社会之间取得平衡，仍是欧盟最困难、最具争议的挑战之一。",
+      "note": "strike a balance 表示平衡多个目标；原片当时政策讨论，不是现行法律建议。",
       "vocabs": [
         {
-          "word": "policies affecting routes into the EU",
-          "meaning": "影响进入欧盟路线的政策",
-          "example": "The report reviews policies affecting routes into the EU."
+          "word": "strike a balance",
+          "meaning": "取得平衡",
+          "example": "We need to strike a balance between cost and quality."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 210240,
-      "endMs": 217320,
-      "en": "Reasons for migration include safety, family, work and education.",
-      "zh": "人们迁移的原因包括寻求安全、家庭团聚、工作和求学。",
-      "note": "reasons for 表示做某事的理由；include 列出的不是全部原因，也不是每种情况都属于庇护申请。",
+      "startMs": 245860,
+      "endMs": 250000,
+      "en": "Immigration aside, many more challenges lie in the future, like defense.",
+      "zh": "除了移民问题，未来还有许多挑战，例如防务。",
+      "note": "aside 表示暂且不论。",
       "vocabs": [
         {
-          "word": "Reasons for migration",
-          "meaning": "迁移的原因",
-          "example": "The survey distinguishes several reasons for migration."
+          "word": "aside",
+          "meaning": "暂且不论",
+          "example": "Cost aside, the design is useful."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 217320,
-      "endMs": 220760,
-      "en": "People and governments disagree about how to respond.",
-      "zh": "个人和各国政府对该如何应对有不同看法。",
-      "note": "disagree about 引出分歧所在；how to respond 是疑问词加不定式。",
+      "startMs": 250780,
+      "endMs": 255380,
+      "en": "Traditionally, European countries have relied strongly on the protection of the US through NATO.",
+      "zh": "传统上，欧洲各国通过北约在很大程度上依赖美国提供保护。",
+      "note": "NATO 指北大西洋公约组织；原片为当时历史政治概括。",
       "vocabs": [
         {
-          "word": "disagree about how to respond",
-          "meaning": "对怎样应对意见不一",
-          "example": "The organizers disagree about how to respond."
+          "word": "relied",
+          "meaning": "依赖",
+          "example": "The team relied on cooperation."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 220760,
-      "endMs": 224439,
-      "en": "Some prioritize managing arrivals and the resources needed for integration.",
-      "zh": "有人更重视管理抵达人数，以及社会融入所需要的资源。",
-      "note": "needed for 后置修饰 resources，说明资源用途；这是并列观点之一。",
+      "startMs": 256620,
+      "endMs": 262680,
+      "en": "But in the current political climate, Europe has to ask itself if it really wants to depend on the United States for its safety.",
+      "zh": "但在当时的政治环境中，欧洲必须反问自己，是否真的愿意依靠美国保障自身安全。",
+      "note": "political climate 指政治环境；此为作者 2017 年提出的问题。",
       "vocabs": [
         {
-          "word": "resources needed for integration",
-          "meaning": "社会融入所需的资源",
-          "example": "The report estimates the resources needed for integration."
+          "word": "political climate",
+          "meaning": "政治环境",
+          "example": "The political climate changed over time."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 224439,
-      "endMs": 229159,
-      "en": "Others emphasize legal protections and the barriers",
-      "zh": "也有人强调法律保障，以及",
-      "note": "emphasize 直接接所强调的对象；这一句的第二项跨到下一条。",
+      "startMs": 262680,
+      "endMs": 270860,
+      "en": "If combined today, the militaries of EU members could form an effective defensive force and be the third largest military in the world.",
+      "zh": "如果当时整合起来，欧盟成员国的军队有可能组成一支有效的防御力量，并成为世界第三大军事力量。",
+      "note": "if combined 与 could 为假设政治政策情景，排名为原片估计，不代表现行组织或实时军力。",
       "vocabs": [
         {
-          "word": "emphasize legal protections",
-          "meaning": "强调法律保障",
-          "example": "The chapter explains why some advocates emphasize legal protections."
+          "word": "defensive force",
+          "meaning": "防御力量",
+          "example": "The article discussed a defensive force."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 229159,
-      "endMs": 234420,
-      "en": "that prejudice and discrimination can create.",
-      "zh": "偏见与歧视可能造成的障碍。",
-      "note": "prejudice 侧重预先形成的偏见，discrimination 侧重差别对待；can 表示可能造成影响。",
+      "startMs": 271720,
+      "endMs": 281260,
+      "en": "That could save a lot of money, safeguard European borders and enhance cultural understanding with soldiers from 27 different countries serving one common purpose.",
+      "zh": "这可能节省大量资金、维护欧洲边界安全，并通过二十七个不同国家人员服务于共同目的来增强文化理解。",
+      "note": "could 为政策假设；原片讨论政治合作，不提供实际防御部署或操作。",
       "vocabs": [
         {
-          "word": "prejudice and discrimination",
-          "meaning": "偏见与歧视",
-          "example": "The exhibition examines how prejudice and discrimination shape everyday life."
+          "word": "enhance",
+          "meaning": "增强",
+          "example": "The course can enhance understanding."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 234460,
-      "endMs": 239460,
-      "en": "The debate includes asylum responsibilities, border governance,",
-      "zh": "这场讨论涉及庇护责任、边境治理，",
-      "note": "responsibilities 指有关机构或方面应承担的事情；词组本身未指定由哪一方承担。",
+      "startMs": 282600,
+      "endMs": 285820,
+      "en": "What about money? Well, it's complicated.",
+      "zh": "那么经济方面呢？嗯，这很复杂。",
+      "note": "what about 用于转向另一个讨论主题。",
       "vocabs": [
         {
-          "word": "asylum responsibilities",
-          "meaning": "庇护方面的责任",
-          "example": "The panel discussed asylum responsibilities alongside other topics."
+          "word": "complicated",
+          "meaning": "复杂的",
+          "example": "The calculation is complicated."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 239460,
-      "endMs": 243820,
-      "en": "and integration and rights for people who remain.",
-      "zh": "以及留下来的人如何融入社会、享有哪些权利。",
-      "note": "who remain 修饰 people，限定讨论对象，并没有把他们归为同一种法律身份。",
+      "startMs": 286700,
+      "endMs": 293200,
+      "en": "The EU created the largest single market in the world. Inside it, you can trade border and customs-free.",
+      "zh": "欧盟建立了当时世界上最大的单一市场。市场内部可以进行无边境及关税壁垒的贸易。",
+      "note": "customs-free 指免关税或海关相关限制的概括；实际规则依商品和地区而不同。",
       "vocabs": [
         {
-          "word": "people who remain",
-          "meaning": "留下来的人",
-          "example": "The plan includes services for people who remain after the event."
+          "word": "customs-free",
+          "meaning": "免关税的；免海关限制的",
+          "example": "The report discussed customs-free trade."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 243820,
-      "endMs": 246500,
-      "en": "It is one of several continuing policy disagreements.",
-      "zh": "这是多项仍在持续的政策分歧之一。",
-      "note": "one of several 后接复数名词，说明这不是唯一分歧；It 回指上一条的议题。",
+      "startMs": 294200,
+      "endMs": 296900,
+      "en": "Countries that entered it got a massive boost to their economies.",
+      "zh": "加入这一市场的国家，经济得到巨大推动。",
+      "note": "get a boost 表示得到提升；原片总结经济研究。",
       "vocabs": [
         {
-          "word": "one of several continuing policy disagreements",
-          "meaning": "几项持续中的政策分歧之一",
-          "example": "The issue is one of several continuing policy disagreements."
+          "word": "massive boost",
+          "meaning": "巨大推动",
+          "example": "The event gave tourism a massive boost."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 246500,
-      "endMs": 250819,
-      "en": "The video also discusses cooperation on defense.",
-      "zh": "影片也谈到了防务合作。",
-      "note": "cooperation on 后接合作议题；defense 是美式拼写，英式为 defence。",
+      "startMs": 297740,
+      "endMs": 303600,
+      "en": "Even between neighbors, trade increased by up to 500% and there was a steady creation of new jobs.",
+      "zh": "即使在邻近国家之间，贸易额也最多增长了百分之五百，并稳步创造新的就业岗位。",
+      "note": "up to 表示最高值；数值为视频引用的历史研究，非普遍或当前增长率。",
       "vocabs": [
         {
-          "word": "cooperation on defense",
-          "meaning": "防务合作",
-          "example": "The seminar discussed cooperation on defense at the institutional level."
+          "word": "steady",
+          "meaning": "稳定的",
+          "example": "The project made steady progress."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 250819,
-      "endMs": 254420,
-      "en": "Many European countries participate in NATO,",
-      "zh": "许多欧洲国家加入了北约，",
-      "note": "participate in 指参加或参与；Many European countries 不等于所有欧洲国家或所有欧盟成员国。",
+      "startMs": 304480,
+      "endMs": 312860,
+      "en": "Research has suggested that joining the EU has left most new members with an average of a 12% higher GDP than if they had remained outside.",
+      "zh": "研究认为，与留在欧盟之外的假设情况相比，加入欧盟使多数新成员国的 GDP 平均高出百分之十二。",
+      "note": "than if 为反事实比较，依赖所用研究模型，不能当作确定因果数据。",
       "vocabs": [
         {
-          "word": "participate in NATO",
-          "meaning": "参与北约；加入北约",
-          "example": "The article lists countries that participate in NATO."
+          "word": "remained outside",
+          "meaning": "留在外部",
+          "example": "Several people remained outside."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 254420,
-      "endMs": 256900,
-      "en": "a separate alliance that also includes the United States.",
-      "zh": "它是另一个独立的联盟，美国也是其成员。",
-      "note": "separate 说明北约与这里讨论的欧盟是不同机构；that also includes 接着交代成员范围。",
+      "startMs": 313500,
+      "endMs": 324520,
+      "en": "And for those regions with weaker economies and poor infrastructure, EU institutions provide billions of euros every year, helping economic investment, infrastructure and social development.",
+      "zh": "对于经济较弱、基础设施较差的地区，欧盟机构每年提供数十亿欧元，帮助推动经济投资、基础设施与社会发展。",
+      "note": "provide 表示提供；金额为原片历史概括。",
       "vocabs": [
         {
-          "word": "a separate alliance",
-          "meaning": "一个独立的联盟；另一个联盟",
-          "example": "The two organizations belong to a separate alliance."
+          "word": "social development",
+          "meaning": "社会发展",
+          "example": "The program supports social development."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 256900,
-      "endMs": 260700,
-      "en": "The original video asks how much military responsibility European governments should take on together.",
-      "zh": "原视频提出，欧洲各国政府应共同承担多少军事责任？",
-      "note": "responsibility 在这里按不可数含义说责任程度，用 how much；句首 asks 明确这是讨论问题。",
+      "startMs": 325560,
+      "endMs": 334200,
+      "en": "On the negative side, the EU tries to hold together countries with vastly different economies and laws regarding labor, taxes and social security.",
+      "zh": "从不利的一面看，欧盟试图把经济差别很大、劳动、税收和社会保障方面法律差异显著的国家凝聚在一起。",
+      "note": "on the negative side 引出作者的另一面分析。",
       "vocabs": [
         {
-          "word": "how much military responsibility",
-          "meaning": "多少军事责任",
-          "example": "The article asks how much military responsibility the partners should share."
+          "word": "vastly different",
+          "meaning": "差异巨大",
+          "example": "The two designs are vastly different."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 260700,
-      "endMs": 263740,
-      "en": "It presents this as a debate, not a settled policy.",
-      "zh": "片中把它当作仍在讨论的问题，而不是已经确定的政策。",
-      "note": "settled 在此意为已达成共识或已定下来；presents … as 表示对事情如何呈现。",
+      "startMs": 335340,
+      "endMs": 341660,
+      "en": "The cost of one hour of work in an EU country ranges from four euros an hour to 40 euros an hour.",
+      "zh": "当时，在欧盟国家工作一小时的劳动成本从每小时四欧元到四十欧元不等。",
+      "note": "range from A to B 表示范围；数字属于原片历史数据。",
       "vocabs": [
         {
-          "word": "a debate, not a settled policy",
-          "meaning": "一场讨论，而非已经确定的政策",
-          "example": "The report presents the funding question as a debate, not a settled policy."
+          "word": "ranges from",
+          "meaning": "范围从……开始",
+          "example": "The price ranges from ten to twenty dollars."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 263740,
-      "endMs": 268100,
-      "en": "Some people think coordination helps avoid duplication,",
-      "zh": "有人认为，协调合作有助于避免重复投入，",
-      "note": "help 后可省略 to；duplication 在此指不同参与方重复建设或投入，不是“文件复制”。",
+      "startMs": 342140,
+      "endMs": 348880,
+      "en": "Some countries have large industries and strong exports, while others focus on services, tourism or natural resources.",
+      "zh": "一些国家具有大型产业与强大的出口，另一些则侧重服务业、旅游业或自然资源。",
+      "note": "while 对比不同产业结构。",
       "vocabs": [
         {
-          "word": "helps avoid duplication",
-          "meaning": "有助于避免重复",
-          "example": "A shared schedule helps avoid duplication."
+          "word": "natural resources",
+          "meaning": "自然资源",
+          "example": "The region has natural resources."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 268100,
-      "endMs": 271860,
-      "en": "while national capabilities cannot be treated as one unified military without political agreement.",
-      "zh": "不过，如果没有政治协议，就不能把各国的能力视为一支统一的军队。",
-      "note": "without 引出缺少的必要条件；treated as 指当作某个整体来对待，不代表它们已经统一。",
+      "startMs": 348880,
+      "endMs": 354780,
+      "en": "On top of this, the euro is the common currency of some, but not all of these countries.",
+      "zh": "除此之外，欧元是其中一些国家的共同货币，但不是所有国家的。",
+      "note": "some but not all 表示部分范围；原片当时货币制度背景。",
       "vocabs": [
         {
-          "word": "without political agreement",
-          "meaning": "没有政治协议；未达成政治共识时",
-          "example": "The proposal cannot move forward without political agreement."
+          "word": "common currency",
+          "meaning": "共同货币",
+          "example": "Several countries use a common currency."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 271860,
-      "endMs": 277020,
-      "en": "The outcomes would depend on funding, command arrangements, and what governments agree to do.",
-      "zh": "结果取决于资金、指挥层面的安排，以及各国政府同意承担哪些事项。",
-      "note": "what 从句采用陈述语序，和前面的因素并列；would depend on 表明只是条件性结果。",
+      "startMs": 356100,
+      "endMs": 360240,
+      "en": "As the Greek crisis shows, this can be a recipe for disaster.",
+      "zh": "正如希腊危机所显示的那样，这可能成为灾难的诱因。",
+      "note": "a recipe for disaster 是导致严重问题的习语；是作者对历史经济危机的分析。",
       "vocabs": [
         {
-          "word": "what governments agree to do",
-          "meaning": "各国政府同意做什么",
-          "example": "The timeline depends on what governments agree to do."
+          "word": "recipe for disaster",
+          "meaning": "导致灾难的诱因",
+          "example": "Ignoring warnings can be a recipe for disaster."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 277020,
-      "endMs": 282940,
-      "en": "EU membership and NATO membership are not identical.",
-      "zh": "欧盟与北约的成员名单并不相同。",
-      "note": "identical 表示完全一样；not identical 不表示二者毫无重叠。",
+      "startMs": 361540,
+      "endMs": 367320,
+      "en": "You cannot unify vastly different economies under one currency but leave their economic policies separate.",
+      "zh": "不能在统一货币的同时，让差异巨大的经济体各自保留彼此分离的经济政策。",
+      "note": "but 表示作者认为两项目标存在矛盾；这是一项经济政策立场而非普遍定律。",
       "vocabs": [
         {
-          "word": "are not identical",
-          "meaning": "并不完全相同",
-          "example": "The two lists are not identical."
+          "word": "unify",
+          "meaning": "统一",
+          "example": "The standard aims to unify the system."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 282940,
-      "endMs": 284100,
-      "en": "What about money?",
-      "zh": "那经济方面呢？",
-      "note": "What about 常用来切换到一个相关问题；这里的 money 口语化地指随后要谈的经济。",
+      "startMs": 368180,
+      "endMs": 372380,
+      "en": "So should all EU countries unite under the common currency or not?",
+      "zh": "那么，所有欧盟国家是否都应该统一使用共同货币？",
+      "note": "should...or not 为开放性政策问题。",
       "vocabs": [
         {
-          "word": "What about money",
-          "meaning": "那么经济方面呢；钱的问题呢",
-          "example": "When the group finished discussing the schedule, someone asked, “What about money?”"
+          "word": "unite",
+          "meaning": "联合；统一",
+          "example": "The clubs decided to unite."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 284100,
-      "endMs": 287020,
-      "en": "Well, it's complicated.",
-      "zh": "这个嘛，说来挺复杂的。",
-      "note": "Well 是口语缓冲，带出需要分开说明的多方面因素。",
+      "startMs": 373000,
+      "endMs": 381240,
+      "en": "Should the weakest links be thrown out of the euro, or should countries be made to adopt common policies on taxes, healthcare and social security?",
+      "zh": "应该让最薄弱的成员退出欧元体系，还是让各国采用共同的税收、医疗和社会保障政策？",
+      "note": "weakest links 是原片比喻，提出争议选项，非对特定国家人群的贬义定性。",
       "vocabs": [
         {
-          "word": "it's complicated",
-          "meaning": "这很复杂；一句话说不清",
-          "example": "The editor said it's complicated and asked for a longer meeting."
+          "word": "adopt",
+          "meaning": "采用",
+          "example": "The group may adopt a new policy."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 287020,
-      "endMs": 290379,
-      "en": "The EU developed a single market covering goods, services, capital and people.",
-      "zh": "欧盟发展出了一个涵盖商品、服务、资本和人员的单一市场。",
-      "note": "single 在这里强调在相关范围内形成统一市场，并不等于所有地区的规则完全相同。",
+      "startMs": 381980,
+      "endMs": 386000,
+      "en": "It's a question that's been brewing for years and is nowhere near a solution.",
+      "zh": "这一问题已经酝酿多年，距离解决仍然很远。",
+      "note": "nowhere near 表示远未达到。",
       "vocabs": [
         {
-          "word": "a single market",
-          "meaning": "一个单一市场",
-          "example": "The article explains what a single market is."
+          "word": "nowhere near",
+          "meaning": "远远没有",
+          "example": "We're nowhere near finished."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 290379,
-      "endMs": 294180,
-      "en": "It reduces many internal barriers, though rules and exceptions still apply.",
-      "zh": "它减少了许多内部壁垒，不过仍有规则和例外情况。",
-      "note": "apply 作不及物动词表示规定适用或有效，不是“提出申请”；still 强调这些条件并未消失。",
+      "startMs": 387340,
+      "endMs": 391720,
+      "en": "So everything briefly considered, is the European Union worth it?",
+      "zh": "那么，在简要权衡这些方面后，欧盟值得存在吗？",
+      "note": "everything briefly considered 总结此前列出的利弊。",
       "vocabs": [
         {
-          "word": "rules and exceptions still apply",
-          "meaning": "仍适用相关规则和例外",
-          "example": "The announcement says rules and exceptions still apply."
+          "word": "considered",
+          "meaning": "经过考虑",
+          "example": "All things considered, the plan is reasonable."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 294180,
-      "endMs": 297699,
-      "en": "Studies have estimated economic gains from integration for some countries.",
-      "zh": "一些研究对部分国家从一体化中获得的经济收益作了估算。",
-      "note": "from 指收益被归于什么来源；estimated 与 for some countries 限定为有条件的研究估算，并非所有国家都能保证取得同样收益。",
+      "startMs": 392380,
+      "endMs": 393920,
+      "en": "Here is our answer.",
+      "zh": "下面是我们的答案。",
+      "note": "our answer 标明后文是视频创作者的立场。",
       "vocabs": [
         {
-          "word": "economic gains from integration",
-          "meaning": "一体化带来的经济收益",
-          "example": "The report discusses possible economic gains from integration."
+          "word": "answer",
+          "meaning": "答案",
+          "example": "Here is the answer."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 297699,
-      "endMs": 302900,
-      "en": "Changes in trade and employment differ by sector, country and period.",
-      "zh": "贸易和就业的变化，因行业、国家和时期而异。",
-      "note": "differ by 引出差异所依据的分类；sector 这里指经济行业。",
+      "startMs": 395040,
+      "endMs": 398280,
+      "en": "The EU is very flawed and still needs a lot of work.",
+      "zh": "欧盟存在很多缺陷，仍需要做大量工作。",
+      "note": "flawed 意为有缺陷；作者对欧盟制度的批评。",
       "vocabs": [
         {
-          "word": "differ by sector, country and period",
-          "meaning": "因行业、国家和时期而异",
-          "example": "The survey results differ by sector, country and period."
+          "word": "flawed",
+          "meaning": "有缺陷的",
+          "example": "The model is flawed."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 302900,
-      "endMs": 304740,
-      "en": "That makes it hard to generalize from any one comparison.",
-      "zh": "因此，很难凭某一次比较就得出普遍结论。",
-      "note": "generalize from 指由个例外推；any one 强调单独拿出其中任何一个。",
+      "startMs": 398780,
+      "endMs": 402500,
+      "en": "But it's fair to say that the European Union makes Europeans powerful in the world.",
+      "zh": "但可以公平地说，欧盟使欧洲人在世界上拥有更大的力量。",
+      "note": "it's fair to say 为作者表达判断的方式，非客观唯一结论。",
       "vocabs": [
         {
-          "word": "generalize from any one comparison",
-          "meaning": "从某一次比较推及普遍情况",
-          "example": "It would be difficult to generalize from any one comparison."
+          "word": "powerful",
+          "meaning": "强大的",
+          "example": "The country has a powerful economy."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 304740,
-      "endMs": 309219,
-      "en": "Research has compared growth in new members",
-      "zh": "有研究比较过新加入欧盟的成员国实际经历的增长，",
-      "note": "members 在这里指成员国；compared 的另一项在下一条，这里先交代实际增长序列。",
+      "startMs": 403360,
+      "endMs": 409740,
+      "en": "Put together, we lead in science, are one of the strongest economic powers and could have one of the strongest militaries in the world.",
+      "zh": "联合起来，我们在科学领域居于领先，是最强大的经济力量之一，也可能拥有世界上最强大的军事力量之一。",
+      "note": "we 指影片欧洲作者所代入的共同体；could 表示其假设。",
       "vocabs": [
         {
-          "word": "growth in new members",
-          "meaning": "新成员国的增长",
-          "example": "The study examines growth in new members over a defined period."
+          "word": "economic powers",
+          "meaning": "经济力量",
+          "example": "The text compares economic powers."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 309219,
-      "endMs": 310000,
-      "en": "with a hypothetical path outside the EU,",
-      "zh": "以及假设它们留在欧盟之外时可能走过的增长路径，",
-      "note": "hypothetical 表示反事实对照，不是实际发生过的第二段历史；本条保留续句。",
+      "startMs": 410600,
+      "endMs": 415740,
+      "en": "But more importantly, the EU gives us peace, security, and a sense of shared identity.",
+      "zh": "但更重要的是，欧盟给我们带来了和平、安全和一种共同认同感。",
+      "note": "shared identity 为共同认同；这是视频创作者的立场和总结。",
       "vocabs": [
         {
-          "word": "a hypothetical path outside the EU",
-          "meaning": "假设未加入欧盟时的发展路径",
-          "example": "The researchers compare the data with a hypothetical path outside the EU."
+          "word": "shared identity",
+          "meaning": "共同认同",
+          "example": "The festival creates a shared identity."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 310000,
-      "endMs": 313000,
-      "en": "though estimates depend on how that comparison is constructed.",
-      "zh": "不过，估算结果取决于这项比较是怎样做出来的。",
-      "note": "句首 though 承接上文并给前述比较加上限定；depend on 引出影响估算的因素。",
+      "startMs": 416620,
+      "endMs": 419900,
+      "en": "And something we all crave in these turbulent times: stability.",
+      "zh": "还有在这样动荡的时代我们都渴望的事物：稳定。",
+      "note": "turbulent 描述当时的局势；句子承接上一句。",
       "vocabs": [
         {
-          "word": "estimates depend on",
-          "meaning": "估算结果取决于",
-          "example": "Estimates depend on which costs are included."
+          "word": "stability",
+          "meaning": "稳定",
+          "example": "The team values stability."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 313000,
-      "endMs": 317000,
-      "en": "EU cohesion policy supports regions with different levels of economic development.",
-      "zh": "欧盟的凝聚政策支持经济发展水平不同的地区。",
-      "note": "level 指程度；of economic development 说明比较的维度。",
+      "startMs": 421180,
+      "endMs": 427840,
+      "en": "If we want to protect the values we're so proud of, a strong European Union is the best way to make sure our voice is heard in the world.",
+      "zh": "如果我们想保护引以为豪的价值观，一个强大的欧盟便是确保我们的声音在世界上被听到的最佳方式。",
+      "note": "此句明确体现原片支持加强欧盟的主张，不代表唯一政策判断。",
       "vocabs": [
         {
-          "word": "different levels of economic development",
-          "meaning": "不同的经济发展水平",
-          "example": "The report compares regions with different levels of economic development."
+          "word": "voice is heard",
+          "meaning": "声音被听到",
+          "example": "The group wants its voice to be heard."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 317000,
-      "endMs": 320000,
-      "en": "Funds can support projects under agreed programs,",
-      "zh": "资金可以支持按已商定计划开展的项目，",
-      "note": "under 表示受某种安排或框架约束；agreed 作定语，表示已商定。",
+      "startMs": 428800,
+      "endMs": 434160,
+      "en": "Alone, as small states, we'll hardly stand a chance in a world of shifting superpowers.",
+      "zh": "如果各自为政，作为小国，我们在超级大国力量变化的世界中将很难有机会。",
+      "note": "stand a chance 表示拥有机会；为作者政策立场的修辞。",
       "vocabs": [
         {
-          "word": "under agreed programs",
-          "meaning": "在已商定的计划下",
-          "example": "Projects can go ahead under agreed programs."
+          "word": "stand a chance",
+          "meaning": "有机会",
+          "example": "Everyone should stand a chance."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 320000,
-      "endMs": 325000,
-      "en": "including infrastructure and social or economic development.",
-      "zh": "包括基础设施，以及社会或经济发展项目。",
-      "note": "including 引出部分例子而不是完整清单；本条承接前面的 projects。",
+      "startMs": 437020,
+      "endMs": 439380,
+      "en": "What do you think about the EU and its future?",
+      "zh": "你怎么看待欧盟及其未来？",
+      "note": "以问题邀请广泛讨论；保留原片结尾。",
       "vocabs": [
         {
-          "word": "including infrastructure",
-          "meaning": "包括基础设施",
-          "example": "The review covers several topics, including infrastructure."
+          "word": "future",
+          "meaning": "未来",
+          "example": "The team discussed its future."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 325000,
-      "endMs": 329000,
-      "en": "A challenge is that members have different economies",
-      "zh": "挑战在于，各成员国的经济情况不同，",
-      "note": "economies 指不同经济体或经济结构；that 从句说明挑战的具体内容。",
+      "startMs": 440000,
+      "endMs": 447360,
+      "en": "In recent years, the discussion about political topics has become super toxic with sad real-world consequences. Let's not do that.",
+      "zh": "近年来，政治话题的讨论变得非常恶劣，并产生令人难过的现实后果。我们不要这样。",
+      "note": "toxic 在此表示有害的讨论氛围。",
       "vocabs": [
         {
-          "word": "members have different economies",
-          "meaning": "各成员的经济情况不同",
-          "example": "The article explains how members have different economies."
+          "word": "toxic",
+          "meaning": "有害的；恶劣的",
+          "example": "The conversation became toxic."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 329000,
-      "endMs": 332000,
-      "en": "and apply different rules in many areas,",
-      "zh": "而且在不少领域适用不同规则，",
-      "note": "apply rules 指执行或让规则适用于相关情形；领域的例子接在下一条。",
+      "startMs": 447900,
+      "endMs": 452840,
+      "en": "If you don't agree with this video, you're not our enemy, you just have a different opinion, and that's fine.",
+      "zh": "如果你不赞同这部视频，你并不是我们的敌人，只是拥有不同的看法，这没有问题。",
+      "note": "different opinion 强调允许不同政治观点。",
       "vocabs": [
         {
-          "word": "apply different rules",
-          "meaning": "适用不同规则",
-          "example": "Different clubs apply different rules for visiting members."
+          "word": "different opinion",
+          "meaning": "不同意见",
+          "example": "She has a different opinion."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 332000,
-      "endMs": 335000,
-      "en": "including labor, taxation and social security.",
-      "zh": "包括劳动用工、税收和社会保障。",
-      "note": "三个名词并列，都是规则涉及的领域；这里不说明个人应适用哪条规定。",
-      "vocabs": [
-        {
-          "word": "labor, taxation and social security",
-          "meaning": "劳动用工、税收和社会保障",
-          "example": "The handbook separates labor, taxation and social security into different sections."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 335000,
-      "endMs": 338000,
-      "en": "Average labor costs vary substantially",
-      "zh": "平均劳动力成本差别很大，",
-      "note": "average 表示平均；labor costs 是用工成本，不单等于发给个人的工资。",
-      "vocabs": [
-        {
-          "word": "Average labor costs",
-          "meaning": "平均劳动力成本",
-          "example": "Average labor costs are shown on the second chart."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 338000,
-      "endMs": 342000,
-      "en": "between member countries and between sectors.",
-      "zh": "成员国之间如此，不同行业之间也是如此。",
-      "note": "between 两次引出不同的比较维度，分别是国家和行业。",
-      "vocabs": [
-        {
-          "word": "between member countries",
-          "meaning": "在各成员国之间",
-          "example": "The survey compares travel habits between member countries."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 342000,
-      "endMs": 345000,
-      "en": "Some countries have large industries and strong exports,",
-      "zh": "有些国家工业部门规模大，出口强劲，",
-      "note": "strong 在这里表示出口表现强，而非具体的体积或物理强度。",
-      "vocabs": [
-        {
-          "word": "large industries and strong exports",
-          "meaning": "规模大的产业和强劲的出口",
-          "example": "The textbook discusses countries with large industries and strong exports."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 345000,
-      "endMs": 349000,
-      "en": "while others focus on services, tourism or natural resources.",
-      "zh": "另一些则侧重服务业、旅游或自然资源。",
-      "note": "focus on 表示把重点放在某领域；while 在这里和上一条构成对照。",
-      "vocabs": [
-        {
-          "word": "focus on services",
-          "meaning": "侧重服务业",
-          "example": "Coastal towns may focus on services during the summer."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 349000,
-      "endMs": 353000,
-      "en": "[Data update] The euro is shared by some EU members,",
-      "zh": "【数据更新】部分欧盟成员国共同使用欧元，",
-      "note": "shared by 是被动；some 明确只指一部分，不能把欧盟和欧元区等同。",
-      "vocabs": [
-        {
-          "word": "The euro is shared by some EU members",
-          "meaning": "部分欧盟成员国共同使用欧元",
-          "example": "The lesson notes that the euro is shared by some EU members."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 353000,
-      "endMs": 356000,
-      "en": "but not all. Bulgaria became the 21st member of the euro area in January 2026.",
-      "zh": "但并非所有成员都使用欧元。保加利亚于 2026 年 1 月成为欧元区第 21 个成员。",
-      "note": "21st 是序数词；这里说加入的是欧元区，日期为 2026 年 1 月。欧洲央行公告：https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html",
-      "vocabs": [
-        {
-          "word": "the 21st member of the euro area",
-          "meaning": "欧元区第 21 个成员",
-          "example": "The timeline marks Bulgaria as the 21st member of the euro area."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 356000,
-      "endMs": 361000,
-      "en": "The Greek debt crisis highlighted tensions within a shared currency area.",
-      "zh": "希腊债务危机凸显了共享货币区域内部的矛盾。",
-      "note": "highlight 在此指让问题更显眼；tensions 指不同需求或安排之间的紧张关系。",
-      "vocabs": [
-        {
-          "word": "highlighted tensions",
-          "meaning": "凸显了矛盾",
-          "example": "The discussion highlighted tensions in the original plan."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 361000,
-      "endMs": 365000,
-      "en": "Euro area countries share monetary policy,",
-      "zh": "欧元区国家实行共同的货币政策，",
-      "note": "monetary policy 指货币政策，区别于下一条所说的税收和支出政策。",
-      "vocabs": [
-        {
-          "word": "share monetary policy",
-          "meaning": "实行共同的货币政策",
-          "example": "The chapter explains what it means for countries to share monetary policy."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 365000,
-      "endMs": 368000,
-      "en": "while much taxation and spending policy remains national.",
-      "zh": "但税收和支出政策仍有很大一部分由各国决定。",
-      "note": "remain 是系动词；national 在此指决策层级，非指某种共同的欧元区税制。",
-      "vocabs": [
-        {
-          "word": "remains national",
-          "meaning": "仍由国家层面决定",
-          "example": "Some authority is shared, while the rest remains national."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 368000,
-      "endMs": 373000,
-      "en": "The video asks whether monetary integration should broaden,",
-      "zh": "影片提出的问题是：货币一体化是否应扩大，",
-      "note": "whether 引出一个议题；broaden 表示范围拓宽，原句并未给出政策结论。",
-      "vocabs": [
-        {
-          "word": "whether monetary integration should broaden",
-          "meaning": "货币一体化是否应扩大",
-          "example": "The seminar considers whether monetary integration should broaden."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 373000,
-      "endMs": 376000,
-      "en": "or whether the countries using the euro should coordinate other policies more closely.",
-      "zh": "或者，使用欧元的国家是否应在其他政策上加强协调。",
-      "note": "more closely 修饰 coordinate；与前一条分别提出可讨论的方向，不是法律要求。",
-      "vocabs": [
-        {
-          "word": "coordinate other policies more closely",
-          "meaning": "更紧密地协调其他政策",
-          "example": "The agencies agreed to coordinate other policies more closely."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 376000,
-      "endMs": 379000,
-      "en": "Proposals differ in how they balance shared decisions",
-      "zh": "不同方案的差别，在于怎样平衡共同决策，",
-      "note": "balance A with B 指兼顾两方面；with 后的另一方在下一条。",
-      "vocabs": [
-        {
-          "word": "balance shared decisions",
-          "meaning": "平衡共同决策",
-          "example": "The committee must balance shared decisions with local needs."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 379000,
-      "endMs": 382000,
-      "en": "with national choices about tax, health and social protection.",
-      "zh": "和各国在税收、卫生及社会保障方面的自主选择。",
-      "note": "about 引出选择事项；national 指决策所在的层级，不用于说明个人权利义务。",
-      "vocabs": [
-        {
-          "word": "national choices about tax, health and social protection",
-          "meaning": "各国在税收、卫生及社会保障方面的选择",
-          "example": "The report discusses national choices about tax, health and social protection."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 382000,
-      "endMs": 384000,
-      "en": "This was a long-running debate in 2017",
-      "zh": "这在 2017 年就已是一个长期争论的话题，",
-      "note": "long-running 带连字符作定语；这里的时间背景是 2017 年。",
-      "vocabs": [
-        {
-          "word": "a long-running debate",
-          "meaning": "一场持续很久的争论",
-          "example": "The exhibition describes a long-running debate about the building."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 384000,
-      "endMs": 387000,
-      "en": "and the video did not present a settled answer.",
-      "zh": "影片并没有给出定论。",
-      "note": "settled 表示已有结论或取得共识；did not present 描述原片内容，并不替观点作裁定。",
-      "vocabs": [
-        {
-          "word": "did not present a settled answer",
-          "meaning": "并没有给出定论",
-          "example": "The panel did not present a settled answer."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 387000,
-      "endMs": 392000,
-      "en": "So everything briefly considered, is the European Union worth it?",
-      "zh": "那么，简要权衡过这些因素后，欧盟到底值不值得？",
-      "note": "be worth it 问收益是否值得付出相应代价；这是原片抛出的问题，而非定论。",
-      "vocabs": [
-        {
-          "word": "is the European Union worth it",
-          "meaning": "欧盟值得吗",
-          "example": "The documentary asks, “Is the European Union worth it?”"
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 392000,
-      "endMs": 395000,
-      "en": "Here is the conclusion the creators offered in 2017.",
-      "zh": "以下是创作者在 2017 年给出的结论。",
-      "note": "conclusion 后省略了关系代词 that，由 the creators offered 修饰；年份限定了观点提出的时间。",
-      "vocabs": [
-        {
-          "word": "the conclusion the creators offered in 2017",
-          "meaning": "创作者在 2017 年给出的结论",
-          "example": "The exhibition revisits the conclusion the researchers offered in 1980."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 395000,
-      "endMs": 398000,
-      "en": "They acknowledged shortcomings and saw room for reform.",
-      "zh": "他们承认存在不足，也认为仍有改革空间。",
-      "note": "room 是不可数名词，这里表示空间或余地，不是实体房间。",
-      "vocabs": [
-        {
-          "word": "saw room for reform",
-          "meaning": "认为有改革空间",
-          "example": "Several staff members saw room for reform in the booking process."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 398000,
-      "endMs": 400000,
-      "en": "They also argued that cooperation gave European countries",
-      "zh": "他们还认为，合作让欧洲各国",
-      "note": "argue that 引出所持观点，不表示在争吵；gave 的宾语在下一条补全。",
-      "vocabs": [
-        {
-          "word": "argued that cooperation gave",
-          "meaning": "主张合作带来了……",
-          "example": "The curator argued that cooperation gave the project a wider audience."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 400000,
-      "endMs": 403000,
-      "en": "a stronger collective voice.",
-      "zh": "团结起来就能发出更有分量的声音。",
-      "note": "voice 在这里比喻表达意见的影响力；collective 强调由多方共同发出。",
-      "vocabs": [
-        {
-          "word": "a stronger collective voice",
-          "meaning": "更有分量的共同声音",
-          "example": "The new association gave local artists a stronger collective voice."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 403000,
-      "endMs": 405000,
-      "en": "They cited collaboration in science,",
-      "zh": "他们举出了科研合作、",
-      "note": "collaboration in 后接合作所涉及的领域；cited 在此指列举理由或例子。",
-      "vocabs": [
-        {
-          "word": "collaboration in science",
-          "meaning": "科研合作",
-          "example": "The exchange program encouraged collaboration in science."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 405000,
-      "endMs": 407000,
-      "en": "economic scale,",
-      "zh": "经济规模，",
-      "note": "scale 指规模大小，不是衡器或图上的比例尺；该名词短语在这里是列举的一项。",
-      "vocabs": [
-        {
-          "word": "economic scale",
-          "meaning": "经济规模",
-          "example": "The report compares the economic scale of several coastal regions."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 407000,
-      "endMs": 410000,
-      "en": "and the prospect of greater coordination in defense.",
-      "zh": "以及加强防务协调的可能性。",
-      "note": "prospect of 表示对某种未来情形的预期或可能性，不代表它已实现。",
-      "vocabs": [
-        {
-          "word": "the prospect of greater coordination",
-          "meaning": "进一步加强协调的可能性",
-          "example": "The prospect of greater coordination appealed to the festival planners."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 410000,
-      "endMs": 414000,
-      "en": "The creators credited integration with contributing to peace and security",
-      "zh": "在创作者看来，一体化有助于维护和平与安全，",
-      "note": "credit A with doing B 表示将某种贡献归于 A；这里是在转述创作者的判断。",
-      "vocabs": [
-        {
-          "word": "credited integration with contributing to",
-          "meaning": "认为一体化有助于……",
-          "example": "The coach credited regular practice with improving the team's timing."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 414000,
-      "endMs": 416000,
-      "en": "as well as to a sense of shared identity.",
-      "zh": "也有助于形成共同认同感。",
-      "note": "a sense of 表示一种感受或意识；shared 修饰 identity，强调这种认同是共同拥有的。",
-      "vocabs": [
-        {
-          "word": "a sense of shared identity",
-          "meaning": "共同认同感",
-          "example": "Working on the yearbook gave the students a sense of shared identity."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 416000,
-      "endMs": 421000,
-      "en": "That is their assessment of the advantages, not a universal view.",
-      "zh": "这是他们对这些好处的评价，并不是所有人都这么看。",
-      "note": "universal 在这里指普遍适用或得到所有人认可；not 不等于否认有人认同。",
-      "vocabs": [
-        {
-          "word": "not a universal view",
-          "meaning": "不是普遍认同的看法",
-          "example": "That is a common opinion in our group, but not a universal view."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 421000,
-      "endMs": 424000,
-      "en": "Their main argument was that members can work together on common goals",
-      "zh": "他们的主要论点是，成员国可以为共同目标携手合作，",
-      "note": "work together on 表示共同投入某件事；common 在此指共享的，不是普通的。",
-      "vocabs": [
-        {
-          "word": "work together on common goals",
-          "meaning": "为共同目标协作",
-          "example": "The two clubs work together on common goals such as keeping the park tidy."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 424000,
-      "endMs": 426000,
-      "en": "and increase their influence when they agree.",
-      "zh": "并在取得一致意见时增强自身影响力。",
-      "note": "when 引出这项结果所依赖的情形；agree 在这里不必带宾语。",
-      "vocabs": [
-        {
-          "word": "when they agree",
-          "meaning": "在他们意见一致时",
-          "example": "The editors send a joint reply when they agree."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 426000,
-      "endMs": 429000,
-      "en": "Critics may weigh those benefits against national autonomy or institutional complexity.",
-      "zh": "批评者可能会把这些好处与国家自主权或制度复杂性放在一起权衡。",
-      "note": "weigh A against B 指比较两方面的分量或代价，不是用秤称重。",
-      "vocabs": [
-        {
-          "word": "weigh those benefits against",
-          "meaning": "把这些好处与……权衡",
-          "example": "We should weigh those benefits against the extra cost."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 429000,
-      "endMs": 431000,
-      "en": "How small or large countries fare individually",
-      "zh": "大国或小国各自的处境如何，",
-      "note": "fare 作动词表示进展或结果如何，不是名词“车费”。",
-      "vocabs": [
-        {
-          "word": "fare individually",
-          "meaning": "各自表现如何；各自处境怎样",
-          "example": "The report shows how the shops fare individually during the quiet season."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 431000,
-      "endMs": 436000,
-      "en": "also depends on the policy, the partners and the issue.",
-      "zh": "也取决于具体的政策、合作伙伴和所涉及的议题。",
-      "note": "depends on 引出影响因素；这里的三项并列，说明不能只按国家大小判断。",
-      "vocabs": [
-        {
-          "word": "depends on the policy",
-          "meaning": "取决于具体政策",
-          "example": "Whether the room can be reserved depends on the policy."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 437000,
-      "endMs": 440000,
-      "en": "What do you think about the EU and its future?",
-      "zh": "你怎么看欧盟及其未来？",
-      "note": "EU 是 European Union 的缩写，its 指代欧盟，注意不加撇号。",
-      "vocabs": [
-        {
-          "word": "the EU and its future",
-          "meaning": "欧盟及其未来",
-          "example": "The course includes a reading about the EU and its future."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 440000,
-      "endMs": 443000,
-      "en": "The video notes that political disagreements can become hostile.",
-      "zh": "视频指出，政治分歧有时会演变成相互敌视。",
-      "note": "become 后接形容词说明状态变化，can 保留可能性。",
-      "vocabs": [
-        {
-          "word": "can become hostile",
-          "meaning": "可能变得充满敌意",
-          "example": "An online discussion can become hostile when people misread each other's tone."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 443000,
-      "endMs": 447000,
-      "en": "It invites people to discuss the evidence and the trade-offs.",
-      "zh": "影片邀请大家讨论证据，以及各方案之间的取舍。",
-      "note": "trade-offs 指得到某种好处的同时也可能承担代价，并非字面上的交易。",
-      "vocabs": [
-        {
-          "word": "the evidence and the trade-offs",
-          "meaning": "证据与取舍",
-          "example": "The design team discussed the evidence and the trade-offs before choosing a layout."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 447000,
-      "endMs": 448000,
-      "en": "Disagreement need not turn others into enemies.",
-      "zh": "有分歧，也不必把别人当成敌人。",
-      "note": "need not 后接动词原形，强调结果并非一定如此。",
-      "vocabs": [
-        {
-          "word": "need not turn",
-          "meaning": "不必将……变成",
-          "example": "A small mistake need not turn into a major problem."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 448000,
-      "endMs": 450000,
-      "en": "Viewers may disagree with the creators,",
-      "zh": "观众可能不同意创作者的观点，",
-      "note": "disagree with 可接持异议的人，也可接某项看法；不同于表示原因的 because。",
-      "vocabs": [
-        {
-          "word": "disagree with the creators",
-          "meaning": "不同意创作者的观点",
-          "example": "Several readers disagree with the author about the ending."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 450000,
-      "endMs": 453000,
-      "en": "and the video explicitly makes room for different opinions.",
-      "zh": "而影片也明确表示，不同意见可以并存。",
-      "note": "make room for 本指腾出位置，这里比喻允许不同意见表达或存在。",
-      "vocabs": [
-        {
-          "word": "makes room for different opinions",
-          "meaning": "为不同意见留有空间",
-          "example": "A good discussion makes room for different opinions."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 453000,
-      "endMs": 455000,
-      "en": "We're all in the same boat after all,",
-      "zh": "毕竟，我们大家都在同一条船上，",
-      "note": "in the same boat 通常是习语，比喻面临共同处境，不一定表示观点一致。",
+      "startMs": 453440,
+      "endMs": 458160,
+      "en": "We're all in the same boat, after all, so let's have a fact-based discussion about our future.",
+      "zh": "毕竟我们都同舟共济，所以让我们基于事实讨论自己的未来吧。",
+      "note": "in the same boat 是同处一个境地的习语；作者倡议基于事实的讨论。",
       "vocabs": [
         {
           "word": "in the same boat",
-          "meaning": "处境相同；同舟共济",
-          "example": "When the shuttle was canceled, we realized we were all in the same boat."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 455000,
-      "endMs": 458000,
-      "en": "so let's have a fact-based discussion about our future.",
-      "zh": "所以，原片倡议大家以事实为依据，讨论共同的未来。",
-      "note": "fact-based 是复合形容词，表示讨论以事实为依据；这里转述片尾倡议。",
-      "vocabs": [
-        {
-          "word": "a fact-based discussion",
-          "meaning": "一场基于事实的讨论",
-          "example": "The editor asked for a fact-based discussion of the schedule changes."
+          "meaning": "同舟共济；处境相同",
+          "example": "We're all in the same boat."
         }
       ]
     }
