@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 4000,
+      "endMs": 3420,
       "en": "Can you cool your room by leaving the fridge open?",
       "zh": "一直开着冰箱门，能让房间凉下来吗？",
       "note": "by 后接动名词表示做法；leave + 物 + 形容词表示让某物保持在某种状态。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 4000,
-      "endMs": 7000,
+      "startMs": 3920,
+      "endMs": 6500,
       "en": "When you first open the door, your face feels cool.",
       "zh": "刚打开冰箱门时，你的脸会觉得凉。",
       "note": "feel 在这里是系动词，后接形容词来描述感受。",
@@ -37,9 +37,9 @@
     {
       "id": 3,
       "startMs": 7000,
-      "endMs": 9000,
+      "endMs": 8580,
       "en": "But a fridge doesn't create cold.",
-      "zh": "但冰箱不会制造冷气。",
+      "zh": "但冰箱并不制造寒冷。",
       "note": "cold 在这里当名词用，作者下一句用热量转移解释为什么这种直觉有误。",
       "vocabs": [
         {
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 9000,
-      "endMs": 10679,
+      "startMs": 9020,
+      "endMs": 9800,
       "en": "It removes heat.",
       "zh": "它做的是把热量移走。",
       "note": "remove 强调把已有的热量从一个地方带走，不是把这个地方变成热量为零。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 10679,
-      "endMs": 13720,
+      "startMs": 10420,
+      "endMs": 13140,
       "en": "Inside the walls is a refrigerant like isobutane.",
       "zh": "冰箱内壁里有异丁烷之类的制冷剂。",
       "note": "Inside the walls 放句首并引起倒装；主语是 a refrigerant，不是 walls。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 13720,
-      "endMs": 17559,
+      "startMs": 13680,
+      "endMs": 16940,
       "en": "If kept under low pressure, it can boil at very low temperatures.",
       "zh": "只要保持低压，它在很低的温度下就能沸腾。",
       "note": "If kept 省略了 it is，完整说法是 if it is kept；it 指制冷剂。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 17559,
-      "endMs": 20320,
+      "startMs": 17440,
+      "endMs": 19800,
       "en": "And to boil, it must absorb energy.",
       "zh": "要沸腾，它就必须吸收能量。",
       "note": "to boil 在句首引出沸腾的前提；相变需要能量。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 20320,
-      "endMs": 25359,
+      "startMs": 20280,
+      "endMs": 24800,
       "en": "So it pulls heat out of your food, the same way evaporating sweat cools your skin.",
       "zh": "于是它从食物中吸走热量，就像汗液蒸发会让皮肤凉下来一样。",
       "note": "the same way 后接另一件事作类比，两者都用蒸发吸热来说明。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 25359,
-      "endMs": 29120,
+      "startMs": 25280,
+      "endMs": 29180,
       "en": "A compressor then squeezes the gas until it's hotter than your kitchen, so the",
       "zh": "接着，压缩机压缩气体，使其温度高于厨房里的温度，",
       "note": "squeeze 此处用日常词讲压缩；until 引出压缩达到的状态。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 29120,
-      "endMs": 31560,
+      "startMs": 29180,
+      "endMs": 31160,
       "en": "heat escapes through the coils on the back.",
       "zh": "于是热量就从冰箱背面的盘管散出去。",
       "note": "escape 在这里不是人逃跑，指热量通过盘管传给周围环境。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 31560,
-      "endMs": 34640,
+      "startMs": 31660,
+      "endMs": 34420,
       "en": "But heat never flows from cold to hot on its own.",
       "zh": "但热量不会自行从低温处流向高温处。",
       "note": "这句话讲净热量传递的自发方向；冰箱需要外部做功才能反过来搬热。",
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 34640,
-      "endMs": 36000,
+      "startMs": 34700,
+      "endMs": 35560,
       "en": "It costs energy.",
-      "zh": "反着搬热，需要消耗能量。",
+      "zh": "这会消耗能量。",
       "note": "cost 的宾语不必是钱，也可以是时间或能量；it 指逆着自发方向搬运热量。",
       "vocabs": [
         {
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 36000,
-      "endMs": 41200,
+      "startMs": 36100,
+      "endMs": 40740,
       "en": "And every bit of electricity the compressor uses also ends up as heat in your room.",
       "zh": "而压缩机消耗的每一点电能，最终也会变成房间里的热量。",
       "note": "end up as 指最终以某个形式出现，不一定是过程一开始的样子。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 41200,
-      "endMs": 45200,
+      "startMs": 41140,
+      "endMs": 45160,
       "en": "When the door is open, the fridge pulls the same heat back in and dumps it out the back",
       "zh": "门开着时，冰箱又把这些热量吸进去，再从后面排出来，",
       "note": "back in 和后面的 out 方向相反，对照出这个开门循环。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 45200,
-      "endMs": 47159,
+      "startMs": 45160,
+      "endMs": 46780,
       "en": "along with the compressor's waste heat.",
       "zh": "同时排出来的，还有压缩机产生的余热。",
       "note": "along with 在时间轴上接上一句，补充后面一起排出的东西。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 47159,
-      "endMs": 51079,
+      "startMs": 46880,
+      "endMs": 50800,
       "en": "You've now got a machine that moves heat in a circle and bills you for it.",
       "zh": "你等于得到了一台让热量兜圈子的机器，而且还得为它付电费。",
       "note": "bill 是动词，bill someone for something 是向某人收取某项费用；这里把冰箱拟人化了。",
@@ -246,10 +246,10 @@
     },
     {
       "id": 17,
-      "startMs": 51079,
-      "endMs": 54480,
+      "startMs": 51060,
+      "endMs": 54520,
       "en": "Your kitchen gets warmer with the heat pulled from your food plus the",
-      "zh": "食物被带走的热量也排进了厨房，让厨房升温；",
+      "zh": "厨房会变得更暖，因为食物中吸出的热量，加上……",
       "note": "pulled from your food 是过去分词短语，修饰 heat；指从食物转移的热，不是冰箱凭空制造的热。",
       "vocabs": [
         {
@@ -261,10 +261,10 @@
     },
     {
       "id": 18,
-      "startMs": 54480,
-      "endMs": 55920,
+      "startMs": 54520,
+      "endMs": 55620,
       "en": "compressor's waste heat.",
-      "zh": "再加上压缩机的余热。",
+      "zh": "……压缩机的余热，都留在了厨房。",
       "note": "plus 在上一个字幕结尾，引出额外的一项；从同一室内空间整体看，新增能量来自耗电。",
       "vocabs": [
         {
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 55920,
-      "endMs": 58000,
+      "startMs": 55620,
+      "endMs": 57580,
       "en": "And your food spoils anyway.",
       "zh": "结果，食物还是会变质。",
       "note": "spoil 在这里指食物变质；anyway 强调开了门也没得到想要的结果。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 58039,
-      "endMs": 60119,
+      "startMs": 57580,
+      "endMs": 59720,
       "en": "A fridge was never a cold machine.",
       "zh": "冰箱从来不是一台制造寒冷的机器。",
       "note": "cold machine 是故意造出的说法，用来与下一句的热泵对照。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 60119,
-      "endMs": 61320,
+      "startMs": 60180,
+      "endMs": 60920,
       "en": "It's a heat pump.",
       "zh": "它是台热泵。",
       "note": "pump 在这里说明被搬运的是热量，不代表只用于供暖。",
@@ -321,10 +321,10 @@
     },
     {
       "id": 22,
-      "startMs": 61320,
-      "endMs": 65040,
+      "startMs": 61380,
+      "endMs": 65020,
       "en": "But if you really want to cool your room with it, simply hang the hot coils out",
-      "zh": "可如果真想用这个原理给房间降温，试想把发热的盘管放到",
+      "zh": "但如果你真想用它给房间降温，只需把发热的盘管挂到……",
       "note": "这里开启了一个思想实验，说明冷热两侧的位置关系，不是让人改装家用冰箱。",
       "vocabs": [
         {
@@ -336,10 +336,10 @@
     },
     {
       "id": 23,
-      "startMs": 65040,
-      "endMs": 67680,
+      "startMs": 65020,
+      "endMs": 67220,
       "en": "of your window so the heat leaves the building.",
-      "zh": "窗外，热量就会排到楼外。",
+      "zh": "……窗外，让热量离开建筑物。",
       "note": "so 引出把散热侧设在室外的结果；window 是上一条 out of 的宾语。",
       "vocabs": [
         {
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 67680,
-      "endMs": 70200,
+      "startMs": 67720,
+      "endMs": 69720,
       "en": "Now, you haven't cheated thermodynamics.",
       "zh": "这样一来，你可没绕过热力学定律。",
       "note": "cheat 在此是拟人化的说法；现在完成时强调刚刚设想的方案并未违反规律。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 70200,
-      "endMs": 71719,
+      "startMs": 70240,
+      "endMs": 71540,
       "en": "You've invented air conditioning.",
       "zh": "你只是发明了空调。",
       "note": "air conditioning 是对温度等室内环境条件的调节；前一句否定作弊，这一句给出笑点。",
