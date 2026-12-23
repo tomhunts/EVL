@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3000,
+      "endMs": 2820,
       "en": "Why is malaria so deadly?",
       "zh": "为什么疟疾会这么致命？",
       "note": "deadly 表能导致死亡；这里设问重症机制，不是说所有疟疾病例都会致命。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 10000,
+      "startMs": 3460,
+      "endMs": 9540,
       "en": "When an infected mosquito bites you, the malaria parasite slips into your bloodstream and races to your liver.",
       "zh": "被携带疟原虫的蚊子叮咬后，疟原虫会进入血液，并很快到达肝脏。",
       "note": "旁白实际用 slips into 和 races to 形象描写传播后在体内的转移；不是真的在比赛。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 10000,
-      "endMs": 14000,
+      "startMs": 10080,
+      "endMs": 14120,
       "en": "Hiding from your immune system inside liver cells, it quietly multiplies.",
       "zh": "它躲进肝细胞里避开免疫系统，并开始悄悄增殖。",
       "note": "multiply 在生物语境指数量增加；quietly 是不易察觉的比喻。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 14000,
-      "endMs": 18000,
+      "startMs": 14560,
+      "endMs": 18200,
       "en": "Parasites then burst out and start targeting red blood cells.",
       "zh": "随后，疟原虫从这些细胞中出来，并开始侵入红细胞。",
       "note": "target 表示把某物当作作用对象；这里说寄生虫感染的细胞类型。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 18000,
-      "endMs": 25000,
+      "startMs": 18720,
+      "endMs": 24560,
       "en": "Some infected cells become bumpy and sticky, others explode, and both consequences are deadly.",
-      "zh": "部分受感染的细胞会变得不平整、容易黏附，另一些则会破裂。这两种变化都可能造成严重后果。",
+      "zh": "有些感染细胞会变得凹凸不平且有黏性，另一些则破裂，而这两种后果都可能致命。",
       "note": "both consequences 指细胞发生黏附和破裂两种情况；deadly 是对严重并发症风险的概括。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 25000,
-      "endMs": 29000,
+      "startMs": 25140,
+      "endMs": 28540,
       "en": "In a nutshell, malaria kills you by suffocating your organs.",
-      "zh": "简而言之，疟疾的一种致死机制，是让器官得不到足够的氧气。",
+      "zh": "简而言之，疟疾会让你的器官窒息而使你死亡。",
       "note": "suffocate 本来常说因缺空气而窒息，这里指器官氧供受损，不是气道被堵住。",
       "vocabs": [
         {
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 29000,
-      "endMs": 34000,
+      "startMs": 28540,
+      "endMs": 33540,
       "en": "When too many blood cells rupture or stop working, there aren't enough to transport oxygen.",
       "zh": "当过多血细胞破裂或失去功能，就没有足够的细胞运输氧气。",
       "note": "there aren't enough 省略了 cells；to transport 说明缺少细胞所影响的功能。",
@@ -111,10 +111,10 @@
     },
     {
       "id": 8,
-      "startMs": 34000,
-      "endMs": 40000,
+      "startMs": 34140,
+      "endMs": 39380,
       "en": "Bits of parasites spilling out of ruptured cells trigger malaria's brutal fever cycles.",
-      "zh": "感染的红细胞破裂时释放出的物质，会触发剧烈且可反复出现的发热。",
+      "zh": "从破裂细胞中溢出的寄生虫碎片，会引发疟疾剧烈的周期性发热。",
       "note": "ruptured 是过去分词形容词；fever cycles 指可能反复出现的发热，而不是给定统一的发烧节律。",
       "vocabs": [
         {
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 40000,
-      "endMs": 45000,
+      "startMs": 39860,
+      "endMs": 44780,
       "en": "Meanwhile, sticky blood cells can attach to walls and other cells, causing huge pileups.",
       "zh": "与此同时，容易黏附的红细胞会附在血管壁或其他细胞上，形成堵塞。",
       "note": "pileups 本可指道路上的连环撞车；这里用它比喻微小血管内的拥堵。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 45000,
-      "endMs": 49000,
+      "startMs": 45200,
+      "endMs": 49080,
       "en": "Severe blockages can cause one or multiple organs to run out of oxygen.",
       "zh": "堵塞严重时，一个或多个器官就可能得不到足够的氧。",
       "note": "run out of 指用尽或供应不足；can cause 保留风险而非断言一定发生。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 49000,
-      "endMs": 56000,
+      "startMs": 49560,
+      "endMs": 55360,
       "en": "In extreme cases, jams in the brain's tiny vessels can cause seizures, coma, and death.",
       "zh": "极端情况下，大脑微小血管内的阻塞可能导致癫痫发作、昏迷，甚至死亡。",
       "note": "前置的条件短语很重要：这句不是在列出所有人的典型症状。",
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 56000,
-      "endMs": 63000,
+      "startMs": 55360,
+      "endMs": 62900,
       "en": "Since 2000, we've prevented around 14 million deaths like these, and by 2015, almost halved the death rate.",
-      "zh": "影片提到，自 2000 年以来，防治工作已避免约 1400 万人死亡；到 2015 年，死亡率已接近减半。",
+      "zh": "自 2000 年以来，我们已避免约 1400 万人这样死亡，到 2015 年，死亡率几乎减半。",
       "note": "halve 是减半；两个时间范围不同，估计也取决于报告数据与模型。",
       "vocabs": [
         {
@@ -186,10 +186,10 @@
     },
     {
       "id": 13,
-      "startMs": 63000,
-      "endMs": 69000,
+      "startMs": 63380,
+      "endMs": 68680,
       "en": "But today, insecticide-treated nets are wearing out, and the parasites are becoming resistant to drugs.",
-      "zh": "但片中指出，经过杀虫剂处理的蚊帐会逐渐损耗，疟原虫也在出现耐药性。",
+      "zh": "但今天，经过杀虫剂处理的蚊帐正逐渐损耗，寄生虫也越来越耐药。",
       "note": "wear out 强调随使用和时间消耗。旁白讨论的是公共卫生防控挑战。",
       "vocabs": [
         {
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 69000,
-      "endMs": 74000,
+      "startMs": 69160,
+      "endMs": 73720,
       "en": "We have a vaccine that's reducing death rates and targeted treatments for vulnerable groups.",
       "zh": "已有疫苗帮助降低死亡风险，也有面向易感人群的针对性治疗。",
       "note": "targeted 指有明确服务对象；疫苗和治疗的适用情况需按当地卫生指南。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 74000,
-      "endMs": 77786,
+      "startMs": 74080,
+      "endMs": 77540,
       "en": "Now, we need to make sure everyone who needs these can access them.",
       "zh": "现在，我们需要让每个有需要的人都能获得这些防治措施。",
       "note": "who 引导修饰 everyone 的定语从句；these 承接前面的疫苗和治疗措施。",
