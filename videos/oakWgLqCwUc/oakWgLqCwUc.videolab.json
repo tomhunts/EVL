@@ -6,1771 +6,1186 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5000,
+      "startMs": 720,
+      "endMs": 3940,
       "en": "Over the last decade, milk has become a bit controversial.",
-      "zh": "过去十来年，喝奶成了一个颇有争议的话题。",
-      "note": "现在完成时表示变化从过去延续到影片当时；a bit 缓和 controversial 的语气。",
+      "zh": "过去十年间，牛奶变得有些具有争议。",
+      "note": "over the last decade 以原视频时间为参照，与现在完成时搭配。",
       "vocabs": [
         {
-          "word": "has become a bit controversial",
-          "meaning": "变得有些争议",
-          "example": "The proposed opening time has become a bit controversial."
+          "word": "controversial",
+          "meaning": "有争议的",
+          "example": "The issue remains controversial."
         }
       ]
     },
     {
       "id": 2,
       "startMs": 5000,
-      "endMs": 10000,
-      "en": "Some people say it's a necessary and nutritious food, vital for healthy bones.",
-      "zh": "有人说，奶是必不可少又有营养的食物，对骨骼健康很重要。",
-      "note": "vital for 表对于某事很重要；这条是原片列举的一方主张，不是对饮奶必要性的结论。",
+      "endMs": 13200,
+      "en": "Some people say it's a necessary and nutritious food vital for healthy bones, but others say it can cause cancer and lead to an early death.",
+      "zh": "有些人说牛奶是保持骨骼健康必不可少且营养丰富的食物，但另一些人说它可能致癌并使人早逝。",
+      "note": "some...but others... 引出相互冲突的观点，而非作者确认这些极端主张。",
       "vocabs": [
         {
-          "word": "vital for healthy bones",
-          "meaning": "对骨骼健康至关重要",
-          "example": "The lesson identifies nutrients that are vital for healthy bones."
+          "word": "nutritious",
+          "meaning": "富有营养的",
+          "example": "Vegetables can be nutritious."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 10000,
-      "endMs": 14000,
-      "en": "But others say it can cause cancer and lead to an early death.",
-      "zh": "也有人说，喝奶可能致癌，还会让人过早死亡。",
-      "note": "lead to 引出所说的结果；but others say 标志这是原片转述的争论立场，不能直接当事实。",
+      "startMs": 13940,
+      "endMs": 17640,
+      "en": "So, who's right? And why are we drinking it anyway?",
+      "zh": "那么，谁是对的？我们究竟为什么要喝它呢？",
+      "note": "anyway 在疑问句中表示究竟或说到底。",
       "vocabs": [
         {
-          "word": "lead to an early death",
-          "meaning": "导致过早死亡",
-          "example": "The article discusses why the claim that a habit will lead to an early death needs strong evidence."
+          "word": "anyway",
+          "meaning": "究竟；无论如何",
+          "example": "Why did you choose it anyway?"
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 14000,
-      "endMs": 16000,
-      "en": "So, who's right?",
-      "zh": "那么，谁说得对？",
-      "note": "who's 是 who is 的缩写；问的是相互对立的说法，不一定只有两种答案。",
+      "startMs": 25900,
+      "endMs": 31920,
+      "en": "Milk is the basis of every mammal's diet after birth, when our digestive systems are immature and small.",
+      "zh": "乳汁是每种哺乳动物出生后饮食的基础，那时我们的消化系统还不成熟且很小。",
+      "note": "when 引导时间说明；mammal 指哺乳动物，milk 在此泛指母乳。",
       "vocabs": [
         {
-          "word": "who's right?",
-          "meaning": "谁说得对？",
-          "example": "They remember the date differently. So, who's right?"
+          "word": "immature",
+          "meaning": "未成熟的",
+          "example": "The young animal has an immature digestive system."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 16000,
-      "endMs": 19000,
-      "en": "And why are we drinking it anyway?",
-      "zh": "说起来，我们为什么要喝奶呢？",
-      "note": "anyway 在问句尾把话题拉回根本原因；it 指奶。",
+      "startMs": 33380,
+      "endMs": 37060,
+      "en": "Basically, it's power food to kick-start our bodies and help us grow.",
+      "zh": "基本上，它是一种为身体提供动力、帮助我们启动生长的食物。",
+      "note": "kick-start 是比喻，指启动或促进某个过程。",
       "vocabs": [
         {
-          "word": "why are we drinking it anyway?",
-          "meaning": "说到底，我们为什么在喝它？",
-          "example": "Why are we using it anyway?"
+          "word": "kick-start",
+          "meaning": "启动；促进",
+          "example": "The workshop can kick-start the project."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 19000,
-      "endMs": 32000,
-      "en": "A mother's milk is typically a mammal's first food after birth, when its digestive system is still developing.",
-      "zh": "哺乳动物出生后，通常以母乳为主要食物；那时消化系统还小，也不成熟。",
-      "note": "after 后可接名词说明时点；这里谈的是幼年哺乳动物摄取母乳，不是成人饮用商品牛奶的建议。",
+      "startMs": 38340,
+      "endMs": 42560,
+      "en": "Milk is rich in fat, vitamins, minerals and milk sugar, lactose.",
+      "zh": "乳汁含有丰富的脂肪、维生素、矿物质和乳糖。",
+      "note": "be rich in 表富含；lactose 是对 milk sugar 的同位解释。",
       "vocabs": [
         {
-          "word": "after birth",
-          "meaning": "出生后",
-          "example": "The team visited the foal several days after birth."
+          "word": "lactose",
+          "meaning": "乳糖",
+          "example": "Lactose is a sugar in milk."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 32000,
-      "endMs": 37000,
-      "en": "Basically, it's power food to kickstart our bodies and help us grow.",
-      "zh": "简单说，母乳是帮助幼体发育、迅速进入生长状态的营养来源。",
-      "note": "kickstart 由启动机器引申为带动过程起步；power food 是儿童期营养的通俗比方。",
+      "startMs": 43420,
+      "endMs": 51500,
+      "en": "On top of that, for a while after birth, it also contains antibodies and proteins that protect us from infections and regulate our immune system.",
+      "zh": "此外，在出生后一段时间内，母乳还含有抗体和蛋白质，能保护我们免受感染并调节免疫系统。",
+      "note": "on top of that 表递进；protect somebody from 表保护某人免受影响。",
       "vocabs": [
         {
-          "word": "kickstart our bodies",
-          "meaning": "帮助身体启动生长",
-          "example": "The cartoon calls breakfast a way to kickstart our bodies."
+          "word": "antibodies",
+          "meaning": "抗体",
+          "example": "Antibodies are part of the immune response."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 37000,
-      "endMs": 43000,
-      "en": "Milk is rich in fat, vitamins, minerals and milk sugar, lactose.",
-      "zh": "奶含有脂肪、维生素、矿物质，以及叫作乳糖的奶中糖分。",
-      "note": "lactose 是 milk sugar 的同位语；不同物种和阶段的乳汁成分不完全相同。",
+      "startMs": 52480,
+      "endMs": 54520,
+      "en": "But it's a lot of effort for mothers to produce.",
+      "zh": "但母亲需要付出很大努力才能产生乳汁。",
+      "note": "a lot of effort 表需要消耗较多努力或资源。",
       "vocabs": [
         {
-          "word": "milk sugar, lactose",
-          "meaning": "奶中的糖，也就是乳糖",
-          "example": "The chart identifies milk sugar, lactose, in the sample."
+          "word": "effort",
+          "meaning": "努力；付出",
+          "example": "The task takes considerable effort."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 43000,
-      "endMs": 52000,
-      "en": "Maternal milk, particularly for a while after birth, contains antibodies and other proteins that support the infant’s immune system.",
-      "zh": "此外，产后早期的母乳还含有抗体和其他蛋白质，可以帮助幼体抵御感染，并参与免疫系统的调节。",
-      "note": "for 表持续时长，after 给出起点；这里主要谈早期母乳和初乳对幼体的作用，不能延伸为成人饮牛奶的免疫承诺。",
+      "startMs": 55260,
+      "endMs": 60040,
+      "en": "Eventually, humans stop drinking mother's milk and transition to the diet of their parents.",
+      "zh": "最终，人类不再喝母乳，而过渡到父母的日常饮食。",
+      "note": "transition to 表向某种状态或方式过渡。",
       "vocabs": [
         {
-          "word": "for a while after birth",
-          "meaning": "出生后的一段时间",
-          "example": "For a while after birth, the young animal stayed close to its mother."
+          "word": "transition to",
+          "meaning": "过渡到",
+          "example": "Children transition to solid foods gradually."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 52000,
-      "endMs": 55000,
-      "en": "But it's a lot of effort for mothers to produce.",
-      "zh": "不过，母亲产乳需要付出很多。",
-      "note": "effort 在此不可数；for mothers to produce 说明付出的是产乳过程中的投入。",
+      "startMs": 61160,
+      "endMs": 69720,
+      "en": "This is how it's been for thousands of years. Until about 11,000 years ago when our ancestors settled down in the first agricultural communities.",
+      "zh": "数千年来一直都是如此，直到大约一万一千年前，我们的祖先在最早的农业聚落中定居。",
+      "note": "until 连接历史转折；settle down 指定居。",
       "vocabs": [
         {
-          "word": "a lot of effort",
-          "meaning": "大量的力气或投入",
-          "example": "Moving the library took a lot of effort."
+          "word": "settled down",
+          "meaning": "定居；安定下来",
+          "example": "They settled down in a small village."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 55000,
-      "endMs": 60000,
-      "en": "Eventually, humans stop drinking mother's milk and transition to the diet of their parents.",
-      "zh": "慢慢地，人类婴儿会断奶，过渡到家人平时吃的食物。",
-      "note": "transition to 可作动词搭配，指逐步转变；这里是断奶后的变化，并非成人健康指南。",
+      "startMs": 70700,
+      "endMs": 75100,
+      "en": "Soon, they domesticated the first dairy animals, goats, sheep and cattle.",
+      "zh": "很快，他们驯化了最早的乳用牲畜，即山羊、绵羊和牛。",
+      "note": "列举对 dairy animals 作同位解释；domesticate 指驯化。",
       "vocabs": [
         {
-          "word": "transition to the diet",
-          "meaning": "过渡到某种饮食",
-          "example": "The young birds gradually transition to the diet of the adults."
+          "word": "domesticated",
+          "meaning": "驯化",
+          "example": "Humans domesticated many animals."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 60000,
-      "endMs": 63000,
-      "en": "This is how it's been for thousands of years.",
-      "zh": "这种情况延续了数千年。",
-      "note": "for 引出一段时间；has been 配合现在完成时描述长期延续的状态。",
+      "startMs": 76560,
+      "endMs": 82440,
+      "en": "They found that dairy animals are able to eat useless and abundant stuff and turn it into nutritious and tasty food.",
+      "zh": "他们发现乳用牲畜能吃下大量原本对人类没用的东西，把它变成有营养的美味食物。",
+      "note": "turn A into B 表将A变成B；abundant 表丰富的。",
       "vocabs": [
         {
-          "word": "for thousands of years",
-          "meaning": "持续数千年",
-          "example": "The valley has been inhabited for thousands of years."
+          "word": "abundant",
+          "meaning": "丰富的；充足的",
+          "example": "Rainfall is abundant in the region."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 63000,
-      "endMs": 70000,
-      "en": "Until about 11,000 years ago, when our ancestors settled down in the first agricultural communities.",
-      "zh": "大约在一万一千年前，一些祖先开始定居，形成早期农业社群，情形才出现变化。",
-      "note": "在农业史语境，settle down 指固定居所；不同地区的定居和农业起步时间并不同步。",
+      "startMs": 83100,
+      "endMs": 92120,
+      "en": "This made a huge difference in terms of survival, especially in hard times. So groups that had milk available had an evolutionary advantage.",
+      "zh": "这对于生存产生了巨大影响，尤其在艰难时期。因此，能获得乳汁的群体具有演化优势。",
+      "note": "in terms of 限定比较方面；evolutionary advantage 指相对生存或繁殖优势。",
       "vocabs": [
         {
-          "word": "settled down",
-          "meaning": "定居下来；安定下来",
-          "example": "The family settled down near the coast."
+          "word": "evolutionary advantage",
+          "meaning": "演化优势",
+          "example": "The trait may offer an evolutionary advantage."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 70000,
-      "endMs": 76000,
-      "en": "Soon, they domesticated the first dairy animals, goats, sheep and cattle.",
-      "zh": "后来，人类驯养了山羊、绵羊和牛等早期奶畜。",
-      "note": "dairy 作定语指与乳品生产有关；不同物种的驯养和利用其乳汁也未必发生在同一时点。",
+      "startMs": 93300,
+      "endMs": 97860,
+      "en": "And through natural selection, it changed the genes of communities who consumed a lot of it.",
+      "zh": "而通过自然选择，它改变了大量消耗乳制品的人群的基因。",
+      "note": "natural selection 指自然选择；who 定语从句限定 communities。",
       "vocabs": [
         {
-          "word": "the first dairy animals",
-          "meaning": "最早的一批奶畜",
-          "example": "The museum explains how people began to keep the first dairy animals."
+          "word": "natural selection",
+          "meaning": "自然选择",
+          "example": "Natural selection affects populations."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 76000,
-      "endMs": 83000,
-      "en": "They found that dairy animals are able to eat useless and abundant stuff and turn it into nutritious and tasty food.",
-      "zh": "人们发现，这些动物能以丰富、却不为人直接利用的东西为食，再把它们转成有营养又可口的食物。",
-      "note": "turn A into B 意为把 A 变成 B；useless 在原片只指人不直接当食物，并非没有生态价值。",
+      "startMs": 99020,
+      "endMs": 103220,
+      "en": "This adaptation has to do with a specialized enzyme, lactase.",
+      "zh": "这种适应与一种特殊的酶有关，也就是乳糖酶。",
+      "note": "have to do with 意为与……有关；lactase 是分解乳糖的酶。",
       "vocabs": [
         {
-          "word": "turn it into nutritious and tasty food",
-          "meaning": "把它转化成有营养又可口的食物",
-          "example": "The cook can turn it into nutritious and tasty food."
+          "word": "lactase",
+          "meaning": "乳糖酶",
+          "example": "Lactase helps digest lactose."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 83000,
-      "endMs": 88000,
-      "en": "This made a huge difference in terms of survival, especially in hard times.",
-      "zh": "按影片的解释，这对维持生计影响很大，尤其是在困难时期。",
-      "note": "in terms of 表“从……来看”；优势大小是历史推断，会因环境和生计条件而不同。",
+      "startMs": 103920,
+      "endMs": 109340,
+      "en": "Babies have a lot of it in their system, so they can break down the milk sugar lactose and digest milk easily.",
+      "zh": "婴儿体内有很多乳糖酶，因此可以分解乳糖并轻松消化乳汁。",
+      "note": "it 指 lactase；break down 表分解。",
       "vocabs": [
         {
-          "word": "a huge difference in terms of survival",
-          "meaning": "对生存有很大的影响",
-          "example": "Extra shelter made a huge difference in terms of survival in the story."
+          "word": "digest",
+          "meaning": "消化",
+          "example": "The body uses enzymes to digest food."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 88000,
-      "endMs": 93000,
-      "en": "In some environments, access to milk may have brought an evolutionary advantage.",
-      "zh": "所以，能获得奶源的某些群体，在特定条件下可能有演化上的优势。",
-      "note": "advantage 在这里和特定环境中的生存或繁衍有关；不意味着所有喝奶的群体在任何处境都有同样优势。",
+      "startMs": 110100,
+      "endMs": 114040,
+      "en": "But the older we grow, the fewer lactase enzymes our body produces.",
+      "zh": "但随着年龄增长，我们身体产生的乳糖酶越来越少。",
+      "note": "the older...the fewer... 表越……越……；不同人群存在差异。",
       "vocabs": [
         {
-          "word": "an evolutionary advantage",
-          "meaning": "一种演化上的优势",
-          "example": "In the model, the trait gave the population an evolutionary advantage."
+          "word": "produces",
+          "meaning": "产生",
+          "example": "The plant produces oxygen."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 93000,
-      "endMs": 99000,
-      "en": "In some populations, inherited variants became more common through natural selection, not because drinking milk changes someone’s genes.",
-      "zh": "自然选择可能使一些群体中原有的可遗传变异更常见，而不是说喝奶会改写个人的基因。",
-      "note": "through 表过程或途径；自然选择改变的是变异在群体中的频率，不是生活经历直接改写个人基因。",
+      "startMs": 115000,
+      "endMs": 125040,
+      "en": "Worldwide, about 65% of the population do not have the enzyme after infancy, which means they are not able to digest more than about 150 milliliters each day.",
+      "zh": "在全球，约百分之六十五的人在婴儿期后不再具有这种酶，这意味着他们每天无法消化超过约一百五十毫升的奶。",
+      "note": "which 引出原视频的概括性结论；具体乳糖耐受量有个体差异，不应作为个人限制。",
       "vocabs": [
         {
-          "word": "through natural selection",
-          "meaning": "通过自然选择",
-          "example": "The trait became more common through natural selection."
+          "word": "infancy",
+          "meaning": "婴儿期",
+          "example": "Rapid growth occurs during infancy."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 99000,
-      "endMs": 104000,
-      "en": "This adaptation has to do with a specialized enzyme, lactase.",
-      "zh": "这种适应与一种专门的酶有关，叫乳糖酶。",
-      "note": "specialized 表承担特定作用；后面的 lactase 与 enzyme 同位，说明名称。",
+      "startMs": 126180,
+      "endMs": 130020,
+      "en": "This lactose intolerance is not spread evenly around the world though.",
+      "zh": "不过，这种乳糖不耐受在全球的分布并不均匀。",
+      "note": "though 句末表示转折；intolerance 指耐受不足。",
       "vocabs": [
         {
-          "word": "a specialized enzyme",
-          "meaning": "一种专门的酶",
-          "example": "The diagram labels a specialized enzyme."
+          "word": "lactose intolerance",
+          "meaning": "乳糖不耐受",
+          "example": "Lactose intolerance varies among individuals."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 104000,
-      "endMs": 110000,
-      "en": "Babies have a lot of it in their system, so they can break down the milk sugar lactose and digest milk easily.",
-      "zh": "婴儿通常有较高的乳糖酶活性，能分解乳糖，从而消化母乳。",
-      "note": "break down 可指把较复杂的物质分解；这里讲婴儿常见的消化机制，并不表示每个婴儿的情况相同。",
+      "startMs": 131200,
+      "endMs": 138900,
+      "en": "In some East Asian communities, for example, it's up to 90%. In Northern Europe and North America, the rates are the lowest overall.",
+      "zh": "例如，在一些东亚人群中，比例高达百分之九十。在北欧和北美，整体比例最低。",
+      "note": "up to 表达到上限；比例是原视频的地区概括，不能推断个人情况。",
       "vocabs": [
         {
-          "word": "break down the milk sugar lactose",
-          "meaning": "分解奶里的乳糖",
-          "example": "The lesson explains how enzymes break down the milk sugar lactose."
+          "word": "overall",
+          "meaning": "总体上",
+          "example": "The results were positive overall."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 110000,
-      "endMs": 115000,
-      "en": "For many people, the older we grow, the lower lactase activity becomes.",
-      "zh": "在许多人身上，随着年龄增长，乳糖酶活性逐渐下降。",
-      "note": "与后面的比较结构构成“越……，越……”；下降程度因人而异，另有一些人的活性会持续。",
+      "startMs": 140640,
+      "endMs": 143800,
+      "en": "There are probably a few reasons for this uneven distribution.",
+      "zh": "这种不均匀分布可能有几个原因。",
+      "note": "uneven 指分布不平衡；probably 表推测。",
       "vocabs": [
         {
-          "word": "the older we grow",
-          "meaning": "我们年纪越大",
-          "example": "The older we grow, the more stories we remember."
+          "word": "distribution",
+          "meaning": "分布",
+          "example": "The map shows population distribution."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 115000,
-      "endMs": 120000,
-      "en": "After infancy, roughly two thirds of the world’s population have reduced ability to absorb lactose.",
-      "zh": "按全球估计，婴儿期过后，约三分之二的人会出现乳糖吸收不良。",
-      "note": "infancy 指婴儿阶段；乳糖吸收不良不是完全没有酶，有此情况的人也不一定有症状。NIDDK 估计全球约 68% 存在乳糖吸收不良，不等于具有症状。",
+      "startMs": 144420,
+      "endMs": 149900,
+      "en": "The trait was first introduced by random mutation, which happened independently of each other in a few populations.",
+      "zh": "这种性状最初来自随机突变，而这些突变分别独立发生在几个不同人群中。",
+      "note": "independently of 表各自独立；trait 指遗传特征。",
       "vocabs": [
         {
-          "word": "after infancy",
-          "meaning": "婴儿期之后",
-          "example": "Some habits emerge after infancy."
+          "word": "mutation",
+          "meaning": "突变",
+          "example": "A mutation can change a genetic sequence."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 120000,
-      "endMs": 126000,
-      "en": "This is lactose malabsorption, which means reduced digestion. Not everyone has symptoms, and tolerance varies.",
-      "zh": "这不等于人人都会不适，也没有对所有人都适用的统一饮奶量界线。",
-      "note": "which 可指代前面的整个情况；这里需要区分吸收不良与有症状的乳糖不耐受，不能从比例推导固定用量。",
+      "startMs": 151560,
+      "endMs": 156340,
+      "en": "The fact that farming replaced hunting and gathering more and more created natural selection pressure.",
+      "zh": "农业日益取代狩猎和采集的这一事实，造成了自然选择压力。",
+      "note": "the fact that 引导同位语从句；selection pressure 指影响性状留存的环境条件。",
       "vocabs": [
         {
-          "word": "which means",
-          "meaning": "这意味着……",
-          "example": "The keys are still here, which means nobody has locked the room yet."
+          "word": "selection pressure",
+          "meaning": "选择压力",
+          "example": "Changes in climate can create selection pressure."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 126000,
-      "endMs": 131000,
-      "en": "This reduced ability is not spread evenly around the world, though.",
-      "zh": "不过，这种情况在全球各地的分布并不均匀。",
-      "note": "evenly 指均匀分布；乳糖相关消化问题不是免疫系统对乳蛋白的过敏。",
+      "startMs": 157580,
+      "endMs": 162460,
+      "en": "People who were able to digest lactose had more foods at hand, which was an advantage.",
+      "zh": "能够消化乳糖的人手头有更多食物，这是一种优势。",
+      "note": "at hand 表在手边或容易获得。",
       "vocabs": [
         {
-          "word": "not spread evenly",
-          "meaning": "分布不均匀",
-          "example": "The rainfall is not spread evenly across the region."
+          "word": "at hand",
+          "meaning": "手头可获得的",
+          "example": "Keep the necessary tools at hand."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 131000,
-      "endMs": 135000,
-      "en": "In some East Asian communities, for example, it's up to 90%.",
-      "zh": "比如在一些东亚社群，影片所引估计可以高到约九成。",
-      "note": "some 明确范围，不是整个地区或任何个体；比例依对象与测法而异。",
+      "startMs": 163280,
+      "endMs": 170180,
+      "en": "The migration of dairy farmers to the north then spread it further, which probably pushed back populations there that didn't have the trait.",
+      "zh": "随后乳畜养殖者向北迁徙，促使这种性状进一步传播，可能挤退了当地不具有这种性状的人群。",
+      "note": "migration 指迁移；probably 保留历史演化假说的推测。",
       "vocabs": [
         {
-          "word": "In some East Asian communities",
-          "meaning": "在一些东亚社群中",
-          "example": "The exhibit compares different traditions in some East Asian communities."
+          "word": "migration",
+          "meaning": "迁徙；迁移",
+          "example": "Bird migration follows seasonal patterns."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 135000,
-      "endMs": 141000,
-      "en": "In some populations of Northern Europe and North America, measured rates are relatively low.",
-      "zh": "影片指出，北欧和北美的一些人群中，相关比例较低。",
-      "note": "地理范围不能替代具体人群；北美人群多样，不能从某一平均估计推断每个人。",
+      "startMs": 172040,
+      "endMs": 178000,
+      "en": "Okay, but if milk has been a valuable part of our diet for thousands of years, why is it so controversial?",
+      "zh": "好吧，如果乳制品数千年来都是我们饮食中有价值的一部分，为什么它如此有争议呢？",
+      "note": "if 引出提问前提；has been 表示长期延续到当时。",
       "vocabs": [
         {
-          "word": "Northern Europe and North America",
-          "meaning": "北欧和北美",
-          "example": "The exhibition compares migration patterns in Northern Europe and North America."
+          "word": "valuable",
+          "meaning": "有价值的",
+          "example": "The experience was valuable."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 141000,
-      "endMs": 144000,
-      "en": "There are probably a few reasons for this uneven distribution.",
-      "zh": "这种分布差别，可能不止一个原因。",
-      "note": "uneven 指不同地区或群体比例有差异；probably 保留对原因的推测。",
+      "startMs": 181180,
+      "endMs": 185980,
+      "en": "There are a number of claims regarding the negative and positive health effects of milk.",
+      "zh": "关于牛奶对健康的负面和正面影响，有许多不同说法。",
+      "note": "regarding 表关于；claim 指主张或论断。",
       "vocabs": [
         {
-          "word": "this uneven distribution",
-          "meaning": "这种不均匀的分布",
-          "example": "The authors suggest several reasons for this uneven distribution."
+          "word": "regarding",
+          "meaning": "关于",
+          "example": "We have a question regarding the results."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 144000,
-      "endMs": 151000,
-      "en": "Variants linked to adult lactase persistence arose independently in a few populations.",
-      "zh": "成人还能维持较高乳糖酶活性的特征，来自一些群体中各自出现的可遗传变异。",
-      "note": "population 在这里是人群；independently 指不同群体可分别出现变异，不是饮食引导个体基因定向改变。",
+      "startMs": 186900,
+      "endMs": 197880,
+      "en": "The negative ones cover a wide variety, from brittle bones to cancer and cardiovascular diseases to intolerance and allergies. So how do they hold up?",
+      "zh": "负面说法涵盖许多方面，从骨骼脆弱到癌症和心血管疾病，再到不耐受及过敏。那么，这些说法经得起检验吗？",
+      "note": "hold up 在此指在检验下是否仍然成立；列举的是待讨论的说法。",
       "vocabs": [
         {
-          "word": "in a few populations",
-          "meaning": "在少数几个群体中",
-          "example": "The pattern was first described in a few populations."
+          "word": "hold up",
+          "meaning": "经得起检验",
+          "example": "Does the argument hold up?"
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 151000,
-      "endMs": 155000,
-      "en": "The fact that farming replaced hunting and gathering more and more,",
-      "zh": "随着一些地方越来越多地由农耕取代狩猎和采集，……",
-      "note": "两个动名词并列，概括一种生计方式；不同地区的转换不同时，且这一条在逗号处切断。",
+      "startMs": 197880,
+      "endMs": 205060,
+      "en": "Some older studies found a connection between milk and a higher risk of breast, colon and prostate cancer.",
+      "zh": "一些早期研究发现牛奶与较高的乳腺癌、结肠癌和前列腺癌风险存在联系。",
+      "note": "connection between 表相关关系，不等于证实因果；这是原视频对较早研究的概括。",
       "vocabs": [
         {
-          "word": "hunting and gathering",
-          "meaning": "狩猎与采集",
-          "example": "The course compares farming with hunting and gathering."
+          "word": "a connection",
+          "meaning": "关联",
+          "example": "The study found a connection between variables."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 155000,
-      "endMs": 160560,
-      "en": "natural selection pressure. People who were able to digest lactose had more",
-      "zh": "这种环境可能形成了自然选择压力。能消化乳糖的人，可选的",
-      "note": "selection pressure 指环境条件令不同性状的存留机会不同，不预设演化必然走向某一结果。",
+      "startMs": 206360,
+      "endMs": 210080,
+      "en": "But meta-analyses found no impact on your cancer risk.",
+      "zh": "但荟萃分析没有发现对癌症风险的影响。",
+      "note": "meta-analysis 指综合多项研究的分析方法；这是原视频当时概述，并非个人风险判断。",
       "vocabs": [
         {
-          "word": "natural selection pressure",
-          "meaning": "自然选择压力",
-          "example": "A colder climate can create natural selection pressure."
+          "word": "meta-analyses",
+          "meaning": "荟萃分析",
+          "example": "Meta-analyses combine evidence from studies."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 160560,
-      "endMs": 165200,
-      "en": "foods at hand, which was an advantage. The migration of dairy farmers to the",
-      "zh": "食物更多，这在一些条件下是个优势。后来，养奶畜的人群向",
-      "note": "at hand 表示随手可得或可利用；并不是喝奶在任何环境中都有同样的优势。",
+      "startMs": 210980,
+      "endMs": 216140,
+      "en": "On the contrary, the calcium in milk might even have a protective effect against colon cancer.",
+      "zh": "相反，牛奶中的钙甚至可能对结肠癌有保护作用。",
+      "note": "might 表可能性；不是确定的保护或预防建议。",
       "vocabs": [
         {
-          "word": "foods at hand",
-          "meaning": "手边可用的食物",
-          "example": "We made dinner with the foods at hand."
+          "word": "protective effect",
+          "meaning": "保护作用",
+          "example": "The study examined a potential protective effect."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 165200,
-      "endMs": 169120,
-      "en": "north may have helped spread it further. There were also populations there",
-      "zh": "北迁移，这一性状也可能进一步传播，当地人群的构成也可能随之变化，",
-      "note": "it 回指成年后消化乳糖的性状；扩散可能涉及迁徙、选择和人群交流，不是已证实的单一路径。",
+      "startMs": 216680,
+      "endMs": 221420,
+      "en": "Although this could be calcium in general, it's not clear milk plays a role in this effect.",
+      "zh": "但这也可能是钙本身的作用，尚不清楚牛奶在其中是否发挥作用。",
+      "note": "in general 表一般而言；play a role in 指发挥作用，保留证据不确定性。",
       "vocabs": [
         {
-          "word": "spread it further",
-          "meaning": "让它进一步传播",
-          "example": "The new translation helped spread it further."
+          "word": "plays a role",
+          "meaning": "发挥作用",
+          "example": "Sleep plays a role in health."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 169120,
-      "endMs": 174800,
-      "en": "that didn't have the trait, but that does not mean they were universally replaced. So if milk has been part of our",
-      "zh": "但并不能简单地说没有这一性状的人群一定被取代。不过，既然牛奶成了人类",
-      "note": "trait 指某种特征；这里说的是部分人群中的乳糖消化差异，不能推出整个地区的统一历史。",
+      "startMs": 222160,
+      "endMs": 228700,
+      "en": "Only studies on prostate cancer showed an increased risk for people who consumed more than one and a quarter liters of milk a day.",
+      "zh": "只有关于前列腺癌的研究显示，每天饮用超过一点二五升牛奶者的风险升高。",
+      "note": "increased risk 表风险升高；1.25升是原视频的研究叙述，不是个体安全阈值。",
       "vocabs": [
         {
-          "word": "didn't have the trait",
-          "meaning": "不具有这一性状",
-          "example": "Some members of the group didn't have the trait."
+          "word": "increased risk",
+          "meaning": "升高的风险",
+          "example": "Researchers examined an increased risk."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 174800,
-      "endMs": 182240,
-      "en": "diet for thousands of years, why is it so controversial? There are a number",
-      "zh": "饮食的一部分已有数千年，为什么它还会引起这么多争议？围绕牛奶，",
-      "note": "controversial 指引发不同意见，不能由争议本身推定它有益或有害。",
+      "startMs": 229360,
+      "endMs": 234380,
+      "en": "But again, the association is inconsistent and other studies don't find any effect.",
+      "zh": "不过同样，这种关联并不一致，其他研究未发现任何影响。",
+      "note": "association 是相关性；inconsistent 表研究结果不一致。",
       "vocabs": [
         {
-          "word": "why is it so controversial?",
-          "meaning": "为什么它争议这么大？",
-          "example": "The proposal sounds simple, so why is it so controversial?"
+          "word": "association",
+          "meaning": "关联",
+          "example": "An association does not establish causation."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 182400,
-      "endMs": 187000,
-      "en": "of claims regarding the negative and positive health effects of milk. The",
-      "zh": "人们提出了不少说法，既谈健康益处，也谈可能的不利影响。",
-      "note": "两个形容词修饰 effects；claims 指有人提出的说法，不表示每一项均经证实。",
+      "startMs": 235020,
+      "endMs": 238760,
+      "en": "We discuss these studies in more detail in our sources document.",
+      "zh": "我们在来源资料中对这些研究进行了更详细的讨论。",
+      "note": "in more detail 表更详细地，提示视频依据。",
       "vocabs": [
         {
-          "word": "the negative and positive health effects",
-          "meaning": "不利和有利的健康影响",
-          "example": "The article reviews the negative and positive health effects discussed in earlier studies."
+          "word": "sources document",
+          "meaning": "来源资料",
+          "example": "The report includes a sources document."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 187000,
-      "endMs": 192160,
-      "en": "negative ones cover a wide variety, from brittle bones to cancer and",
-      "zh": "不利影响的说法五花八门，从骨质变脆、癌症，",
-      "note": "cover 在这里表示涵盖，不是盖住；具体项目跨到下一条。",
+      "startMs": 239320,
+      "endMs": 247420,
+      "en": "All in all, the research seems to show that if you drink between 100 to 250 milliliters of milk per day, cancer is not a concern.",
+      "zh": "总的来说，相关研究似乎表明，如果每天喝一百到二百五十毫升牛奶，癌症不是一个需要担心的问题。",
+      "note": "seems to show 表原视频对当时研究的谨慎解读；该范围非个人癌症风险保证，亦非饮用建议。",
       "vocabs": [
         {
-          "word": "cover a wide variety",
-          "meaning": "涉及很广的范围",
-          "example": "The recordings cover a wide variety of topics."
+          "word": "All in all",
+          "meaning": "总的来说",
+          "example": "All in all, the results look promising."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 192160,
-      "endMs": 198120,
-      "en": "cardiovascular diseases to intolerance and allergies. So how do they hold up?",
-      "zh": "到心血管疾病、食物不耐受和过敏。证据站得住脚吗？",
-      "note": "hold up 在这里指在审查或验证后仍成立；乳糖不耐受和乳蛋白过敏不是一回事。",
+      "startMs": 249180,
+      "endMs": 257380,
+      "en": "Similarly, meta-analyses could not find any impact from milk or dairy products on your risk of heart disease, stroke or your total mortality.",
+      "zh": "同样，荟萃分析没有发现牛奶或乳制品对心脏病、中风风险或总死亡率有任何影响。",
+      "note": "could not find 不等于证明绝无影响；total mortality 指全因死亡率。",
       "vocabs": [
         {
-          "word": "how do they hold up?",
-          "meaning": "这些说法经得起检验吗？",
-          "example": "Once we check the figures, how do they hold up?"
+          "word": "mortality",
+          "meaning": "死亡率",
+          "example": "The study examined total mortality."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 198120,
-      "endMs": 202920,
-      "en": "Some older studies reported links between milk intake and cancer risk,",
-      "zh": "较早的一些研究发现，喝奶和某些癌症的较高风险存在关联，",
-      "note": "older 限定证据年代；connection 或 association 不等于已证实因果。",
+      "startMs": 258140,
+      "endMs": 266860,
+      "en": "Some studies even suggested that high blood pressure might be rarer in people who eat a lot of dairy, although the evidence is not strong enough to claim this with confidence.",
+      "zh": "一些研究甚至提示，大量食用乳制品的人高血压可能更少见，尽管现有证据还不足以有把握地断言这一点。",
+      "note": "suggested 和 might 明确表达可能性；although 保留研究证据限制。",
       "vocabs": [
         {
-          "word": "Some older studies",
-          "meaning": "较早的一些研究",
-          "example": "Some older studies used a different definition."
+          "word": "with confidence",
+          "meaning": "有把握地",
+          "example": "We cannot answer with confidence yet."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 202920,
-      "endMs": 209359,
-      "en": "including breast, colon and prostate cancer. Later meta-analyses vary by cancer type and study.",
-      "zh": "涉及乳腺癌、结肠癌和前列腺癌。不过，后续汇总研究的结果并不一致，不能把不同癌种统归为一种风险。",
-      "note": "meta-analysis 是合并多个研究结果的方法；结果依赖纳入研究、测量和癌症部位。",
+      "startMs": 268060,
+      "endMs": 275900,
+      "en": "The case gets more complicated though when we look at bones. A number of studies found neither positive nor negative effects for adults.",
+      "zh": "不过，在考察骨骼时情况更加复杂。有一些研究发现，对成年人既没有正面影响，也没有负面影响。",
+      "note": "neither...nor... 表两者都不；此处是原视频对部分研究的概括。",
       "vocabs": [
         {
-          "word": "meta-analyses",
-          "meaning": "荟萃分析",
-          "example": "The review compares two meta-analyses that used different criteria."
+          "word": "neither",
+          "meaning": "两者都不",
+          "example": "Neither option is perfect."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 209359,
-      "endMs": 214679,
-      "en": "For colorectal cancer, some research suggests a protective association with dairy intake,",
-      "zh": "另一方面，有些证据还提示，乳制品摄入与较低的",
-      "note": "这个形容词短语跨字幕接 effect；这里说的是部分研究中的关联，而非保证对个人有效。",
+      "startMs": 276700,
+      "endMs": 282740,
+      "en": "What most people worry most about though are harmful amounts of pesticides, antibiotics or hormones.",
+      "zh": "不过，大多数人最担忧的是有害含量的农药、抗生素或激素。",
+      "note": "what 从句作主语；amounts 意为含量或数量。",
       "vocabs": [
         {
-          "word": "a protective",
-          "meaning": "可能有保护作用的……",
-          "example": "The coat has a protective outer layer."
+          "word": "antibiotics",
+          "meaning": "抗生素",
+          "example": "Antibiotics are used to treat certain bacterial infections."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 214679,
-      "endMs": 219120,
-      "en": "possibly partly due to calcium. This does not prove an effect against colon cancer for every person.",
-      "zh": "结直肠癌风险相关，钙可能是原因之一，但也可能涉及其他因素。",
-      "note": "原片说 colon cancer，相关汇总常按 colorectal cancer（结直肠癌）统计；关联也不能独立证明钙或乳品造成效果。世界癌症研究基金（WCRF）分别评估不同癌种；较低的结直肠癌风险与前列腺癌的可能关联并不能相互替代。",
+      "startMs": 283300,
+      "endMs": 287280,
+      "en": "There are hormones in milk, but only in very low concentrations.",
+      "zh": "牛奶中确实有激素，不过浓度非常低。",
+      "note": "concentration 指浓度；实际含量取决于具体成分和产品。",
       "vocabs": [
         {
-          "word": "effect against colon cancer",
-          "meaning": "对结肠癌的作用",
-          "example": "The paper asks whether the association reflects an effect against colon cancer."
+          "word": "concentrations",
+          "meaning": "浓度",
+          "example": "The samples had different concentrations."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 219120,
-      "endMs": 224319,
-      "en": "It is not clear how much comes from milk itself. In studies on prostate cancer,",
-      "zh": "因此，牛奶本身作用有多大，并不明确。至于前列腺癌，",
-      "note": "it's 是形式主语，后文说明什么不确定；这不是宣称牛奶一定无影响。",
+      "startMs": 287280,
+      "endMs": 294500,
+      "en": "For example, to get the same amount of hormones as from the pill, you'd need to drink about 5,000 liters of milk,",
+      "zh": "例如，要摄入和避孕药中同样多的激素，就需要喝约五千升牛奶，",
+      "note": "这是原视频的夸张量级比较，非任何形式饮用建议；the pill 指口服避孕药。",
       "vocabs": [
         {
-          "word": "not clear",
-          "meaning": "并不清楚",
-          "example": "It's not clear why the second measurement was higher."
+          "word": "the pill",
+          "meaning": "口服避孕药",
+          "example": "The article discusses the pill."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 224319,
-      "endMs": 227319,
-      "en": "some groups that consumed more dairy had a higher observed risk, but no universal threshold has been established.",
-      "zh": "一些研究观察到，摄入量较高的人群风险可能更高，",
-      "note": "more 只是相对比较，用量划分随研究变化，不能把原片给出的升数当作风险分界线。",
+      "startMs": 294820,
+      "endMs": 300380,
+      "en": "and even if you did, most hormones would be destroyed by your digestive system before they could affect you,",
+      "zh": "即使这样做，多数激素也会在发挥作用前被消化系统破坏，",
+      "note": "even if 引出假设；这是原视频的简化说明，不适用于所有激素或剂量。",
       "vocabs": [
         {
-          "word": "consumed more",
-          "meaning": "摄入更多",
-          "example": "Participants who consumed more water recorded it in the same diary."
+          "word": "digestive system",
+          "meaning": "消化系统",
+          "example": "The digestive system processes food."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 227319,
-      "endMs": 232000,
-      "en": "The association is inconsistent,",
-      "zh": "但各项研究的关联并不一致，",
-      "note": "inconsistent 指不同研究或衡量方法的结果并不统一，不等于所有研究相互否定。",
+      "startMs": 300640,
+      "endMs": 305760,
+      "en": "which is the reason why so much medication is coated to protect it from our digestion.",
+      "zh": "这也是许多药物有包衣以保护其不被消化的原因。",
+      "note": "coated 指包覆；原视频解释某类制剂的作用，并非所有药物的规律。",
       "vocabs": [
         {
-          "word": "the association is inconsistent",
-          "meaning": "这种关联并不一致",
-          "example": "The review concludes that the association is inconsistent."
+          "word": "coated",
+          "meaning": "包覆的；有涂层的",
+          "example": "The tablet is coated."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 232000,
-      "endMs": 237079,
-      "en": "and other studies do not find a clear effect. We discuss these studies",
-      "zh": "也有研究没有观察到明确影响。影片的资料文件",
-      "note": "other 放在复数名词前表示另一批研究；未检出影响并不等于已经证明无影响。",
+      "startMs": 306620,
+      "endMs": 313780,
+      "en": "For pesticides and antibiotics, there are regulations in most parts of the world that only allow completely harmless amounts.",
+      "zh": "关于农药和抗生素，世界大部分地区都有规定，只允许完全无害的含量。",
+      "note": "regulations 表法规；原视频概括食品残留限量制度，各地标准和产品合规性不同。",
       "vocabs": [
         {
-          "word": "other studies",
-          "meaning": "其他研究",
-          "example": "Other studies used a different sample."
+          "word": "regulations",
+          "meaning": "法规；规定",
+          "example": "The industry follows safety regulations."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 237079,
-      "endMs": 241599,
-      "en": "in more detail in our sources document. Overall,",
-      "zh": "对这些研究有更详细的讨论。总体来看，",
-      "note": "sources 说明文件列出处与证据；our 指影片制作团队。",
+      "startMs": 313780,
+      "endMs": 318380,
+      "en": "Milk that surpasses these thresholds is not allowed to go on the shelf.",
+      "zh": "超过这些限值的牛奶不允许上架。",
+      "note": "surpass 指超过；be allowed to 表被允许做某事。",
       "vocabs": [
         {
-          "word": "in our sources document",
-          "meaning": "在我们的资料来源文件里",
-          "example": "The references are listed in our sources document."
+          "word": "thresholds",
+          "meaning": "阈值；限值",
+          "example": "The measurements exceeded the thresholds."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 241599,
-      "endMs": 246400,
-      "en": "there is no single amount of milk per day that research has established as safe from all cancer risk.",
-      "zh": "现有研究不足以给出一个适用于所有人的饮奶量，",
-      "note": "per day 表示按天算；原片特定毫升区间不应视为得到证实的通用阈值。",
+      "startMs": 319020,
+      "endMs": 321080,
+      "en": "So there's nothing in particular to worry about.",
+      "zh": "所以没有什么特别需要担心的。",
+      "note": "nothing in particular 表没有特别的事；承接原视频对符合残留要求产品的判断。",
       "vocabs": [
         {
-          "word": "milk per day",
-          "meaning": "每天的牛奶摄入量",
-          "example": "The survey recorded how much milk per day people reported drinking."
+          "word": "in particular",
+          "meaning": "特别地",
+          "example": "Nothing stood out in particular."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 246400,
-      "endMs": 253159,
-      "en": "Similarly, reviews of milk and dairy products have not found a consistent",
-      "zh": "也不能说处在某个区间就不用顾虑任何癌症风险。同样，就乳品摄入而言，",
-      "note": "句首用于转入另一组研究结果；不同疾病和不同摄入水平的证据不能互相替代。",
+      "startMs": 321900,
+      "endMs": 331840,
+      "en": "Besides allergies and those suffering from lactose intolerances, the best known negative effects of milk are probably acne and general discomfort after drinking milk or eating dairy products.",
+      "zh": "除了过敏和乳糖不耐受人群的情况外，牛奶最为人熟知的负面影响可能是痤疮，以及喝牛奶或吃乳制品之后的一般不适。",
+      "note": "besides 表除……之外；probably 保留可能性，个体反应不同。",
       "vocabs": [
         {
-          "word": "Similarly",
-          "meaning": "同样地；类似地",
-          "example": "The first graph uses annual totals. Similarly, the second uses the same period."
+          "word": "acne",
+          "meaning": "痤疮",
+          "example": "Acne is a common skin condition."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 253159,
-      "endMs": 256879,
-      "en": "effect across heart disease, stroke and overall mortality studies.",
-      "zh": "关于心脏病、中风和全因死亡风险，汇总研究没有得出一致的明确影响。",
-      "note": "stroke 在此指中风；不同结局与不同研究方法不可混为同一个无影响结论。",
+      "startMs": 332520,
+      "endMs": 340640,
+      "en": "And here, the effects are very real. For example, skimmed milk has been found to statistically increase the rate of acne by 24%.",
+      "zh": "而在这里，这些影响确实存在。例如，有研究发现脱脂牛奶在统计上使痤疮发生率增加百分之二十四。",
+      "note": "statistically 表统计关联；by 24% 表相对变化，原视频所述研究并非对所有人因果保证。",
       "vocabs": [
         {
-          "word": "heart disease, stroke",
-          "meaning": "心脏病和中风",
-          "example": "The chapter treats heart disease, stroke, and other outcomes separately."
+          "word": "skimmed milk",
+          "meaning": "脱脂牛奶",
+          "example": "The recipe uses skimmed milk."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 256879,
-      "endMs": 261519,
-      "en": "mortality. Some studies even suggested that high blood pressure might be",
-      "zh": "有些研究甚至提示，",
-      "note": "suggested 比 proved 谨慎；前一条的 total mortality 指全因死亡，而不是某一疾病所致死亡。",
+      "startMs": 340640,
+      "endMs": 347500,
+      "en": "Allergies against milk products are especially prevalent among children, with one in 18 kids in Germany suffering from them.",
+      "zh": "乳制品过敏在儿童中尤其常见，原视频所述德国每十八名儿童中就有一名受到影响。",
+      "note": "prevalent 表常见；with 复合结构引出统计，因地区和时期而异。",
       "vocabs": [
         {
-          "word": "Some studies even suggested",
-          "meaning": "一些研究甚至提示",
-          "example": "Some studies even suggested the opposite."
+          "word": "prevalent",
+          "meaning": "普遍的；常见的",
+          "example": "The condition was prevalent in the study."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 261519,
-      "endMs": 265079,
-      "en": "rarer in people who eat a lot of dairy, although the evidence is not",
-      "zh": "摄入较多乳制品的人可能较少出现高血压，但证据还",
-      "note": "dairy 可统称乳制品；常见于观察性人群比较，不等于个人饮食建议。",
+      "startMs": 347900,
+      "endMs": 352600,
+      "en": "In general, these allergies tend to get better or disappear as they grow older though.",
+      "zh": "不过，一般来说，随着孩子年龄增长，这些过敏往往会改善或消失。",
+      "note": "tend to 表倾向而非保证；具体个体不宜据此自行恢复接触过敏原。",
       "vocabs": [
         {
-          "word": "people who eat a lot of dairy",
-          "meaning": "摄入较多乳制品的人",
-          "example": "The survey included people who eat a lot of dairy."
+          "word": "tend to",
+          "meaning": "往往；倾向于",
+          "example": "Plants tend to grow toward light."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 265120,
-      "endMs": 270280,
-      "en": "strong enough to claim this with confidence. The case gets more complicated,",
-      "zh": "不足以让人有把握地断言这一点。说到骨骼，情况",
-      "note": "表示对结论的确信程度；证据不足不表示已经排除所有可能。",
+      "startMs": 353420,
+      "endMs": 361940,
+      "en": "Okay, is milk healthy then? Milk, no matter if it comes from mothers, cows, sheep, goats or camels, is a nutrient-dense food.",
+      "zh": "好吧，那么乳汁健康吗？无论来自人类母亲、奶牛、绵羊、山羊还是骆驼，乳汁都是营养密集的食物。",
+      "note": "no matter if 引入让步或来源差异；nutrient-dense 指单位质量或热量中的营养较丰富。",
       "vocabs": [
         {
-          "word": "with confidence",
-          "meaning": "有把握地；有把握而言",
-          "example": "Without more data, we can't answer with confidence."
+          "word": "nutrient-dense",
+          "meaning": "营养密集的",
+          "example": "Beans are nutrient-dense foods."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 270280,
-      "endMs": 274000,
-      "en": "though, when we look at bones. A number of studies found neither positive",
-      "zh": "就更复杂了。一些研究没有发现成人明显受益，",
-      "note": "look at 在此是考察证据；骨骼结局会因年龄、整体饮食和研究所测的指标而异。",
+      "startMs": 362780,
+      "endMs": 366900,
+      "en": "It contains all necessary macronutrients and many micronutrients.",
+      "zh": "它含有必要的各种宏量营养素，以及多种微量营养素。",
+      "note": "macronutrients 指蛋白质、脂肪、碳水等；micronutrients 指维生素、矿物质等，不能据此将奶视作完整成人膳食。",
       "vocabs": [
         {
-          "word": "when we look at bones",
-          "meaning": "当我们来看骨骼时",
-          "example": "The picture changes when we look at bones rather than teeth."
+          "word": "macronutrients",
+          "meaning": "宏量营养素",
+          "example": "Protein and fat are macronutrients."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 274000,
-      "endMs": 278799,
-      "en": "nor negative effects for adults. What most people worry most about, though,",
-      "zh": "也没有发现明确的不利影响。不过，许多人最担心的，",
-      "note": "与上一条 neither positive 并列；这里限于影片提到的一些成人研究，不代表所有结局已证实无影响。",
+      "startMs": 367960,
+      "endMs": 374820,
+      "en": "Especially in regions where people struggle to get enough calories, milk can contribute to a healthy life and lower child mortality.",
+      "zh": "尤其是在难以获得足够热量的地区，奶能帮助维持健康生活并降低儿童死亡率。",
+      "note": "contribute to 表有助于；原视频讨论食物不足地区的人群情况，而非个人疗效。",
       "vocabs": [
         {
-          "word": "nor negative effects",
-          "meaning": "也没有不利影响",
-          "example": "The report found neither clear benefits nor negative effects in the short trial."
+          "word": "calories",
+          "meaning": "热量；卡路里",
+          "example": "Foods provide different amounts of calories."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 278799,
-      "endMs": 284479,
-      "en": "are harmful amounts of pesticides, antibiotics or hormones. There are hormones",
-      "zh": "是牛奶中是否会有达到有害水平的农药、抗生素或激素。牛奶里确实有激素，",
-      "note": "amounts of 表示某物的量；是否有害取决于物质、剂量和接触方式，而非是否能检出。",
+      "startMs": 376440,
+      "endMs": 382640,
+      "en": "For those living in the developed world, in general milk is not harmful if you are not allergic or intolerant to it.",
+      "zh": "对生活在发达地区的人来说，一般而言，如果对此不过敏或不耐受，牛奶并非有害。",
+      "note": "if 引出适用条件；原视频的总体观点，不代替个人营养医学判断。",
       "vocabs": [
         {
-          "word": "harmful amounts",
-          "meaning": "达到有害水平的量",
-          "example": "The report asks whether harmful amounts were present."
+          "word": "intolerant",
+          "meaning": "不耐受的",
+          "example": "Some people are lactose intolerant."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 284479,
-      "endMs": 289599,
-      "en": "in milk, typically at very low concentrations. But direct comparison of different hormone products is misleading.",
-      "zh": "通常浓度很低。不过，这并不意味着不同来源的激素可以直接按数量作比较。",
-      "note": "concentration 指单位量中的含量；实际暴露还受摄入总量、激素类型及吸收方式影响。",
+      "startMs": 382960,
+      "endMs": 391760,
+      "en": "Especially for children, it's a good way to get large amounts of calcium and for vegetarians, it's a good source of vitamin B12 and B vitamins in general.",
+      "zh": "尤其对儿童而言，它是获得大量钙的好途径；对素食者而言，它是维生素B12及其他B族维生素的良好来源。",
+      "note": "a good source of 表某营养素的良好来源；素食方式是否含奶需视个人饮食而定。",
       "vocabs": [
         {
-          "word": "very low concentrations",
-          "meaning": "很低的浓度",
-          "example": "The instrument can detect very low concentrations."
+          "word": "calcium",
+          "meaning": "钙",
+          "example": "Calcium is an important mineral."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 289599,
-      "endMs": 293800,
-      "en": "The amount of hormones alone does not establish how different substances act.",
-      "zh": "牛奶里的激素和避孕药里的成分，在种类、来源、剂量和使用方式上有差别，",
-      "note": "单看 amount 不能把不同激素的有效剂量和生理影响直接等同，也不宜保留原片的倍数换算。",
+      "startMs": 392220,
+      "endMs": 398520,
+      "en": "This does not mean there are not other alternatives with the same effect. You do not need to drink milk to be healthy.",
+      "zh": "这并不意味着没有其他具有同样作用的替代品。你不必喝牛奶才能保持健康。",
+      "note": "does not mean 后接否定从句，否定唯一性；原视频强调有替代途径。",
       "vocabs": [
         {
-          "word": "amount of hormones",
-          "meaning": "激素的量",
-          "example": "The chart specifies which amount of hormones is being measured."
+          "word": "alternatives",
+          "meaning": "替代选择",
+          "example": "We considered several alternatives."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 294719,
-      "endMs": 298600,
-      "en": "How they are absorbed or broken down in the digestive system varies.",
-      "zh": "进了消化道之后，不同激素的分解和吸收程度也不一样，",
-      "note": "digestive 在原句跨条修饰 system；消化有时会降解分子，但不能概括成所有口服激素都失效。",
+      "startMs": 399640,
+      "endMs": 403260,
+      "en": "Milk is also definitely not a substitute for water.",
+      "zh": "牛奶也绝对不是水的替代品。",
+      "note": "substitute for 指替代品；definitely 表强调。",
       "vocabs": [
         {
-          "word": "digestive",
-          "meaning": "消化的；与消化有关的",
-          "example": "The diagram shows different parts of the digestive system."
+          "word": "substitute",
+          "meaning": "替代品",
+          "example": "This material is a substitute for plastic."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 298600,
-      "endMs": 302439,
-      "en": "Type, dose and route of exposure all matter for whether they can affect you.",
-      "zh": "不能简单说它们一定会在产生作用前都被破坏。",
-      "note": "affect 作动词表示影响；相关效果取决于具体物质和暴露条件，不由单一消化规律决定。",
+      "startMs": 403820,
+      "endMs": 410040,
+      "en": "Milk is power food and the additional calories from drinking a lot of it on a regular basis can contribute to being overweight.",
+      "zh": "奶是一种提供大量能量的食物，经常大量饮用所获得的额外热量可能导致体重过重。",
+      "note": "on a regular basis 指经常；can contribute to 表可能促成，不是必然。",
       "vocabs": [
         {
-          "word": "affect you",
-          "meaning": "对你产生影响",
-          "example": "A shift in your sleep schedule can affect you the next day."
+          "word": "on a regular basis",
+          "meaning": "定期地；经常",
+          "example": "We review progress on a regular basis."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 302439,
-      "endMs": 307960,
-      "en": "Sometimes medication is coated to change where it is released. For pesticides and",
-      "zh": "有些药物会用包衣来改变它们通过消化道的方式。至于农药和",
-      "note": "be coated 表示表面覆有一层材料；包衣用途多样，并不能反推口服激素通常无效。",
+      "startMs": 410980,
+      "endMs": 416780,
+      "en": "Especially flavored milk or chocolate milk is more comparable to beverages like lemonade than a healthy snack.",
+      "zh": "尤其风味奶或巧克力奶更像柠檬汽水一类饮料，而非健康零食。",
+      "note": "more comparable to A than B 表更接近A而非B；具体产品的配方、含糖量不同。",
       "vocabs": [
         {
-          "word": "medication is coated",
-          "meaning": "药物带有包衣",
-          "example": "The label explains why the medication is coated."
+          "word": "beverages",
+          "meaning": "饮料",
+          "example": "The café serves hot beverages."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 307960,
-      "endMs": 310000,
-      "en": "antibiotics, there are regulations.",
-      "zh": "抗生素残留，各地有相应的监管规定。",
-      "note": "regulations 指规则和监管要求；限量、检测与执行因司法辖区而异，不等于零残留。",
+      "startMs": 417640,
+      "endMs": 422980,
+      "en": "And there's another thing to consider. Milk production has a significant impact on the global climate.",
+      "zh": "还有另一件事需要考虑。奶的生产对全球气候有显著影响。",
+      "note": "another thing to consider 是引出新评价维度的常见表达。",
       "vocabs": [
         {
-          "word": "there are regulations",
-          "meaning": "有相应的监管规定",
-          "example": "Before moving the archive, check whether there are regulations for storage."
+          "word": "significant impact",
+          "meaning": "显著影响",
+          "example": "Transport can have a significant impact on emissions."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 310000,
-      "endMs": 314740,
-      "en": "in many places setting limits for residues in food.",
-      "zh": "许多地方都有相关残留限量，但各地的标准和执法情况并不完全一样。",
-      "note": "residue 指生产或处理后残留在食品里的物质；具体限量要看当地规则。",
+      "startMs": 424160,
+      "endMs": 429080,
+      "en": "About 33% of cropland is used to feed grazing animals, including dairy cattle.",
+      "zh": "大约百分之三十三的农田被用于为放牧类动物提供饲料，其中包括奶牛。",
+      "note": "be used to do 表用于某目的；比例属于原视频中的历史统计。",
       "vocabs": [
         {
-          "word": "limits for residues",
-          "meaning": "残留限量",
-          "example": "The agency reviews limits for residues in food."
+          "word": "cropland",
+          "meaning": "耕地",
+          "example": "Cropland is used to grow crops."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 314740,
-      "endMs": 319700,
-      "en": "Where applicable, milk exceeding the legal limits cannot go on the shelf; testing and enforcement vary.",
-      "zh": "按照有相应限量的规定，超过标准的牛奶不能上架销售。",
-      "note": "on the shelf 在这里是超市货架的字面用法；是否符合标准与实际的监测、执法是不同问题。",
+      "startMs": 430040,
+      "endMs": 440920,
+      "en": "Even though the carbon footprint of dairy products has declined since 1990, dairy production is still responsible for 3% of all greenhouse gas emissions, even more than all airplanes combined.",
+      "zh": "尽管乳制品的碳足迹自1990年以来已有下降，当时乳制品生产仍占所有温室气体排放的百分之三，甚至超过所有飞机的总和。",
+      "note": "even though 引导让步；比例和飞机比较受原研究时间及系统边界限制。",
       "vocabs": [
         {
-          "word": "go on the shelf",
-          "meaning": "上架；进入零售销售环节",
-          "example": "The jars won't go on the shelf until the labels arrive."
+          "word": "carbon footprint",
+          "meaning": "碳足迹",
+          "example": "The company measures its carbon footprint."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 319700,
-      "endMs": 321939,
-      "en": "These limits are not a guarantee of zero residues or risks.",
-      "zh": "因此，不能仅从这段概述推断所有地方的产品状况都一样。",
-      "note": "a guarantee of 表示对某种结果作保证；残留量符合监管限量与完全没有残留不同。",
+      "startMs": 441960,
+      "endMs": 448020,
+      "en": "Milk is a huge industry, and sadly most of its production in factory farms causes incredible suffering.",
+      "zh": "乳业规模巨大，但遗憾的是，工厂化农场的大部分乳制品生产带来了难以置信的痛苦。",
+      "note": "sadly 表作者态度；factory farm 指集约化畜牧场。",
       "vocabs": [
         {
-          "word": "a guarantee of zero residues",
-          "meaning": "零残留的保证",
-          "example": "A clean-looking container is not a guarantee of zero residues."
+          "word": "suffering",
+          "meaning": "痛苦",
+          "example": "The charity aims to reduce suffering."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 321939,
-      "endMs": 326280,
-      "en": "Besides allergies and lactose intolerance, which are different conditions, other reported issues",
-      "zh": "除了牛奶过敏和乳糖不耐受这两种不同的情况，片中提到的其他可能影响，",
-      "note": "besides 表示把过敏以外的事也纳入讨论。食物过敏涉及免疫反应，乳糖不耐受与消化乳糖有关，两者不同。",
+      "startMs": 449260,
+      "endMs": 457220,
+      "en": "Cows are impregnated over and over, separated from their young shortly after birth, and slaughtered once their tortured bodies are not productive anymore.",
+      "zh": "奶牛反复受孕，在分娩后不久就与幼崽分开，一旦饱受折磨的身体不再具有生产力，就被宰杀。",
+      "note": "三个过去分词并列构成被动表达；此处是原视频动物福利批判。",
       "vocabs": [
         {
-          "word": "Besides allergies",
-          "meaning": "除了过敏之外",
-          "example": "Besides allergies, the sample questionnaire lists several other topics."
+          "word": "over and over",
+          "meaning": "反复地",
+          "example": "The experiment was repeated over and over."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 326280,
-      "endMs": 331100,
-      "en": "effects of milk are probably acne and general discomfort after drinking milk or eating",
-      "zh": "大概以痤疮和喝奶或吃",
-      "note": "general 在此是非特异的意思；“不适”不是疾病诊断，痤疮也不等于牛奶过敏。",
+      "startMs": 457220,
+      "endMs": 465060,
+      "en": "We can't ignore that much of the milk we consume stems from an industry that is basically torture and contributes to climate change.",
+      "zh": "我们不能忽视，我们消费的许多奶来自一个基本上是在折磨动物、并加剧气候变化的行业。",
+      "note": "stem from 表源于；原视频用强烈措辞表达动物福利和气候立场。",
       "vocabs": [
         {
-          "word": "general discomfort",
-          "meaning": "一般性不适；说不清部位的身体不舒服",
-          "example": "The fictional character describes general discomfort but gives no other details."
+          "word": "stems from",
+          "meaning": "源于",
+          "example": "The issue stems from poor planning."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 331100,
-      "endMs": 332100,
-      "en": "dairy products.",
-      "zh": "乳制品后的不适为人熟知。",
-      "note": "dairy 用作定语指用动物奶制成的；这条补全上文 eating 的宾语。",
+      "startMs": 465640,
+      "endMs": 467580,
+      "en": "What about plant-based milk?",
+      "zh": "那植物奶又如何呢？",
+      "note": "what about 用于转换话题；plant-based 指植物来源。",
       "vocabs": [
         {
-          "word": "dairy products",
-          "meaning": "乳制品",
-          "example": "The market lists dairy products in a separate section."
+          "word": "plant-based milk",
+          "meaning": "植物奶",
+          "example": "Plant-based milk comes in several varieties."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 332100,
-      "endMs": 334859,
-      "en": "The evidence for the effects is not equally strong.",
-      "zh": "这些影响值得区分来看，证据也因具体情况而异。",
-      "note": "effect 是结果或影响；这里承接几项性质不同的现象，并非每个饮用者都会出现同样的影响。",
+      "startMs": 468520,
+      "endMs": 474280,
+      "en": "In terms of protein levels and nutritional value, only soy milk can compare to cow milk.",
+      "zh": "就蛋白质含量和营养价值而言，只有豆奶能与牛奶相比较。",
+      "note": "in terms of 限定比较维度；具体产品营养组成和强化情况不同。",
       "vocabs": [
         {
-          "word": "the effects",
-          "meaning": "这些影响；这些效应",
-          "example": "The article describes the effects of a change in classroom lighting."
+          "word": "soy milk",
+          "meaning": "豆奶",
+          "example": "Soy milk is made from soybeans."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 334859,
-      "endMs": 339320,
-      "en": "For example, some observational studies associate skimmed milk with a higher rate of acne,",
-      "zh": "例如，有观察研究发现，脱脂牛奶的摄入与痤疮",
-      "note": "skimmed 表示把乳脂撇掉，常见于英式英语；原片援引的是观察性关联，不是证明脱脂奶导致痤疮。",
+      "startMs": 474720,
+      "endMs": 482660,
+      "en": "The others need to be artificially enriched to reach similar levels of vitamins and calcium. So they can be an alternative to milk.",
+      "zh": "其他植物奶需要人工强化，才能达到类似的维生素和钙水平，因此可以成为牛奶的替代品。",
+      "note": "enriched 指额外强化某些营养素；to reach 表目的。",
       "vocabs": [
         {
-          "word": "skimmed milk",
-          "meaning": "脱脂牛奶",
-          "example": "The café offers skimmed milk as one of several choices."
+          "word": "artificially enriched",
+          "meaning": "人工强化的",
+          "example": "Some foods are artificially enriched with vitamins."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 339320,
-      "endMs": 341359,
-      "en": "by 24% in one relative estimate. That finding is not proof that milk caused acne.",
-      "zh": "在统计上存在关联，片中所引的是约 24% 的相对差异。",
-      "note": "原片数字是特定研究关联的相对幅度，不是每个人风险都增加 24 个百分点，也不宜推广为普遍效果。",
+      "startMs": 484300,
+      "endMs": 486840,
+      "en": "And another option might be available soon.",
+      "zh": "还有另一种选择可能很快出现。",
+      "note": "might 表原视频当时的未来预期，而非当前市场可获得性。",
       "vocabs": [
         {
-          "word": "24%",
-          "meaning": "百分之二十四",
-          "example": "The survey recorded an increase of 24% compared with the previous year."
+          "word": "available",
+          "meaning": "可获得的",
+          "example": "The product may be available soon."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 341359,
-      "endMs": 345960,
-      "en": "Milk-protein allergy is found among children, but estimates vary by age, place and definition.",
-      "zh": "牛奶过敏多见于儿童。影片引用的一项德国资料提到，有一组儿童中的比例约为十八分之一，",
-      "note": "among 指分布于群体内；这个比率限于影片采用的样本与定义，不是德国所有儿童或全球儿童的固定患病率。",
+      "startMs": 486840,
+      "endMs": 496180,
+      "en": "Several startups have created non-animal milk that is nutritionally identical to dairy milk, for example through fermentation by gene-modified bacteria.",
+      "zh": "几家初创企业已经制造了营养上与动物乳相同的非动物来源奶，例如通过经基因改造的细菌发酵生产。",
+      "note": "non-animal milk 指不用饲养动物生产的奶类产品；nutritionally identical 是原视频对研发案例的描述。",
       "vocabs": [
         {
-          "word": "among children",
-          "meaning": "在儿童中；在儿童群体里",
-          "example": "The library surveyed reading preferences among children."
+          "word": "fermentation",
+          "meaning": "发酵",
+          "example": "Fermentation is used in food production."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 345960,
-      "endMs": 348000,
-      "en": "Figures for children in Germany, for example, depend on which population was studied.",
-      "zh": "不能把这个比例直接套到所有人身上。",
-      "note": "in 加地名表范围，原片用它限定统计资料；疾病发生率还可能随样本年龄、识别方式等改变。",
+      "startMs": 498340,
+      "endMs": 503920,
+      "en": "This lab-grown milk can even be turned into cheese, something that plant-based alternatives struggle with",
+      "zh": "这种实验室培养的奶甚至可以制成奶酪，而植物奶替代品很难做到这一点，",
+      "note": "something 同位指制作奶酪；struggle with 表做某事有困难。",
       "vocabs": [
         {
-          "word": "in Germany",
-          "meaning": "在德国",
-          "example": "The exhibit follows the history of printing in Germany."
+          "word": "struggle with",
+          "meaning": "难以应对",
+          "example": "The team struggled with the task."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 348000,
-      "endMs": 353280,
-      "en": "For many children these allergies improve or disappear as they grow older, but not for everyone.",
-      "zh": "许多孩子长大后，牛奶过敏会减轻或消失，但并不是所有孩子都会这样。",
-      "note": "as 表伴随发生的时间变化；tend to 表示通常倾向，不表示可以自行判断过敏已解除。",
+      "startMs": 503920,
+      "endMs": 509900,
+      "en": "because they lack casein and whey protein, the key ingredients that give dairy its taste and structure.",
+      "zh": "因为它们缺少酪蛋白和乳清蛋白，这些是赋予乳制品味道和结构的关键成分。",
+      "note": "casein 和 whey protein 是乳蛋白相关术语。",
       "vocabs": [
         {
-          "word": "as they grow older",
-          "meaning": "随着他们长大；随着年龄增长",
-          "example": "Some of the characters begin to understand the town better as they grow older."
+          "word": "casein",
+          "meaning": "酪蛋白",
+          "example": "Casein is a protein found in milk."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 353280,
-      "endMs": 356519,
-      "en": "Okay, is milk healthy then?",
-      "zh": "好，那么牛奶到底算不算健康食品呢？",
-      "note": "这里是引出下一段营养讨论的概括性问题，不能只靠一个 yes 或 no 回答所有人、年龄和食物形态。",
+      "startMs": 511020,
+      "endMs": 513880,
+      "en": "The environmental impact is a different story though.",
+      "zh": "不过，环境影响是另一回事。",
+      "note": "a different story 表情况不同；though 句末转折。",
       "vocabs": [
         {
-          "word": "is milk healthy",
-          "meaning": "牛奶健康吗；喝牛奶是否有益健康",
-          "example": "The article begins by asking, “Is milk healthy?”"
+          "word": "a different story",
+          "meaning": "另一回事；情况不同",
+          "example": "Cost is a different story."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 356519,
-      "endMs": 361519,
-      "en": "Milk can be nutrient-dense no matter if it comes from humans, cows, sheep, goats or camels, but these are not interchangeable",
-      "zh": "母乳与牛奶、羊奶、骆驼奶等动物乳都含有多种营养，不过用途和适用年龄不同。它们各自可算营养较密集的",
-      "note": "no matter if 引出来源不同仍成立的概括；不能由营养丰富推导母乳和动物乳在婴儿喂养中可彼此替代。",
+      "startMs": 514680,
+      "endMs": 523800,
+      "en": "Many milk alternatives use significantly less energy, land and less water to produce, so they have a much lower environmental impact than animal milk.",
+      "zh": "许多奶类替代品的生产显著减少能源、土地和用水需求，因此它们对环境的影响比动物奶小得多。",
+      "note": "比较时原作者使用 many 而非 all，具体影响取决于产品、产地和评估方式。",
       "vocabs": [
         {
-          "word": "no matter if it comes from",
-          "meaning": "无论它来自哪里；不管来自何处",
-          "example": "The paper is recycled no matter if it comes from the office or the classroom."
+          "word": "environmental impact",
+          "meaning": "环境影响",
+          "example": "The study compared environmental impact."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 361519,
-      "endMs": 362519,
-      "en": "foods, especially for infants.",
-      "zh": "食物。",
-      "note": "单独的 food 承接上一条的 a nutrient-dense，构成“营养密集的食物”；密度高不等于能包办完整饮食。",
+      "startMs": 524200,
+      "endMs": 531060,
+      "en": "If you want to have the lowest possible negative impact on the planet, the best choice is whatever milk alternative is regional.",
+      "zh": "如果你想让自己对地球的负面影响尽可能小，最好的选择就是当地生产的奶类替代品。",
+      "note": "whatever 表无论哪一种；这是原作者的环境选择建议，实际影响还取决于具体生产及运输。",
       "vocabs": [
         {
-          "word": "food",
-          "meaning": "食物；食品",
-          "example": "The hikers carried enough food for the afternoon."
+          "word": "regional",
+          "meaning": "地区的；本地的",
+          "example": "The store sells regional products."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 362519,
-      "endMs": 369039,
-      "en": "Milk can provide macronutrients and many micronutrients as part of a varied diet.",
-      "zh": "这些乳类含有多种宏量和微量营养素。在一些",
-      "note": "micronutrient 指通常所需量较少的营养素，比如某些维生素和矿物质，并非不重要；营养构成随乳类和加工方式而异。",
+      "startMs": 533080,
+      "endMs": 542120,
+      "en": "As with almost any topic, milk is complicated. It's not harmful for the majority of the population, and it's crucial for many people around the world.",
+      "zh": "与几乎任何话题一样，奶的问题很复杂。它对大多数人口并非有害，而且对世界上许多人至关重要。",
+      "note": "as with 表与……一样；属于视频作者针对总体人口的概括，不是个人过敏或其他风险判断。",
       "vocabs": [
         {
-          "word": "many micronutrients",
-          "meaning": "多种微量营养素",
-          "example": "The chart groups many micronutrients by type."
+          "word": "crucial",
+          "meaning": "至关重要的",
+          "example": "Water is crucial for life."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 369039,
-      "endMs": 373560,
-      "en": "Where people struggle to get enough calories, dairy can add nutrients if age-appropriate and tolerated.",
-      "zh": "人们难以获得足够热量的地区，合适的乳类食品能作为多样化饮食的一部分补充营养，",
-      "note": "struggle to do 表示费力或难以做到某事；这里是营养不足情境，不是把热量多少当作唯一营养指标。",
+      "startMs": 542120,
+      "endMs": 548100,
+      "en": "It's good, nutritious food, but also harmful to the planet and causes a lot of suffering.",
+      "zh": "它是良好而有营养的食物，但同时也会伤害地球，并造成许多痛苦。",
+      "note": "but also 表对照，概括营养、环境、动物福利三方面。",
       "vocabs": [
         {
-          "word": "struggle to get enough calories",
-          "meaning": "难以获得足够热量",
-          "example": "The story follows travelers who struggle to get enough calories during winter."
+          "word": "harmful",
+          "meaning": "有害的",
+          "example": "Excessive waste can be harmful."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 373560,
-      "endMs": 376359,
-      "en": "This is not a blanket claim about child mortality. Under one year, animal milk and plant drinks should not replace breast milk or infant formula.",
-      "zh": "但不能据此说牛奶本身就能降低婴儿死亡率。",
-      "note": "child mortality 是群体统计概念。需把婴儿母乳喂养与饮用动物乳区分开；这里不把后者归因为死亡率下降。",
-      "vocabs": [
-        {
-          "word": "child mortality",
-          "meaning": "儿童死亡率",
-          "example": "The study compares child mortality across several historical periods."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 376359,
-      "endMs": 380359,
-      "en": "In general, pasteurized milk can fit into many diets if it is well tolerated,",
-      "zh": "对饮食总体充足的人来说，按片中的概括，如果没有牛奶过敏或乳糖",
-      "note": "这个短语限制判断，表示常见情况而非通则；也不能把一个国家的收入水平直接当作个人营养状况。",
-      "vocabs": [
-        {
-          "word": "in general",
-          "meaning": "总体上；一般来说",
-          "example": "In general, the town's shops close early on Sundays."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 380359,
-      "endMs": 383359,
-      "en": "but if you are allergic or intolerant to it, these are different conditions.",
-      "zh": "不耐受，牛奶可以是饮食的一部分。",
-      "note": "allergic 常用 to；intolerant 在这里指不能耐受。成年人或较大儿童的说法不能外推为一岁以下婴儿可用牛奶代替母乳或配方。",
-      "vocabs": [
-        {
-          "word": "allergic or intolerant to it",
-          "meaning": "对它过敏或不耐受",
-          "example": "The passage distinguishes being allergic or intolerant to it."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 383359,
-      "endMs": 387120,
-      "en": "Milk can provide large amounts of calcium when it is age appropriate, and",
-      "zh": "对较大儿童而言，牛奶可以提供不少钙；对",
-      "note": "calcium 作营养素通常不可数，故用 amounts of；这是食物来源说明，不代表年龄不同的孩子需要同样的乳量。",
-      "vocabs": [
-        {
-          "word": "large amounts of calcium",
-          "meaning": "较多的钙；大量的钙",
-          "example": "The nutrition chart lists foods that contain large amounts of calcium."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 387120,
-      "endMs": 392460,
-      "en": "vegetarians it's a good source of vitamin B12 and B vitamins in general.",
-      "zh": "吃乳制品的素食者来说，它也是维生素 B₁₂ 及某些其他 B 族维生素的来源。",
-      "note": "source of 后接受提供的物质；这里说能提供部分营养，不表示单靠牛奶能满足所有需要。",
-      "vocabs": [
-        {
-          "word": "a good source of",
-          "meaning": "……的良好来源",
-          "example": "The small archive is a good source of local photographs."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 392460,
-      "endMs": 396500,
-      "en": "This does not mean there are not other alternatives with the same effect.",
-      "zh": "不过，其他食物也能提供相应的营养。",
-      "note": "alternative 表示可选用的另一个办法；“能替代”指相关营养，不保证所有营养成分或用途完全相同。",
-      "vocabs": [
-        {
-          "word": "other alternatives",
-          "meaning": "其他可替代的选择",
-          "example": "The team considered other alternatives before renting the hall."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 396500,
-      "endMs": 400219,
-      "en": "You do not need to drink milk to be healthy.",
-      "zh": "不一定要喝牛奶，才能保持健康。",
-      "note": "to 指目的；这里不是给个人开菜单，而是说明牛奶并非健康饮食必不可少的唯一途径。",
-      "vocabs": [
-        {
-          "word": "to be healthy",
-          "meaning": "要保持健康；为了健康",
-          "example": "The book asks what it means to be healthy."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 400219,
-      "endMs": 404019,
-      "en": "Milk is also definitely not a substitute for water.",
-      "zh": "牛奶也不是用来全面取代饮用水的。",
-      "note": "a substitute for 表示用于替代某物；这里指不能把牛奶当成唯一或全面的水替代品，并非说它完全不含水分。",
-      "vocabs": [
-        {
-          "word": "a substitute for water",
-          "meaning": "水的替代品",
-          "example": "The label says the drink is not intended as a substitute for water."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 404019,
-      "endMs": 408260,
-      "en": "Milk is power food and the additional calories from drinking a lot of it on a regular basis",
-      "zh": "牛奶能提供热量；如果长期大量饮用，额外增加的热量",
-      "note": "additional 指在已有摄入之外增加；on a regular basis 是“经常、长期规律地”。",
-      "vocabs": [
-        {
-          "word": "the additional calories",
-          "meaning": "额外摄入的热量",
-          "example": "The chart shows the additional calories in the two larger servings."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 408260,
-      "endMs": 411579,
-      "en": "can contribute to being overweight.",
-      "zh": "也可能影响体重。",
-      "note": "contribute to 是参与造成某结果，不等于体重变化由一种食物决定；can 也不是对个人结果的预告。",
-      "vocabs": [
-        {
-          "word": "can contribute to",
-          "meaning": "可能促成；可能是……的因素之一",
-          "example": "Small changes can contribute to a calmer morning."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 411579,
-      "endMs": 415740,
-      "en": "Flavored milk or chocolate milk can contain substantial added sugars,",
-      "zh": "特别是添加糖较多的调味奶或巧克力奶，在糖分或热量上可能更像柠檬汽水这类饮品，",
-      "note": "flavored 表示加了某种风味；产品的添加糖和热量差异很大，不能把所有调味奶和汽水视为同一种营养组成。",
-      "vocabs": [
-        {
-          "word": "flavored milk or chocolate milk",
-          "meaning": "调味奶或巧克力奶",
-          "example": "The old menu listed flavored milk or chocolate milk as optional drinks."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 415740,
-      "endMs": 417819,
-      "en": "so whether it makes sense as a healthy snack depends on the product and portion.",
-      "zh": "不能只凭“奶”这个名字，就把它当成健康零食。",
-      "note": "snack 通常指正餐之间吃的点心；原片的比较针对某些含糖产品，不评价选择这些产品的人。",
-      "vocabs": [
-        {
-          "word": "a healthy snack",
-          "meaning": "健康的点心；健康零食",
-          "example": "The activity sheet asks students to describe a healthy snack in their own words."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 417819,
-      "endMs": 420019,
-      "en": "And there's another thing to consider.",
-      "zh": "还有一件事也值得考虑。",
-      "note": "不定式 to consider 作后置修饰语；旁白借此从营养转入环境影响。",
-      "vocabs": [
-        {
-          "word": "another thing to consider",
-          "meaning": "另一件要考虑的事",
-          "example": "There is another thing to consider before we choose a venue."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 420019,
-      "endMs": 424420,
-      "en": "Milk production has a significant impact on the global climate.",
-      "zh": "乳品生产也是影响全球气候的一项因素。",
-      "note": "significant 在这里表示影响不可忽略，不是宣称某个统计显著性；具体规模取决于年份、地区与生命周期核算边界。",
-      "vocabs": [
-        {
-          "word": "a significant impact on",
-          "meaning": "对……有明显影响",
-          "example": "Public transport has a significant impact on attendance at the festival."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 424460,
-      "endMs": 430140,
-      "en": "Feeding grazing animals, including dairy cattle, takes up a substantial share of cropland.",
-      "zh": "按影片当时所引口径，约三分之一的耕地用于给包括奶牛在内的食草家畜生产饲料。",
-      "note": "including 引入集合中的一个例子；比例的分母是耕地，而不是所有陆地，相关饲料用途也不只针对奶牛。",
-      "vocabs": [
-        {
-          "word": "including dairy cattle",
-          "meaning": "包括奶牛在内",
-          "example": "The guide discusses several farm animals, including dairy cattle."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 430140,
-      "endMs": 434260,
-      "en": "Even where the carbon footprint of dairy products per unit has declined since 1990, dairy",
-      "zh": "尽管影片提到，1990 年以来乳制品的单位产品碳足迹有所降低，",
-      "note": "since 引出起点，配合现在完成时；单位产品的强度下降不能推出行业全球排放总量也下降。",
-      "vocabs": [
-        {
-          "word": "has declined since 1990",
-          "meaning": "自 1990 年以来有所下降",
-          "example": "The number on the chart has declined since 1990."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 434260,
-      "endMs": 439300,
-      "en": "production still accounts for a share of all greenhouse gas emissions. Estimates differ by year and boundary,",
-      "zh": "在片中所引的历史估计里，乳品生产仍约占全球温室气体排放的 3%。",
-      "note": "greenhouse gas emissions 在这类生命周期比较中通常用二氧化碳当量计；3% 对应当时引用的数据与生产范围。",
-      "vocabs": [
-        {
-          "word": "all greenhouse gas emissions",
-          "meaning": "全部温室气体排放",
-          "example": "The inventory aims to include all greenhouse gas emissions within its stated scope."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 439300,
-      "endMs": 442180,
-      "en": "so comparing it with all aeroplanes combined requires consistent accounting.",
-      "zh": "影片用航空作对照来说明规模，但不同资料的年份和排放范围不统一时，不能直接排大小。",
-      "note": "combined 放在名词后表示合计；乳品生命周期排放与航空直接排放不是相同边界，不宜直接比较。",
-      "vocabs": [
-        {
-          "word": "all aeroplanes combined",
-          "meaning": "所有飞机合起来；航空业合计",
-          "example": "The museum chart shows all aeroplanes combined in one category."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 442180,
-      "endMs": 447020,
-      "en": "Milk is a huge industry, and the film raises serious animal-welfare concerns in intensive production,",
-      "zh": "乳业规模很大，影片也对部分集约化养殖中的动物福利表示担忧。",
-      "note": "huge 在这里强调规模；旁白提出的是某些常见生产做法的福利问题，并不能一概而论所有牧场。",
-      "vocabs": [
-        {
-          "word": "a huge industry",
-          "meaning": "一个规模庞大的行业",
-          "example": "The documentary describes publishing as a huge industry."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 447020,
-      "endMs": 449900,
-      "en": "and the film describes some practices as causing incredible suffering. Conditions vary by farm.",
-      "zh": "按旁白的说法，这些做法可能给动物造成严重痛苦。",
-      "note": "incredible 在这里是程度强调，不是“不可信”；这条记录旁白的动物福利评价，不扩写具体伤害。",
-      "vocabs": [
-        {
-          "word": "incredible suffering",
-          "meaning": "难以忽视的痛苦；严重痛苦",
-          "example": "The novel conveys incredible suffering without describing every event."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 449900,
-      "endMs": 453539,
-      "en": "In some dairy systems, cows are bred repeatedly and separated from their young shortly after",
-      "zh": "影片举的例子包括部分集约化牧场反复安排繁殖，以及小牛出生后不久就与母牛分开，",
-      "note": "be separated from 是“与……分离”的被动结构，young 指幼崽；不同地区和系统的具体做法有差异。",
-      "vocabs": [
-        {
-          "word": "separated from their young",
-          "meaning": "与幼崽分开",
-          "example": "In the fable, the birds become separated from their young during a storm."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 453539,
-      "endMs": 458179,
-      "en": "birth. Many cows then leave the herd once they are not productive anymore.",
-      "zh": "并在产奶效率下降后淘汰奶牛。",
-      "note": "not … anymore 表示某个状态不再维持；这里是在概括片中批评的生产决定，不表示这一处理发生在所有牧场。",
-      "vocabs": [
-        {
-          "word": "not productive anymore",
-          "meaning": "不再具备生产效率；产出水平下降",
-          "example": "The report explains why the old machinery was not productive anymore."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 458179,
-      "endMs": 461939,
-      "en": "We can't ignore that much of the milk we consume stems from an industry that is",
-      "zh": "按作者的看法，我们不该忽视自己喝的许多牛奶来自这样一个行业，",
-      "note": "stem from 表示追溯来源；“许多”是片中对生产体系的概括，不是对每一盒奶的调查结论。",
-      "vocabs": [
-        {
-          "word": "stems from an industry",
-          "meaning": "源自某个行业",
-          "example": "The income stems from an industry that has changed greatly."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 461939,
-      "endMs": 464979,
-      "en": "raises animal-welfare concerns and contributes to climate change.",
-      "zh": "其中一些生产做法带来动物福利问题，也会对气候变化产生影响。",
-      "note": "contribute to 说明是若干因素中的一个，不等于唯一原因；这里与旁白所说的动物福利评价是两项不同的考虑。",
-      "vocabs": [
-        {
-          "word": "contributes to climate change",
-          "meaning": "会加剧气候变化；是气候变化的因素之一",
-          "example": "The film asks how each sector contributes to climate change."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 465000,
-      "endMs": 471640,
-      "en": "What about plant-based milk? In terms of protein levels and nutritional value,",
-      "zh": "那植物奶呢？如果从蛋白质含量和营养价值来看，",
-      "note": "in terms of 限定比较的角度；蛋白质只是一个指标，不能代表整体营养。",
-      "vocabs": [
-        {
-          "word": "In terms of protein levels",
-          "meaning": "从蛋白质含量来看",
-          "example": "In terms of protein levels, the two products look similar on the label."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 471640,
-      "endMs": 476880,
-      "en": "a fortified soy drink can compare to cow milk in some nutrients, although products vary.",
-      "zh": "豆奶的蛋白质含量往往和牛奶相近。其他植物奶也可能通过营养强化，",
-      "note": "compare to 在此表示达到相近水平；豆奶常有相近的蛋白质含量，但并非唯一可能，产品配方各异。",
-      "vocabs": [
-        {
-          "word": "can compare to cow milk",
-          "meaning": "能与牛奶相比较",
-          "example": "Some fortified drinks can compare to cow milk on a single nutrient."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 476880,
-      "endMs": 482600,
-      "en": "A drink marketed as an alternative to milk may need added vitamins and calcium. Check the label.",
-      "zh": "达到相近的维生素和钙含量，成为牛奶的替代选择。",
-      "note": "alternative to 后接被替代的对象；营养强化程度因产品而异，可从标签区分钙、维生素、蛋白质和糖含量。美国 FDA 提醒看标签上的蛋白质、钙、维生素 D 和添加糖；不同植物饮品并不等价。",
-      "vocabs": [
-        {
-          "word": "an alternative to milk",
-          "meaning": "牛奶的替代品",
-          "example": "The recipe gives oat drink as an alternative to milk."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 482600,
-      "endMs": 489719,
-      "en": "Another option might be available: some companies make dairy proteins without keeping cattle,",
-      "zh": "影片制作时，还有另一种选择可能很快出现：几家初创企业已经在开发",
-      "note": "might 表示可能；soon 以影片发布时为参照，不表示某种产品现在可以买到。",
-      "vocabs": [
-        {
-          "word": "another option might be available",
-          "meaning": "也许会出现另一种选择",
-          "example": "Another option might be available if the room is booked."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 489719,
-      "endMs": 494800,
-      "en": "for example through fermentation. That does not make a finished drink nutritionally identical to dairy milk.",
-      "zh": "不直接来自动物的乳类产品，有些可借助精密发酵获得乳蛋白。",
-      "note": "through 引出方式；这里仅指食品生产的概念，含某些乳蛋白不等于整体营养成分和牛奶一致。",
-      "vocabs": [
-        {
-          "word": "through fermentation",
-          "meaning": "通过发酵",
-          "example": "The lesson discusses how some food ingredients are made through fermentation."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 494800,
-      "endMs": 501200,
-      "en": "Some of these ingredients can be turned into cheese or cheese-like foods,",
-      "zh": "其中一些原料甚至可以用来制作奶酪。",
-      "note": "turn A into B 的被动形式是 A is turned into B；若成品含乳蛋白，仍可能给乳蛋白过敏者带来风险。",
-      "vocabs": [
-        {
-          "word": "be turned into cheese",
-          "meaning": "被制成奶酪",
-          "example": "In the story, the milk will be turned into cheese before the fair."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 501200,
-      "endMs": 506560,
-      "en": "and milk proteins such as casein and whey protein can influence whether they behave like dairy.",
-      "zh": "有些植物基替代品较难做出类似效果，因为不含酪蛋白或乳清蛋白。",
-      "note": "casein 和 whey protein 是乳蛋白的例子；struggle with 此处说的是仿制某些特性，并不是所有植物奶酪都无法形成质地。",
-      "vocabs": [
-        {
-          "word": "casein and whey protein",
-          "meaning": "酪蛋白和乳清蛋白",
-          "example": "The glossary gives separate entries for casein and whey protein."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 506560,
-      "endMs": 509960,
-      "en": "They help give dairy its taste and structure, and may still cause reactions in people with a milk allergy.",
-      "zh": "这些乳蛋白有助于形成乳制品的风味和质地。",
-      "note": "give A B 表示赋予 A 某种属性；structure 在食品语境可译成质地或组织结构，风味也受其他成分影响。",
-      "vocabs": [
-        {
-          "word": "give dairy its taste and structure",
-          "meaning": "赋予乳制品其风味和质地",
-          "example": "The exhibit explains how different ingredients give dairy its taste and structure."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 509960,
-      "endMs": 516519,
-      "en": "The environmental impact is a different story though. Many milk alternatives use",
-      "zh": "但谈到环境影响，情况就不一样了。许多植物奶在生产中",
-      "note": "a different story 常用于改变比较维度；这里从营养和食品特性转到环境影响。",
-      "vocabs": [
-        {
-          "word": "a different story",
-          "meaning": "另一回事；情况不同",
-          "example": "The price looks similar, but maintenance is a different story."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 516519,
-      "endMs": 521439,
-      "en": "significantly less land on average, though water use varies, and",
-      "zh": "平均需要更少的土地，温室气体排放也通常较低；耗水量则会随作物和产地变化。",
-      "note": "significantly 加强比较级 less；原片一并概括的几项资源和排放指标不一定同步变化，水尤其要看产地。",
-      "vocabs": [
-        {
-          "word": "significantly less",
-          "meaning": "明显更少",
-          "example": "The revised layout uses significantly less paper."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 521439,
-      "endMs": 525719,
-      "en": "often have lower environmental impact, depending on the product and supply chain.",
-      "zh": "因此，许多植物奶的总体环境影响低于动物奶。如果要追求尽可能",
-      "note": "environmental impact 涵盖多个指标；lower 不是每项都更低，也不意味着每种植物奶都胜过所有动物奶。",
-      "vocabs": [
-        {
-          "word": "lower environmental impact",
-          "meaning": "较低的环境影响",
-          "example": "The report compares two designs to see which has a lower environmental impact."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 525719,
-      "endMs": 531120,
-      "en": "A regional option does not automatically have the least negative impact on the planet; consider the full life cycle.",
-      "zh": "低的环境影响，原片偏向选择本地的植物奶，不过还得看从生产到运输的全过程。",
-      "note": "impact on 引出受到影响的对象；regional 只描述产地，不能单凭本地认定全生命周期影响最低。",
-      "vocabs": [
-        {
-          "word": "negative impact on the planet",
-          "meaning": "对地球的不利影响",
-          "example": "The class discussed ways to reduce the negative impact on the planet."
-        }
-      ]
-    },
-    {
-      "id": 115,
-      "startMs": 531120,
-      "endMs": 539039,
-      "en": "As with almost any topic, milk is complicated. For the majority of people, the choice depends on diet and tolerance.",
-      "zh": "和大多数话题一样，牛奶的问题也不简单。旁白认为，对多数人而言，牛奶并不",
-      "note": "majority 指过半数；原片所作群体概括不是对过敏、不耐受等个体状况的判断。",
-      "vocabs": [
-        {
-          "word": "for the majority of",
-          "meaning": "对大多数……而言",
-          "example": "For the majority of visitors, the first tour will be easiest to attend."
-        }
-      ]
-    },
-    {
-      "id": 116,
-      "startMs": 539039,
-      "endMs": 543319,
-      "en": "It can be crucial for many people who need accessible sources of nutrients.",
-      "zh": "有害，对世界上许多人来说，它还是重要的食物。它可以是",
-      "note": "crucial 形容作用很重要；这里反映原片对部分人群的概括，不等于对每个人都不可替代。",
-      "vocabs": [
-        {
-          "word": "crucial for many people",
-          "meaning": "对许多人很重要",
-          "example": "Reliable bus service is crucial for many people in the valley."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 543319,
-      "endMs": 548000,
-      "en": "It can be nutritious food, but production also raises environmental and animal-welfare concerns.",
-      "zh": "有营养的食物，但按旁白的总结，生产也会带来环境代价和动物苦难。",
-      "note": "nutritious 说明能提供养分；but also 把营养和外部代价并列，不是在对个人发出饮食指令。",
-      "vocabs": [
-        {
-          "word": "nutritious food",
-          "meaning": "有营养的食物",
-          "example": "The kitchen aims to serve nutritious food at an affordable price."
-        }
-      ]
-    },
-    {
-      "id": 118,
-      "startMs": 548000,
-      "endMs": 553400,
+      "startMs": 548600,
+      "endMs": 553480,
       "en": "We need to decide as a society how we want to deal with these facts.",
-      "zh": "旁白认为，我们需要作为一个社会决定怎样面对这些事实。",
-      "note": "deal with 可表示处理或应对；as a society 强调作者想发起集体讨论，不是在给出个人行动处方。",
+      "zh": "我们需要作为一个社会，共同决定如何面对这些事实。",
+      "note": "as a society 表从整体社会角度；how 引导 decide 的宾语从句。",
       "vocabs": [
         {
-          "word": "how we want to deal with these facts",
-          "meaning": "我们想怎样面对这些事实",
-          "example": "The committee needs to decide how we want to deal with these facts."
+          "word": "deal with",
+          "meaning": "处理；应对",
+          "example": "We must deal with the problem together."
         }
       ]
     }
