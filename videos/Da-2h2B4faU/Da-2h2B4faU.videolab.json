@@ -6,1336 +6,1246 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 4000,
+      "startMs": 1420,
+      "endMs": 3780,
       "en": "What is the true nature of the universe?",
-      "zh": "宇宙的本质究竟是什么？",
-      "note": "the nature of 不一定指大自然，也可指某事物的根本性质。",
+      "zh": "宇宙的真正本质是什么？",
+      "note": "true nature 表示根本性质；开场提出物理哲学问题。",
       "vocabs": [
         {
-          "word": "the true nature of the universe",
-          "meaning": "宇宙的真实本质",
-          "example": "The interview revealed the true nature of the disagreement."
+          "word": "true nature",
+          "meaning": "真正本质",
+          "example": "The investigation seeks the true nature of the phenomenon."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 4000,
-      "endMs": 9000,
+      "startMs": 4720,
+      "endMs": 8640,
       "en": "To answer this question, humans come up with stories to describe the world.",
-      "zh": "为了回答这个问题，人类想出了一个个解释世界的故事。",
-      "note": "come up with 指主动想出点子、解释或方案；这里 stories 比喻人类提出的解释，并非一定是虚构。",
+      "zh": "为了回答这个问题，人类创造出描述世界的故事。",
+      "note": "stories 为科学理论与模型的比喻，不表示科学只靠虚构。",
       "vocabs": [
         {
-          "word": "come up with stories",
-          "meaning": "想出故事",
-          "example": "The children came up with stories for their handmade puppets."
+          "word": "come up with",
+          "meaning": "想出；提出",
+          "example": "We need to come up with an explanation."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 14000,
+      "startMs": 9840,
+      "endMs": 13660,
       "en": "We test our stories and learn what to keep and what to throw away.",
-      "zh": "我们检验这些故事，看看哪些该留下，哪些该舍弃。",
-      "note": "what to 加动词原形能作 learn 的宾语；两个结构并列，突出取舍。",
+      "zh": "我们检验这些故事，并了解哪些应该保留，哪些应该舍弃。",
+      "note": "并列 what + 不定式 描述理论筛选。",
       "vocabs": [
         {
-          "word": "what to keep and what to throw away",
-          "meaning": "什么该留，什么该扔",
-          "example": "When I moved, I had to decide what to keep and what to throw away."
+          "word": "throw away",
+          "meaning": "舍弃",
+          "example": "Don't throw away useful notes."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 14000,
-      "endMs": 19000,
+      "startMs": 14620,
+      "endMs": 18860,
       "en": "But the more we learn, the more complicated and weird our stories become.",
-      "zh": "可我们懂得越多，这些故事就越复杂、越古怪。",
-      "note": "the more …, the more … 是关联比较结构；第一个分句给出同步变化的条件。",
+      "zh": "但了解得越多，我们讲出的故事就越复杂、越古怪。",
+      "note": "the more...the more... 表示关联变化。",
       "vocabs": [
         {
-          "word": "the more we learn",
-          "meaning": "我们懂得越多",
-          "example": "The more we learn about the archive, the more questions we have."
+          "word": "complicated",
+          "meaning": "复杂的",
+          "example": "The problem became complicated."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 19000,
-      "endMs": 25000,
+      "startMs": 19560,
+      "endMs": 24460,
       "en": "Some of them so much so that it's really hard to know what they're actually about.",
-      "zh": "有些复杂古怪到了难以弄懂究竟在讲什么的程度。",
-      "note": "so much so 承接上句的形容词，不必重复前述性质；that 后引出其结果。",
+      "zh": "其中有些复杂到让人很难弄清楚它们实际上究竟是在讲什么。",
+      "note": "so much so that 为程度与结果表达。",
       "vocabs": [
         {
           "word": "so much so that",
           "meaning": "到了……的程度",
-          "example": "The café was popular, so much so that people lined up outside before it opened."
+          "example": "It was cold, so much so that the pond froze."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 25000,
-      "endMs": 32000,
+      "startMs": 24860,
+      "endMs": 31980,
       "en": "Like string theory, a famous, controversial and often misunderstood story about the nature of everything.",
-      "zh": "比如弦理论，这个试图解释万物本质的故事，名声很大、争议不少，也常被误解。",
-      "note": "过去分词 misunderstood 有被动含义；often 修饰被误解的频率。 此为带科学注释的英语学习版，并非逐字字幕。",
+      "zh": "比如弦理论，一个著名、有争议且经常被误解的关于万物本质的故事。",
+      "note": "同位语介绍弦理论；controversial 表示存在争论。",
       "vocabs": [
         {
-          "word": "often misunderstood",
-          "meaning": "常被误解的",
-          "example": "The phrase is often misunderstood outside its original context."
+          "word": "controversial",
+          "meaning": "有争议的",
+          "example": "The proposal remains controversial."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 32000,
-      "endMs": 38000,
-      "en": "Why did we come up with it and is it correct or just an idea we should chuck out?",
-      "zh": "我们为什么会提出它？它是对的，还是个该扔掉的点子？",
-      "note": "chuck out 比 discard 口语，可指扔掉物品，也可指放弃点子。",
+      "startMs": 32900,
+      "endMs": 37840,
+      "en": "Why did we come up with it, and is it correct, or just an idea we should chuck out?",
+      "zh": "我们为什么提出这个理论？它正确吗？还是应该把它丢掉的一个想法？",
+      "note": "chuck out 是口语，意为扔掉或舍弃。",
       "vocabs": [
         {
           "word": "chuck out",
-          "meaning": "扔掉；抛弃",
-          "example": "Let's chuck out that old draft and start again."
+          "meaning": "丢掉；舍弃",
+          "example": "We need to chuck out the old boxes."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 47000,
-      "endMs": 52000,
+      "startMs": 47200,
+      "endMs": 52100,
       "en": "To understand the true nature of reality, we looked at things up close and were amazed.",
-      "zh": "为了弄清现实的本质，我们凑近了观察，结果大吃一惊。",
-      "note": "up close 作状语，表示在近距离观察，不只是向前走。",
+      "zh": "为了了解现实的真正本质，我们近距离观察事物，并感到惊叹。",
+      "note": "up close 意为近距离。",
       "vocabs": [
         {
-          "word": "looked at things up close",
-          "meaning": "凑近观察事物",
-          "example": "We looked at the tilework up close and noticed the uneven edges."
+          "word": "up close",
+          "meaning": "近距离地",
+          "example": "The exhibit lets visitors see the object up close."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 52000,
-      "endMs": 58000,
+      "startMs": 53080,
+      "endMs": 58660,
       "en": "Wondrous landscapes in the dust, zoos of bizarre creatures, complex protein robots.",
-      "zh": "尘埃里有奇妙的景观，还有形形色色的怪异生物，以及复杂的蛋白质机器。",
-      "note": "bizarre 比 unusual 语气强；zoos 在这串短语中是数量和多样性的比喻。",
+      "zh": "尘土中的奇妙景观、各种古怪生物组成的动物园、复杂的蛋白质机器人。",
+      "note": "蛋白质机器人为拟人化分子机器比喻；列举微观世界景观。",
       "vocabs": [
         {
-          "word": "bizarre creatures",
-          "meaning": "古怪的生物",
-          "example": "The illustrator filled the margins with bizarre creatures."
+          "word": "bizarre",
+          "meaning": "奇异的",
+          "example": "The painting showed bizarre shapes."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 58000,
-      "endMs": 65000,
-      "en": "All of them made from structures of molecules made up of countless, even smaller things, atoms.",
-      "zh": "这些都由分子结构构成，而分子又由无数更小的东西组成，也就是原子。",
-      "note": "be made up of 强调组成都有哪些；这里层层嵌套，把分子和原子两个层级分开。",
+      "startMs": 58960,
+      "endMs": 64620,
+      "en": "All of them made from structures of molecules made up of countless even smaller things, atoms.",
+      "zh": "它们全部由分子结构构成，而分子又由无数更小的事物，也就是原子组成。",
+      "note": "made up of 表示组成；分词结构连接不同物质尺度。",
       "vocabs": [
         {
-          "word": "made up of",
-          "meaning": "由……组成",
-          "example": "The committee is made up of volunteers from six neighborhoods."
+          "word": "molecules",
+          "meaning": "分子",
+          "example": "Molecules consist of atoms."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 65000,
-      "endMs": 70000,
-      "en": "Atoms turned out to have smaller constituents.",
-      "zh": "后来发现，原子内部还有更小的组成部分。",
-      "note": "turn out to 表示后来得知的结果；have 引出此前还不清楚的性质。",
+      "startMs": 65760,
+      "endMs": 75140,
+      "en": "We thought they were the final layer of reality until we smashed them together really hard and discovered things that can't be divided anymore, elementary particles.",
+      "zh": "我们曾以为原子是现实的最后一层，直到我们使它们猛烈碰撞，并发现目前视为无法继续分割的事物：基本粒子。",
+      "note": "elementary particles 指现有理论中的基本粒子；不可再分是原片科学模型的表述。",
       "vocabs": [
         {
-          "word": "turned out to have",
-          "meaning": "后来发现有……",
-          "example": "The secondhand desk turned out to have a hidden drawer."
+          "word": "elementary particles",
+          "meaning": "基本粒子",
+          "example": "Physics studies elementary particles."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 70000,
-      "endMs": 75000,
-      "en": "Some of those constituents are described as elementary because no internal structure has been detected.",
-      "zh": "其中一些被称为基本粒子，因为迄今没有探测到它们具有内部结构。",
-      "note": "现在完成时的被动式汇报至今的观测结果，不等同于断言以后也不可能发现。",
+      "startMs": 76180,
+      "endMs": 80440,
+      "en": "But now we had a problem. They're so small that we could no longer look at them.",
+      "zh": "但现在我们遇到一个问题：它们太小了，以至于我们无法再直接观察到它们。",
+      "note": "so...that...表示程度与结果。",
       "vocabs": [
         {
-          "word": "no internal structure has been detected",
-          "meaning": "未探测到内部结构",
-          "example": "No internal structure has been detected in the blurry scan."
+          "word": "no longer",
+          "meaning": "不再",
+          "example": "The old method is no longer available."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 75000,
-      "endMs": 80000,
-      "en": "But these particles are far too small to resolve with an ordinary optical image.",
-      "zh": "但这些粒子实在太小，普通的光学图像根本分辨不出来。",
-      "note": "far 加强 too … to；科学语境下 resolve 指看清或区分细节，不是解决问题。",
+      "startMs": 81360,
+      "endMs": 83420,
+      "en": "Think about it. What is seeing?",
+      "zh": "想一想，什么是看见？",
+      "note": "反问引出观察的物理过程。",
       "vocabs": [
         {
-          "word": "far too small to resolve",
-          "meaning": "小到远远无法分辨",
-          "example": "The handwritten mark is far too small to resolve in this scan."
+          "word": "think about it",
+          "meaning": "想一想",
+          "example": "Take a moment to think about it."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 81000,
-      "endMs": 84000,
-      "en": "Think about it. What is seeing?",
-      "zh": "想一想：所谓看见，究竟是怎么回事？",
-      "note": "简短祈使句用来邀请听众停下来思考，it 的指向由上下文给出。",
+      "startMs": 83940,
+      "endMs": 87320,
+      "en": "To see something, we need light, an electromagnetic wave.",
+      "zh": "要看见某种事物，我们需要光，即电磁波。",
+      "note": "an electromagnetic wave 是 light 的同位语。",
       "vocabs": [
         {
-          "word": "Think about it",
-          "meaning": "想一想",
-          "example": "Think about it: how often do we use the front door?"
+          "word": "electromagnetic wave",
+          "meaning": "电磁波",
+          "example": "Light is an electromagnetic wave."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 84000,
-      "endMs": 88000,
-      "en": "To see something, we need light, an electromagnetic wave.",
-      "zh": "要看见东西，我们需要光。光是一种电磁波。",
-      "note": "原句用逗号引出同位语，补充说明 light 属于什么类别。",
+      "startMs": 87800,
+      "endMs": 92340,
+      "en": "This wave hits the surface of the thing and gets reflected back from it into your eye.",
+      "zh": "这束波击中事物表面，又从表面反射进入你的眼睛。",
+      "note": "get reflected 为被动式表达，指反射。",
       "vocabs": [
         {
-          "word": "an electromagnetic wave",
-          "meaning": "一种电磁波",
-          "example": "A radio signal travels as an electromagnetic wave."
+          "word": "reflected",
+          "meaning": "被反射的",
+          "example": "The light was reflected by a mirror."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 88000,
-      "endMs": 93000,
-      "en": "This wave hits the surface of the thing and gets reflected back from it into your eye.",
-      "zh": "这道波碰到物体表面，再被反射进你的眼睛。",
-      "note": "get 加过去分词是较口语的被动结构，back 指反射的返回方向。",
+      "startMs": 93180,
+      "endMs": 97800,
+      "en": "The wave carries information from the object that your brain uses to create an image.",
+      "zh": "光波携带来自物体的信息，你的大脑使用这些信息形成图像。",
+      "note": "carry information 指传递信息。",
       "vocabs": [
         {
-          "word": "gets reflected back",
-          "meaning": "被反射回来",
-          "example": "Some of the sunlight gets reflected back from the water."
+          "word": "carries information",
+          "meaning": "携带信息",
+          "example": "The signal carries information."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 93000,
-      "endMs": 98000,
-      "en": "The wave carries information from the object that your brain uses to create an image.",
-      "zh": "光波带来物体的信息，你的大脑利用这些信息形成图像。",
-      "note": "原句 that 指信息，是 uses 的宾语；to create 引出使用它的目的。",
+      "startMs": 98680,
+      "endMs": 101900,
+      "en": "So you can't see something without somehow interacting with it.",
+      "zh": "因此，不与事物发生某种相互作用，就无法看到它。",
+      "note": "without + 动名词 表示没有某个必要过程。",
       "vocabs": [
         {
-          "word": "uses to create an image",
-          "meaning": "用来形成图像",
-          "example": "The software records measurements it uses to create an image."
+          "word": "interacting with",
+          "meaning": "与……相互作用",
+          "example": "The molecules are interacting with each other."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 98000,
-      "endMs": 102000,
-      "en": "So you can't see something without somehow interacting with it.",
-      "zh": "所以，要看见一样东西，就得以某种方式与它发生相互作用。",
-      "note": "can't … without … 表明后面的行为是前一件事的必要条件；without 后接动名词。",
+      "startMs": 102520,
+      "endMs": 106180,
+      "en": "Seeing is touching, an active process, not a passive one.",
+      "zh": "看见就是接触，是一个主动过程，而不是被动过程。",
+      "note": "touching 是光与物体相互作用的科普比喻。",
       "vocabs": [
         {
-          "word": "without somehow interacting with it",
-          "meaning": "不以某种方式与它相互作用",
-          "example": "You can't assess that prototype without somehow interacting with it."
+          "word": "passive",
+          "meaning": "被动的",
+          "example": "The device remains passive."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 102000,
-      "endMs": 107000,
-      "en": "Seeing is touching, an active process, not a passive one.",
-      "zh": "看见就像触碰，是个主动的过程，而不是被动的。",
-      "note": "one 代替可数名词 process，避免重复；触碰是强调相互作用的比喻。",
+      "startMs": 107400,
+      "endMs": 109040,
+      "en": "This is not a problem with most things.",
+      "zh": "对大多数事物来说，这不成问题。",
+      "note": "most things 指常见宏观物体。",
       "vocabs": [
         {
-          "word": "an active process, not a passive one",
-          "meaning": "主动过程，而非被动过程",
-          "example": "Editing is an active process, not a passive one."
+          "word": "problem",
+          "meaning": "问题",
+          "example": "The process has a problem."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 107000,
-      "endMs": 113000,
-      "en": "This is not a problem with most things. But particles are very, very, very small.",
-      "zh": "对大多数东西而言，这不成问题。但粒子实在是太、太、太小了。",
-      "note": "口语里重复 very 可营造强调和节奏，不是在给出数字量级。",
+      "startMs": 110040,
+      "endMs": 118100,
+      "en": "But particles are very, very, very small, so small that the electromagnetic waves we use to see are too big to touch them.",
+      "zh": "但粒子非常、非常、非常小，小到我们用来观察的电磁波波长太大，无法像观察宏观物体那样与它们作用。",
+      "note": "原片用触摸比喻分辨率限制；实际电磁相互作用并非完全不存在。",
       "vocabs": [
         {
-          "word": "very, very, very small",
-          "meaning": "非常非常非常小",
-          "example": "The spare button was very, very, very small."
+          "word": "particles",
+          "meaning": "粒子",
+          "example": "Tiny particles can scatter light."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 113000,
-      "endMs": 118000,
-      "en": "Visible light has wavelengths far longer than the distances we want to resolve.",
-      "zh": "可见光的波长远大于我们想分辨的距离。",
-      "note": "far 可修饰比较级 longer，这里比较的是波长和待分辨的距离尺度。",
+      "startMs": 118100,
+      "endMs": 121000,
+      "en": "Visible light just passes over them.",
+      "zh": "可见光只能从它们那里经过。",
+      "note": "passes over 为视频简化的视觉分辨率描述。",
       "vocabs": [
         {
-          "word": "far longer than",
-          "meaning": "比……长得多",
-          "example": "The coastal path is far longer than the route through town."
+          "word": "visible light",
+          "meaning": "可见光",
+          "example": "Visible light spans a range of wavelengths."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 118000,
-      "endMs": 121000,
-      "en": "Light can interact with matter without giving us an image of a single elementary particle.",
-      "zh": "光可以与物质相互作用，但这不意味着我们能得到单个基本粒子的图像。",
-      "note": "interact with 在此为物理意义，表示彼此产生作用；有相互作用不保证能成像。",
+      "startMs": 121740,
+      "endMs": 126920,
+      "en": "We can try to solve this by creating electromagnetic waves with more and much smaller wavelengths.",
+      "zh": "我们可以尝试制造波长越来越小的电磁波来解决这个问题。",
+      "note": "波长与分辨率的关系是这里的主题；这里的 more and much smaller 是原片口语强调。",
       "vocabs": [
         {
-          "word": "interact with matter",
-          "meaning": "与物质相互作用",
-          "example": "In physics class we discussed how light can interact with matter."
+          "word": "wavelengths",
+          "meaning": "波长",
+          "example": "Different colors correspond to different wavelengths."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 121000,
-      "endMs": 127000,
-      "en": "A probe with a shorter wavelength can reveal smaller-scale structure.",
-      "zh": "采用更短波长的探针，可以揭示更小尺度的结构。",
-      "note": "smaller-scale 是带连字符的复合定语，修饰 structure。",
+      "startMs": 127340,
+      "endMs": 130360,
+      "en": "But in quantum physics, shorter wavelengths means more energy.",
+      "zh": "但在量子物理中，更短的波长意味着更高的能量。",
+      "note": "原片描述光子能量与波长的反比关系。",
       "vocabs": [
         {
-          "word": "smaller-scale structure",
-          "meaning": "更小尺度的结构",
-          "example": "The diagram shows smaller-scale structure in an inset."
+          "word": "shorter wavelengths",
+          "meaning": "更短的波长",
+          "example": "Ultraviolet light has shorter wavelengths than visible light."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 127000,
-      "endMs": 130000,
-      "en": "A photon with a shorter wavelength carries more energy.",
-      "zh": "波长更短的光子携带的能量更大。",
-      "note": "carry 在这里指光子具有并传递能量；比较对象是波长较长的光子。",
+      "startMs": 130800,
+      "endMs": 134440,
+      "en": "So when we touch a particle with a wave that has a lot of energy, it gets a kick.",
+      "zh": "因此当我们利用高能波与粒子相互作用时，粒子会受到一个冲量。",
+      "note": "gets a kick 是对测量过程中动量变化的通俗比喻。",
       "vocabs": [
         {
-          "word": "carries more energy",
-          "meaning": "携带更多能量",
-          "example": "A larger moving cart generally carries more energy than a lighter one at the same speed."
+          "word": "gets a kick",
+          "meaning": "受到一次冲击",
+          "example": "The ball gets a kick."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 130000,
-      "endMs": 135000,
-      "en": "A probe can transfer energy and momentum to the particle it interacts with.",
-      "zh": "探针可能把能量和动量传给与它相互作用的粒子。",
-      "note": "transfer A to B 指把 A 转移给 B；momentum 是动量，并不只指运动方向。",
+      "startMs": 134780,
+      "endMs": 137080,
+      "en": "By looking at a particle, we change it.",
+      "zh": "通过观察粒子，我们改变了它。",
+      "note": "by looking 表示进行测量所伴随的相互作用。",
       "vocabs": [
         {
-          "word": "transfer energy and momentum to",
-          "meaning": "把能量和动量传给……",
-          "example": "When they touch, the moving cart can transfer energy and momentum to the parked cart."
+          "word": "by looking",
+          "meaning": "通过观察",
+          "example": "We learned by looking closely."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 135000,
-      "endMs": 137000,
-      "en": "That disturbance is not itself the full uncertainty principle.",
-      "zh": "但这种扰动本身，并不是不确定性原理的全部。",
-      "note": "that 指回上句中的测量相互作用；disturbance 是测量造成的扰动，不等于量子态内在的不确定性。",
+      "startMs": 137500,
+      "endMs": 142440,
+      "en": "In quantum physics, we cannot know where a particle is and where it's going with absolute precision.",
+      "zh": "在量子物理中，我们无法以绝对精度同时知道粒子在哪里以及它将往哪里运动。",
+      "note": "这是海森堡不确定性原理的科普表达，更严格的表述涉及位置与动量的量子不确定性。",
       "vocabs": [
         {
-          "word": "That disturbance",
-          "meaning": "这种扰动",
-          "example": "That disturbance briefly interrupted the audio recording."
+          "word": "absolute precision",
+          "meaning": "绝对精度",
+          "example": "The model cannot provide absolute precision."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 137000,
-      "endMs": 143000,
-      "en": "[Science note] In quantum mechanics, position and momentum cannot both have arbitrarily small uncertainty in the same state.",
-      "zh": "【科学说明】在量子力学中，同一个状态下，位置和动量的不确定性不能同时任意小。",
-      "note": "both 修饰两者，否定的是两种不确定性同时任意小；此处谈同一量子态下的位置和动量，而不是单纯的测量干扰或方向。",
+      "startMs": 142840,
+      "endMs": 145280,
+      "en": "This fact is so important that it has a name.",
+      "zh": "这一事实非常重要，以至于它有一个专门的名字。",
+      "note": "so important that 表示程度。",
       "vocabs": [
         {
-          "word": "cannot both have arbitrarily small uncertainty",
-          "meaning": "不确定性不能同时任意小",
-          "example": "Under this model, the estimates cannot both have arbitrarily small uncertainty."
+          "word": "fact",
+          "meaning": "事实",
+          "example": "The report states a fact."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 143000,
-      "endMs": 146000,
-      "en": "This fact is so important that it has a name.",
-      "zh": "这一点很重要，所以有个专门的名字。",
-      "note": "so 加形容词再接 that 从句，表示程度引出的结果。",
+      "startMs": 145660,
+      "endMs": 149440,
+      "en": "The Heisenberg uncertainty principle, the basis of all quantum physics.",
+      "zh": "海森堡不确定性原理，所有量子物理学的基础。",
+      "note": "原理涉及量子物理基本限制；原片使用强调性表述。",
       "vocabs": [
         {
-          "word": "so important that",
-          "meaning": "如此重要，以至于……",
-          "example": "The deadline was so important that we wrote it on the studio door."
+          "word": "uncertainty principle",
+          "meaning": "不确定性原理",
+          "example": "The uncertainty principle is part of quantum mechanics."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 146000,
-      "endMs": 150000,
-      "en": "It is called the Heisenberg uncertainty principle, a fundamental feature of quantum mechanics.",
-      "zh": "它叫海森堡不确定性原理，是量子力学的一项基本特征。",
-      "note": "fundamental 表示基础的、构成事物根本的；of 引出这一特征所属的对象。",
+      "startMs": 150940,
+      "endMs": 154360,
+      "en": "So what does a particle look like then? What is its nature?",
+      "zh": "那么粒子究竟是什么样子？它的本质又是什么？",
+      "note": "连续问题指向微观实体的理论描述。",
       "vocabs": [
         {
-          "word": "a fundamental feature of",
-          "meaning": "……的基本特征",
-          "example": "Clear signage is a fundamental feature of an accessible building."
+          "word": "nature",
+          "meaning": "本质；性质",
+          "example": "We studied the nature of the material."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 151000,
-      "endMs": 155000,
-      "en": "So what does a particle look like then? What is its nature?",
-      "zh": "那么，粒子究竟长什么样？它的本质是什么？",
-      "note": "what does X look like 问外观或可观察的形态；后句问 nature，追问更根本的性质。",
+      "startMs": 155520,
+      "endMs": 156620,
+      "en": "We don't know.",
+      "zh": "我们不知道。",
+      "note": "作者直接说明认识的局限。",
       "vocabs": [
         {
-          "word": "what does a particle look like",
-          "meaning": "粒子长什么样",
-          "example": "What does the trail entrance look like?"
+          "word": "don't know",
+          "meaning": "不知道",
+          "example": "We don't know the answer yet."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 155000,
-      "endMs": 161240,
-      "en": "Experiments infer particle properties from how particles interact and how detectors respond.",
-      "zh": "实验是根据粒子怎样相互作用、探测器怎样响应，来推断粒子的性质。",
-      "note": "infer 指从证据推知，而不是直接看见；from 引出推断所依据的信息。",
+      "startMs": 157580,
+      "endMs": 162980,
+      "en": "If we look really hard, we can see a blurry sphere of influence, but not the particles themselves.",
+      "zh": "如果我们尽力观察，可以看到一个模糊的影响范围，却不是粒子本身。",
+      "note": "sphere of influence 为原片对量子分布的科普表达。",
       "vocabs": [
         {
-          "word": "infer particle properties",
-          "meaning": "推断粒子的性质",
-          "example": "The diagram shows how researchers infer particle properties."
+          "word": "blurry",
+          "meaning": "模糊的",
+          "example": "The photograph is blurry."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 161240,
-      "endMs": 167320,
-      "en": "That is different from viewing a tiny solid object with a surface.",
-      "zh": "这不同于直接去看一个有表面的微小实物。",
-      "note": "view 在这里指直接观察；solid object 是用来对比的日常图景，不是粒子的测量结果。",
+      "startMs": 163760,
+      "endMs": 165440,
+      "en": "We just know they exist.",
+      "zh": "我们只知道它们存在。",
+      "note": "just 表示仅仅；原片强调不能用宏观视觉直接描绘。",
       "vocabs": [
         {
-          "word": "viewing a tiny solid object",
-          "meaning": "观察一个微小的实体",
-          "example": "The illustration compares this process with viewing a tiny solid object."
+          "word": "exist",
+          "meaning": "存在",
+          "example": "The evidence shows that they exist."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 167320,
-      "endMs": 172879,
-      "en": "How can physicists describe what experiments detect?",
-      "zh": "那么，物理学家怎样描述实验探测到的东西？",
-      "note": "what 引导名词性从句作 describe 的宾语，语序不是直接问句。",
+      "startMs": 166280,
+      "endMs": 169680,
+      "en": "But if that's the case, how can we do any science with them?",
+      "zh": "但如果是这样，我们又如何研究它们呢？",
+      "note": "if that's the case 表示如果情况如此。",
       "vocabs": [
         {
-          "word": "what experiments detect",
-          "meaning": "实验探测到的东西",
-          "example": "The lesson distinguishes what experiments detect from what the model assumes."
+          "word": "the case",
+          "meaning": "实际情况",
+          "example": "If that's the case, we should revise the plan."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 172879,
-      "endMs": 179219,
-      "en": "One powerful idealization is the point particle.",
-      "zh": "一种很有用的理想化处理，是把粒子视为点粒子。",
-      "note": "idealization 表示为建模作简化；powerful 指解释能力强，不是说对象有很强的力。",
+      "startMs": 170240,
+      "endMs": 175000,
+      "en": "We did what humans do and invented a new story, a mathematical fiction.",
+      "zh": "我们做了人类擅长的事情，发明了一个新的故事，一种数学虚构模型。",
+      "note": "fiction 为理论建模的修辞，不意味着理论无实验约束。",
       "vocabs": [
         {
-          "word": "One powerful idealization",
-          "meaning": "一种很有用的理想化处理",
-          "example": "One powerful idealization is to ignore the weight of the rope."
+          "word": "mathematical fiction",
+          "meaning": "数学虚构模型",
+          "example": "A mathematical fiction can be useful as a model."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 179219,
-      "endMs": 183320,
-      "en": "In this picture, an elementary particle has no resolved internal extent.",
-      "zh": "在这种描述中，基本粒子没有可分辨出来的内部尺度。",
-      "note": "resolved 指在所用描述或测量中能分辨；这里不应读成实验已证明绝无尺度。",
+      "startMs": 175920,
+      "endMs": 177900,
+      "en": "The story of the point particle.",
+      "zh": "点粒子的故事。",
+      "note": "point particle 指在理论中按无空间延展点处理的粒子。",
       "vocabs": [
         {
-          "word": "no resolved internal extent",
-          "meaning": "没有可分辨的内部尺度",
-          "example": "The model treats the object as having no resolved internal extent."
+          "word": "point particle",
+          "meaning": "点粒子",
+          "example": "A point particle has no spatial extent in the model."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 183320,
-      "endMs": 187640,
-      "en": "Every electron has the same electric charge and mass.",
-      "zh": "每个电子的电荷和质量都相同。",
-      "note": "the same 可同时修饰两个并列名词；此处说两个物理量，不涉及位置或速度。",
+      "startMs": 178680,
+      "endMs": 182440,
+      "en": "We decided that we would pretend that a particle is a point in space.",
+      "zh": "我们决定假设粒子是空间中的一个点。",
+      "note": "pretend 在此为理想化假设。",
       "vocabs": [
         {
-          "word": "the same electric charge and mass",
-          "meaning": "相同的电荷和质量",
-          "example": "The two examples have the same electric charge and mass."
+          "word": "pretend",
+          "meaning": "假设；假装",
+          "example": "Let's pretend that the surface is flat."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 187640,
-      "endMs": 192320,
-      "en": "Electrons of the same kind are indistinguishable in quantum theory.",
-      "zh": "在量子理论里，同种电子不可区分。",
-      "note": "indistinguishable 指无法据此区分个体；句中的 in quantum theory 限定讨论框架。",
+      "startMs": 183220,
+      "endMs": 189400,
+      "en": "Any electron is a point with a certain electric charge and a certain mass, all indistinguishable from each other.",
+      "zh": "任何一个电子都被视为具有一定电荷和质量的点，而且它们彼此无法区分。",
+      "note": "indistinguishable 表示不可区分；这是原片介绍点粒子模型的语境。",
       "vocabs": [
         {
-          "word": "are indistinguishable",
-          "meaning": "不可区分",
-          "example": "The two copies are indistinguishable at this resolution."
+          "word": "indistinguishable",
+          "meaning": "不可区分的",
+          "example": "The two samples are indistinguishable."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 192320,
-      "endMs": 196799,
-      "en": "The description can be developed in quantum",
-      "zh": "这套描述可以用",
-      "note": "can be 加过去分词是带情态意义的被动；这里的框架名称跨到下一条。",
+      "startMs": 190220,
+      "endMs": 194180,
+      "en": "This way, physicists could define them and calculate all of their interactions.",
+      "zh": "这样，物理学家便能够定义它们，并计算它们所有的相互作用。",
+      "note": "this way 表示依赖前面建模方式。",
       "vocabs": [
         {
-          "word": "The description can be developed",
-          "meaning": "这套描述可以进一步建立",
-          "example": "The description can be developed in several ways."
+          "word": "interactions",
+          "meaning": "相互作用",
+          "example": "The model predicts interactions."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 196799,
-      "endMs": 201079,
-      "en": "field theory, the framework underlying the Standard Model of",
-      "zh": "量子场论来建立，而量子场论正是",
-      "note": "underlying 在这里作后置修饰，指作为基础；后面的完整学科名称跨下一条。",
+      "startMs": 194720,
+      "endMs": 199440,
+      "en": "This can be made precise in quantum field theory, and this solved a lot of problems.",
+      "zh": "这种描述可以在量子场论中得到精确化，并解决许多问题。",
+      "note": "quantum field theory 为量子场论；原片描述理论框架。",
       "vocabs": [
         {
-          "word": "the framework underlying",
-          "meaning": "作为……基础的框架",
-          "example": "The book explains the framework underlying the new method."
+          "word": "quantum field theory",
+          "meaning": "量子场论",
+          "example": "Quantum field theory describes particles and fields."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 201079,
-      "endMs": 204799,
-      "en": "particle physics. The model predicts many phenomena with high precision.",
-      "zh": "粒子物理学标准模型的基础。这个模型能以很高的精度预测许多现象。",
-      "note": "phenomena 是 phenomenon 的复数；with high precision 描述预测精度，而不是说所有预测都已验证。",
+      "startMs": 199860,
+      "endMs": 204700,
+      "en": "All of the standard model of particle physics is built on it, and it predicts lots of things very well.",
+      "zh": "粒子物理的整个标准模型建立在这一框架之上，并能很好地预测许多事情。",
+      "note": "standard model 为粒子物理标准模型。",
       "vocabs": [
         {
-          "word": "predicts many phenomena",
-          "meaning": "预测许多现象",
-          "example": "The model predicts many phenomena observed in the experiment."
+          "word": "standard model",
+          "meaning": "标准模型",
+          "example": "The standard model describes fundamental particles."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 204799,
-      "endMs": 208799,
-      "en": "Some properties of the electron have been tested with extraordinary precision.",
-      "zh": "电子的某些性质已经接受了极高精度的检验。",
-      "note": "with 引出检验的方式或程度；some 限定为某些可测性质。",
+      "startMs": 205280,
+      "endMs": 215980,
+      "en": "Some quantum properties of the electron, for example, have been tested and are accurate up to 0.0000000000002%.",
+      "zh": "例如，电子的某些量子性质已经得到检验，其精度达到 0.0000000000002%。",
+      "note": "十二个小数零之后是数字二，属于原片用来展示理论预测精确性的例子；不代表所有预测均有同样精度。",
       "vocabs": [
         {
-          "word": "with extraordinary precision",
-          "meaning": "以极高的精度",
-          "example": "The clock measures short intervals with extraordinary precision."
+          "word": "accurate",
+          "meaning": "精确的",
+          "example": "The measurement was accurate."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 208800,
-      "endMs": 218400,
-      "en": "[Science note] A precision test applies to a particular observable, not to all predictions or all length scales.",
-      "zh": "【科学说明】精密检验针对的是某一个可观测量，不是所有预测或所有长度尺度。",
-      "note": "observable 在这里是名词，指可测量的量；particular 提示测试范围不是整个理论。",
+      "startMs": 215980,
+      "endMs": 223160,
+      "en": "So while particles are not really points, by treating them as if they were, we get a pretty good picture of the universe.",
+      "zh": "因此，尽管粒子并不一定真的就是点，通过将它们视为点，我们仍然得到了相当不错的宇宙图景。",
+      "note": "as if they were 承接点粒子模型的理想化性质。",
       "vocabs": [
         {
-          "word": "a particular observable",
-          "meaning": "一个特定的可观测量",
-          "example": "The experiment focuses on a particular observable."
+          "word": "as if",
+          "meaning": "仿佛；好像",
+          "example": "He spoke as if he knew the answer."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 218400,
-      "endMs": 222120,
-      "en": "No internal structure has been resolved for the electron in present experiments.",
-      "zh": "现有实验还没有分辨出电子的内部结构。",
-      "note": "present 限定当前的证据范围；没有分辨出来，不等于测定了所有尺度。",
+      "startMs": 223940,
+      "endMs": 230240,
+      "en": "Not only did this idea advance science, it also led to a lot of real-world technology we use every day.",
+      "zh": "这个思想不仅推动了科学，还带来了许多我们每天使用的现实技术。",
+      "note": "not only 前置触发倒装。",
       "vocabs": [
         {
-          "word": "in present experiments",
-          "meaning": "在现有实验中",
-          "example": "The effect has not appeared in present experiments."
+          "word": "advance",
+          "meaning": "推动；使进步",
+          "example": "New tools can advance research."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 222120,
-      "endMs": 227439,
-      "en": "This framework has been useful both in basic science",
-      "zh": "这套框架既用于基础科学研究，",
-      "note": "both 和下一条的 and 搭配，连接该框架发挥作用的两个方面。",
+      "startMs": 230940,
+      "endMs": 233500,
+      "en": "But there's a huge problem: gravity.",
+      "zh": "但存在一个巨大问题：引力。",
+      "note": "引出量子理论与广义相对论结合的困难。",
       "vocabs": [
         {
-          "word": "both in basic science",
-          "meaning": "既在基础科学中……",
-          "example": "The method is useful both in basic science and in education."
+          "word": "gravity",
+          "meaning": "引力",
+          "example": "Gravity is a fundamental topic in physics."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 227439,
-      "endMs": 232200,
-      "en": "and in technologies based on quantum physics. But it leaves out gravity.",
-      "zh": "也用于建立在量子物理上的技术。不过，标准模型没有纳入引力。",
-      "note": "leave out 指不包含；这里说标准模型的描述范围，并不是说引力不存在。 参考：CERN 标准模型 https://home.cern/science/physics/standard-model/",
+      "startMs": 233500,
+      "endMs": 238540,
+      "en": "In quantum mechanics, all physical forces are carried by certain particles.",
+      "zh": "在量子力学中，各种物理力都由特定粒子传递。",
+      "note": "原片用简化表述引出量子场的相互作用及引力困难。",
       "vocabs": [
         {
-          "word": "leaves out gravity",
-          "meaning": "没有纳入引力",
-          "example": "The simplified example leaves out gravity."
+          "word": "quantum mechanics",
+          "meaning": "量子力学",
+          "example": "Quantum mechanics describes microscopic phenomena."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 232200,
-      "endMs": 237600,
-      "en": "In the Standard Model, the three included interactions are described using quantum fields.",
-      "zh": "标准模型涵盖的三种相互作用，都是用量子场来描述的。",
-      "note": "using 引出描述工具；three included 明确只指被纳入该模型的相互作用。",
+      "startMs": 240040,
+      "endMs": 245380,
+      "en": "But according to Einstein's general relativity, gravity is not a force like the others in the universe.",
+      "zh": "但根据爱因斯坦的广义相对论，引力并不像宇宙中的其他力。",
+      "note": "according to 引出理论框架；广义相对论以时空几何描述引力。",
       "vocabs": [
         {
-          "word": "described using quantum fields",
-          "meaning": "用量子场来描述",
-          "example": "The behavior is described using quantum fields in this chapter."
+          "word": "general relativity",
+          "meaning": "广义相对论",
+          "example": "General relativity describes gravitation geometrically."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 237600,
-      "endMs": 243080,
-      "en": "In general relativity, gravity is described differently.",
-      "zh": "广义相对论描述引力的方式不同。",
-      "note": "differently 修饰被动结构 is described，强调理论表述不同。",
+      "startMs": 246200,
+      "endMs": 251460,
+      "en": "If the universe is a play, particles are the actors, but gravity is the stage.",
+      "zh": "如果宇宙是一场戏，粒子就是演员，而引力则是舞台。",
+      "note": "play、actors、stage 构成比喻，对照粒子与时空几何。",
       "vocabs": [
         {
-          "word": "gravity is described differently",
-          "meaning": "引力有不同的描述方式",
-          "example": "The lesson explains why gravity is described differently in the two frameworks."
+          "word": "actors",
+          "meaning": "演员",
+          "example": "The actors took their places."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 243080,
-      "endMs": 247560,
-      "en": "Rather than a force on a fixed background, gravity involves the geometry of spacetime.",
-      "zh": "引力不是作用在固定背景上的力，而与时空本身的几何有关。",
-      "note": "rather than 构成对照：重点不只是背景里有什么力，还在于背景本身的几何。",
+      "startMs": 252280,
+      "endMs": 261300,
+      "en": "To put it simply, gravity is a theory of geometry, the geometry of spacetime itself, of distances which we need to describe with absolute precision.",
+      "zh": "简单地说，引力可以用一种几何理论描述，即时空本身的几何，以及需要精确描述的距离。",
+      "note": "to put it simply 表示简化；原片将广义相对论概括为几何描述。",
       "vocabs": [
         {
-          "word": "a force on a fixed background",
-          "meaning": "作用在固定背景上的一种力",
-          "example": "The animation depicts a changing geometry rather than a force on a fixed background."
+          "word": "geometry",
+          "meaning": "几何",
+          "example": "Geometry describes shapes."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 247560,
-      "endMs": 253920,
-      "en": "In the play analogy, particles are the actors, and the stage itself can change.",
-      "zh": "拿戏剧比喻，粒子是演员，而舞台本身也会变化。",
-      "note": "itself 强调改变的是舞台本身；这里用舞台比喻时空。",
+      "startMs": 261300,
+      "endMs": 269580,
+      "en": "But since there is no way to precisely measure things in the quantum world, our story of gravity doesn't work with our story of quantum physics.",
+      "zh": "但由于量子世界中的事物无法以绝对精度测量，我们关于引力的描述与量子物理的描述无法简单地兼容。",
+      "note": "doesn't work with 在此指理论统一的困难，不意味着两种理论各自在适用范围内无效。",
       "vocabs": [
         {
-          "word": "the stage itself can change",
-          "meaning": "舞台本身也能改变",
-          "example": "In this production, the stage itself can change."
+          "word": "precisely",
+          "meaning": "精确地",
+          "example": "The instrument measures precisely."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 253920,
-      "endMs": 258840,
-      "en": "General relativity describes gravity as spacetime geometry.",
-      "zh": "广义相对论把引力描述为时空几何。",
-      "note": "spacetime 指时空整体；geometry 在这里指它的几何性质。",
+      "startMs": 270120,
+      "endMs": 276760,
+      "en": "When physicists tried to add gravity to the story by inventing a new particle, their mathematics broke down.",
+      "zh": "物理学家尝试引入一种新粒子把引力加入理论时，其数学计算出现困难。",
+      "note": "break down 表示无法正常适用；简述引力量子化的数学困难。",
       "vocabs": [
         {
-          "word": "spacetime geometry",
-          "meaning": "时空几何",
-          "example": "The diagram introduces the idea of spacetime geometry."
+          "word": "broke down",
+          "meaning": "出现故障；失效",
+          "example": "The old method broke down."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 258840,
-      "endMs": 263120,
-      "en": "The challenge is not simply that distances are hard to measure:",
-      "zh": "难题并不只是距离很难测量，",
-      "note": "not simply that 表明这种解释不够；更核心的问题在下一条。",
+      "startMs": 277420,
+      "endMs": 278660,
+      "en": "And this is a big problem.",
+      "zh": "而这是一个大问题。",
+      "note": "过渡到寻求统一理论。",
       "vocabs": [
         {
-          "word": "not simply that distances are hard to measure",
-          "meaning": "不只是距离难以测量",
-          "example": "The challenge is not simply that distances are hard to measure."
+          "word": "big problem",
+          "meaning": "大问题",
+          "example": "The missing file is a big problem."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 263120,
-      "endMs": 266800,
-      "en": "the geometry itself may need a quantum description.",
-      "zh": "而是几何本身也可能需要用量子理论来描述。",
-      "note": "may 表示一种尚在研究的可能；itself 强调需描述的是几何本身。",
+      "startMs": 279060,
+      "endMs": 284820,
+      "en": "If we could marry gravity to quantum physics and the standard model, we would have the theory of everything.",
+      "zh": "如果能将引力与量子物理及标准模型结合起来，我们就可以得到万有理论。",
+      "note": "marry A to B 意为把两者结合；theory of everything 是理论物理目标。",
       "vocabs": [
         {
-          "word": "may need a quantum description",
-          "meaning": "可能需要量子描述",
-          "example": "The lecturer asks whether geometry may need a quantum description."
+          "word": "theory of everything",
+          "meaning": "万有理论",
+          "example": "A theory of everything is a goal of fundamental physics."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 267000,
-      "endMs": 271920,
-      "en": "The Standard Model and general relativity work very well in their respective domains.",
-      "zh": "标准模型和广义相对论，在各自的适用范围内都很成功。",
-      "note": "respective 表示分别对应；强调适用条件，不是说任一理论能处理所有问题。",
+      "startMs": 285420,
+      "endMs": 288280,
+      "en": "So very smart people came up with a new story.",
+      "zh": "于是一些非常聪明的人提出了新的理论构想。",
+      "note": "come up with 表示提出想法。",
       "vocabs": [
         {
-          "word": "in their respective domains",
-          "meaning": "在各自的适用领域内",
-          "example": "The two methods are effective in their respective domains."
+          "word": "came up with",
+          "meaning": "想出；提出",
+          "example": "The students came up with a new plan."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 271920,
-      "endMs": 276399,
-      "en": "Treating gravity perturbatively like the other interactions does not give a complete quantum theory at arbitrarily high energies.",
-      "zh": "像处理其他相互作用那样，用微扰方法处理引力，并不能得到在任意高能量下都完整适用的量子理论。",
-      "note": "arbitrarily 在此表示没有预设上限，并不是“随便选”的口语含义。",
+      "startMs": 288400,
+      "endMs": 293880,
+      "en": "They asked, what is more complex than a point? A line or a string.",
+      "zh": "他们问，比点更复杂的是什么？一条线或者一根弦。",
+      "note": "line 与 string 引出一维对象模型。",
       "vocabs": [
         {
-          "word": "at arbitrarily high energies",
-          "meaning": "在任意高的能量下",
-          "example": "The discussion asks which assumptions still apply at arbitrarily high energies."
+          "word": "string",
+          "meaning": "弦",
+          "example": "A string is a one-dimensional object in the model."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 276399,
-      "endMs": 281319,
-      "en": "Finding a consistent quantum description of gravity remains an open problem.",
-      "zh": "如何得到一个自洽的引力量子描述，仍是未解决的问题。",
-      "note": "remain 表示状态持续；open problem 指尚没有解决方案的问题。",
+      "startMs": 294660,
+      "endMs": 296060,
+      "en": "String theory was born.",
+      "zh": "弦理论由此诞生了。",
+      "note": "was born 用于理论出现的比喻。",
       "vocabs": [
         {
-          "word": "remains an open problem",
-          "meaning": "仍然是一个未解决的问题",
-          "example": "Finding the source of the discrepancy remains an open problem."
+          "word": "string theory",
+          "meaning": "弦理论",
+          "example": "String theory proposes extended fundamental objects."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 281319,
-      "endMs": 286000,
-      "en": "Combining it with the physics of matter is a broader goal.",
-      "zh": "把引力的量子描述与物质的物理学结合起来，则是一个更广的目标。",
-      "note": "broader 强调覆盖范围更大；it 回指上一条的引力量子描述。",
+      "startMs": 297100,
+      "endMs": 304140,
+      "en": "What makes string theory so elegant is that it describes many different elementary particles as different modes of vibration of the string.",
+      "zh": "弦理论之所以如此精妙，在于它把不同的基本粒子描述为弦的不同振动模式。",
+      "note": "what makes...is that 为解释原因的句式；弦理论本身尚未经直接实验确认。",
       "vocabs": [
         {
-          "word": "a broader goal",
-          "meaning": "一个更广泛的目标",
-          "example": "Making the archives easier to use is a broader goal."
+          "word": "modes of vibration",
+          "meaning": "振动模式",
+          "example": "The instrument supports several modes of vibration."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 286000,
-      "endMs": 290519,
-      "en": "String theory asks whether the fundamental objects could be extended rather than pointlike.",
-      "zh": "弦论提出一个问题：基本对象会不会具有空间上的延展，而不是一个点？",
-      "note": "rather than 对比两个模型设想；pointlike 描述类似点的表示方式。",
+      "startMs": 304940,
+      "endMs": 311180,
+      "en": "Just like a violin string vibrating differently can give you a lot of different notes, a string can give you different particles.",
+      "zh": "就如小提琴的弦以不同方式振动会产生许多不同音符一样，理论中的弦也可以产生不同粒子。",
+      "note": "just like 引入音乐比喻。",
       "vocabs": [
         {
-          "word": "extended rather than pointlike",
-          "meaning": "具有延展而非点状",
-          "example": "The sketch represents the object as extended rather than pointlike."
+          "word": "violin string",
+          "meaning": "小提琴琴弦",
+          "example": "A violin string can produce notes."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 290520,
-      "endMs": 297800,
-      "en": "The basic example is a tiny one-dimensional string.",
-      "zh": "最基本的例子，就是一条极小的一维弦。",
-      "note": "one-dimensional 是带连字符的复合形容词；string 在此是理论模型中的弦。",
+      "startMs": 311980,
+      "endMs": 314400,
+      "en": "Most importantly, this includes gravity.",
+      "zh": "最重要的是，这也包括引力。",
+      "note": "includes gravity 表示模型包含与引力相关的理论结构。",
       "vocabs": [
         {
-          "word": "a tiny one-dimensional string",
-          "meaning": "一条极小的一维弦",
-          "example": "The illustrator draws a tiny one-dimensional string."
+          "word": "most importantly",
+          "meaning": "最重要的是",
+          "example": "Most importantly, everyone is safe."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 297800,
-      "endMs": 301200,
-      "en": "The theory can describe different particles",
-      "zh": "在这个理论中，不同粒子可被描述为",
-      "note": "describe A as B 表示用 B 描述 A；as 引出的内容继续在下一条。",
+      "startMs": 315760,
+      "endMs": 319740,
+      "en": "String theory promised to unify all fundamental forces of the universe.",
+      "zh": "弦理论有望统一宇宙中的所有基本相互作用力。",
+      "note": "promised to 意为曾显示出……的希望，非完成最终证实。",
       "vocabs": [
         {
-          "word": "describe different particles",
-          "meaning": "描述不同的粒子",
-          "example": "Different models describe different particles in different ways."
+          "word": "unify",
+          "meaning": "统一",
+          "example": "The framework aims to unify several ideas."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 301200,
-      "endMs": 305520,
-      "en": "as different vibration modes of a string.",
-      "zh": "弦的不同振动模式。",
-      "note": "mode 指振动的方式，不是只有振动的快慢有别；此处是模型表述。",
+      "startMs": 319740,
+      "endMs": 322760,
+      "en": "This caused enormous excitement and hype.",
+      "zh": "这引起了极大的兴奋和热炒。",
+      "note": "hype 指受到过度宣传或关注。",
       "vocabs": [
         {
-          "word": "different vibration modes of a string",
-          "meaning": "一条弦的不同振动模式",
-          "example": "The class compared different vibration modes of a string."
+          "word": "hype",
+          "meaning": "热炒；炒作",
+          "example": "The film received a lot of hype."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 305520,
-      "endMs": 308760,
-      "en": "The analogy is a violin string producing different notes:",
-      "zh": "可以类比小提琴的弦发出不同音符：",
-      "note": "producing 作分词描述弦会做什么；乐器是类比，不是说理论里的弦会发出可听声音。",
+      "startMs": 323200,
+      "endMs": 326740,
+      "en": "String theory quickly graduated to a possible theory of everything.",
+      "zh": "弦理论迅速成长为一种可能的万有理论。",
+      "note": "graduated to 为修辞，表示地位提升，possible 表示候选性质。",
       "vocabs": [
         {
-          "word": "producing different notes",
-          "meaning": "发出不同的音符",
-          "example": "The player adjusted the bow, producing different notes."
+          "word": "possible",
+          "meaning": "可能的",
+          "example": "This is one possible explanation."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 308760,
-      "endMs": 310000,
-      "en": "a different mode corresponds to a different particle in the model.",
-      "zh": "而在模型里，每种不同的模式对应不同的粒子。",
-      "note": "correspond to 表示在两套描述之间建立对应关系，不是证明模型已被观测证实。",
+      "startMs": 327680,
+      "endMs": 331540,
+      "en": "Unfortunately, string theory comes with a lot of strings attached.",
+      "zh": "不幸的是，弦理论也带着许许多多的附加条件。",
+      "note": "strings attached 是附带条件的习语，并与 string theory 构成双关。",
       "vocabs": [
         {
-          "word": "corresponds to a different particle",
-          "meaning": "对应一个不同的粒子",
-          "example": "In the diagram, each symbol corresponds to a different particle."
+          "word": "strings attached",
+          "meaning": "附带条件",
+          "example": "The offer has strings attached."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 310000,
-      "endMs": 317759,
-      "en": "One mode in standard formulations has the properties expected of a graviton, a hypothetical quantum of gravity.",
-      "zh": "在标准表述里，其中一种模式具有理论预期中的引力子性质。引力子是引力的一种假想量子。",
-      "note": "hypothetical 表示理论假设而非已被探测到；expected of 说明这是理想理论对其性质的预期。",
+      "startMs": 333620,
+      "endMs": 340660,
+      "en": "Much of the maths involving a consistent string theory does not work in our universe with its three spatial and one temporal dimensions.",
+      "zh": "涉及自洽弦理论的许多数学，在我们拥有三个空间维度和一个时间维度的宇宙描述中并不能直接成立。",
+      "note": "spatial 与 temporal 分别为空间和时间性质；此处为原片简化理论难点。",
       "vocabs": [
         {
-          "word": "a hypothetical quantum of gravity",
-          "meaning": "一种假想的引力量子",
-          "example": "The glossary describes a graviton as a hypothetical quantum of gravity."
+          "word": "temporal",
+          "meaning": "时间的",
+          "example": "The study examines temporal patterns."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 317759,
-      "endMs": 323839,
-      "en": "That makes string theory a candidate framework for unification, not a demonstrated account of all forces.",
-      "zh": "这使弦理论成为尝试统一各种力的一个候选框架，却并未证明它能解释所有的力。",
-      "note": "candidate 指可能符合条件、尚待验证的对象；后半句区分“可作为候选”与“实际证明适用”。",
+      "startMs": 341500,
+      "endMs": 344220,
+      "en": "String theory requires ten dimensions to work out.",
+      "zh": "弦理论需要十个维度才能成立。",
+      "note": "原片描述常见超弦理论版本的维度要求，并非所有弦相关理论都只有这一种设定。",
       "vocabs": [
         {
-          "word": "a candidate framework for unification",
-          "meaning": "一个统一理论的候选框架",
-          "example": "The article examines a candidate framework for unification."
+          "word": "dimensions",
+          "meaning": "维度",
+          "example": "The model has multiple dimensions."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 323839,
-      "endMs": 330000,
-      "en": "quickly graduated to a possible theory of everything. Unfortunately, string theory comes",
-      "zh": "于是，弦理论很快被视为可能的“万有理论”。可惜，弦理论也",
-      "note": "possible 不等于 proven；quickly graduated to 在这里比喻理论的地位提升，不是从学校毕业。",
+      "startMs": 344960,
+      "endMs": 353140,
+      "en": "So string theorists did calculations in model universes and then try to get rid of the six additional dimensions and describe our own universe.",
+      "zh": "于是弦理论研究者在模型宇宙中进行计算，再尝试去除六个额外维度，以描述我们自己的宇宙。",
+      "note": "get rid of 在此通俗描述额外维度的数学处理问题；不是实际物理操纵。",
       "vocabs": [
         {
-          "word": "a possible theory of everything",
-          "meaning": "一种可能的万有理论",
-          "example": "The exhibition traces the search for a possible theory of everything."
+          "word": "additional dimensions",
+          "meaning": "额外维度",
+          "example": "Some models include additional dimensions."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 330000,
-      "endMs": 336719,
-      "en": "with a lot of strings attached. As formulated, many string theories involve more dimensions",
-      "zh": "附带不少条件。按其数学表述，许多弦理论涉及的维度，",
-      "note": "strings attached 是“附带条件”的习语，也和弦理论玩了一个文字双关。",
+      "startMs": 353720,
+      "endMs": 359260,
+      "en": "But so far, nobody has succeeded and no prediction of string theory has been proven in an experiment.",
+      "zh": "但截至原片发表时，还没有人成功完成这一目标，弦理论也没有哪项预测在实验中得到证实。",
+      "note": "so far 限定视频发表时间；这是作者概括缺少直接实验验证。",
       "vocabs": [
         {
-          "word": "a lot of strings attached",
-          "meaning": "附带很多条件；有不少限制",
-          "example": "The offer looked simple at first, but it came with a lot of strings attached."
+          "word": "prediction",
+          "meaning": "预测",
+          "example": "The experiment tested a prediction."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 336719,
-      "endMs": 342560,
-      "en": "than the three spatial dimensions and one time dimension we experience.",
-      "zh": "比我们所体验的三个空间维度和一个时间维度更多。",
-      "note": "spatial 是 space 的形容词；这里与 time dimension 对照，并非说我们已经直接观测到额外维度。",
+      "startMs": 360040,
+      "endMs": 363400,
+      "en": "So string theory did not reveal the nature of our universe.",
+      "zh": "所以弦理论并没有揭示我们宇宙的本质。",
+      "note": "作者以未完成实验证明为条件得出这一阶段结论。",
       "vocabs": [
         {
-          "word": "three spatial dimensions",
-          "meaning": "三个空间维度",
-          "example": "The model was drawn in three spatial dimensions."
+          "word": "reveal",
+          "meaning": "揭示",
+          "example": "The data may reveal a pattern."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 342560,
-      "endMs": 349439,
-      "en": "[Science note] Superstring models commonly use ten spacetime dimensions.",
-      "zh": "【科学说明】超弦模型通常采用十维时空。",
-      "note": "spacetime 包括空间和时间；commonly 说明是所述模型的常见表述，不等于自然界已测得十维。 参考：圆周理论物理研究所，量子场与弦 https://perimeterinstitute.ca/research/research-areas/quantum-fields-and-strings",
+      "startMs": 364340,
+      "endMs": 368300,
+      "en": "One could argue that in this case, string theory really isn't useful at all.",
+      "zh": "有人可能会说，既然如此，弦理论根本就没有用。",
+      "note": "one could argue 引入可争论的观点，作者随后反驳。",
       "vocabs": [
         {
-          "word": "ten spacetime dimensions",
-          "meaning": "十个时空维度；十维时空",
-          "example": "The textbook introduces a model with ten spacetime dimensions."
+          "word": "argue",
+          "meaning": "主张；论辩",
+          "example": "Some argue for a different approach."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 349439,
-      "endMs": 355359,
-      "en": "One approach treats the six extra spatial dimensions as compact rather than simply removing them.",
-      "zh": "一种做法是把六个额外的空间维度视为卷缩的，而不是直接去掉。",
-      "note": "extra 指相对于我们通常体验的空间维度而言额外；compact 在此是数学上的紧致或卷缩表述，不等于不存在。",
+      "startMs": 369140,
+      "endMs": 375240,
+      "en": "Science is all about experiments and predictions. If we can't do those, why should we bother with strings?",
+      "zh": "科学的核心是实验和预测。如果我们无法做到这些，为什么还要费心研究弦呢？",
+      "note": "bother with 表示费心从事；以疑问引出理论工具的价值。",
       "vocabs": [
         {
-          "word": "six extra spatial dimensions",
-          "meaning": "六个额外的空间维度",
-          "example": "The paper compares ways of representing six extra spatial dimensions."
+          "word": "bother with",
+          "meaning": "费心做……",
+          "example": "Don't bother with the extra step."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 355359,
-      "endMs": 361280,
-      "en": "This produces many possible models. No distinctive string theory prediction has confirmed it as a description of our universe.",
-      "zh": "这样就有许多可能的模型。还没有哪项弦理论独有的预测，证实它能够描述我们的宇宙。",
-      "note": "description 在科学语境可以指能描述自然的模型；理论中能写出很多模型不等于实验证实了其中一个。",
+      "startMs": 375800,
+      "endMs": 378140,
+      "en": "It really is all about how we use it.",
+      "zh": "真正的问题在于我们如何使用它。",
+      "note": "all about 表示核心在于。",
       "vocabs": [
         {
-          "word": "a description of our universe",
-          "meaning": "对我们宇宙的一种描述",
-          "example": "The author presents the model as a description of our universe to be tested."
+          "word": "all about",
+          "meaning": "核心在于",
+          "example": "The lesson is all about practice."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 361280,
-      "endMs": 367200,
-      "en": "That leaves the framework's empirical status open.",
-      "zh": "因此，这套框架在实证上是否成立，仍是一个开放问题。",
-      "note": "empirical 指依据实验或观测的；status 在此说证据支持到什么程度，而不是数学形式是否漂亮。",
+      "startMs": 379120,
+      "endMs": 385340,
+      "en": "Physics is based on maths. Two plus two makes four. This is true no matter how you feel about it.",
+      "zh": "物理学以数学为基础。二加二等于四，无论你对此有何感受，这都是真的。",
+      "note": "no matter how 表示无论怎样；作者对比数学关系与主观感受。",
       "vocabs": [
         {
-          "word": "the framework's empirical status",
-          "meaning": "这套框架的实证状态",
-          "example": "The review addresses the framework's empirical status."
+          "word": "maths",
+          "meaning": "数学",
+          "example": "Maths is useful in physics."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 367200,
-      "endMs": 373760,
-      "en": "Experiments and testable predictions remain central to deciding whether a model describes nature.",
-      "zh": "要判断一个模型是否描述了自然，实验和可检验的预测仍然至关重要。",
-      "note": "testable 的 -able 表示可以被检验，不代表该预测已通过检验。",
+      "startMs": 385980,
+      "endMs": 391240,
+      "en": "And the maths in string theory does work out. That's why string theory is still useful.",
+      "zh": "而弦理论的数学确实是成立的。这就是弦理论依然有用的原因。",
+      "note": "does 强调数学推导成立；理论工具有用不等于其描述宇宙已证实。",
       "vocabs": [
         {
-          "word": "testable predictions",
-          "meaning": "可检验的预测",
-          "example": "A useful research proposal often includes testable predictions."
+          "word": "work out",
+          "meaning": "成立；解决",
+          "example": "The numbers work out."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 373760,
-      "endMs": 380079,
-      "en": "why should we bother with strings? It really is all about how we use it. Physics is based on",
-      "zh": "那么，我们为什么还要费心研究弦呢？关键在于怎么使用它。物理学建立在",
-      "note": "bother with 在这里是花时间和精力处理某事，不是去打扰别人；它引出理论有何用途的问题。",
+      "startMs": 392220,
+      "endMs": 396740,
+      "en": "Imagine that you want to build a cruise ship, but you only have blueprints for a small rowing boat.",
+      "zh": "想象一下，你想建造一艘邮轮，却只有小划艇的设计蓝图。",
+      "note": "cruise ship 与 rowing boat 作为不同理论模型尺度的比喻。",
       "vocabs": [
         {
-          "word": "why should we bother with strings",
-          "meaning": "我们为什么还要费心研究弦呢",
-          "example": "The lecture starts by asking, “Why should we bother with strings?”"
+          "word": "blueprints",
+          "meaning": "蓝图",
+          "example": "The architects reviewed the blueprints."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 380079,
-      "endMs": 386400,
-      "en": "maths. Two plus two makes four. This is true no matter how you feel about it.",
-      "zh": "数学之上。二加二等于四，不管你对它有什么感觉，这一点都成立。",
-      "note": "no matter how 引出让步；这里的数学例子区分形式内部的正确性与经验世界是否由该框架描述。",
+      "startMs": 397480,
+      "endMs": 401440,
+      "en": "There are plenty of differences: the engine, the materials, the scale.",
+      "zh": "两者有许多差异：发动机、材料以及规模。",
+      "note": "plenty of 表示大量。",
       "vocabs": [
         {
-          "word": "no matter how you feel about it",
-          "meaning": "不管你对此感觉怎样",
-          "example": "The deadline will not move, no matter how you feel about it."
+          "word": "differences",
+          "meaning": "差异",
+          "example": "The table lists the differences."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 386400,
-      "endMs": 393200,
-      "en": "Mathematical consistency can make a framework useful without showing that nature follows it.",
-      "zh": "只要数学上自洽，一个框架就可能有用，但这并不能证明自然界按它运作。",
-      "note": "consistency 在此指内部没有矛盾；without showing 区分理论工具的用途与实际自然描述的证据。",
+      "startMs": 402440,
+      "endMs": 405980,
+      "en": "But both things are fundamentally the same: things that float.",
+      "zh": "但两者从根本上说是一样的：都是能浮起来的东西。",
+      "note": "fundamentally 指在基本性质上；这是为了建立模型类比。",
       "vocabs": [
         {
-          "word": "Mathematical consistency",
-          "meaning": "数学上的自洽性",
-          "example": "Mathematical consistency is one requirement for the model."
+          "word": "fundamentally",
+          "meaning": "从根本上",
+          "example": "The two methods are fundamentally different."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 393200,
-      "endMs": 398160,
-      "en": "build a cruise ship but you only have blueprints for a small rowing boat. There are plenty of",
-      "zh": "比如想造一艘邮轮，手里却只有一艘小划艇的图纸。两者之间有不少",
-      "note": "blueprint 指设计图纸；这里只是理解理论工具用途的比喻，句末 plenty of 的宾语接下一条。",
+      "startMs": 407380,
+      "endMs": 413300,
+      "en": "So by studying the rowing boat blueprints, you might still learn something about how to build a cruise ship eventually.",
+      "zh": "因此通过研究划艇的蓝图，你或许仍能了解最终如何建造邮轮的一些知识。",
+      "note": "这是利用简化模型理解复杂理论的比喻，而非船舶工程指导。",
       "vocabs": [
         {
-          "word": "blueprints for a small rowing boat",
-          "meaning": "一艘小划艇的图纸",
-          "example": "The museum displays blueprints for a small rowing boat."
+          "word": "eventually",
+          "meaning": "最终",
+          "example": "We eventually found the answer."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 398160,
-      "endMs": 405040,
-      "en": "differences. The engine, the materials, the scale. But both things are fundamentally the same,",
-      "zh": "差别：动力、材料、尺度都不同。但在最基本的一点上，两者相同：",
-      "note": "fundamentally 指在最根本的层面；这里不否认前面说的许多工程差异。",
+      "startMs": 414520,
+      "endMs": 423720,
+      "en": "With string theory, we can try to answer some questions about quantum gravity that have been puzzling physicists for decades, such as how black holes work or the information paradox.",
+      "zh": "利用弦理论，我们可以尝试回答一些困扰物理学家数十年的量子引力问题，例如黑洞的运作机制或信息悖论。",
+      "note": "quantum gravity 指尝试结合量子现象与引力的研究。",
       "vocabs": [
         {
-          "word": "both things are fundamentally the same",
-          "meaning": "两者从根本上是一样的；有一个基本共同点",
-          "example": "The explanation says both things are fundamentally the same at one level."
+          "word": "information paradox",
+          "meaning": "信息悖论",
+          "example": "The black hole information paradox is a theoretical problem."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 405040,
-      "endMs": 411439,
-      "en": "things that float. So by studying the rowing boat blueprints you might still learn something",
-      "zh": "都能浮在水上。因此，研究小划艇的图纸，说不定也能学到一点",
-      "note": "might still 强调即使工具与对象很不同，也可能有所收获，并非一定能解决全部难题。",
+      "startMs": 424460,
+      "endMs": 426640,
+      "en": "String theory may point us in the right direction.",
+      "zh": "弦理论可能为我们指明正确的方向。",
+      "note": "may 保留理论探索的不确定性。",
       "vocabs": [
         {
-          "word": "you might still learn something",
-          "meaning": "你或许仍能学到一些东西",
-          "example": "Even from the rough draft, you might still learn something."
+          "word": "point us in the right direction",
+          "meaning": "为我们指明方向",
+          "example": "The study may point us in the right direction."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 411439,
-      "endMs": 416719,
-      "en": "about how to build a cruise ship eventually. With string theory we can try to answer some",
-      "zh": "日后造邮轮可用的知识。借助弦理论，我们也可以尝试回答一些",
-      "note": "try to answer 强调尝试，而不是已经有了答案；下一条列出理论物理中的问题。",
+      "startMs": 427540,
+      "endMs": 437040,
+      "en": "When used in this spirit, string theory becomes a precious tool for theoretical physicists and help them discover new aspects of the quantum world and some beautiful mathematics.",
+      "zh": "以这种态度使用弦理论时，它就成为理论物理学家珍贵的工具，帮助他们发现量子世界的新侧面和一些优美的数学。",
+      "note": "in this spirit 指作为理论工具进行研究，而非先验认定其为现实。",
       "vocabs": [
         {
-          "word": "we can try to answer",
-          "meaning": "我们可以尝试回答",
-          "example": "We can try to answer the first question with the records we have."
+          "word": "theoretical physicists",
+          "meaning": "理论物理学家",
+          "example": "Theoretical physicists develop mathematical models."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 416719,
-      "endMs": 421679,
-      "en": "questions about quantum gravity that have been puzzling physicists for decades such as how black",
-      "zh": "让物理学家困惑了几十年的量子引力问题，比如黑洞是怎么",
-      "note": "puzzle 作动词表示使人困惑；for decades 说问题长期存在，不等于保证某理论会解决它。",
+      "startMs": 438060,
+      "endMs": 441560,
+      "en": "So maybe the story of string theory is not the theory of everything.",
+      "zh": "因此，也许弦理论的故事并不是万有理论。",
+      "note": "maybe 表示仍有不确定性。",
       "vocabs": [
         {
-          "word": "puzzling physicists for decades",
-          "meaning": "让物理学家困惑了几十年",
-          "example": "The article discusses a question that has been puzzling physicists for decades."
+          "word": "theory of everything",
+          "meaning": "万有理论",
+          "example": "Researchers seek a theory of everything."
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 421679,
-      "endMs": 426640,
-      "en": "holes work or the information paradox. String theory may point us in the right direction.",
-      "zh": "运作的，或黑洞的信息悖论。弦理论也许能给我们指出某个研究方向。",
-      "note": "point someone in the right direction 常用来表示提供研究线索；may 保留判断，非证明模型等同自然。",
+      "startMs": 442440,
+      "endMs": 446680,
+      "en": "But just like the story of the point particle, it may be an extremely useful story.",
+      "zh": "但就像点粒子的故事一样，它也可能是一套极其有用的理论描述。",
+      "note": "just like 引出类比，强调模型可以有用且并非完整刻画现实。",
       "vocabs": [
         {
-          "word": "may point us in the right direction",
-          "meaning": "可能给我们指明方向",
-          "example": "This old map may point us in the right direction."
+          "word": "extremely useful",
+          "meaning": "极其有用的",
+          "example": "The guide is extremely useful."
         }
       ]
     },
     {
       "id": 82,
-      "startMs": 427359,
-      "endMs": 432479,
-      "en": "Used as a theoretical framework, string theory can support new calculations",
-      "zh": "作为一种理论框架使用时，弦理论可以支持一些新的计算，",
-      "note": "过去分词短语表示使用条件；可用于做计算，并不自动构成对宇宙的实证。",
+      "startMs": 447120,
+      "endMs": 456520,
+      "en": "We don't yet know what the true nature of reality is, but we'll keep coming up with stories to try and find out until one day, hopefully, we do know.",
+      "zh": "我们尚不知道现实的真正本质是什么，但会持续提出理论尝试寻找答案，希望有一天我们真的能知道。",
+      "note": "hopefully 表示希望；回到科学模型需检验的主题。",
       "vocabs": [
         {
-          "word": "Used as a theoretical framework",
-          "meaning": "当作理论框架使用时",
-          "example": "Used as a theoretical framework, the model helps organize the questions."
+          "word": "hopefully",
+          "meaning": "希望如此",
+          "example": "Hopefully, we will finish today."
         }
       ]
     },
     {
       "id": 83,
-      "startMs": 432479,
-      "endMs": 437039,
-      "en": "and help reveal connections in theoretical physics and mathematics.",
-      "zh": "也能帮助揭示理论物理和数学之间的联系。",
-      "note": "help 后可接动词原形 reveal；connections 说的是学科框架之间的关联，不是额外维度已经被看到。",
+      "startMs": 458220,
+      "endMs": 464500,
+      "en": "This video was supported by the Swiss National Science Foundation and realized with the scientific advice of Alessandro Sfondrini.",
+      "zh": "本视频得到瑞士国家科学基金会支持，并在 Alessandro Sfondrini 的科学指导下完成。",
+      "note": "Swiss National Science Foundation、Alessandro Sfondrini 为原片致谢中的机构和人名。",
       "vocabs": [
         {
-          "word": "help reveal connections",
-          "meaning": "帮助揭示联系",
-          "example": "The annotated letters help reveal connections between the writers."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 437840,
-      "endMs": 441599,
-      "en": "So maybe the story of string theory is not the theory of everything",
-      "zh": "所以，也许弦理论讲的并不是那个能解释一切的“万有理论”，",
-      "note": "not 这里否定的是一个包罗万象的地位；maybe 使作者的收束保持开放，并不是否定所有理论用途。",
-      "vocabs": [
-        {
-          "word": "not the theory of everything",
-          "meaning": "并非万有理论",
-          "example": "The speaker warns that a useful model is not the theory of everything."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 442240,
-      "endMs": 446640,
-      "en": "but just like the story of the point particle it may be an extremely useful story.",
-      "zh": "但就像点粒子的故事一样，它也许仍是一个非常有用的故事。",
-      "note": "story 在这里比喻帮助理解现实的模型或叙述；有用与已经得到实验证明是两回事。",
-      "vocabs": [
-        {
-          "word": "an extremely useful story",
-          "meaning": "一个极有用的故事或表述框架",
-          "example": "For this lesson, the simplified map is an extremely useful story about the town."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 447360,
-      "endMs": 451680,
-      "en": "We don't yet know what the true nature of reality is but we'll keep coming up with",
-      "zh": "我们还不知道现实的真正本质是什么，不过，我们会继续提出各种",
-      "note": "nature 在这里指本质，而不是景观或自然环境；what 引出未知的问题。",
-      "vocabs": [
-        {
-          "word": "the true nature of reality",
-          "meaning": "现实的真正本质",
-          "example": "The novel asks about the true nature of reality."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 451680,
-      "endMs": 459599,
-      "en": "stories to try and find out until one day hopefully we do know. This video was supported",
-      "zh": "说法，尝试寻找答案，希望终有一天能弄明白。本视频当时得到",
-      "note": "try and do 是口语中 try to do 的常见替代；hopefully 说的是愿望，不是已有答案。",
-      "vocabs": [
-        {
-          "word": "to try and find out",
-          "meaning": "试着找出答案",
-          "example": "We read the old letters to try and find out what happened."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 459599,
-      "endMs": 463840,
-      "en": "by the Swiss National Science Foundation, with scientific advice from",
-      "zh": "瑞士国家科学基金会的支持，科学顾问为",
-      "note": "by 引出历史资助方，with 则另行引出提供科学建议的一方；这里是原片署名。",
-      "vocabs": [
-        {
-          "word": "the Swiss National Science Foundation",
-          "meaning": "瑞士国家科学基金会",
-          "example": "The film credits the Swiss National Science Foundation."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 463840,
-      "endMs": 473199,
-      "en": "Alessandro Sfondrini.",
-      "zh": "亚历山德罗·斯丰德里尼。",
-      "note": "人名保留为历史科学顾问的署名；本条接在 scientific advice from 之后，不必另补头衔。",
-      "vocabs": [
-        {
-          "word": "Alessandro Sfondrini",
-          "meaning": "亚历山德罗·斯丰德里尼",
-          "example": "The closing credits list Alessandro Sfondrini as the scientific adviser."
+          "word": "scientific advice",
+          "meaning": "科学指导",
+          "example": "The project received scientific advice."
         }
       ]
     }
