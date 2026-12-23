@@ -7,1200 +7,750 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3000,
+      "endMs": 2740,
       "en": "The simple questions are the hardest ones to answer.",
-      "zh": "最简单的问题，往往最难回答。",
-      "note": "ones 代替前面的复数名词 questions；to answer 说明难在哪里。",
+      "zh": "简单的问题是最难回答的。",
+      "note": "ones 替代 questions；最高级表达程度。",
       "vocabs": [
         {
-          "word": "the hardest ones to answer",
-          "meaning": "最难回答的那些",
-          "example": "The short questions were the hardest ones to answer."
+          "word": "the hardest ones",
+          "meaning": "最难的那些",
+          "example": "These are the hardest ones to solve."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 5000,
-      "en": "What is a thing?",
-      "zh": "什么算是一个事物？",
-      "note": "thing 泛指事物；这里刻意用日常词提出抽象问题。",
+      "startMs": 3340,
+      "endMs": 8740,
+      "en": "What is a thing? Why do things happen? And why do they happen the way they do?",
+      "zh": "事物是什么？为什么事物会发生？为什么它们会以这样的方式发生？",
+      "note": "the way they do 表它们实际发生的方式。",
       "vocabs": [
         {
-          "word": "What is a thing",
-          "meaning": "什么是一个事物",
-          "example": "What is a thing you would never lend out?"
+          "word": "the way they do",
+          "meaning": "以它们实际的方式",
+          "example": "Why do birds move the way they do?"
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 5000,
-      "endMs": 7000,
-      "en": "Why do things happen?",
-      "zh": "事情为什么会发生？",
-      "note": "why 问原因，do 帮助构成疑问句，happen 用原形。",
+      "startMs": 9440,
+      "endMs": 11420,
+      "en": "Let's try to approach this step by step.",
+      "zh": "让我们试着一步一步地探讨这个问题。",
+      "note": "approach 在此指着手处理一个问题。",
       "vocabs": [
         {
-          "word": "Why do things happen",
-          "meaning": "事情为什么会发生",
-          "example": "Why do things happen in that order?"
+          "word": "step by step",
+          "meaning": "一步一步地",
+          "example": "We solved it step by step."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 7000,
-      "endMs": 9000,
-      "en": "And why do they happen the way they do?",
-      "zh": "又为什么偏偏这样发生？",
-      "note": "do 替代前面已经提到的 happen；重点从是否发生变成怎样发生。",
+      "startMs": 12060,
+      "endMs": 13160,
+      "en": "What are you made of?",
+      "zh": "你是由什么构成的？",
+      "note": "be made of 询问组成。",
       "vocabs": [
         {
-          "word": "the way they do",
-          "meaning": "以实际发生的那种方式",
-          "example": "Why do buses line up the way they do?"
+          "word": "made of",
+          "meaning": "由……组成",
+          "example": "The cup is made of glass."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 9000,
-      "endMs": 12000,
-      "en": "Let's try to approach this step by step.",
-      "zh": "我们试着一步一步来理解。",
-      "note": "固定搭配，强调分步骤推进；作状语时通常不加连字符。",
+      "startMs": 13760,
+      "endMs": 19860,
+      "en": "You are matter, which is made of molecules, which are made of atoms, and those are made of elementary particles.",
+      "zh": "你是物质，物质由分子构成，分子由原子构成，而原子由基本粒子构成。",
+      "note": "重复关系从句说明层级；原片对普通物质结构作简化。",
       "vocabs": [
         {
-          "word": "step by step",
-          "meaning": "一步一步地",
-          "example": "Let's read the instructions step by step."
+          "word": "elementary particles",
+          "meaning": "基本粒子",
+          "example": "Physicists study elementary particles."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 12000,
-      "endMs": 14000,
-      "en": "What are you made of?",
-      "zh": "你是由什么构成的？",
-      "note": "be made of 询问组成；把 are 放在主语前，形成疑问句。",
+      "startMs": 20640,
+      "endMs": 26200,
+      "en": "But if elementary particles are the smallest things that exist, what are they made of?",
+      "zh": "可是，如果基本粒子是存在的最小事物，它们又由什么构成？",
+      "note": "that exist 修饰 things；提出更基本的物理问题。",
       "vocabs": [
         {
-          "word": "are you made of",
-          "meaning": "你由什么构成",
-          "example": "What are these buttons made of?"
+          "word": "the smallest things",
+          "meaning": "最小的事物",
+          "example": "These are the smallest things visible here."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 14000,
-      "endMs": 20000,
-      "en": "Your body contains molecules and atoms; atoms contain electrons and nuclei built from smaller constituents.",
-      "zh": "你的身体里有分子和原子；原子中有电子，也有由更小成分构成的原子核。",
-      "note": "过去分词短语修饰 nuclei，而不是说同一句中的电子也由这些成分构成。本条采用科学整理版表述。",
+      "startMs": 34580,
+      "endMs": 37840,
+      "en": "To answer a simple question, let's start simply.",
+      "zh": "为了回答一个简单的问题，我们就从简单的地方开始。",
+      "note": "to answer 为目的不定式；simply 修饰 start。",
       "vocabs": [
         {
-          "word": "built from smaller constituents",
-          "meaning": "由更小的组成成分构成",
-          "example": "The pattern is built from smaller constituents repeated across the page."
+          "word": "start simply",
+          "meaning": "从简单处开始",
+          "example": "Let's start simply and add details later."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 20000,
-      "endMs": 27000,
-      "en": "So how does physics describe the elementary particles for which no smaller constituents are known?",
-      "zh": "那么，对于那些尚未发现有更小组成成分的基本粒子，物理学是怎样描述的？",
-      "note": "are known 指当前实验认识的边界，不是对其最终本质下定论；本条为科学整理版表述。",
+      "startMs": 38540,
+      "endMs": 44840,
+      "en": "Let's wipe the universe clean, away with matter, antimatter, radiation, particles, anything.",
+      "zh": "让我们把宇宙清空，去掉物质、反物质、辐射、粒子，一切东西。",
+      "note": "wipe ... clean 是比喻清空；这是思想实验。",
       "vocabs": [
         {
-          "word": "no smaller constituents are known",
-          "meaning": "尚不知有更小的组成成分",
-          "example": "The book describes cases for which no smaller constituents are known."
+          "word": "wipe the universe clean",
+          "meaning": "把宇宙清空",
+          "example": "Imagine trying to wipe the universe clean."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 30000,
-      "endMs": 35000,
-      "en": "What is Empty Space?",
-      "zh": "何为空无一物的空间？",
-      "note": "这是标题式问句，实词大写；empty 的物理含义要由后文限定。",
+      "startMs": 45520,
+      "endMs": 48640,
+      "en": "Now let's take a closer look at absolutely nothing.",
+      "zh": "现在，让我们仔细看看彻底的空无。",
+      "note": "absolutely 强化 nothing；用反常识引出真空概念。",
       "vocabs": [
         {
-          "word": "What is Empty Space",
-          "meaning": "什么是空无一物的空间",
-          "example": "The exhibit opens with the question “What is Empty Space?”"
+          "word": "take a closer look at",
+          "meaning": "仔细看看",
+          "example": "Take a closer look at the picture."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 35000,
-      "endMs": 38000,
-      "en": "To answer a simple question, let's start simply.",
-      "zh": "要回答一个简单的问题，就先从简单处说起。",
-      "note": "simply 修饰 start，和前面的形容词 simple 相互呼应。",
+      "startMs": 48860,
+      "endMs": 52640,
+      "en": "What is empty space? Is it what we call a vacuum?",
+      "zh": "空无一物的空间是什么？就是我们所称的真空吗？",
+      "note": "what we call 为名词性从句。",
       "vocabs": [
         {
-          "word": "let's start simply",
-          "meaning": "我们从简单处开始吧",
-          "example": "The topic can get complicated, so let's start simply."
+          "word": "a vacuum",
+          "meaning": "真空",
+          "example": "Sound cannot travel through a vacuum."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 38000,
-      "endMs": 45000,
-      "en": "Let's wipe the universe clean, away with matter, antimatter, radiation, particles, anything.",
-      "zh": "想象把宇宙清空：物质、反物质、辐射、粒子，统统拿掉。",
-      "note": "wipe … clean 是结果结构，clean 说明清理后的状态；本条只是假想，不是现实操作。",
+      "startMs": 52920,
+      "endMs": 57860,
+      "en": "There are no atoms, no matter, nothing. Is it really all that empty?",
+      "zh": "没有原子，没有物质，什么都没有。它真的那么空吗？",
+      "note": "all that 修饰程度，在疑问句中意为那么。",
       "vocabs": [
         {
-          "word": "wipe the universe clean",
-          "meaning": "把宇宙彻底清空",
-          "example": "In the story, the author pretends to wipe the universe clean."
+          "word": "all that empty",
+          "meaning": "那么空",
+          "example": "The room is not all that empty."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 45000,
-      "endMs": 49000,
-      "en": "Now let's take a closer look at absolutely nothing.",
-      "zh": "现在，让我们仔细看看这片「什么都没有」的地方。",
-      "note": "take a look at 是固定搭配；closer 指观察得更仔细，不必真的靠近。",
+      "startMs": 58680,
+      "endMs": 61540,
+      "en": "Nothing gives us the building blocks for everything.",
+      "zh": "空无却给了我们构建万物的基本积木。",
+      "note": "building blocks 比喻基础组成部分；这里描述量子场，不是绝对虚无。",
       "vocabs": [
         {
-          "word": "take a closer look at",
-          "meaning": "更仔细地看看",
-          "example": "Let's take a closer look at the map."
+          "word": "building blocks",
+          "meaning": "基本组成部分",
+          "example": "Letters are building blocks of written language."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 49000,
-      "endMs": 51000,
-      "en": "What is empty space?",
-      "zh": "什么是空无一物的空间？",
-      "note": "本句用普通句式回到标题问题，还没有给出定义。",
+      "startMs": 62180,
+      "endMs": 71960,
+      "en": "In a sense, empty space is a lot like a vast calm ocean. While the water is very still when nothing is happening, a stiff breeze can create some serious waves.",
+      "zh": "从某种意义上，空旷的空间很像广阔平静的海洋。虽然什么都没发生时水很平静，但一阵强风就能掀起相当大的波浪。",
+      "note": "in a sense 表在特定意义上；海洋比喻场的激发。",
       "vocabs": [
         {
-          "word": "What is empty space",
-          "meaning": "什么是空无一物的空间",
-          "example": "A student asked, “What is empty space?”"
+          "word": "In a sense",
+          "meaning": "从某种意义上",
+          "example": "In a sense, the two ideas are similar."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 51000,
-      "endMs": 53000,
-      "en": "Is it what we call a vacuum?",
-      "zh": "它就是我们所说的真空吗？",
-      "note": "what we call 引出所用名称；整句是询问，不是确认两个说法完全等价。",
+      "startMs": 72660,
+      "endMs": 78640,
+      "en": "Our universe works a lot like this. There are these oceans everywhere. Physicists call them fields.",
+      "zh": "我们的宇宙的运作方式很像这样。这样的海洋无处不在。物理学家称它们为场。",
+      "note": "call them fields 是动词加宾语补语；海洋是比喻。",
       "vocabs": [
         {
-          "word": "what we call a vacuum",
-          "meaning": "我们所说的真空",
-          "example": "This passage introduces what we call a vacuum."
+          "word": "physicists",
+          "meaning": "物理学家",
+          "example": "Physicists study how matter behaves."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 53000,
-      "endMs": 56000,
-      "en": "An idealized vacuum has no ordinary matter particles in it.",
-      "zh": "理想化的真空中没有普通物质粒子。",
-      "note": "idealized 指为了讨论而作了简化的模型；没有普通物质粒子不等于对一切物理内容作断言。",
+      "startMs": 79280,
+      "endMs": 82900,
+      "en": "This might be strange and new, but think about radiation, for example.",
+      "zh": "这可能有点新奇陌生，但比如说，想想辐射。",
+      "note": "might 表可能；for example 引入例子。",
       "vocabs": [
         {
-          "word": "An idealized vacuum",
-          "meaning": "理想化的真空",
-          "example": "The model begins with an idealized vacuum."
+          "word": "for example",
+          "meaning": "比如",
+          "example": "Consider sunlight, for example."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 56000,
-      "endMs": 58000,
-      "en": "Is it really all that empty?",
-      "zh": "它真的有那么空吗？",
-      "note": "all that 在疑问句中加强对程度的追问，相当于“真有那么……吗”。",
+      "startMs": 83620,
+      "endMs": 93520,
+      "en": "By exciting what's known as the electromagnetic field, a little kink is created, which is the particle we call the photon, the particle that carries radiation. We perceive it as light.",
+      "zh": "通过激发所谓的电磁场，产生一个小波动，即我们称作光子的粒子，也就是携带辐射的粒子。我们把它感知为光。",
+      "note": "by exciting 表方式；kink 是场激发的通俗比喻。",
       "vocabs": [
         {
-          "word": "really all that empty",
-          "meaning": "真有那么空",
-          "example": "Is that theater really all that empty on weeknights?"
+          "word": "electromagnetic field",
+          "meaning": "电磁场",
+          "example": "Light is associated with an electromagnetic field."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 58000,
-      "endMs": 62000,
-      "en": "Quantum field theory does not describe that vacuum as a literal absence of everything.",
-      "zh": "在量子场论中，真空并不等于字面上的什么都没有。",
-      "note": "literal 强调按字面理解，与下一条用海洋作类比相对。",
+      "startMs": 94380,
+      "endMs": 98480,
+      "en": "This isn't unique to light. Every particle in the universe is made this way.",
+      "zh": "这并非光所独有。宇宙中的每个粒子都以这种方式构成。",
+      "note": "unique to 表某事独有；量子场论中基本粒子可视为场的激发。",
       "vocabs": [
         {
-          "word": "a literal absence of everything",
-          "meaning": "字面意义上的一无所有",
-          "example": "An empty shelf doesn't suggest a literal absence of everything in the room."
+          "word": "unique to",
+          "meaning": "……所独有",
+          "example": "The feature is unique to this model."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 62000,
-      "endMs": 66000,
-      "en": "One analogy is a vast, calm ocean.",
-      "zh": "可以打个比方，想象一片广阔而平静的海洋。",
-      "note": "vast 描写范围，calm 描写状态；海洋是类比，不是真空里有海水。",
+      "startMs": 99020,
+      "endMs": 102840,
+      "en": "There are fields for every particle of matter, all with their own rules.",
+      "zh": "每种物质粒子都有对应的场，而且都遵守自己的规则。",
+      "note": "with 补充说明状态；为标准模型的入门叙述。",
       "vocabs": [
         {
-          "word": "a vast, calm ocean",
-          "meaning": "一片广阔而平静的海洋",
-          "example": "The painting shows a vast, calm ocean under a pale sky."
+          "word": "their own rules",
+          "meaning": "各自的规则",
+          "example": "Different systems have their own rules."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 66000,
-      "endMs": 72000,
-      "en": "While the water is very still when nothing is happening, a stiff breeze can create some serious waves.",
-      "zh": "风平浪静时，海面几乎不动，但一阵强风就可能掀起不小的浪。",
-      "note": "stiff 与 breeze 搭配表示风较强，不是形容风很僵硬。",
+      "startMs": 103600,
+      "endMs": 111200,
+      "en": "For example, along with the electromagnetic field, there is an electron field everywhere in the universe, and little kinks in that field are electrons.",
+      "zh": "例如，除了电磁场外，宇宙中还有无处不在的电子场，那个场中的小波动就是电子。",
+      "note": "along with 表伴随；电子是电子场的量子激发。",
       "vocabs": [
         {
-          "word": "a stiff breeze",
-          "meaning": "一阵强风",
-          "example": "A stiff breeze blew through the open windows."
+          "word": "electron field",
+          "meaning": "电子场",
+          "example": "Quantum field theory describes the electron field."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 72000,
-      "endMs": 74000,
-      "en": "The analogy helps introduce how disturbances can carry energy.",
-      "zh": "这个比方有助于说明，扰动是怎样携带能量的。",
-      "note": "carry 在这里表示能量通过扰动传播，并不是把能量当作能拿在手里的东西。",
+      "startMs": 111880,
+      "endMs": 121360,
+      "en": "Altogether, the fields of our universe can produce 17 particles, which can be divided into three categories. The leptons and the quarks and the bosons.",
+      "zh": "总计，我们宇宙的场可以产生 17 种粒子，它们可以分成三类：轻子、夸克和玻色子。",
+      "note": "can be divided into 表可被划分为；17 是标准模型常见分类计数，不包括引力子。",
       "vocabs": [
         {
-          "word": "disturbances can carry energy",
-          "meaning": "扰动可以携带能量",
-          "example": "The classroom video explains how disturbances can carry energy through a material."
+          "word": "divided into",
+          "meaning": "被划分为",
+          "example": "The course is divided into three sections."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 74000,
-      "endMs": 76000,
-      "en": "Instead of water, the theory describes fields throughout space.",
-      "zh": "理论所描述的不是水，而是遍布空间的场。",
-      "note": "throughout 强调分布在整个范围；这里的 space 指空间本身。",
+      "startMs": 122280,
+      "endMs": 129320,
+      "en": "Leptons consist of the electron as well as its cousins, muon and tau particles. Each has an associated neutrino.",
+      "zh": "轻子包括电子以及它的近亲 μ 子和 τ 子。每一种都有相应的中微子。",
+      "note": "as well as 表此外；muon、tau 是术语的规范拼写。",
       "vocabs": [
         {
-          "word": "throughout space",
-          "meaning": "遍布空间；在整个空间中",
-          "example": "The diagram uses arrows to represent a field throughout space."
+          "word": "associated neutrino",
+          "meaning": "相应的中微子",
+          "example": "Each charged lepton has an associated neutrino."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 76000,
-      "endMs": 79000,
-      "en": "Physicists use the term quantum fields.",
-      "zh": "物理学家称之为「量子场」。",
-      "note": "term 在这里指专业用语；常以 use the term X 引出正式叫法。",
+      "startMs": 130140,
+      "endMs": 140820,
+      "en": "Then there are quarks. The quarks are the nuclear family of particles. They're always found bound together in groups and pairs and make up protons and neutrons, which make up the nuclei of atoms.",
+      "zh": "然后是夸克。夸克是粒子的核心家庭。它们总是成组或成对地结合在一起，构成质子和中子，而后两者构成原子核。",
+      "note": "bound together 为过去分词；nuclear family 是双关，夸克禁闭是原片简化说明。",
       "vocabs": [
         {
-          "word": "use the term",
-          "meaning": "使用……这个术语",
-          "example": "Botanists use the term seedling for a young plant grown from seed."
+          "word": "bound together",
+          "meaning": "结合在一起",
+          "example": "The pieces are bound together."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 79000,
-      "endMs": 83000,
-      "en": "This might be strange and new, but think about radiation, for example.",
-      "zh": "这听起来也许陌生，不过不妨拿辐射来想一想。",
-      "note": "for example 可放在句末补充说明刚提出的是一个例子。",
+      "startMs": 141420,
+      "endMs": 152780,
+      "en": "Together, the leptons and quarks are the matter particles. They make up all the things you see. The air you breathe, the Sun that warms you, the computer you're using right now to distract yourself from the stuff you should be doing.",
+      "zh": "轻子和夸克一起构成物质粒子。它们构成你看到的一切：你呼吸的空气、温暖你的太阳，以及你此刻用来分散注意力、逃避该做事情的电脑。",
+      "note": "make up 表构成；distract yourself from 表把注意力从某事移开，是幽默口吻。",
       "vocabs": [
         {
-          "word": "for example",
-          "meaning": "比如；举例来说",
-          "example": "Think about the way an echo travels, for example."
+          "word": "distract yourself from",
+          "meaning": "让自己从……分心",
+          "example": "Don't distract yourself from the task."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 83000,
-      "endMs": 88000,
-      "en": "A quantum excitation of the electromagnetic field",
-      "zh": "电磁场的一份量子激发，",
-      "note": "field 指场本身；原句说的是它的一个量子激发，不能把整个场当成一个光子。",
+      "startMs": 153360,
+      "endMs": 156240,
+      "en": "But things don't just exist, they also do stuff.",
+      "zh": "但事物并不只是存在，它们还会做各种事情。",
+      "note": "stuff 在这里泛指活动或事情。",
       "vocabs": [
         {
-          "word": "the electromagnetic field",
-          "meaning": "电磁场",
-          "example": "We drew a diagram to represent the electromagnetic field."
+          "word": "do stuff",
+          "meaning": "做各种事情",
+          "example": "The device can do stuff automatically."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 88000,
-      "endMs": 92000,
-      "en": "is what we call a photon.",
-      "zh": "就是我们所说的光子。",
-      "note": "what we call X 表示“我们称之为 X 的东西”，承接前条说明名称。",
+      "startMs": 156780,
+      "endMs": 162300,
+      "en": "In some philosophical sense, the properties of a thing are just as much a part of it as existence itself.",
+      "zh": "在某种哲学意义上，事物的属性和存在本身一样，都是它的一部分。",
+      "note": "as much ... as 进行程度比较。",
       "vocabs": [
         {
-          "word": "what we call a photon",
-          "meaning": "我们所说的光子",
-          "example": "The smallest packet of light in this model is what we call a photon."
+          "word": "existence itself",
+          "meaning": "存在本身",
+          "example": "The question concerns existence itself."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 92000,
-      "endMs": 94000,
-      "en": "Visible light is one part of the electromagnetic spectrum.",
-      "zh": "可见光是电磁波谱的一部分。",
-      "note": "one part of 表明属于一个更大整体，没说其他部分占多大比例。",
+      "startMs": 162840,
+      "endMs": 166140,
+      "en": "This is where the bosons and the fields that make them come into play.",
+      "zh": "这就是玻色子和产生它们的场发挥作用的地方。",
+      "note": "come into play 表开始发挥作用。",
       "vocabs": [
         {
-          "word": "one part of",
-          "meaning": "……的一部分",
-          "example": "The lobby is only one part of the exhibition space."
+          "word": "come into play",
+          "meaning": "发挥作用",
+          "example": "Several factors come into play."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 94000,
-      "endMs": 96000,
-      "en": "This isn't unique to light.",
-      "zh": "这并不是光独有的现象。",
-      "note": "unique to X 指只有 X 才有；原句用否定拓展到光以外。",
+      "startMs": 166640,
+      "endMs": 171880,
+      "en": "While the quarks and leptons are made by matter fields, the bosons are made by force fields.",
+      "zh": "夸克和轻子由物质场产生，而玻色子则由力场产生。",
+      "note": "while 对比两者；原片概括，包括希格斯玻色子在内并非所有玻色子都是力媒介。",
       "vocabs": [
         {
-          "word": "unique to light",
-          "meaning": "为光所独有",
-          "example": "The exhibit asks which of these properties, if any, are unique to light."
+          "word": "matter fields",
+          "meaning": "物质场",
+          "example": "The illustration depicts matter fields."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 96000,
-      "endMs": 99000,
-      "en": "In quantum field theory, elementary particles are described as excitations of fields.",
-      "zh": "在量子场论中，基本粒子被描述为场的激发。",
-      "note": "describe A as B 表示用 B 来刻画 A；被动形式突出所用的理论描述。",
+      "startMs": 172280,
+      "endMs": 178320,
+      "en": "We call a rule of the universe a force, and so far four fundamental forces have been discovered.",
+      "zh": "我们把宇宙的一条规则称为力，而迄今发现了四种基本相互作用。",
+      "note": "so far 指迄今；四种相互作用为现有物理框架。",
       "vocabs": [
         {
-          "word": "described as",
-          "meaning": "被描述为",
-          "example": "The path is described as gentle, though it gets steep near the end."
+          "word": "fundamental forces",
+          "meaning": "基本相互作用",
+          "example": "The lecture covers fundamental forces."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 99000,
-      "endMs": 103000,
-      "en": "The different fields have distinct properties and interactions.",
-      "zh": "不同的场有各自的性质和相互作用。",
-      "note": "distinct 表示彼此有别；interactions 在物理语境中译为“相互作用”。",
+      "startMs": 179260,
+      "endMs": 183100,
+      "en": "Electromagnetism, gravity, and the strong and weak nuclear forces.",
+      "zh": "电磁相互作用、引力，以及强、弱核力。",
+      "note": "列举四种相互作用；nuclear forces 是通俗叫法。",
       "vocabs": [
         {
-          "word": "distinct properties and interactions",
-          "meaning": "不同的性质和相互作用",
-          "example": "In the game, each material has distinct properties and interactions."
+          "word": "Electromagnetism",
+          "meaning": "电磁相互作用",
+          "example": "Electromagnetism explains many everyday effects."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 103000,
-      "endMs": 108000,
-      "en": "For example, the electron is associated with an electron field,",
-      "zh": "比如，电子与电子场相关联，",
-      "note": "associated with 表示二者有关联，不等于说一个电子就是整个电子场；后半句待续。",
+      "startMs": 183840,
+      "endMs": 189080,
+      "en": "These forces are the rulebook of a game where the pieces are particles and the game is the universe.",
+      "zh": "这些力就是一场游戏的规则书，棋子是粒子，游戏就是宇宙。",
+      "note": "where 修饰 game；rulebook 比喻自然规律。",
       "vocabs": [
         {
-          "word": "is associated with",
-          "meaning": "与……相关联",
-          "example": "The blue icon is associated with saved drafts."
+          "word": "rulebook",
+          "meaning": "规则书",
+          "example": "Read the rulebook before playing."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 108000,
-      "endMs": 111000,
-      "en": "and an electron is a quantum excitation of that field.",
-      "zh": "而电子就是那个场的一种量子激发。",
-      "note": "excitation 在物理语境指「激发」，不是日常所说的兴奋；that field 指前文已提到的场。",
+      "startMs": 189580,
+      "endMs": 192740,
+      "en": "They tell particles what they can do and how they can do it.",
+      "zh": "它们告诉粒子可以做什么，以及如何做。",
+      "note": "两个间接疑问从句并列；拟人化比喻。",
       "vocabs": [
         {
-          "word": "a quantum excitation",
-          "meaning": "一种量子激发",
-          "example": "The lecture described an electron as a quantum excitation of the electron field."
+          "word": "what they can do",
+          "meaning": "它们能做什么",
+          "example": "The manual explains what they can do."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 111000,
-      "endMs": 117000,
-      "en": "In a common counting convention, the Standard Model lists 17 elementary-particle types,",
-      "zh": "按一种常见的计数口径，标准模型列出17类基本粒子，",
-      "note": "convention 指约定采用的分类或计数办法；这里数的是类型，而不是逐个列举粒子状态。标准模型概览：https://home.cern/science/physics/standard-model/",
+      "startMs": 193260,
+      "endMs": 199800,
+      "en": "Bishops move diagonally, massless particles move at the speed of light, knights can jump, gravity attracts.",
+      "zh": "象走斜线，无质量粒子以光速运动，马可以跳跃，引力会产生吸引。",
+      "note": "交替列举国际象棋规则和物理规律；无静质量粒子在真空传播为 c。",
       "vocabs": [
         {
-          "word": "a common counting convention",
-          "meaning": "一种常见的计数约定",
-          "example": "The guide uses a common counting convention for the floors of a building."
+          "word": "move diagonally",
+          "meaning": "斜向移动",
+          "example": "Bishops move diagonally in chess."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 117000,
-      "endMs": 121000,
-      "en": "organized as leptons, quarks, and bosons.",
-      "zh": "分为轻子、夸克和玻色子。",
-      "note": "organized 承接上句，可理解为 which are organized；as 后列出分类。",
+      "startMs": 200580,
+      "endMs": 209000,
+      "en": "The forces are the rules for how particles interact, which ultimately make them the rules for how particles assemble into all the big things we see in the universe.",
+      "zh": "力是粒子如何相互作用的规则，最终也是粒子如何组装成我们在宇宙中看到的一切大型事物的规则。",
+      "note": "ultimately 表最终；assemble into 指组合成。",
       "vocabs": [
         {
-          "word": "organized as",
-          "meaning": "归类为；组织成",
-          "example": "The archive is organized as a collection of letters, photographs, and maps."
+          "word": "assemble into",
+          "meaning": "组装成",
+          "example": "The components assemble into a unit."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 121000,
-      "endMs": 127000,
-      "en": "Charged leptons include the electron, muon, and tau.",
-      "zh": "带电轻子包括电子、μ子和τ子。",
-      "note": "charged 在此指带电，不是「收费的」；tau 是希腊字母 τ 的英文名称，也用来简称τ子。",
+      "startMs": 209600,
+      "endMs": 218640,
+      "en": "Gravity isn't just the rule for orbits around the Sun or apples falling from trees. As a rule, it says matter attracts, which builds planets and stars.",
+      "zh": "引力不仅是绕太阳运行或苹果从树上掉下的规则。作为规律，它说物质相互吸引，这就形成了行星和恒星。",
+      "note": "as a rule 在此指作为物理规则；广义相对论对引力的描述并不限于物质间吸引。",
       "vocabs": [
         {
-          "word": "Charged leptons",
-          "meaning": "带电轻子",
-          "example": "Charged leptons appear in a separate row on our classroom chart."
+          "word": "apples falling from trees",
+          "meaning": "苹果从树上落下",
+          "example": "The story mentions apples falling from trees."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 127000,
-      "endMs": 129000,
-      "en": "Each has an associated type of neutrino.",
-      "zh": "每种带电轻子各有一种对应的中微子。",
-      "note": "associated 强调有对应关系；Each 是单数，所以后面用 has。",
+      "startMs": 219840,
+      "endMs": 229340,
+      "en": "Electromagnetism isn't just a rule for magnets attracting or repelling or electric currents in light bulbs. It governs all atomic bonds, building every molecule.",
+      "zh": "电磁相互作用不只是磁铁吸引或排斥、电灯泡中电流的规律。它支配所有原子键，构成每个分子。",
+      "note": "govern 表支配；化学键主要由电磁相互作用及量子机制决定。",
       "vocabs": [
         {
-          "word": "an associated type",
-          "meaning": "一种相关联的类型",
-          "example": "Each class has an associated type of homework."
+          "word": "atomic bonds",
+          "meaning": "原子键",
+          "example": "Atomic bonds determine chemical properties."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 129000,
-      "endMs": 131000,
-      "en": "Then there are quarks.",
-      "zh": "接下来是夸克。",
-      "note": "Then 放句首，表示讲解转入下一个类别，而不是描述事件先后。",
+      "startMs": 230100,
+      "endMs": 234380,
+      "en": "Together, forces and particles are sort of like the Tinker Toys of existence.",
+      "zh": "力和粒子一起，有点像构建存在的 Tinker Toys 玩具。",
+      "note": "sort of like 表近似比喻；Tinker Toys 是搭建玩具。",
       "vocabs": [
         {
-          "word": "Then there are",
-          "meaning": "接下来还有……",
-          "example": "Then there are the smaller rooms at the back of the gallery."
+          "word": "sort of like",
+          "meaning": "有点像",
+          "example": "The model is sort of like a puzzle."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 131000,
-      "endMs": 134000,
-      "en": "Quarks are another family of elementary particles.",
-      "zh": "夸克是另一类基本粒子。",
-      "note": "family 在科学分类中可指一组相关事物，不一定表示生物的科或亲属。",
+      "startMs": 235120,
+      "endMs": 242160,
+      "en": "The bosons are like messengers passed between, you could say, connecting the matter particles, which they use to tell each other how to move.",
+      "zh": "玻色子像是在粒子之间传递的信使，可以说连接物质粒子，而粒子利用它们告诉彼此如何运动。",
+      "note": "messengers 指传递者；交换粒子是相互作用的量子场论比喻。",
       "vocabs": [
         {
-          "word": "another family of",
-          "meaning": "另一类……",
-          "example": "The designer tried another family of fonts for the headings."
+          "word": "messengers",
+          "meaning": "信使",
+          "example": "Messages travel through several messengers."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 134000,
-      "endMs": 137000,
-      "en": "Under ordinary conditions we observe them bound in composite particles,",
-      "zh": "在通常条件下，我们观察到的是束缚在复合粒子中的夸克，",
-      "note": "under 搭配 conditions 表示某种结论适用的条件，不是字面上的「在下方」。",
+      "startMs": 242980,
+      "endMs": 247060,
+      "en": "Each particle uses a certain set of the forces to interact with other particles.",
+      "zh": "每种粒子使用特定的一组力，与其他粒子相互作用。",
+      "note": "a certain set of 指特定集合。",
       "vocabs": [
         {
-          "word": "Under ordinary conditions",
-          "meaning": "在通常条件下",
-          "example": "Under ordinary conditions, the trip takes less than an hour."
+          "word": "interact with",
+          "meaning": "与……相互作用",
+          "example": "The two substances interact with each other."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 137000,
-      "endMs": 141000,
-      "en": "including protons and neutrons, which form most atomic nuclei.",
-      "zh": "质子和中子就是这类复合粒子的例子；它们构成了大多数原子核。",
-      "note": "including 在此举例，不表示只包括这两种粒子；which 指质子和中子。",
+      "startMs": 247760,
+      "endMs": 256040,
+      "en": "Quarks, for example, can interact with each other with electromagnetism and the strong nuclear force, but electrons don't use the strong force, just electromagnetism.",
+      "zh": "例如，夸克可以通过电磁相互作用和强核力彼此作用，但电子不用强力，只用电磁相互作用。",
+      "note": "for example 引出例子；电子不参加强相互作用，但也可参加弱相互作用和引力，原片简化对比。",
       "vocabs": [
         {
-          "word": "protons and neutrons",
-          "meaning": "质子和中子",
-          "example": "The diagram uses different colors for protons and neutrons."
+          "word": "the strong nuclear force",
+          "meaning": "强核力",
+          "example": "The strong nuclear force helps bind nuclei."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 141000,
-      "endMs": 144000,
-      "en": "In the Standard Model, quarks and leptons are classed as matter particles.",
-      "zh": "在标准模型中，夸克和轻子被归为物质粒子。",
-      "note": "class 作动词表示分类；be classed as 和 be classified as 都可表示「被划为」。",
+      "startMs": 256420,
+      "endMs": 261720,
+      "en": "The quarks exchange strong force bosons, communicating the strong nuclear attraction to each other,",
+      "zh": "夸克交换强力玻色子，向彼此传达强核吸引，",
+      "note": "exchange 表交换；为量子场论中的示意。",
       "vocabs": [
         {
-          "word": "are classed as",
-          "meaning": "被归为……",
-          "example": "The smallest items are classed as samples rather than finished pieces."
+          "word": "strong force bosons",
+          "meaning": "强相互作用的玻色子",
+          "example": "The diagram illustrates strong force bosons."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 144000,
-      "endMs": 146000,
-      "en": "Their combinations form ordinary matter around us.",
-      "zh": "它们的组合构成了我们周围的普通物质。",
-      "note": "ordinary 限定 matter 的类别；下两条用身边的东西举例。",
+      "startMs": 262000,
+      "endMs": 267080,
+      "en": "while the protons they build exchange particles of electromagnetism, photons, with the electrons.",
+      "zh": "而它们组成的质子则与电子交换电磁相互作用的粒子，也就是光子。",
+      "note": "photons 为同位语；此处是相互作用的理论描述。",
       "vocabs": [
         {
-          "word": "ordinary matter",
-          "meaning": "普通物质",
-          "example": "The chapter begins with familiar examples of ordinary matter."
+          "word": "exchange particles",
+          "meaning": "交换粒子",
+          "example": "The model describes how particles exchange particles."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 146000,
-      "endMs": 149000,
-      "en": "The air you breathe, the sun that warms you,",
-      "zh": "比如你呼吸的空气、给你温暖的太阳，",
-      "note": "you breathe 是修饰 air 的定语从句，省略了作宾语的 that。",
+      "startMs": 267960,
+      "endMs": 274480,
+      "en": "Thus, the quarks end up locked up in nuclei, while the electrons remain attached by their electric attraction, building atoms.",
+      "zh": "于是夸克最终被束缚在原子核中，电子则通过电吸引保持结合，构建原子。",
+      "note": "end up 表最终状态；夸克首先被禁闭在强子中，原子核由强子构成。",
       "vocabs": [
         {
-          "word": "The air you breathe",
-          "meaning": "你呼吸的空气",
-          "example": "The air you breathe feels cooler under the trees."
+          "word": "end up",
+          "meaning": "最终成为；最终处于",
+          "example": "We may end up staying home."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 149000,
-      "endMs": 153000,
-      "en": "the computer you're using right now to distract yourself from the stuff you should be doing.",
-      "zh": "还有你手边这台电脑：你正在用它分散注意力，好不去做你该做的事。",
-      "note": "distract someone from something 指把注意力从某事移开；yourself 表示动作施加到自己身上。",
+      "startMs": 275280,
+      "endMs": 282320,
+      "en": "Even though the universe has lots of big, messy phenomena like life, supernova and computers that seem complex on the surface,",
+      "zh": "尽管宇宙中有许多宏大而复杂的现象，比如生命、超新星和表面上看起来复杂的电脑，",
+      "note": "even though 引出让步，下一段为结论。",
       "vocabs": [
         {
-          "word": "to distract yourself from",
-          "meaning": "让自己不去想；把自己的注意力从……移开",
-          "example": "You turned on a podcast to distract yourself from the noise outside."
+          "word": "on the surface",
+          "meaning": "表面上",
+          "example": "On the surface, the two problems look similar."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 153000,
-      "endMs": 155000,
-      "en": "But things don't just exist.",
-      "zh": "但事物不只是存在而已。",
-      "note": "just 在此表示「仅仅」；这句用于过渡，不是在否定事物的存在。",
+      "startMs": 282680,
+      "endMs": 289820,
+      "en": "if you zoom in far enough on anything, you just get 17 particles emerging from underlying fields, playing a game with four rules.",
+      "zh": "如果你把任何事物看得足够细，你就只会得到从底层场涌现的 17 种粒子，它们玩着一场有四条规则的游戏。",
+      "note": "emerging from 表从……出现；17 与四规则是原片入门模型的概括。",
       "vocabs": [
         {
-          "word": "don't just exist",
-          "meaning": "不只是存在而已",
-          "example": "These rules don't just exist on paper; the staff refer to them every day."
+          "word": "underlying fields",
+          "meaning": "底层场",
+          "example": "The model describes underlying fields."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 155000,
-      "endMs": 162240,
-      "en": "they also do stuff. In some philosophical sense, the properties of a thing are just as much a part of it as existence itself.",
-      "zh": "它们还会产生各种作用。从某种哲学角度看，一件事物的性质和它的存在本身一样，都是其不可分割的一部分。",
-      "note": "as much…as 比较程度；开头 do stuff 是口语概括。",
+      "startMs": 290400,
+      "endMs": 299360,
+      "en": "To summarize, in the most basic form we know right now, this is what things are. This theory is what physicists call the standard model of particle physics.",
+      "zh": "总而言之，在我们目前所知的最基本层次，事物就是这样。这一理论就是物理学家所称的粒子物理标准模型。",
+      "note": "to summarize 引出总结；标准模型不包括量子引力。",
       "vocabs": [
         {
-          "word": "just as much a part of it as existence itself",
-          "meaning": "和存在本身一样，都是其一部分",
-          "example": "The silence is just as much a part of it as the music."
+          "word": "standard model",
+          "meaning": "标准模型",
+          "example": "The standard model describes elementary particles."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 162640,
-      "endMs": 166040,
-      "en": "This brings us to the fields associated with forces.",
-      "zh": "这就引出了与力有关的场。",
-      "note": "associated with 是后置分词短语，说明 fields 与什么有关。",
+      "startMs": 299720,
+      "endMs": 308000,
+      "en": "You are basically nothing more than disturbances on an ocean that's excited by energy and guided by forces that make up the rules of the universe.",
+      "zh": "你基本上只不过是海洋中的扰动，这个海洋被能量激发，并受构成宇宙规则的力量引导。",
+      "note": "nothing more than 加强限定；是场和粒子关系的比喻。",
       "vocabs": [
         {
-          "word": "the fields associated with forces",
-          "meaning": "与力有关的场",
-          "example": "The animation introduces the fields associated with forces."
+          "word": "nothing more than",
+          "meaning": "不过是；仅仅是",
+          "example": "It was nothing more than a minor issue."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 166480,
-      "endMs": 171879,
-      "en": "Gauge bosons are associated with interactions; the Higgs boson is a different kind of boson.",
-      "zh": "规范玻色子与相互作用有关；希格斯玻色子则是另一类玻色子。",
-      "note": "a kind of 表示一种类别；这里把希格斯玻色子与规范玻色子区分开。",
+      "startMs": 310300,
+      "endMs": 316380,
+      "en": "But why? And what is a force? We'll have to explore a few more simple questions to get to the bottom of this.",
+      "zh": "但为什么？力又是什么？我们还得探索几个简单的问题，才能弄清事情的根本。",
+      "note": "get to the bottom of 指找出问题真相。",
       "vocabs": [
         {
-          "word": "a different kind of boson",
-          "meaning": "另一类玻色子",
-          "example": "The glossary describes the Higgs as a different kind of boson."
+          "word": "get to the bottom of",
+          "meaning": "弄清根本",
+          "example": "Let's get to the bottom of this problem."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 172199,
-      "endMs": 178320,
-      "en": "Physicists distinguish four fundamental interactions:",
-      "zh": "物理学家区分四种基本相互作用：",
-      "note": "fundamental 指基础性的；distinguish 表示按类别加以区分。",
+      "startMs": 317220,
+      "endMs": 322000,
+      "en": "We made some wallpapers from some of the graphics in this video. You can get them on Patreon.com.",
+      "zh": "我们用视频中的一些图形制作了壁纸。你可以在 Patreon.com 上获取它们。",
+      "note": "wallpapers 指电子壁纸；原片当时的赞助口播。",
       "vocabs": [
         {
-          "word": "four fundamental interactions",
-          "meaning": "四种基本相互作用",
-          "example": "The chapter introduces four fundamental interactions."
+          "word": "wallpapers",
+          "meaning": "壁纸",
+          "example": "The artist made several wallpapers."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 179359,
-      "endMs": 183080,
-      "en": "Electromagnetism, gravity, and the strong and weak nuclear forces.",
-      "zh": "电磁相互作用、引力、强核力和弱核力。",
-      "note": "strong 与 weak 并列，共享后面的 nuclear forces；这两个词在此是术语的一部分。",
+      "startMs": 322280,
+      "endMs": 327200,
+      "en": "If you want to help us make more videos, you can do so there. We really appreciate your support.",
+      "zh": "如果你想帮助我们制作更多视频，可以在那里支持我们。我们非常感谢你的支持。",
+      "note": "do so 代替前述行为；原发布时的口播。",
       "vocabs": [
         {
-          "word": "the strong and weak nuclear forces",
-          "meaning": "强核力和弱核力",
-          "example": "The diagram labels the strong and weak nuclear forces separately."
+          "word": "appreciate your support",
+          "meaning": "感谢你的支持",
+          "example": "We sincerely appreciate your support."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 183480,
-      "endMs": 189039,
-      "en": "A game with pieces and a rule book is one way to picture the idea.",
-      "zh": "要想象这个概念，一种办法是借用有棋子、有规则手册的游戏。",
-      "note": "picture 作动词意为想象；one way 提示后面的说法只是帮助理解。",
+      "startMs": 328160,
+      "endMs": 330440,
+      "en": "While you decide, here are some more videos we made.",
+      "zh": "在你决定的时候，这里还有我们制作的几支视频。",
+      "note": "while 引出同时发生的动作。",
       "vocabs": [
         {
-          "word": "one way to picture the idea",
-          "meaning": "想象这个概念的一种办法",
-          "example": "The sketch offers one way to picture the idea."
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "startMs": 189179,
-      "endMs": 192640,
-      "en": "The rules of the game are an analogy for how particles behave and interact.",
-      "zh": "游戏规则可以用来类比粒子的行为和相互作用。",
-      "note": "how 引出的从句采用陈述语序；analogy 在这里表示类比，不是机制。",
-      "vocabs": [
-        {
-          "word": "how particles behave and interact",
-          "meaning": "粒子如何运动或相互作用",
-          "example": "The lesson discusses how particles behave and interact."
-        }
-      ]
-    },
-    {
-      "id": 52,
-      "startMs": 193200,
-      "endMs": 199719,
-      "en": "A bishop moves diagonally in chess; that is an analogy, not a physical mechanism.",
-      "zh": "国际象棋里的象沿对角线走。这只是类比，不是物理机制。",
-      "note": "diagonally 是副词，说明移动方向；棋规不是自然界中粒子运作的机制。",
-      "vocabs": [
-        {
-          "word": "moves diagonally",
-          "meaning": "沿对角线移动",
-          "example": "In the puzzle, the token moves diagonally."
-        }
-      ]
-    },
-    {
-      "id": 53,
-      "startMs": 200200,
-      "endMs": 206160,
-      "en": "Interactions shape how particles affect one another and form larger structures,",
-      "zh": "相互作用影响粒子如何彼此作用，并形成更大的结构，",
-      "note": "one another 表示相互；shape 是动词，指对过程产生影响。",
-      "vocabs": [
-        {
-          "word": "affect one another",
-          "meaning": "彼此影响",
-          "example": "The two changes can affect one another."
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "startMs": 206160,
-      "endMs": 208920,
-      "en": "from atoms to astronomical objects.",
-      "zh": "从原子到天体，都包括在内。",
-      "note": "from…to… 用两个端点交代范围；astronomical objects 指天体。",
-      "vocabs": [
-        {
-          "word": "from atoms to astronomical objects",
-          "meaning": "从原子到天体",
-          "example": "The exhibition covers scales from atoms to astronomical objects."
-        }
-      ]
-    },
-    {
-      "id": 55,
-      "startMs": 209520,
-      "endMs": 215000,
-      "en": "Gravity governs the motion of a falling apple and the orbit of a planet.",
-      "zh": "苹果下落和行星沿轨道运行，都受引力支配。",
-      "note": "orbit 在这里是名词，指绕行的路径；govern 表示支配相关运动。",
-      "vocabs": [
-        {
-          "word": "the orbit of a planet",
-          "meaning": "行星的轨道",
-          "example": "The graphic traces the orbit of a planet."
-        }
-      ]
-    },
-    {
-      "id": 56,
-      "startMs": 215000,
-      "endMs": 218439,
-      "en": "It also plays a major role in the formation of planets and stars.",
-      "zh": "引力也在行星和恒星的形成中发挥重要作用。",
-      "note": "play a role in 表示在某过程中起作用，major 强调重要程度。",
-      "vocabs": [
-        {
-          "word": "plays a major role",
-          "meaning": "发挥重要作用",
-          "example": "The river plays a major role in the town's history."
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "startMs": 219960,
-      "endMs": 225319,
-      "en": "Electromagnetism underlies familiar effects involving magnets and electrical currents.",
-      "zh": "磁铁和电流带来的许多常见现象，都以电磁相互作用为基础。",
-      "note": "underlie 在这里表示是某种现象背后的基本原因或原理，不是指物理位置在下方。",
-      "vocabs": [
-        {
-          "word": "underlies familiar effects",
-          "meaning": "是常见现象的基础",
-          "example": "The same principle underlies familiar effects in sound and light."
-        }
-      ]
-    },
-    {
-      "id": 58,
-      "startMs": 225439,
-      "endMs": 229120,
-      "en": "It is also essential to the interactions that hold atoms and molecules together.",
-      "zh": "让原子和分子结合在一起的相互作用也离不开它。",
-      "note": "hold A together 表示让 A 保持结合或不散开。",
-      "vocabs": [
-        {
-          "word": "hold atoms and molecules together",
-          "meaning": "使原子和分子结合在一起",
-          "example": "Small clips hold the pages together."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 229920,
-      "endMs": 234400,
-      "en": "Together, forces and particles are sort of like the Tinker Toys of existence.",
-      "zh": "力和粒子合在一起，有点像拼搭出万物的玩具零件。",
-      "note": "sort of 是口语中的缓和表达，说明这只是近似类比。",
-      "vocabs": [
-        {
-          "word": "sort of like",
-          "meaning": "有点像",
-          "example": "The folded paper looks sort of like a bird."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 234719,
-      "endMs": 239920,
-      "en": "Some bosons are described as carriers of interactions.",
-      "zh": "有些玻色子被描述为相互作用的媒介。",
-      "note": "carrier 在这里是物理学描述中的媒介，不是指搬运有形物件的人。",
-      "vocabs": [
-        {
-          "word": "carriers of interactions",
-          "meaning": "相互作用的媒介",
-          "example": "The textbook describes some particles as carriers of interactions."
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "startMs": 239920,
-      "endMs": 242000,
-      "en": "Calling them messengers is an analogy, not a claim that they carry literal instructions.",
-      "zh": "把它们叫作“信使”只是一种类比，并不是说它们真在传达指令。",
-      "note": "literal 强调按字面理解；原句用 not a claim 排除了这种理解。",
-      "vocabs": [
-        {
-          "word": "carry literal instructions",
-          "meaning": "实际传递指令",
-          "example": "The arrows on the map do not carry literal instructions; they mark the direction of the river."
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "startMs": 242520,
-      "endMs": 247040,
-      "en": "Different particles participate in different interactions.",
-      "zh": "不同粒子参与的相互作用不同。",
-      "note": "participate 后用 in 接活动、过程或相互作用。",
-      "vocabs": [
-        {
-          "word": "participate in",
-          "meaning": "参与……",
-          "example": "Both groups participate in the weekly workshop."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 247560,
-      "endMs": 252320,
-      "en": "Quarks participate in the strong, electromagnetic, and weak interactions.",
-      "zh": "夸克参与强相互作用、电磁相互作用和弱相互作用。",
-      "note": "三个并列的形容词共用名词 interactions。",
-      "vocabs": [
-        {
-          "word": "the strong, electromagnetic, and weak interactions",
-          "meaning": "强、电磁和弱相互作用",
-          "example": "The lesson compares the strong, electromagnetic, and weak interactions."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 252320,
-      "endMs": 256040,
-      "en": "Electrons do not participate in the strong interaction, but they do participate in the electromagnetic and weak interactions.",
-      "zh": "电子不参与强相互作用，但确实参与电磁相互作用和弱相互作用。",
-      "note": "肯定句中用助动词 do 加动词原形可加强语气，这里与前面的 do not 形成对照。",
-      "vocabs": [
-        {
-          "word": "they do participate",
-          "meaning": "它们确实参与",
-          "example": "They do participate in the workshop, even though they don't attend every meeting."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 256360,
-      "endMs": 259040,
-      "en": "Gluons are associated with the strong interaction,",
-      "zh": "胶子与强相互作用有关，",
-      "note": "be associated with 表示两者存在联系；此处引出的是物理学里的对应关系。",
-      "vocabs": [
-        {
-          "word": "are associated with",
-          "meaning": "与……相关",
-          "example": "These colors are associated with spring in the exhibition."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 259400,
-      "endMs": 262680,
-      "en": "which binds quarks inside particles such as protons and neutrons.",
-      "zh": "这种相互作用把夸克束缚在质子、中子等粒子内部。",
-      "note": "such as 引出例子，不表示清单已列全；本条的 which 指上一条的强相互作用。",
-      "vocabs": [
-        {
-          "word": "such as protons and neutrons",
-          "meaning": "例如质子和中子",
-          "example": "The diagram labels particles such as protons and neutrons."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 262680,
-      "endMs": 266960,
-      "en": "Photons are associated with electromagnetism,",
-      "zh": "光子与电磁相互作用有关，",
-      "note": "associated 是过去分词，与 are 连用；with 引出对应的相互作用。",
-      "vocabs": [
-        {
-          "word": "associated with electromagnetism",
-          "meaning": "与电磁相互作用相关",
-          "example": "The chapter describes a number of effects associated with electromagnetism."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 267480,
-      "endMs": 274360,
-      "en": "which accounts for the attraction between atomic electrons and positively charged nuclei.",
-      "zh": "电磁相互作用解释了原子中的电子为何会被带正电的原子核吸引。",
-      "note": "account for 在这里表示提供解释，不是财务记账；which 指上一条的 electromagnetism。",
-      "vocabs": [
-        {
-          "word": "accounts for the attraction",
-          "meaning": "解释了这种吸引",
-          "example": "The electric charge accounts for the attraction between the balloon and the wall."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 275000,
-      "endMs": 278719,
-      "en": "Complex phenomena such as living systems",
-      "zh": "复杂现象，比如生命系统……",
-      "note": "such as 引出例子；另一项恒星爆发在下一条。",
-      "vocabs": [
-        {
-          "word": "living systems",
-          "meaning": "生命系统",
-          "example": "The exhibition shows how living systems respond to seasonal changes."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 279160,
-      "endMs": 284480,
-      "en": "and stellar explosions are built from ordinary matter, but they need descriptions at many scales.",
-      "zh": "……和恒星爆发，虽然都由普通物质构成，但需要在多个尺度上来描述。",
-      "note": "scale 指观察或描述所采用的尺度；but 提醒理解整体不能只靠一个层级。",
-      "vocabs": [
-        {
-          "word": "at many scales",
-          "meaning": "在多个尺度上",
-          "example": "The map series shows the same landscape at many scales."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 284480,
-      "endMs": 289600,
-      "en": "The Standard Model describes elementary particles and three interactions, not gravity.",
-      "zh": "标准模型描述的是基本粒子与三种相互作用，不包括引力。",
-      "note": "not gravity 明确排除引力；参见 CERN 对标准模型的概述，三种相互作用是强相互作用、弱相互作用和电磁相互作用。",
-      "vocabs": [
-        {
-          "word": "three interactions",
-          "meaning": "三种相互作用",
-          "example": "The chart groups three interactions in separate columns."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 290039,
-      "endMs": 295079,
-      "en": "That is our best-tested framework for much of elementary particle physics.",
-      "zh": "在基本粒子物理的许多方面，这是我们验证得最充分的理论框架。",
-      "note": "best-tested 强调得到的检验最充分；for much of 限定适用范围，并非说它能解释一切。",
-      "vocabs": [
-        {
-          "word": "our best-tested framework",
-          "meaning": "我们经过最充分检验的框架",
-          "example": "For this type of survey, the checklist is our best-tested framework."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 295519,
-      "endMs": 299359,
-      "en": "It is called the Standard Model of particle physics.",
-      "zh": "它叫粒子物理标准模型。",
-      "note": "be called 是常见的被动结构，用来引出名称；it 指上一条的框架。",
-      "vocabs": [
-        {
-          "word": "is called",
-          "meaning": "被称为、叫作",
-          "example": "The glass walkway is called the Sky Bridge."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 299719,
-      "endMs": 306039,
-      "en": "The film's ocean image is a metaphor for fields and their excitations,",
-      "zh": "影片里的海洋画面是一个比喻，用来帮助理解场以及场的激发，",
-      "note": "for 引出被比喻的概念；这里不是说真的有一片海洋。",
-      "vocabs": [
-        {
-          "word": "a metaphor for",
-          "meaning": "用来比喻……",
-          "example": "The author uses a busy station as a metaphor for change."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 306039,
-      "endMs": 308039,
-      "en": "not a literal account of what a person is.",
-      "zh": "……而不是从字面上解释一个人到底是什么。",
-      "note": "literal 与上一条的 metaphor 对照；account 在这里指叙述或说明。",
-      "vocabs": [
-        {
-          "word": "a literal account",
-          "meaning": "按字面作出的说明",
-          "example": "The story is not a literal account of the family's history."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 310280,
-      "endMs": 316280,
-      "en": "It leaves open deeper questions about why the interactions have the forms they do.",
-      "zh": "至于相互作用为什么是现在这样的，更深层的问题并未得到回答。",
-      "note": "leave open 表示某问题仍未定论；why 从句进一步说明问题的内容。",
-      "vocabs": [
-        {
-          "word": "leaves open deeper questions",
-          "meaning": "留下尚未解决的深层问题",
-          "example": "The report leaves open deeper questions about the town's growth."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 317199,
-      "endMs": 319919,
-      "en": "The original end credits mentioned wallpapers made from the artwork.",
-      "zh": "原版片尾提到，团队用影片插画制作了壁纸。",
-      "note": "过去分词短语修饰 wallpapers；made from 表明衍生作品所用的素材。",
-      "vocabs": [
-        {
-          "word": "made from the artwork",
-          "meaning": "用插画制作的",
-          "example": "The exhibition program included prints made from the artwork."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 319919,
-      "endMs": 324960,
-      "en": "The original film credited its Patreon supporters.",
-      "zh": "原片在片尾感谢了 Patreon 上的支持者。",
-      "note": "credit 作动词可指肯定贡献或列名致谢；这里只是说明原片的致谢。",
-      "vocabs": [
-        {
-          "word": "credited its Patreon supporters",
-          "meaning": "在片尾致谢其 Patreon 支持者",
-          "example": "The newsletter credited its Patreon supporters in its annual report."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 325240,
-      "endMs": 327240,
-      "en": "It thanked viewers for making the work possible.",
-      "zh": "影片也感谢观众让这项创作得以实现。",
-      "note": "make 加宾语和形容词表示使之成为可能；thank someone for 后接动名词。",
-      "vocabs": [
-        {
-          "word": "making the work possible",
-          "meaning": "让这项工作得以实现",
-          "example": "The director thanked the volunteers for making the work possible."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 327719,
-      "endMs": 330360,
-      "en": "It ended with recommendations for other videos.",
-      "zh": "原片最后推荐了其他视频。",
-      "note": "end with 引出最后出现的内容；本句只描述原片结构，不是在此另作推荐。",
-      "vocabs": [
-        {
-          "word": "ended with recommendations",
-          "meaning": "以推荐内容收尾",
-          "example": "The workshop ended with recommendations for further reading."
+          "word": "some more videos",
+          "meaning": "更多视频",
+          "example": "The channel has some more videos."
         }
       ]
     }
