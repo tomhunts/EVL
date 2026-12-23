@@ -6,1801 +6,1111 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 8000,
-      "en": "Meat is an important part of many cuisines, from steak and chicken to pork and sausages.",
-      "zh": "从牛排、鸡肉到猪肉、香肠，肉类在许多饮食传统中都是重要的一部分。",
-      "note": "cuisine 指某地或某类饮食传统；many 不等于所有。",
+      "startMs": 740,
+      "endMs": 8300,
+      "en": "Humans love meat. Steak, fried chicken, bacon, pork belly and sausages are just the best things.",
+      "zh": "人类喜欢肉。牛排、炸鸡、培根、五花肉和香肠实在太美味了。",
+      "note": "pork belly 指五花肉；开场是作者俏皮的个人口味表达。",
       "vocabs": [
         {
-          "word": "an important part of many cuisines",
-          "meaning": "多种饮食传统的重要组成部分",
-          "example": "Rice is an important part of many cuisines."
+          "word": "pork belly",
+          "meaning": "五花肉",
+          "example": "The menu includes pork belly."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 9000,
-      "endMs": 14000,
-      "en": "In some places it is treated as the centre of a meal.",
-      "zh": "在一些地方，它被当作一餐的主角。",
-      "note": "centre 是英式拼法；这里比喻核心菜品，不一定放在餐桌正中。",
+      "startMs": 9060,
+      "endMs": 14720,
+      "en": "Eating meat has become so trivial that many people don't consider something a proper meal if there's no animal involved,",
+      "zh": "吃肉已变得如此寻常，以至于如果没有动物性食品，许多人就不认为这是一顿像样的饭，",
+      "note": "trivial 在此形容习以为常、寻常。",
       "vocabs": [
         {
-          "word": "the centre of a meal",
-          "meaning": "一餐的主角",
-          "example": "In the cookbook, the vegetable dish is the centre of a meal."
+          "word": "proper meal",
+          "meaning": "像样的一餐",
+          "example": "We stopped for a proper meal."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 15000,
-      "endMs": 20000,
-      "en": "Access to meat has changed over time and differs widely across societies.",
-      "zh": "人们获得肉类的机会随时间变化，不同社会之间也差别很大。",
-      "note": "widely 加强差异幅度；across 划出比较的范围。",
+      "startMs": 15240,
+      "endMs": 20040,
+      "en": "which is pretty amazing since only a few decades ago meat was a luxury product.",
+      "zh": "这相当令人惊讶，因为就在几十年前，肉类还是奢侈品。",
+      "note": "since 引导原因；原片概括历史消费变化。",
       "vocabs": [
         {
-          "word": "differs widely across societies",
-          "meaning": "在不同社会之间差别很大",
-          "example": "The pattern differs widely across societies."
+          "word": "luxury product",
+          "meaning": "奢侈品",
+          "example": "The watch was a luxury product."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 21000,
-      "endMs": 23000,
-      "en": "Some forms of meat have become relatively inexpensive where mass production expanded.",
-      "zh": "在规模化生产扩张的地方，有些肉类变得相对便宜。",
-      "note": "relatively 表相对某个时期或基准，并非在任何地方都便宜。",
+      "startMs": 20940,
+      "endMs": 23440,
+      "en": "Today, you can get a cheeseburger for a dollar.",
+      "zh": "在当时，一美元就可以买到一个奶酪汉堡。",
+      "note": "today 指原片发表时的价格示例，并非当前普遍售价。",
       "vocabs": [
         {
-          "word": "relatively inexpensive",
-          "meaning": "相对便宜",
-          "example": "This model is relatively inexpensive."
+          "word": "cheeseburger",
+          "meaning": "奶酪汉堡",
+          "example": "The diner serves a cheeseburger."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 24000,
-      "endMs": 29000,
-      "en": "Producing meat can require substantial resources, although the amount varies by species and production system.",
-      "zh": "生产肉类可能需要大量资源，不过用量会随动物物种和生产体系而变。",
-      "note": "vary by 引出造成差异的分类；although 为前半句的概括加上限制。",
+      "startMs": 24740,
+      "endMs": 29220,
+      "en": "Paradoxically, meat is pretty much the most inefficient way of feeding humans.",
+      "zh": "矛盾的是，从资源效率来看，肉类几乎是最没有效率的人类食物供应方式。",
+      "note": "paradoxically 表示看似矛盾；这是作者从资源效率角度出发的观点。",
       "vocabs": [
         {
-          "word": "varies by species and production system",
-          "meaning": "因物种和生产体系而异",
-          "example": "The result varies by species and production system."
+          "word": "inefficient",
+          "meaning": "低效的",
+          "example": "The old process was inefficient."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 30000,
-      "endMs": 35000,
-      "en": "At a global scale, livestock production has significant impacts on land, water and climate.",
-      "zh": "从全球看，畜牧生产对土地、水和气候都产生显著影响。",
-      "note": "at ... scale 说明讨论层级；全球总体影响不等同于每个地方的情况。",
+      "startMs": 29220,
+      "endMs": 35040,
+      "en": "If we look at it on a global scale, our meaty diet is literally eating up the planet.",
+      "zh": "如果从全球尺度审视，富含肉类的饮食实际上正在消耗我们的地球资源。",
+      "note": "eating up 是资源消耗的双关比喻。",
       "vocabs": [
         {
-          "word": "At a global scale",
+          "word": "on a global scale",
           "meaning": "在全球尺度上",
-          "example": "At a global scale, the trend is easier to see."
+          "example": "The issue matters on a global scale."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 36000,
-      "endMs": 40000,
-      "en": "Why is that, and what options might reduce those impacts?",
-      "zh": "为什么会这样？有什么办法可能减轻这些影响？",
-      "note": "might 表可能；those 指向前一条列出的几类影响。",
+      "startMs": 35920,
+      "endMs": 40040,
+      "en": "Why is that? And what can we do about it without giving up steak?",
+      "zh": "为什么会这样呢？我们能否不放弃牛排，又采取一些措施？",
+      "note": "give up 表示放弃。",
       "vocabs": [
         {
-          "word": "might reduce those impacts",
-          "meaning": "也许能减轻那些影响",
-          "example": "The committee discussed steps that might reduce those impacts."
+          "word": "giving up",
+          "meaning": "放弃",
+          "example": "She considered giving up the project."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 50000,
-      "endMs": 52000,
-      "en": "People raise many kinds of animals for food.",
-      "zh": "人们养殖多种动物，以获取食物。",
-      "note": "raise 在此意为饲养；for food 交代目的。",
+      "startMs": 49420,
+      "endMs": 51980,
+      "en": "Humans keep a lot of animals for food.",
+      "zh": "人类饲养大量动物作为食物。",
+      "note": "keep 在此表示饲养。",
       "vocabs": [
         {
-          "word": "raise many kinds of animals",
-          "meaning": "养殖多种动物",
-          "example": "Some communities raise many kinds of animals."
+          "word": "for food",
+          "meaning": "作为食物",
+          "example": "Some plants are grown for food."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 53000,
-      "endMs": 59000,
-      "en": "Chickens, cattle, pigs and sheep account for a large share of farmed animals worldwide.",
-      "zh": "在全球养殖动物中，鸡、牛、猪和羊占了很大一部分。",
-      "note": "account for 在此表示占比，不是解释原因；share 是整体中的份额。",
+      "startMs": 52580,
+      "endMs": 59540,
+      "en": "Currently about 23 billion chickens, 1.5 billion cattle, and roughly 1 billion pigs and sheep.",
+      "zh": "当时约有二百三十亿只鸡、十五亿头牛，以及大约十亿头（只）猪和羊。",
+      "note": "currently 为视频发表时的历史统计，并非现在的存栏量。",
       "vocabs": [
         {
-          "word": "account for a large share",
-          "meaning": "占很大一部分",
-          "example": "The oldest buildings account for a large share of the photographs."
+          "word": "cattle",
+          "meaning": "牛；牛群",
+          "example": "The farm keeps cattle."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 60000,
-      "endMs": 65000,
-      "en": "Producing their feed and finding space for grazing requires land.",
-      "zh": "生产这些动物的饲料、提供放牧空间，都需要土地。",
-      "note": "for 加 -ing 形式表用途；grazing 在这里指牲畜采食牧草。",
+      "startMs": 60540,
+      "endMs": 65320,
+      "en": "That's a lot of mouths to feed, so we've transformed Earth into a giant feeding ground.",
+      "zh": "这么多张嘴需要喂养，于是我们把地球变成了一处巨大的饲养场。",
+      "note": "mouths to feed 为描述需供养生物数量的比喻。",
       "vocabs": [
         {
-          "word": "space for grazing",
-          "meaning": "用于放牧的空间",
-          "example": "The map marks space for grazing."
+          "word": "feeding ground",
+          "meaning": "觅食地；饲养场",
+          "example": "The wetland is a feeding ground for birds."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 66000,
-      "endMs": 73000,
-      "en": "A widely cited 2018 analysis estimated that animal products used about 83 percent of global agricultural land, including pasture and feed crops.",
-      "zh": "一项被广泛引用的 2018 年分析估计，动物性产品占用了全球约 83% 的农业用地，包括牧场和饲料作物用地。",
-      "note": "widely cited 说明被引用很多。83% 比较的是该分析中的全球农业用地，不是全部陆地。",
+      "startMs": 66540,
+      "endMs": 73740,
+      "en": "83% of its farmland is used for livestock, for example as pasture, and to farm fodder crops like corn and soy.",
+      "zh": "地球上百分之八十三的农业用地用于畜牧业，例如作为牧场，或种植玉米和大豆之类的饲料作物。",
+      "note": "farmland 和 pasture 口径有区别；比例为原片引用的历史土地统计。",
       "vocabs": [
         {
-          "word": "A widely cited 2018 analysis",
-          "meaning": "一项被广泛引用的 2018 年分析",
-          "example": "The report draws on a widely cited 2018 analysis."
+          "word": "fodder crops",
+          "meaning": "饲料作物",
+          "example": "Some farmers grow fodder crops."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 74000,
-      "endMs": 77000,
-      "en": "That is a share of farmland, not a share of all land.",
-      "zh": "这是农业用地的占比，不是全部土地的占比。",
-      "note": "of 引出占比的总体；这里专门澄清分母。",
+      "startMs": 74640,
+      "endMs": 77560,
+      "en": "That's 26% of Earth's total land area.",
+      "zh": "这相当于地球总陆地面积的百分之二十六。",
+      "note": "total land area 是陆地面积总和；数据为原片历史估计。",
       "vocabs": [
         {
-          "word": "not a share of all land",
-          "meaning": "并非全部土地中的占比",
-          "example": "The chart gives a share of farmland, not a share of all land."
+          "word": "land area",
+          "meaning": "陆地面积",
+          "example": "The island has a small land area."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 78000,
-      "endMs": 85000,
-      "en": "Livestock production and growing feed also use water, with different impacts depending on the place and water source.",
-      "zh": "养殖牲畜和种植饲料作物也需要水，影响随地点和水源不同而变化。",
-      "note": "depending on 引出变化条件，不能用某个地点的情况概括所有地区。",
+      "startMs": 78360,
+      "endMs": 85640,
+      "en": "If we include the water we need for these plants, meat and dairy production accounts for 27% of global freshwater consumption.",
+      "zh": "如果把种植这些作物所需的水也计算在内，肉类和乳制品生产占全球淡水消耗量的百分之二十七。",
+      "note": "account for 表示占比；原片资源统计采用包含饲料作物的口径。",
       "vocabs": [
         {
-          "word": "depending on the place and water source",
-          "meaning": "取决于地点和水源",
-          "example": "The figures differ depending on the place and water source."
+          "word": "freshwater",
+          "meaning": "淡水",
+          "example": "Freshwater is a valuable resource."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 86000,
-      "endMs": 91000,
-      "en": "Feed inputs and food outputs are not directly equivalent.",
-      "zh": "饲料投入量和食物产出量，并不能直接画等号。",
-      "note": "equivalent 表可以等同；directly 提醒不能直接做一对一比较。",
+      "startMs": 86900,
+      "endMs": 91020,
+      "en": "Unfortunately, meat production is like a black hole for resources.",
+      "zh": "不幸的是，肉类生产就像资源的黑洞。",
+      "note": "black hole 是大量消耗资源的比喻，并非实际天体。",
       "vocabs": [
         {
-          "word": "are not directly equivalent",
-          "meaning": "并不直接等同",
-          "example": "The two totals are not directly equivalent."
+          "word": "resources",
+          "meaning": "资源",
+          "example": "The project requires resources."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 92000,
-      "endMs": 98000,
-      "en": "Animals use energy and nutrients to maintain their bodies as well as to grow.",
-      "zh": "动物会消耗能量和营养来维持身体，也会用来生长。",
-      "note": "as well as 补充另一个用途；to grow 和前面的 to maintain 并列。",
+      "startMs": 92560,
+      "endMs": 98360,
+      "en": "Since animals are living things, most of their food is used to keep them alive while they grow their tasty parts.",
+      "zh": "由于动物是生命体，它们摄入的大部分食物用于维持生命，同时也长出可供人们食用的部分。",
+      "note": "原片 tasty parts 为带有幽默的食物视角表达。",
       "vocabs": [
         {
-          "word": "as well as to grow",
-          "meaning": "也用于生长",
-          "example": "Plants use resources to stay healthy as well as to grow."
+          "word": "keep them alive",
+          "meaning": "维持它们的生命",
+          "example": "The water helps keep them alive."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 99000,
-      "endMs": 104000,
-      "en": "Only a fraction of the nutrients they consume reaches people in edible products.",
-      "zh": "动物摄入的营养，只有一部分最终通过可食用产品供人获取。",
-      "note": "a fraction of 表整体的一部分；only 加强并非全部，不给出固定比例。",
+      "startMs": 99820,
+      "endMs": 104180,
+      "en": "Only a fraction of the nutrients from fodder crops end up in the meat we buy in the end.",
+      "zh": "饲料作物中的营养物质只有一小部分最终进入了我们购买的肉类中。",
+      "note": "a fraction of 表示其中一小部分。",
       "vocabs": [
         {
-          "word": "Only a fraction of the nutrients",
-          "meaning": "只有一部分营养",
-          "example": "Only a fraction of the nutrients appears in the final product."
+          "word": "nutrients",
+          "meaning": "营养物质",
+          "example": "Plants absorb nutrients."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 105000,
-      "endMs": 113000,
-      "en": "The conversion depends on the animal, what it eats and which products are counted.",
-      "zh": "转化程度取决于动物种类、它吃的东西，以及统计中算进哪些产品。",
-      "note": "which 引出间接问句；are counted 是被动，强调统计口径。",
+      "startMs": 105320,
+      "endMs": 113480,
+      "en": "Cows, for example, convert only about 4% of the proteins and 3% of the calories of the plants we feed to them into beef.",
+      "zh": "例如，牛只将我们喂给它们的植物蛋白质约百分之四、热量约百分之三转化为牛肉。",
+      "note": "convert A into B 表示转化为；比例为原片统计模型，并非每种养殖系统的固定值。",
       "vocabs": [
         {
-          "word": "which products are counted",
-          "meaning": "哪些产品被计入",
-          "example": "The answer depends on which products are counted."
+          "word": "convert",
+          "meaning": "转化",
+          "example": "Plants convert sunlight into chemical energy."
         }
       ]
     },
     {
       "id": 18,
       "startMs": 114000,
-      "endMs": 117000,
-      "en": "Some animals also eat grass or by-products that people cannot eat.",
-      "zh": "有些动物也会吃人不能食用的草或副产品。",
-      "note": "that 从句限定 by-products；by-product 指主产品之外随过程产生的东西。",
+      "endMs": 117900,
+      "en": "More than 97% of the calories are lost to us.",
+      "zh": "超过百分之九十七的热量对我们而言损失了。",
+      "note": "lost to us 指未转化成供人食用的牛肉热量；并非热量物理上消失。",
       "vocabs": [
         {
-          "word": "by-products that people cannot eat",
-          "meaning": "人不能食用的副产品",
-          "example": "The illustration includes by-products that people cannot eat."
+          "word": "lost to us",
+          "meaning": "对我们而言未获得",
+          "example": "The opportunity was lost to us."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 119000,
-      "endMs": 128000,
-      "en": "Beef can have a large land or water footprint, but a single figure per kilogram hides differences in production and types of water use.",
-      "zh": "牛肉生产的土地或水资源足迹可能很大，但每公斤只报一个数，会掩盖生产方式和用水类型的差别。",
-      "note": "per kilogram 表每公斤；single 突出汇总数字不能展示各种差异。",
+      "startMs": 119440,
+      "endMs": 128460,
+      "en": "To create one kilogram of steak, a cow needs to eat up to 25 kilos of grain and uses up to 15,000 liters of water.",
+      "zh": "为了生产一公斤牛排，一头牛可能需要吃掉多达二十五公斤谷物，并消耗多达一万五千升水。",
+      "note": "up to 指上限；水量统计口径可能包含不同来源，数字保留原片历史估算。",
       "vocabs": [
         {
-          "word": "a single figure per kilogram",
-          "meaning": "按每公斤算出的单一数字",
-          "example": "A single figure per kilogram can hide differences in packaging."
+          "word": "grain",
+          "meaning": "谷物",
+          "example": "The warehouse stores grain."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 129000,
-      "endMs": 135000,
-      "en": "In the same 2018 analysis, animal products supplied about 18 percent of the calories eaten worldwide.",
-      "zh": "同一项 2018 年分析估计，动物性产品提供了全球膳食热量的约 18%。",
-      "note": "eaten 是分词修饰 calories；18% 是动物性产品的膳食热量份额，不是只算肉类或按重量比较。",
+      "startMs": 129560,
+      "endMs": 135740,
+      "en": "Animal products are guzzling up tons of food, but they only make up 18% of the calories humans eat.",
+      "zh": "动物性食品大量消耗食物资源，但仅占人类食用热量的百分之十八。",
+      "note": "guzzle up 是大量消耗的口语表达。",
       "vocabs": [
         {
-          "word": "the calories eaten worldwide",
-          "meaning": "全球膳食摄入的热量",
-          "example": "The historical chart estimates the calories eaten worldwide."
+          "word": "guzzling up",
+          "meaning": "大量消耗",
+          "example": "The old engine is guzzling up fuel."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 136000,
-      "endMs": 143000,
-      "en": "Some crops used for feed could be eaten directly, though much livestock feed is not suitable for human consumption.",
-      "zh": "有些饲料作物可以直接供人食用，不过很大一部分牲畜饲料并不适合人吃。",
-      "note": "suitable for 表适合特定用途；这里区别有些作物和全部饲料。",
+      "startMs": 136320,
+      "endMs": 143500,
+      "en": "According to projections, we could nourish an additional 3.5 billion people if we just ate the stuff we feed to animals.",
+      "zh": "按照预测，如果直接食用我们用于喂养动物的东西，我们或许能够额外养活三十五亿人。",
+      "note": "could...if... 为模型假设，不能视为全部饲料可直接食用或实际供应保证。",
       "vocabs": [
         {
-          "word": "not suitable for human consumption",
-          "meaning": "不适合人类食用",
-          "example": "The sample is marked not suitable for human consumption."
+          "word": "nourish",
+          "meaning": "滋养；养活",
+          "example": "Food helps nourish the body."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 144000,
-      "endMs": 153000,
-      "en": "[Data clarification] FAO estimated that livestock food systems accounted for about 12 percent of human-caused greenhouse gas emissions in 2015.",
-      "zh": "【数据说明】联合国粮农组织估计，2015 年畜牧食物系统约占人为温室气体排放的 12%。",
-      "note": "human-caused 是复合定语；12% 来自粮农组织 2023 年发布的 2015 年估算，不是当前实时数据。",
+      "startMs": 144380,
+      "endMs": 153720,
+      "en": "To make our favorite food group even more unsustainable, about 15% of all greenhouse gas emissions caused by humans are created by the meat industry,",
+      "zh": "更让我们喜爱的这类食物难以持续的是，约百分之十五的人为温室气体排放来自肉类产业，",
+      "note": "unsustainable 指不可持续；比例保留原片历史估算。",
       "vocabs": [
         {
-          "word": "human-caused greenhouse gas emissions",
-          "meaning": "人为温室气体排放",
-          "example": "The chart compares sources of human-caused greenhouse gas emissions."
+          "word": "greenhouse gas emissions",
+          "meaning": "温室气体排放",
+          "example": "The report estimates greenhouse gas emissions."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 153000,
-      "endMs": 155000,
-      "en": "That estimate includes farming and some supply-chain emissions.",
-      "zh": "这项估算包括养殖环节和供应链中的部分排放。",
-      "note": "some 限定为部分；supply-chain 作连字符定语，不能把这一口径当成所有研究的统一边界。",
+      "startMs": 154200,
+      "endMs": 158280,
+      "en": "as much as by all ships, planes, trucks and cars combined.",
+      "zh": "相当于所有船舶、飞机、卡车和汽车排放量加起来的总和。",
+      "note": "combined 表示合计；实际比较依赖排放核算范围。",
       "vocabs": [
         {
-          "word": "some supply-chain emissions",
-          "meaning": "供应链中的部分排放",
-          "example": "The model includes some supply-chain emissions."
+          "word": "combined",
+          "meaning": "合计的",
+          "example": "Their combined total was fifty."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 155000,
-      "endMs": 159200,
-      "en": "Comparisons with transport depend on whether the sectors are measured with comparable boundaries.",
-      "zh": "要把它和交通运输作比较，得先看两个行业的统计边界能不能对得上。",
-      "note": "boundaries 在此指哪些环节被计入，不是地理边界；比较行业时应采用相近的口径。",
+      "startMs": 159220,
+      "endMs": 164020,
+      "en": "And there's another aspect to meat. It comes from actual living beings.",
+      "zh": "肉类还有另一个方面：它来自真实的生命。",
+      "note": "living beings 指生命个体，过渡到动物福利讨论。",
       "vocabs": [
         {
-          "word": "comparable boundaries",
-          "meaning": "可比较的统计边界",
-          "example": "The figures make more sense when the two surveys use comparable boundaries."
+          "word": "aspect",
+          "meaning": "方面",
+          "example": "We considered every aspect."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 159200,
-      "endMs": 162179,
-      "en": "Meat production also raises questions about animal welfare.",
-      "zh": "肉类生产也涉及动物福利问题。",
-      "note": "raise questions about 是引出值得考虑的问题，并不是先有了统一结论。",
+      "startMs": 164600,
+      "endMs": 173360,
+      "en": "Pigs, cattle and chicken are not the ones writing the history books, but if they were, humans would appear as rampant genocidal maniacs that thrive on suffering.",
+      "zh": "猪、牛和鸡不是书写历史的人，但如果由它们书写，人类看起来就会像在痛苦中获得利益的猖獗灭绝狂徒。",
+      "note": "这是作者用夸张虚构视角批评动物福利问题，不是对真实人群或历史袭击的描述。",
       "vocabs": [
         {
-          "word": "raises questions about animal welfare",
-          "meaning": "引出有关动物福利的问题",
-          "example": "The report raises questions about animal welfare."
+          "word": "history books",
+          "meaning": "历史书",
+          "example": "The event appears in history books."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 162179,
-      "endMs": 164620,
-      "en": "The products come from animals with their own needs.",
-      "zh": "这些产品来自活生生的动物，它们也各有自己的需要。",
-      "note": "with 引出动物具有的特征；own 强调是动物本身的需要。",
+      "startMs": 174300,
+      "endMs": 181220,
+      "en": "Globally, we kill about 200 million animals every day, about 74 billion a year.",
+      "zh": "在全球范围内，我们每天杀死约两亿只动物，一年约七百四十亿只。",
+      "note": "globally 表示全球范围；数量为原片引用的动物统计估计。",
       "vocabs": [
         {
-          "word": "animals with their own needs",
-          "meaning": "有自身需要的动物",
-          "example": "The book portrays animals with their own needs."
+          "word": "globally",
+          "meaning": "在全球范围",
+          "example": "The brand operates globally."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 164620,
-      "endMs": 166800,
-      "en": "Pigs, cattle and chickens cannot speak for themselves",
-      "zh": "猪、牛和鸡没法替自己发声，",
-      "note": "speak for 意为替某方表达观点；这里指动物不能参与人类决策。",
+      "startMs": 182120,
+      "endMs": 191240,
+      "en": "This means that every one and a half years, we kill more animals than people have lived in the entire 200,000-year history of humanity.",
+      "zh": "这意味着每隔一年半，我们杀死的动物数量就超过人类二十万年历史上曾生活过的所有人口数量。",
+      "note": "every one and a half years 表示每一年半；为原片数量尺度对比。",
       "vocabs": [
         {
-          "word": "cannot speak for themselves",
-          "meaning": "不能代表自己发声",
-          "example": "The exhibit considers how people represent animals that cannot speak for themselves."
+          "word": "entire",
+          "meaning": "整个的",
+          "example": "We read the entire book."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 166800,
-      "endMs": 167800,
-      "en": "in decisions about how they are raised.",
-      "zh": "也没法参与决定自己会被怎样饲养。",
-      "note": "raise 在此指饲养动物；被动形式强调实际条件和做法。",
+      "startMs": 192240,
+      "endMs": 197560,
+      "en": "One could argue that we're doing them a favor. After all, they wouldn't exist without us.",
+      "zh": "有人可能会说，我们其实是在帮它们的忙。毕竟，没有我们，它们就不会存在。",
+      "note": "one could argue 引入一种伦理辩论观点，并非作者最终结论。",
       "vocabs": [
         {
-          "word": "how they are raised",
-          "meaning": "它们是怎样被饲养的",
-          "example": "The article compares how they are raised in different systems."
+          "word": "doing them a favor",
+          "meaning": "帮它们的忙",
+          "example": "I was doing them a favor."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 167800,
-      "endMs": 170000,
-      "en": "The film asks us to consider their experience,",
-      "zh": "影片请我们想一想这些动物的实际感受，",
-      "note": "ask 加人和不定式，表示邀请对方想一想；us 指观众和讲述者。",
+      "startMs": 198180,
+      "endMs": 203640,
+      "en": "We might eat them in the end, but we also provide food and shelter and the gift of existence to them.",
+      "zh": "我们最终可能吃掉它们，但也为它们提供食物、栖息处和存在本身的礼物。",
+      "note": "gift of existence 为伦理修辞，后文继续反思这种观点。",
       "vocabs": [
         {
-          "word": "asks us to consider",
-          "meaning": "请我们考虑……",
-          "example": "The article asks us to consider a different point of view."
+          "word": "shelter",
+          "meaning": "庇护处",
+          "example": "The trees provide shelter."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 170000,
-      "endMs": 174559,
-      "en": "including the pain or distress that some production practices may cause.",
-      "zh": "包括一些生产做法可能带来的疼痛或不适。",
-      "note": "distress 可指严重不适或不安；some 和 may 说明并非所有做法都产生同样结果。",
+      "startMs": 204560,
+      "endMs": 206900,
+      "en": "Unfortunately, we're not very nice gods.",
+      "zh": "不幸的是，我们并不是很友善的神。",
+      "note": "gods 是对人类掌控动物生活条件的拟人化比喻。",
       "vocabs": [
         {
-          "word": "pain or distress",
-          "meaning": "疼痛或痛苦不安",
-          "example": "The study records signs of pain or distress."
+          "word": "unfortunately",
+          "meaning": "不幸的是",
+          "example": "Unfortunately, the shop was closed."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 174559,
-      "endMs": 179039,
-      "en": "Globally, tens of billions of land animals are slaughtered for food each year.",
-      "zh": "从全球看，每年有数百亿只陆生动物被用于食品生产而遭屠宰。",
-      "note": "tens of billions 给出大致数量级；这里数的是用于食品生产的陆生动物，而非所有动物。",
+      "startMs": 207960,
+      "endMs": 213720,
+      "en": "A lot of our meat comes from factory farms, huge industrial systems that house thousands of animals.",
+      "zh": "我们的许多肉类来自工厂化农场，这些庞大的工业体系容纳成千上万只动物。",
+      "note": "house 在这里作动词，表示容纳。",
       "vocabs": [
         {
-          "word": "tens of billions of land animals",
-          "meaning": "数百亿只陆生动物",
-          "example": "The documentary uses tens of billions of land animals as a broad estimate."
+          "word": "factory farms",
+          "meaning": "工厂化农场",
+          "example": "The documentary discussed factory farms."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 179039,
-      "endMs": 182560,
-      "en": "That broad estimate does not include fish and other aquatic animals.",
-      "zh": "这个粗略估算没有计入鱼类和其他水生动物。",
-      "note": "用来说明哪些项目没有计入分母或统计范围；这不意味着这些动物数量很少。",
+      "startMs": 214500,
+      "endMs": 219440,
+      "en": "Engineered to be as efficient as possible, they have little regard for things like quality of life.",
+      "zh": "这些系统被设计为尽可能高效，对于生活质量这类问题却很少顾及。",
+      "note": "have little regard for 意为很少重视；作者对集约化体系的批评。",
       "vocabs": [
         {
-          "word": "does not include",
-          "meaning": "不包括",
-          "example": "The total does not include weekend visitors."
+          "word": "quality of life",
+          "meaning": "生活质量",
+          "example": "The study examined quality of life."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 182560,
-      "endMs": 185280,
-      "en": "The count varies by year,",
-      "zh": "这个数字每年可能不同，",
-      "note": "vary by 引出导致比较结果不同的维度；下一条继续列举其他维度。",
+      "startMs": 220640,
+      "endMs": 225700,
+      "en": "Most pigs are raised in gigantic, windowless sheds and never get to see the sun.",
+      "zh": "多数猪被饲养在巨大的无窗棚舍里，从未有机会见到阳光。",
+      "note": "windowless 表示没有窗；是视频对当时养殖环境的批评概括。",
       "vocabs": [
         {
-          "word": "varies by year",
-          "meaning": "因年份而异",
-          "example": "Attendance varies by year."
+          "word": "windowless",
+          "meaning": "无窗的",
+          "example": "The storage room was windowless."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 185280,
-      "endMs": 187679,
-      "en": "by country and",
-      "zh": "各国的数量也有差异，",
-      "note": "这里的 by 与上条 varies 连用，说明比较时不能把各国情况视为相同。",
+      "startMs": 226460,
+      "endMs": 234700,
+      "en": "Sows are kept in pens too small to turn around, where they give birth to one litter of piglets after another until it's their turn to be turned into bacon.",
+      "zh": "母猪被饲养在狭小到无法转身的栏舍里，在那里一窝又一窝地产下猪仔，直到它们自己也被送去加工成培根。",
+      "note": "sow 为母猪，litter 指一窝幼崽；原片描述动物福利问题，不是实施方法。",
       "vocabs": [
         {
-          "word": "by country",
-          "meaning": "按国家；因国家而异",
-          "example": "The table lists the results by country."
+          "word": "sows",
+          "meaning": "母猪",
+          "example": "The farm cares for its sows."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 187679,
-      "endMs": 192640,
-      "en": "by which species are included.",
-      "zh": "还要看把哪些物种算进去。",
-      "note": "which 引出间接问句；species 单复数同形，这里要看统计边界。",
+      "startMs": 235300,
+      "endMs": 242300,
+      "en": "Dairy cows are forced to breed continually to ensure their milk supply, but are separated from their calves hours after birth.",
+      "zh": "奶牛被迫持续繁殖以确保奶源，但它们与幼崽在小牛出生几小时后就被分开。",
+      "note": "calves 为 calf 的复数；原片为当时纪录性批评。",
       "vocabs": [
         {
-          "word": "which species are included",
-          "meaning": "计入了哪些物种",
-          "example": "The appendix explains which species are included."
+          "word": "calves",
+          "meaning": "小牛",
+          "example": "The calves stayed near their mothers."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 192640,
-      "endMs": 195200,
-      "en": "Some people point out that these animals are raised",
-      "zh": "也有人指出，这些动物之所以被饲养，",
-      "note": "point out 表示把一个事实或论点提出来；some 不代表讲述者已经同意这就是完整解释。",
+      "startMs": 243300,
+      "endMs": 250620,
+      "en": "To fatten up beef cattle for slaughter, they're put in feedlots, confined pens where they can't roam and put on weight more quickly.",
+      "zh": "为了让肉牛增重供屠宰，它们被安置在育肥场中，也就是限制自由走动的围栏，因此更快增加体重。",
+      "note": "feedlot 是集约化育肥场所；原片讨论动物福利和产业现象，不提供实际饲养指导。",
       "vocabs": [
         {
-          "word": "Some people point out",
-          "meaning": "有些人指出",
-          "example": "Some people point out that the plan would take longer."
+          "word": "feedlots",
+          "meaning": "育肥场",
+          "example": "The report compared pasture and feedlots."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 195200,
-      "endMs": 198219,
-      "en": "because of demand for animal products.",
-      "zh": "是因为有人需要动物产品。",
-      "note": "demand for 引出所需求的对象；在这里不表示一项具体购买决定。",
+      "startMs": 251420,
+      "endMs": 260620,
+      "en": "To make it possible to keep them so tightly together without dying of diseases, the majority of antibiotics we use are for livestock, up to 80% in the US,",
+      "zh": "为了让它们能够如此密集地生活在一起而不死于疾病，人们使用的大部分抗生素都用于畜牧业，在美国当时的比例高达百分之八十，",
+      "note": "比例为原片历史口径，不能直接代表当前抗生素用量或医疗建议。",
       "vocabs": [
         {
-          "word": "demand for animal products",
-          "meaning": "对动物产品的需求",
-          "example": "The chart tracks changes in demand for animal products."
+          "word": "antibiotics",
+          "meaning": "抗生素",
+          "example": "Antibiotics are discussed in microbiology."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 198219,
-      "endMs": 200480,
-      "en": "Farms provide food and shelter,",
-      "zh": "养殖场为动物提供食物和栖身处，",
-      "note": "provide 可直接接所提供的东西；shelter 在此泛指能提供保护的栖身环境。",
+      "startMs": 260620,
+      "endMs": 265580,
+      "en": "which helps in the short term, but also fuels antibiotic resistances.",
+      "zh": "这短期有所帮助，却也助长抗生素耐药性。",
+      "note": "in the short term 表示短期；耐药性为公共卫生议题，不提供药物使用建议。",
       "vocabs": [
         {
-          "word": "provide food and shelter",
-          "meaning": "提供食物和栖身处",
-          "example": "Volunteers provide food and shelter after storms."
+          "word": "antibiotic resistance",
+          "meaning": "抗生素耐药性",
+          "example": "Antibiotic resistance is a public health concern."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 200480,
-      "endMs": 204480,
-      "en": "but the way animals are kept still affects their welfare.",
-      "zh": "但怎么饲养，仍然影响它们的福利。",
-      "note": "affect 作动词，表示造成影响；animal welfare 不只是有没有食物。",
+      "startMs": 266620,
+      "endMs": 269240,
+      "en": "But the ones that may have got the worst deal are chickens.",
+      "zh": "但受到最不利待遇的可能是鸡。",
+      "note": "get a bad deal 指遭遇不公平待遇；作者的动物福利评价。",
       "vocabs": [
         {
-          "word": "affects their welfare",
-          "meaning": "影响它们的福利",
-          "example": "The report asks how the environment affects their welfare."
+          "word": "worst deal",
+          "meaning": "最糟糕的待遇",
+          "example": "That was the worst deal of the day."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 204480,
-      "endMs": 207960,
-      "en": "Conditions vary considerably by production system.",
-      "zh": "不同生产体系里的饲养条件，相差可能很大。",
-      "note": "considerably 加强 vary；此处明确不把所有生产者或饲养条件一概而论。",
+      "startMs": 270120,
+      "endMs": 279380,
+      "en": "In factory farms they're kept in such vast numbers and so close to each other that they can't form the social structures they have in nature, so they start attacking each other.",
+      "zh": "在工厂化农场中，鸡的饲养数量如此庞大、相互距离如此狭小，以至于它们无法建立自然状态下的社会结构，于是开始相互攻击。",
+      "note": "such...that... 引出结果；原片对养殖环境与动物行为的批评。",
       "vocabs": [
         {
-          "word": "Conditions vary considerably",
-          "meaning": "条件差异相当大",
-          "example": "Conditions vary considerably across the region."
+          "word": "social structures",
+          "meaning": "社会结构",
+          "example": "Animal groups have social structures."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 207960,
-      "endMs": 210560,
-      "en": "Much meat is produced in intensive farming systems.",
-      "zh": "有相当一部分肉来自集约化养殖体系。",
-      "note": "intensive 在这里指生产集约程度，不是对每个场所福利条件的单一判定。",
+      "startMs": 280080,
+      "endMs": 282380,
+      "en": "To stop that, we cut their beaks and claws.",
+      "zh": "为了阻止这种情况，人们会剪切它们的喙和爪。",
+      "note": "beak 指鸟喙；原片描述动物福利争议，不是实施建议。",
       "vocabs": [
         {
-          "word": "intensive farming systems",
-          "meaning": "集约化养殖体系",
-          "example": "The course compares several intensive farming systems."
+          "word": "beaks",
+          "meaning": "鸟喙",
+          "example": "Birds have different beaks."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 210560,
-      "endMs": 214480,
-      "en": "Large farms can house many animals.",
-      "zh": "大型养殖场可以容纳很多动物。",
-      "note": "house 在此作动词，指提供容纳或居住的空间；can 描述能力。",
+      "startMs": 283120,
+      "endMs": 293500,
+      "en": "Male chickens are deemed worthless since they can't lay eggs and are not suitable for meat production, so within minutes after birth they're usually gassed and shredded in grinders.",
+      "zh": "雄性雏鸡因为不能下蛋、又不适合肉用生产而被视为没有经济价值，因此它们通常在出生后几分钟内遭到气体处置，并被粉碎机粉碎。",
+      "note": "deem 表示视为；这是原片对历史产业动物福利问题的描述，不应解读为实际操作指导。",
       "vocabs": [
         {
-          "word": "can house many animals",
-          "meaning": "可以容纳许多动物",
-          "example": "The facility can house many animals during an emergency."
+          "word": "deemed",
+          "meaning": "被认为；被视为",
+          "example": "The old bridge was deemed unsafe."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 214480,
-      "endMs": 216719,
-      "en": "Methods designed to increase output or reduce costs",
-      "zh": "为提高产量或降低成本而采用的方法，",
-      "note": "两个并列动词短语说明这些方法的目的；具体取舍接在下一条。",
+      "startMs": 294380,
+      "endMs": 297600,
+      "en": "Several hundred million baby chickens are killed this way each year.",
+      "zh": "当时每年有数亿只雏鸡因此死亡。",
+      "note": "数量及做法为原片历史说法，不能作为当前政策或统计断言。",
       "vocabs": [
         {
-          "word": "increase output or reduce costs",
-          "meaning": "提高产量或降低成本",
-          "example": "The team discussed whether the changes would increase output or reduce costs."
+          "word": "several hundred million",
+          "meaning": "数亿",
+          "example": "The archive contains several hundred million entries."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 216719,
-      "endMs": 220600,
-      "en": "can create welfare trade-offs when they limit movement or social behaviour.",
-      "zh": "如果限制了动物活动或彼此互动，就可能带来福利方面的取舍。",
-      "note": "trade-off 指一个目标的改善伴随着另一个方面的损失或限制。",
+      "startMs": 298460,
+      "endMs": 303640,
+      "en": "Even if you had a personal score to settle with chickens, how we treat them is beyond broken.",
+      "zh": "即便你和鸡有过什么私人恩怨，人类对待它们的方式也令人无法接受。",
+      "note": "a score to settle 比喻有待解决的恩怨；作者用荒诞幽默批评待遇。",
       "vocabs": [
         {
-          "word": "welfare trade-offs",
-          "meaning": "动物福利方面的取舍",
-          "example": "The chapter discusses welfare trade-offs in different settings."
+          "word": "personal score",
+          "meaning": "私人恩怨",
+          "example": "He had no personal score to settle."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 220600,
-      "endMs": 224280,
-      "en": "Some pigs are raised indoors for most or all of their lives.",
-      "zh": "有些猪一生的大部分时间，甚至终生，都在室内饲养。",
-      "note": "most or all 表示时间范围可不同；some 限定说的是部分养殖情形。",
+      "startMs": 304660,
+      "endMs": 308540,
+      "en": "So, better buy organic meat, where animals are treated nicely, right?",
+      "zh": "所以，最好购买动物受到良好对待的有机肉，对吧？",
+      "note": "right? 是反问，引出有机标识的局限。",
       "vocabs": [
         {
-          "word": "for most or all of their lives",
-          "meaning": "在一生的大部分时间或整个一生",
-          "example": "The animals remain in the reserve for most or all of their lives."
+          "word": "organic meat",
+          "meaning": "有机肉类",
+          "example": "The market sells organic meat."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 224280,
-      "endMs": 226400,
-      "en": "Access to daylight and outdoor areas varies.",
-      "zh": "它们能否见到自然光、能否到户外活动，要看具体情况。",
-      "note": "access to 表示能够接触或进入；varies 提示不同场所的条件不同。",
+      "startMs": 309420,
+      "endMs": 313820,
+      "en": "Organic farming regulations are designed to grant animals a minimum of comfort.",
+      "zh": "有机养殖规章旨在为动物提供最低程度的舒适生活条件。",
+      "note": "grant 表示提供、给予；具体监管规则随地方和时间不同。",
       "vocabs": [
         {
-          "word": "Access to daylight and outdoor areas",
-          "meaning": "接触自然光和到户外的机会",
-          "example": "Access to daylight and outdoor areas was considered in the building review."
+          "word": "a minimum of",
+          "meaning": "最低程度的",
+          "example": "The task requires a minimum of effort."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 226400,
-      "endMs": 229439,
-      "en": "Some systems house breeding sows in restrictive stalls at certain stages,",
-      "zh": "有些养殖体系会在特定阶段把繁殖母猪安置在活动受限的栏位里，",
-      "note": "certain 修饰 stages，指某些阶段，而不是整个饲养过程。",
+      "startMs": 314280,
+      "endMs": 317560,
+      "en": "The problem is that organic is an elastic term.",
+      "zh": "问题在于，有机是一个具有弹性的术语。",
+      "note": "elastic 在此比喻含义和标准存在变化。",
       "vocabs": [
         {
-          "word": "at certain stages",
-          "meaning": "在特定阶段",
-          "example": "The workshop offers extra support at certain stages."
+          "word": "elastic",
+          "meaning": "有弹性的；可变的",
+          "example": "The definition can be elastic."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 229439,
-      "endMs": 231480,
-      "en": "which can limit their ability to turn or move freely.",
-      "zh": "这可能限制它们转身或自由活动。",
-      "note": "freely 说明活动不受拘束；can limit 指这种条件可能造成限制。",
+      "startMs": 318560,
+      "endMs": 324320,
+      "en": "According to EU regulations, an organic hen still might share one square meter of space with five others.",
+      "zh": "按照当时原片援引的欧盟规则，一只有机养殖母鸡仍可能与另外五只共用一平方米空间。",
+      "note": "according to 表示依据；这是原片时代的规则概述，并未核验现行法规。",
       "vocabs": [
         {
-          "word": "move freely",
-          "meaning": "自由活动",
-          "example": "The new path lets visitors move freely between the exhibits."
+          "word": "hen",
+          "meaning": "母鸡",
+          "example": "The hen laid an egg."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 231480,
-      "endMs": 235560,
-      "en": "Rules and practices differ between countries and producers.",
-      "zh": "各国和不同生产者的规定及做法都不一样。",
-      "note": "differ between 引出比较的主体；不能从一个例子推断所有地方都如此。",
+      "startMs": 324860,
+      "endMs": 327300,
+      "en": "That's a long way off from happy farmyard chickens.",
+      "zh": "这与农家院落里快乐的鸡还相差甚远。",
+      "note": "a long way off from 表示与目标状态有很大距离。",
       "vocabs": [
         {
-          "word": "differ between countries and producers",
-          "meaning": "因国家和生产者而异",
-          "example": "Reporting practices differ between countries and producers."
+          "word": "farmyard",
+          "meaning": "农家院落",
+          "example": "The farmyard was quiet."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 235560,
-      "endMs": 237840,
-      "en": "Dairy production depends on cows giving birth.",
-      "zh": "乳制品生产离不开母牛产犊。",
-      "note": "depend on 后可接带动名词的结构；cows 是 giving birth 的执行者。",
+      "startMs": 328580,
+      "endMs": 333700,
+      "en": "Farms that sincerely do their best do exist, of course, but meat is still a business.",
+      "zh": "当然，诚心尽力做好的农场确实存在，但肉类依然是一门生意。",
+      "note": "do exist 强调确实存在。",
       "vocabs": [
         {
-          "word": "depends on cows giving birth",
-          "meaning": "以母牛产犊为前提",
-          "example": "The lesson explains why dairy production depends on cows giving birth."
+          "word": "sincerely",
+          "meaning": "真诚地",
+          "example": "She sincerely thanked them."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 237840,
-      "endMs": 239840,
-      "en": "In some systems, calves are separated from cows",
-      "zh": "在一些养殖体系中，小牛会和母牛分开，",
-      "note": "被动语态突出了受到安排的动物；in some systems 不是对行业所有做法的概括。",
+      "startMs": 334300,
+      "endMs": 340900,
+      "en": "An organic label is a way to charge more money, and countless scandals have revealed producers looking for ways to cheat the system.",
+      "zh": "有机标签是一种提高售价的方式，而无数丑闻则揭示了一些生产商试图钻制度空子的做法。",
+      "note": "cheat the system 意为规避制度规则；这是作者历史批评，不是对全部生产商的断定。",
       "vocabs": [
         {
-          "word": "calves are separated from cows",
-          "meaning": "小牛与母牛被分开",
-          "example": "The documentary notes that calves are separated from cows in some settings."
+          "word": "scandals",
+          "meaning": "丑闻",
+          "example": "The newspaper covered several scandals."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 239840,
-      "endMs": 243560,
-      "en": "soon after birth. Practices differ.",
-      "zh": "时间可能就在出生不久后。具体做法并不一样。",
-      "note": "soon 是相对时间，没有规定统一间隔；后一句再次提醒各地做法有别。",
+      "startMs": 341780,
+      "endMs": 347720,
+      "en": "And while organic meat might be less cruel, it needs even more resources than conventional meat production.",
+      "zh": "而尽管有机肉类生产可能不那么残酷，却需要比常规肉类生产更多的资源。",
+      "note": "might 表示可能性；不同养殖方式的环境效果取决于多种因素。",
       "vocabs": [
         {
-          "word": "soon after birth",
-          "meaning": "出生后不久",
-          "example": "The records show what happened soon after birth."
+          "word": "conventional",
+          "meaning": "常规的",
+          "example": "The project compared conventional methods."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 243560,
-      "endMs": 245560,
-      "en": "Some beef cattle spend a finishing period in feedlots,",
-      "zh": "有些肉牛在出栏前的育肥阶段会待在集中育肥场，",
-      "note": "finishing period 指出栏前的育肥阶段；some 表明不是所有肉牛都采用这种方式。",
+      "startMs": 347720,
+      "endMs": 353140,
+      "en": "So buying organic is still preferable, but does not grant you moral absolution.",
+      "zh": "因此，购买有机肉仍是更可取的选择，但不能让你免除所有道德责任。",
+      "note": "moral absolution 指伦理上的完全免责；是原片作者的道德立场。",
       "vocabs": [
         {
-          "word": "a finishing period in feedlots",
-          "meaning": "在集中育肥场度过的育肥阶段",
-          "example": "The documentary describes a finishing period in feedlots."
+          "word": "preferable",
+          "meaning": "更可取的",
+          "example": "A clear explanation is preferable."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 245560,
-      "endMs": 248000,
-      "en": "where their space and opportunities to move vary.",
-      "zh": "不同场地的空间和活动机会有所不同。",
-      "note": "to move 修饰 opportunities，表示机会的内容；vary 提醒各个场地不是一个样子。",
+      "startMs": 354080,
+      "endMs": 359560,
+      "en": "The truth is, if suffering were a resource, we would create billions of tons of it per year.",
+      "zh": "实情是，如果痛苦是一种资源，那么我们每年就会创造出数十亿吨这种资源。",
+      "note": "if...were...would... 虚拟条件句；吨数为谴责动物痛苦的修辞，不是可测统计。",
       "vocabs": [
         {
-          "word": "opportunities to move vary",
-          "meaning": "活动机会各不相同",
-          "example": "The report says that opportunities to move vary across the different sites."
+          "word": "suffering",
+          "meaning": "痛苦",
+          "example": "The novel explores suffering."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 248000,
-      "endMs": 251659,
-      "en": "A feedlot is not the same as a grazing pasture.",
-      "zh": "集中育肥场和放牧用的牧场不是一回事。",
-      "note": "grazing 在这里作定语，强调牧场供动物吃草；not the same as 直接区分两种场地。",
+      "startMs": 360180,
+      "endMs": 365960,
+      "en": "The way we treat animals will probably be one of the things future generations will look down on in disgust.",
+      "zh": "我们对待动物的方式，很可能是后世人类会厌恶与鄙视的事情之一。",
+      "note": "look down on 意为轻视；原片作者的未来伦理判断。",
       "vocabs": [
         {
-          "word": "a grazing pasture",
-          "meaning": "一片放牧用的牧场",
-          "example": "The picture shows a grazing pasture on a gentle slope."
+          "word": "look down on",
+          "meaning": "轻视；鄙视",
+          "example": "We should not look down on others."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 251659,
-      "endMs": 253920,
-      "en": "Animal health and crowding affect how farms manage disease.",
-      "zh": "动物的健康状况以及饲养是否拥挤，都会影响农场怎样管理疾病。",
-      "note": "and 将两个不同因素并列；how 从句引出管理方式，只说明这些因素有影响，不列具体做法。",
+      "startMs": 367060,
+      "endMs": 370220,
+      "en": "While all these things are true, something else is true too.",
+      "zh": "虽然这些事情都是真的，但还有另一件事也是真的。",
+      "note": "while 引导让步；转折进入肉类的口味与社会文化方面。",
       "vocabs": [
         {
-          "word": "Animal health and crowding",
-          "meaning": "动物健康状况与拥挤程度",
-          "example": "The report lists animal health and crowding as separate concerns."
+          "word": "while",
+          "meaning": "尽管；而",
+          "example": "While it's difficult, it's useful."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 253920,
-      "endMs": 256920,
-      "en": "Antibiotics can be important for treating sick animals,",
-      "zh": "抗生素对治疗生病的动物可能很重要，",
-      "note": "for 后接动名词 treating 说明用途；can be important 表示作用因情况而异，不给出用药建议。",
+      "startMs": 370820,
+      "endMs": 376640,
+      "en": "Steak is amazing. Burgers are the best food. Chicken wings taste great.",
+      "zh": "牛排很好吃。汉堡是最棒的食物。鸡翅味道也很棒。",
+      "note": "连续短句表达作者的口味偏好，并非营养结论。",
       "vocabs": [
         {
-          "word": "treating sick animals",
-          "meaning": "治疗患病动物",
-          "example": "The documentary mentions treating sick animals as one part of a veterinarian's work."
+          "word": "taste great",
+          "meaning": "味道很好",
+          "example": "These apples taste great."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 256920,
-      "endMs": 261700,
-      "en": "but inappropriate or excessive use",
-      "zh": "但使用不当或过度使用，",
-      "note": "inappropriate 侧重做法不合适，excessive 侧重用得过多；结果接在下一条。",
+      "startMs": 377720,
+      "endMs": 380880,
+      "en": "Meat satisfies something buried deep in our lizard brain.",
+      "zh": "肉能满足我们所谓原始大脑深处的某种需求。",
+      "note": "lizard brain 为旧式通俗心理学比喻，并非精确神经学结构。",
       "vocabs": [
         {
-          "word": "inappropriate or excessive use",
-          "meaning": "使用不当或过度使用",
-          "example": "The equipment warning refers to inappropriate or excessive use."
+          "word": "buried deep",
+          "meaning": "深藏",
+          "example": "The old coins were buried deep."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 261700,
-      "endMs": 263760,
-      "en": "can contribute to antimicrobial resistance.",
-      "zh": "可能助长抗微生物药物耐药性。",
-      "note": "contribute to 表示为一个结果增加影响，不表示是唯一成因；这里只描述一般公共卫生关联。",
+      "startMs": 381600,
+      "endMs": 385580,
+      "en": "We hardly ever see how our meat is made; we just eat it and love it.",
+      "zh": "我们几乎从未看到肉是如何生产的，只是吃它，并喜欢它。",
+      "note": "hardly ever 表示几乎不曾。",
       "vocabs": [
         {
-          "word": "can contribute to",
-          "meaning": "可能助长；可能是……的因素之一",
-          "example": "Poor lighting can contribute to mistakes in the workshop."
+          "word": "hardly ever",
+          "meaning": "几乎从不",
+          "example": "I hardly ever watch television."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 263760,
-      "endMs": 266520,
-      "en": "Comparing animal and human use requires comparable measures and a clearly identified place and year.",
-      "zh": "比较动物用药和人用药，指标必须可比，还得明确地点和年份。",
-      "note": "comparable 表示能按一致或相当的口径来比较，并不意味着观测值本身相同。",
+      "startMs": 386120,
+      "endMs": 390420,
+      "en": "It creates joy, it brings us together for family meals and barbecue parties.",
+      "zh": "它带来快乐，使我们聚在一起共享家庭晚餐和烧烤聚会。",
+      "note": "bring together 意为使大家聚集。",
       "vocabs": [
         {
-          "word": "comparable measures",
-          "meaning": "可比的衡量指标",
-          "example": "The teams agreed to use comparable measures for both surveys."
+          "word": "barbecue parties",
+          "meaning": "烧烤聚会",
+          "example": "Neighbors organize barbecue parties."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 266560,
-      "endMs": 270119,
-      "en": "Chicken farming raises distinctive welfare questions.",
-      "zh": "鸡的饲养也带来一些特有的动物福利问题。",
-      "note": "distinctive 强调有其特点；question 在此指值得讨论的问题，不一定是具体问句。",
+      "startMs": 391180,
+      "endMs": 395420,
+      "en": "Eating meat doesn't make you a bad person, not eating meat doesn't make you a good one.",
+      "zh": "吃肉并不会使你成为坏人，不吃肉也不会使你成为好人。",
+      "note": "两个并列动名词短语对照，作者区分饮食选择和人的道德价值。",
       "vocabs": [
         {
-          "word": "distinctive welfare questions",
-          "meaning": "特有的福利问题",
-          "example": "The new housing plan raised distinctive welfare questions."
+          "word": "bad person",
+          "meaning": "坏人",
+          "example": "A mistake doesn't make you a bad person."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 270119,
-      "endMs": 273399,
-      "en": "In some intensive systems, birds are kept in large groups",
-      "zh": "在部分集约化饲养体系中，鸡群规模很大，",
-      "note": "are kept 是被动；这里的 birds 承接上句的鸡，some intensive systems 限制了范围。",
+      "startMs": 396080,
+      "endMs": 399480,
+      "en": "Life is complicated and so is the world we've created.",
+      "zh": "生活很复杂，我们创造的世界也是如此。",
+      "note": "so is... 使用倒装，表示后者同样如此。",
       "vocabs": [
         {
-          "word": "birds are kept in large groups",
-          "meaning": "禽类被成群、大规模地饲养",
-          "example": "The report describes places where birds are kept in large groups."
+          "word": "complicated",
+          "meaning": "复杂的",
+          "example": "The situation is complicated."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 273399,
-      "endMs": 275119,
-      "en": "and at high densities,",
-      "zh": "而且饲养密度也高，",
-      "note": "at 标出一种状态或水平；density 与上一条的总群体规模相关，但不是同一个概念。",
+      "startMs": 400660,
+      "endMs": 407420,
+      "en": "So how should we deal with the fact that meat is extremely unsustainable and a sort of horrible torture?",
+      "zh": "那么，我们该如何应对肉类生产极其不可持续、且伴随某种可怕折磨这一事实呢？",
+      "note": "deal with 表示应对；这是一种伦理与环境评价，不是对全部养殖形式的无条件判断。",
       "vocabs": [
         {
-          "word": "at high densities",
-          "meaning": "处于高密度状态；以较高密度饲养",
-          "example": "Some plants occur at high densities near the river."
+          "word": "unsustainable",
+          "meaning": "不可持续的",
+          "example": "The current process is unsustainable."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 275119,
-      "endMs": 277959,
-      "en": "which can affect their movement and behaviour.",
-      "zh": "这可能影响鸡的活动和行为。",
-      "note": "affect 是及物动词；movement 指身体活动，behaviour 是更广的行为表现。",
+      "startMs": 407960,
+      "endMs": 411640,
+      "en": "For now, the easiest option is opting out more often.",
+      "zh": "目前，最简单的选择是更经常地不去参与肉类消费。",
+      "note": "opt out 指选择不参加；这是原片的消费建议。",
       "vocabs": [
         {
-          "word": "affect their movement and behaviour",
-          "meaning": "影响它们的活动和行为",
-          "example": "Changes in shade can affect their movement and behaviour."
+          "word": "opting out",
+          "meaning": "选择退出；不参与",
+          "example": "They are opting out of the program."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 277959,
-      "endMs": 280079,
-      "en": "Harmful pecking is one concern in some flocks.",
-      "zh": "有些鸡群还面临有害啄击的问题。",
-      "note": "pecking 在这里指用喙啄；harmful 限定会造成伤害的那部分，并非所有啄击都属问题。",
+      "startMs": 412320,
+      "endMs": 415120,
+      "en": "Taking a meat-free day per week already makes a difference.",
+      "zh": "每周有一天不吃肉，就已经能产生一定变化。",
+      "note": "make a difference 表示产生影响；作者给出自愿性消费倡议。",
       "vocabs": [
         {
-          "word": "Harmful pecking",
-          "meaning": "有害啄击",
-          "example": "The animal-welfare report discusses harmful pecking."
+          "word": "meat-free",
+          "meaning": "无肉的",
+          "example": "The menu offers a meat-free option."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 280079,
-      "endMs": 283400,
-      "en": "Farms and regulators differ in the steps they take to manage it.",
-      "zh": "不同农场和监管机构在处理这类问题时，采取的措施并不一样。",
-      "note": "differ in 指明差异表现在哪方面；steps 在这里是应对措施，而非字面上的步子。",
+      "startMs": 415900,
+      "endMs": 423160,
+      "en": "If you want to eat meat produced with less suffering, try to buy from trusted producers with a good track record, even if it costs more.",
+      "zh": "如果你想吃生产过程中动物遭受较少痛苦的肉，尽量从信誉良好、记录可靠的生产商处购买，即使价格更贵。",
+      "note": "track record 指过去的表现记录；原片观点，不推荐具体购买渠道。",
       "vocabs": [
         {
-          "word": "differ in the steps they take",
-          "meaning": "采取的措施各不相同",
-          "example": "The two teams differ in the steps they take to verify the results."
+          "word": "track record",
+          "meaning": "过往记录",
+          "example": "The team has a good track record."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 283400,
-      "endMs": 285400,
-      "en": "Male chicks from egg-laying breeds do not lay eggs",
-      "zh": "蛋用品种的雄性雏鸡不会产蛋，",
-      "note": "chick 指雏鸡；from egg-laying breeds 限定是从以产蛋为主要用途的品种中来的。",
+      "startMs": 423920,
+      "endMs": 431600,
+      "en": "To make an impact on the environment, go for chicken and pig rather than lamb and beef, as they convert their feed more efficiently into meat.",
+      "zh": "如果想减少对环境的影响，可以考虑鸡肉和猪肉而非羊肉和牛肉，因为前者把饲料转化为肉的效率更高。",
+      "note": "rather than 表示优先选 A 而非 B；实际环境影响与生产体系有关，属原片倡议，不是医疗饮食建议。",
       "vocabs": [
         {
-          "word": "Male chicks",
-          "meaning": "雄性雏鸡；公鸡雏",
-          "example": "The guide explains how the term male chicks is used in the report."
+          "word": "rather than",
+          "meaning": "而不是",
+          "example": "We walked rather than drove."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 285400,
-      "endMs": 287240,
-      "en": "and in many systems are not raised for meat.",
-      "zh": "在许多生产体系中，也不会把它们养来生产鸡肉。",
-      "note": "raise 在畜牧语境是养育或饲养；for 引出养殖用途，many systems 不代表所有体系。",
+      "startMs": 432220,
+      "endMs": 435700,
+      "en": "And if you're going to have your steak, you should eat it too.",
+      "zh": "如果你准备吃牛排，也应该把它吃完。",
+      "note": "have your steak and eat it too 是借用英语习语的幽默说法，此处倡议减少浪费。",
       "vocabs": [
         {
-          "word": "are not raised for meat",
-          "meaning": "不被养作肉用",
-          "example": "In this story, the birds are not raised for meat."
+          "word": "steak",
+          "meaning": "牛排",
+          "example": "They ordered steak."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 287240,
-      "endMs": 288919,
-      "en": "This has led to a practice often described as chick culling.",
-      "zh": "这催生了一种通常称为“鸡雏淘汰”的做法。",
-      "note": "culling 指把一部分动物从群体中淘汰的做法；本句保留术语，不描述具体过程。",
+      "startMs": 435700,
+      "endMs": 441340,
+      "en": "An average American throws out nearly a pound of food per day, a lot of which is meat.",
+      "zh": "当时，美国人平均每天扔掉接近一磅的食物，其中很多是肉类。",
+      "note": "throw out 表示丢弃；数字为原片历史统计估计。",
       "vocabs": [
         {
-          "word": "chick culling",
-          "meaning": "鸡雏淘汰",
-          "example": "The report defines chick culling in a short glossary."
+          "word": "throws out",
+          "meaning": "扔掉；丢弃",
+          "example": "She throws out the old newspapers."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 288919,
-      "endMs": 290639,
-      "en": "There are welfare concerns about the practice,",
-      "zh": "这种做法引发了动物福利方面的担忧，",
-      "note": "concern 可作可数名词，表示需要关注的问题；welfare 在这里是动物的生活状况及受到的对待。",
+      "startMs": 442200,
+      "endMs": 444460,
+      "en": "In the future, science could get us clean meat.",
+      "zh": "未来，科学可能使我们获得所谓的清洁肉。",
+      "note": "clean meat 在原片指细胞培养肉概念；could 保留未来设想。",
       "vocabs": [
         {
-          "word": "welfare concerns",
-          "meaning": "福利方面的担忧",
-          "example": "The panel asked for more information about welfare concerns."
+          "word": "clean meat",
+          "meaning": "清洁肉；培养肉",
+          "example": "The term clean meat has been used for cultured meat."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 290639,
-      "endMs": 294159,
-      "en": "and approaches and regulations vary by country.",
-      "zh": "而各国的应对方式和规定也不尽相同。",
-      "note": "vary by 后接用于区分差异的类别；这里仅说明存在差异，不列具体法规。",
+      "startMs": 445180,
+      "endMs": 451140,
+      "en": "Various start-ups have successfully grown meat in labs and are working on doing so on a commercial scale.",
+      "zh": "多家初创企业已在实验室中成功培养出肉类，并正尝试在商业规模上实现这一点。",
+      "note": "commercial scale 指商业规模；是原片发表时的产业进展，不是现在的核验信息。",
       "vocabs": [
         {
-          "word": "vary by country",
-          "meaning": "因国家而异；各国不同",
-          "example": "Opening hours vary by country."
+          "word": "start-ups",
+          "meaning": "初创企业",
+          "example": "The conference featured start-ups."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 294159,
-      "endMs": 296159,
-      "en": "Some producers and governments are developing or adopting alternatives.",
-      "zh": "有些生产者和政府正在开发或采用替代办法。",
-      "note": "developing 是创制新的办法，adopting 是开始选用已有办法；some 不代表已经全面普及。",
+      "startMs": 451880,
+      "endMs": 454180,
+      "en": "But solutions like this are still a few years away.",
+      "zh": "不过，像这样的解决方案当时还需要几年时间。",
+      "note": "a few years away 指距预测实现还有几年；2018 年视频的预测不等同于当前进展。",
       "vocabs": [
         {
-          "word": "developing or adopting alternatives",
-          "meaning": "开发或采用替代办法",
-          "example": "Several groups are developing or adopting alternatives to the old plan."
+          "word": "solutions",
+          "meaning": "解决方案",
+          "example": "The team considered several solutions."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 296159,
-      "endMs": 298520,
-      "en": "This is part of a broader debate about poultry welfare.",
-      "zh": "这也是围绕家禽福利展开的更广泛讨论的一部分。",
-      "note": "broader 比较讨论范围；poultry 指家禽，范围比鸡更广。",
+      "startMs": 455120,
+      "endMs": 458600,
+      "en": "For now, enjoy your steak, but also respect it.",
+      "zh": "目前，享受你的牛排，也请尊重它。",
+      "note": "enjoy 和 respect 并列，作者鼓励珍惜食物。",
       "vocabs": [
         {
-          "word": "a broader debate",
-          "meaning": "一场更广泛的讨论",
-          "example": "The decision became part of a broader debate over public space."
+          "word": "respect",
+          "meaning": "尊重；珍惜",
+          "example": "Respect the work behind the product."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 298520,
-      "endMs": 301359,
-      "en": "The film asks how production could take animal welfare",
-      "zh": "影片提出，生产过程可以怎样",
-      "note": "asks 不表示给出一个已确定的答案；how 从句里的动作跨到下条才说完整。",
-      "vocabs": [
-        {
-          "word": "The film asks",
-          "meaning": "影片提出问题；影片在问",
-          "example": "The film asks why the village kept its old railway bridge."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 301359,
-      "endMs": 304599,
-      "en": "more seriously.",
-      "zh": "更认真地对待动物福利？",
-      "note": "与上一条的 take animal welfare 连读；take something seriously 是“认真看待某事”的固定搭配。",
-      "vocabs": [
-        {
-          "word": "more seriously",
-          "meaning": "更认真地；更重视地",
-          "example": "The organizers began to take feedback more seriously."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 304599,
-      "endMs": 307400,
-      "en": "Does an organic label guarantee better welfare?",
-      "zh": "有机标签就能保证更好的动物福利吗？",
-      "note": "organic label 指与生产标准相关的标签；问句并未断定它保证某个结果。",
-      "vocabs": [
-        {
-          "word": "an organic label",
-          "meaning": "一个有机标签；有机认证标识",
-          "example": "The package carries an organic label."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 307400,
-      "endMs": 309479,
-      "en": "To answer that, we need to look at what the label actually requires.",
-      "zh": "要回答这个问题，得先看这个标签实际要求什么。",
-      "note": "what 引出 look at 的宾语从句，用 the label requires 的陈述语序；actually 强调实际要求而不是标签印象。",
-      "vocabs": [
-        {
-          "word": "what the label actually requires",
-          "meaning": "标签实际要求什么",
-          "example": "The comparison starts with what the label actually requires."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 309479,
-      "endMs": 311120,
-      "en": "Organic food.",
-      "zh": "有机食品。",
-      "note": "这是话题式小标题，用一个名词短语提示下面进入有机食品讨论。",
-      "vocabs": [
-        {
-          "word": "Organic food",
-          "meaning": "有机食品",
-          "example": "The next chapter is titled “Organic food.”"
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 311120,
-      "endMs": 314639,
-      "en": "Some organic standards include requirements relevant to animal welfare.",
-      "zh": "有些有机标准包含与动物福利相关的要求。",
-      "note": "relevant to 表示和某一主题有关；some 限定为部分标准，不是所有标准都相同。",
-      "vocabs": [
-        {
-          "word": "requirements relevant to animal welfare",
-          "meaning": "与动物福利有关的要求",
-          "example": "The report lists several requirements relevant to animal welfare."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 314639,
-      "endMs": 318480,
-      "en": "The requirements differ by jurisdiction and type of animal.",
-      "zh": "具体要求随地区的管辖规则和动物种类而异。",
-      "note": "differ by 表示按某个条件出现差异；jurisdiction 是相关机构行使管辖权的区域或范围。",
-      "vocabs": [
-        {
-          "word": "differ by jurisdiction",
-          "meaning": "因管辖地区而异",
-          "example": "The procedures may differ by jurisdiction."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 318480,
-      "endMs": 323320,
-      "en": "For example, rules may cover access to outdoor areas",
-      "zh": "例如，规则可能涉及动物能否进入户外区域，",
-      "note": "access to 指进入或使用的机会；may 表明这只是可能纳入规则的事项。",
-      "vocabs": [
-        {
-          "word": "access to outdoor areas",
-          "meaning": "户外活动空间的使用",
-          "example": "The renovated building offers easier access to outdoor areas."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 323320,
-      "endMs": 324320,
-      "en": "and how densely animals are housed indoors.",
-      "zh": "以及在室内饲养时，动物有多密集。",
-      "note": "densely 修饰 are housed；how 从句用陈述语序，这里询问饲养密度。",
-      "vocabs": [
-        {
-          "word": "how densely animals are housed indoors",
-          "meaning": "室内动物饲养密度有多高",
-          "example": "The documentary compares how densely animals are housed indoors."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 324320,
-      "endMs": 329039,
-      "en": "A label alone does not tell you everything about an individual animal’s life.",
-      "zh": "单凭标签，无法了解一只动物一生中的所有情况。",
-      "note": "alone 强调仅凭一项信息不足；individual animal 指具体的一只动物，不是整个种群。",
-      "vocabs": [
-        {
-          "word": "A label alone",
-          "meaning": "单凭标签",
-          "example": "A label alone may not tell you where the object was made."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 329039,
-      "endMs": 334280,
-      "en": "Outcomes depend on the way a farm is run and how standards are enforced.",
-      "zh": "实际结果取决于农场怎样经营，以及标准如何执行。",
-      "note": "enforce 强调使既定规则得到执行；are enforced 是被动，焦点是执行情况。",
-      "vocabs": [
-        {
-          "word": "how standards are enforced",
-          "meaning": "标准如何执行",
-          "example": "The report reviews how standards are enforced in practice."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 334280,
-      "endMs": 338679,
-      "en": "Certification and traceability can make practices easier to check,",
-      "zh": "认证和可追溯性可以让实际做法更容易核查，",
-      "note": "traceability 指能够回溯来源或环节；can 只说有助核查，不是标签带来的保证。",
-      "vocabs": [
-        {
-          "word": "Certification and traceability",
-          "meaning": "认证和可追溯性",
-          "example": "The guide explains the terms certification and traceability."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 338679,
-      "endMs": 341960,
-      "en": "but compliance still requires monitoring.",
-      "zh": "但要确保符合要求，仍需要监督。",
-      "note": "compliance 指达到适用要求；still 表示即便认证能提供信息，监督仍有必要。",
-      "vocabs": [
-        {
-          "word": "compliance still requires monitoring",
-          "meaning": "合规仍需要监督",
-          "example": "The audit notes that compliance still requires monitoring."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 341960,
-      "endMs": 347079,
-      "en": "Organic and conventional systems can also differ in land use, feed",
-      "zh": "有机和常规生产体系在土地使用、饲料",
-      "note": "conventional 指通常采用的做法，并非自身的好坏评价；differ in 指在哪些方面不同。",
-      "vocabs": [
-        {
-          "word": "Organic and conventional systems",
-          "meaning": "有机和常规生产体系",
-          "example": "The study compares organic and conventional systems in the same region."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 347079,
-      "endMs": 348600,
-      "en": "and other resource requirements.",
-      "zh": "以及其他资源需求方面，也可能不同。",
-      "note": "requirements 在这里是生产所需的资源，而不是标准中的规则；other 接上条的土地与饲料。",
-      "vocabs": [
-        {
-          "word": "other resource requirements",
-          "meaning": "其他资源需求",
-          "example": "The proposal outlines costs and other resource requirements."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 348600,
-      "endMs": 354159,
-      "en": "The label by itself does not settle those trade-offs.",
-      "zh": "这些取舍，不能单靠标签来判断。",
-      "note": "settle 在这里指把问题确定下来；trade-offs 指各个得失可能无法同时兼顾。",
-      "vocabs": [
-        {
-          "word": "does not settle those trade-offs",
-          "meaning": "并不能判断这些取舍",
-          "example": "One price estimate does not settle those trade-offs."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 354159,
-      "endMs": 359399,
-      "en": "The scale of livestock production",
-      "zh": "畜牧业的规模，",
-      "note": "scale 指生产的总体规模；livestock 在这里泛指饲养的家畜。",
-      "vocabs": [
-        {
-          "word": "The scale of livestock production",
-          "meaning": "畜牧生产的规模",
-          "example": "The chart illustrates the scale of livestock production in the comparison."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 359399,
-      "endMs": 360399,
-      "en": "makes welfare standards important.",
-      "zh": "让动物福利标准变得重要。",
-      "note": "make + 宾语 + 形容词表示让某事具备某种状态；主语接上一条。",
-      "vocabs": [
-        {
-          "word": "makes welfare standards important",
-          "meaning": "使福利标准变得重要",
-          "example": "The number of animals involved makes welfare standards important."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 360399,
-      "endMs": 364240,
-      "en": "The film argues that future generations may judge",
-      "zh": "影片认为，未来的人也许会以不同的眼光看待",
-      "note": "future generations 指我们之后的人；may 表示作者推想而不是预测已知结果。",
-      "vocabs": [
-        {
-          "word": "future generations",
-          "meaning": "未来世代",
-          "example": "The archive was designed for future generations."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 364240,
-      "endMs": 367240,
-      "en": "some current practices differently.",
-      "zh": "现在的一些做法。",
-      "note": "practices 指习惯采用的做法；current 在历史视频中以原片叙述当时为准。",
-      "vocabs": [
-        {
-          "word": "some current practices",
-          "meaning": "现在的一些做法",
-          "example": "The review questions some current practices."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 367240,
-      "endMs": 371120,
-      "en": "There is also a personal and cultural side to eating meat.",
-      "zh": "不过，吃肉也有个人偏好和文化习惯的一面。",
-      "note": "side 可引申为一件事的某个方面；personal 和 cultural 是并列的两个层面。",
-      "vocabs": [
-        {
-          "word": "a personal and cultural side",
-          "meaning": "个人和文化的一面",
-          "example": "There is a personal and cultural side to holiday traditions."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 371120,
-      "endMs": 373520,
-      "en": "Steak is amazing.",
-      "zh": "用旁白的话说，牛排太好吃了。",
-      "note": "amazing 是口语中表示强烈喜爱的评价；这里是创作者的口味表达，不是客观排序。",
-      "vocabs": [
-        {
-          "word": "Steak is amazing",
-          "meaning": "牛排太棒了",
-          "example": "One character insists that steak is amazing."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 373520,
-      "endMs": 375439,
-      "en": "Burgers are the best food.",
-      "zh": "汉堡是最好吃的。",
-      "note": "the best 是最高级；这里是承接上一句的主观、夸张评价。",
-      "vocabs": [
-        {
-          "word": "the best food",
-          "meaning": "最好吃的食物",
-          "example": "My cousin jokingly calls dumplings the best food."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 375439,
-      "endMs": 378000,
-      "en": "Chicken wings taste great.",
-      "zh": "鸡翅也好吃极了。",
-      "note": "taste 在此作系动词，后接形容词 great，不用副词 greatly。",
-      "vocabs": [
-        {
-          "word": "taste great",
-          "meaning": "味道很棒",
-          "example": "These peaches taste great."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 378000,
-      "endMs": 381620,
-      "en": "Food preferences reflect habits, taste and culture.",
-      "zh": "食物偏好反映了习惯、口味和文化。",
-      "note": "preferences 指更喜欢的选择；reflect 在此意为表现出背后的影响。",
-      "vocabs": [
-        {
-          "word": "Food preferences",
-          "meaning": "食物偏好",
-          "example": "Food preferences can differ even within the same family."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 381620,
-      "endMs": 386200,
-      "en": "People often do not see the stages of production before food reaches them.",
-      "zh": "食物送到人们手里之前，要经过一些常常不为他们所见的生产环节。",
-      "note": "stage 指过程中的一个阶段；before 说明消费者见到食物以前发生的事。",
-      "vocabs": [
-        {
-          "word": "the stages of production",
-          "meaning": "生产的各个环节",
-          "example": "The film follows the stages of production from start to finish."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 386200,
-      "endMs": 391400,
-      "en": "Meals can bring family and friends together.",
-      "zh": "一顿饭可以把亲友聚在一起。",
-      "note": "bring people together 指让人相聚，也可指建立联系；can 而非必然。",
-      "vocabs": [
-        {
-          "word": "bring family and friends together",
-          "meaning": "让家人和朋友聚在一起",
-          "example": "The festival can bring family and friends together."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 391400,
-      "endMs": 395359,
-      "en": "Eating meat doesn't make you a bad person, not eating meat doesn't make you a good",
-      "zh": "吃肉不会让你变成坏人，不吃肉也不会让你变成",
-      "note": "make 加宾语和名词补语；这里把饮食选择和对人的道德评价分开。",
-      "vocabs": [
-        {
-          "word": "doesn't make you a bad person",
-          "meaning": "不会让你变成坏人",
-          "example": "Making a mistake doesn't make you a bad person."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 395359,
-      "endMs": 396359,
-      "en": "one.",
-      "zh": "好人。",
-      "note": "one 代替前面已经提到的 person，避免重复。",
-      "vocabs": [
-        {
-          "word": "one",
-          "meaning": "一个；这里指一个人",
-          "example": "I needed a pen, so she gave me one."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 396359,
-      "endMs": 401079,
-      "en": "Life is complicated and so is the world we've created.",
-      "zh": "生活很复杂，我们造就的世界也一样。",
-      "note": "we've created 是省略关系代词的定语从句，修饰 world。",
-      "vocabs": [
-        {
-          "word": "the world we've created",
-          "meaning": "我们造就的世界",
-          "example": "The exhibition asks us to reflect on the world we've created."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 401079,
-      "endMs": 406420,
-      "en": "So how might people and producers respond to environmental",
-      "zh": "那么，人们和生产者可以怎样回应环境方面",
-      "note": "might 提出可能的做法，而不是规定该怎么做。",
-      "vocabs": [
-        {
-          "word": "how might people and producers respond",
-          "meaning": "人们和生产者可能如何应对",
-          "example": "How might people and producers respond to rising costs?"
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 406420,
-      "endMs": 408439,
-      "en": "and animal-welfare concerns?",
-      "zh": "和动物福利方面的关切呢？",
-      "note": "animal-welfare 在这里用连字符作定语，说明关切涉及什么。",
-      "vocabs": [
-        {
-          "word": "animal-welfare concerns",
-          "meaning": "动物福利方面的关切",
-          "example": "The panel discussed animal-welfare concerns in the film."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 408439,
-      "endMs": 412480,
-      "en": "Some people choose to eat meat less often.",
-      "zh": "有些人选择少吃几次肉。",
-      "note": "less often 指频率降低，不是每次吃得更少。",
-      "vocabs": [
-        {
-          "word": "eat meat less often",
-          "meaning": "降低吃肉的频率",
-          "example": "The survey asked why some people eat meat less often."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 412480,
-      "endMs": 415960,
-      "en": "Environmental effects depend on how much is replaced, and what replaces it.",
-      "zh": "环境影响取决于替代了多少，以及用什么来替代。",
-      "note": "what 从句和前面的 how much 从句并列，都是 depend on 的内容。",
-      "vocabs": [
-        {
-          "word": "what replaces it",
-          "meaning": "什么取代了它",
-          "example": "Removing a bus route changes travel patterns, depending on what replaces it."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 415960,
-      "endMs": 420159,
-      "en": "Those concerned with animal welfare can look at specific practices and verified standards,",
-      "zh": "关心动物福利的人，可以查看具体做法和经过核验的标准，",
-      "note": "specific 指细节明确；verified 表明确实做过核验。",
-      "vocabs": [
-        {
-          "word": "specific practices and verified standards",
-          "meaning": "具体做法和经过核验的标准",
-          "example": "The report distinguishes specific practices and verified standards from broad claims."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 420159,
-      "endMs": 424079,
-      "en": "rather than assuming a higher price always means better welfare.",
-      "zh": "而不是认定价格越高，动物福利就一定越好。",
-      "note": "higher 是比较级；rather than 在这里引出应避免的假设。",
-      "vocabs": [
-        {
-          "word": "a higher price",
-          "meaning": "更高的价格",
-          "example": "A tighter deadline may come with a higher price."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 424079,
-      "endMs": 428319,
-      "en": "In many comparisons, poultry and pork have lower greenhouse gas emissions per kilogram than beef and lamb,",
-      "zh": "在许多比较中，按每公斤计算，禽肉和猪肉的温室气体排放低于牛肉与羊肉，",
-      "note": "per 表示每一单位；这是许多比较中的结果，不是所有生产情形的定律。",
-      "vocabs": [
-        {
-          "word": "per kilogram",
-          "meaning": "按每公斤计算",
-          "example": "The two markets list the price per kilogram."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 428319,
-      "endMs": 432679,
-      "en": "though the production system matters and welfare questions differ.",
-      "zh": "不过生产体系会影响结果，涉及的动物福利问题也不一样。",
-      "note": "matter 作动词表示有影响、不可忽略，非名词“物质”。",
-      "vocabs": [
-        {
-          "word": "the production system matters",
-          "meaning": "生产体系会影响结果",
-          "example": "The analysis shows why the production system matters."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 432679,
-      "endMs": 436560,
-      "en": "Avoiding food waste is another way to reduce the resources used for food that is not eaten.",
-      "zh": "减少食物浪费，也能减少花在最终没吃掉的食物上的资源。",
-      "note": "动名词短语作主语；这里介绍一种行动与资源使用的关系。",
-      "vocabs": [
-        {
-          "word": "Avoiding food waste",
-          "meaning": "避免食物浪费",
-          "example": "Avoiding food waste starts with noticing what gets thrown away."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 436560,
-      "endMs": 440840,
-      "en": "A substantial amount of food is wasted in many places,",
-      "zh": "在许多地方，有相当多的食物被浪费了，",
-      "note": "amount of 常接不可数名词；substantial 表示数量不小。",
-      "vocabs": [
-        {
-          "word": "A substantial amount of food",
-          "meaning": "数量相当多的食物",
-          "example": "A substantial amount of food was prepared for the festival."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 440840,
-      "endMs": 442219,
-      "en": "including some meat.",
-      "zh": "其中也包括一些肉类。",
-      "note": "including 补充列举，表示后面的内容只占总体的一部分。",
-      "vocabs": [
-        {
-          "word": "including some meat",
-          "meaning": "其中包括一些肉类",
-          "example": "The display shows several foods depicted in the paintings, including some meat."
-        }
-      ]
-    },
-    {
-      "id": 115,
-      "startMs": 442219,
-      "endMs": 445439,
-      "en": "Another area of research is cultivated meat,",
-      "zh": "另一个研究方向是培养肉，",
-      "note": "这里是研究领域的名称，不表示已普及，也不涉及生产方法。",
-      "vocabs": [
-        {
-          "word": "cultivated meat",
-          "meaning": "培养肉",
-          "example": "The textbook defines cultivated meat in one paragraph."
-        }
-      ]
-    },
-    {
-      "id": 116,
-      "startMs": 445439,
-      "endMs": 449520,
-      "en": "or food made from cultured animal cells.",
-      "zh": "也就是以培养的动物细胞制成的食品。",
-      "note": "过去分词短语修饰 food；from 引出原料。",
-      "vocabs": [
-        {
-          "word": "food made from",
-          "meaning": "由……制成的食品",
-          "example": "The exhibit includes a section on food made from grains."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 449520,
-      "endMs": 451919,
-      "en": "[Regulatory update] Selected products have completed initial regulatory reviews in some jurisdictions,",
-      "zh": "【监管更新】部分产品已在一些司法管辖区完成初步监管审查，",
-      "note": "selected products 和 some jurisdictions 限定范围，不表示统一批准或普遍能买到。",
-      "vocabs": [
-        {
-          "word": "completed initial regulatory reviews",
-          "meaning": "完成初步监管审查",
-          "example": "The report lists products that completed initial regulatory reviews."
-        }
-      ]
-    },
-    {
-      "id": 118,
-      "startMs": 451920,
-      "endMs": 455160,
-      "en": "but availability, cost and environmental effects at scale remain uncertain.",
-      "zh": "但能否买到、成本多高，以及大规模情况下的环境影响，都还不确定。",
-      "note": "remain 后接形容词，表示状态仍然如此；at scale 指规模扩大后。",
-      "vocabs": [
-        {
-          "word": "remain uncertain",
-          "meaning": "仍不确定",
-          "example": "The costs of the later stages remain uncertain."
-        }
-      ]
-    },
-    {
-      "id": 119,
-      "startMs": 455160,
-      "endMs": 459480,
-      "en": "The film closes by asking viewers to think about what goes into the meat they eat",
-      "zh": "影片最后请观众想一想，自己吃的肉是怎样生产出来的，",
-      "note": "go into 可指形成某个结果所需的投入，不只是物理进入。",
-      "vocabs": [
-        {
-          "word": "what goes into",
-          "meaning": "……背后有哪些投入或过程",
-          "example": "The guide explains what goes into designing a local bus route."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 459480,
+      "startMs": 459360,
       "endMs": 462000,
-      "en": "and the choices they make about how often to eat it.",
-      "zh": "也想想自己怎么选择吃肉的频率。",
-      "note": "how often 询问频率；这里转述原片让人思考的方向，不给个人建议。",
+      "en": "And if you can, make it something special again.",
+      "zh": "如果可以，也让它重新成为一种特别的享受。",
+      "note": "make A B 使 A 变为 B；结尾回到原片适度消费观点。",
       "vocabs": [
         {
-          "word": "how often to eat it",
-          "meaning": "多久吃一次；以什么频率食用",
-          "example": "The character couldn't decide how often to eat it."
+          "word": "special",
+          "meaning": "特别的",
+          "example": "They made the occasion special."
         }
       ]
     }
