@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 3000,
+      "startMs": 600,
+      "endMs": 3020,
       "en": "Can you eat enough and still starve?",
       "zh": "明明吃饱了，还可能挨饿吗？",
       "note": "still 强调和预期相反；这里的 starve 是引子，后文讨论的是缺乏营养，不只是吃不饱。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 8000,
+      "startMs": 3620,
+      "endMs": 8100,
       "en": "Even with enough daily calories, without key micronutrients, your health is at risk.",
       "zh": "即使每天摄入足够的热量，缺少关键的微量营养素也会危及健康。",
       "note": "even with 和 without 对照两种条件；at risk 表示处于风险中，不等于一定会出问题。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 8000,
-      "endMs": 10000,
+      "startMs": 8500,
+      "endMs": 10280,
       "en": "A lack of iron causes anemia.",
       "zh": "缺铁会导致贫血。",
       "note": "a lack of 后接缺乏的东西。这里讲的是缺铁性贫血，贫血也可能有别的原因。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 10000,
-      "endMs": 17000,
+      "startMs": 10620,
+      "endMs": 17260,
       "en": "Too little iodine can lead to brain damage, while vitamin A deficiency can cause blindness and weaken your immune system.",
       "zh": "碘摄入过少可能损害大脑；缺乏维生素 A 则可能导致失明、削弱免疫系统。",
       "note": "lead to 后接名词；while 在这里并列对照两种营养缺乏及其后果。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 17000,
-      "endMs": 23000,
+      "startMs": 17720,
+      "endMs": 23560,
       "en": "It can be hard to spot, but over half the world's population are missing at least one vital micronutrient.",
       "zh": "这种问题不容易发现，但全球超过一半的人至少缺乏一种关键微量营养素。",
       "note": "spot 是发现或察觉；at least 给出下限。人口比例是影片援引的估算。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 23000,
-      "endMs": 26000,
+      "startMs": 24060,
+      "endMs": 26200,
       "en": "The worst affected are the world's poorest.",
       "zh": "受影响最严重的是全球最贫困的人群。",
       "note": "the worst affected 省略 people；the world's poorest 也用最高级形容词代指一群人。",
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 26000,
-      "endMs": 33000,
+      "startMs": 26620,
+      "endMs": 33120,
       "en": "Missing micronutrients make billions sicker, especially children and mothers, making them more vulnerable to deadly illnesses.",
-      "zh": "微量营养素缺乏损害着数十亿人的健康，尤其是儿童和母亲，让他们更容易受到致命疾病的侵袭。",
+      "zh": "缺乏微量营养素使数十亿人更容易生病，尤其是儿童和母亲，让他们更容易受到致命疾病的侵袭。",
       "note": "making 引出前半句造成的结果；vulnerable 要接介词 to。",
       "vocabs": [
         {
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 33000,
-      "endMs": 42000,
+      "startMs": 33580,
+      "endMs": 42260,
       "en": "Even in countries that have more than enough to eat, this hidden hunger makes bones break easier, slows growth, and leads to shorter life expectancies.",
       "zh": "就算在食物很充裕的国家，这种隐性饥饿也会增加骨折风险、拖慢生长，并缩短预期寿命。",
       "note": "even in 强调富足不能排除营养缺乏；三个谓语并列列举影响。",
@@ -126,10 +126,10 @@
     },
     {
       "id": 9,
-      "startMs": 42000,
-      "endMs": 46000,
+      "startMs": 42800,
+      "endMs": 45760,
       "en": "One proven solution is to fortify foods.",
-      "zh": "一种已有证据支持的办法，是进行食品营养强化。",
+      "zh": "一个经过验证的办法是强化食品营养。",
       "note": "proven 修饰 solution，强调有证据或实践支持；fortify 常和 with 搭配。",
       "vocabs": [
         {
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 46000,
-      "endMs": 52000,
+      "startMs": 46180,
+      "endMs": 51920,
       "en": "Putting iron in flour, iodine in salt, and vitamin A in milk has improved countless lives.",
       "zh": "在面粉中加铁、在盐中加碘、在牛奶中加维生素 A，已让无数人受益。",
       "note": "Putting 引出整体做法作单数主语，所以用 has improved；现在完成时强调累积影响。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 52000,
-      "endMs": 55000,
+      "startMs": 52300,
+      "endMs": 55140,
       "en": "It's cheap, and you don't need to change the food you buy.",
       "zh": "这样做成本低，也不用改变你平时买的食品。",
       "note": "the food you buy 中，you buy 是省掉关系词 that 的修饰成分。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 55000,
-      "endMs": 58000,
+      "startMs": 55820,
+      "endMs": 58140,
       "en": "But food fortification could do a lot more.",
       "zh": "但食品强化还能发挥更大的作用。",
       "note": "could 表示潜力，a lot 修饰比较级 more，强调差距较大。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 58000,
-      "endMs": 68000,
+      "startMs": 58600,
+      "endMs": 68340,
       "en": "Over half of all micronutrient gaps could be filled by improving the standards of fortified foods, making sure producers follow guidelines, and expanding to more foods.",
       "zh": "提高强化食品的标准、确保生产商遵守规范，并把强化措施推广到更多食品，就可能弥补一半以上的微量营养缺口。",
       "note": "could be + 过去分词表示可能性与被动；by 后并列三种具体措施。",
@@ -201,10 +201,10 @@
     },
     {
       "id": 14,
-      "startMs": 68000,
-      "endMs": 77000,
+      "startMs": 68800,
+      "endMs": 77460,
       "en": "There's no substitute for a varied diet, but doubling our efforts to boost the nutrition in simple meals is a powerful weapon against hidden hunger.",
-      "zh": "多样化饮食无可替代，但加大力度改善家常饭菜的营养，是应对隐性饥饿的有效办法。",
+      "zh": "多样化饮食无可替代，但加倍努力提高简单餐食的营养，是对抗隐性饥饿的有力武器。",
       "note": "weapon against 是将公共卫生措施比作应对问题的工具，不指实际武器；doubling efforts 强调加大力度。",
       "vocabs": [
         {
