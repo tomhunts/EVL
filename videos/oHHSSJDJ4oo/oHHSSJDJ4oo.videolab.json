@@ -7,1635 +7,1365 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 5000,
+      "endMs": 4860,
       "en": "The Sun. Smooth and round and peaceful.",
-      "zh": "太阳。光滑、圆润，看上去很平静。",
-      "note": "连续用 and 串联三个形容词，放慢旁白节奏，为下一句的反差铺垫。",
+      "zh": "太阳。光滑、圆润又宁静。",
+      "note": "独立形容词短语营造平静印象，为下一句反差铺垫。",
       "vocabs": [
         {
-          "word": "Smooth and round and peaceful",
-          "meaning": "光滑、圆润而平静",
-          "example": "The lake looked smooth and round and peaceful from above."
+          "word": "peaceful",
+          "meaning": "宁静的",
+          "example": "The lake looked peaceful."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 11000,
+      "startMs": 5720,
+      "endMs": 10680,
       "en": "Except when it suddenly vomits radiation and plasma in random directions.",
-      "zh": "除非它突然朝某个方向喷出辐射和等离子体。",
-      "note": "random 在这里是叙事性的“不好预先知道”，不等于证明喷发没有物理条件或方向偏好。",
+      "zh": "除非它突然朝任意方向喷出辐射和等离子体。",
+      "note": "vomit 在此为拟人化比喻，形容剧烈喷出。",
       "vocabs": [
         {
-          "word": "in random directions",
-          "meaning": "朝不同的方向；方向难以预先确定",
-          "example": "The leaves blew in random directions."
+          "word": "plasma",
+          "meaning": "等离子体",
+          "example": "Much of the visible universe consists of plasma."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 11000,
-      "endMs": 19000,
-      "en": "These solar flares and coronal mass ejections or CMEs can hit Earth and have serious consequences for humanity.",
-      "zh": "这类太阳耀斑和日冕物质抛射，也就是 CME，都可能影响地球，带来严重后果。",
-      "note": "can 表可能；太阳耀斑是辐射增强，CME 是等离子体及其携带磁场的抛射，二者并非同一种现象。",
+      "startMs": 11720,
+      "endMs": 19060,
+      "en": "These solar flares and coronal mass ejections, or CMEs, can hit Earth and have serious consequences for humanity.",
+      "zh": "这些太阳耀斑和日冕物质抛射（CME）可能波及地球，并给人类带来严重后果。",
+      "note": "or CMEs 是缩写说明；flare 与物质抛射是不同的太阳活动现象。",
       "vocabs": [
         {
-          "word": "can hit Earth",
-          "meaning": "可能到达并影响地球",
-          "example": "The animation asks what happens when charged particles can hit Earth."
+          "word": "coronal mass ejections",
+          "meaning": "日冕物质抛射",
+          "example": "Coronal mass ejections are observed by solar satellites."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 19000,
-      "endMs": 25000,
-      "en": "How exactly do they work? How bad could they be? And can we prepare for them?",
-      "zh": "它们到底怎样发生？影响会有多大？我们能提前准备吗？",
-      "note": "exactly 放在疑问句中，强调要追问具体机制；they 指上文两类太阳活动。",
+      "startMs": 20040,
+      "endMs": 24780,
+      "en": "How exactly do they work, how bad could they be, and can we prepare for them?",
+      "zh": "它们究竟如何运作，可能有多严重，我们又能为此做准备吗？",
+      "note": "exactly 加强疑问；prepare for 表为某可能事件准备。",
       "vocabs": [
         {
-          "word": "How exactly do they work?",
-          "meaning": "它们究竟是怎样运作的？",
-          "example": "How exactly do they work? I haven't used those controls before."
+          "word": "prepare for",
+          "meaning": "为……做准备",
+          "example": "Communities prepare for extreme weather."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 31000,
-      "endMs": 38000,
+      "startMs": 33180,
+      "endMs": 37800,
       "en": "While the Sun seems pretty solid, it's actually like a very hot ocean.",
-      "zh": "太阳看着好像是实心的，实际上倒更像一片很热的海洋。",
-      "note": "like 引出比喻，不表示太阳由液态水构成；While 在句首表示“虽然”。",
+      "zh": "虽然太阳看起来相当像固体，实际上它更像一片炽热海洋。",
+      "note": "while 表让步；like a hot ocean 是形象化类比。",
       "vocabs": [
         {
-          "word": "like a very hot ocean",
-          "meaning": "像一片非常热的海洋",
-          "example": "In the animation, the shifting colors look like a very hot ocean."
+          "word": "solid",
+          "meaning": "固态的，坚实的",
+          "example": "The substance looks solid at room temperature."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 38000,
-      "endMs": 44000,
+      "startMs": 38180,
+      "endMs": 44100,
       "en": "So hot that it rips atoms into electrons and nuclei, all flowing around each other in a plasma.",
-      "zh": "它热到足以使原子电离，形成自由运动的电子和原子核，共同构成等离子体。",
-      "note": "nuclei 是 nucleus 的复数；rip ... into 在原句里是电离的形象化说法。",
+      "zh": "它热到将原子拆分成电子和原子核，在等离子体中相互流动。",
+      "note": "so hot that 表热的程度及结果；nuclei 是 nucleus 的复数。",
       "vocabs": [
         {
-          "word": "electrons and nuclei",
-          "meaning": "电子和原子核",
-          "example": "The diagram labels the electrons and nuclei separately."
+          "word": "nuclei",
+          "meaning": "原子核",
+          "example": "Atoms contain nuclei and electrons."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 44000,
+      "startMs": 44820,
       "endMs": 49000,
-      "en": "This plasma is pushed around and shaped by the Sun's magnetic field.",
-      "zh": "太阳的磁场会影响这些等离子体流动的方式和形状。",
-      "note": "shaped by 是被动短语；这里引导理解带电粒子和磁场的相互作用。",
+      "en": "This plasma is pushed around and shaped by the Sun's magnetic field,",
+      "zh": "这些等离子体受到太阳磁场的推动，并由它塑造形态，",
+      "note": "is pushed around and shaped 为并列被动；magnetic field 指磁场。",
       "vocabs": [
         {
-          "word": "shaped by the Sun's magnetic field",
-          "meaning": "受到太阳磁场的塑造",
-          "example": "The animation follows material shaped by the Sun's magnetic field."
+          "word": "magnetic field",
+          "meaning": "磁场",
+          "example": "A compass responds to a magnetic field."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 49000,
-      "endMs": 54000,
-      "en": "Similar to how the Sun's gravitational field reaches out to the planets and shapes their orbits.",
-      "zh": "这有点像太阳的引力场延伸到行星所在的位置，并影响它们的轨道。",
-      "note": "shape 作动词表示塑造或影响；这是说明场能影响运动的类比，不等于磁力与引力机制相同。",
+      "startMs": 49460,
+      "endMs": 54280,
+      "en": "similar to how the Sun's gravitational field reaches out to the planets and shapes their orbits.",
+      "zh": "类似太阳的引力场延伸到行星并塑造它们的轨道。",
+      "note": "similar to 表类比而非同一机制；reach out 指向外延伸。",
       "vocabs": [
         {
-          "word": "shapes their orbits",
-          "meaning": "影响它们的轨道",
-          "example": "The model shows how nearby mass shapes their orbits."
+          "word": "orbits",
+          "meaning": "轨道",
+          "example": "Planets follow orbits around their stars."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 54000,
-      "endMs": 58000,
+      "startMs": 54980,
+      "endMs": 57500,
       "en": "But magnetism is very different from gravity.",
-      "zh": "不过，磁力和引力很不一样。",
-      "note": "different 常搭配 from，引出比较对象；But 明确上条类比只适用于相似之处。",
+      "zh": "但磁性与引力非常不同。",
+      "note": "different from 表与……不同；接下来说明电磁现象的特点。",
       "vocabs": [
         {
-          "word": "very different from gravity",
-          "meaning": "与引力很不一样",
-          "example": "The lecturer says the effect is very different from gravity."
+          "word": "magnetism",
+          "meaning": "磁性，磁现象",
+          "example": "Magnetism is a fundamental physical phenomenon."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 58000,
-      "endMs": 62000,
+      "startMs": 57500,
+      "endMs": 61820,
       "en": "Magnetism is one part of a dual force, electromagnetism.",
-      "zh": "磁现象是电磁相互作用的一部分，与电现象密切相关。",
-      "note": "原片用 dual 帮助描述电与磁的联系；更准确地说，两者属于统一的电磁相互作用。",
+      "zh": "磁性是电磁力这一双重性质的力的一部分。",
+      "note": "electromagnetism 指统一描述电和磁的相互作用。",
       "vocabs": [
         {
-          "word": "one part of a dual force",
-          "meaning": "相互关联的一种作用中的一部分",
-          "example": "The story imagines one part of a dual force acting on its own."
+          "word": "electromagnetism",
+          "meaning": "电磁学，电磁相互作用",
+          "example": "Electromagnetism connects electric and magnetic phenomena."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 62000,
-      "endMs": 68000,
-      "en": "An electric current creates magnetic fields, and changing magnetic fields can induce an electric field or current.",
-      "zh": "电流会产生磁场；变化的磁场又能感生电场，在合适的条件下产生电流。",
-      "note": "creates 是单数第三人称形式；广义的“电”和“磁”不能直接互换，关键在电流和随时间变化的磁场。",
+      "startMs": 62860,
+      "endMs": 67540,
+      "en": "Electricity creates magnetic fields and magnetic fields create electricity.",
+      "zh": "电流产生磁场，磁场也能产生电。",
+      "note": "平行句式强调电磁联系；后半一般涉及变化磁场造成的感应。",
       "vocabs": [
         {
-          "word": "creates magnetic fields",
-          "meaning": "产生磁场",
-          "example": "The lesson explains how a current creates magnetic fields."
+          "word": "electricity",
+          "meaning": "电",
+          "example": "Electricity powers many devices."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 68000,
-      "endMs": 72000,
-      "en": "On the Sun, the plasma includes electrically charged ions and electrons,",
-      "zh": "在太阳上，等离子体里有电子、质子和其他带电离子。",
-      "note": "charged 在此说粒子有电荷，不是充了电的电池；等离子体除电子、质子外还可有其他离子。",
+      "startMs": 68240,
+      "endMs": 74520,
+      "en": "On the Sun, the plasma made of electrically charged protons and electrons creates a magnetic field as they move,",
+      "zh": "在太阳上，由带电质子和电子组成的等离子体，在这些粒子运动时产生磁场，",
+      "note": "made of 修饰 plasma；as they move 描述同时发生的运动。",
       "vocabs": [
         {
           "word": "electrically charged",
           "meaning": "带电的",
-          "example": "The illustration marks all the electrically charged particles in blue."
+          "example": "Ions are electrically charged particles."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 72000,
-      "endMs": 78000,
-      "en": "creates a magnetic field as they move and this magnetic field then shapes the flow of particles.",
-      "zh": "这些带电粒子的运动产生磁场，磁场又反过来影响粒子流动。",
-      "note": "flow 常译作流动；then 在这里串起相互影响，不必理解成只能按单一先后顺序发生。",
+      "startMs": 74900,
+      "endMs": 77720,
+      "en": "and this magnetic field then shapes the flow of particles.",
+      "zh": "而该磁场随后又塑造粒子的流动。",
+      "note": "then 表过程先后；shape 作动词为塑造或影响。",
       "vocabs": [
         {
-          "word": "shapes the flow of particles",
-          "meaning": "影响粒子的流动",
-          "example": "The diagram shows how the field shapes the flow of particles."
+          "word": "flow",
+          "meaning": "流动",
+          "example": "The channel controls the flow of water."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 78000,
-      "endMs": 85000,
+      "startMs": 78440,
+      "endMs": 84380,
       "en": "They're stuck in a dynamic feedback loop called a dynamo, which keeps the Sun's magnetic field alive.",
-      "zh": "影片用“发电机”机制来概括这类动态反馈，它有助于维持太阳磁场。",
-      "note": "feedback 指结果又反过来影响过程；太阳发电机是对复杂流动和磁场演化的简化称呼。",
+      "zh": "它们陷入了一个称为发电机机制的动态反馈循环，维持着太阳磁场。",
+      "note": "feedback loop 是系统结果反过来影响自身的过程；dynamo 此处为天体磁场生成机制。",
       "vocabs": [
         {
-          "word": "a dynamic feedback loop",
-          "meaning": "一个动态反馈回路",
-          "example": "The adjustment creates a dynamic feedback loop."
+          "word": "feedback loop",
+          "meaning": "反馈循环",
+          "example": "The model contains a feedback loop."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 85000,
-      "endMs": 91000,
+      "startMs": 84380,
+      "endMs": 90960,
       "en": "This magnetic field stores enormous amounts of energy and leaks out over the solar system.",
-      "zh": "这样的磁场储存着大量能量，还会向太阳系延伸。",
-      "note": "amounts of 与不可数的 energy 搭配；leaks out 是画面化说法，不指磁场像液体一样渗漏。",
+      "zh": "这个磁场储存了大量能量，并延展到整个太阳系。",
+      "note": "leak out 是形象表达，指向外延伸；energy 是不可数名词。",
       "vocabs": [
         {
-          "word": "stores enormous amounts of energy",
-          "meaning": "储存量级巨大的能量",
-          "example": "The animation shows a field that stores enormous amounts of energy."
+          "word": "enormous",
+          "meaning": "巨大的",
+          "example": "The star releases an enormous amount of energy."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 91000,
-      "endMs": 99000,
+      "startMs": 91260,
+      "endMs": 98520,
       "en": "It carries with it a constant trickle of solar plasma like a light rain known as the solar wind, creating a sort of space weather.",
-      "zh": "太阳还持续向外释放等离子体，像一阵细雨。这股太阳风带来我们所说的空间天气。",
-      "note": "known as 是分词短语，给现象命名；细雨仅用来形容持续外流，不是水滴。",
+      "zh": "它伴随着持续流淌的一缕太阳等离子体，像细雨一般，这就是太阳风，并形成一种太空天气。",
+      "note": "constant trickle 表持续而细小的流；creating 表产生的现象。",
       "vocabs": [
         {
-          "word": "known as the solar wind",
-          "meaning": "被称为太阳风",
-          "example": "The text introduces the stream of particles known as the solar wind."
+          "word": "solar wind",
+          "meaning": "太阳风",
+          "example": "The solar wind interacts with Earth's magnetosphere."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 99000,
-      "endMs": 102000,
+      "startMs": 99180,
+      "endMs": 101540,
       "en": "But it isn't always calm and smooth.",
-      "zh": "但它并不总是这么平静。",
-      "note": "两个形容词并列；isn't always 是部分否定，表示并非一直如此。",
+      "zh": "但它并非总是平静顺畅。",
+      "note": "not always 为部分否定，表示有时会出现变化。",
       "vocabs": [
         {
-          "word": "calm and smooth",
-          "meaning": "平静而平稳",
-          "example": "The sea is not always calm and smooth."
+          "word": "calm",
+          "meaning": "平静的",
+          "example": "The weather was calm in the morning."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 102000,
-      "endMs": 108000,
+      "startMs": 102060,
+      "endMs": 107420,
       "en": "As the Sun's plasma churns and flows around itself, its magnetic field gets all kinked and twisted.",
-      "zh": "太阳等离子体翻涌、流动时，磁场也会变得弯曲扭结。",
-      "note": "get 加过去分词或形容词表示状态变化；这里是描述磁场结构的画面。",
+      "zh": "随着太阳的等离子体翻滚、围绕自身流动，其磁场变得扭结缠绕。",
+      "note": "churn 表剧烈翻动；as 引出同时发展的过程。",
       "vocabs": [
         {
-          "word": "gets all kinked and twisted",
-          "meaning": "变得弯曲扭结",
-          "example": "The cord gets all kinked and twisted in the drawer."
+          "word": "kinked",
+          "meaning": "扭结的",
+          "example": "The cable had become kinked."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 108000,
-      "endMs": 112000,
+      "startMs": 108100,
+      "endMs": 111820,
       "en": "This creates magnetic knots that build up enormous amounts of energy.",
-      "zh": "就像形成了一个个磁场的“结”，其中积聚着大量能量。",
-      "note": "build up 在此表示逐步积累；结是描述磁场结构与能量积累的比喻，不是一根真实的绳子。",
+      "zh": "这会形成磁场纠结结构，积聚大量能量。",
+      "note": "build up 表逐渐积累；magnetic knots 是形象比喻。",
       "vocabs": [
         {
-          "word": "build up enormous amounts of energy",
-          "meaning": "积聚大量能量",
-          "example": "The diagram asks how fields can build up enormous amounts of energy."
+          "word": "build up",
+          "meaning": "积聚",
+          "example": "Pressure can build up over time."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 112000,
-      "endMs": 116000,
-      "en": "When the magnetic knots break, like a tangle of springs exploding outwards,",
-      "zh": "当扭曲的磁场迅速重组并释放能量时，画面就像一团纠缠的弹簧突然弹开，",
-      "note": "a tangle of 指纠结成团的一堆东西；磁场的“结断开”是对快速变化过程的形象化。",
+      "startMs": 111820,
+      "endMs": 116380,
+      "en": "When the magnetic knots break like a tangle of springs exploding outwards,",
+      "zh": "当这些磁场纠结结构像一团弹簧向外弹开般破裂时，",
+      "note": "a tangle of 表一团缠绕物；like 引入弹簧类比。",
       "vocabs": [
         {
-          "word": "a tangle of springs",
-          "meaning": "一团缠在一起的弹簧",
-          "example": "The box contained a tangle of springs and wire."
+          "word": "tangle",
+          "meaning": "缠绕物",
+          "example": "The wires formed a tangled mass."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 116000,
-      "endMs": 121000,
+      "startMs": 116820,
+      "endMs": 120560,
       "en": "the Sun can vomit plasma and other awful things into the solar system.",
-      "zh": "太阳便可能向太阳系猛烈抛出等离子体，或释放其他形式的能量和粒子。",
-      "note": "into 表运动或传播到某个范围；原片的 vomit 是拟人化夸张。",
+      "zh": "太阳就可能把等离子体和其他可怕的东西喷入太阳系。",
+      "note": "can 表可能性；vomit 延续开篇的拟人化说法。",
       "vocabs": [
         {
-          "word": "into the solar system",
-          "meaning": "进入太阳系",
-          "example": "The story sends a little probe into the solar system."
+          "word": "awful",
+          "meaning": "可怕的",
+          "example": "The weather was awful."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 121000,
-      "endMs": 128000,
-      "en": "These solar storms come in many types, like solar flares, a tidal wave of high energy radiation.",
-      "zh": "太阳爆发有不同类型。例如太阳耀斑，是一次强烈的高能辐射增强。",
-      "note": "tidal wave 在这里强调辐射突然增强，并非实际海浪；也不同于日冕物质抛射中的物质团。",
+      "startMs": 121200,
+      "endMs": 127360,
+      "en": "These solar storms come in many types, like solar flares, a tidal wave of high-energy radiation.",
+      "zh": "这些太阳风暴有许多类型，例如太阳耀斑，即一股高能辐射的巨浪。",
+      "note": "come in many types 表有多种形式；tidal wave 为形象描述。",
       "vocabs": [
         {
-          "word": "a tidal wave of high energy radiation",
-          "meaning": "如同潮涌般的高能辐射",
-          "example": "The script calls the flash a tidal wave of high energy radiation."
+          "word": "solar flares",
+          "meaning": "太阳耀斑",
+          "example": "Solar flares emit intense radiation."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 128000,
-      "endMs": 132000,
-      "en": "The radiation travels at the speed of light. Solar energetic particles are accelerated separately,",
-      "zh": "耀斑放出的电磁辐射以光速传播。高能质子则另有加速过程，",
-      "note": "at the speed of light 描述电磁辐射传播；这里要与带质量的质子粒子分开，不是光子一路推着太阳风。",
+      "startMs": 128160,
+      "endMs": 136320,
+      "en": "They race through the solar system at the speed of light, sweeping up protons in the solar wind, accelerating them into a high-speed solar proton storm.",
+      "zh": "它们以光速穿越太阳系，卷起太阳风中的质子，将其加速成高速太阳质子风暴。",
+      "note": "sweeping、accelerating 为分词，描述伴随过程；此处保留原片概括。",
       "vocabs": [
         {
-          "word": "the speed of light",
-          "meaning": "光速",
-          "example": "Light travels through a vacuum at the speed of light."
+          "word": "protons",
+          "meaning": "质子",
+          "example": "Protons carry positive electric charge."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 132000,
-      "endMs": 137000,
-      "en": "including in eruptions and CME-driven shocks that can produce a solar proton storm.",
-      "zh": "可在太阳爆发或日冕物质抛射引起的激波中获得能量，形成太阳质子事件。",
-      "note": "proton storm 指高能质子通量增多；它和耀斑辐射是可相关但不同的现象。",
+      "startMs": 137100,
+      "endMs": 143780,
+      "en": "Then there are coronal mass ejections, which rip millions or billions of tons of plasma from the Sun's atmosphere,",
+      "zh": "此外，还有日冕物质抛射，它会将数百万乃至数十亿吨等离子体从太阳大气中撕扯出来，",
+      "note": "rip...from 表猛烈分离；tons 是质量单位，区别于模型误识别为 times。",
       "vocabs": [
         {
-          "word": "solar proton storm",
-          "meaning": "太阳质子暴；太阳质子事件",
-          "example": "The glossary includes the term solar proton storm."
+          "word": "atmosphere",
+          "meaning": "大气层",
+          "example": "The Sun has several atmospheric layers."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 137000,
-      "endMs": 144000,
-      "en": "Then there are coronal mass ejections, which rip millions or billions of tons of plasma from the Sun's atmosphere,",
-      "zh": "另一种现象是日冕物质抛射，大量等离子体连同磁场从太阳大气被抛出。",
-      "note": "mass 指喷出的物质；原片质量值体现某些事件的量级，不代表每次抛射都相同。",
+      "startMs": 144080,
+      "endMs": 149060,
+      "en": "catapulting it through the solar system at speeds of up to 9 million kilometers per hour.",
+      "zh": "以高达每小时900万公里的速度将它抛射穿越太阳系。",
+      "note": "up to 表速度上限；catapulting 是比喻高速抛射。",
       "vocabs": [
         {
-          "word": "coronal mass ejections",
-          "meaning": "日冕物质抛射",
-          "example": "The chart compares several coronal mass ejections."
+          "word": "catapulting",
+          "meaning": "猛烈抛射",
+          "example": "The device was catapulting objects in the demonstration."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 144000,
-      "endMs": 150000,
-      "en": "catapulting it through the solar system at speeds of up to nine million kilometers per hour.",
-      "zh": "这些物质团穿过太阳系；片中用时速最高约九百万公里来说明特别快的情况。",
-      "note": "up to 表示举例的较高值，不等于常见速度或严格上限；catapulting 在这里为了形容快速抛出。",
+      "startMs": 149560,
+      "endMs": 153080,
+      "en": "When these monsters hit us, nothing happens on Earth.",
+      "zh": "当这些怪物袭来时，地球上什么也没有发生。",
+      "note": "monster 比喻太阳活动；下文紧接着限定一般地表生物受到大气保护。",
       "vocabs": [
         {
-          "word": "at speeds of up to",
-          "meaning": "速度最高可达",
-          "example": "The train can travel at speeds of up to 200 kilometers per hour."
+          "word": "monsters",
+          "meaning": "怪物",
+          "example": "The story uses monsters as a metaphor for storms."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 150000,
-      "endMs": 155000,
-      "en": "When these monsters hit us, effects vary. Even smaller space-weather events",
-      "zh": "这些庞然大物到达地球时，影响大小不一。即使程度较轻的太空天气事件也",
-      "note": "monsters 将太阳活动拟人化；when 引出情景，后半在这里切断，不把可能影响写成确定结果。",
+      "startMs": 153800,
+      "endMs": 159420,
+      "en": "While even smaller storms can damage satellites, affect radio communication, or be dangerous to astronauts,",
+      "zh": "即使规模较小的风暴也可能损坏卫星、影响无线电通信，或对宇航员造成危险，",
+      "note": "while 引出让步；三个并列谓语列举太空条件下的风险。",
       "vocabs": [
         {
-          "word": "When these monsters hit us",
-          "meaning": "当这些庞然大物遇上我们时",
-          "example": "The narrator pauses after asking, “When these monsters hit us, what happens next?”"
+          "word": "satellites",
+          "meaning": "卫星",
+          "example": "Satellites can monitor space weather."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 155000,
-      "endMs": 159500,
-      "en": "can damage satellites, affect radio communication, or will be dangerous to astronauts.",
-      "zh": "可能损坏卫星、干扰无线电通信，也可能给宇航员带来危险。",
-      "note": "affect 是动词“影响”；此条承接上文的空间天气，几项风险都不是每次必然出现。",
+      "startMs": 159940,
+      "endMs": 162300,
+      "en": "for people on the surface, space weather is harmless.",
+      "zh": "对地表上的人而言，太空天气是无害的。",
+      "note": "for people on the surface 限定语境；下文会讨论基础设施的间接风险。",
       "vocabs": [
         {
-          "word": "affect radio communication",
-          "meaning": "影响无线电通信",
-          "example": "The mountains can affect radio communication."
+          "word": "harmless",
+          "meaning": "无害的",
+          "example": "The signal itself is harmless in this example."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 159500,
-      "endMs": 162500,
-      "en": "For people on the surface, the atmosphere blocks most direct radiation, but disruption to technology can still matter.",
-      "zh": "在地表，大气能屏蔽大部分直接辐射。不过，受干扰的技术设备仍可能影响地面生活。",
-      "note": "这里限定高度和直接影响；较高海拔和高纬度的辐射条件有差异，电网通信也仍可能受影响。",
+      "startMs": 163100,
+      "endMs": 171680,
+      "en": "Earth's atmosphere protects us from the worst effects of a solar flare by absorbing the blast of X-rays high up in the atmosphere well before it reaches the surface.",
+      "zh": "地球大气层在X射线抵达地面之前，就在高空吸收其爆发的辐射，保护我们免受太阳耀斑最严重的影响。",
+      "note": "protect A from B 表保护免受影响；by absorbing 表作用过程。",
       "vocabs": [
         {
-          "word": "For people on the surface",
-          "meaning": "对地表上的人而言",
-          "example": "For people on the surface, the cloud looked far darker than it did in the satellite image."
+          "word": "X-rays",
+          "meaning": "X射线",
+          "example": "X-rays are a form of electromagnetic radiation."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 162500,
-      "endMs": 166500,
-      "en": "Earth's atmosphere protects us from the worst effects of a solar flare",
-      "zh": "地球大气层能挡住太阳耀斑对地表最严重的直接影响，",
-      "note": "protect A from B 表示保护 A 不受 B 伤害；此处特指大气的屏蔽作用。",
+      "startMs": 171680,
+      "endMs": 180000,
+      "en": "The electrified plasma from a CME is deflected by the Earth's magnetic field, diverting the energy storm to the north and south poles,",
+      "zh": "日冕物质抛射带来的带电等离子体受到地球磁场偏转，将能量风暴引向南北两极，",
+      "note": "deflect 表改变运动方向；divert 指转向另一处。",
       "vocabs": [
         {
-          "word": "protects us from",
-          "meaning": "保护我们免受……影响",
-          "example": "The roof protects us from the rain."
+          "word": "deflected",
+          "meaning": "被偏转的",
+          "example": "The beam was deflected by the field."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 166500,
-      "endMs": 172000,
-      "en": "by absorbing the blast of X-rays high up in the atmosphere, well before it reaches the surface.",
-      "zh": "因为大量X射线在抵达地表前，就已在高层大气中被吸收。",
-      "note": "well 加强 before，强调时间或路径上还隔着一段距离。",
+      "startMs": 180480,
+      "endMs": 186740,
+      "en": "where energetic particles fall into the atmosphere, causing the atmosphere to glow and creating beautiful auroras.",
+      "zh": "那里高能粒子进入大气，使大气发光，并形成美丽的极光。",
+      "note": "where 补充两极的过程；auroras 是极光的复数。",
       "vocabs": [
         {
-          "word": "well before it reaches the surface",
-          "meaning": "在它到达地面之前很早",
-          "example": "The falling snow starts to melt well before it reaches the surface."
+          "word": "auroras",
+          "meaning": "极光",
+          "example": "Auroras can illuminate the polar sky."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 172000,
-      "endMs": 177000,
-      "en": "The electrified plasma from a CME is deflected by the Earth's magnetic field,",
-      "zh": "日冕物质抛射带来的带电等离子体，也会受地球磁场偏转。",
-      "note": "被动结构中 by 引出造成运动方向改变的因素；CME 指日冕物质抛射。",
+      "startMs": 188000,
+      "endMs": 191280,
+      "en": "As with any sort of weather, most of the time things are fine.",
+      "zh": "和任何其他天气一样，大部分时间情况都没问题。",
+      "note": "as with 表与同类事物相似；most of the time 表通常。",
       "vocabs": [
         {
-          "word": "is deflected by",
-          "meaning": "被……偏转",
-          "example": "The stream is deflected by a natural bend in the rock."
+          "word": "most of the time",
+          "meaning": "大多数时候",
+          "example": "The system works most of the time."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 177000,
-      "endMs": 180000,
-      "en": "with some energy channeled toward the north and south poles,",
-      "zh": "其中一部分能量会沿磁场进入南北两极附近，",
-      "note": "这里是朝极区的概括，极光常出现在磁极附近的区域，不只位于极点。",
+      "startMs": 192060,
+      "endMs": 197380,
+      "en": "Sometimes there are hurricanes, though, or in the case of the Sun, solar superstorms.",
+      "zh": "不过，有时也会发生飓风；对太阳而言，就是太阳超级风暴。",
+      "note": "though 位置灵活，表示转折；hurricane 在此是跨环境类比。",
       "vocabs": [
         {
-          "word": "the north and south poles",
-          "meaning": "南北两极",
-          "example": "The map labels the north and south poles."
+          "word": "superstorms",
+          "meaning": "超级风暴",
+          "example": "Scientists study extreme superstorms."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 180000,
-      "endMs": 183000,
-      "en": "where energetic particles fall into the atmosphere,",
-      "zh": "高能粒子在那里进入大气，",
-      "note": "energetic 在物理语境强调粒子能量高，不是形容生物精力旺盛。",
+      "startMs": 197840,
+      "endMs": 201080,
+      "en": "And we know that they happen once or twice every century.",
+      "zh": "我们知道，它们每个世纪会发生一到两次。",
+      "note": "every century 描述视频所述频率估计，并非精确周期。",
       "vocabs": [
         {
-          "word": "energetic particles",
-          "meaning": "高能粒子",
-          "example": "The textbook includes a chapter on energetic particles."
+          "word": "once or twice",
+          "meaning": "一两次",
+          "example": "The event occurs once or twice a year."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 183000,
-      "endMs": 187000,
-      "en": "causing the atmosphere to glow and creating beautiful auroras.",
-      "zh": "使高层大气发光，形成漂亮的极光。",
-      "note": "cause A to do B 强调因果；句首的分词短语承接上文描述结果。",
+      "startMs": 201080,
+      "endMs": 208640,
+      "en": "If one were to happen today, we would first detect strong solar flares, a sort of flash before the much more dangerous thunder.",
+      "zh": "如果今天发生一次，我们首先会探测到强烈太阳耀斑，就像更危险的雷声到来前的闪光。",
+      "note": "if one were to 表假设；flash/thunder 是到达顺序的类比。",
       "vocabs": [
         {
-          "word": "causing the atmosphere to glow",
-          "meaning": "让大气发光",
-          "example": "The model shows particles entering the air, causing the atmosphere to glow."
+          "word": "detect",
+          "meaning": "探测",
+          "example": "Instruments detect changes in radiation."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 188000,
-      "endMs": 192000,
-      "en": "As with any sort of weather, most of the time things are fine.",
-      "zh": "跟一般天气一样，大多数时候没什么大事。",
-      "note": "说明通常情况，但给偶发极端事件留下余地。",
+      "startMs": 209520,
+      "endMs": 219840,
+      "en": "The thunder is a CME, consisting of billions of tons of hot magnetic plasma that crosses the 150 million kilometers between the Sun and Earth in less than a day.",
+      "zh": "这里的雷声就是日冕物质抛射，由数十亿吨带磁的炽热等离子体组成，不到一天便可能跨越日地之间的一亿五千万公里。",
+      "note": "consisting of 后置说明物质组成；距离与时间保留视频的强风暴假设。",
       "vocabs": [
         {
-          "word": "most of the time",
-          "meaning": "大多数时候",
-          "example": "Most of the time, the ferry runs on schedule."
+          "word": "consisting of",
+          "meaning": "由……组成",
+          "example": "The sample is a mixture consisting of several substances."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 192000,
-      "endMs": 198000,
-      "en": "Sometimes there are hurricanes though, or in the case of the Sun, solar super storms.",
-      "zh": "但偶尔也会有像飓风一样的极端情况。太阳这边，就是超强太阳风暴。",
-      "note": "in the case of 用来缩小所谈对象；飓风是比喻，不是说太阳风暴有地球飓风的机制。",
+      "startMs": 220360,
+      "endMs": 228580,
+      "en": "When it arrives, it causes a shock wave that violently compresses the Earth's magnetic field and transfers energy into the magnetosphere.",
+      "zh": "当它抵达时，会产生冲击波，剧烈压缩地球磁场，并向磁层传递能量。",
+      "note": "shock wave 为冲击波；that 连接两个并列作用。",
       "vocabs": [
         {
-          "word": "in the case of the Sun",
-          "meaning": "就太阳而言",
-          "example": "The diagram uses a different symbol in the case of the Sun."
+          "word": "magnetosphere",
+          "meaning": "磁层",
+          "example": "Earth's magnetosphere interacts with the solar wind."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 198000,
-      "endMs": 202000,
-      "en": "An older estimate put the strongest events at roughly once or twice every century, with large uncertainty.",
-      "zh": "据影片引用的频率估算，这类极端事件大约每世纪一两次，并不固定。",
-      "note": "这是极端事件的长期频率估计，不像日程表那样周期性重演。",
+      "startMs": 228840,
+      "endMs": 230240,
+      "en": "But it can get worse.",
+      "zh": "但情况还可能更糟。",
+      "note": "get + 比较级表示状态变化；引向磁场进一步相互作用。",
       "vocabs": [
         {
-          "word": "once or twice every century",
-          "meaning": "每世纪一两次",
-          "example": "The book describes an event that might occur once or twice every century."
+          "word": "get worse",
+          "meaning": "变糟",
+          "example": "The conditions may get worse."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 202000,
-      "endMs": 206000,
-      "en": "In some cases we may first detect strong solar flares,",
-      "zh": "在影片设想的一次超强风暴里，我们可能先探测到强太阳耀斑，",
-      "note": "detect 指测量到本来无法直接察觉的现象；耀斑和日冕物质抛射可以相关，但不保证同时发生。",
+      "startMs": 230240,
+      "endMs": 236580,
+      "en": "If the magnetic field of the CME is aligned to Earth's in just the right way, the two magnetic fields merge.",
+      "zh": "如果日冕物质抛射的磁场恰好以特定方式与地球磁场对齐，两者就会融合。",
+      "note": "Earth's 是所有格代指地球磁场；aligned 表取向对齐，涉及磁重联。",
       "vocabs": [
         {
-          "word": "detect strong solar flares",
-          "meaning": "探测到强太阳耀斑",
-          "example": "The observatory was built to detect strong solar flares."
+          "word": "merge",
+          "meaning": "融合",
+          "example": "The two streams merge downstream."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 206000,
-      "endMs": 209000,
-      "en": "a sort of flash before the much more dangerous thunder.",
-      "zh": "就像在更危险的雷声到来之前先看到一道闪光。",
-      "note": "a sort of 在这里弱化比喻；闪光与雷声只是叙事对照，不表示两种太阳活动必成一对。",
+      "startMs": 237300,
+      "endMs": 242040,
+      "en": "As the magnetic cloud passes over Earth, it stretches the Earth's field into a long tail.",
+      "zh": "当磁云掠过地球时，它会把地球磁场拉成一条长长的尾巴。",
+      "note": "stretch A into B 表把 A 拉伸成某形状。",
       "vocabs": [
         {
-          "word": "a sort of flash",
-          "meaning": "有点像一道闪光",
-          "example": "The dancer's bracelet produced a sort of flash under the lights."
+          "word": "magnetic cloud",
+          "meaning": "磁云",
+          "example": "A magnetic cloud can be observed in space."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 209000,
-      "endMs": 214000,
-      "en": "The thunder in this analogy is a CME: a cloud of hot magnetic plasma, sometimes containing billions of tons of material,",
-      "zh": "影片说的“雷声”指日冕物质抛射，也就是携带磁场的高温等离子体，有时重达数十亿吨。",
-      "note": "plasma 指等离子体；有磁场不等于这是真正的雷声或声波。",
+      "startMs": 242840,
+      "endMs": 246320,
+      "en": "Eventually, the energy stored in the tail becomes too much to contain.",
+      "zh": "最终，尾部所储存的能量过多，无法再容纳。",
+      "note": "stored 为分词修饰 energy；too...to... 表程度超过可承受水平。",
       "vocabs": [
         {
-          "word": "hot magnetic plasma",
-          "meaning": "携带磁场的高温等离子体",
-          "example": "The animation depicts a cloud of hot magnetic plasma."
+          "word": "contain",
+          "meaning": "容纳，控制",
+          "example": "The barrier could not contain the flow."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 214000,
-      "endMs": 220000,
-      "en": "that, in a very fast case, crosses the 150 million kilometers between the Sun and Earth in less than a day.",
-      "zh": "影片举的特别快的一次，不到一天就可以跨越日地之间约1.5亿公里。",
-      "note": "less than 给出上限；这里是极快抛射的示例，不是所有CME的通行时间。",
+      "startMs": 246980,
+      "endMs": 250560,
+      "en": "It snaps and explosively releases its energy towards Earth.",
+      "zh": "它发生骤然重构，爆发式地向地球释放能量。",
+      "note": "snap 原意突然断裂，此处形容磁场能量释放。",
       "vocabs": [
         {
-          "word": "in less than a day",
-          "meaning": "不到一天",
-          "example": "The courier delivered the package in less than a day."
+          "word": "explosively",
+          "meaning": "爆发式地",
+          "example": "The population grew explosively."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 220000,
-      "endMs": 226000,
-      "en": "When it arrives, it causes a shock wave that violently compresses the Earth's magnetic field",
-      "zh": "抛射物到达后，可能形成冲击波，强烈压缩地球的磁场，",
-      "note": "compress 表示缩小或挤压；这里概括的是太阳风暴对磁层的自然扰动。",
+      "startMs": 251020,
+      "endMs": 253720,
+      "en": "A geomagnetic storm has begun.",
+      "zh": "一场地磁风暴开始了。",
+      "note": "现在完成时突出风暴已进入发生状态。",
       "vocabs": [
         {
-          "word": "compresses the Earth's magnetic field",
-          "meaning": "压缩地球磁场",
-          "example": "The model shows a cloud that compresses the Earth's magnetic field."
+          "word": "geomagnetic storm",
+          "meaning": "地磁风暴",
+          "example": "A geomagnetic storm can produce auroras."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 226000,
-      "endMs": 229000,
-      "en": "and transfers energy into the magnetosphere.",
-      "zh": "并把能量传入地球磁层。",
-      "note": "transfer A into B 表示把 A 转移进 B；磁层是受到行星磁场主导的太空区域。",
+      "startMs": 254440,
+      "endMs": 257380,
+      "en": "A few hundred years ago, nobody would have cared.",
+      "zh": "几百年前，或许没有人会在意。",
+      "note": "would have cared 为对过去情况的假想；引出技术依赖差异。",
       "vocabs": [
         {
-          "word": "transfers energy into",
-          "meaning": "把能量传入……",
-          "example": "The device transfers energy into the surrounding material."
+          "word": "cared",
+          "meaning": "在意",
+          "example": "Few people cared about the minor change."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 229000,
-      "endMs": 231000,
-      "en": "But it can get worse.",
-      "zh": "不过，情况还可能更严重。",
-      "note": "can 说明一种可能的变化，并不是每次都会如此。",
+      "startMs": 257740,
+      "endMs": 262340,
+      "en": "This storm gushing over the Earth is not relevant for machines made out of meat and bones,",
+      "zh": "掠过地球的这场风暴，对由血肉和骨骼构成的机器来说关系不大，",
+      "note": "machines made out of meat and bones 是指人类身体的幽默比喻。",
       "vocabs": [
         {
-          "word": "it can get worse",
-          "meaning": "情况还可能变糟",
-          "example": "Without a repair, it can get worse."
+          "word": "relevant",
+          "meaning": "相关的",
+          "example": "The detail is relevant to the discussion."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 231000,
-      "endMs": 235000,
-      "en": "If the magnetic field of the CME is aligned to Earth's in just the right way,",
-      "zh": "如果抛射物携带的磁场与地球磁场的相对方向恰好有利，",
-      "note": "Earth's 省略后面的 magnetic field；这里关键是相对方向是否有利于重联，并非总要同向。",
+      "startMs": 263100,
+      "endMs": 266720,
+      "en": "but it's very relevant for machines made out of metal and wire.",
+      "zh": "但对由金属和电线构成的机器来说，却非常重要。",
+      "note": "but 对比生物与电网设备；made out of 表由……制成。",
       "vocabs": [
         {
-          "word": "is aligned to Earth's",
-          "meaning": "与地球的磁场有特定相对方向",
-          "example": "The animation asks what happens when the incoming field is aligned to Earth's in a particular way."
+          "word": "made out of",
+          "meaning": "由……构成",
+          "example": "The frame is made out of metal."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 235000,
-      "endMs": 237000,
-      "en": "the two magnetic fields can reconnect.",
-      "zh": "两边的磁场就可能发生磁重联。",
-      "note": "原片用 merge 讲得通俗；磁重联是磁场结构重组，并非两个物体简单合在一起。",
+      "startMs": 267480,
+      "endMs": 268420,
+      "en": "Remember the dynamo?",
+      "zh": "还记得发电机机制吗？",
+      "note": "简短问句回指前面电磁感应的类比。",
       "vocabs": [
         {
-          "word": "the two magnetic fields",
-          "meaning": "两处磁场",
-          "example": "The figure distinguishes the two magnetic fields."
+          "word": "dynamo",
+          "meaning": "发电机机制",
+          "example": "The lecture explains the solar dynamo."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 237000,
-      "endMs": 242000,
-      "en": "As the magnetic cloud passes over Earth, it stretches the Earth's field into a long tail.",
-      "zh": "磁云掠过地球时，会把磁场拉伸成一条长长的磁尾。",
-      "note": "stretch 在这里描述磁场结构受外来扰动而变形，不是物质绳索被拉长。",
+      "startMs": 269180,
+      "endMs": 271220,
+      "en": "Magnetism creates electric currents.",
+      "zh": "磁现象会产生电流。",
+      "note": "electric current 是电荷的定向流动；这里讨论变化磁场造成的感应。",
       "vocabs": [
         {
-          "word": "stretches the Earth's field",
-          "meaning": "拉伸地球磁场",
-          "example": "The animation shows how the disturbance stretches the Earth's field."
+          "word": "electric currents",
+          "meaning": "电流",
+          "example": "Changing magnetic fields can induce electric currents."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 242000,
-      "endMs": 246000,
-      "en": "Eventually, the energy stored in the tail becomes too much to contain.",
-      "zh": "在这种情况下，储存在磁尾里的能量可能大量累积，",
-      "note": "stored in 是过去分词短语，修饰 energy；tail 是磁场结构，不是实物尾巴。",
+      "startMs": 271760,
+      "endMs": 277000,
+      "en": "Earth in the 21st century is covered in millions of kilometers of wires transporting electricity",
+      "zh": "21世纪的地球遍布数百万公里传输电力的电线，",
+      "note": "be covered in 表遍布；transporting 后置修饰 wires。",
       "vocabs": [
         {
-          "word": "the energy stored in the tail",
-          "meaning": "储存在磁尾里的能量",
-          "example": "The diagram tracks the energy stored in the tail."
+          "word": "transporting",
+          "meaning": "输送",
+          "example": "The pipes are used for transporting water."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 246000,
-      "endMs": 251000,
-      "en": "The field can suddenly reconnect, a change that releases its energy towards Earth.",
-      "zh": "随后，磁场重组，可突然向地球方向释放部分能量。",
-      "note": "towards 表示方向；源片的 snaps 只是对快速重联和释放的简化比喻。",
+      "startMs": 277000,
+      "endMs": 281280,
+      "en": "and a complex grid of machines like transformers that make this transfer possible.",
+      "zh": "以及使这种传输成为可能、由变压器等设备构成的复杂电网。",
+      "note": "grid 表网状系统；transformers 为电力系统中的电压转换设备。",
       "vocabs": [
         {
-          "word": "releases its energy towards Earth",
-          "meaning": "朝地球方向释放能量",
-          "example": "The animation imagines a burst that releases its energy towards Earth."
+          "word": "transformers",
+          "meaning": "变压器",
+          "example": "Transformers are important components of electrical grids."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 251000,
-      "endMs": 254000,
-      "en": "A geomagnetic storm has begun.",
-      "zh": "一场地磁暴就这样开始了。",
-      "note": "geomagnetic 指与地球磁场有关；地磁暴不是大气中的风暴。",
+      "startMs": 282160,
+      "endMs": 287240,
+      "en": "A CME's energy can induce currents in our power grid that can either completely shut it down,",
+      "zh": "日冕物质抛射的能量可能在电网中感应出电流，导致电网彻底停摆，",
+      "note": "induce 表引发或感应；either...or 为两种可能结果。",
       "vocabs": [
         {
-          "word": "A geomagnetic storm",
-          "meaning": "一场地磁暴",
-          "example": "A geomagnetic storm prompted the observatory to record extra data."
+          "word": "induce",
+          "meaning": "感应，引起",
+          "example": "A changing field can induce a current."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 254000,
-      "endMs": 257000,
-      "en": "A few hundred years ago, nobody would have cared.",
-      "zh": "换作几百年前，人们通常不会太在意。",
-      "note": "ago 从说话时点向前回算；影片强调当时人们较少依赖电气设备。",
+      "startMs": 287660,
+      "endMs": 291440,
+      "en": "or worse, destroy the transformer stations that keep our grid running.",
+      "zh": "或者更糟，损坏维持电网运行的变压站。",
+      "note": "or worse 表更严重的一种可能；keep...running 指维持运转。",
       "vocabs": [
         {
-          "word": "A few hundred years ago",
-          "meaning": "在几百年前",
-          "example": "A few hundred years ago, the river followed a different route."
+          "word": "transformer stations",
+          "meaning": "变压站",
+          "example": "Transformer stations form part of the power network."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 257000,
-      "endMs": 262000,
-      "en": "This storm gushing over the Earth is not relevant for machines made out of meat and bones.",
-      "zh": "这样的风暴扫过地球，对受大气屏蔽的地表人体通常没有明显的直接影响。",
-      "note": "片中幽默地借机器指人体；不代表间接影响不存在，也不适用于在轨人员。",
+      "startMs": 292380,
+      "endMs": 297980,
+      "en": "This has happened already, like when the Quebec power grid failed after a strong solar storm in 1989.",
+      "zh": "这样的情况已发生过，例如1989年的强太阳风暴后，魁北克电网出现故障。",
+      "note": "现在完成时引出历史实例；事件是自然太阳活动造成的停电。",
       "vocabs": [
         {
-          "word": "machines made out of meat and bones",
-          "meaning": "由血肉和骨骼组成的“机器”",
-          "example": "The narrator jokingly calls humans machines made out of meat and bones."
+          "word": "failed",
+          "meaning": "发生故障",
+          "example": "The system failed during the storm."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 262000,
-      "endMs": 266000,
-      "en": "But it's very relevant for machines made out of metal and wire.",
-      "zh": "但对于金属和导线组成的设备，情况就不一样了。",
-      "note": "made out of 引出材料；技术影响与前条讲的直接人体辐射影响不同。",
+      "startMs": 299100,
+      "endMs": 304320,
+      "en": "But in general, our engineers know how to deal with these storms and so we usually don't even notice.",
+      "zh": "不过总体而言，工程师知道如何应对这些风暴，所以我们通常甚至注意不到。",
+      "note": "deal with 是处理、应对；in general 限定普通情形。",
       "vocabs": [
         {
-          "word": "made out of metal and wire",
-          "meaning": "用金属和导线做成的",
-          "example": "The old model was made out of metal and wire."
+          "word": "deal with",
+          "meaning": "应对",
+          "example": "The system helps deal with disruptions."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 266000,
-      "endMs": 268000,
-      "en": "Remember the dynamo?",
-      "zh": "还记得之前讲的发电机吗？",
-      "note": "省略 Do you 的问句，用来提醒听众回想前面关于电磁感应的例子。",
+      "startMs": 304680,
+      "endMs": 309280,
+      "en": "The last time a solar hurricane washed over Earth was in 1859:",
+      "zh": "上一次太阳超级风暴横扫地球是在1859年：",
+      "note": "washed over 为漫过的比喻；日期指自然地磁风暴历史。",
       "vocabs": [
         {
-          "word": "Remember the dynamo?",
-          "meaning": "还记得发电机吗？",
-          "example": "Remember the dynamo? It was on the first page of the handout."
+          "word": "washed over",
+          "meaning": "席卷",
+          "example": "A wave washed over the rocks."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 268000,
-      "endMs": 271000,
-      "en": "Changing magnetic fields can induce electric currents.",
-      "zh": "变化的磁场可以感应出电流。",
-      "note": "原片用 magnetism 简写；这里强调磁通量变化引起感应，不是静止磁场本身一直制造电流。",
+      "startMs": 309920,
+      "endMs": 314540,
+      "en": "the Carrington Event, the largest geomagnetic storms ever observed on Earth.",
+      "zh": "卡灵顿事件，即有地球观测记录以来最强烈的地磁风暴。",
+      "note": "同位语说明事件名称；largest 表视频中的历史极端程度描述。",
       "vocabs": [
         {
-          "word": "electric currents",
-          "meaning": "电流",
-          "example": "The lesson compares electric currents in two simple diagrams."
+          "word": "Carrington Event",
+          "meaning": "卡灵顿事件",
+          "example": "The Carrington Event is a landmark in space weather history."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 271000,
-      "endMs": 275000,
-      "en": "Earth in the 21st century is covered in millions of kilometers of wires",
-      "zh": "21世纪的地球上，铺设了数百万公里的导线，",
-      "note": "两个 of 分别连接长度和被度量的事物；数值是影片用来说明现代电网规模的概数。",
+      "startMs": 315300,
+      "endMs": 318300,
+      "en": "Massive auroras occurred as far south as the Caribbean.",
+      "zh": "巨大的极光甚至出现在遥远的加勒比地区。",
+      "note": "as far south as 强调纬度范围；auroras 指自然极光。",
       "vocabs": [
         {
-          "word": "millions of kilometers of wires",
-          "meaning": "数百万公里的导线",
-          "example": "The documentary describes millions of kilometers of wires."
+          "word": "Caribbean",
+          "meaning": "加勒比地区",
+          "example": "The Caribbean contains many islands."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 275000,
-      "endMs": 279000,
-      "en": "transporting electricity and a complex grid of machines like transformers",
-      "zh": "加上变压器等设备组成的复杂电网，",
-      "note": "grid 在能源语境指输配电网络；并不一定在地图上呈直角格状。",
+      "startMs": 319380,
+      "endMs": 323600,
+      "en": "In some places they were so bright that people got up thinking the Sun was rising.",
+      "zh": "在有些地方，它们亮得让人们起床，以为太阳正在升起。",
+      "note": "so...that... 表程度与结果；thinking 表当时误以为。",
       "vocabs": [
         {
-          "word": "a complex grid",
-          "meaning": "一套复杂的网络",
-          "example": "The illustrations show a complex grid connecting towns and cities."
+          "word": "bright",
+          "meaning": "明亮的",
+          "example": "The sky was unusually bright."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 279000,
-      "endMs": 281000,
-      "en": "that make this transfer possible.",
-      "zh": "一道把电送往各处。",
-      "note": "make 加宾语和形容词；this transfer 指上文的电力输送。",
+      "startMs": 324420,
+      "endMs": 328500,
+      "en": "Luckily, we only had one sort of modern technology: telegraph systems.",
+      "zh": "幸运的是，那时我们只有一种现代技术：电报系统。",
+      "note": "a sort of 表一种；冒号解释所指的技术。",
       "vocabs": [
         {
-          "word": "make this transfer possible",
-          "meaning": "使这种传输成为可能",
-          "example": "These tools make this transfer possible."
+          "word": "telegraph systems",
+          "meaning": "电报系统",
+          "example": "Telegraph systems changed long-distance communication."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 281000,
-      "endMs": 285000,
-      "en": "A CME's energy can induce currents in our power grid",
-      "zh": "日冕物质抛射引起的地磁扰动，可能在电网中感应出电流。",
-      "note": "induce 在这里是物理意义的感应产生；can 表明存在这种可能，而非每次都达到危险强度。",
+      "startMs": 328880,
+      "endMs": 333660,
+      "en": "They failed all over the world, shocking their operators and chucking out sparks.",
+      "zh": "全世界的电报系统都出现故障，使操作者遭受电击并喷出火花。",
+      "note": "chuck out 是口语性的抛出、喷出；shocking 指电击。",
       "vocabs": [
         {
-          "word": "induce currents in our power grid",
-          "meaning": "在电网中感应出电流",
-          "example": "The video explains how space weather can induce currents in our power grid."
+          "word": "sparks",
+          "meaning": "火花",
+          "example": "Sparks appeared during the electrical fault."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 285000,
-      "endMs": 288000,
-      "en": "that can disrupt part of the grid or lead operators to shut it down in affected areas; in severe cases,",
-      "zh": "这些电流可能使部分供电系统中断，严重时，",
-      "note": "it 回指电网；系统受扰动或停运的范围，取决于风暴强度和电网条件。",
+      "startMs": 334560,
+      "endMs": 339000,
+      "en": "Today we have a tad more technology, and our luck may run out soon.",
+      "zh": "今天我们的技术多了一点点，而好运可能很快就会耗尽。",
+      "note": "a tad 意为一点点，此处讽刺现代技术实际上更多；run out 表用尽。",
       "vocabs": [
         {
-          "word": "shut it down",
-          "meaning": "让它停止运行",
-          "example": "If the printer jams again, we'll shut it down."
+          "word": "a tad",
+          "meaning": "一点点",
+          "example": "The second version is a tad faster."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 288000,
-      "endMs": 291000,
-      "en": "they can damage equipment needed to keep our grid running.",
-      "zh": "还可能损坏维持电网运行的变压设备。",
-      "note": "keep 加宾语和动名词形式表示让状态继续；这里说可能受损，不是整个电网必然被毁。",
+      "startMs": 339560,
+      "endMs": 342460,
+      "en": "Another bad solar storm is bound to happen eventually.",
+      "zh": "终有一天一定会发生另一场严重太阳风暴。",
+      "note": "be bound to 表高度确信某类事件最终出现，不代表具体预测时间。",
       "vocabs": [
         {
-          "word": "keep our grid running",
-          "meaning": "维持电网运行",
-          "example": "Several backup systems help keep our grid running."
+          "word": "bound to",
+          "meaning": "终究会",
+          "example": "Some delays are bound to occur."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 291000,
-      "endMs": 295000,
-      "en": "This has happened already, like when the Quebec power grid failed",
-      "zh": "这种事并非没发生过。比如魁北克电网就曾发生停电，",
-      "note": "这是影片举的1989年历史个案，不能直接外推到所有地区。",
+      "startMs": 343320,
+      "endMs": 348140,
+      "en": "A storm as strong as the Carrington Event missed Earth only by a small margin in 2012.",
+      "zh": "2012年，一场与卡灵顿事件同样强烈的风暴以很小的差距与地球错过。",
+      "note": "as strong as 表同等强度；miss by a small margin 指险些命中。",
       "vocabs": [
         {
-          "word": "the Quebec power grid",
-          "meaning": "魁北克电网",
-          "example": "The exhibit includes a historical map of the Quebec power grid."
+          "word": "by a small margin",
+          "meaning": "以微小差距",
+          "example": "The team won by a small margin."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 295000,
-      "endMs": 298000,
-      "en": "after a strong solar storm in 1989.",
-      "zh": "起因是1989年一次强烈的太阳风暴。",
-      "note": "after 表示事件先后，这里回指已知的自然空间天气事件。",
+      "startMs": 349000,
+      "endMs": 353320,
+      "en": "Studies projected that it would have inflicted serious damage to electronic systems globally,",
+      "zh": "研究预测，假如它击中地球，将会给全球电子系统造成严重损害，",
+      "note": "would have inflicted 表对未发生情形的估算；inflict damage 表造成损害。",
       "vocabs": [
         {
-          "word": "after a strong solar storm",
-          "meaning": "在一次强太阳风暴之后",
-          "example": "The report was published after a strong solar storm."
+          "word": "inflicted",
+          "meaning": "造成，施加",
+          "example": "The storm inflicted damage on buildings."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 298000,
-      "endMs": 302000,
-      "en": "But in general, our engineers know how to deal with these storms",
-      "zh": "不过，工程人员一般有办法应对这类风暴，",
-      "note": "how to 引出应对的方法；一般能应对，不表示极端事件没有剩余风险。",
+      "startMs": 353700,
+      "endMs": 357340,
+      "en": "costing up to $2.6 trillion to the U.S. alone.",
+      "zh": "仅美国的损失就可能高达2.6万亿美元。",
+      "note": "up to 表估计上限；alone 强调仅这一国家，数值是原片引用的模型预测。",
       "vocabs": [
         {
-          "word": "know how to deal with",
-          "meaning": "知道怎么应对",
-          "example": "The staff know how to deal with routine delays."
+          "word": "trillion",
+          "meaning": "万亿",
+          "example": "A trillion equals one thousand billion."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 302000,
-      "endMs": 304000,
-      "en": "and so we usually don't even notice.",
-      "zh": "所以大多数时候，我们甚至察觉不到。",
-      "note": "usually 限定常见情况；even 强调许多扰动不会进入日常感知。",
+      "startMs": 357960,
+      "endMs": 362900,
+      "en": "The time to replace all the damaged systems was estimated at between 4 and 10 years.",
+      "zh": "更换所有受损系统所需时间，据估计为四到十年。",
+      "note": "was estimated at 表估算，不是实际恢复记录。",
       "vocabs": [
         {
-          "word": "we usually don't even notice",
-          "meaning": "我们通常甚至没注意到",
-          "example": "The small changes happen gradually, and we usually don't even notice."
+          "word": "estimated",
+          "meaning": "估计的",
+          "example": "The duration was estimated at several months."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 304000,
-      "endMs": 309000,
-      "en": "One particularly powerful solar storm washed over Earth in 1859:",
-      "zh": "1859年，一场极强的太阳风暴曾扫过地球，成为后人比较的历史标杆。",
-      "note": "wash over 借水流比喻掠过范围；1859不是最后一次极端地磁暴，2003年和2024年也有G5级事件。此事是历史标杆，并非最后一次强地磁暴；2024 年 5 月已有 G5 事件，等级相同并不代表达到同一强度。",
+      "startMs": 363180,
+      "endMs": 365460,
+      "en": "It's hard to say how bad it could have been.",
+      "zh": "很难说当时局面可能会有多糟。",
+      "note": "could have been 对过去未实现情况进行推测。",
       "vocabs": [
         {
-          "word": "washed over Earth",
-          "meaning": "扫过地球",
-          "example": "In the documentary, a wave of charged particles washed over Earth."
+          "word": "hard to say",
+          "meaning": "难以判断",
+          "example": "It is hard to say what will happen."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 309000,
-      "endMs": 311000,
-      "en": "the Carrington event,",
-      "zh": "这就是卡林顿事件。",
-      "note": "用来指1859年有历史记录的著名地磁暴，不是所有强风暴的通称。",
+      "startMs": 366040,
+      "endMs": 371740,
+      "en": "Experts disagreed. Some assumed there would just be temporary blackouts, but others worried it could be much worse.",
+      "zh": "专家们意见不一。有些人认为只会暂时停电，另一些人担忧情况可能糟糕得多。",
+      "note": "some...others... 表分歧；temporary blackouts 为临时停电。",
       "vocabs": [
         {
-          "word": "the Carrington event",
-          "meaning": "卡林顿事件",
-          "example": "The museum dates the Carrington event to 1859."
+          "word": "temporary blackouts",
+          "meaning": "暂时停电",
+          "example": "The network experienced temporary blackouts."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 311062,
-      "endMs": 315062,
-      "en": "one of the largest geomagnetic storms observed on Earth.",
-      "zh": "这是地球上有观测记录以来最强的地磁暴之一。",
-      "note": "largest 在这里描述事件规模；ever observed 把范围限定为有观测记录的事件，而不是地球历史上所有事件。",
+      "startMs": 372200,
+      "endMs": 375580,
+      "en": "We won't know for sure until a big solar hurricane hits us.",
+      "zh": "除非一场大型太阳风暴真击中我们，否则无法确定。",
+      "note": "not...until 表直到条件满足才能确认；不是要求等灾害发生后才准备。",
       "vocabs": [
         {
-          "word": "the largest geomagnetic storms",
-          "meaning": "最强的地磁暴；最大规模的地磁暴",
-          "example": "The exhibit has a timeline of the largest geomagnetic storms in its records."
+          "word": "for sure",
+          "meaning": "确定地",
+          "example": "We cannot know for sure yet."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 315062,
-      "endMs": 319062,
-      "en": "Massive auroras occurred as far south as the Caribbean.",
-      "zh": "大片极光甚至一路出现在南至加勒比海的地方。",
-      "note": "as far … as 用来说明范围延伸到多远；此处说的是 1859 年事件报告中的极光范围。",
+      "startMs": 375600,
+      "endMs": 380520,
+      "en": "The probability of such an event is estimated to be 12% per decade.",
+      "zh": "据估算，这类事件每十年发生的概率为12%。",
+      "note": "per decade 表每十年；原视频概率属于特定研究假设，非最新风险预测。",
       "vocabs": [
         {
-          "word": "as far south as",
-          "meaning": "最南远至……；甚至南到……",
-          "example": "The tour runs as far south as the old harbor."
+          "word": "per decade",
+          "meaning": "每十年",
+          "example": "The data are grouped per decade."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 319062,
-      "endMs": 324062,
-      "en": "In some places they were so bright that people got up, thinking the sun was rising.",
-      "zh": "有些地方的极光亮到让人起床，以为太阳已经升起来了。",
-      "note": "thinking 引出人们起床时的判断，不是说太阳真的升起；so bright that 说明光亮引发的反应。",
+      "startMs": 380680,
+      "endMs": 384880,
+      "en": "That's about a 50-50 chance of at least one in the next 50 years.",
+      "zh": "也就是说，在未来五十年里至少发生一次的概率大约是一半。",
+      "note": "50-50 chance 表五五开；为前句估算的近似推论。",
       "vocabs": [
         {
-          "word": "thinking the sun was rising",
-          "meaning": "以为太阳正在升起",
-          "example": "I opened the curtains early, thinking the sun was rising."
+          "word": "at least",
+          "meaning": "至少",
+          "example": "We need at least two observations."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 324062,
-      "endMs": 329062,
-      "en": "Telegraph systems were among the main technologies directly affected at the time.",
-      "zh": "所幸在当时的技术中，影片着重说的一类受影响设施，是电报系统。",
-      "note": "telegraph 是利用电信号发报的早期通信技术；它不是当时唯一的技术，只是影片选的典型例子。",
+      "startMs": 385220,
+      "endMs": 387980,
+      "en": "And there is more unsettling news.",
+      "zh": "而且还有更令人不安的消息。",
+      "note": "unsettling 表使人不安；more 表进一步信息。",
       "vocabs": [
         {
-          "word": "telegraph systems",
-          "meaning": "电报系统",
-          "example": "The museum displays early telegraph systems."
+          "word": "unsettling",
+          "meaning": "令人不安的",
+          "example": "The unexpected report was unsettling."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 329062,
-      "endMs": 334062,
-      "en": "Some systems failed, reportedly shocking operators and chucking out sparks.",
-      "zh": "多地电报系统发生故障，有操作员被电到，设备还冒出火花。",
-      "note": "chuck out 在这里是口语的“向外喷出”；这是 1859 年各地有关电报的历史记载，不是每个站点都有同样情况。",
+      "startMs": 388580,
+      "endMs": 395580,
+      "en": "A 2019 paper found that even calm stars like our Sun can create superflares every few thousand years.",
+      "zh": "2019年的一篇论文发现，即便像太阳这样的平静恒星，也可能每隔几千年产生一次超级耀斑。",
+      "note": "paper 指学术论文；every few thousand years 是原片转述的估计。",
       "vocabs": [
         {
-          "word": "chucking out sparks",
-          "meaning": "冒出火花；喷出火花",
-          "example": "In the cartoon, the old robot starts chucking out sparks."
+          "word": "superflares",
+          "meaning": "超级耀斑",
+          "example": "Astronomers study stellar superflares."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 334062,
-      "endMs": 339062,
-      "en": "Today we have a tad more technology, and our luck may run out soon.",
-      "zh": "如今我们依赖的技术可多了，这样的好运未必能一直持续。",
-      "note": "run out 字面常说某物用光，引申为运气不再延续；may 表示风险而非倒计时。",
+      "startMs": 396460,
+      "endMs": 401440,
+      "en": "Eruptions orders of magnitude stronger than the strongest storms we have observed in the solar system.",
+      "zh": "这些爆发的强度比我们在太阳系中观测到的最强风暴高出多个数量级。",
+      "note": "orders of magnitude 是数量级，指按倍数尺度比较。",
       "vocabs": [
         {
-          "word": "our luck may run out",
-          "meaning": "我们的好运可能会用完；未必一直走运",
-          "example": "We have found seats without booking before, but our luck may run out."
+          "word": "orders of magnitude",
+          "meaning": "数量级",
+          "example": "The values differ by orders of magnitude."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 339062,
-      "endMs": 343062,
-      "en": "Another bad solar storm is bound to happen eventually.",
-      "zh": "未来仍有可能出现另一场严重的太阳风暴。",
-      "note": "bad 在这里形容影响可能严重，而不是有道德意图；旁白强调长期风险，并不说明何时会发生。",
+      "startMs": 402000,
+      "endMs": 406280,
+      "en": "If such a storm hits us unprepared, the consequences could be catastrophic.",
+      "zh": "如果这样的风暴在我们毫无准备时袭来，后果可能是灾难性的。",
+      "note": "unprepared 描述人的状态；could 表风险情景而非必然。",
       "vocabs": [
         {
-          "word": "Another bad solar storm",
-          "meaning": "另一场严重的太阳风暴",
-          "example": "The documentary asks what might happen during another bad solar storm."
+          "word": "catastrophic",
+          "meaning": "灾难性的",
+          "example": "A catastrophic failure can disrupt a system."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 343062,
-      "endMs": 348062,
-      "en": "A storm as strong as the Carrington event missed Earth only by a small margin in 2012.",
-      "zh": "2012 年发生过一场与卡林顿事件强度相近的风暴，但它错过了地球。",
-      "note": "miss 指没有碰到或击中；此处是自然事件的历史事实，后续损失是“如果命中”的模型推演。",
+      "startMs": 407320,
+      "endMs": 410240,
+      "en": "It's hard to overstate how much we depend on electricity.",
+      "zh": "我们对电力的依赖程度怎么强调都不为过。",
+      "note": "hard to overstate 是惯用表达，强调某事极其重要。",
       "vocabs": [
         {
-          "word": "missed Earth",
-          "meaning": "没有击中地球；错过了地球",
-          "example": "The comet fragment missed Earth in the video simulation."
+          "word": "overstate",
+          "meaning": "夸大，过分强调",
+          "example": "It is hard to overstate the importance of evidence."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 348062,
-      "endMs": 353062,
-      "en": "Some extreme scenarios projected that it would have inflicted serious damage to electronic systems globally,",
-      "zh": "有些研究推算，假若命中，它可能严重损伤全球多地的电子系统。",
-      "note": "would have 加过去分词表示反事实后果；研究给的是推演，不是那些损害确实已经发生。",
+      "startMs": 411100,
+      "endMs": 416340,
+      "en": "It's not just the lights at home. It means no computers, no communication, no navigation.",
+      "zh": "这不仅关乎家里的灯。还意味着没有电脑、没有通信、没有导航。",
+      "note": "not just 表范围超出个人照明；no... 平行结构列举停电影响。",
       "vocabs": [
         {
-          "word": "would have inflicted serious damage",
-          "meaning": "本可能造成严重损害",
-          "example": "A longer leak would have inflicted serious damage on the stage floor."
+          "word": "navigation",
+          "meaning": "导航",
+          "example": "Navigation systems rely on accurate signals."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 353062,
-      "endMs": 357062,
-      "en": "costing up to $2.6 trillion to the US alone.",
-      "zh": "按其中一种高损失估算，仅美国的损失就可能高达 2.6 万亿美元。",
-      "note": "alone 放在名词之后强调只计算该对象；up to 表示情景估算的较高端，而非精确实际损失。",
+      "startMs": 417000,
+      "endMs": 422820,
+      "en": "A sustained power outage might lead to a breakdown of the supply chain, water supply systems failing,",
+      "zh": "持续的停电可能造成供应链中断、供水系统失灵，",
+      "note": "sustained 表持续；might 表潜在连锁风险。",
       "vocabs": [
         {
-          "word": "the US alone",
-          "meaning": "仅美国一国；单是美国",
-          "example": "The report counted several thousand orders from the US alone."
+          "word": "power outage",
+          "meaning": "停电",
+          "example": "The building experienced a power outage."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 357062,
-      "endMs": 363062,
-      "en": "The replacement time was estimated at several years in some scenarios, but that is not a forecast.",
-      "zh": "更换受损系统所需的时间，也曾有四到十年的估计。",
-      "note": "be estimated at 后接估计数值；这里只是特定严重情景的更换时长假设，不是一般断电时长。",
+      "startMs": 423460,
+      "endMs": 429600,
+      "en": "and hospital generators running dry, supermarkets not being refilled while food rots in the fields.",
+      "zh": "以及医院备用发电机燃料耗尽、食品在田里腐烂而超市无法补货。",
+      "note": "run dry 表耗尽；refilled 指重新补充库存。",
       "vocabs": [
         {
-          "word": "was estimated at",
-          "meaning": "被估算为；估计约为",
-          "example": "The restoration cost was estimated at twelve thousand dollars."
+          "word": "running dry",
+          "meaning": "耗尽",
+          "example": "The reservoir was running dry."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 363062,
-      "endMs": 366062,
-      "en": "It's hard to say how bad it could have been.",
-      "zh": "它本来可能严重到什么程度，很难说准。",
-      "note": "嵌入句的语序是 it could have been；could have been 表示对未发生情形的可能性判断。",
+      "startMs": 430420,
+      "endMs": 438580,
+      "en": "The lack of power might make it extremely hard to reboot our broken power grid, taking years or decades to restart our starving civilization.",
+      "zh": "电力不足可能使故障电网的重新启动极为困难，要花上几年甚至几十年才能让饥饿的文明恢复运转。",
+      "note": "reboot 借电脑启动词汇形容恢复系统；这是极端未准备情景的假设。",
       "vocabs": [
         {
-          "word": "how bad it could have been",
-          "meaning": "它原本可能糟到什么地步",
-          "example": "No one knew how bad it could have been if the old roof had failed."
+          "word": "reboot",
+          "meaning": "重新启动",
+          "example": "The computer needs to reboot."
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 366062,
-      "endMs": 370062,
-      "en": "Experts disagreed. Some assumed there would just be temporary blackouts,",
-      "zh": "专家意见不一。有些专家认为，可能只是暂时停电。",
-      "note": "blackout 在电力语境中指停电，不是昏厥或信息封锁；temporary 明确是较轻情景设想。",
+      "startMs": 439440,
+      "endMs": 441000,
+      "en": "Okay, time to panic.",
+      "zh": "好吧，是时候恐慌了。",
+      "note": "这是叙述者的幽默反语，下一段马上解释实际可采取的防灾措施。",
       "vocabs": [
         {
-          "word": "temporary blackouts",
-          "meaning": "短时停电；暂时性停电",
-          "example": "The play refers to occasional temporary blackouts in the town."
+          "word": "panic",
+          "meaning": "恐慌",
+          "example": "There is no need to panic."
         }
       ]
     },
     {
       "id": 82,
-      "startMs": 370062,
-      "endMs": 372062,
-      "en": "but others worried it could be much worse.",
-      "zh": "还有人担心，后果可能严重得多。",
-      "note": "much 修饰比较级 worse，could 保留不确定性；这句与上一条并列，呈现专家的不同判断。",
+      "startMs": 441900,
+      "endMs": 447160,
+      "en": "As much as daily newspapers might like for solar storms to send us back to the Stone Age, they probably won't.",
+      "zh": "尽管日报可能巴不得太阳风暴把我们送回石器时代，但它们多半不会。",
+      "note": "as much as 表即使多么；Stone Age 是科技倒退的夸张比喻。",
       "vocabs": [
         {
-          "word": "it could be much worse",
-          "meaning": "它可能糟得多",
-          "example": "Rain has delayed the match, but it could be much worse."
+          "word": "Stone Age",
+          "meaning": "石器时代",
+          "example": "The Stone Age preceded metalworking."
         }
       ]
     },
     {
       "id": 83,
-      "startMs": 372062,
-      "endMs": 376062,
-      "en": "We won't know for sure until a big solar hurricane hits us.",
-      "zh": "在真正经受一场强烈太阳风暴以前，我们很难确定实际会怎样。",
-      "note": "for sure 强调把握很高；旁白用 solar hurricane 比喻强烈太阳风暴，并不是太阳上发生了地球式飓风。",
+      "startMs": 447720,
+      "endMs": 453280,
+      "en": "Fortunately, even though solar storms aren't preventable, virtually all of their nasty side effects are.",
+      "zh": "幸运的是，尽管太阳风暴本身不可阻止，但它们几乎所有严重的附带影响都可以预防。",
+      "note": "are 省略 preventable；virtually all 表几乎全部，是作者对防灾前景的评价。",
       "vocabs": [
         {
-          "word": "know for sure",
-          "meaning": "确切知道；确定无疑地知道",
-          "example": "We won't know for sure until we see the final guest list."
+          "word": "preventable",
+          "meaning": "可预防的",
+          "example": "Many equipment failures are preventable."
         }
       ]
     },
     {
       "id": 84,
-      "startMs": 376062,
-      "endMs": 381062,
-      "en": "In one older model, the probability is estimated at about 12% per decade; other models give different values.",
-      "zh": "有一项早期模型把这类事件的概率估为每十年约 12%，但不同估计差异很大。",
-      "note": "被动表示数字来自估计；12% 来自影片引用的历史模型，不是每个十年都已确定的风险，也不是通用共识。",
+      "startMs": 454040,
+      "endMs": 459100,
+      "en": "Scientists observing the Sun have a few hours up to a few days to see a CME coming.",
+      "zh": "观测太阳的科学家有几小时到几天的时间，能够发现日冕物质抛射正在来临。",
+      "note": "up to 表最大范围；see something coming 指提前察觉。",
       "vocabs": [
         {
-          "word": "is estimated",
-          "meaning": "据估算；被估为",
-          "example": "The tour is estimated to take about an hour."
+          "word": "observing",
+          "meaning": "观测",
+          "example": "Scientists are observing the Sun."
         }
       ]
     },
     {
       "id": 85,
-      "startMs": 381062,
-      "endMs": 385062,
-      "en": "About even odds in the next 50 years follows only if that estimate holds across independent decades.",
-      "zh": "如果假设每十年的风险相同而且相互独立，向后推五十年，至少遇到一次的概率大致接近一半。",
-      "note": "next 以所讨论的时点为参照；接近一半是基于模型假设的累积概率示意，不是未来事件预告。",
+      "startMs": 459780,
+      "endMs": 465920,
+      "en": "And the engineers working the systems that keep the world running are well aware of the risks posed by solar storms.",
+      "zh": "而负责维持世界运转的系统的工程师们，也非常清楚太阳风暴造成的风险。",
+      "note": "be well aware of 表十分清楚；posed by 后置修饰 risks。",
       "vocabs": [
         {
-          "word": "in the next 50 years",
-          "meaning": "在接下来的五十年里",
-          "example": "The plan asks what may change in the next 50 years."
+          "word": "well aware of",
+          "meaning": "充分了解",
+          "example": "The team is well aware of the limitations."
         }
       ]
     },
     {
       "id": 86,
-      "startMs": 385062,
-      "endMs": 388062,
-      "en": "And there is more unsettling news.",
-      "zh": "还有一条更令人不安的信息。",
-      "note": "unsettling 表示让人心里不踏实，news 在英语中为不可数名词。",
+      "startMs": 466900,
+      "endMs": 474320,
+      "en": "Transformers and substations can be taken offline, short preventative blackouts, or in other words, by unplugging stuff.",
+      "zh": "变压器和变电站可以由专业人员暂时停止运行，实行短时预防性停电，换句话说，就是把相关设备断开。",
+      "note": "taken offline 是停止设备接入运行的表达；这是视频讨论专业电网防灾措施，不是公众自行操作的建议。",
       "vocabs": [
         {
-          "word": "more unsettling news",
-          "meaning": "更令人不安的消息",
-          "example": "The next letter brought more unsettling news."
+          "word": "taken offline",
+          "meaning": "暂时离线，停止运行",
+          "example": "The system was taken offline for maintenance."
         }
       ]
     },
     {
       "id": 87,
-      "startMs": 388062,
-      "endMs": 396062,
-      "en": "A 2019 paper estimated that even calm stars like our Sun could produce superflares every few thousand years.",
-      "zh": "2019 年的一项研究发现，一些像太阳一样较平静的恒星也可能出现超级耀斑；样本推算的间隔在数千年量级。",
-      "note": "研究对象是符合条件的恒星样本；不能把样本间隔当成当前太阳发生超级耀斑的确定频率。2024 年《科学》期刊基于不同类太阳样本得出了更高的平均频率，两者都不能直接预测太阳会在何时产生超耀斑。",
+      "startMs": 475060,
+      "endMs": 478140,
+      "en": "Engineers can open up extra lines to dissipate the extra power,",
+      "zh": "工程师可以启用额外线路以疏散多余能量，",
+      "note": "dissipate 指使能量散去；原片概述专业防护，不涉及具体电网操作方案。",
       "vocabs": [
         {
-          "word": "even calm stars like our Sun",
-          "meaning": "甚至像太阳一样较平静的恒星",
-          "example": "The class asks whether even calm stars like our Sun can flare."
+          "word": "dissipate",
+          "meaning": "消散",
+          "example": "Heat can dissipate into the surroundings."
         }
       ]
     },
     {
       "id": 88,
-      "startMs": 396062,
-      "endMs": 402062,
-      "en": "Some may be orders of magnitude stronger than the strongest storms we have observed in the solar system. Their frequency on the Sun is unknown.",
-      "zh": "这类爆发的强度，可能比我们在太阳系观测到的最强风暴高出好几个数量级。",
-      "note": "order of magnitude 表示按十的幂放大的尺度，非仅仅“稍强”；此处是影片对不同极端天文现象的量级比较。",
+      "startMs": 478760,
+      "endMs": 483140,
+      "en": "and with investment and upgrades cheap compared to those other natural disasters require,",
+      "zh": "而通过相较于其他自然灾害所需资金更为低廉的投资和升级，",
+      "note": "compared to 表相较；those 代指其他灾害所需投资升级；保留原片语法。",
       "vocabs": [
         {
-          "word": "orders of magnitude stronger",
-          "meaning": "强好几个数量级",
-          "example": "In the illustration, the larger signal is orders of magnitude stronger."
+          "word": "upgrades",
+          "meaning": "升级",
+          "example": "The facility received several upgrades."
         }
       ]
     },
     {
       "id": 89,
-      "startMs": 402062,
-      "endMs": 407062,
-      "en": "If such a storm hits us unprepared, the consequences could be catastrophic.",
-      "zh": "如果碰上这样的风暴，又没有做好准备，后果可能很严重。",
-      "note": "could 在 if 情景内标出可能性；这是风险说明，不是说某一场风暴会导致全部后果。",
+      "startMs": 483660,
+      "endMs": 487420,
+      "en": "we could protect the world's electric grid against even the nastiest of storms.",
+      "zh": "我们就可能保护全球电网，甚至抵御最恶劣的风暴。",
+      "note": "protect against 表防护某种风险；could 表有条件的可能性。",
       "vocabs": [
         {
-          "word": "the consequences could be catastrophic",
-          "meaning": "后果可能是灾难性的",
-          "example": "Without a backup, the consequences could be catastrophic for the archive."
+          "word": "protect",
+          "meaning": "保护",
+          "example": "Maintenance helps protect infrastructure."
         }
       ]
     },
     {
       "id": 90,
-      "startMs": 407062,
-      "endMs": 411062,
-      "en": "It's hard to overstate how much we depend on electricity.",
-      "zh": "我们对电力的依赖，无论怎么强调都不过分。",
-      "note": "overstate 意为说得比实际更严重；hard to overstate 反过来强调程度真的很高。",
+      "startMs": 488000,
+      "endMs": 492900,
+      "en": "But we do need to prepare. While the risk is manageable, it is real.",
+      "zh": "但我们确实需要做好准备。虽然风险是可管理的，但它确实存在。",
+      "note": "do need 加强语气；while 表风险可管理不等于不存在。",
       "vocabs": [
         {
-          "word": "hard to overstate",
-          "meaning": "怎么强调都不过分",
-          "example": "It's hard to overstate how much the volunteers helped."
+          "word": "manageable",
+          "meaning": "可管理的",
+          "example": "The remaining work is manageable."
         }
       ]
     },
     {
       "id": 91,
-      "startMs": 411062,
-      "endMs": 417062,
-      "en": "It's not just the lights at home. It means no computers, no communication, no navigation.",
-      "zh": "这不只是家里的灯不亮，还可能影响电脑、通信和导航。",
-      "note": "连续使用 no 并列强调一系列高度依赖电力的功能；影片用极端表达描画重度停电，而非说这些服务一律归零。",
+      "startMs": 493420,
+      "endMs": 501660,
+      "en": "For while our Sun bathes us in warm and pleasant light, one day it might send a monster our way that we better be ready for.",
+      "zh": "因为尽管太阳让我们沐浴在温暖舒适的阳光中，有朝一日也可能向我们送来一头怪物，我们最好为此做好准备。",
+      "note": "bathe somebody in 表使浸润在某种环境；monster 回扣太阳风暴的拟人化。",
       "vocabs": [
         {
-          "word": "no computers, no communication, no navigation",
-          "meaning": "没有电脑、通信和导航",
-          "example": "The characters describe the island as having no computers, no communication, no navigation."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 417062,
-      "endMs": 421062,
-      "en": "A sustained power outage might lead to a breakdown of the supply chain,",
-      "zh": "如果供电中断持续很久，供应链可能陷入中断，",
-      "note": "sustained 强调延续一段较长时间；might lead to 表示可能引发后果，不是必然。",
-      "vocabs": [
-        {
-          "word": "A sustained power outage",
-          "meaning": "持续的停电；长时间供电中断",
-          "example": "A sustained power outage is one scenario in the town's planning exercise."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 421062,
-      "endMs": 426062,
-      "en": "water supply systems failing and hospital generators running dry,",
-      "zh": "供水系统可能出故障，医院的备用发电也可能失去燃料供应，",
-      "note": "run dry 可指燃料或其他供给耗尽；此处只是片中严重情景可能出现的连锁影响。",
-      "vocabs": [
-        {
-          "word": "running dry",
-          "meaning": "耗尽；用干",
-          "example": "The volunteers brought more supplies when the main stock was running dry."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 426062,
-      "endMs": 430062,
-      "en": "supermarkets not being refilled while food rots in the fields.",
-      "zh": "超市补不上货，田里的食物却没法运出，慢慢腐烂。",
-      "note": "while 在原句把货架和田间两个相反的画面并列；这是有长时间中断前提的情景。",
-      "vocabs": [
-        {
-          "word": "food rots in the fields",
-          "meaning": "食物烂在田里",
-          "example": "In the novel, food rots in the fields when the roads close."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 430062,
-      "endMs": 434062,
-      "en": "The lack of power might make it extremely hard to reboot our broken power grid,",
-      "zh": "严重缺电也可能让瘫痪电网的恢复变得极其困难。",
-      "note": "it 在这里作形式宾语，真正难做的事由后面的不定式交代；might 保留可能性。",
-      "vocabs": [
-        {
-          "word": "make it extremely hard",
-          "meaning": "使这件事变得极其困难",
-          "example": "Frequent changes make it extremely hard to plan the rehearsal."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 434062,
-      "endMs": 439062,
-      "en": "and in a severe scenario it could take a long time to restore normal service.",
-      "zh": "最严重的推演里，恢复基本社会运转甚至可能耗费数年或数十年。",
-      "note": "restore 强调回到之前的服务水平；恢复时间取决于波及范围和可用设备，不能从假设情景推出必然年限。",
-      "vocabs": [
-        {
-          "word": "restore normal service",
-          "meaning": "恢复正常服务",
-          "example": "Crews worked through the night to restore normal service."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 439062,
-      "endMs": 441062,
-      "en": "Okay, time to panic.",
-      "zh": "好了，差不多该慌了——才怪。",
-      "note": "It's 可以在口语中省略；这里是故意渲染后马上转折的玩笑，不是叫观众惊慌。",
-      "vocabs": [
-        {
-          "word": "time to panic",
-          "meaning": "该慌了；到了惊慌的时候",
-          "example": "The actor joked that it was time to panic when the script went missing."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 441062,
-      "endMs": 447062,
-      "en": "As much as daily newspapers might like for solar storms to send us back to the Stone Age, they probably won't.",
-      "zh": "尽管媒体可能乐于写“太阳风暴把我们打回石器时代”，事情大概不会真到那一步。",
-      "note": "这是形容现代设施受损的夸张说法，不是字面回到史前年代；As much as 引出让步。",
-      "vocabs": [
-        {
-          "word": "send us back to the Stone Age",
-          "meaning": "把我们打回石器时代",
-          "example": "The comic jokes that a broken router could send us back to the Stone Age."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 447062,
-      "endMs": 453062,
-      "en": "Fortunately, solar storms aren't preventable, but many of their effects can be reduced with preparation.",
-      "zh": "所幸，虽然阻止不了太阳风暴本身，却可以降低它的不少连带影响。",
-      "note": "preventable 说能否阻止事件发生，和减轻事件影响不同；保护措施无法保证影响全都归零。",
-      "vocabs": [
-        {
-          "word": "solar storms aren't preventable",
-          "meaning": "太阳风暴本身无法阻止",
-          "example": "The exhibit explains why solar storms aren't preventable."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 453062,
-      "endMs": 459062,
-      "en": "Scientists observing the Sun may detect an incoming CME hours or days beforehand, depending on the event.",
-      "zh": "借助日常太阳观测，科学家有时可以发现正在接近的日冕物质抛射。预警可能有几小时到几天，长短并不固定。",
-      "note": "observing the Sun 作后置定语；CME 是日冕物质抛射的简称，预警时间随事件与观测条件而变化。",
-      "vocabs": [
-        {
-          "word": "Scientists observing the Sun",
-          "meaning": "观测太阳的科学家",
-          "example": "Scientists observing the Sun shared new images at the museum lecture."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 459062,
-      "endMs": 466062,
-      "en": "And the engineers working the systems that keep the world running are well aware of the risks posed by solar storms.",
-      "zh": "负责维持重要系统运行的工程人员，也很了解太阳风暴带来的风险。",
-      "note": "well 强化 aware 的程度；of 后说明意识到什么，风险意识也不代表任何具体措施必然奏效。",
-      "vocabs": [
-        {
-          "word": "well aware of the risks",
-          "meaning": "充分了解其中的风险",
-          "example": "The festival team is well aware of the risks of bad weather."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 466062,
-      "endMs": 470062,
-      "en": "Grid operators can apply measures designed to protect transformers and substations.",
-      "zh": "必要时，电网运营方可以按专业规程采取保护措施。",
-      "note": "分列两种基础设施名词；本条强调只有专业运行方依据情势制定安全措施，而非面向个人的设备操作。",
-      "vocabs": [
-        {
-          "word": "Transformers and substations",
-          "meaning": "变压器与变电站",
-          "example": "The exhibit lists transformers and substations among the parts of a power system."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 470062,
-      "endMs": 475062,
-      "en": "Short preventative blackouts may sometimes be considered by authorized operators as part of emergency procedures.",
-      "zh": "一些预防措施可能伴随短时供电中断。",
-      "note": "preventative 说明目的在于预防更严重的后果；这是专业电网防护情境的说法，不是对个人的停电操作建议。",
-      "vocabs": [
-        {
-          "word": "Short preventative blackouts",
-          "meaning": "短时预防性停电",
-          "example": "Short preventative blackouts are one topic in the fictional emergency briefing."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 475062,
-      "endMs": 478062,
-      "en": "Engineers can also use other grid protections tailored to local conditions.",
-      "zh": "运营方还可以按专业规程采取其他风险缓解措施。",
-      "note": "engineers 是复数名词，原片的主语是有资质的系统人员；这里不细化任何电网操作。",
-      "vocabs": [
-        {
-          "word": "Engineers",
-          "meaning": "工程人员；工程师",
-          "example": "Engineers helped the museum choose a stronger display frame."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 478062,
-      "endMs": 483062,
-      "en": "Investment and upgrades can help reduce the risk, although costs vary.",
-      "zh": "同时还可以投入资金、升级设施。影片认为，这些投入相对于一些其他灾害的防护，也许较低。",
-      "note": "investment 指资源投入，upgrade 指更新改进；“相对便宜”取决于电网情况和比较口径，并非成本保证。",
-      "vocabs": [
-        {
-          "word": "investment and upgrades",
-          "meaning": "投入与设施升级",
-          "example": "The theater's reopening depends on investment and upgrades."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 483062,
-      "endMs": 488062,
-      "en": "This could better protect the world's electric grid even during some extreme events.",
-      "zh": "这类措施能提高电网应对严重风暴的能力，但不能保证不受影响。",
-      "note": "这里是对遍布世界的电网的统称，不是说全球只有一张相连的电网；保护可降低风险，不能把它降到零。",
-      "vocabs": [
-        {
-          "word": "the world's electric grid",
-          "meaning": "全球的电网系统",
-          "example": "The documentary looks at how the world's electric grid has changed."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 488062,
-      "endMs": 493062,
-      "en": "But we do need to prepare. While the risk is manageable, it is real.",
-      "zh": "不过，我们确实要为此做准备。风险可管理，但并不是虚构的。",
-      "note": "manageable 表示可以尽量控制或缓解，不等于事件不会发生或不会造成损害。",
-      "vocabs": [
-        {
-          "word": "the risk is manageable",
-          "meaning": "风险是可以管理的",
-          "example": "With a backup venue, the risk is manageable."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 493062,
-      "endMs": 497062,
-      "en": "For while our Sun bathes us in warm and pleasant light,",
-      "zh": "太阳一方面每天用温暖舒服的光照着我们，",
-      "note": "bathe someone in light 表示照得人仿佛浸在光里，比单说 shine 柔和；这里为下一条隐喻作对比。",
-      "vocabs": [
-        {
-          "word": "bathes us in",
-          "meaning": "使我们沐浴在……中",
-          "example": "The afternoon window bathes us in golden light."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 497062,
-      "endMs": 502062,
-      "en": "one day it might send a monster our way that we better be ready for.",
-      "zh": "另一方面，未来也可能送来一场“怪兽”般的风暴，我们最好已有准备。",
-      "note": "be ready for 后接准备面对的情况；monster 是指强烈太阳风暴的比喻，不代表马上会发生。",
-      "vocabs": [
-        {
-          "word": "be ready for",
-          "meaning": "为……做好准备",
-          "example": "The staff wanted to be ready for a busy opening day."
+          "word": "bathes",
+          "meaning": "沐浴，笼罩",
+          "example": "The window bathes the room in morning light."
         }
       ]
     }
