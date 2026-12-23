@@ -6,1846 +6,1096 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5000,
+      "startMs": 740,
+      "endMs": 4760,
       "en": "If you had to choose right now, how long would you want to live?",
-      "zh": "如果现在就得选，你想活多久？",
-      "note": "if 后用 had to、主句用 would，是在请听众设想，并非真要当场决定。",
+      "zh": "如果你现在就必须作出选择，你想活多久？",
+      "note": "if + 过去式与 would 构成假设句式，邀请观众思考。",
       "vocabs": [
         {
-          "word": "If you had to choose right now",
-          "meaning": "如果现在就必须作出选择",
-          "example": "If you had to choose right now, which book would you take on the train?"
+          "word": "choose",
+          "meaning": "选择",
+          "example": "If you had to choose, which would you pick?"
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 6000,
-      "en": "80 years?",
-      "zh": "80 岁？",
-      "note": "前句问 how long，回答省略 I would want to live；中文在此用「岁」更口语。",
+      "startMs": 5380,
+      "endMs": 9640,
+      "en": "80 years? 90? 120? Longer?",
+      "zh": "80年？90年？120年？更久？",
+      "note": "连续简短问句加强对不同寿命设想的思考。",
       "vocabs": [
         {
-          "word": "80 years",
-          "meaning": "80 年；活到 80 岁",
-          "example": "The theater has stood here for 80 years."
+          "word": "longer",
+          "meaning": "更久",
+          "example": "I would like to stay longer."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 6000,
-      "endMs": 7000,
-      "en": "90?",
-      "zh": "90 岁？",
-      "note": "连续追问共用第 2 条的 years；与上一条一样，问号决定说话语气。",
+      "startMs": 10700,
+      "endMs": 14140,
+      "en": "And do you think you'll change your mind once you reach that age?",
+      "zh": "你觉得到了那个年龄以后，自己会改变想法吗？",
+      "note": "change your mind 表示改变主意，once 引出到达该年龄的时间条件。",
       "vocabs": [
         {
-          "word": "90",
-          "meaning": "九十",
-          "example": "Ninety guests signed up, so we set out 90 chairs."
+          "word": "change your mind",
+          "meaning": "改变主意",
+          "example": "You can change your mind later."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 7000,
-      "endMs": 8000,
-      "en": "120?",
-      "zh": "120 岁？",
-      "note": "读成 one hundred and twenty 或 one hundred twenty；单位由前文补足。",
+      "startMs": 15380,
+      "endMs": 18780,
+      "en": "50,000 years ago, most humans died very young.",
+      "zh": "五万年前，大多数人类很年轻就去世了。",
+      "note": "原片对早期人类寿命的概括；平均寿命受婴幼儿死亡率等因素影响。",
       "vocabs": [
         {
-          "word": "120",
-          "meaning": "一百二十",
-          "example": "We counted 120 books in the donation box."
+          "word": "humans",
+          "meaning": "人类",
+          "example": "Humans have adapted to many environments."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 8000,
-      "endMs": 9000,
-      "en": "Longer?",
-      "zh": "更久呢？",
-      "note": "longer 是 long 的比较级；只说一个词也可追问是否超过前一个数字。",
+      "startMs": 19560,
+      "endMs": 23940,
+      "en": "As we learned how to use the resources around us to treat ourselves, this got better and better.",
+      "zh": "随着我们学会利用身边的资源治疗自己，这种情况越来越好。",
+      "note": "as 表示随时间发生的变化；better and better 强调逐渐改善。",
       "vocabs": [
         {
-          "word": "Longer",
-          "meaning": "更久；更长",
-          "example": "“Should we stay for an hour?” “Longer?”"
+          "word": "treat ourselves",
+          "meaning": "治疗自己",
+          "example": "The article describes how people used to treat themselves."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 9000,
-      "endMs": 15000,
-      "en": "And do you think you'll change your mind once you reach that age?",
-      "zh": "等你真到了那个年纪，你觉得自己会改变主意吗？",
-      "note": "mind 在这里指已经有的想法或打算；once 引出「一到那时」的条件。",
+      "startMs": 25020,
+      "endMs": 29180,
+      "en": "Today, humans are living longer and healthier lives than ever before.",
+      "zh": "今天，人类的寿命比以往任何时候都长，也更健康。",
+      "note": "than ever before 强调和过去的比较；为原片发布时的总体概括。",
       "vocabs": [
         {
-          "word": "change your mind",
-          "meaning": "改变主意",
-          "example": "You might change your mind once you see the other design."
+          "word": "healthier",
+          "meaning": "更健康的",
+          "example": "People want to lead healthier lives."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 15000,
-      "endMs": 19000,
-      "en": "For much of human history, survival to adulthood was far less certain than it is now.",
-      "zh": "在人类历史的大部分时期，活到成年的把握远没有现在这么大。",
-      "note": "far 修饰比较结构 less certain，拉大反差；原句说存活的把握，不是说每个人的寿命都很短。",
+      "startMs": 29900,
+      "endMs": 36760,
+      "en": "But this has an unforeseen consequence. We spend an ever-increasing part of our lives being sick and in need of care.",
+      "zh": "但这有个意想不到的后果：我们一生中越来越多的时间在生病，需要照护。",
+      "note": "unforeseen 指未预见的；后句为作者对健康寿命问题的概括，个体经历有差异。",
       "vocabs": [
         {
-          "word": "far less certain than",
-          "meaning": "远不如……确定",
-          "example": "The timing is far less certain than it was last week."
+          "word": "unforeseen",
+          "meaning": "未预见的",
+          "example": "The change had an unforeseen consequence."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 19000,
-      "endMs": 25000,
-      "en": "Better nutrition, sanitation, vaccination and medical care helped increase life expectancy.",
-      "zh": "营养条件、卫生设施、疫苗接种和医疗照护的改善，有助于提高预期寿命。",
-      "note": "help 加动词原形表示促成；life expectancy 是统计意义上的预期寿命，不是个人寿命承诺。",
+      "startMs": 37660,
+      "endMs": 45160,
+      "en": "Most of us will die in a hospital bed, which is depressing enough by itself, but we also have to witness the same happening to our loved ones.",
+      "zh": "我们多数人会在病床上去世，这本身已经令人沮丧，但还不得不目睹同样的事情发生在我们所爱的人身上。",
+      "note": "which 引出补充说明；原片用情感表达切入衰老议题，并非个人预言。",
       "vocabs": [
         {
-          "word": "helped increase life expectancy",
-          "meaning": "有助于提高预期寿命",
-          "example": "The report examines which changes helped increase life expectancy."
+          "word": "witness",
+          "meaning": "目睹；见证",
+          "example": "We witnessed a remarkable change."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 25000,
-      "endMs": 30000,
-      "en": "People live longer on average worldwide, though health and access to care vary widely.",
-      "zh": "全球平均寿命延长了，不过健康状况和获得医疗服务的机会仍有很大差异。",
-      "note": "on average 强调统计平均，worldwide 说明范围；不能据此认定各地或各人都一样。",
+      "startMs": 45760,
+      "endMs": 49060,
+      "en": "Except, maybe, we can stop this forever.",
+      "zh": "只是，也许我们可以永远阻止这一切。",
+      "note": "except 引出作者提出的另一种可能性；maybe 表不确定，不是现实保证。",
       "vocabs": [
         {
-          "word": "on average worldwide",
-          "meaning": "从全球平均来看",
-          "example": "On average worldwide, the reported figure was higher than before."
+          "word": "maybe",
+          "meaning": "也许",
+          "example": "Maybe the situation will improve."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 30000,
-      "endMs": 33000,
-      "en": "Longer lives raise another question:",
-      "zh": "寿命延长也带来了另一个问题：",
-      "note": "raise 在这里表示提出或引出问题，不是「抬高」；冒号连接下一条。",
+      "startMs": 49820,
+      "endMs": 53060,
+      "en": "The most effective way to treat a disease is to prevent it.",
+      "zh": "治疗疾病最有效的方法就是预防它。",
+      "note": "prevent 与 treat 对照，原片强调公共卫生中的预防思路，不是具体诊疗指导。",
       "vocabs": [
         {
-          "word": "raise another question",
-          "meaning": "引出另一个问题",
-          "example": "These numbers raise another question about how the survey was conducted."
+          "word": "prevent",
+          "meaning": "预防；阻止",
+          "example": "Vaccination can help prevent certain infections."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 33000,
-      "endMs": 38000,
-      "en": "how many of those years can people spend in good health and with independence?",
-      "zh": "这些年里，有多少年能保持健康、独立生活？",
-      "note": "in good health 是固定说法；with independence 补充生活自主性，不等于拒绝他人的帮助。",
+      "startMs": 53460,
+      "endMs": 59100,
+      "en": "It saves many more lives if you stop a million people from smoking than coming up with better chemotherapies.",
+      "zh": "如果你能让一百万人不再吸烟，那么比研发更好的化疗方法能挽救多得多的生命。",
+      "note": "stop someone from doing 表示阻止某人做某事；此处是作者用于对比预防与治疗的例子。",
       "vocabs": [
         {
-          "word": "in good health and with independence",
-          "meaning": "健康且能独立生活",
-          "example": "The survey asked whether residents felt able to live in good health and with independence."
+          "word": "coming up with",
+          "meaning": "想出；提出",
+          "example": "The team is coming up with new ideas."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 38000,
-      "endMs": 42000,
-      "en": "Some people need substantial care near the end of life.",
-      "zh": "有些人在生命临近终点时，需要大量照护。",
-      "note": "near 可以表示时间上的接近；some 指部分人，不泛指每个人。",
+      "startMs": 60620,
+      "endMs": 64400,
+      "en": "So why not put a halt to the cause of all disease, the process of aging?",
+      "zh": "那么为什么不终止所有疾病的根源，也就是衰老过程呢？",
+      "note": "put a halt to 指使某事停止；all disease 是原片修辞概括，并非所有疾病皆由衰老造成。",
       "vocabs": [
         {
-          "word": "near the end of life",
-          "meaning": "临近生命终点时",
-          "example": "The biography describes her return to painting near the end of life."
+          "word": "put a halt to",
+          "meaning": "使……停止",
+          "example": "The storm put a halt to construction."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 42000,
-      "endMs": 46000,
-      "en": "That can affect their families and caregivers as well.",
-      "zh": "这也可能影响到他们的家人和照护者。",
-      "note": "caregiver 指提供照护的人，不专指受雇照护者；as well 表示「也」。",
+      "startMs": 65560,
+      "endMs": 69560,
+      "en": "In a nutshell, aging is caused by physics and not biology.",
+      "zh": "简而言之，衰老是由物理过程造成的，而不是生物学过程。",
+      "note": "in a nutshell 指简而言之；这句话是作者简化类比，生物学机制与物理过程并不割裂。",
       "vocabs": [
         {
-          "word": "their families and caregivers",
-          "meaning": "他们的家人和照护者",
-          "example": "The program welcomes participants, their families and caregivers."
+          "word": "in a nutshell",
+          "meaning": "简而言之",
+          "example": "In a nutshell, the plan needs more time."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 46000,
-      "endMs": 50000,
-      "en": "Could future research reduce some of that burden?",
-      "zh": "未来的研究能减轻其中一些负担吗？",
-      "note": "some of 限定范围；Could 引出可能性，不是预测。",
+      "startMs": 70560,
+      "endMs": 74040,
+      "en": "Think of cars. Parts wear down from rubbing and grinding.",
+      "zh": "想想汽车。零件会因摩擦而逐渐磨损。",
+      "note": "wear down 表示随着使用或摩擦逐渐磨损。",
       "vocabs": [
         {
-          "word": "reduce some of that burden",
-          "meaning": "减轻其中一部分负担",
-          "example": "A common calendar could reduce some of that burden."
+          "word": "wear down",
+          "meaning": "磨损",
+          "example": "The soles of the shoes wear down over time."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 50000,
-      "endMs": 54000,
-      "en": "Prevention is one way to reduce illness and suffering.",
-      "zh": "预防是减少疾病和痛苦的一种方式。",
-      "note": "one way to 加动词原形，提出一种途径，不暗示只有这一种。",
+      "startMs": 74760,
+      "endMs": 78040,
+      "en": "Metal rusts, filters get plugged, rubber cracks.",
+      "zh": "金属生锈，过滤器堵塞，橡胶开裂。",
+      "note": "get plugged 是口语化被动结构，plug 在这里指堵住。",
       "vocabs": [
         {
-          "word": "one way to",
-          "meaning": "一种……的方式",
-          "example": "A paper checklist is one way to keep track of returns."
+          "word": "rusts",
+          "meaning": "生锈",
+          "example": "The metal rusts when exposed to moisture."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 54000,
-      "endMs": 57000,
-      "en": "For example, reducing tobacco use can prevent many cases of disease.",
-      "zh": "例如，减少烟草使用，可以预防许多疾病病例。",
-      "note": "cases 指一个个患病例子；many 是总体层面的表述，不是个人结果保证。",
+      "startMs": 79080,
+      "endMs": 87300,
+      "en": "Our bodies are worn down by trillions of tiny physical processes. Oxygen, radiation from the sun, our metabolism.",
+      "zh": "我们的身体受到数万亿微小物理过程的损耗：氧气、太阳辐射和我们的新陈代谢。",
+      "note": "are worn down 是被动语态；后面三个名词是原片列举的因素。",
       "vocabs": [
         {
-          "word": "can prevent many cases of disease",
-          "meaning": "可以预防许多疾病病例",
-          "example": "The public-health report discusses policies that can prevent many cases of disease."
+          "word": "metabolism",
+          "meaning": "新陈代谢",
+          "example": "Metabolism includes many chemical processes."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 57000,
-      "endMs": 60000,
-      "en": "Effective treatment remains important for people who become ill.",
-      "zh": "对已经生病的人来说，有效的治疗仍然很重要。",
-      "note": "remain 作连系动词，后接形容词；强调前面讨论预防，并不排除治疗的重要性。",
+      "startMs": 88340,
+      "endMs": 93320,
+      "en": "Our bodies have many mechanisms to repair this damage, but over time they become less effective.",
+      "zh": "我们的身体有许多修复这种损伤的机制，但随着时间推移，它们的效果会降低。",
+      "note": "mechanisms 指实现某种功能的过程；over time 表示逐渐。",
       "vocabs": [
         {
-          "word": "remains important",
-          "meaning": "仍然很重要",
-          "example": "Clear storage instructions remain important even after the move."
+          "word": "mechanisms",
+          "meaning": "机制",
+          "example": "Cells have mechanisms for repairing damage."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 60000,
-      "endMs": 63000,
-      "en": "That raises a broader question: could we reduce the risk of multiple conditions",
-      "zh": "这就引出了一个更广的问题：我们能否降低同时涉及多种健康问题的风险，",
-      "note": "broader 是 broad 的比较级，承接上一层问题并将讨论范围扩大。",
+      "startMs": 94080,
+      "endMs": 99000,
+      "en": "So our bones and muscles weaken, our skin wrinkles, our immune system gets weaker.",
+      "zh": "于是骨骼和肌肉变弱，皮肤起皱，免疫系统也变弱。",
+      "note": "wrinkle 可作动词，表示形成皱褶；这是总体趋势，不是个人健康评估。",
       "vocabs": [
         {
-          "word": "a broader question",
-          "meaning": "一个更广泛的问题",
-          "example": "The missing records raise a broader question about the archive."
+          "word": "immune system",
+          "meaning": "免疫系统",
+          "example": "The immune system helps protect the body."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 63000,
-      "endMs": 65000,
-      "en": "by studying aging itself?",
-      "zh": "办法是研究衰老本身呢？",
-      "note": "by 加动名词说明方式；itself 强调研究对象就是衰老，而不只看单个疾病。",
+      "startMs": 99700,
+      "endMs": 102240,
+      "en": "We lose our memory and our senses diminish.",
+      "zh": "我们的记忆衰退，感觉能力也会减弱。",
+      "note": "diminish 表示程度或数量减少；原片描述一般性衰老现象。",
       "vocabs": [
         {
-          "word": "studying aging itself",
-          "meaning": "研究衰老本身",
-          "example": "The seminar starts by studying aging itself rather than focusing on a single condition."
+          "word": "diminish",
+          "meaning": "减少；减弱",
+          "example": "The sound began to diminish."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 65000,
-      "endMs": 70000,
-      "en": "[Science note] Aging involves many interacting biological processes, not just physical wear.",
-      "zh": "【科学说明】衰老牵涉许多彼此作用的生物过程，不只是物理磨损。",
-      "note": "interacting 是现在分词作定语；not just 用来说明不能把衰老只归结为一种变化。 本文是带科学和假设标注的英语学习版，并非逐字字幕。",
+      "startMs": 103040,
+      "endMs": 108560,
+      "en": "There's no such thing as dying of old age. We all die because one of our important parts breaks.",
+      "zh": "并不存在所谓单凭年老而死亡。我们都会因为一个重要部位出问题而死亡。",
+      "note": "no such thing as 是否定某种概念的结构；原片用机器比喻，医学死因比喻更复杂。",
       "vocabs": [
         {
-          "word": "many interacting biological processes",
-          "meaning": "许多相互作用的生物过程",
-          "example": "The class discussed many interacting biological processes behind leaf color."
+          "word": "no such thing",
+          "meaning": "没有这样的事物",
+          "example": "There is no such thing as a perfect plan."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 70000,
-      "endMs": 72000,
-      "en": "Think of cars.",
-      "zh": "拿汽车来打个比方。",
-      "note": "Think of 加名词是邀请听众设想一个例子；这里引出类比，而非把人体比作同样原理的机器。",
+      "startMs": 108900,
+      "endMs": 116820,
+      "en": "The older we get, the more damaged and fragile we become until one or multiple diseases take over and kill us.",
+      "zh": "我们越老，身体就越受损，也越脆弱，直到一种或多种疾病占据主导并导致我们死亡。",
+      "note": "the + 比较级，the + 比较级 表示两种变化的关联；作者概括疾病风险。",
       "vocabs": [
         {
-          "word": "Think of cars",
-          "meaning": "想想汽车",
-          "example": "Think of cars when you picture how the lanes merge."
+          "word": "fragile",
+          "meaning": "脆弱的",
+          "example": "Handle the fragile glass carefully."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 72000,
-      "endMs": 75000,
-      "en": "Moving parts can wear down from friction.",
-      "zh": "活动零件会因摩擦而磨损。",
-      "note": "wear down 形容随时间逐渐磨耗；from 引出原因。",
+      "startMs": 117100,
+      "endMs": 122500,
+      "en": "Unnoticed by most of us, longevity research has made some unprecedented advances in the last few years.",
+      "zh": "在我们大多数人没有注意到的情况下，长寿研究在过去几年取得了一些前所未有的进展。",
+      "note": "unprecedented 表示前所未有；last few years 指原片2017年发布之前的时期。",
       "vocabs": [
         {
-          "word": "wear down from friction",
-          "meaning": "因摩擦而磨损",
-          "example": "The soles can wear down from friction over time."
+          "word": "longevity",
+          "meaning": "长寿；寿命",
+          "example": "Researchers are interested in longevity."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 75000,
-      "endMs": 76000,
-      "en": "Metal rusts.",
-      "zh": "金属会生锈。",
-      "note": "rust 此处作动词；一般现在时描述典型现象，不是在说所有金属都会生锈。",
+      "startMs": 123200,
+      "endMs": 128440,
+      "en": "For the first time, we're starting to understand the mechanisms behind aging and how to manipulate them.",
+      "zh": "我们第一次开始理解衰老背后的机制，以及如何对它们施加影响。",
+      "note": "manipulate 在科学语境指调控或改变因素；这里不是具体人体干预建议。",
       "vocabs": [
         {
-          "word": "Metal rusts",
-          "meaning": "金属会生锈",
-          "example": "Unprotected metal rusts more quickly in damp air."
+          "word": "manipulate",
+          "meaning": "调控；操纵",
+          "example": "Scientists manipulate variables in controlled experiments."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 76000,
-      "endMs": 77000,
-      "en": "Filters get plugged.",
-      "zh": "滤清器会堵塞。",
-      "note": "get 加过去分词表示状态变化；plug 在这里是塞住，不是插接电源。",
+      "startMs": 129100,
+      "endMs": 135140,
+      "en": "Aging is neither mystical nor inevitable, and we might be able to stop or delay it during your lifetime.",
+      "zh": "衰老既不神秘，也不一定不可避免，我们或许能在你有生之年阻止或延缓它。",
+      "note": "neither ... nor ... 表示两者都不；might 表示可能，原片是前景设想，不是医疗承诺。",
       "vocabs": [
         {
-          "word": "get plugged",
-          "meaning": "被堵住",
-          "example": "The narrow drains sometimes get plugged after a storm."
+          "word": "inevitable",
+          "meaning": "不可避免的",
+          "example": "Change is an inevitable part of life."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 77000,
-      "endMs": 79000,
-      "en": "Rubber cracks.",
-      "zh": "橡胶会开裂。",
-      "note": "crack 在这里作不及物动词，强调产生裂纹；与前两条组成短句列举。",
+      "startMs": 135820,
+      "endMs": 140520,
+      "en": "We'll discuss the science behind it and how scientists are trying to stop it in another video.",
+      "zh": "我们将在另一部视频中探讨背后的科学，以及科学家如何尝试阻止衰老。",
+      "note": "science behind 表示现象背后的科学解释；trying 强调正在尝试。",
       "vocabs": [
         {
-          "word": "Rubber cracks",
-          "meaning": "橡胶会开裂",
-          "example": "Over time, rubber cracks and loses flexibility."
+          "word": "discuss",
+          "meaning": "讨论",
+          "example": "We'll discuss the results tomorrow."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 79000,
-      "endMs": 84000,
-      "en": "Wear is a rough analogy. Our bodies are living systems that maintain and repair themselves.",
-      "zh": "“磨损”只是个粗略的比喻。人体是能自我维护和修复的生命系统。",
-      "note": "rough 指不完全精确；wear 在此作名词表示逐渐损耗，不是穿戴。",
+      "startMs": 141040,
+      "endMs": 146700,
+      "en": "But first, if we could, should we end aging? Is this a good idea?",
+      "zh": "但首先，如果我们能做到，我们应该终结衰老吗？这是个好主意吗？",
+      "note": "if we could 省略前文动作；should 提出伦理层面的问题。",
       "vocabs": [
         {
-          "word": "Wear is a rough analogy",
-          "meaning": "“磨损”是个粗略的比喻",
-          "example": "The instructor began by saying that “Wear is a rough analogy.”"
+          "word": "end aging",
+          "meaning": "终结衰老",
+          "example": "The documentary asks whether we should end aging."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 84000,
-      "endMs": 85000,
-      "en": "Cellular stress,",
-      "zh": "细胞应激、",
-      "note": "stress 在这里指细胞受到的压力或扰动，不限于情绪压力；列举尚未结束。",
+      "startMs": 148600,
+      "endMs": 152580,
+      "en": "The end of aging or life extension makes many people uncomfortable.",
+      "zh": "终结衰老或延长寿命这件事让很多人感到不安。",
+      "note": "life extension 指延长寿命，在本片还包含延长健康生活时间的设想。",
       "vocabs": [
         {
-          "word": "Cellular stress",
-          "meaning": "细胞应激",
-          "example": "Cellular stress is introduced in the next section."
+          "word": "life extension",
+          "meaning": "延长寿命",
+          "example": "Life extension raises ethical questions."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 85000,
-      "endMs": 86000,
-      "en": "exposure to radiation from the sun,",
-      "zh": "来自太阳的辐射暴露，",
-      "note": "exposure to 引出所接触的事物；from the sun 说明来源。",
+      "startMs": 153300,
+      "endMs": 156560,
+      "en": "We're born, are young, become older, and then we die.",
+      "zh": "我们出生，经历年轻，逐渐老去，然后死亡。",
+      "note": "并列成分共用 we，简洁描述自然生命周期。",
       "vocabs": [
         {
-          "word": "exposure to radiation from the sun",
-          "meaning": "接触来自太阳的辐射",
-          "example": "A shaded area limits exposure to radiation from the sun."
+          "word": "become older",
+          "meaning": "变老",
+          "example": "Our priorities may change as we become older."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 86000,
-      "endMs": 88000,
-      "en": "and ordinary metabolism can all contribute to damage in different ways.",
-      "zh": "以及正常代谢，都可能以不同方式造成损伤。",
-      "note": "contribute to 表示影响结果的因素之一；can 留出发生与程度上的差异。",
+      "startMs": 157180,
+      "endMs": 162420,
+      "en": "This has been the natural order for literally all of human history. And getting old is a good thing, right?",
+      "zh": "这确实是整个人类历史中的自然规律。变老还是件好事，对吧？",
+      "note": "natural order 指自然秩序；right 使句子成为寻求认同的反问。",
       "vocabs": [
         {
-          "word": "contribute to damage",
-          "meaning": "促成损伤",
-          "example": "Repeated moisture can contribute to damage in older buildings."
+          "word": "natural order",
+          "meaning": "自然秩序",
+          "example": "The story questions the natural order."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 88000,
-      "endMs": 91000,
-      "en": "Bodies have many mechanisms for repair and maintenance.",
-      "zh": "身体有许多修复和维护机制。",
-      "note": "mechanism 指使某过程运作的机制；repair 是修复受损，maintenance 是维持状态。",
+      "startMs": 163120,
+      "endMs": 169000,
+      "en": "We celebrate the idea of living long enough to experience old age. We even call them the golden years.",
+      "zh": "我们庆幸自己能活够长的时间、体验老年生活。我们甚至把它们称为黄金岁月。",
+      "note": "long enough to 表示足够长而能够；golden years 是对晚年生活乐观的称呼。",
       "vocabs": [
         {
-          "word": "mechanisms for repair and maintenance",
-          "meaning": "修复和维护机制",
-          "example": "The manual describes mechanisms for repair and maintenance."
+          "word": "golden years",
+          "meaning": "黄金岁月；晚年",
+          "example": "They hope to travel during their golden years."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 91000,
-      "endMs": 94000,
-      "en": "Some of these processes change with age.",
-      "zh": "其中一些过程会随年龄变化。",
-      "note": "with 在此表示伴随变化；some 限定不是所有过程都一样。",
+      "startMs": 169500,
+      "endMs": 174500,
+      "en": "But the reality is that everybody wants to become old, but nobody wants to be old.",
+      "zh": "但现实是，每个人都想活到老，却没有人想处于衰老的状态。",
+      "note": "become old 与 be old 形成双关式对比，区别长寿和衰弱。",
       "vocabs": [
         {
-          "word": "change with age",
-          "meaning": "随年龄变化",
-          "example": "Preferences can change with age."
+          "word": "the reality is",
+          "meaning": "现实情况是",
+          "example": "The reality is that the project takes time."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 94000,
-      "endMs": 97000,
-      "en": "Muscle, bone, skin and other tissues can change over time,",
-      "zh": "肌肉、骨骼、皮肤等组织都可能随时间改变，",
-      "note": "over time 表示逐渐累积的变化；can 不预设某个个体一定发生同样的变化。",
+      "startMs": 175440,
+      "endMs": 177740,
+      "en": "Think of the Greek myth of Tithonus, for example.",
+      "zh": "比如，想想关于提托诺斯的希腊神话。",
+      "note": "Tithonus 是希腊神话人物；think of 引出例子。",
       "vocabs": [
         {
-          "word": "can change over time",
-          "meaning": "可能随时间改变",
-          "example": "The layout of the village can change over time."
+          "word": "myth",
+          "meaning": "神话",
+          "example": "The myth has inspired many stories."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 97000,
-      "endMs": 99000,
-      "en": "as can parts of the immune system.",
-      "zh": "免疫系统的一些组成部分也一样。",
-      "note": "as can 承接上一条的 can change，表示另一类对象也可能随时间变化。",
+      "startMs": 178540,
+      "endMs": 182260,
+      "en": "Tithonus was the lover of the goddess Eos, and probably an amazing dude,",
+      "zh": "提托诺斯是黎明女神厄俄斯的爱人，而且大概是个非常棒的家伙，",
+      "note": "dude 是非正式的男子称呼；作者以现代口语讲述古代故事。",
       "vocabs": [
         {
-          "word": "parts of the immune system",
-          "meaning": "免疫系统的部分组成",
-          "example": "The diagram labels parts of the immune system."
+          "word": "dude",
+          "meaning": "家伙；哥们",
+          "example": "He's a friendly dude."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 99000,
-      "endMs": 103000,
-      "en": "Changes in memory and senses vary from person to person.",
-      "zh": "记忆力和感官的变化因人而异。",
-      "note": "from one…to another 表示不同个体之间情况不同，不表示每个人都必然改变。",
+      "startMs": 182600,
+      "endMs": 187280,
+      "en": "because she begged Zeus to grant him immortality so they could spend eternity together.",
+      "zh": "因为她祈求宙斯赐他不死之身，好让两人永远在一起。",
+      "note": "beg ... to do 表示恳求，so 引出目的。",
       "vocabs": [
         {
-          "word": "vary from person to person",
-          "meaning": "因人而异",
-          "example": "First impressions vary from person to person."
+          "word": "immortality",
+          "meaning": "不死；永生",
+          "example": "Immortality is a common theme in mythology."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 103000,
-      "endMs": 106000,
-      "en": "Growing older is associated with a higher risk of some diseases.",
-      "zh": "年龄增长与某些疾病的较高风险有关。",
-      "note": "be associated with 区别于 causes；风险较高也不是个体一定会患病。",
+      "startMs": 188060,
+      "endMs": 191320,
+      "en": "But she forgot to specifically ask for eternal youth.",
+      "zh": "但她忘了明确请求永葆青春。",
+      "note": "specifically 表示明确、具体地；eternal youth 与 immortality 形成区别。",
       "vocabs": [
         {
-          "word": "is associated with a higher risk",
-          "meaning": "与较高风险有关",
-          "example": "The report explains why this factor is associated with a higher risk of delays."
+          "word": "eternal youth",
+          "meaning": "永葆青春",
+          "example": "The legend tells of a wish for eternal youth."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 106000,
-      "endMs": 109000,
-      "en": "Individual deaths usually have one or more specific medical causes.",
-      "zh": "具体到每个人，死亡通常有一个或多个明确的医学原因。",
-      "note": "one or more 给的是范围，不把复杂情况一律简化成单一原因。",
+      "startMs": 192000,
+      "endMs": 196080,
+      "en": "Tithonus was granted eternal life, but he kept aging, unable to die.",
+      "zh": "提托诺斯被赐予永生，却不断衰老，无法死去。",
+      "note": "was granted 为被动语态；unable to 表示不能做到。",
       "vocabs": [
         {
-          "word": "one or more specific medical causes",
-          "meaning": "一个或多个具体的医学原因",
-          "example": "A case summary can list one or more specific medical causes."
+          "word": "granted",
+          "meaning": "被授予",
+          "example": "She was granted permission to enter."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 109000,
-      "endMs": 112000,
-      "en": "In later life, some people become more vulnerable to stress or illness.",
-      "zh": "到了晚年，有些人会更容易受到身体压力或疾病的影响。",
-      "note": "vulnerable to 引出容易受到影响的因素；some 说明这不是对所有人的判断。",
+      "startMs": 196680,
+      "endMs": 202140,
+      "en": "After a few hundred years, he was reduced to the size of a grape, babbling on senselessly forever.",
+      "zh": "几百年后，他缩小到葡萄那么大，永远毫无意义地喋喋不休。",
+      "note": "be reduced to 表示降到或缩小到某状态；这一细节属于原片神话叙述。",
       "vocabs": [
         {
-          "word": "more vulnerable to stress or illness",
-          "meaning": "更容易受压力或疾病影响",
-          "example": "The study asks when people may be more vulnerable to stress or illness."
+          "word": "babbling",
+          "meaning": "含混地喋喋不休",
+          "example": "The baby was babbling happily."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 112000,
-      "endMs": 117000,
-      "en": "That pattern is common, not an inevitable description of every older person.",
-      "zh": "这种情况比较常见，但并不是每位老年人都必然如此。",
-      "note": "inevitable 指无法避免；这里的 not 阻止把群体常见现象当成个人命运。 世界卫生组织关于健康老龄化与功能能力：https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability",
+      "startMs": 203040,
+      "endMs": 207060,
+      "en": "Thousands of years ago, humans already feared never-ending old age.",
+      "zh": "几千年前，人类已经害怕永无止境的衰老。",
+      "note": "never-ending 是复合形容词，强调没有终点。",
       "vocabs": [
         {
-          "word": "not an inevitable description",
-          "meaning": "并非必然适用的描述",
-          "example": "An early setback is not an inevitable description of the rest of the project."
+          "word": "never-ending",
+          "meaning": "没完没了的",
+          "example": "It felt like a never-ending journey."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 117000,
-      "endMs": 119000,
-      "en": "Unnoticed by most of us,",
-      "zh": "我们大多数人没有留意到，",
-      "note": "句首分词结构补充背景；most of us 是大多数，而非所有人。",
+      "startMs": 207660,
+      "endMs": 212800,
+      "en": "But ending aging does not mean getting weaker and weaker. If you become too old, it's too late.",
+      "zh": "但终结衰老并不意味着变得越来越虚弱。如果已经太老，那就太迟了。",
+      "note": "does not mean 区分概念；后句是原片假设讨论，不代表老年患者无法治疗。",
       "vocabs": [
         {
-          "word": "Unnoticed by most of us",
-          "meaning": "没有被我们大多数人注意到",
-          "example": "Unnoticed by most of us, the library moved its catalogue online."
+          "word": "weaker and weaker",
+          "meaning": "越来越虚弱",
+          "example": "The signal grew weaker and weaker."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 119000,
-      "endMs": 123000,
-      "en": "the science of aging has progressed.",
-      "zh": "衰老研究这门科学已经取得了进展。",
-      "note": "aging 在此指衰老过程及其研究；has progressed 表示过去积累到现在的进展。",
+      "startMs": 213760,
+      "endMs": 217280,
+      "en": "A 90-year-old who stopped aging would die anyway after a few years.",
+      "zh": "一个90岁后停止衰老的人，无论如何几年后还是会死去。",
+      "note": "would 标示假设结论；这是作者的思想实验，不是具体个人预后。",
       "vocabs": [
         {
-          "word": "the science of aging",
-          "meaning": "衰老研究这门科学",
-          "example": "The lecture introduces the science of aging."
+          "word": "anyway",
+          "meaning": "无论如何",
+          "example": "I decided to go anyway."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 123000,
-      "endMs": 127000,
-      "en": "Researchers are studying many mechanisms that could affect healthy aging.",
-      "zh": "研究人员正在考察多种可能影响健康老龄化的机制。",
-      "note": "could 表示待研究的可能性；这里并未承诺某种方法有效。",
+      "startMs": 217740,
+      "endMs": 223520,
+      "en": "Too much damage has been done to his internal machinery. There are already too many surfaces for disease to attack.",
+      "zh": "他的内部机器已经遭受太多损伤，已经有太多地方可供疾病侵袭。",
+      "note": "internal machinery 以机械结构比喻人体系统，surfaces 比喻疾病可影响的部位。",
       "vocabs": [
         {
-          "word": "could affect healthy aging",
-          "meaning": "可能影响健康老龄化",
-          "example": "The article asks which factors could affect healthy aging."
+          "word": "internal",
+          "meaning": "内部的",
+          "example": "The device has an internal battery."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 127000,
-      "endMs": 129000,
-      "en": "Their findings are at different stages of testing.",
-      "zh": "相关发现还处在不同的检验阶段。",
-      "note": "at 标出所处阶段；发现某种现象并不等于已完成对人的验证。",
+      "startMs": 224320,
+      "endMs": 230920,
+      "en": "Instead, the concept of life extension promises to end diseases and with them the end of a fixed maximum age.",
+      "zh": "相反，延长寿命的理念展望的是终结疾病，以及随之终结一个固定的最高年龄。",
+      "note": "promises 在此表达作者展望，并非已有技术能保证实现；fixed 指固定的。",
       "vocabs": [
         {
-          "word": "at different stages of testing",
-          "meaning": "处在不同的检验阶段",
-          "example": "The designs are at different stages of testing."
+          "word": "concept",
+          "meaning": "概念",
+          "example": "The concept is easier to understand with examples."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 129000,
-      "endMs": 132000,
-      "en": "Some age-related processes can change in laboratory studies,",
-      "zh": "在实验室研究中，有些与年龄相关的过程可以发生变化，",
-      "note": "in 限定证据发生的环境；实验室观察与人体实际获益是不同层面的结论。",
+      "startMs": 231380,
+      "endMs": 233900,
+      "en": "We don't know how much we could prolong our lives.",
+      "zh": "我们不知道自己能把寿命延长多少。",
+      "note": "宾语从句以 how much 引导，在这里表达不确定性。",
       "vocabs": [
         {
-          "word": "in laboratory studies",
-          "meaning": "在实验室研究中",
-          "example": "The pattern has appeared in laboratory studies."
+          "word": "prolong",
+          "meaning": "延长",
+          "example": "The shelter helped prolong the equipment's life."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 132000,
-      "endMs": 136000,
-      "en": "but no existing intervention has been shown to stop human aging.",
-      "zh": "但现有干预措施里，还没有哪一种被证明能阻止人类衰老。",
-      "note": "has been shown to 是证据表述；前面的 no existing intervention 否定的是这个结论已经成立。",
+      "startMs": 234420,
+      "endMs": 243060,
+      "en": "We might make every human healthy to the currently accepted maximum age of around 120, or we might stop biological aging and disease indefinitely.",
+      "zh": "我们或许能让每个人一直健康到当时公认的最高寿命约120岁，也可能无限期地阻止生物衰老和疾病。",
+      "note": "might 表示可能的未来情况；120 是作者当时的通俗说法，设想不是医疗事实。",
       "vocabs": [
         {
-          "word": "has been shown to stop human aging",
-          "meaning": "已被证实能阻止人类衰老",
-          "example": "The review asks whether any intervention has been shown to stop human aging."
+          "word": "indefinitely",
+          "meaning": "无限期地",
+          "example": "The meeting cannot be postponed indefinitely."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 136000,
-      "endMs": 138000,
-      "en": "A companion video discusses selected research directions",
-      "zh": "另一部配套视频介绍了几个研究方向，",
-      "note": "selected 表示选讲而非完整罗列；research direction 是探索方向，不是治疗方案。",
+      "startMs": 243740,
+      "endMs": 249640,
+      "en": "Nobody knows at this point what's possible. Okay, but even if we could achieve that, should we?",
+      "zh": "目前没人知道什么是可能的。好吧，但就算我们能实现它，我们应该这样做吗？",
+      "note": "at this point 指现阶段，even if 引出让步假设。",
       "vocabs": [
         {
-          "word": "selected research directions",
-          "meaning": "选取的几个研究方向",
-          "example": "The workshop introduces selected research directions."
+          "word": "achieve",
+          "meaning": "实现",
+          "example": "It took years to achieve the goal."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 138000,
-      "endMs": 141000,
-      "en": "and the limits of the evidence.",
-      "zh": "也讲了现有证据有哪些局限。",
-      "note": "limits 指证据能支持到哪里，不是说所有相关证据都无价值。",
+      "startMs": 250320,
+      "endMs": 253880,
+      "en": "Well, life extension is really just another phrase for medicine.",
+      "zh": "嗯，延长寿命其实只是医学的另一种说法。",
+      "note": "another phrase for 在此为作者提出的观点，将寿命延长与医学目标联系。",
       "vocabs": [
         {
-          "word": "the limits of the evidence",
-          "meaning": "证据的局限",
-          "example": "The author carefully explains the limits of the evidence."
+          "word": "phrase",
+          "meaning": "措辞；说法",
+          "example": "The phrase has several meanings."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 141000,
-      "endMs": 145000,
-      "en": "But first, if we could, should we end aging?",
-      "zh": "不过，先问一句：就算我们能做到，应该终止衰老吗？",
-      "note": "could 后省略上文可以推知的动作；if 引出的只是思想实验。",
+      "startMs": 254380,
+      "endMs": 258060,
+      "en": "All the doctors are doing is trying to prolong life and minimize suffering.",
+      "zh": "医生们所做的就是努力延长生命并尽量减轻痛苦。",
+      "note": "minimize 指尽量减少；all ... is ... 是强调结构。",
       "vocabs": [
         {
-          "word": "if we could",
-          "meaning": "假如我们能做到",
-          "example": "If we could, should we keep the building open all night?"
+          "word": "minimize",
+          "meaning": "尽量减少",
+          "example": "The design aims to minimize waste."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 145000,
-      "endMs": 148000,
-      "en": "Is this a good idea?",
-      "zh": "这真是个好主意吗？",
-      "note": "这是抛给观众的判断问题，不等于影片已经作答。",
+      "startMs": 258560,
+      "endMs": 263000,
+      "en": "The vast majority of healthcare resources are spent on the consequences of aging.",
+      "zh": "绝大部分医疗资源都花在了衰老所带来的后果上。",
+      "note": "vast majority 表示绝大多数；原片为一般性医疗资源论述，各地结构不同。",
       "vocabs": [
         {
-          "word": "Is this a good idea?",
-          "meaning": "这是个好主意吗？",
-          "example": "Adding another stop would save time for some people, but is this a good idea?"
+          "word": "vast majority",
+          "meaning": "绝大多数",
+          "example": "The vast majority of respondents agreed."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 148000,
-      "endMs": 153000,
-      "en": "The end of aging or life extension makes many people uncomfortable.",
-      "zh": "终止衰老或延长寿命的想法，让不少人觉得不安。",
-      "note": "make 加宾语和形容词描述感受；many 不表示所有人都这样看。",
+      "startMs": 263860,
+      "endMs": 269940,
+      "en": "Nearly half of your lifetime healthcare costs will be spent during your senior years and another third during middle age.",
+      "zh": "你一生中近一半的医疗费用将花在老年时期，另有三分之一花在中年时期。",
+      "note": "senior years 指老年时期；比例是原片当年引用的估算，不是所有人的固定支出。",
       "vocabs": [
         {
-          "word": "makes many people uncomfortable",
-          "meaning": "让不少人感到不安",
-          "example": "The uncertainty makes many people uncomfortable."
+          "word": "healthcare costs",
+          "meaning": "医疗费用",
+          "example": "Healthcare costs vary across regions."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 153000,
-      "endMs": 155000,
-      "en": "We're born, we are young.",
-      "zh": "我们来到世上，度过年轻的岁月。",
-      "note": "一般现在时概括人生阶段，而不是在判断听众现在的年龄。",
+      "startMs": 270480,
+      "endMs": 276580,
+      "en": "We are actually already trying to prolong life with our current medicine, we're just doing it very inefficiently.",
+      "zh": "实际上，我们已经在用现有医学尝试延长生命，只是效率很低。",
+      "note": "inefficiently 是副词；效率评价属于作者论点，并非对个人治疗方案的判断。",
       "vocabs": [
         {
-          "word": "we are young",
-          "meaning": "我们年轻过；我们年少时",
-          "example": "When we are young, a year can feel very long."
+          "word": "inefficiently",
+          "meaning": "低效地",
+          "example": "The machine was operating inefficiently."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 155000,
-      "endMs": 157520,
-      "en": "become older, and then we die.",
-      "zh": "我们逐渐老去，最后走向死亡。",
-      "note": "and then 连接按时间先后发生的事；这条开头接上文，中文补出泛指的“我们”。",
+      "startMs": 277280,
+      "endMs": 285900,
+      "en": "Trying to stop aging from happening is not less natural than transplanting a heart, treating cancer with chemotherapy, using antibiotics or vaccines.",
+      "zh": "尝试阻止衰老的发生，并不比移植心脏、用化疗治疗癌症、使用抗生素或疫苗更不自然。",
+      "note": "not less natural than 表示并非更不自然；原句为论证自然性与医学干预的关系。",
       "vocabs": [
         {
-          "word": "and then we die",
-          "meaning": "然后我们死去；最后走向死亡",
-          "example": "We reach the end of the story, and then we turn back to the beginning."
+          "word": "transplanting",
+          "meaning": "移植",
+          "example": "Transplanting healthy tissue requires careful medical evaluation."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 157520,
-      "endMs": 160960,
-      "en": "Aging and death have been part of human life throughout history.",
-      "zh": "在整个人类历史中，衰老和死亡一直是人生的一部分。",
-      "note": "throughout 指覆盖一个时期的全过程，语气比 during 更强调延续。",
+      "startMs": 286560,
+      "endMs": 293020,
+      "en": "Nothing humans do nowadays is purely natural anymore and we enjoy the highest standard of living ever as a consequence of that.",
+      "zh": "现如今人类做的事情已不再是纯粹自然的，正因此我们享受着前所未有的最高生活水平。",
+      "note": "as a consequence 表示作为结果；原句是作者广义的文明进步论述。",
       "vocabs": [
         {
-          "word": "throughout history",
-          "meaning": "贯穿整个历史；从古至今",
-          "example": "People have told stories throughout history."
+          "word": "standard of living",
+          "meaning": "生活水平",
+          "example": "Better infrastructure can improve the standard of living."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 160960,
-      "endMs": 163519,
-      "en": "And getting old is a good thing, right?",
-      "zh": "而能活到老也是件好事，对吧？",
-      "note": "getting old 是动名词短语作主语；right? 是邀请听者认同的口语尾问。",
+      "startMs": 293980,
+      "endMs": 297860,
+      "en": "What we're doing right now is waiting until it's too late and the machine is failing.",
+      "zh": "我们现在所做的是一直等待，直到太晚、机器开始失灵。",
+      "note": "what 引导主语从句；machine 是人体比喻，不是建议推迟就医。",
       "vocabs": [
         {
-          "word": "getting old is a good thing",
-          "meaning": "变老是件好事；能活到老是好事",
-          "example": "The essay asks whether getting old is a good thing."
+          "word": "failing",
+          "meaning": "发生故障；衰退",
+          "example": "The old machine was failing."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 163519,
-      "endMs": 167240,
-      "en": "We celebrate the idea of living long enough to experience old age.",
-      "zh": "我们珍视能活得足够久、亲身经历晚年的想法。",
-      "note": "enough 放在副词 long 后；后面的 to experience 补充“活得够久去经历什么”。",
+      "startMs": 298440,
+      "endMs": 304760,
+      "en": "And then we use the vast majority of our resources trying to fix it as well as we can while it breaks down even further.",
+      "zh": "然后我们用绝大多数资源尽可能修复它，而它还在进一步损坏。",
+      "note": "breaks down 在机械比喻里指失灵；as well as we can 表竭尽所能。",
       "vocabs": [
         {
-          "word": "living long enough",
-          "meaning": "活得足够久",
-          "example": "She liked the idea of living long enough to see the garden mature."
+          "word": "breaks down",
+          "meaning": "失灵；崩溃",
+          "example": "The system sometimes breaks down under strain."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 167240,
-      "endMs": 169800,
-      "en": "We even call them the golden years.",
-      "zh": "我们甚至把这段时间叫作“黄金岁月”。",
-      "note": "这是一种带有积极色彩的晚年委婉说法，不表示所有人的晚年经历都一样。",
+      "startMs": 305340,
+      "endMs": 307940,
+      "en": "But life extension still feels hubristic.",
+      "zh": "但延长寿命仍让人觉得过于傲慢。",
+      "note": "hubristic 源自 hubris，指过度自负；在此表达对挑战自然界限的伦理疑虑。",
       "vocabs": [
         {
-          "word": "the golden years",
-          "meaning": "黄金岁月；人生晚年",
-          "example": "They pictured their golden years spent near the sea."
+          "word": "hubristic",
+          "meaning": "狂妄自大的",
+          "example": "The character's hubristic attitude led to mistakes."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 169800,
-      "endMs": 175620,
-      "en": "Wanting more years is not the same as wanting more years of frailty.",
-      "zh": "想多活几年，不等于想多过几年身体衰弱的日子。",
-      "note": "frailty 指身体脆弱或功能衰弱，这里和单纯延长寿命作区分，不是对老年人的一概评价。",
+      "startMs": 308660,
+      "endMs": 313720,
+      "en": "Most people assume that they will want to die once they reach a certain age, and this might still be true.",
+      "zh": "大多数人认为，自己到了一定年龄后会想迎接死亡，这或许仍然成立。",
+      "note": "assume 指认为或假设；原片是在讨论人对自然寿命的看法，不是对任何个人的建议。",
       "vocabs": [
         {
-          "word": "more years of frailty",
-          "meaning": "更多身体衰弱的岁月",
-          "example": "The essay distinguishes a longer lifespan from more years of frailty."
+          "word": "assume",
+          "meaning": "假定；认为",
+          "example": "Don't assume everyone has the same opinion."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 175620,
-      "endMs": 178559,
-      "en": "Think of the Greek myth of Tithonus, for example.",
-      "zh": "比如，可以想想希腊神话中的提托诺斯。",
-      "note": "myth 明确是传说，不是在讲已发生的历史病例；Think of 在此是“想想这个例子”。",
+      "startMs": 314460,
+      "endMs": 317640,
+      "en": "The idea of avoiding death entirely is off-putting for many.",
+      "zh": "对很多人而言，完全避免死亡的想法让人感到排斥。",
+      "note": "off-putting 表示使人不愿接受或不舒服。",
       "vocabs": [
         {
-          "word": "the Greek myth of Tithonus",
-          "meaning": "提托诺斯的希腊神话",
-          "example": "The lecture begins with the Greek myth of Tithonus."
+          "word": "off-putting",
+          "meaning": "令人反感的；让人退却的",
+          "example": "The harsh tone was off-putting."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 178559,
-      "endMs": 182839,
-      "en": "Tithonus was the lover of the goddess Eos, and probably an amazing dude, because",
-      "zh": "提托诺斯是曙光女神厄俄斯的恋人。照旁白的玩笑，他大概是个很棒的家伙，因为",
-      "note": "lover 在这个故事里指恋人；probably an amazing dude 是现代口语插进古代神话后的玩笑语气。",
+      "startMs": 318240,
+      "endMs": 322460,
+      "en": "The end of biological aging would not mean the end of death in any way.",
+      "zh": "生物衰老的终结绝不意味着死亡也将终结。",
+      "note": "in any way 在否定句中加强否定；作者区分停止衰老与绝对不死。",
       "vocabs": [
         {
-          "word": "the lover of the goddess Eos",
-          "meaning": "女神厄俄斯的恋人",
-          "example": "In the retelling, Tithonus is the lover of the goddess Eos."
+          "word": "biological",
+          "meaning": "生物学的",
+          "example": "The study explores biological processes."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 182839,
-      "endMs": 188039,
-      "en": "she begged Zeus to grant him immortality so they could spend eternity together.",
-      "zh": "厄俄斯恳求宙斯赐他永生，这样他们就能永远在一起。",
-      "note": "grant 可接人和事物两个宾语；immortality 指不死，不自动包括永葆青春。",
+      "startMs": 323800,
+      "endMs": 327980,
+      "en": "It's more like a summer evening when you were a kid and your mum called you inside.",
+      "zh": "这更像你小时候的一个夏日傍晚，妈妈喊你进屋。",
+      "note": "more like 是建立类比的表达；mum 是英式英语中的妈妈。",
       "vocabs": [
         {
-          "word": "to grant him immortality",
-          "meaning": "赐予他永生",
-          "example": "In the fable, the ruler promises to grant him immortality."
+          "word": "called you inside",
+          "meaning": "喊你进屋",
+          "example": "It was getting cold, so she called you inside."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 188039,
-      "endMs": 191960,
-      "en": "But she forgot to specifically ask for eternal youth.",
-      "zh": "但她忘了特意请求让他永葆青春。",
-      "note": "specifically 修饰 ask，表示明确指出所求的是青春；与上一条“永生”形成故事冲突。",
+      "startMs": 328240,
+      "endMs": 332860,
+      "en": "You just wanted to keep playing, have a little more fun during sunset before you went to sleep.",
+      "zh": "你只是想继续玩，睡觉之前再享受一会儿夕阳时的乐趣。",
+      "note": "keep doing 表继续做某事；这里以童年经历比喻健康寿命。",
       "vocabs": [
         {
-          "word": "specifically ask for eternal youth",
-          "meaning": "明确请求永葆青春",
-          "example": "The character forgets to specifically ask for eternal youth."
+          "word": "sunset",
+          "meaning": "日落",
+          "example": "We watched the sunset together."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 191960,
-      "endMs": 196920,
-      "en": "Tithonus was granted eternal life, but he kept aging, unable to die.",
-      "zh": "提托诺斯得到了永生，却仍不断衰老，而且无法死去。",
-      "note": "keep 加动名词表示过程持续；but 将得到了永生和仍会衰老并列对照。",
+      "startMs": 333240,
+      "endMs": 337820,
+      "en": "It's not about playing outside forever, just a little longer until we feel tired.",
+      "zh": "这不是要永远在外面玩，只是想再多玩一会儿，直到我们感到疲倦。",
+      "note": "not about ... 表真正重点不在于某事；比喻延长健康的生活时间。",
       "vocabs": [
         {
-          "word": "he kept aging",
-          "meaning": "他仍不断衰老",
-          "example": "In the myth, he kept aging even after his wish was granted."
+          "word": "a little longer",
+          "meaning": "再久一点",
+          "example": "Let's stay a little longer."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 196920,
-      "endMs": 200519,
-      "en": "After a few hundred years, he was reduced to the size of a grape,",
-      "zh": "几百年后，按这个神话的说法，他缩得只有一颗葡萄那么大，",
-      "note": "be reduced to 可表示降至某个状态或尺寸；这段夸张描写属于神话，并非生理过程。",
+      "startMs": 338420,
+      "endMs": 346760,
+      "en": "If you imagine a world without disease where you and your loved ones could live in good health for another 100 or 200 years, how would this change us?",
+      "zh": "如果你想象一个没有疾病的世界，你和所爱的人都能健康地再活100年或200年，这会怎样改变我们？",
+      "note": "if 与 would 组合为思想实验；这里并非现实寿命承诺。",
       "vocabs": [
         {
-          "word": "was reduced to the size of a grape",
-          "meaning": "缩小到一颗葡萄的大小",
-          "example": "In the fairy tale, the giant was reduced to the size of a grape."
+          "word": "in good health",
+          "meaning": "健康状况良好",
+          "example": "He returned home in good health."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 200519,
-      "endMs": 203159,
-      "en": "babbling on senselessly forever.",
-      "zh": "此后只能无休止地含混自语。",
-      "note": "babble 指含混或难以理解地说话，on 表示继续；此处是神话情节，并非对衰老者的整体评价。",
+      "startMs": 346760,
+      "endMs": 351120,
+      "en": "Would we take better care of our planet if we knew we would be around longer?",
+      "zh": "如果知道我们会活得更久，我们会更好地照顾自己的星球吗？",
+      "note": "be around 是口语，指仍然存在或健在；反问涉及长期责任。",
       "vocabs": [
         {
-          "word": "babbling on",
-          "meaning": "不停地含混说话；喋喋不休",
-          "example": "The stream kept babbling on beneath the bridge."
+          "word": "take better care",
+          "meaning": "更好地照顾",
+          "example": "We need to take better care of the garden."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 203159,
-      "endMs": 207600,
-      "en": "Thousands of years ago, humans already feared never ending old age.",
-      "zh": "这个故事说明，几千年前，人们就已经在想象并惧怕无休无止的衰老。",
-      "note": "never ending 描写持续无尽；这里由神话引出古人对长寿代价的想象，不是统计每个人都这样想。",
+      "startMs": 351440,
+      "endMs": 357000,
+      "en": "If we could work for 150 years, how much time would we spend figuring out what we're good at?",
+      "zh": "如果我们能工作150年，又会花多少时间去弄清自己擅长什么？",
+      "note": "spend time doing 表花时间做某事；figure out 指弄明白。",
       "vocabs": [
         {
-          "word": "never ending old age",
-          "meaning": "没有尽头的老年；无休止的衰老",
-          "example": "The fable explores the fear of never ending old age."
+          "word": "figuring out",
+          "meaning": "弄明白",
+          "example": "She enjoys figuring out difficult puzzles."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 207600,
-      "endMs": 210840,
-      "en": "The distinction matters: adding years is not the same as preserving health.",
-      "zh": "这一区别很重要：增加寿命，不等于维持健康。",
-      "note": "preserve 是保留现有状态，与增加年岁所说的时间变长不一样。",
+      "startMs": 357480,
+      "endMs": 359300,
+      "en": "How much more time would we spend learning?",
+      "zh": "我们又会多花多少时间学习呢？",
+      "note": "how much more time 强调额外时间，承接前面的假设问题。",
       "vocabs": [
         {
-          "word": "preserving health",
-          "meaning": "维持健康；保持原有健康状态",
-          "example": "The essay treats preserving health as a separate goal."
+          "word": "spend learning",
+          "meaning": "花时间学习",
+          "example": "How much time do you spend learning each week?"
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 210840,
-      "endMs": 213720,
-      "en": "Delaying new changes would not necessarily reverse conditions someone already has.",
-      "zh": "推迟新的变化，不一定能逆转已经存在的健康问题。",
-      "note": "not necessarily 是否定必然性，不是断言绝无可能；reverse 是扭转已经出现的变化，不同于 delay 推迟新变化。",
+      "startMs": 359740,
+      "endMs": 365840,
+      "en": "Would the intense feeling of pressure and stress many of us are feeling right now go away or get worse?",
+      "zh": "我们许多人现在感受到的强烈压力和紧张，会消失还是加剧？",
+      "note": "go away 表消失，get worse 表恶化；作者提出开放问题，没有预设结果。",
       "vocabs": [
         {
-          "word": "would not necessarily reverse",
-          "meaning": "未必会逆转；不一定能扭转",
-          "example": "Fixing the schedule would not necessarily reverse the earlier delays."
+          "word": "intense",
+          "meaning": "强烈的",
+          "example": "The debate became intense."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 213720,
-      "endMs": 217720,
-      "en": "Someone's outlook cannot be predicted from their age alone.",
-      "zh": "不能只凭一个人的年龄，就预测其今后的状况。",
-      "note": "alone 放在 age 后强调只凭年龄一个因素；outlook 指对未来状况的判断。",
+      "startMs": 367080,
+      "endMs": 375640,
+      "en": "So asking again, if you could choose how long to live right now, in good health and with your friends and family, what's your personal answer?",
+      "zh": "所以再次问你，如果你现在可以选择活多久，既保持健康，又有朋友和家人陪伴，那么你自己的答案是什么？",
+      "note": "personal answer 指个人选择；将健康、人际关系与寿命共同纳入思想实验。",
       "vocabs": [
         {
-          "word": "from their age alone",
-          "meaning": "只根据其年龄",
-          "example": "We cannot judge the runners' performance from their age alone."
+          "word": "personal answer",
+          "meaning": "个人答案",
+          "example": "Everyone may have a different personal answer."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 217720,
-      "endMs": 220480,
-      "en": "It depends on their existing health and the intervention, if any.",
-      "zh": "这还取决于其原来的健康状况，以及是否有干预、有何种干预。",
-      "note": "if any 以最简短的方式保留“也可能没有”这一情况，并不表示一定要采取干预。",
+      "startMs": 375640,
+      "endMs": 378900,
+      "en": "What would you like your future to look like?",
+      "zh": "你希望自己的未来是什么样子？",
+      "note": "would like ... to ... 礼貌地表达愿望。",
       "vocabs": [
         {
-          "word": "the intervention, if any",
-          "meaning": "干预措施，如果有的话",
-          "example": "The policy memo asks about the intervention, if any."
+          "word": "future",
+          "meaning": "未来",
+          "example": "What do you hope for your future?"
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 220480,
-      "endMs": 224280,
-      "en": "Stopping one process would not necessarily remove all other causes of illness.",
-      "zh": "停止某一个过程，并不一定会消除其他所有患病原因。",
-      "note": "all other 指除前述过程外的其他原因；not necessarily 限制可推断的结果。",
+      "startMs": 379780,
+      "endMs": 385100,
+      "en": "But maybe you're still unconvinced. Some nagging feeling remains.",
+      "zh": "但也许你仍然不信服，心里还有某种挥之不去的感觉。",
+      "note": "nagging 表持续令人烦恼或不安。",
       "vocabs": [
         {
-          "word": "all other causes of illness",
-          "meaning": "其他所有患病原因",
-          "example": "The review does not rule out all other causes of illness."
+          "word": "unconvinced",
+          "meaning": "不信服的",
+          "example": "She remained unconvinced by the argument."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 224280,
-      "endMs": 228359,
-      "en": "The goal of some research is to delay multiple age-related conditions,",
-      "zh": "有些研究的目标，是延缓多种与年龄相关的健康问题，",
-      "note": "delay 强调推迟出现，不等于消除；multiple 指不止一种。",
+      "startMs": 385700,
+      "endMs": 388720,
+      "en": "That is the Reaper whispering into your brain.",
+      "zh": "那就是死神在你的脑海里低语。",
+      "note": "Reaper 指死神意象；原片用拟人化的叙述引出配套视频。",
       "vocabs": [
         {
-          "word": "delay multiple age-related conditions",
-          "meaning": "延缓多种与年龄相关的健康问题",
-          "example": "The research overview describes efforts to delay multiple age-related conditions."
+          "word": "whispering",
+          "meaning": "低语",
+          "example": "Someone was whispering in the next room."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 228359,
-      "endMs": 231800,
-      "en": "not to guarantee the end of disease or a fixed lifespan limit.",
-      "zh": "而不是保证疾病会消失，或认定寿命有某个固定上限。",
-      "note": "fixed 表示固定不变；limit 指一个上限，而非已有记录的最大值。",
+      "startMs": 389100,
+      "endMs": 396420,
+      "en": "Watch my video to hear what he says and why you shouldn't listen. Your eternal future may depend on it.",
+      "zh": "看看我的视频，听听他说些什么，以及为什么你不该听信他。你永恒的未来也许取决于此。",
+      "note": "depend on 指取决于；这段是配套视频的戏剧化历史口播，不是现实医疗建议。",
       "vocabs": [
         {
-          "word": "a fixed lifespan limit",
-          "meaning": "固定的寿命上限",
-          "example": "The documentary asks whether there is a fixed lifespan limit."
+          "word": "depend on",
+          "meaning": "取决于",
+          "example": "The result may depend on the weather."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 231800,
-      "endMs": 234320,
-      "en": "We don't know how much we could prolong our lives.",
-      "zh": "我们不知道，人类的寿命能延长多少。",
-      "note": "how much 在这里问延长多少；could 保留结果的未知性。",
+      "startMs": 398220,
+      "endMs": 403640,
+      "en": "Go watch the other part over at CGP Grey's channel. And if you're not already subscribed, subscribe.",
+      "zh": "去 CGP Grey 的频道看看另一部分吧。如果你还没有订阅，就订阅吧。",
+      "note": "over at 引出另一地点或平台频道；保留原片历史片尾邀请。",
       "vocabs": [
         {
-          "word": "how much we could prolong our lives",
-          "meaning": "我们能把寿命延长多少",
-          "example": "The study does not establish how much we could prolong our lives."
+          "word": "subscribed",
+          "meaning": "已订阅",
+          "example": "I subscribed to the newsletter."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 234320,
-      "endMs": 239520,
-      "en": "The longest fully documented human lifespan is a little over 120 years,",
-      "zh": "有完整记录的人类最高寿命略超过 120 岁，",
-      "note": "a little over 表示比数字略多；记录反映已观察到的极端情况。纪录资料：https://www.guinnessworldrecords.com/world-records/oldest-person",
+      "startMs": 405920,
+      "endMs": 408040,
+      "en": "Thank you.",
+      "zh": "谢谢。",
+      "note": "片尾简短致谢，可用于正式或日常语境。",
       "vocabs": [
         {
-          "word": "a little over 120 years",
-          "meaning": "略超过 120 年",
-          "example": "The bridge served its community for a little over 120 years."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 239560,
-      "endMs": 243640,
-      "en": "but a record is not proof of a hard biological limit, or that aging can be stopped indefinitely.",
-      "zh": "但一项纪录既不能证明存在不可突破的生物学上限，也不能证明衰老能够无限期停止。",
-      "note": "hard 在这里是硬性、不可逾越，而非困难；前文的寿命纪录并不能确立这个上限。",
-      "vocabs": [
-        {
-          "word": "a hard biological limit",
-          "meaning": "不可突破的生物学上限",
-          "example": "The author distinguishes a record from a hard biological limit."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 243640,
-      "endMs": 246479,
-      "en": "What research can achieve remains unknown.",
-      "zh": "研究最终能做到哪一步，仍是未知数。",
-      "note": "remain 后接形容词 unknown，表示不确定状态持续到现在。",
-      "vocabs": [
-        {
-          "word": "remains unknown",
-          "meaning": "依然未知",
-          "example": "The date of the first performance remains unknown."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 246479,
-      "endMs": 250519,
-      "en": "OK, but even if we could achieve that, should we?",
-      "zh": "好，就算我们能做到，又该不该这么做呢？",
-      "note": "even if 假定一件事可行但不因此给出结论；should we 将讨论转向价值判断。",
-      "vocabs": [
-        {
-          "word": "even if we could achieve that",
-          "meaning": "即便我们能够做到那一点",
-          "example": "Even if we could achieve that, we would still need to reconsider the cost."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 250519,
-      "endMs": 254319,
-      "en": "One argument is that extending healthy life is consistent with many goals of medicine.",
-      "zh": "一种观点认为，延长健康寿命与医学的许多目标并不矛盾。",
-      "note": "consistent with 表示相符或不冲突；One argument 把说法归为一种论点。",
-      "vocabs": [
-        {
-          "word": "is consistent with",
-          "meaning": "与……一致",
-          "example": "The latest finding is consistent with the earlier observations."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 254319,
-      "endMs": 259000,
-      "en": "Medicine aims to prevent or treat illness, reduce suffering and help people function.",
-      "zh": "医学旨在预防或治疗疾病、减轻痛苦，并帮助人们维持正常功能。",
-      "note": "reduce 表示降低程度，并非消除；三个动词短语并列陈述目标。",
-      "vocabs": [
-        {
-          "word": "reduce suffering",
-          "meaning": "减轻痛苦",
-          "example": "The organization works to reduce suffering after disasters."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 259000,
-      "endMs": 263759,
-      "en": "Some health systems spend more per person on care at older ages.",
-      "zh": "在某些医疗体系中，较高年龄人群的人均医疗支出更高。",
-      "note": "per person 表示按人数平均；some 限定并非所有医疗体系都如此。",
-      "vocabs": [
-        {
-          "word": "spend more per person",
-          "meaning": "人均支出更多",
-          "example": "The smaller branch can spend more per person on training."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 263759,
-      "endMs": 268199,
-      "en": "The share depends on the country, what costs are counted",
-      "zh": "具体支出占比取决于国家、纳入了哪些费用，",
-      "note": "what 引导间接疑问，are counted 是被动，说明受统计口径影响。",
-      "vocabs": [
-        {
-          "word": "what costs are counted",
-          "meaning": "哪些费用被计入",
-          "example": "The figures change depending on what costs are counted."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 268200,
-      "endMs": 270960,
-      "en": "and the health and circumstances of the individual.",
-      "zh": "以及个人的健康与处境。",
-      "note": "circumstances 常用复数指具体条件；本条补齐上一条的并列因素。",
-      "vocabs": [
-        {
-          "word": "the health and circumstances of the individual",
-          "meaning": "个人的健康状况与处境",
-          "example": "The guide considers the health and circumstances of the individual."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 270960,
-      "endMs": 274640,
-      "en": "Medicine already aims to prevent disease and, where possible, to extend life.",
-      "zh": "医学本就试图预防疾病，并在可能的情况下延长寿命。",
-      "note": "where possible 是 where it is possible 的省略；给延长寿命加上可行性限定。",
-      "vocabs": [
-        {
-          "word": "where possible",
-          "meaning": "在可能的情况下",
-          "example": "The designers kept the original wood where possible."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 274640,
-      "endMs": 277240,
-      "en": "The question is what approaches can produce better outcomes.",
-      "zh": "问题在于，哪些做法能带来更好的结果。",
-      "note": "outcome 指行动后的可观察结果；better 表示比较，不单凭名称判断。",
-      "vocabs": [
-        {
-          "word": "produce better outcomes",
-          "meaning": "带来更好的结果",
-          "example": "The study asks which methods produce better outcomes."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 277240,
-      "endMs": 282000,
-      "en": "The video compares interventions against aging with established technologies,",
-      "zh": "影片将针对衰老的干预与已有的技术相比，",
-      "note": "compare A with B 意为把两者拿来比较；这里并非把两者的证据强度等同。",
-      "vocabs": [
-        {
-          "word": "with established technologies",
-          "meaning": "与成熟技术相比",
-          "example": "The report compares new proposals with established technologies."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 282000,
-      "endMs": 286480,
-      "en": "such as transplants, cancer treatment, antibiotics and vaccines.",
-      "zh": "包括器官移植、癌症治疗、抗生素和疫苗。",
-      "note": "such as 引出举例，不是穷举；transplant 可以指移植手术或被移植的组织器官。",
-      "vocabs": [
-        {
-          "word": "such as transplants",
-          "meaning": "例如移植",
-          "example": "The course examines major procedures such as transplants."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 286480,
-      "endMs": 289480,
-      "en": "Whether an intervention counts as natural does not show that it is safe, effective or ethical.",
-      "zh": "一项干预算不算天然，并不能说明它是否安全、有效或符合伦理。",
-      "note": "三个并列形容词表达不同评价维度；natural 不能替代其中任何一项。",
-      "vocabs": [
-        {
-          "word": "safe, effective or ethical",
-          "meaning": "安全、有效或符合伦理",
-          "example": "The panel assessed whether the approach was safe, effective or ethical."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 289480,
-      "endMs": 293879,
-      "en": "Those questions require evidence and consideration of trade-offs.",
-      "zh": "这些问题需要证据，也需要权衡各种利弊。",
-      "note": "trade-off 指获得某项好处时可能要付出另一项代价；consideration 强调判断需要考量。",
-      "vocabs": [
-        {
-          "word": "consideration of trade-offs",
-          "meaning": "权衡各种利弊",
-          "example": "The final decision required consideration of trade-offs."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 293919,
-      "endMs": 298719,
-      "en": "Many treatments address an illness after symptoms appear,",
-      "zh": "许多治疗是在症状出现后应对疾病，",
-      "note": "after 引出时间；many 不等于全部，下一条补充预防和早期干预。",
-      "vocabs": [
-        {
-          "word": "after symptoms appear",
-          "meaning": "在症状出现后",
-          "example": "The survey asks when people first seek help after symptoms appear."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 298719,
-      "endMs": 303000,
-      "en": "but modern health care also includes prevention and early intervention.",
-      "zh": "但现代医疗也包括预防和早期干预。",
-      "note": "prevention 侧重防止发生，early intervention 则侧重尽早采取行动；此处只说明医疗范围。",
-      "vocabs": [
-        {
-          "word": "prevention and early intervention",
-          "meaning": "预防和早期干预",
-          "example": "The public-health course introduces prevention and early intervention."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 303097,
-      "endMs": 305097,
-      "en": "The video asks whether more could be done to address age-related changes earlier.",
-      "zh": "影片问道：能不能做得更多，在更早的时候应对与年龄相关的变化？",
-      "note": "whether 引出间接问句；could be done 用被动语态询问可能性，不指定行动者。",
-      "vocabs": [
-        {
-          "word": "whether more could be done",
-          "meaning": "是否可以做得更多",
-          "example": "We asked whether more could be done to make the library quieter."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 305097,
-      "endMs": 308097,
-      "en": "Yet some people see an effort to extend life as overreaching.",
-      "zh": "不过，有些人认为，试图延长寿命有些越界。",
-      "note": "see A as B 表示“把 A 看作 B”；overreaching 指做法超出了某人认为合理的范围。",
-      "vocabs": [
-        {
-          "word": "see an effort to extend life as overreaching",
-          "meaning": "认为延长寿命的努力有些越界",
-          "example": "Some board members see the proposal as overreaching."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 308097,
-      "endMs": 312097,
-      "en": "Preferences about how long to live can differ and can change over time.",
-      "zh": "人们希望活多久，答案各不相同，也可能随时间改变。",
-      "note": "over time 指经过一段时间，强调逐渐变化而非某个具体时点。",
-      "vocabs": [
-        {
-          "word": "change over time",
-          "meaning": "随时间改变",
-          "example": "Our reading habits change over time."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 312097,
-      "endMs": 314097,
-      "en": "There is no single answer that applies to everyone.",
-      "zh": "没有一个适合所有人的答案。",
-      "note": "apply to 表示规则或说法适用于谁，不是 apply for 所表达的“申请”。",
-      "vocabs": [
-        {
-          "word": "applies to everyone",
-          "meaning": "适用于所有人",
-          "example": "The same deadline applies to everyone in the class."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 314097,
-      "endMs": 318097,
-      "en": "The idea of living indefinitely does not appeal to everyone.",
-      "zh": "并不是每个人都向往无限期地活下去。",
-      "note": "appeal to 指“吸引”；does not appeal to everyone 并不是说没有人喜欢。",
-      "vocabs": [
-        {
-          "word": "appeal to everyone",
-          "meaning": "对所有人都有吸引力",
-          "example": "The bright color won't appeal to everyone."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 318097,
-      "endMs": 323097,
-      "en": "Even in this thought experiment, ending biological aging would not mean ending all causes of death.",
-      "zh": "即使在这个思想实验中，终止生理衰老也不等于消除所有死因。",
-      "note": "would 在设想中讨论假定结果；not mean 否定的是两种结果之间的等同。",
-      "vocabs": [
-        {
-          "word": "would not mean",
-          "meaning": "并不意味着",
-          "example": "Finishing the draft would not mean the report was ready to send."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 323097,
-      "endMs": 326097,
-      "en": "It's more like a summer evening when you were a kid",
-      "zh": "这更像小时候某个夏日的傍晚，",
-      "note": "more like 用更贴近的情景帮助对方理解抽象的想法。",
-      "vocabs": [
-        {
-          "word": "more like",
-          "meaning": "更像……",
-          "example": "The room felt more like a studio than an office."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 326097,
-      "endMs": 328097,
-      "en": "and your mum called you inside.",
-      "zh": "妈妈喊你进屋。",
-      "note": "call 后接人和表示方向的 inside，指喊某人进去，不是打电话。",
-      "vocabs": [
-        {
-          "word": "called you inside",
-          "meaning": "喊你进屋",
-          "example": "When dinner was ready, my aunt called us inside."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 328097,
-      "endMs": 330097,
-      "en": "You just wanted to keep playing,",
-      "zh": "你只想接着玩，",
-      "note": "keep 接动词 -ing 形式表示继续正在做的事。",
-      "vocabs": [
-        {
-          "word": "keep playing",
-          "meaning": "继续玩",
-          "example": "We kept walking until we reached the station."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 330097,
-      "endMs": 333097,
-      "en": "and have a little more fun during sunset before you went to sleep.",
-      "zh": "趁着日落，在睡觉前再开心一会儿。",
-      "note": "a little 修饰 more，表示只再多一些，不是大幅增加。",
-      "vocabs": [
-        {
-          "word": "a little more fun",
-          "meaning": "再多一点乐趣",
-          "example": "The team added a quiz for a little more fun."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 333097,
-      "endMs": 335097,
-      "en": "It's not about playing outside forever,",
-      "zh": "不是说要永远在外面玩，",
-      "note": "about 后接动词的 -ing 形式，这个句式先排除容易误解的重点。",
-      "vocabs": [
-        {
-          "word": "It's not about",
-          "meaning": "重点不在于……",
-          "example": "It's not about finishing first; it's about finishing together."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 335097,
-      "endMs": 338097,
-      "en": "just a little longer until we feel tired.",
-      "zh": "只是想再玩一小会儿，直到我们觉得累了为止。",
-      "note": "longer 比较的是持续时间，just 把差距缩小到“一点点”。",
-      "vocabs": [
-        {
-          "word": "just a little longer",
-          "meaning": "只再多一小会儿",
-          "example": "Could we stay at the park just a little longer?"
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 338097,
-      "endMs": 340097,
-      "en": "[Hypothetical] Imagine people could stay in relatively good health",
-      "zh": "【假设】想象一下，假如人们能保持相对良好的健康状态，",
-      "note": "relatively 限定 good，意思是“相对不错”，并不是完美健康的保证。",
-      "vocabs": [
-        {
-          "word": "in relatively good health",
-          "meaning": "健康状态相对良好",
-          "example": "The survey asks whether residents consider themselves to be in relatively good health."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 340097,
-      "endMs": 343097,
-      "en": "and have much longer lives alongside people they love.",
-      "zh": "还能与自己所爱的人相伴，活得更久。",
-      "note": "alongside 可指物理上的并排，也可以像这里一样指彼此陪伴。",
-      "vocabs": [
-        {
-          "word": "alongside people they love",
-          "meaning": "与所爱的人相伴",
-          "example": "She was glad to study alongside people she trusted."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 343097,
-      "endMs": 345097,
-      "en": "Imagine another 100 or 200 years. This is speculation, not a forecast.",
-      "zh": "想象再多活一两百年。这只是假设，不是预测。",
-      "note": "not 在并列名词之间构成对比，区分设想和对未来结果的预测。",
-      "vocabs": [
-        {
-          "word": "speculation, not a forecast",
-          "meaning": "是推测，而不是预测",
-          "example": "Those sales numbers are speculation, not a forecast."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 345097,
-      "endMs": 347097,
-      "en": "how would this change us?",
-      "zh": "这会给我们带来什么变化？",
-      "note": "这里的 this 承接此前设想，would 表明问题是在追问假定的后果。",
-      "vocabs": [
-        {
-          "word": "how would this change us",
-          "meaning": "这会怎样改变我们",
-          "example": "If remote work became standard, how would this change us?"
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 347097,
-      "endMs": 349097,
-      "en": "Would we take better care of our planet",
-      "zh": "我们会不会更爱护我们的地球，",
-      "note": "take care of 是固定搭配，better 放在 care 前表示照料得更好。",
-      "vocabs": [
-        {
-          "word": "take better care of",
-          "meaning": "更好地照料；更爱护",
-          "example": "We need to take better care of the tools we share."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 349097,
-      "endMs": 351097,
-      "en": "if we knew we would be around longer?",
-      "zh": "如果我们知道自己会在世更久？",
-      "note": "be around 是口语；结合讨论寿命的语境，表示继续活着，而不是继续待在附近。",
-      "vocabs": [
-        {
-          "word": "be around longer",
-          "meaning": "继续在世更久；待得更久",
-          "example": "I won't be around longer than an hour, so let's talk now."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 351097,
-      "endMs": 354097,
-      "en": "If working lives could span 150 years in this imagined world,",
-      "zh": "如果在这个设想的世界里，职业生涯可以持续一百五十年，",
-      "note": "span 可以直接接时长；could 和 imagined world 限定这是设想，不是预测。",
-      "vocabs": [
-        {
-          "word": "working lives could span",
-          "meaning": "职业生涯可能横跨……",
-          "example": "Careers in this novel could span several centuries."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 354097,
-      "endMs": 357097,
-      "en": "how much time would we spend figuring out what we're good at?",
-      "zh": "我们会花多少时间去弄清自己擅长什么？",
-      "note": "spend time 后接 -ing；what we're good at 用间接问句的语序。",
-      "vocabs": [
-        {
-          "word": "figuring out what we're good at",
-          "meaning": "弄清自己擅长什么",
-          "example": "She spent the summer figuring out what she was good at."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 357097,
-      "endMs": 360097,
-      "en": "How much more time would we spend learning?",
-      "zh": "我们又会多花多少时间学习？",
-      "note": "how much 与不可数的 time 连用；more 是和原先所花的时间作比较。",
-      "vocabs": [
-        {
-          "word": "How much more time",
-          "meaning": "还要多多少时间",
-          "example": "How much more time do you need to finish the sketch?"
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 360097,
-      "endMs": 362097,
-      "en": "Would the intense feeling of pressure and stress",
-      "zh": "那么，这种强烈的紧迫感和压力，",
-      "note": "intense 说明感受程度很强，不等于某种疾病或诊断。",
-      "vocabs": [
-        {
-          "word": "the intense feeling",
-          "meaning": "强烈的感受",
-          "example": "The intense feeling of relief surprised him."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 362097,
-      "endMs": 366097,
-      "en": "many of us are feeling right now go away or get worse?",
-      "zh": "也就是许多人此刻感受到的，会消失，还是会加重？",
-      "note": "go away 描述问题不再存在，get worse 用 get 加比较级表示变得更糟。",
-      "vocabs": [
-        {
-          "word": "go away or get worse",
-          "meaning": "消失，还是加重",
-          "example": "Will the noise go away or get worse when the bus moves?"
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 367097,
-      "endMs": 369097,
-      "en": "So, asking again,",
-      "zh": "所以，还是再问一次：",
-      "note": "asking again 用 -ing 短语引出说话者要重新提出的问题。",
-      "vocabs": [
-        {
-          "word": "asking again",
-          "meaning": "再问一次",
-          "example": "Before asking again, check whether she has already replied."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 369097,
-      "endMs": 371097,
-      "en": "if you could choose how long to live right now,",
-      "zh": "如果现在就能选择自己活多久，",
-      "note": "how long to live 是“疑问词＋不定式”，整体充当 choose 的宾语。",
-      "vocabs": [
-        {
-          "word": "choose how long to live",
-          "meaning": "选择活多久",
-          "example": "We can choose how long to stay at each stop."
-        }
-      ]
-    },
-    {
-      "id": 115,
-      "startMs": 371097,
-      "endMs": 374097,
-      "en": "in good health and with your friends and family,",
-      "zh": "并且身体健康，能和亲友相伴，",
-      "note": "in good health 描述状态；后面的 with 进一步补充设想中的陪伴条件。",
-      "vocabs": [
-        {
-          "word": "in good health",
-          "meaning": "身体健康",
-          "example": "The hikers returned from the trip in good health."
-        }
-      ]
-    },
-    {
-      "id": 116,
-      "startMs": 374097,
-      "endMs": 376097,
-      "en": "what's your personal answer?",
-      "zh": "你自己的答案是什么？",
-      "note": "personal 强调回答取决于各自的想法，不期待人人得出同一个结论。",
-      "vocabs": [
-        {
-          "word": "your personal answer",
-          "meaning": "你个人的答案",
-          "example": "Write down your personal answer before reading the group's responses."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 376097,
-      "endMs": 379097,
-      "en": "What would you like your future to look like?",
-      "zh": "你希望自己的未来是什么样子？",
-      "note": "look like 在这里指整体呈现的样子，不只指外表；问句用 what 来询问具体内容。",
-      "vocabs": [
-        {
-          "word": "your future to look like",
-          "meaning": "你的未来呈现的样子",
-          "example": "What would you like your first week to look like?"
-        }
-      ]
-    },
-    {
-      "id": 118,
-      "startMs": 380097,
-      "endMs": 382097,
-      "en": "But maybe you're still unconvinced.",
-      "zh": "但也许你还是没有被说服。",
-      "note": "still 表示原先的疑虑持续；unconvinced 是人的状态，不表示事情本身难以令人相信。",
-      "vocabs": [
-        {
-          "word": "still unconvinced",
-          "meaning": "仍不信服的",
-          "example": "After the second rehearsal, he was still unconvinced that the ending worked."
-        }
-      ]
-    },
-    {
-      "id": 119,
-      "startMs": 382097,
-      "endMs": 385097,
-      "en": "Some nagging feeling remains.",
-      "zh": "心里仍有一点挥之不去的疑虑。",
-      "note": "nagging 作形容词时常修饰 worry、doubt 或 feeling，表示反复冒出来。",
-      "vocabs": [
-        {
-          "word": "nagging feeling",
-          "meaning": "挥之不去的感觉",
-          "example": "I had a nagging feeling that I had left something in the taxi."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 385097,
-      "endMs": 388097,
-      "en": "The closing uses the Grim Reaper as a metaphor for that doubt.",
-      "zh": "片尾用死神的形象来比喻这种疑虑。",
-      "note": "use A as a metaphor for B 表示用具体形象来表达别的含义，不是说两者真的相同。",
-      "vocabs": [
-        {
-          "word": "as a metaphor for",
-          "meaning": "作为……的比喻",
-          "example": "The author uses a locked door as a metaphor for missed chances."
-        }
-      ]
-    },
-    {
-      "id": 121,
-      "startMs": 388097,
-      "endMs": 391097,
-      "en": "A guest narrator introduced a companion video",
-      "zh": "一位客座旁白介绍了另一部姊妹视频，",
-      "note": "companion 作定语，表示和另一作品相互补充，不一定是续集。",
-      "vocabs": [
-        {
-          "word": "a companion video",
-          "meaning": "一部配套视频",
-          "example": "The museum made a companion video for the exhibition."
-        }
-      ]
-    },
-    {
-      "id": 122,
-      "startMs": 391097,
-      "endMs": 393097,
-      "en": "with a different take on those reservations.",
-      "zh": "它从不同的角度来看待这些顾虑。",
-      "note": "take 在这里是名词，表示解读或看法，后用 on 引出所讨论的事情。",
-      "vocabs": [
-        {
-          "word": "a different take on",
-          "meaning": "对……的不同看法",
-          "example": "Her review offered a different take on the ending."
-        }
-      ]
-    },
-    {
-      "id": 123,
-      "startMs": 393097,
-      "endMs": 396097,
-      "en": "That was the original video's closing invitation.",
-      "zh": "这就是原片结尾发出的邀请。",
-      "note": "closing 作定语指处在结尾，用在 invitation 前强调邀请出现在原片末尾。",
-      "vocabs": [
-        {
-          "word": "closing invitation",
-          "meaning": "结尾发出的邀请",
-          "example": "The host's closing invitation was to share ideas for the next meeting."
+          "word": "thank you",
+          "meaning": "谢谢你",
+          "example": "Thank you for your help."
         }
       ]
     }
