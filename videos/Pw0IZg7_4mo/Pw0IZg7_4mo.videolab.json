@@ -7,9 +7,9 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3000,
+      "endMs": 2620,
       "en": "The moons of Mars explained.",
-      "zh": "【科学整理】火星的卫星是怎么回事？",
+      "zh": "火星的卫星详解。",
       "note": "explained 在标题中可以省略 are，表示接下来会介绍这个题目。",
       "vocabs": [
         {
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 3000,
-      "endMs": 7000,
+      "startMs": 3700,
+      "endMs": 6680,
       "en": "Mars has two moons, Phobos and Deimos.",
       "zh": "火星有两颗卫星：火卫一和火卫二。",
       "note": "这是两颗卫星的专名，首字母大写；顺序与中文的一、二对应。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 7000,
-      "endMs": 9000,
+      "startMs": 7500,
+      "endMs": 9020,
       "en": "They are really tiny.",
       "zh": "它们真的很小。",
       "note": "really 是口语强调；tiny 此处没有直接给出尺寸。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 9000,
-      "endMs": 11000,
+      "startMs": 9800,
+      "endMs": 10400,
       "en": "How tiny?",
       "zh": "有多小？",
       "note": "口语里可只保留 how 加形容词，省去前文已知的主语和谓语。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 11000,
-      "endMs": 15000,
+      "startMs": 11240,
+      "endMs": 14380,
       "en": "Compared to Mars or our own moon, pretty tiny.",
       "zh": "跟火星或地球的月球比，确实很小。",
       "note": "Compared to 引出参照物；pretty 在这里是「相当」，不是「漂亮」。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 15000,
-      "endMs": 19000,
+      "startMs": 15520,
+      "endMs": 17880,
       "en": "Although tiny is a matter of opinion.",
       "zh": "不过，小不小也看你怎么比。",
       "note": "a matter of 指取决于某种标准；这里以轻松语气强调大小描述需要参照。",
@@ -96,256 +96,256 @@
     },
     {
       "id": 7,
-      "startMs": 19000,
-      "endMs": 24000,
-      "en": "The film uses small countries as a rough comparison for their surface areas.",
-      "zh": "本片拿一些小国的面积做参照，粗略说明这两颗卫星的表面积。",
-      "note": "rough 表示近似类比；这里比较的是表面积，不是直径或质量。",
+      "startMs": 19160,
+      "endMs": 23980,
+      "en": "Their surface areas are close to some of the smallest states on Earth, like Luxembourg and Malta.",
+      "zh": "它们的表面积接近地球上一些最小的国家，比如卢森堡和马耳他。",
+      "note": "用地球小国作为粗略的表面积类比，不是精确测量。",
       "vocabs": [
         {
-          "word": "a rough comparison",
-          "meaning": "粗略的比较",
-          "example": "The diagram offers a rough comparison rather than a precise measurement."
+          "word": "close to",
+          "meaning": "接近",
+          "example": "The area is close to that of a small town."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 24000,
-      "endMs": 28000,
-      "en": "Both moons have irregular shapes,",
-      "zh": "两颗卫星都是不规则形状，",
-      "note": "both 限定恰好两者；irregular 描述形状并非近似圆球。",
+      "startMs": 24860,
+      "endMs": 27780,
+      "en": "Although Phobos and Deimos are in no way lightweight,",
+      "zh": "虽然火卫一和火卫二绝非轻量级，",
+      "note": "in no way 是强烈否定。lightweight 此处形容质量不小。",
       "vocabs": [
         {
-          "word": "Both moons have irregular shapes",
-          "meaning": "两颗卫星的形状都不规则",
-          "example": "The caption explains why both moons have irregular shapes."
+          "word": "in no way lightweight",
+          "meaning": "绝非轻量级",
+          "example": "The device is in no way lightweight."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 28000,
-      "endMs": 33000,
-      "en": "and their own gravity is too weak to pull them into nearly round forms.",
-      "zh": "自身的引力不足以让它们接近球形。",
-      "note": "too … to … 表示程度不足以产生结果；nearly 表示大致而非完美。",
+      "startMs": 28340,
+      "endMs": 32780,
+      "en": "in reality their gravitational pull isn't even strong enough to bring them into spherical form.",
+      "zh": "但实际上，它们自身的引力甚至不足以把它们变成球形。",
+      "note": "enough to 表足够达到结果。",
       "vocabs": [
         {
-          "word": "too weak to pull them into nearly round forms",
-          "meaning": "弱到不足以让它们变得近圆",
-          "example": "In the model, gravity is too weak to pull them into nearly round forms."
+          "word": "strong enough to",
+          "meaning": "强到足以……",
+          "example": "Gravity is not strong enough to make it round."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 33000,
-      "endMs": 37000,
-      "en": "That gives them a resemblance to lumpy potatoes.",
-      "zh": "所以它们看起来有点像凹凸不平的土豆。",
-      "note": "resemblance to 表示外观相似；这里是俏皮比喻，不是成分说明。",
+      "startMs": 33320,
+      "endMs": 36080,
+      "en": "So they look more like huge potatoes than moons.",
+      "zh": "所以它们看起来更像巨大的土豆，而不是卫星。",
+      "note": "俏皮的外形比喻，不是成分。",
       "vocabs": [
         {
-          "word": "a resemblance to lumpy potatoes",
-          "meaning": "和凹凸不平的土豆相似",
-          "example": "The props have a resemblance to lumpy potatoes."
+          "word": "more like … than …",
+          "meaning": "更像……而非……",
+          "example": "It looks more like a potato than a sphere."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 37000,
-      "endMs": 42000,
-      "en": "One hypothesis is that they were asteroids captured by Mars.",
-      "zh": "一种假说认为，它们原本是被火星捕获的小行星。",
-      "note": "captured by 作后置修饰；One hypothesis 表明并非已确认的起源。参见 NASA 火卫研究任务说明：https://science.nasa.gov/directorates/smd/planetary-science-division/nasa-to-help-unlock-mysteries-of-mars-moons-in-upcoming-mission/。",
+      "startMs": 37010,
+      "endMs": 41860,
+      "en": "The most popular theory of their origin is that they were once part of the asteroid belt",
+      "zh": "关于它们起源最流行的理论是，它们曾经属于小行星带，",
+      "note": "这反映原片发布时的说法。捕获小行星和大型撞击后物质成卫星均是研究中的假说；参见 NASA 火卫研究任务说明：https://science.nasa.gov/directorates/smd/planetary-science-division/nasa-to-help-unlock-mysteries-of-mars-moons-in-upcoming-mission/。",
       "vocabs": [
         {
-          "word": "asteroids captured by Mars",
-          "meaning": "被火星捕获的小行星",
-          "example": "The exhibit asks whether the moons could be asteroids captured by Mars."
+          "word": "the most popular theory of their origin",
+          "meaning": "关于其起源最流行的理论",
+          "example": "There is more than one theory of their origin."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 42000,
-      "endMs": 46000,
-      "en": "Another is that they formed from material thrown into orbit by a large impact.",
-      "zh": "另一种假说认为，一次大型撞击把物质送入轨道，它们由这些物质形成。",
-      "note": "Another 回指另一种假说；thrown into orbit 后置修饰 material，不表示这一过程已观测到。",
+      "startMs": 41860,
+      "endMs": 45400,
+      "en": "until Jupiter's massive gravity kicked them out of it,",
+      "zh": "直到木星巨大的引力把它们踢了出去，",
+      "note": "这里拟人化描述轨道改变，是假说而非直接观测。",
       "vocabs": [
         {
-          "word": "formed from material thrown into orbit",
-          "meaning": "由被抛入轨道的物质形成",
-          "example": "The lesson considers whether the moons formed from material thrown into orbit."
+          "word": "kick them out of",
+          "meaning": "把它们踢出……",
+          "example": "Gravity may kick an object out of orbit."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 46000,
-      "endMs": 49000,
-      "en": "Their origin is still being studied.",
-      "zh": "这两颗卫星的起源仍在研究之中。",
-      "note": "is being studied 是现在进行时的被动语态；still 说明问题至今仍在研究。",
+      "startMs": 45760,
+      "endMs": 47480,
+      "en": "so Mars could catch them.",
+      "zh": "这样火星就能捕获它们。",
+      "note": "catch 在天文学里指引力捕获。",
       "vocabs": [
         {
-          "word": "is still being studied",
-          "meaning": "仍在研究之中",
-          "example": "The cause of the unusual sound is still being studied."
+          "word": "could catch them",
+          "meaning": "能够捕获它们",
+          "example": "A planet might catch a passing object."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 49000,
-      "endMs": 56000,
-      "en": "Phobos orbits closer to Mars and completes a circuit in less than eight hours.",
-      "zh": "火卫一离火星更近，绕行一周不到八小时。",
-      "note": "circuit 在此指绕行一整圈；less than 给出上限，不是精确周期。",
+      "startMs": 49580,
+      "endMs": 56040,
+      "en": "Phobos orbits Mars at an average distance of 9,400 kilometers once every seven and a half hours.",
+      "zh": "火卫一以平均 9400 公里的距离绕火星运行，每七个半小时绕行一周。",
+      "note": "距离以火星中心为参照；原片数值是近似。",
       "vocabs": [
         {
-          "word": "completes a circuit",
-          "meaning": "绕行一周",
-          "example": "The tram completes a circuit before returning to the station."
+          "word": "once every seven and a half hours",
+          "meaning": "每七个半小时一次",
+          "example": "The alarm repeats once every seven and a half hours."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 56000,
-      "endMs": 61000,
-      "en": "Tidal interactions are gradually moving Phobos closer to Mars.",
-      "zh": "潮汐相互作用正让火卫一逐渐向火星靠近。",
-      "note": "closer to 说明距离在缩小；NASA 的火卫一资料也区分了当前的缓慢靠近和长期可能结局。",
+      "startMs": 56610,
+      "endMs": 61040,
+      "en": "It's on a collision course and gets two meters close to Mars every year.",
+      "zh": "它正处于碰撞轨道上，每年都会向火星靠近两米。",
+      "note": "原音用 gets two meters close，通常说 gets two meters closer。原片的每年两米不准确；NASA 火卫一资料给出约每百年 1.8 米靠近。 https://science.nasa.gov/mars/moons/phobos/",
       "vocabs": [
         {
-          "word": "gradually moving Phobos closer to Mars",
-          "meaning": "让火卫一逐渐靠近火星",
-          "example": "The diagram illustrates the tidal process gradually moving Phobos closer to Mars."
+          "word": "on a collision course",
+          "meaning": "处于碰撞路径上",
+          "example": "The two objects are on a collision course."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 61000,
-      "endMs": 67000,
-      "en": "Over tens of millions of years, it may break up",
-      "zh": "经过数千万年，火卫一可能会瓦解，",
-      "note": "over 指时间跨度，tens of millions 是约略量级；may 说明并非确定会瓦解。",
+      "startMs": 61520,
+      "endMs": 67280,
+      "en": "In 50 to 100 million years, it will either be ripped to pieces by Mars's gravity",
+      "zh": "在 5000 万至 1 亿年后，它要么被火星的引力撕成碎片，",
+      "note": "引力造成的潮汐应力，结局依赖轨道和内部结构；远期推算非近期事件。",
       "vocabs": [
         {
-          "word": "Over tens of millions of years",
-          "meaning": "在数千万年的时间里",
-          "example": "Over tens of millions of years, the landscape changed dramatically."
+          "word": "be ripped to pieces",
+          "meaning": "被撕成碎片",
+          "example": "Tidal forces can rip a small body to pieces."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 67000,
-      "endMs": 72000,
-      "en": "and form a ring, or eventually collide with the planet.",
-      "zh": "形成行星环，也可能最终与火星相撞。",
-      "note": "or 引出另一种可能结局；eventually 表示经过一段很长的演化，并不意味着事件即将发生。",
+      "startMs": 67280,
+      "endMs": 72440,
+      "en": "and be transformed into a beautiful ring, or it will crash into Mars.",
+      "zh": "变成美丽的行星环，要么撞上火星。",
+      "note": "or 表两种可能；不是保证哪一个结局。",
       "vocabs": [
         {
-          "word": "or eventually collide with the planet",
-          "meaning": "或者最终与这颗行星相撞",
-          "example": "The simulation compares whether an object might pass by or eventually collide with the planet."
+          "word": "be transformed into",
+          "meaning": "被转化为",
+          "example": "The material could be transformed into a ring."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 72000,
-      "endMs": 76000,
-      "en": "The outcome depends on how the orbit evolves and how the moon is held together.",
-      "zh": "结果取决于轨道怎样演化，以及这颗卫星如何维持自身结构。",
-      "note": "how 从句说明 depends on 的一个条件，and 后接另一个因素，两者都可能影响结局。",
+      "startMs": 72960,
+      "endMs": 76500,
+      "en": "The energy released in this collision would kill everything on the small planet.",
+      "zh": "这次碰撞释放的能量会消灭这颗小小的行星上的一切生物。",
+      "note": "原片描述假想的遥远未来碰撞，并非具体灾害预测或损害定量结论。",
       "vocabs": [
         {
-          "word": "how the orbit evolves",
-          "meaning": "轨道如何演化",
-          "example": "The model compares several possibilities for how the orbit evolves."
+          "word": "the energy released in this collision",
+          "meaning": "此次碰撞释放的能量",
+          "example": "The energy released in the collision depends on its speed."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 76000,
-      "endMs": 82000,
-      "en": "This is a model of the distant future, not an imminent event.",
-      "zh": "这是对遥远未来的建模推算，不是即将发生的事件。",
-      "note": "imminent 表示即将发生；这里明确区分远期推算和近期事件。",
+      "startMs": 77060,
+      "endMs": 81940,
+      "en": "So if there are humans on Mars by then, they should build very strong bunkers.",
+      "zh": "所以，如果到那时火星上还有人类，他们就应该建造非常坚固的掩体。",
+      "note": "原片是遥远未来的幽默推想，并非具体建造建议。",
       "vocabs": [
         {
-          "word": "not an imminent event",
-          "meaning": "并非迫在眉睫的事件",
-          "example": "The scenario describes a distant possibility, not an imminent event."
+          "word": "by then",
+          "meaning": "到那个时候",
+          "example": "We may know more by then."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 82000,
-      "endMs": 86000,
-      "en": "Deimos is smaller and much farther from Mars.",
-      "zh": "火卫二更小，离火星也远得多。",
-      "note": "much 修饰比较级 farther，强调此处是在和火卫一比较轨道距离。",
+      "startMs": 82700,
+      "endMs": 86420,
+      "en": "Smaller Deimos, on the other hand, is slowly escaping Mars.",
+      "zh": "另一方面，较小的火卫二正在缓慢远离火星。",
+      "note": "火卫二比火卫一更小，轨道更远；两者演化不同。",
       "vocabs": [
         {
-          "word": "much farther from Mars",
-          "meaning": "离火星远得多",
-          "example": "The chart shows which objects are much farther from Mars."
+          "word": "on the other hand",
+          "meaning": "另一方面",
+          "example": "On the other hand, the outer moon moves differently."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 86000,
-      "endMs": 92000,
-      "en": "Its orbit evolves differently from Phobos's.",
-      "zh": "火卫二的轨道演化方式与火卫一不同。",
-      "note": "differently 修饰动词 evolves；Phobos's 后省略了已出现的 orbit。",
+      "startMs": 86860,
+      "endMs": 91640,
+      "en": "Eventually it will fly off into space and leave a lonely red planet behind.",
+      "zh": "最终，它会飞入太空，留下一颗孤独的红色行星。",
+      "note": "这里是原片的推测，并非已确认的未来结果。",
       "vocabs": [
         {
-          "word": "evolves differently from",
-          "meaning": "演化方式与……不同",
-          "example": "The story evolves differently from the way I expected."
+          "word": "fly off into space",
+          "meaning": "飞离至太空",
+          "example": "A small object could fly off into space."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 92000,
-      "endMs": 97000,
-      "en": "It is much less certain whether or when Mars could lose both moons.",
-      "zh": "至于火星会不会失去这两颗卫星，以及会在什么时候发生，就更难确定了。",
-      "note": "whether 问事件会否发生，when 问发生时间；并列使用，并不预设事件一定发生。",
+      "startMs": 92840,
+      "endMs": 97500,
+      "en": "So in a few hundred million years Mars will be moonless and on its own,",
+      "zh": "所以，再过几亿年，火星会没有卫星，独自存在，",
+      "note": "will 是原片的确定式语气，但两颗卫星未来是否、何时脱离仍取决于模型。",
       "vocabs": [
         {
-          "word": "whether or when",
-          "meaning": "会不会，或者何时",
-          "example": "We don't know whether or when the ferry service will resume."
+          "word": "moonless and on its own",
+          "meaning": "没有卫星、独自存在",
+          "example": "A planet could become moonless."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 97000,
-      "endMs": 102000,
-      "en": "The moons' long-term future remains a question for orbital models.",
-      "zh": "这两颗卫星的长远命运，仍需借助轨道模型来研究。",
-      "note": "remains 表示问题仍未解决；orbital models 是研究工具，不等同于对未来的直接观测。",
+      "startMs": 98220,
+      "endMs": 101560,
+      "en": "unless it manages to catch itself another asteroid.",
+      "zh": "除非它设法再捕获一颗小行星。",
+      "note": "unless 引出例外；长期未来仍属假设。",
       "vocabs": [
         {
-          "word": "remains a question for orbital models",
-          "meaning": "仍是有待轨道模型研究的问题",
-          "example": "The long-term behavior of the simulated objects remains a question for orbital models."
+          "word": "manage to catch itself",
+          "meaning": "设法为自己捕获",
+          "example": "It might manage to catch another object."
         }
       ]
     }
