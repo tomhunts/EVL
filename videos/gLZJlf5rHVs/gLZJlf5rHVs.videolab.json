@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 4000,
+      "startMs": 580,
+      "endMs": 4340,
       "en": "The night sky seems peaceful and orderly.",
       "zh": "夜空看起来宁静而有序。",
       "note": "两个形容词并列作表语；seems 说明这是仰望时的印象。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 4000,
-      "endMs": 11000,
+      "startMs": 4720,
+      "endMs": 10600,
       "en": "But in reality, stars are careening through the galaxy at speeds of hundreds of thousands of kilometers per hour.",
       "zh": "但实际上，恒星正以每小时数十万公里的速度在星系中飞驰。",
       "note": "careen 强调高速运动的画面感；恒星速度不都相同，也取决于选用的参照系。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 11000,
-      "endMs": 15000,
+      "startMs": 11140,
+      "endMs": 14940,
       "en": "Not bound by static formations, but changing neighborhoods constantly.",
       "zh": "它们并没有被固定在不变的排列里，而是在不断换“邻居”。",
       "note": "not ... but ... 作对照；neighborhood 在这里比喻恒星周围的空间邻域。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 15000,
-      "endMs": 21000,
+      "startMs": 15720,
+      "endMs": 20700,
       "en": "Fortunately, space is big, and so the stars of the Milky Way are very unlikely to hit us.",
       "zh": "好在太空很大，银河系的恒星极不可能直接撞到我们。",
       "note": "unlikely to do 表发生机会很低，不等于绝对不可能。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 21000,
-      "endMs": 26000,
+      "startMs": 21420,
+      "endMs": 25600,
       "en": "Unfortunately, they don't have to hit anything to make us have a really bad time on Earth.",
       "zh": "可不幸的是，就算它们什么都没撞上，也可能给地球惹来大麻烦。",
       "note": "make 后接宾语和不带 to 的动词原形；bad time 是旁白的轻松口语。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 26000,
-      "endMs": 30000,
+      "startMs": 26440,
+      "endMs": 29820,
       "en": "And there are already stars starting to get very close.",
       "zh": "而且，已经有些恒星正在朝太阳系附近移动。",
       "note": "get close 表逐渐靠近；天文学里的“近”仍可能是极大的距离，并不意味着迫在眉睫。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 38000,
-      "endMs": 43000,
+      "startMs": 38240,
+      "endMs": 42580,
       "en": "To understand how dangerous stars are to us, we need to talk about gravity.",
       "zh": "要明白恒星靠近为何可能给我们带来风险，得先说说引力。",
       "note": "need to 表有必要先做某事，引出解释所需的背景。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 43000,
-      "endMs": 48000,
+      "startMs": 43200,
+      "endMs": 47260,
       "en": "Gravity attracts every piece of matter to every other piece of matter in the universe.",
       "zh": "宇宙中，任何有质量的物体都会与其他有质量的物体相互吸引。",
       "note": "attract 是及物动词，后面直接接被吸引的对象；这里是对引力的一般性概括。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 48000,
-      "endMs": 52000,
+      "startMs": 48060,
+      "endMs": 51540,
       "en": "You are attracted by an atom a million light years away and vice versa.",
       "zh": "即使有个原子远在一百万光年之外，它也会吸引你，你也同样吸引它。",
       "note": "vice versa 用于将前面的双方对调；此处的吸引极小，并不是可以直接感觉到的拉力。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 52000,
-      "endMs": 58000,
+      "startMs": 52460,
+      "endMs": 57240,
       "en": "Luckily, this force gets weaker over distance, and it also depends on how massive something is.",
       "zh": "好在距离越远，引力越弱；引力大小也取决于物体的质量。",
       "note": "get + 比较级 表程度变化；massive 在这里强调质量，不等于尺寸大。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 58000,
-      "endMs": 64000,
+      "startMs": 57240,
+      "endMs": 63280,
       "en": "So things that are close and are very massive are more attractive, winning the cosmic tug of war.",
       "zh": "所以，离得近、质量又大的物体，往往有更强的引力，在这场“宇宙拔河”里占上风。",
       "note": "tug of war 本是拔河，在此比喻多个物体的引力影响；attractive 在这里不是指外表讨喜。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 64000,
-      "endMs": 68000,
+      "startMs": 63580,
+      "endMs": 67620,
       "en": "This way, massive things define how smaller things behave around them.",
       "zh": "所以，质量大的天体会影响周围较小天体的运动方式。",
       "note": "how 从句作 define 的宾语，用陈述语序；behave 在此描述动力学行为，不是举止。",
@@ -186,23 +186,23 @@
     },
     {
       "id": 13,
-      "startMs": 68000,
-      "endMs": 73000,
-      "en": "The Sun makes up about 99.86% of all the mass in the solar system,",
-      "zh": "太阳集中了太阳系约 99.86% 的质量，",
-      "note": "of 引出百分比的总体；这句比的是质量而不是体积，精确百分比按实测近似值理解。",
+      "startMs": 68280,
+      "endMs": 73100,
+      "en": "The Sun makes up 99.75% of all the mass in the solar system,",
+      "zh": "太阳占太阳系全部质量的99.75%，",
+      "note": "make up 表示构成或占比；99.75% 是视频原音中的数值，不替换为其他估计。",
       "vocabs": [
         {
-          "word": "of all the mass in the solar system",
-          "meaning": "太阳系全部质量中的……",
-          "example": "The figure accounts for nearly all the mass in the solar system."
+          "word": "makes up",
+          "meaning": "占，构成",
+          "example": "Water makes up much of the sample."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 73000,
-      "endMs": 77000,
+      "startMs": 73520,
+      "endMs": 76780,
       "en": "and so it shapes the behavior and orbits of everything else in it.",
       "zh": "因此，其余天体如何运动、沿怎样的轨道运行，都深受太阳影响。",
       "note": "shape 作动词指影响成形方式；太阳引力主导不意味着其他天体之间没有相互作用。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 77000,
-      "endMs": 82000,
+      "startMs": 77240,
+      "endMs": 82180,
       "en": "Billions of years ago, after the Sun was born, the solar system was a chaotic and dangerous place,",
       "zh": "几十亿年前，太阳刚形成不久，太阳系还是个混乱而危险的地方。",
       "note": "两个形容词并列修饰 place；after the Sun was born 以出生比喻恒星形成。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 82000,
-      "endMs": 86000,
+      "startMs": 82500,
+      "endMs": 85760,
       "en": "as the planets were formed from countless little pieces that collided constantly.",
       "zh": "那时，无数小块物质不断碰撞，逐渐形成了行星。",
       "note": "countless 表数量多得难以计数，不是在断言数量无限；碰撞聚合是形成过程的简化。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 86000,
-      "endMs": 89000,
+      "startMs": 85760,
+      "endMs": 88860,
       "en": "But over the eons, a stable balance emerged.",
       "zh": "但在漫长的地质与天文年代里，太阳系逐渐形成了相对稳定的平衡。",
       "note": "emerge 指逐渐出现；这里的稳定是相对早期混乱而言，并非所有轨道永远不变。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 89000,
-      "endMs": 94000,
+      "startMs": 89640,
+      "endMs": 93820,
       "en": "Today, most planets and asteroids have settled into safe and predictable orbits.",
       "zh": "今天，多数行星和小行星已经进入相对稳定、可预测的轨道。",
       "note": "predictable 强调可以根据模型预期运动；safe 是原片相对的说法，不保证没有变化或相遇。",
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 94000,
-      "endMs": 98000,
+      "startMs": 94160,
+      "endMs": 98080,
       "en": "We have the inner and outer planets, the asteroid and Kuiper belt,",
       "zh": "这里有内行星和外行星、小行星带和柯伊伯带，",
       "note": "inner 与 outer 按太阳系中的相对位置区分，在此作并列定语。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 98000,
-      "endMs": 104000,
+      "startMs": 98700,
+      "endMs": 104260,
       "en": "and at the edge, the Oort cloud, a giant sphere of comets orbiting slowly in cold storage.",
       "zh": "再往外围，是奥尔特云，像一个巨大的球状“冷藏库”，里面的彗星缓慢绕太阳运行。",
       "note": "cold storage 本指冷藏保存；这里是说遥远、寒冷的彗星储库，不是一个有墙壁的冰库。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 104000,
-      "endMs": 108000,
+      "startMs": 104580,
+      "endMs": 107400,
       "en": "We really don't want this balance to be disturbed.",
       "zh": "我们当然不希望这种平衡受到扰动。",
       "note": "want + 宾语 + to be done 表希望或不希望某状态被改变；disturb 在此指扰动轨道分布。",
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 108000,
-      "endMs": 115000,
+      "startMs": 108540,
+      "endMs": 114820,
       "en": "If another star came too close to us, its gravity would pull on everything in the solar system like a spoiled toddler,",
       "zh": "如果另一颗恒星靠得太近，它的引力就会拉扯太阳系里的天体。动画把它比作一个乱动东西的孩子，",
       "note": "if ... came 与 would 构成假设；pull on 可表示对物体施加拉力。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 115000,
-      "endMs": 119000,
+      "startMs": 114820,
+      "endMs": 118600,
       "en": "messing up the pleasant order of the planets and asteroids and comets.",
       "zh": "搅乱行星、小行星和彗星原来的排列。",
       "note": "mess up 是口语“弄乱”；分词短语承接前条，说明可能出现的后果，不保证每个轨道都会明显改变。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 119000,
-      "endMs": 122000,
+      "startMs": 119420,
+      "endMs": 121580,
       "en": "This isn't some imaginary danger.",
       "zh": "恒星近掠并不只是想象中的事。",
       "note": "imaginary 指只存在于想象；已知的是近掠可能发生，具体对地球造成危险仍要看条件。",
@@ -366,53 +366,53 @@
     },
     {
       "id": 25,
-      "startMs": 122000,
-      "endMs": 129000,
-      "en": "Some 70,000 years ago, Scholz's star, a red dwarf-brown dwarf binary system, likely grazed the outer Oort cloud.",
-      "zh": "约七万年前，由红矮星和褐矮星组成的舒尔茨星双星系统可能掠过奥尔特云外缘。",
-      "note": "binary system 指彼此绕共同质心运动的一对天体；近掠外奥尔特云是基于运动轨迹的回推。",
+      "startMs": 122160,
+      "endMs": 129060,
+      "en": "Some 70,000 years ago, a red dwarf-brown dwarf binary system passed through the Oort cloud and messed things up.",
+      "zh": "大约7万年前，一个红矮星和褐矮星组成的双星系统穿过奥尔特云，扰乱了那里的情况。",
+      "note": "binary system 指绕共同质心运动的两颗天体；此处保留作者的历史叙述。",
       "vocabs": [
         {
-          "word": "a red dwarf-brown dwarf binary system",
-          "meaning": "由红矮星和褐矮星组成的双星系统",
-          "example": "The diagram depicts a red dwarf-brown dwarf binary system."
+          "word": "binary system",
+          "meaning": "双星系统",
+          "example": "A binary system contains two objects."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 129000,
-      "endMs": 133000,
-      "en": "It might even have sent some comets inward, although the modeled impact of this flyby was small.",
-      "zh": "它也许让少量彗星朝里运动，但研究推算这次掠过的影响很小。",
-      "note": "might have 加过去分词推测过去；奥尔特云的这类天体更可能表现为长周期彗星，不代表确定有撞击群。",
+      "startMs": 129360,
+      "endMs": 133080,
+      "en": "It might even have sent a deadly onslaught of asteroids our way.",
+      "zh": "它甚至可能已让一波致命的小行星朝我们这个方向袭来，",
+      "note": "might have sent 表示推测过去可能发生的事情；并非已证实的撞击预报。",
       "vocabs": [
         {
-          "word": "It might even have sent",
-          "meaning": "它甚至可能已经把……送向",
-          "example": "It might even have sent the paper sliding under the door."
+          "word": "onslaught",
+          "meaning": "猛烈的冲击，袭来",
+          "example": "The team faced an onslaught of questions."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 133000,
-      "endMs": 139000,
-      "en": "It could take millions of years for such visitors from the Oort cloud to reach the inner solar system.",
-      "zh": "这样的奥尔特云访客即便朝里运动，也可能要数百万年才到达内太阳系。",
-      "note": "visitors 是拟人，指可能受扰动的远距离天体；到达内太阳系不等于到达地球，两百万年只是情景估计。",
+      "startMs": 133540,
+      "endMs": 138640,
+      "en": "But it could take two million years until those visitors from the Oort cloud arrive in the inner solar system.",
+      "zh": "但可能需要两百万年，那些来自奥尔特云的访客才会抵达内太阳系。",
+      "note": "it could take...until 表示可能需要某段时间才发生；数字为原片设想。",
       "vocabs": [
         {
-          "word": "visitors from the Oort cloud",
-          "meaning": "来自奥尔特云的访客",
-          "example": "The film calls the distant comets visitors from the Oort cloud."
+          "word": "visitors",
+          "meaning": "访客",
+          "example": "The story describes distant visitors."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 139000,
-      "endMs": 142000,
+      "startMs": 139340,
+      "endMs": 141620,
       "en": "But there's a much bigger problem on the horizon.",
       "zh": "不过，往更远的未来看，还可能有一次更值得留意的近掠。",
       "note": "这里是时间上的比喻；天文尺度上的未来仍可相隔很久。",
@@ -426,146 +426,101 @@
     },
     {
       "id": 29,
-      "startMs": 142000,
-      "endMs": 149000,
-      "en": "Gliese 710, an orange K-type dwarf around 60% as massive as the Sun, is headed towards the solar system.",
-      "zh": "格利泽 710 是一颗偏橙的 K 型矮星，质量约为太阳的六成，正朝太阳系附近飞来。",
-      "note": "headed towards 描写运动趋势，不表示会撞上太阳或地球；质量与星型按修正后的观测认识。",
+      "startMs": 142200,
+      "endMs": 148660,
+      "en": "Gliese 710, a red dwarf with about half the mass of the Sun, is currently headed towards the solar system.",
+      "zh": "格利泽710是一颗质量约为太阳一半的红矮星，目前正朝太阳系方向移动。",
+      "note": "headed towards 表示运动方向；恒星类型和质量按原片表述，不把其他科学解释写入英语字幕。",
       "vocabs": [
         {
-          "word": "headed towards the solar system",
-          "meaning": "朝太阳系方向移动",
-          "example": "The animation shows a fictional probe headed towards the solar system."
+          "word": "headed towards",
+          "meaning": "朝……方向移动",
+          "example": "The ship is headed towards the harbor."
         }
       ]
     },
     {
       "id": 30,
       "startMs": 149000,
-      "endMs": 155000,
-      "en": "In about 1.3 million years, it is expected to pass through the Oort cloud and could become the brightest star in the night sky.",
-      "zh": "按轨迹模型，它大约在 130 万年后掠过奥尔特云，届时看起来可能是夜空中最亮的恒星。",
-      "note": "brightest 这里指从地球看到的视亮度，会随预测距离和模型而改变；是遥远未来情景，不是当前危险。",
+      "endMs": 154380,
+      "en": "In about a million years, it’ll pass through the Oort cloud and become the brightest star in the night sky.",
+      "zh": "大约一百万年后，它将穿过奥尔特云，成为夜空中最亮的恒星。",
+      "note": "brightest 指视亮度；时间和结果是原作者的预测，不代表确定事实。",
       "vocabs": [
         {
-          "word": "the brightest star in the night sky",
-          "meaning": "夜空中最亮的恒星",
-          "example": "The story describes a visitor that becomes the brightest star in the night sky."
+          "word": "brightest star",
+          "meaning": "最亮的恒星",
+          "example": "The brightest star was visible at dusk."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 155000,
-      "endMs": 160179,
-      "en": "A close flyby like this could unfold over a very long period, disrupting",
-      "zh": "这类近距离掠过的影响会持续很久，可能扰动",
-      "note": "flyby 表示一个天体从附近经过，不是发生撞击；时长取决于设想中的相遇轨迹。",
+      "startMs": 155160,
+      "endMs": 159420,
+      "en": "A close flyby like this would unfold over hundreds of thousands of years,",
+      "zh": "这样的近距离掠过将历经几十万年，",
+      "note": "unfold 比喻某过程逐渐展开，时长保留作者估计。",
       "vocabs": [
         {
-          "word": "A close flyby",
-          "meaning": "一次近距离掠过",
-          "example": "A close flyby would give the probe a brief view of the moon."
+          "word": "unfold",
+          "meaning": "逐渐展开",
+          "example": "The events unfolded over several months."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 160179,
-      "endMs": 164300,
-      "en": "the orbits of many objects in the Oort cloud.",
-      "zh": "奥尔特云中众多天体的轨道。",
-      "note": "objects 是笼统的天体称呼；这里的数量是设想中的尺度，并非实际观测到的扰动。",
+      "startMs": 159740,
+      "endMs": 163120,
+      "en": "disrupting the orbits of millions of objects in the Oort cloud considerably.",
+      "zh": "显著扰乱奥尔特云中数百万个天体的轨道。",
+      "note": "disrupting 是结果状语；considerably 表示很大程度上。",
       "vocabs": [
         {
-          "word": "objects in the Oort cloud",
-          "meaning": "奥尔特云中的天体",
-          "example": "The illustration shows icy objects in the Oort cloud."
+          "word": "considerably",
+          "meaning": "显著地",
+          "example": "The conditions improved considerably."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 164300,
-      "endMs": 168859,
-      "en": "If we're unlucky, it will trigger a new period of planetary bombardment, similar to the",
-      "zh": "要是运气不好，它还可能引发一轮新的天体撞击，类似",
-      "note": "trigger 在这里表示引起后续变化；if 把它限定为一种可能情景。",
+      "startMs": 163740,
+      "endMs": 169780,
+      "en": "If we're unlucky, it will trigger a new period of planetary bombardment, similar to the early solar system.",
+      "zh": "要是运气不好，它会引发新一轮行星遭到天体撞击的时期，类似太阳系早期情景。",
+      "note": "trigger 表示引发；if 把它限定为一种可能情景。",
       "vocabs": [
         {
-          "word": "trigger a new period",
-          "meaning": "引发一个新的时期",
-          "example": "The new timetable could trigger a new period of growth."
+          "word": "trigger",
+          "meaning": "引发",
+          "example": "The change could trigger a new phase."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 168859,
-      "endMs": 170620,
-      "en": "early solar system.",
-      "zh": "太阳系早期的情景。",
-      "note": "early 修饰整个 solar system，指其形成和演化早期，与上一条的 similar to 连用。",
+      "startMs": 170220,
+      "endMs": 175320,
+      "en": "The night sky could be filled with comets and asteroids raining down on the inner solar system.",
+      "zh": "夜空可能会充满彗星和小行星，像雨点一样落向内太阳系。",
+      "note": "rain down 比喻大量物体落下。",
       "vocabs": [
         {
-          "word": "early solar system",
-          "meaning": "早期太阳系",
-          "example": "The exhibit describes dust in the early solar system."
+          "word": "raining down",
+          "meaning": "像雨点一样落下",
+          "example": "Leaves came raining down in the wind."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 170620,
-      "endMs": 174620,
-      "en": "The night sky could be filled with comets and asteroids raining down on the inner",
-      "zh": "夜空可能会出现大量彗星和小行星，像雨点一样落向",
-      "note": "rain down 可比喻大量东西落下，the inner solar system 在下一条接续。",
-      "vocabs": [
-        {
-          "word": "raining down",
-          "meaning": "像雨点一样落下",
-          "example": "The petals came raining down after a gust."
-        }
-      ]
-    },
-    {
-      "id": 36,
-      "startMs": 174620,
-      "endMs": 176140,
-      "en": "solar system.",
-      "zh": "内太阳系。",
-      "note": "指太阳及受其引力影响的天体系统；这里承接上一条的 inner，特指靠近太阳的区域。",
-      "vocabs": [
-        {
-          "word": "solar system",
-          "meaning": "太阳系",
-          "example": "Earth is one of the planets in the solar system."
-        }
-      ]
-    },
-    {
-      "id": 37,
-      "startMs": 176140,
-      "endMs": 180560,
-      "en": "The larger ones could cause dinosaur-level mass extinctions and would be bad for",
-      "zh": "较大的天体可能造成类似非鸟恐龙灭绝的大灭绝。至于股市，",
-      "note": "ones 代指前面的彗星和小行星；could 表明这只是严重情景之一。",
-      "vocabs": [
-        {
-          "word": "The larger ones",
-          "meaning": "体型较大的那些",
-          "example": "The larger ones are kept on the lower shelf."
-        }
-      ]
-    },
-    {
-      "id": 38,
-      "startMs": 180560,
-      "endMs": 182560,
-      "en": "the stock market.",
-      "zh": "那也得倒霉。",
-      "note": "原句用股市作反差笑话，并非市场走势分析。",
+      "startMs": 176100,
+      "endMs": 181340,
+      "en": "The larger ones could cause dinosaur-level mass extinctions and would be bad for the stock market.",
+      "zh": "较大的天体可能导致恐龙级别的大灭绝，也会对股市不利。",
+      "note": "ones 指彗星和小行星；末尾提到股市是反差笑话。",
       "vocabs": [
         {
           "word": "the stock market",
@@ -575,9 +530,9 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 182560,
-      "endMs": 184420,
+      "id": 36,
+      "startMs": 181960,
+      "endMs": 183640,
       "en": "But it could get much worse.",
       "zh": "但情况还可能更糟。",
       "note": "much 修饰比较级 worse，could 保留可能性。",
@@ -590,9 +545,9 @@
       ]
     },
     {
-      "id": 40,
+      "id": 37,
       "startMs": 184420,
-      "endMs": 189820,
+      "endMs": 188680,
       "en": "The galaxy is an intense place, and stars get close to each other regularly.",
       "zh": "银河系可不平静，恒星之间并非没有近距离相遇的时候。",
       "note": "get close to 指距离缩小；天文尺度上的“近”不一定接近行星轨道。",
@@ -605,9 +560,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 189820,
-      "endMs": 194340,
+      "id": 38,
+      "startMs": 189740,
+      "endMs": 194400,
       "en": "So it is possible that a star could come much closer and not just pass us, but fly",
       "zh": "所以，一颗恒星也有可能来得更近，不只是从我们旁边掠过，甚至会",
       "note": "not just 为后面的更强情形作铺垫；pass 在这里是经过，不是撞击。",
@@ -620,9 +575,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 194340,
-      "endMs": 197320,
+      "id": 39,
+      "startMs": 194400,
+      "endMs": 196400,
       "en": "directly through the inner solar system.",
       "zh": "直接穿过内太阳系。",
       "note": "through 强调穿越一片区域，而不是只靠近边缘。",
@@ -635,9 +590,9 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 197320,
-      "endMs": 200620,
+      "id": 40,
+      "startMs": 196800,
+      "endMs": 199040,
       "en": "This would be very bad in the extreme.",
       "zh": "那后果可就太严重了。",
       "note": "in the extreme 用来加强前面的评价；这里是进入下一段极端假想的过渡。",
@@ -650,9 +605,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 200620,
-      "endMs": 205020,
+      "id": 41,
+      "startMs": 200060,
+      "endMs": 205000,
       "en": "The chance of another star colliding with the Sun is astronomically unlikely, but",
       "zh": "另一颗恒星与太阳正面相撞的概率小得难以想象，不过",
       "note": "astronomically 既可指天文学意义，也常作夸张的程度副词；此条特指碰撞。",
@@ -665,9 +620,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 205020,
-      "endMs": 207760,
+      "id": 42,
+      "startMs": 205000,
+      "endMs": 206560,
       "en": "that isn't what we're worried about.",
       "zh": "我们担心的并不是这件事。",
       "note": "what 从句指真正关注的事；that 回指上条说的正面碰撞。",
@@ -680,9 +635,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 207760,
-      "endMs": 211700,
+      "id": 43,
+      "startMs": 207640,
+      "endMs": 211320,
       "en": "If another star were to pass by about as close as the Earth is from the Sun,",
       "zh": "如果另一颗恒星从离太阳大约一个日地距离的地方掠过，",
       "note": "if 加 were to 标记假设；日地距离约为1天文单位，这里只是情景中的距离尺度。",
@@ -695,54 +650,39 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 211700,
-      "endMs": 215179,
-      "en": "under some trajectories it could eject the Earth from the solar system.",
-      "zh": "在某些轨迹下，就可能把地球甩出太阳系。",
-      "note": "eject 表示从系统中抛出；结果还取决于来星的质量、速度和相遇几何，不是经过同样距离就一定发生。",
+      "id": 44,
+      "startMs": 211660,
+      "endMs": 214060,
+      "en": "it could easily eject the Earth from the solar system.",
+      "zh": "就可能轻易地将地球甩出太阳系。",
+      "note": "eject 表示将某物抛出；这是视频对假想天体相遇的叙述。",
       "vocabs": [
         {
-          "word": "eject the Earth",
-          "meaning": "将地球甩出去",
-          "example": "The fictional scenario asks what might eject the Earth from its orbit."
+          "word": "eject",
+          "meaning": "抛出，弹出",
+          "example": "The device can eject the card."
         }
       ]
     },
     {
-      "id": 48,
-      "startMs": 215179,
-      "endMs": 219359,
-      "en": "The odds of such an event are estimated in the film at around one in one hundred thousand",
-      "zh": "影片所引的估算认为，这类事件的概率约为十万分之一，",
-      "note": "odds 在这里是发生的可能性；数字是模型估计，并非已知的固定频率。",
+      "id": 45,
+      "startMs": 214720,
+      "endMs": 220860,
+      "en": "The odds of such an event are estimated to be around 1 in 100,000 in the next five billion years.",
+      "zh": "据估算，这类事件在未来50亿年内发生的概率约为十万分之一。",
+      "note": "odds 表示概率；数字为影片模型估计，针对一段时间的累计风险。",
       "vocabs": [
         {
-          "word": "The odds of such an event",
-          "meaning": "这类事件的概率",
-          "example": "The odds of such an event depend on how the model is set up."
+          "word": "odds",
+          "meaning": "概率",
+          "example": "The odds depend on the assumptions."
         }
       ]
     },
     {
-      "id": 49,
-      "startMs": 219359,
-      "endMs": 221620,
-      "en": "in the next five billion years.",
-      "zh": "时间范围是接下来的50亿年。",
-      "note": "billion 是十亿；这里是累计风险对应的时间窗口，不是每年发生的概率。",
-      "vocabs": [
-        {
-          "word": "in the next five billion years",
-          "meaning": "在未来50亿年内",
-          "example": "The model follows several possible changes in the next five billion years."
-        }
-      ]
-    },
-    {
-      "id": 50,
-      "startMs": 221620,
-      "endMs": 224540,
+      "id": 46,
+      "startMs": 221640,
+      "endMs": 223680,
       "en": "Small, but not absurdly so.",
       "zh": "概率很小，但也没小到离谱。",
       "note": "so 指代前面的 small，常用来避免重复形容词。",
@@ -755,24 +695,24 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 224540,
-      "endMs": 228820,
+      "id": 47,
+      "startMs": 224200,
+      "endMs": 228800,
       "en": "As we discussed in another video, there seem to be billions of rogue planets doing",
-      "zh": "正如我们另一集提到的，银河系里可能有数十亿颗流浪行星，",
-      "note": "rogue 在天文语境指不稳定绕某颗恒星运行的游离天体；此处数量是观测推断，不是逐颗清点。",
+      "zh": "正如我们在另一部视频中讨论过，似乎存在数十亿颗流浪行星，它们正",
+      "note": "rogue planet 指不绕某颗恒星运行的行星；该数量是原片所述估计。",
       "vocabs": [
         {
           "word": "rogue planets",
           "meaning": "流浪行星",
-          "example": "The exhibit explains how astronomers infer the presence of rogue planets."
+          "example": "Astronomers search for rogue planets."
         }
       ]
     },
     {
-      "id": 52,
-      "startMs": 228820,
-      "endMs": 232500,
+      "id": 48,
+      "startMs": 228800,
+      "endMs": 231820,
       "en": "their own thing in the galaxy, and this is one way to make them.",
       "zh": "各自漂荡。而被甩出原先的恒星系统，就是它们可能的来历之一。",
       "note": "do one's own thing 是口语，赋予天体人的行为；星际流浪还有其他可能起源。",
@@ -785,9 +725,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 232500,
-      "endMs": 237980,
+      "id": 49,
+      "startMs": 232120,
+      "endMs": 236460,
       "en": "So if this were to happen with an average red dwarf, what would happen on Earth?",
       "zh": "那么，假如来的是一颗普通红矮星，而且地球真被甩了出去，会发生什么？",
       "note": "average 在这里表示用于示意的一颗典型恒星；不是说不同红矮星的质量和亮度都相同。",
@@ -800,9 +740,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 237980,
-      "endMs": 240939,
+      "id": 50,
+      "startMs": 237620,
+      "endMs": 239800,
       "en": "Kicking Earth out of the solar system.",
       "zh": "地球被甩出太阳系。",
       "note": "kick out 本可指赶走某人，这里是章节标题的拟人说法，特指下一段假想。",
@@ -815,9 +755,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 240939,
-      "endMs": 246019,
+      "id": 51,
+      "startMs": 240440,
+      "endMs": 246020,
       "en": "As the star enters the solar system, a small orange-ish dot appears in the sky that grows",
       "zh": "按这个设想，红矮星进入太阳系时，天空先出现一个微微发橙的小点，随后",
       "note": "-ish 表示颜色只是近似，看起来有些像橙色。",
@@ -830,9 +770,9 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 246019,
-      "endMs": 250299,
+      "id": 52,
+      "startMs": 246020,
+      "endMs": 249480,
       "en": "bigger and bigger for months, eventually becoming visible during the day.",
       "zh": "几个月里越变越大，最后白天也看得见。",
       "note": "visible 表示能看见；可见时间和亮度都取决于影片假设的接近轨迹。",
@@ -845,9 +785,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 250299,
-      "endMs": 253780,
+      "id": 53,
+      "startMs": 250260,
+      "endMs": 252920,
       "en": "It would get bigger and much brighter than the Moon.",
       "zh": "它看起来会比月亮还大，亮得多。",
       "note": "much 放在比较级前表示差距大；这里比较的是设想中地球上看到的亮度。",
@@ -860,9 +800,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 253780,
-      "endMs": 256319,
+      "id": 54,
+      "startMs": 253740,
+      "endMs": 255320,
       "en": "Too bright to look at directly.",
       "zh": "亮到不能直视。",
       "note": "too…to… 表示程度高到后项不适宜或无法做到；此处为影片设想中的外观。",
@@ -875,9 +815,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 256319,
-      "endMs": 259900,
+      "id": 55,
+      "startMs": 256280,
+      "endMs": 258860,
       "en": "The night sky would be filled with an eerie red glow.",
       "zh": "夜空会笼罩在一片诡异的红光里。",
       "note": "eerie 表示气氛陌生、让人略感不安；glow 指一种不一定有明显边界的光。",
@@ -890,9 +830,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 259900,
-      "endMs": 262900,
+      "id": 56,
+      "startMs": 259660,
+      "endMs": 262020,
       "en": "After a few months, it would start shrinking again.",
       "zh": "几个月后，它看起来会重新变小。",
       "note": "shrinking 说的是视直径变小，不表示恒星本身真的缩小。",
@@ -905,9 +845,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 262900,
-      "endMs": 264659,
+      "id": 57,
+      "startMs": 262380,
+      "endMs": 263840,
       "en": "But so would the Sun.",
       "zh": "但太阳看起来也会变小。",
       "note": "so 加助动词倒装，省略前一句的 start shrinking；would 仍表示假设结果。",
@@ -920,39 +860,24 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 264659,
-      "endMs": 269099,
-      "en": "Over a few years, the Sun slowly grows smaller in the sky, and with it, warmth",
-      "zh": "接下来的几年里，太阳在天空中慢慢变小，随之流失的还有热量",
-      "note": "over 加时长表示变化逐步发生；影片时间线依赖选定的轨道。",
+      "id": 58,
+      "startMs": 264420,
+      "endMs": 270920,
+      "en": "Over a few years, the Sun slowly grows smaller in the sky, and with it, warmth and light start to dissipate.",
+      "zh": "几年的时间里，太阳在天空中逐渐变小，与此同时，温暖和光线开始消散。",
+      "note": "dissipate 意为逐渐消散，with it 表示随太阳变小一同发生。",
       "vocabs": [
         {
-          "word": "Over a few years",
-          "meaning": "在接下来几年里",
-          "example": "Over a few years, the tree grew above the fence."
+          "word": "dissipate",
+          "meaning": "消散",
+          "example": "The mist began to dissipate."
         }
       ]
     },
     {
-      "id": 63,
-      "startMs": 269300,
-      "endMs": 271540,
-      "en": "and light start to dissipate.",
-      "zh": "和光照。",
-      "note": "dissipate 可指光、热或雾逐渐散去；这里承接上一条的热量和光照。",
-      "vocabs": [
-        {
-          "word": "start to dissipate",
-          "meaning": "开始消散；开始减弱",
-          "example": "The fog will start to dissipate after sunrise."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 271540,
-      "endMs": 277800,
+      "id": 59,
+      "startMs": 271520,
+      "endMs": 276440,
       "en": "All around the world, as the days turn dark, the final winter of humanity would begin.",
       "zh": "当全球各地的白天逐渐暗下来，按影片的设想，人类的最后一个冬天就开始了。",
       "note": "as 连接伴随变化；“最后一个冬天”是影片在极端模型中的戏剧化表达。",
@@ -965,9 +890,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 277800,
-      "endMs": 283300,
+      "id": 60,
+      "startMs": 277530,
+      "endMs": 282000,
       "en": "The polar ice caps begin to grow and spread, while plants shrivel and die.",
       "zh": "极地冰盖开始扩大，植物则逐渐枯萎、死亡。",
       "note": "两个动词并列；grow 强调变大，spread 强调覆盖范围扩大。",
@@ -980,9 +905,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 283300,
-      "endMs": 286819,
+      "id": 61,
+      "startMs": 283110,
+      "endMs": 285720,
       "en": "Forests freeze, and animals die in droves.",
       "zh": "大片森林冻结，许多动物相继死亡。",
       "note": "常跟 arrive、leave 或 die 等动词搭配，突出数量多，而不是给出精确数量。",
@@ -995,9 +920,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 286819,
-      "endMs": 290819,
+      "id": 62,
+      "startMs": 286760,
+      "endMs": 290840,
       "en": "As the Earth passes the orbit of Mars, the average surface temperature has plummeted",
       "zh": "当被甩出去的地球越过火星的轨道距离时，地表平均温度已骤降",
       "note": "average 表示整体平均，而不是每处同温；抵达这个距日范围也不意味着会和火星相撞。",
@@ -1010,9 +935,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 290819,
-      "endMs": 293780,
+      "id": 63,
+      "startMs": 290840,
+      "endMs": 292600,
       "en": "to near minus 50 degrees Celsius.",
       "zh": "到了接近零下50摄氏度。",
       "note": "near 表示近似；minus 读作负或零下，这个数值只适用于影片示意模型。",
@@ -1025,39 +950,24 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 293780,
-      "endMs": 298760,
-      "en": "From space, Earth begins to look like an icy moon, the blue-green surface becoming",
-      "zh": "从太空看，地球越来越像一颗冰封卫星，原本蓝绿相间的地表",
-      "note": "look like 描述外观相似，并不是说地球在分类上变成了卫星。",
+      "id": 64,
+      "startMs": 292600,
+      "endMs": 300620,
+      "en": "From space, Earth begins to look like an icy moon, the blue-green surface becoming the pale grey-white of death.",
+      "zh": "从太空看，地球开始像一颗冰封的卫星，蓝绿色的表面变成死亡般的浅灰白色。",
+      "note": "blue-green 与 pale grey-white 形成颜色对比。",
       "vocabs": [
         {
-          "word": "begins to look like an icy moon",
-          "meaning": "开始像一颗冰封卫星",
-          "example": "In the artwork, the frozen world begins to look like an icy moon."
+          "word": "icy moon",
+          "meaning": "冰封卫星",
+          "example": "The artwork depicts an icy moon."
         }
       ]
     },
     {
-      "id": 70,
-      "startMs": 298759,
-      "endMs": 302079,
-      "en": "the pale grey-white of death.",
-      "zh": "变成一片灰白。",
-      "note": "pale 表示颜色浅淡；片中接 of death 营造衰败感，并非科学颜色分类。",
-      "vocabs": [
-        {
-          "word": "the pale grey-white",
-          "meaning": "浅灰白色",
-          "example": "The pale grey-white of the walls made the room feel cool."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 302079,
-      "endMs": 306359,
+      "id": 65,
+      "startMs": 301920,
+      "endMs": 306400,
       "en": "As global infrastructure breaks down, people huddle together indoors, burning what they",
       "zh": "按这个设想，全球基础设施逐步失灵，人们在室内挤在一起，想尽办法",
       "note": "huddle 强调靠得很近；这里是影片描写的社会情景，不是现实应急建议。",
@@ -1070,9 +980,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 306359,
-      "endMs": 309919,
+      "id": 66,
+      "startMs": 306400,
+      "endMs": 310100,
       "en": "can for warmth as the temperature continues to drop, counting the days",
       "zh": "取暖，而气温仍在往下掉，大家只能一天天数着日子。",
       "note": "continue to 加动词原形表示变化仍在发生；这里只是前面虚构时间线的延续。",
@@ -1085,9 +995,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 310000,
-      "endMs": 313000,
+      "id": 67,
+      "startMs": 310100,
+      "endMs": 312840,
       "en": "until they'll be out of food which no longer grows.",
       "zh": "直到食物耗尽，因为已经没法再种出粮食。",
       "note": "be out of 指某种可消耗物已经用尽；until 承接上一条假想中的剩余生存时间。",
@@ -1100,9 +1010,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 313000,
-      "endMs": 318000,
+      "id": 68,
+      "startMs": 313680,
+      "endMs": 317140,
       "en": "Everybody living at the surface is living on borrowed time.",
       "zh": "在这个设想里，还住在地表的人都只能勉强多撑一阵。",
       "note": "borrowed time 是习语，形容超过本来预期还能支撑的时间，并非真能借来时间。",
@@ -1115,9 +1025,9 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 318000,
-      "endMs": 324000,
+      "id": 69,
+      "startMs": 317740,
+      "endMs": 323980,
       "en": "By the time Earth reaches Jupiter's orbit, surface temperatures sink to minus 150 degrees Celsius,",
       "zh": "按这个假想模型，当地球到达木星轨道所在的距离时，地表温度降到零下 150 摄氏度，",
       "note": "by the time 把后一事作为时间参照，强调某状态届时已出现；轨道位置和温度都是推演设定。",
@@ -1130,9 +1040,9 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 324000,
-      "endMs": 328000,
+      "id": 70,
+      "startMs": 324440,
+      "endMs": 327120,
       "en": "lower than the coldest ever recorded temperatures in Antarctica.",
       "zh": "比南极有记录以来最冷的温度还低。",
       "note": "ever recorded 强调记录范围内曾测到的值，并非南极任何地质时期的绝对最低温。",
@@ -1145,9 +1055,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 328000,
-      "endMs": 333000,
+      "id": 71,
+      "startMs": 328560,
+      "endMs": 331900,
       "en": "Needless to say, by now almost everyone is dead.",
       "zh": "不用说，在这个设想里，到这时几乎所有人都已经死亡。",
       "note": "这是旁白引出自认为显而易见的结果的说法；这里的情况仍是虚构推演，而非确定预报。",
@@ -1160,9 +1070,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 333000,
-      "endMs": 336000,
+      "id": 72,
+      "startMs": 333380,
+      "endMs": 335860,
       "en": "Without the energy from sunlight to evaporate water,",
       "zh": "没有阳光供给水蒸发所需的能量，",
       "note": "不定式说明能量用于什么；片中强调阳光对地表水循环的主要驱动作用，不是在说任何局部水汽都不可能出现。",
@@ -1175,9 +1085,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 336000,
-      "endMs": 339000,
+      "id": 73,
+      "startMs": 336180,
+      "endMs": 338740,
       "en": "clouds don't form and the water cycle stops.",
       "zh": "云就难以形成，常见的水循环也会停下来。",
       "note": "water cycle 是水循环；stop 是影片对失去日照后常见全球水循环的简化描述。",
@@ -1190,9 +1100,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 339000,
-      "endMs": 342000,
+      "id": 74,
+      "startMs": 339680,
+      "endMs": 342080,
       "en": "The polar ice caps eventually touch at the equator",
       "zh": "两极的冰盖最终在赤道相接，",
       "note": "touch 指边缘接触，并非两个极点移动到一起；这里是模型中冰盖延伸的想象。",
@@ -1205,9 +1115,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 342000,
-      "endMs": 345000,
+      "id": 75,
+      "startMs": 342080,
+      "endMs": 344920,
       "en": "and the oceans become covered in a thick layer of ice.",
       "zh": "海洋则覆上一层厚厚的冰。",
       "note": "layer of 后接组成该层的物质；覆冰不意味着所有深海都会在同一时刻冻实。",
@@ -1220,9 +1130,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 345000,
-      "endMs": 350000,
+      "id": 76,
+      "startMs": 345820,
+      "endMs": 350460,
       "en": "As more and more of its heat leaks out, more water freezes onto the bottom of the ice sheet,",
       "zh": "随着海洋不断散热，更多的水冻在冰盖底面，",
       "note": "leak out 不只用于液体或气体，还可描述热量慢慢逸散；more and more 强调过程继续。",
@@ -1235,9 +1145,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 350000,
-      "endMs": 356000,
+      "id": 77,
+      "startMs": 350460,
+      "endMs": 355680,
       "en": "the concentration of salt in the deep ocean grows, poisoning most animals that survived here.",
       "zh": "深海的盐度随之升高，按片中的推演，这会让大多数熬到此时的动物难以生存。",
       "note": "concentration 通常是一定体积中某成分的含量；poisoning 在这里泛指过高盐度使许多动物受不了，并非投毒过程。",
@@ -1250,9 +1160,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 356000,
-      "endMs": 363000,
+      "id": 78,
+      "startMs": 356620,
+      "endMs": 362400,
       "en": "Although around hydrothermal vents, communities of extremophiles might adapt even to these circumstances.",
       "zh": "不过，在海底热液喷口周围，有些极端微生物群落或许连这种环境都能适应。",
       "note": "even 强调条件出乎意料地严苛；might 使存活或适应成为一般生态推测，而不是已知结果。",
@@ -1265,9 +1175,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 363000,
-      "endMs": 367000,
+      "id": 79,
+      "startMs": 363740,
+      "endMs": 367500,
       "en": "Deep below the surface, some bacteria would not notice much of any of this",
       "zh": "在地表深处，一些细菌甚至可能不怎么受到这些变化的影响，",
       "note": "notice 在这里拟人化，指所处环境的变化可能较小，并不是说细菌有人的意识。",
@@ -1280,24 +1190,24 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 367000,
-      "endMs": 372000,
-      "en": "[Science clarification] Earth retains internal heat, and radioactive decay in the mantle and crust adds heat.",
-      "zh": "【科学说明】地球内部仍有留存的热量，地幔和地壳中的放射性衰变也会补充热量。",
-      "note": "decay 在物理中指不稳定原子核发生自然变化；地热包括地球留存的热和内部放射性生热，不能都归在地核。",
+      "id": 80,
+      "startMs": 367820,
+      "endMs": 371640,
+      "en": "as they're still kept warm by the radioactive decay of elements in the Earth's core.",
+      "zh": "因为地核中元素的放射性衰变仍能使它们保持温暖。",
+      "note": "radioactive decay 指不稳定原子核自发变化；原片将内部放射性生热归于地核，是简化表达，精讲不替代原音。",
       "vocabs": [
         {
           "word": "radioactive decay",
           "meaning": "放射性衰变",
-          "example": "The geology exhibit includes a short description of radioactive decay."
+          "example": "Radioactive decay is a natural process."
         }
       ]
     },
     {
-      "id": 87,
-      "startMs": 372000,
-      "endMs": 375000,
+      "id": 81,
+      "startMs": 372620,
+      "endMs": 375780,
       "en": "As the Earth reaches the orbit of Pluto and the Kuiper Belt,",
       "zh": "随着地球来到冥王星轨道和柯伊伯带所在的区域，",
       "note": "orbit of 后接沿该轨道运行的天体；文中表示设想地球走到相近距离，不是现实里改变了冥王星的轨道。",
@@ -1310,9 +1220,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 375000,
-      "endMs": 379000,
+      "id": 82,
+      "startMs": 376140,
+      "endMs": 379700,
       "en": "the Sun is still the brightest star in the sky, but it's one among many,",
       "zh": "太阳依然是天上最亮的星，但它只是许多星星中的一颗，",
       "note": "among 强调被放进较大的群体里看；太阳仍是恒星，画面变暗来自距离和模拟的大气变化。",
@@ -1325,9 +1235,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 379000,
-      "endMs": 382000,
+      "id": 83,
+      "startMs": 380160,
+      "endMs": 382220,
       "en": "with stars now visible during the day.",
       "zh": "如今连白天也能看见其他星星。",
       "note": "visible 表示能被看见；during 引出可见的时间段，而不是说这些星星只在白天存在。",
@@ -1340,24 +1250,24 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 382000,
-      "endMs": 386000,
-      "en": "The temperature is now barely 40 kelvin, or 40 degrees Celsius above absolute zero,",
-      "zh": "此时，按模拟，温度只比绝对零度高约 40 摄氏度，也就是约 40 开尔文，",
-      "note": "above 在这里表示温差；高出绝对零度 40 摄氏度的温差相当于 40 K，而不是环境温度为正 40 摄氏度。",
+      "id": 84,
+      "startMs": 382800,
+      "endMs": 386720,
+      "en": "The temperature is now barely 40 degrees Celsius above absolute zero,",
+      "zh": "此时温度仅比绝对零度高约40摄氏度，",
+      "note": "above absolute zero 表示相对于绝对零度的温差，不是环境温度为正40摄氏度。",
       "vocabs": [
         {
           "word": "above absolute zero",
           "meaning": "高于绝对零度",
-          "example": "The lesson shows how to read temperatures above absolute zero."
+          "example": "The experiment measures temperatures above absolute zero."
         }
       ]
     },
     {
-      "id": 91,
-      "startMs": 386000,
-      "endMs": 390000,
+      "id": 85,
+      "startMs": 386720,
+      "endMs": 389820,
       "en": "below the freezing temperature of the gases in the atmosphere.",
       "zh": "低到足以让大气中的一些成分凝结或凝固。",
       "note": "the … in 界定讨论范围；是否凝结或凝固不只看温度，还取决于成分和其分压。",
@@ -1370,9 +1280,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 390000,
-      "endMs": 394000,
+      "id": 86,
+      "startMs": 390880,
+      "endMs": 394400,
       "en": "A weird spectacle, enjoyed by no one unfortunately,",
       "zh": "一幕奇景就要上演，可惜已经无人欣赏，",
       "note": "spectacle 强调引人注目的场面；enjoyed by no one 是影片用假想无人观看来加强冷清感，不是对所有可能幸存者的统计。",
@@ -1385,9 +1295,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 394000,
-      "endMs": 399000,
+      "id": 87,
+      "startMs": 395140,
+      "endMs": 399160,
       "en": "unfolds as the atmosphere turns into nitrogen and then oxygen snow.",
       "zh": "大气中的氮和氧按片中设想先后凝结，像雪一样落下。",
       "note": "turn into 描述相态与外观的改变；原片给的是视觉顺序示意，具体凝结条件取决于温度与分压，并非确定的全球时间表。",
@@ -1400,24 +1310,24 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 399000,
-      "endMs": 405000,
-      "en": "Over a few years, in this scenario it is deposited into an icy sheet roughly ten meters thick,",
-      "zh": "几年的时间里，这些沉积物会在地表形成冰层；影片用大约十米来示意厚度，",
-      "note": "over 表示过程持续在一段时间内；厚度与形成速度是模型示意，不是全球均匀而精确的十米。",
+      "id": 88,
+      "startMs": 399480,
+      "endMs": 405100,
+      "en": "Over a few years, it's deposited into an icy 10-meter-thick sheet all over the planet's surface,",
+      "zh": "数年间，它会沉积为遍布行星表面的十米厚冰层，",
+      "note": "over 表示在一段时间内逐渐发生；厚度是原作者在设想中的描述。",
       "vocabs": [
         {
-          "word": "Over a few years",
-          "meaning": "在数年间；历经几年",
-          "example": "Over a few years, the courtyard filled with small trees."
+          "word": "deposited",
+          "meaning": "沉积",
+          "example": "Sediment was deposited on the riverbed."
         }
       ]
     },
     {
-      "id": 95,
-      "startMs": 405000,
-      "endMs": 408000,
+      "id": 89,
+      "startMs": 405100,
+      "endMs": 407420,
       "en": "with only a thin whisper of gas remaining.",
       "zh": "只剩下极其稀薄的一点气体。",
       "note": "whisper 原指低语；这里借指残留的气体少到几乎感觉不到，不是说气体发出了声音。",
@@ -1430,9 +1340,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 408000,
-      "endMs": 412000,
+      "id": 90,
+      "startMs": 408260,
+      "endMs": 412460,
       "en": "The frozen corpses of flora and fauna are buried beneath them.",
       "zh": "地表动植物冻僵的遗体也被埋在这些沉积物下面。",
       "note": "flora 指植物整体，fauna 指动物整体；这里的遗体主要是情境所描述的地表生物，不能据此排除地下残存生命。",
@@ -1445,9 +1355,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 412000,
-      "endMs": 416000,
+      "id": 91,
+      "startMs": 412720,
+      "endMs": 416220,
       "en": "As Earth leaves the solar system, it becomes a rogue planet,",
       "zh": "地球离开太阳系后，会成为一颗流浪行星，",
       "note": "rogue planet 指未束缚于恒星而独行的行星；rogue 不是说行星具有“叛逆性格”。",
@@ -1460,24 +1370,24 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 416000,
-      "endMs": 422000,
-      "en": "traveling alone through the dark, looking lifeless and in solitude.",
-      "zh": "独自在黑暗中漂泊，看起来毫无生机，格外孤寂。",
-      "note": "traveling 搭配 alone 描绘孤立感；lifeless 是片中描述地表冷寂的叙事形象，不是确认所有生命都消失。",
+      "id": 92,
+      "startMs": 416460,
+      "endMs": 421560,
+      "en": "traveling alone through the dark, lifeless and in solitude.",
+      "zh": "独自在黑暗中漂泊，毫无生机，格外孤寂。",
+      "note": "lifeless 描写想象中冷寂的地球，并不确认所有生命都消失。",
       "vocabs": [
         {
-          "word": "traveling alone through the dark",
-          "meaning": "独自在黑暗中漂泊",
-          "example": "The story opens with a boat traveling alone through the dark."
+          "word": "in solitude",
+          "meaning": "在孤寂中",
+          "example": "She spent a quiet evening in solitude."
         }
       ]
     },
     {
-      "id": 99,
-      "startMs": 422000,
-      "endMs": 425000,
+      "id": 93,
+      "startMs": 422820,
+      "endMs": 424760,
       "en": "But weirdly enough, there is hope.",
       "zh": "可说来也怪，还是有希望。",
       "note": "enough 放在副词之后形成句首插入语，表示接下来这点令人意外。",
@@ -1490,9 +1400,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 425000,
-      "endMs": 429000,
+      "id": 94,
+      "startMs": 425980,
+      "endMs": 429220,
       "en": "Humanity would not be surprised by this potential extinction event.",
       "zh": "对人类来说，这种可能引发灭绝的事件未必会来得毫无预警。",
       "note": "potential 表示有这种可能性，不等于灭绝一定发生；能否提前发现仍要视情境而定。",
@@ -1505,24 +1415,24 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 429000,
-      "endMs": 432000,
-      "en": "In this scenario, we might notice it thousands of years in advance.",
-      "zh": "按片中设想，我们或许能提前数千年察觉。",
-      "note": "in advance 表示先于事件发生；数千年是影片情境设定，实际预警时间取决于观测和假想事件的具体条件。",
+      "id": 95,
+      "startMs": 429880,
+      "endMs": 432020,
+      "en": "We'd notice it thousands of years in advance.",
+      "zh": "我们会提前数千年察觉到它。",
+      "note": "We'd 是 We would，表达假想条件下的结果；不是现实事件时间预报。",
       "vocabs": [
         {
-          "word": "thousands of years in advance",
-          "meaning": "提前数千年",
-          "example": "In the story, the archive was prepared thousands of years in advance."
+          "word": "in advance",
+          "meaning": "提前",
+          "example": "We booked the tickets in advance."
         }
       ]
     },
     {
-      "id": 102,
-      "startMs": 432000,
-      "endMs": 437000,
+      "id": 96,
+      "startMs": 432580,
+      "endMs": 436300,
       "en": "There's not a lot we could do to stop a star, but we could prepare.",
       "zh": "我们没什么办法拦下一颗恒星，但可以先做准备。",
       "note": "could 表示有一定可能或余地；but 把无法阻止起因和设想中能做的准备区分开。",
@@ -1535,9 +1445,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 437000,
-      "endMs": 442000,
+      "id": 97,
+      "startMs": 437140,
+      "endMs": 442440,
       "en": "Most of us would perish, but a few million could survive in huge artificial complexes",
       "zh": "在这个假想场景中，多数人无法幸存，但或许有数百万人能在巨大的人工设施中活下来。",
       "note": "complex 作名词指一整组相关设施；人数和规模是作者的科幻想象，不能作灾难预测。",
@@ -1550,9 +1460,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 442000,
-      "endMs": 445000,
+      "id": 98,
+      "startMs": 442900,
+      "endMs": 444840,
       "en": "powered by geothermal and nuclear energy,",
       "zh": "这些设施在设想中由地热和核能供能。",
       "note": "powered by 是分词短语，说明能源来自哪里；这里仅列虚构场景所能设想的能源类别。",
@@ -1565,9 +1475,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 445000,
-      "endMs": 449000,
+      "id": 99,
+      "startMs": 445380,
+      "endMs": 448860,
       "en": "possibly even fusion if we can learn to use the ice around us for power.",
       "zh": "甚至可能用到聚变能，前提是未来能找到利用周围冰中资源的办法。",
       "note": "possibly 与 if 都限制可信度；这是影片提出的科幻可能性，没有展示或保证这种能源能落地。",
@@ -1580,9 +1490,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 449000,
-      "endMs": 453000,
+      "id": 100,
+      "startMs": 449540,
+      "endMs": 453200,
       "en": "Here, humanity might survive for hundreds of thousands of years.",
       "zh": "靠这样的设施，影片设想人类或许还能延续几十万年。",
       "note": "hundreds of thousands 表示数十万的量级；might survive 说明是假想条件下的推测，不是可靠寿命。",
@@ -1595,9 +1505,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 453000,
-      "endMs": 457000,
+      "id": 101,
+      "startMs": 453940,
+      "endMs": 456580,
       "en": "At some point, we would become used to our circumstances",
       "zh": "到了某个时候，我们可能就会习惯自己的处境，",
       "note": "used to 在这里作形容词，后接名词或动名词；become 表示从不习惯到逐渐习惯。",
@@ -1610,9 +1520,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 457000,
-      "endMs": 460000,
+      "id": 102,
+      "startMs": 457100,
+      "endMs": 460160,
       "en": "and new generations would watch documentaries in disbelief",
       "zh": "后代则会难以置信地观看纪录片，",
       "note": "in 后接情绪名词，用于描述观看时的反应；作者在此想象未来一代如何看历史。",
@@ -1625,9 +1535,9 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 460000,
-      "endMs": 464000,
+      "id": 103,
+      "startMs": 460160,
+      "endMs": 464100,
       "en": "about the time we had our own star and could walk the surface of Earth.",
       "zh": "看当年我们有自己的恒星，还能在地球表面行走的时代。",
       "note": "walk 在这里直接接行走所经过的区域，也可说 walk on the surface；own star 指我们的太阳，是片尾从未来回望的表述。",
@@ -1640,9 +1550,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 465000,
-      "endMs": 468000,
+      "id": 104,
+      "startMs": 464720,
+      "endMs": 467920,
       "en": "and at some point, we might decide to look for another home.",
       "zh": "到某个时候，我们也许会决定去寻找另一个家园。",
       "note": "look for 指还在寻找，和表示已找到的 find 不同；might 标明这是未来设想。",
@@ -1655,9 +1565,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 468000,
-      "endMs": 472000,
+      "id": 105,
+      "startMs": 468380,
+      "endMs": 472320,
       "en": "If the Earth were lucky enough to pass by another star with a habitable planet,",
       "zh": "如果地球足够幸运，从一颗有宜居行星的恒星附近经过，",
       "note": "形容词后接 enough 再加不定式，表示条件足够；were 和 could 把整个情景设定为假想。",
@@ -1670,9 +1580,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 472000,
-      "endMs": 474000,
+      "id": 106,
+      "startMs": 472680,
+      "endMs": 474100,
       "en": "we could try to make a fresh start.",
       "zh": "我们或许会试着从头开始。",
       "note": "fresh start 表示放下既有困境、开启新阶段；could try 表示能尝试，不保证成功。",
@@ -1685,24 +1595,24 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 474000,
-      "endMs": 479000,
-      "en": "[Science clarification] Spaceflight would avoid atmospheric drag, but reaching another world would still be difficult.",
-      "zh": "【科学说明】没有大气就少了空气阻力，但飞到另一个世界依然很难。",
-      "note": "spaceflight 指太空飞行；大气稀薄并不消除地球引力，也不解决加速、航行或生命保障问题。",
+      "id": 107,
+      "startMs": 474600,
+      "endMs": 478840,
+      "en": "Spaceflight, oddly enough, would become very easy without the atmosphere in the way.",
+      "zh": "奇怪的是，没有大气层阻挡，太空飞行将变得非常容易。",
+      "note": "in the way 表示造成阻碍；这是视频原说法，没有大气并不消除重力、加速和生命保障等挑战。",
       "vocabs": [
         {
-          "word": "Spaceflight",
-          "meaning": "航天飞行",
-          "example": "Spaceflight requires careful planning even when there is no air resistance."
+          "word": "oddly enough",
+          "meaning": "奇怪的是",
+          "example": "Oddly enough, the old device still worked."
         }
       ]
     },
     {
-      "id": 114,
-      "startMs": 479000,
-      "endMs": 483000,
+      "id": 108,
+      "startMs": 479240,
+      "endMs": 483080,
       "en": "So it's not unthinkable that the last survivors would leave Earth behind",
       "zh": "所以，并非无法想象，最后的幸存者也许会离开地球，",
       "note": "双重否定的效果较委婉，只表示有想象空间，不给发生概率。",
@@ -1715,9 +1625,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 483000,
-      "endMs": 487000,
+      "id": 109,
+      "startMs": 483080,
+      "endMs": 486400,
       "en": "and try again on a new planet, around a new star.",
       "zh": "在绕着另一颗恒星运行的新行星上重新尝试。",
       "note": "around 在天文描述中可表示公转关系，这里接在 new planet 后补充说明。",
@@ -1730,9 +1640,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 487000,
-      "endMs": 490000,
+      "id": 110,
+      "startMs": 486980,
+      "endMs": 489580,
       "en": "Maybe one day, thousands of years later,",
       "zh": "也许几千年后的某一天，",
       "note": "later 从叙事中的某个时间点算起，不一定以说话当时为起点。",
@@ -1745,9 +1655,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 490000,
-      "endMs": 494000,
+      "id": 111,
+      "startMs": 490080,
+      "endMs": 493880,
       "en": "the descendants of humanity will tell legends about Earth's ancient past.",
       "zh": "人类的后代还会讲述地球遥远往事的传说。",
       "note": "tell legends 比 tell facts 更侧重流传的故事，片中是想象未来回望现在。",
@@ -1760,9 +1670,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 494000,
-      "endMs": 499000,
+      "id": 112,
+      "startMs": 494100,
+      "endMs": 499300,
       "en": "Stories of our lost home, of a mysterious icy planet,",
       "zh": "故事会讲起我们失去的家园，那颗神秘的冰封行星，",
       "note": "lost 在这里表示已经不再拥有，不是迷路；之后的 planet 同位解释这个家园。",
@@ -1775,9 +1685,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 499000,
-      "endMs": 504000,
+      "id": 113,
+      "startMs": 499960,
+      "endMs": 503780,
       "en": "floating alone and empty through the dark of space.",
       "zh": "孤独而空寂地漂在幽暗的太空中。",
       "note": "floating 是分词，修饰前条的 planet；empty 在这里表现故事里的空寂感。",
@@ -1790,9 +1700,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 505000,
-      "endMs": 507000,
+      "id": 114,
+      "startMs": 504820,
+      "endMs": 507120,
       "en": "Welcome to the Kurzgesagt lab.",
       "zh": "欢迎来到 Kurzgesagt 实验室。",
       "note": "welcome to 用于迎接观众进入某地；这里是原片的动画商品展示场景，不是真实天体实验室。",
@@ -1805,9 +1715,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 507000,
-      "endMs": 510000,
+      "id": 115,
+      "startMs": 507740,
+      "endMs": 509940,
       "en": "Let's conduct a few stellar experiments.",
       "zh": "我们来做几个关于恒星的演示。",
       "note": "stellar 在此指恒星的，和口语里“很出色”的 stellar 用法不同；演示是动画设定。",
@@ -1820,9 +1730,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 510000,
-      "endMs": 513000,
+      "id": 116,
+      "startMs": 510580,
+      "endMs": 513200,
       "en": "We'll first add some more mass to this protostar.",
       "zh": "先给这颗原恒星再加些质量。",
       "note": "some more 表示在已有数量上再添加；动画是在调节假想天体的模型参数。",
@@ -1835,9 +1745,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 513000,
-      "endMs": 516000,
+      "id": 117,
+      "startMs": 513780,
+      "endMs": 515740,
       "en": "More? A bit more?",
       "zh": "还加吗？再加一点？",
       "note": "口语省略主谓和名词，完整意思可按上下文补成 a bit more mass。",
@@ -1850,9 +1760,9 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 516000,
-      "endMs": 519000,
+      "id": 118,
+      "startMs": 516600,
+      "endMs": 518820,
       "en": "Wow, we've just created a blue giant,",
       "zh": "哇，我们刚做出了一颗蓝巨星，",
       "note": "giant 在天文学里可指巨星；created 是动画里的说法，下面不是展示真实恒星实验。",
@@ -1865,9 +1775,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 519000,
-      "endMs": 522000,
+      "id": 119,
+      "startMs": 519220,
+      "endMs": 521580,
       "en": "a star with ten times the mass of our sun.",
       "zh": "质量是太阳的十倍。",
       "note": "ten times the mass of 比较的是质量，不是体积；初始质量本身也不足以决定演化遗迹是什么。",
@@ -1880,9 +1790,9 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 522000,
-      "endMs": 525000,
+      "id": 120,
+      "startMs": 521580,
+      "endMs": 524920,
       "en": "Let's now add a couple of million years and see what happens.",
       "zh": "现在让时间快进几百万年，看看会发生什么。",
       "note": "what happens 是 see 的间接疑问宾语，保持陈述语序；加几年指动画跳过时间。",
@@ -1895,54 +1805,39 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 525000,
-      "endMs": 527000,
-      "en": "A supernova.",
-      "zh": "一次超新星爆发。",
-      "note": "supernova 常指恒星剧烈爆发的现象；并不是所有爆发留下的致密天体都相同。",
+      "id": 121,
+      "startMs": 525480,
+      "endMs": 527520,
+      "en": "A supernova. Breathtaking.",
+      "zh": "一次超新星爆发。令人惊叹。",
+      "note": "supernova 是恒星剧烈爆发的现象，breathtaking 是感叹。",
       "vocabs": [
         {
-          "word": "A supernova",
-          "meaning": "一次超新星爆发",
-          "example": "A supernova briefly brightens the sky in the opening illustration."
+          "word": "supernova",
+          "meaning": "超新星爆发",
+          "example": "The supernova briefly brightened the sky."
         }
       ]
     },
     {
-      "id": 128,
-      "startMs": 527000,
-      "endMs": 528000,
-      "en": "Breathtaking.",
-      "zh": "令人震撼。",
-      "note": "字面像“让人屏住呼吸”，可用于震撼而壮观的景象；独立成句是口语感叹。",
+      "id": 122,
+      "startMs": 528660,
+      "endMs": 531440,
+      "en": "And look, it leaves behind a black hole.",
+      "zh": "你看，它留下了一个黑洞。",
+      "note": "leave behind 表示留下；这里是视频插图的结果，并非所有类似质量恒星都必然形成黑洞。",
       "vocabs": [
         {
-          "word": "Breathtaking",
-          "meaning": "令人惊叹的",
-          "example": "Breathtaking was the only word we could think of at the summit."
+          "word": "leaves behind",
+          "meaning": "留下",
+          "example": "The receding tide leaves behind shells."
         }
       ]
     },
     {
-      "id": 129,
-      "startMs": 528000,
-      "endMs": 532000,
-      "en": "And look, in this illustration it leaves behind a black hole. [Science clarification: the remnant need not be a black hole.]",
-      "zh": "在这张示意图里，它留下了黑洞。【科学说明】恒星爆炸后的遗迹不一定是黑洞。",
-      "note": "look 在这里是引导注意力的插语；约十个太阳质量的初始恒星不必然留下黑洞，在部分情形也可能留下中子星。",
-      "vocabs": [
-        {
-          "word": "And look",
-          "meaning": "瞧；你看",
-          "example": "And look, there's a handwritten note on the back."
-        }
-      ]
-    },
-    {
-      "id": 130,
-      "startMs": 532000,
-      "endMs": 534000,
+      "id": 123,
+      "startMs": 532500,
+      "endMs": 533440,
       "en": "Fascinating stuff.",
       "zh": "真有意思。",
       "note": "stuff 是不可数的口语名词，指刚讨论的一组事情，不指某一具体物品。",
@@ -1955,9 +1850,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 534000,
-      "endMs": 536000,
+      "id": 124,
+      "startMs": 534440,
+      "endMs": 536140,
       "en": "Now we record our findings.",
       "zh": "现在来记录我们的发现。",
       "note": "record 作动词表示记录；findings 是调查或演示得到的内容，而这次是动画里的记录。",
@@ -1970,9 +1865,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 536000,
-      "endMs": 539000,
+      "id": 125,
+      "startMs": 536820,
+      "endMs": 538540,
       "en": "Be careful to preserve the sparkle.",
       "zh": "小心，别弄丢了那点闪亮的效果。",
       "note": "preserve 强调不让原有特征消退；sparkle 可以指闪光，也可比喻有趣或鲜活的风格。",
@@ -1985,9 +1880,9 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 539000,
-      "endMs": 542000,
+      "id": 126,
+      "startMs": 539540,
+      "endMs": 541580,
       "en": "It's now time for Duck's final inspection.",
       "zh": "现在轮到小鸭做最后验收了。",
       "note": "inspection 多指仔细查看是否符合要求；小鸭验收是原片的创作玩笑。",
@@ -2000,9 +1895,9 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 542000,
-      "endMs": 544000,
+      "id": 127,
+      "startMs": 542260,
+      "endMs": 543620,
       "en": "This one is always a nail-biter.",
       "zh": "这一关总让人捏一把汗。",
       "note": "nail-biter 是习语，常指悬念持续到最后的比赛或关卡。",
@@ -2015,9 +1910,9 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 544000,
-      "endMs": 546000,
+      "id": 128,
+      "startMs": 543960,
+      "endMs": 545540,
       "en": "He has incredibly high standards.",
       "zh": "它的标准高得不得了。",
       "note": "incredibly 在这里是程度副词，相当于非常；high standards 指对质量要求高。",
@@ -2030,9 +1925,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 546000,
-      "endMs": 549000,
+      "id": 129,
+      "startMs": 546100,
+      "endMs": 549280,
       "en": "Lucky for us, our work is scientifically accurate,",
       "zh": "好在，按当时创作者的介绍，作品讲究科学准确，",
       "note": "scientifically 修饰 accurate，限定准确性所指的方面；这是原片的宣传性自述，不代表每个简化情景都没有例外。",
@@ -2045,9 +1940,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 549000,
-      "endMs": 552000,
+      "id": 130,
+      "startMs": 549740,
+      "endMs": 552640,
       "en": "offers an overview of important astrophysical processes,",
       "zh": "概括了重要的天体物理过程，",
       "note": "an overview 是总览，不是逐一详细讲解；astrophysical 修饰与天体物理相关的过程。",
@@ -2060,9 +1955,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 552000,
-      "endMs": 554000,
+      "id": 131,
+      "startMs": 552640,
+      "endMs": 554340,
       "en": "and is a real stunner.",
       "zh": "看起来也真的很亮眼。",
       "note": "stunner 是非正式名词，可指特别好看的人、事或物；real 在这里是加强语气。",
@@ -2075,9 +1970,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 554000,
-      "endMs": 556000,
+      "id": 132,
+      "startMs": 555140,
+      "endMs": 556340,
       "en": "Duck approves.",
       "zh": "小鸭批准了。",
       "note": "approve 可不带宾语，意为表示认可；Duck 是原片角色名。",
@@ -2090,9 +1985,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 556000,
-      "endMs": 559000,
+      "id": 133,
+      "startMs": 557080,
+      "endMs": 559840,
       "en": "Looks like it's ready to be shared with the world as a poster,",
       "zh": "看起来，可以把它做成海报，和大家分享了。",
       "note": "as 加名词表示采用的形式，不同于 like a poster 的“像海报一样”。",
@@ -2105,9 +2000,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 559000,
-      "endMs": 563000,
+      "id": 134,
+      "startMs": 560280,
+      "endMs": 563540,
       "en": "a very special piece of Kurzgesagt you can take home and touch.",
       "zh": "这样就能把一件特别的 Kurzgesagt 作品带回家，亲手摸得到。",
       "note": "take home 可不带 to；两个动词由 and 并列，介绍的是实体海报。",
@@ -2120,9 +2015,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 563000,
-      "endMs": 565000,
+      "id": 135,
+      "startMs": 564240,
+      "endMs": 565780,
       "en": "You can get this very special poster,",
       "zh": "创作者当时说，这张特别的海报，",
       "note": "very 修饰 special，体现宣传语气；这里转述原片商品介绍，不是现在的推荐或供应承诺。",
@@ -2135,9 +2030,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 565000,
-      "endMs": 568000,
+      "id": 136,
+      "startMs": 565780,
+      "endMs": 568540,
       "en": "along with many other sciency and spacey things,",
       "zh": "还有许多和科学、太空有关的小物件，",
       "note": "sciency 和 spacey 在此是轻松、带俏皮感的描述；spacey 在其他语境也可指心不在焉。",
@@ -2150,9 +2045,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 568000,
-      "endMs": 571000,
+      "id": 137,
+      "startMs": 568540,
+      "endMs": 571440,
       "en": "created with love and care from our shop.",
       "zh": "都是他们用心制作、当时在自家商店提供的。",
       "note": "过去分词短语补充商品的制作方式；with love and care 是原片的品牌口播。",
@@ -2165,11 +2060,11 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 571000,
-      "endMs": 576000,
+      "id": 138,
+      "startMs": 572320,
+      "endMs": 576140,
       "en": "Every Kurzgesagt product you buy directly funds another moment",
-      "zh": "按原片的说法，你每买一件 Kurzgesagt 商品，就会为团队争取一点",
+      "zh": "你每购买一件 Kurzgesagt 的商品，就直接为我们争取多一点",
       "note": "fund 作动词是提供经费；another moment 用创作者的工作时间说明其资助逻辑，是当时自述。",
       "vocabs": [
         {
@@ -2180,9 +2075,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 576000,
-      "endMs": 578000,
+      "id": 139,
+      "startMs": 576140,
+      "endMs": 578660,
       "en": "we get to spend working on our videos.",
       "zh": "可以用来制作视频的时间。",
       "note": "spend time doing something 表示花时间做事；working on 侧重正在处理的项目。",
@@ -2195,9 +2090,9 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 578000,
-      "endMs": 581000,
+      "id": 140,
+      "startMs": 579180,
+      "endMs": 581940,
       "en": "Thank you so much for being a part of our story",
       "zh": "谢谢你成为我们故事的一部分，",
       "note": "thank you for 后接 -ing，感谢某个行为；story 此处泛指频道成长历程。",
@@ -2210,9 +2105,9 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 581000,
-      "endMs": 584000,
+      "id": 141,
+      "startMs": 581940,
+      "endMs": 584540,
       "en": "and for making this channel possible.",
       "zh": "也谢谢你让这个频道成为可能。",
       "note": "make + 宾语 + 形容词表示使某种结果实现；承接上一条的 thank you for。",
