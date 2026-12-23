@@ -6,1696 +6,1216 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 7000,
-      "en": "Humans are proud of a lot of things, from particle accelerators, to poetry, to Pokémon.",
-      "zh": "人类引以为傲的东西很多，从粒子加速器到诗歌，再到宝可梦。",
-      "note": "proud 搭配 of，后接所引以为傲的事物；from ... to ... 表示列举跨越很广。",
+      "startMs": 720,
+      "endMs": 6300,
+      "en": "Humans are proud of a lot of things, from particle accelerators to poetry to Pokémon.",
+      "zh": "人类为很多事物感到自豪，从粒子加速器到诗歌，再到宝可梦。",
+      "note": "from...to...to... 列举跨度很大的事物，建立幽默对比。",
       "vocabs": [
         {
-          "word": "are proud of",
-          "meaning": "以……为傲",
-          "example": "We are proud of the little garden we built together."
+          "word": "proud of",
+          "meaning": "为……自豪",
+          "example": "The team is proud of its work."
         }
       ]
     },
     {
       "id": 2,
       "startMs": 7000,
-      "endMs": 12000,
+      "endMs": 11500,
       "en": "All of them made possible because of something humans value extremely highly, intelligence.",
-      "zh": "这些东西之所以能出现，离不开人类极为看重的一种能力：智能。",
-      "note": "value 在这里作动词，指重视而不是估价；extremely highly 把语气进一步加强。",
+      "zh": "而这一切之所以成为可能，是因为人类极为看重的一种东西：智能。",
+      "note": "省略式表达 made possible；value 作动词表示重视。",
       "vocabs": [
         {
-          "word": "humans value extremely highly",
-          "meaning": "人类极为看重",
-          "example": "Time with family is something many people value extremely highly."
+          "word": "value",
+          "meaning": "重视；珍视",
+          "example": "We value creativity."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 12000,
-      "endMs": 19000,
+      "startMs": 12560,
+      "endMs": 18740,
       "en": "We think of intelligence as a trait, like height or strength, but when we try to define it, things get fuzzy.",
-      "zh": "我们常把智能当作身高或力量那样的特征，但真要定义它，界线就模糊了。",
-      "note": "get 加形容词表示状态变化；fuzzy 由边缘模糊引申为概念难以明确划分。",
+      "zh": "我们把智能看作一种特征，就像身高或力量，但当试图给它下定义时，情况就变得模糊起来。",
+      "note": "think of A as B 表将A看作B；fuzzy 指边界不清。",
       "vocabs": [
         {
-          "word": "things get fuzzy",
-          "meaning": "事情变得模糊不清",
-          "example": "Things get fuzzy when the instructions use two different names for the same button."
+          "word": "trait",
+          "meaning": "特征",
+          "example": "Patience is a useful trait."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 19000,
-      "endMs": 25000,
+      "startMs": 19480,
+      "endMs": 25080,
       "en": "In a nutshell, intelligence is a mechanism to solve problems, especially the problem of staying alive,",
-      "zh": "简单说，我们可以把智能看成解决问题的一套机制，尤其是解决如何生存的问题，",
-      "note": "to solve 说明用途；In a nutshell 表这是便于讨论的概括，并非唯一公认定义。",
+      "zh": "简而言之，智能是一种解决问题的机制，尤其是解决生存问题，",
+      "note": "in a nutshell 指简而言之；后句进一步解释生存问题。",
       "vocabs": [
         {
-          "word": "a mechanism to solve problems",
-          "meaning": "解决问题的一套机制",
-          "example": "The committee set up a mechanism to solve problems before they escalated."
+          "word": "mechanism",
+          "meaning": "机制",
+          "example": "The mechanism helps regulate temperature."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 25000,
-      "endMs": 31000,
-      "en": "which involves finding food and shelter, fighting sexual competitors, or fleeing from predators.",
-      "zh": "比如寻找食物和栖身之处、与同类争夺繁殖机会，或者躲开捕食者。",
-      "note": "finding、fighting、fleeing 都是 involves 后并列的动名词；这里列的是自然行为类别。",
+      "startMs": 25460,
+      "endMs": 30680,
+      "en": "which involves finding food and shelter, fighting sexual competitors or fleeing from predators.",
+      "zh": "包括寻找食物和庇护所、与求偶竞争者竞争，或逃离捕食者。",
+      "note": "which 引导非限定性定语从句。",
       "vocabs": [
         {
-          "word": "finding food and shelter",
-          "meaning": "寻找食物和庇护所",
-          "example": "The documentary follows the animals finding food and shelter."
+          "word": "predators",
+          "meaning": "捕食者",
+          "example": "Rabbits avoid predators."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 31000,
-      "endMs": 41000,
-      "en": "Intelligence is not a single thing, it includes the ability to gather knowledge, to learn, be creative, form strategies, or engage in critical thinking.",
-      "zh": "智能并非单一的东西。它涉及获取知识、学习、创造、规划，以及批判性思考等能力。",
-      "note": "engage in 表参与或开展某种活动；这串例子是多种能力，不一定能合并为一个简单的高低排名。",
+      "startMs": 31660,
+      "endMs": 41060,
+      "en": "Intelligence is not a single thing. It includes the ability to gather knowledge, to learn, be creative, form strategies, or engage in critical thinking.",
+      "zh": "智能并不是单一事物。它包括获取知识、学习、创造、制定策略或开展批判性思考的能力。",
+      "note": "多个动词并列列举能力；critical thinking 指审辨信息和判断的思维。",
       "vocabs": [
         {
-          "word": "engage in critical thinking",
-          "meaning": "进行批判性思考",
-          "example": "The seminar encourages students to engage in critical thinking."
+          "word": "critical thinking",
+          "meaning": "批判性思考",
+          "example": "Critical thinking helps evaluate evidence."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 41000,
-      "endMs": 52000,
-      "en": "It manifests itself in a huge variety of behaviors, from hardwired or instinct-like reactions, to different degrees of learning, to some sort of awareness.",
-      "zh": "这些能力表现在很多行为里：从先天或近似本能的反应，到程度不同的学习，再到某种觉察。",
-      "note": "from ... to ... 画出广泛范围；本能样反应和后天学习是不同来源，是否都算智能仍有争论。",
+      "startMs": 41980,
+      "endMs": 45440,
+      "en": "It manifests itself in a huge variety of behaviors,",
+      "zh": "它表现为多种多样的行为，",
+      "note": "manifest itself 表现出来。",
       "vocabs": [
         {
-          "word": "a huge variety of behaviors",
-          "meaning": "多种多样的行为",
-          "example": "The camera recorded a huge variety of behaviors at the pond."
+          "word": "manifests",
+          "meaning": "表现；显现",
+          "example": "Stress manifests itself in different ways."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 52000,
-      "endMs": 57000,
-      "en": "But not all scientists agree where it begins or what even should count as intelligence.",
-      "zh": "不过，科学家并不都同意，智能从哪里开始，又到底哪些行为才算智能。",
-      "note": "count as 指被看作某种类别；not all scientists agree 表部分不一致，不是说完全没有共识。",
+      "startMs": 46180,
+      "endMs": 52080,
+      "en": "from hardwired or instinct-like reactions to different degrees of learning to some sort of awareness.",
+      "zh": "从预设或类似本能的反应，到不同程度的学习，再到某种觉察。",
+      "note": "from...to... 列举不同层次；hardwired 指预设的。",
       "vocabs": [
         {
-          "word": "should count as intelligence",
-          "meaning": "应当算作智能",
-          "example": "The panel asked which responses should count as intelligence."
+          "word": "hardwired",
+          "meaning": "预设的；固有的",
+          "example": "Some behaviors are hardwired."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 57000,
-      "endMs": 65000,
-      "en": "To make this even more complicated, intelligence is also connected to consciousness, since awareness is helpful for problem-solving.",
-      "zh": "让问题更复杂的是，智能也和意识有关，因为觉察有助于解决问题。",
-      "note": "helpful for 只说有帮助，不代表必不可少；意识和智能有关，但不是同一个概念。",
+      "startMs": 52740,
+      "endMs": 57520,
+      "en": "But not all scientists agree where it begins or what even should count as intelligence.",
+      "zh": "但并非所有科学家都认同智能从哪里开始，甚至什么应该算作智能。",
+      "note": "not all 表并非全部；count as 意为被视为。",
       "vocabs": [
         {
-          "word": "awareness is helpful for problem-solving",
-          "meaning": "觉察对解决问题有帮助",
-          "example": "The author argues that awareness is helpful for problem-solving in this example."
+          "word": "count as",
+          "meaning": "算作；被视为",
+          "example": "Does this count as progress?"
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 65000,
-      "endMs": 70000,
-      "en": "But we're exploring consciousness in other videos, so today we'll leave it aside.",
-      "zh": "不过，我们会在其他视频中探讨意识，这次先把它放在一边。",
-      "note": "leave something aside 指先不讨论另一个议题；it 回指意识，并非否定其关联。",
+      "startMs": 57700,
+      "endMs": 65500,
+      "en": "To make this even more complicated, intelligence is also connected to consciousness since awareness is helpful for problem-solving.",
+      "zh": "让问题更复杂的是，智能与意识也有关，因为觉察有助于解决问题。",
+      "note": "to make... 为补充引导语；since 表原因。",
       "vocabs": [
         {
-          "word": "we'll leave it aside",
-          "meaning": "我们暂且不谈它",
-          "example": "That question deserves time, so we'll leave it aside until tomorrow."
+          "word": "consciousness",
+          "meaning": "意识",
+          "example": "Consciousness is difficult to define."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 70000,
-      "endMs": 80000,
-      "en": "Okay, intelligence isn't exactly clear-cut, so maybe we can think of it as more like a flexible set of skills, a toolbox.",
-      "zh": "好，既然智能没有那么清楚的界线，也许可以把它想成一套灵活的技能，像个工具箱。",
-      "note": "a set of 表一组相关事物；工具箱是帮助理解不同能力组合的比喻，不是一种测量标准。",
+      "startMs": 66080,
+      "endMs": 70380,
+      "en": "But we're exploring consciousness in other videos, so today we'll leave it aside.",
+      "zh": "但我们会在其他视频中探索意识，因此今天先把它放在一边。",
+      "note": "leave something aside 表暂且不考虑某事。",
       "vocabs": [
         {
-          "word": "a flexible set of skills",
-          "meaning": "一套灵活的技能",
-          "example": "The role calls for a flexible set of skills."
+          "word": "leave it aside",
+          "meaning": "暂时搁置",
+          "example": "Let's leave it aside for now."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 81000,
-      "endMs": 90000,
-      "en": "The most basic tools in the intelligence toolbox are the ability to gather information, to save it, and to use it to learn.",
-      "zh": "这个工具箱里最基础的几件工具，是获取信息、储存信息，以及利用信息学习。",
-      "note": "ability 后接不定式说明具体能力；gather、save、use 在句中是并列动作。",
+      "startMs": 71240,
+      "endMs": 79760,
+      "en": "Okay, intelligence isn't exactly clear-cut, so maybe we can think of it as more like a flexible set of skills. A toolbox.",
+      "zh": "好吧，智能并非界限分明，所以也许可以把它看作一组灵活的技能，一个工具箱。",
+      "note": "clear-cut 表明确清晰；toolbox 为不同认知能力的比喻。",
       "vocabs": [
         {
-          "word": "the ability to gather information",
-          "meaning": "获取信息的能力",
-          "example": "The assignment tests the ability to gather information from several sources."
+          "word": "clear-cut",
+          "meaning": "明确的；界限分明的",
+          "example": "The answer is not clear-cut."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 90000,
-      "endMs": 97000,
-      "en": "Information about the world is gathered through senses such as vision, hearing, smell, touch or taste,",
-      "zh": "我们借助感官收集外界信息，比如视觉、听觉、嗅觉、触觉和味觉，",
-      "note": "through 表手段；英文口语列 sound，按感官类别中文译“听觉”，不是把声音本身当作感觉通道。",
+      "startMs": 81140,
+      "endMs": 82000,
+      "en": "Basic tools.",
+      "zh": "基本工具。",
+      "note": "章节标题将智能看作不同技能组成的工具箱。",
       "vocabs": [
         {
-          "word": "gathered through senses",
-          "meaning": "通过感官收集",
-          "example": "Some clues are gathered through senses rather than written instructions."
+          "word": "Basic tools",
+          "meaning": "基本工具",
+          "example": "Basic tools help beginners get started."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 97000,
-      "endMs": 102000,
-      "en": "and helps us navigate and react to the external world appropriately.",
-      "zh": "这些信息能帮助我们在外界活动，并作出适当反应。",
-      "note": "react to 后接反应对象，appropriately 表在当时情境下合适。",
+      "startMs": 82820,
+      "endMs": 89880,
+      "en": "The most basic tools in the intelligence toolbox are the ability to gather information, to save it and to use it to learn.",
+      "zh": "智能工具箱中最基本的工具是收集、保存信息，以及利用信息学习的能力。",
+      "note": "三个不定式并列，分别指获取、存储和学习。",
       "vocabs": [
         {
-          "word": "react to the external world appropriately",
-          "meaning": "恰当地对外界作出反应",
-          "example": "The program uses signals to react to the external world appropriately."
+          "word": "gather information",
+          "meaning": "收集信息",
+          "example": "We gather information before making a decision."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 102000,
-      "endMs": 109000,
-      "en": "But living things also need to keep track of the state of their own bodies, monitoring things like hunger and fatigue.",
-      "zh": "不过，生物也得了解自己的身体状态，比如留意饥饿和疲劳。",
-      "note": "keep track of 表随时间持续关注，而不只是偶尔看一眼；后半句列出身体信号的例子。",
+      "startMs": 91160,
+      "endMs": 97040,
+      "en": "Information about the world is gathered through senses such as vision, sound, smell, touch or taste,",
+      "zh": "关于世界的信息通过视觉、听觉、嗅觉、触觉或味觉等感官被获取，",
+      "note": "through 表方式；such as 引入例子。",
       "vocabs": [
         {
-          "word": "keep track of the state",
-          "meaning": "持续了解状态",
-          "example": "The log helps us keep track of the state of the repairs."
+          "word": "senses",
+          "meaning": "感官",
+          "example": "Animals use their senses to navigate."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 110000,
-      "endMs": 120000,
-      "en": "Information is the basis of action for all living things, and without it you're at the mercy of your surroundings, unable to react appropriately or flexibly.",
-      "zh": "信息是生物行动的基础。没有信息，就只能任由环境左右，难以恰当、灵活地作出反应。",
-      "note": "at the mercy of 指处境主要受外部条件控制；unable to 补充说明会失去怎样的反应能力。",
+      "startMs": 97880,
+      "endMs": 101640,
+      "en": "and helps us navigate and react to the external world appropriately.",
+      "zh": "帮助我们恰当地在外部世界中行动并作出反应。",
+      "note": "navigate 表辨别并行动；appropriately 指恰当地。",
       "vocabs": [
         {
-          "word": "at the mercy of your surroundings",
-          "meaning": "受周围环境摆布",
-          "example": "Without a map or signal, you can feel at the mercy of your surroundings."
+          "word": "appropriately",
+          "meaning": "恰当地",
+          "example": "Respond appropriately to the situation."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 120000,
-      "endMs": 127000,
-      "en": "Information is much more powerful if we can keep and save it, so the second tool is memory.",
-      "zh": "如果能把信息保留下来，它就更有用。所以第二件工具是记忆。",
-      "note": "the second 引出系列中的下一项；tool 继续沿用工具箱的比喻。",
+      "startMs": 102620,
+      "endMs": 108520,
+      "en": "But living things also need to keep track of the state of their own bodies, monitoring things like hunger and fatigue.",
+      "zh": "不过生命体也需要掌握自身的身体状态，监测饥饿和疲劳等情况。",
+      "note": "keep track of 指持续了解或跟踪；monitoring 为补充说明。",
       "vocabs": [
         {
-          "word": "the second tool is memory",
-          "meaning": "第二件工具是记忆",
-          "example": "In the lecturer's framework, the second tool is memory."
+          "word": "fatigue",
+          "meaning": "疲劳",
+          "example": "Fatigue can affect concentration."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 127000,
-      "endMs": 135000,
-      "en": "Memory is the ability to save and recall information so a living being doesn't have to start from scratch every time it perceives something relevant.",
-      "zh": "记忆是储存和回想信息的能力，让生物每次察觉到有关线索时，不必都从头开始。",
-      "note": "from scratch 强调不依赖已有积累；so 引出保留记忆的结果。",
+      "startMs": 109920,
+      "endMs": 119280,
+      "en": "Information is the basis of action for all living things, and without it you're at the mercy of your surroundings, unable to react appropriately or flexibly.",
+      "zh": "信息是所有生命体采取行动的基础，没有它就会任由环境支配，无法作出恰当或灵活的反应。",
+      "note": "at the mercy of 是习语，表示完全受……支配。",
       "vocabs": [
         {
-          "word": "start from scratch",
-          "meaning": "从头开始；从零开始",
-          "example": "We can revise the old draft instead of starting from scratch."
+          "word": "at the mercy of",
+          "meaning": "任由……支配",
+          "example": "The ship was at the mercy of the weather."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 135000,
-      "endMs": 143000,
-      "en": "Memories can be about events, places and associations, but also behaviors like hunting or foraging methods.",
-      "zh": "记忆可以关乎事件、地点和不同事物间的联系，也可以关乎觅食等自然行为。",
-      "note": "associations 这里指不同事物之间建立的关联，不是组织或协会；后半泛列动物行为。",
+      "startMs": 120220,
+      "endMs": 126160,
+      "en": "Information is much more powerful if we can keep and save it. So the second tool is memory.",
+      "zh": "如果我们能保留并保存信息，它的作用就大得多。因此，第二项工具是记忆。",
+      "note": "much 修饰比较级，强调程度。",
       "vocabs": [
         {
-          "word": "events, places and associations",
-          "meaning": "事件、地点以及相互联系",
-          "example": "The journal records events, places and associations from the trip."
+          "word": "memory",
+          "meaning": "记忆",
+          "example": "Memory helps us learn from experience."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 143000,
-      "endMs": 150000,
-      "en": "Some skills need to be repeated over and over until they are mastered. This is one kind of learning.",
-      "zh": "有些技能的一部分，例如某些飞行动作，要反复练习才会熟练。这就是学习的一种形式。",
-      "note": "over and over 强调重复。练习是学习的一种方式，不是所有学习都很慢，飞行也可包含本能成分。",
+      "startMs": 127060,
+      "endMs": 134800,
+      "en": "Memory is the ability to save and recall information so a living being doesn't have to start from scratch every time it perceives something relevant.",
+      "zh": "记忆是储存和回忆信息的能力，使生命体无需在每次感知到相关事物时都从头开始。",
+      "note": "start from scratch 意为从零开始；perceive 意为感知。",
       "vocabs": [
         {
-          "word": "repeated over and over",
-          "meaning": "反复练习；一遍遍重复",
-          "example": "The melody was repeated over and over until everyone could sing it."
+          "word": "start from scratch",
+          "meaning": "从零开始",
+          "example": "We had to start from scratch."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 150354,
-      "endMs": 154114,
-      "en": "The process of putting together a sequence of thoughts or actions.",
-      "zh": "也就是把一连串想法或动作组织起来的过程。",
-      "note": "sequence 强调事物的先后顺序，不只是聚在一起的一组。",
+      "startMs": 135620,
+      "endMs": 142220,
+      "en": "Memories can be about events, places and associations, but also behaviors like hunting or foraging methods.",
+      "zh": "记忆可以涉及事件、地点及其关联，也可以涉及狩猎或觅食方法等行为。",
+      "note": "association 指事物之间的关联；foraging 指寻找食物。",
       "vocabs": [
         {
-          "word": "a sequence of thoughts or actions",
-          "meaning": "一连串想法或动作",
-          "example": "She described her morning routine as a sequence of thoughts or actions."
+          "word": "foraging",
+          "meaning": "觅食",
+          "example": "Birds spend time foraging for food."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 154114,
-      "endMs": 159234,
-      "en": "Basically a string of repeatable behaviors that can be varied and adapted.",
-      "zh": "说白了，就是一串能够重复，也可以变化和调整的行为。",
-      "note": "string 从“一串线”引申为一连串事物；repeatable 表示可再次做出。",
+      "startMs": 143200,
+      "endMs": 147880,
+      "en": "Some of these, like flying, have to be repeated over and over until they're mastered.",
+      "zh": "其中一些，比如飞行，必须反复练习，直到掌握为止。",
+      "note": "over and over 表反复；until 引出学习的终点。",
       "vocabs": [
         {
-          "word": "a string of repeatable behaviors",
-          "meaning": "一连串可重复的行为",
-          "example": "The rehearsal breaks the movement into a string of repeatable behaviors."
+          "word": "mastered",
+          "meaning": "掌握",
+          "example": "She mastered the basic technique."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 159234,
-      "endMs": 166594,
-      "en": "These three tools enable seemingly stupid creatures to act in surprisingly intelligent ways.",
-      "zh": "这三种工具，让看起来不怎么聪明的生物也能做出出人意料的机智举动。",
-      "note": "in 加 ways 描述行为方式；智能是影片用来讨论的概念，并不是说各物种有相同思考过程。",
+      "startMs": 148180,
+      "endMs": 158480,
+      "en": "This is what we call learning, the process of putting together a sequence of thoughts or actions. Basically a string of repeatable behaviors that can be varied and adapted.",
+      "zh": "这就是我们所说的学习：将一连串思想或行动组合起来的过程，基本上是可以变化和调整的一系列可重复行为。",
+      "note": "sequence、string 均表示一系列；vary/adapt 表调整。",
       "vocabs": [
         {
-          "word": "in surprisingly intelligent ways",
-          "meaning": "以出人意料的机智方式",
-          "example": "The characters solve simple problems in surprisingly intelligent ways."
+          "word": "a sequence of",
+          "meaning": "一系列",
+          "example": "The program follows a sequence of steps."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 166594,
-      "endMs": 171634,
-      "en": "An acellular slime mold during its feeding stage can be a single huge slimy cell with many nuclei.",
-      "zh": "例如，非细胞型黏菌在原质团阶段可以是一个巨大、黏滑的多核细胞。",
-      "note": "single 指细胞数量；多核原质团仍可作为一个细胞，黏菌不是通常意义上的真菌，也没有大脑。",
+      "startMs": 159420,
+      "endMs": 165560,
+      "en": "These three tools enable seemingly stupid creatures to act in surprisingly intelligent ways.",
+      "zh": "这三种工具让看似愚笨的生物能够以出人意料的聪明方式行动。",
+      "note": "seemingly 表表面上；enable somebody to do 表使能。",
       "vocabs": [
         {
-          "word": "a single huge slimy cell",
-          "meaning": "一个巨大的黏滑细胞",
-          "example": "The illustration depicts the organism as a single huge slimy cell."
+          "word": "seemingly",
+          "meaning": "看似；表面上",
+          "example": "The problem was seemingly simple."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 171634,
-      "endMs": 175314,
-      "en": "In some tasks it shows behavior similar to that of an animal with a simple brain.",
-      "zh": "但它表现出的一些行为，像有简单大脑的动物。",
-      "note": "similar to 说明相似性而非相同；行为表现不能证明有同样的内部结构。",
+      "startMs": 166440,
+      "endMs": 174800,
+      "en": "The acellular slime mold, which is basically just a single huge slimy cell, shows behavior similar to an animal with a simple brain.",
+      "zh": "非细胞型黏菌基本上就是一个巨大的黏性细胞，它表现出类似具有简单大脑的动物的行为。",
+      "note": "acellular slime mold 指原生质团型黏菌，常表现为多核连续胞质；原视频用简单单细胞模型作概括。",
       "vocabs": [
         {
-          "word": "behavior similar to",
-          "meaning": "与……相近的行为",
-          "example": "The paper describes behavior similar to that seen in an earlier study."
+          "word": "slime mold",
+          "meaning": "黏菌",
+          "example": "Slime mold can respond to its environment."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 175314,
-      "endMs": 177553,
-      "en": "Imagine a maze with food at one end,",
-      "zh": "影片先设想一个迷宫，食物放在一头，黏菌被放进去。",
-      "note": "with 短语描述伴随条件；迷宫觅食和痕迹回避来自可分别研究的行为，不必理解为同一个实验。",
+      "startMs": 175020,
+      "endMs": 184800,
+      "en": "When put in a maze with food at one end, the slime mold explores its surroundings and marks its path with slime trails, sort of smearing memories on the ground.",
+      "zh": "被放进一端有食物的迷宫时，黏菌探索周围，并用黏液痕迹标记路径，就像把记忆涂抹到地面上。",
+      "note": "when put 为省略主语的被动状语；smearing memories 为比喻外部痕迹。",
       "vocabs": [
         {
-          "word": "with food at one end",
-          "meaning": "一端放着食物",
-          "example": "The diagram shows a simple layout with food at one end."
+          "word": "maze",
+          "meaning": "迷宫",
+          "example": "The animal explored the maze."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 177553,
-      "endMs": 182273,
-      "en": "the slime mold explores its surroundings and marks its path with slime trails,",
-      "zh": "它一边探索周围，一边在经过的路上留下黏液痕迹，",
-      "note": "mark 在这里指留下可辨识的痕迹，不表示有意识画地图。",
+      "startMs": 185920,
+      "endMs": 190620,
+      "en": "As it continues exploring, it avoids the marked pathways and finds its way to the food.",
+      "zh": "随着它继续探索，会避开已标记的路径，并找到通往食物的路。",
+      "note": "find its way to 表找到通往某处的路。",
       "vocabs": [
         {
-          "word": "marks its path",
-          "meaning": "标记自己走过的路线",
-          "example": "The illustrated character marks its path with colorful ribbons."
+          "word": "pathways",
+          "meaning": "路径",
+          "example": "The garden has several pathways."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 182273,
-      "endMs": 184753,
-      "en": "sort of smearing memories on the ground.",
-      "zh": "像是把记忆涂在了地面上一样。",
-      "note": "smear 本指涂抹；“记忆”是外部痕迹影响后续路径的比喻。",
+      "startMs": 191360,
+      "endMs": 197160,
+      "en": "Instead of blindly getting stuck in dead ends, the slime mold adapts its behavior to save time and effort.",
+      "zh": "黏菌不会盲目陷入死胡同，而是调整行为以节省时间和精力。",
+      "note": "instead of + 动名词表示替代；dead end 是死路。",
       "vocabs": [
         {
-          "word": "smearing memories on the ground",
-          "meaning": "把记忆涂在地面上",
-          "example": "The poet describes old footsteps as smearing memories on the ground."
+          "word": "dead ends",
+          "meaning": "死胡同；无出路处",
+          "example": "The maze contains many dead ends."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 185713,
-      "endMs": 190594,
-      "en": "In some experimental settings, it tends to avoid the marked pathways and finds its way to the food.",
-      "zh": "继续探索时，在合适的条件下，它可能绕开有痕迹的路线，找到食物。",
-      "note": "find one's way to 指抵达或找到路线；绕避受实际条件影响，不是必然。",
+      "startMs": 197900,
+      "endMs": 205600,
+      "en": "This behavior is hardwired and scientists can't agree if that's intelligent, although it does give the slime mold a certain advantage.",
+      "zh": "这种行为是固有的，科学家尚不能一致认定它是否属于智能，尽管它确实给黏菌带来某种优势。",
+      "note": "does 强调肯定；can't agree 表没有统一判断。",
       "vocabs": [
         {
-          "word": "finds its way to the food",
-          "meaning": "找到通往食物的路",
-          "example": "In the story, the little robot finds its way to the food."
+          "word": "advantage",
+          "meaning": "优势",
+          "example": "The new method has an advantage."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 191233,
-      "endMs": 193793,
-      "en": "Instead of blindly getting stuck in dead ends,",
-      "zh": "这样就不容易一直盲目探索、困在走不通的地方。",
-      "note": "get stuck in 表示受困；dead end 可指物理死路，也可说没结果的思路。",
+      "startMs": 206900,
+      "endMs": 210280,
+      "en": "Bees are an example of more adaptive smart behavior.",
+      "zh": "蜜蜂是更具适应性的聪明行为的例子。",
+      "note": "adaptive 指能适应变化的；smart 是较通俗的智能表达。",
       "vocabs": [
         {
-          "word": "getting stuck in dead ends",
-          "meaning": "困在走不通的地方",
-          "example": "A clearer map helps visitors avoid getting stuck in dead ends."
+          "word": "adaptive",
+          "meaning": "适应性的",
+          "example": "The organism shows adaptive behavior."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 193793,
-      "endMs": 197153,
-      "en": "the slime mold adapts its behavior to save time and effort.",
-      "zh": "它会依周围留下的线索改变路线，少走些弯路。",
-      "note": "save 在这里是省掉原本的耗费，不是保存物品。",
+      "startMs": 210880,
+      "endMs": 215720,
+      "en": "Scientists trained bumblebees to move a colored ball into a goalpost for a sugar reward.",
+      "zh": "科学家训练熊蜂把彩色小球移动到球门中，以获得糖作为奖励。",
+      "note": "train somebody to do 表训练；goalpost 为球门或球门柱。",
       "vocabs": [
         {
-          "word": "save time and effort",
-          "meaning": "节省时间和力气",
-          "example": "A good index can save time and effort."
+          "word": "bumblebees",
+          "meaning": "熊蜂",
+          "example": "Bumblebees pollinate flowers."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 198033,
-      "endMs": 202834,
-      "en": "This may reflect an evolved feedback response; scientists do not all agree if that's intelligent.",
-      "zh": "这可能来自内在的行为反馈机制。这到底算不算智能，科学家还没有共识。",
-      "note": "if 在这里引出间接的是非问题，可用 whether；hardwired 是简化，不代表反应在各种情境下都固定。",
+      "startMs": 216220,
+      "endMs": 221620,
+      "en": "Not only were the bees very skillful at this behavior, which isn't natural to them, they got more efficient over time.",
+      "zh": "蜜蜂不仅很熟练地做出了这一非天生行为，而且随着时间推移越来越高效。",
+      "note": "not only 置于句首引发部分倒装；over time 表逐渐。",
       "vocabs": [
         {
-          "word": "if that's intelligent",
-          "meaning": "这是否算智能",
-          "example": "The class asked if that's intelligent or merely familiar behavior."
+          "word": "skillful",
+          "meaning": "熟练的",
+          "example": "She is skillful at drawing."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 202834,
-      "endMs": 205634,
-      "en": "although it does give the slime mold a certain advantage.",
-      "zh": "不过，这种做法确实能给黏菌带来一定优势。",
-      "note": "certain 这里表示某种或一定程度的优势，而不是没有不确定性。",
+      "startMs": 222260,
+      "endMs": 229500,
+      "en": "When several balls were available, bees chose the ball that lay closest to the goal, even if it was a different color than the ball they were trained with.",
+      "zh": "当有几个球可以选择时，蜜蜂会选择距离目标最近的那个球，即便颜色不同于训练时使用的球。",
+      "note": "lay 为 lie 的过去式，指所在位置；even if 表让步。",
       "vocabs": [
         {
-          "word": "a certain advantage",
-          "meaning": "一定的优势",
-          "example": "Knowing the layout gave her a certain advantage."
+          "word": "closest",
+          "meaning": "最近的",
+          "example": "Choose the closest station."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 206354,
-      "endMs": 210114,
-      "en": "Bees are an example of more adaptive smart behavior.",
-      "zh": "蜜蜂表现出的某些灵活行为，则是另一个例子。",
-      "note": "adaptive 强调能随条件改变；这里不代表动物拥有等同于人类的智能。",
+      "startMs": 231820,
+      "endMs": 237320,
+      "en": "For more challenging problems, we need even more flexibility. Fancier tools.",
+      "zh": "对于更有挑战的问题，我们需要更大的灵活性。更高级的工具。",
+      "note": "fancier 比 fancy 比较级，作比喻指更复杂的认知能力。",
       "vocabs": [
         {
-          "word": "more adaptive smart behavior",
-          "meaning": "更能因情况调整的机智行为",
-          "example": "The author uses the example to illustrate more adaptive smart behavior."
+          "word": "flexibility",
+          "meaning": "灵活性",
+          "example": "Flexibility is useful when conditions change."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 210114,
-      "endMs": 215554,
-      "en": "In one study, researchers trained bumblebees to move a colored ball to a target area for a sugar reward.",
-      "zh": "在一项受控研究里，研究人员训练熊蜂把彩色球移进一个小球门，做成后给它糖作为奖励。",
-      "note": "for 引出动物在特定任务中得到的奖励；这是研究情景，不代表熊蜂在野外自然踢球。",
+      "startMs": 238560,
+      "endMs": 243760,
+      "en": "Building on the basic tools, more complex animals have a wider range of problems they can solve.",
+      "zh": "在基本工具的基础上，更复杂的动物能够解决更广泛的问题。",
+      "note": "build on 指在既有基础上发展；a wider range of 表范围更广。",
       "vocabs": [
         {
-          "word": "for a sugar reward",
-          "meaning": "为了获得糖的奖励",
-          "example": "The report describes bees completing a task for a sugar reward."
+          "word": "Building on",
+          "meaning": "在……基础上发展",
+          "example": "Building on past results, we continued the work."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 215554,
-      "endMs": 219474,
-      "en": "Not only were the bees very skillful at this behavior, which isn't natural to them,",
-      "zh": "熊蜂不仅把这个并非与生俱来的动作做得很熟练，",
-      "note": "natural to them 指不属于习性中原本会出现的任务；not only 等下一条补全。",
+      "startMs": 244100,
+      "endMs": 251540,
+      "en": "They can memorize all kinds of associations, connections and mechanical tricks. We'll call this tool the library of knowledge.",
+      "zh": "它们能够记住各种关联、联系及机械方面的巧妙方法。我们把这项工具称为知识库。",
+      "note": "library of knowledge 为记忆和已学技能的比喻。",
       "vocabs": [
         {
-          "word": "isn't natural to them",
-          "meaning": "并不是它们天生就有的行为",
-          "example": "The script asks the actors to adopt a rhythm that isn't natural to them."
+          "word": "memorize",
+          "meaning": "记住",
+          "example": "Children memorize songs."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 219474,
-      "endMs": 221554,
-      "en": "they got more efficient over time.",
-      "zh": "还越做越省力。",
-      "note": "got 加比较级表示变化；over time 指随着练习或时间累积渐变。",
+      "startMs": 252440,
+      "endMs": 256100,
+      "en": "Take raccoons. Their favorite kind of food is human food.",
+      "zh": "以浣熊为例。它们最喜欢的是人类的食物。",
+      "note": "take... 为举例表达；raccoon 指浣熊。",
       "vocabs": [
         {
-          "word": "got more efficient over time",
-          "meaning": "随着时间推移变得更有效率",
-          "example": "The team got more efficient over time."
+          "word": "raccoons",
+          "meaning": "浣熊",
+          "example": "Raccoons are active at night."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 221554,
-      "endMs": 226034,
-      "en": "When several balls were available, bees chose the ball that lay closest to the goal,",
-      "zh": "有好几个球可选时，熊蜂挑了离球门最近的那个，",
-      "note": "lay 在这里是 lie 的过去式，表示物体所在的位置，不是“放”的 lay。",
+      "startMs": 256920,
+      "endMs": 266680,
+      "en": "Their approach to getting hold of such treats depends upon an assortment of theoretical and practical skills that makes them master burglars, able to open windows or pick locks.",
+      "zh": "它们获得这些美食的方法取决于一系列理论和实践技能，让它们仿佛是盗贼高手，能够开窗或开锁。",
+      "note": "assortment 指一系列；burglars 是形容动物行为的幽默比喻，不是实际违法操作的说明。",
       "vocabs": [
         {
-          "word": "lay closest to the goal",
-          "meaning": "最靠近球门",
-          "example": "We picked up the marker that lay closest to the goal."
+          "word": "assortment",
+          "meaning": "一系列；各式各样",
+          "example": "The store offers an assortment of products."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 226034,
-      "endMs": 228994,
-      "en": "even if it was a different color than the ball they were trained with.",
-      "zh": "就算它的颜色和训练时用的球不一样。",
-      "note": "different 常与 than 或 from 搭配；改变选球方式说明这一特定研究中观察到的灵活性。",
+      "startMs": 267500,
+      "endMs": 273980,
+      "en": "In a study, raccoons were given boxes secured with different kinds of locks, like latches, bolts, plugs or pushbars.",
+      "zh": "在一项研究中，浣熊得到用不同种锁具固定的箱子，比如搭扣、插销、塞子或推杆。",
+      "note": "secured with 表被某物固定；这段仅概述动物问题解决实验的装置。",
       "vocabs": [
         {
-          "word": "a different color",
-          "meaning": "一种不同的颜色",
-          "example": "I picked a different color for the cover."
+          "word": "latches",
+          "meaning": "搭扣；锁扣",
+          "example": "The cabinet has simple latches."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 231554,
-      "endMs": 234994,
-      "en": "For more challenging problems, we need even more flexibility.",
-      "zh": "要处理更麻烦的问题，就需要更大的灵活性。",
-      "note": "challenging 强调需要花更多精力或能力，不表示绝无可能。",
+      "startMs": 274820,
+      "endMs": 278320,
+      "en": "They needed less than ten attempts to figure out how to open each box,",
+      "zh": "它们只需不到十次尝试，就能弄清如何打开每个箱子，",
+      "note": "figure out 指弄清楚；less than ten 值为原视频研究所述。",
       "vocabs": [
         {
-          "word": "more challenging problems",
-          "meaning": "更难解决的问题",
-          "example": "The second puzzle introduces more challenging problems."
+          "word": "attempts",
+          "meaning": "尝试",
+          "example": "It took several attempts."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 236354,
-      "endMs": 237233,
-      "en": "Fancy tools.",
-      "zh": "更进阶的工具。",
-      "note": "fancy 在这里带口语色彩，指相对复杂或高阶，工具也是认知能力的比喻。",
+      "startMs": 278980,
+      "endMs": 286840,
+      "en": "even when different locks were put together into increasingly difficult combinations that had to be solved in the right order and with different amounts of strength.",
+      "zh": "即便实验把不同锁具组合成越来越难的难题，需要按正确次序并用不同力度解决。",
+      "note": "even when 表即便；increasingly 表越来越，原文描述实验难度而非开锁教程。",
       "vocabs": [
         {
-          "word": "Fancy tools",
-          "meaning": "更精巧的工具",
-          "example": "Fancy tools aren't necessary for a tidy sketch."
+          "word": "increasingly",
+          "meaning": "越来越",
+          "example": "The tasks became increasingly difficult."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 238433,
-      "endMs": 240114,
-      "en": "Building on the basic tools,",
-      "zh": "在前面这些基本能力之上，",
-      "note": "build on 表示在已有基础上继续发展；句首分词短语接下一条的主句。",
+      "startMs": 287180,
+      "endMs": 294120,
+      "en": "A year later, the raccoons still remembered how to open the boxes and were as fast as when they had first solved the puzzle.",
+      "zh": "一年后，浣熊仍记得如何打开这些箱子，速度与第一次解开谜题时一样快。",
+      "note": "as fast as 表同级比较；had first solved 指此前第一次经历。",
       "vocabs": [
         {
-          "word": "Building on the basic tools",
-          "meaning": "以基础工具为出发点",
-          "example": "Building on the basic tools, the class moved to editing longer passages."
+          "word": "puzzle",
+          "meaning": "难题；谜题",
+          "example": "The puzzle was difficult to solve."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 240114,
-      "endMs": 243634,
-      "en": "more complex animals have a wider range of problems they can solve.",
-      "zh": "行为更复杂的动物，能解决更多种类的问题。",
-      "note": "range 指涵盖类型的广度，不只是同一个任务重复更多次。",
+      "startMs": 294980,
+      "endMs": 303720,
+      "en": "Beyond our library of associations and skills, the most impressive tool in our box is creativity, a sort of mental duct tape.",
+      "zh": "超出我们的关联与技能知识库之外，工具箱中最令人印象深刻的工具是创造力，好比思维中的强力胶带。",
+      "note": "duct tape 是胶带；此处比喻创造力将原本不同的东西结合。",
       "vocabs": [
         {
-          "word": "a wider range of problems",
-          "meaning": "范围更广的难题",
-          "example": "The team now handles a wider range of problems."
+          "word": "duct tape",
+          "meaning": "强力胶带",
+          "example": "They used duct tape to hold the box together."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 244274,
-      "endMs": 249233,
-      "en": "They can memorize all kinds of associations, connections, and mechanical tricks.",
-      "zh": "它们能记住各种关联、联系，以及如何摆弄一些装置类的玩具。",
-      "note": "association 指通过经验形成的联系；all kinds of 强调多样，不表示无所不能。",
+      "startMs": 304580,
+      "endMs": 310980,
+      "en": "Being creative means producing something new and valuable from apparently unrelated things.",
+      "zh": "具有创造力意味着从看似不相关的事物中产生新颖有价值的东西。",
+      "note": "动名词 being creative 作主语；apparently 表看起来是。",
       "vocabs": [
         {
-          "word": "all kinds of associations",
-          "meaning": "各种各样的关联",
-          "example": "The photograph brings back all kinds of associations."
+          "word": "apparently",
+          "meaning": "看似；表面上",
+          "example": "The two matters were apparently unrelated."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 249233,
-      "endMs": 251474,
-      "en": "We'll call this tool the Library of Knowledge.",
-      "zh": "我们就把这个工具叫作“知识图书馆”。",
-      "note": "这是影片给记忆关联与经验技能取的比喻名称，并非大脑中的一个具体位置。",
+      "startMs": 311480,
+      "endMs": 321980,
+      "en": "In the context of intelligence, this means making new and unusual connections, pairing input with memories and skills to come up with a unique solution to a problem.",
+      "zh": "在智能的语境中，这意味着建立新的、不同寻常的联系，把输入信息与记忆和技能组合起来，想出某个问题的独特解决方案。",
+      "note": "in the context of 表在某个语境下；come up with 表想出。",
       "vocabs": [
         {
-          "word": "the Library of Knowledge",
-          "meaning": "知识图书馆",
-          "example": "The game calls its archive the Library of Knowledge."
+          "word": "unique",
+          "meaning": "独特的",
+          "example": "The team found a unique solution."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 252274,
-      "endMs": 253554,
-      "en": "Take raccoons.",
-      "zh": "就拿浣熊来说。",
-      "note": "take 用在句首引出例子，不是叫听众带走动物。",
+      "startMs": 323300,
+      "endMs": 332160,
+      "en": "In another raccoon study, researchers showed the animals that by dropping pebbles into a water tank, they could raise the water level enough to reach a marshmallow floating at the top.",
+      "zh": "另一项浣熊研究中，研究人员向动物展示，把小石子投入水箱便可以提高水位，足以够到漂浮顶部的棉花糖。",
+      "note": "by doing 表方法；enough to do 表程度足以达到结果。",
       "vocabs": [
         {
-          "word": "Take raccoons",
-          "meaning": "拿浣熊举例",
-          "example": "Take raccoons as an example of animals that enjoy exploring."
+          "word": "pebbles",
+          "meaning": "小石子",
+          "example": "The beach was covered in pebbles."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 253554,
-      "endMs": 256034,
-      "en": "Their favorite kind of food is human food.",
-      "zh": "它们很爱找人类吃的东西。",
-      "note": "human 在这里作定语；这是影片对浣熊机会性觅食的生动说法，不代表每只浣熊都偏爱同样的食物。",
+      "startMs": 332360,
+      "endMs": 336540,
+      "en": "One raccoon came up with a much better solution. It tipped the tub over.",
+      "zh": "一只浣熊想到了更好的解决方法：它把水容器弄翻了。",
+      "note": "tip over 表翻倒；much 修饰比较级 better。",
       "vocabs": [
         {
-          "word": "human food",
-          "meaning": "人类吃的食物",
-          "example": "The sign warns visitors not to leave human food near the campsite."
+          "word": "tipped the tub over",
+          "meaning": "翻倒",
+          "example": "The empty pot tipped over."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 256754,
-      "endMs": 260114,
-      "en": "Their approach to getting hold of such treats depends upon an assortment",
-      "zh": "要弄到这些好吃的，它们靠的是一套",
-      "note": "approach to 后可接动名词；get hold of 指获得或找到需要的东西。",
+      "startMs": 337400,
+      "endMs": 342460,
+      "en": "Another facet of creativity is applying a new resource to a task, physical tools.",
+      "zh": "创造力的另一个方面，是将新的资源用于任务，即实体工具。",
+      "note": "facet 指事物的一个方面；physical tools 表实物工具。",
       "vocabs": [
         {
-          "word": "Their approach to getting hold of",
-          "meaning": "它们得到……的办法",
-          "example": "Their approach to getting hold of the old photographs was to ask the archive."
+          "word": "facet",
+          "meaning": "方面",
+          "example": "Communication is one facet of teamwork."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 260114,
-      "endMs": 264274,
-      "en": "of theoretical and practical skills that makes them master burglars,",
-      "zh": "既能从经验中认出规律、又能动手尝试的本领。影片开玩笑说，它们简直像“惯偷”。",
-      "note": "两个形容词并列对比理解与动手；给浣熊戴上“惯偷”帽子只是拟人。",
+      "startMs": 342980,
+      "endMs": 346540,
+      "en": "Like primates that use sticks to fish for termites in trees,",
+      "zh": "例如一些灵长类动物用木棍从树中取白蚁，",
+      "note": "fish for 在此为钓取的比喻。",
       "vocabs": [
         {
-          "word": "theoretical and practical skills",
-          "meaning": "理论与实践能力",
-          "example": "The drawing course combines theoretical and practical skills."
+          "word": "primates",
+          "meaning": "灵长类动物",
+          "example": "Primates include monkeys and apes."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 264274,
-      "endMs": 266593,
-      "en": "sometimes able to open windows or manipulate simple latches.",
-      "zh": "有时它们能摆弄窗户之类的障碍，找到食物。",
-      "note": "able to 表示具备做某事的能力；这里说动物觅食表现，不涉及人类的入侵办法。",
+      "startMs": 346940,
+      "endMs": 353960,
+      "en": "or some octopuses which assemble collected coconut shells around themselves as a sort of portable armor to hide from enemies.",
+      "zh": "或者一些章鱼把收集的椰子壳围在自己周围，当作类似便携盔甲的东西，以躲避敌害。",
+      "note": "portable armor 为动物利用外物保护自己的比喻。",
       "vocabs": [
         {
-          "word": "able to open windows",
-          "meaning": "能打开窗户",
-          "example": "The new occupants are able to open windows on both sides of the room."
+          "word": "portable",
+          "meaning": "便携的",
+          "example": "The device is portable."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 267394,
-      "endMs": 271314,
-      "en": "In a study, raccoons were given boxes secured with different kinds of locks,",
-      "zh": "在一项研究里，浣熊面对的是用不同装置关起来的食物盒。",
-      "note": "过去时被动强调浣熊是研究任务的接受者，而不是它们自己选择测试。",
+      "startMs": 354740,
+      "endMs": 361060,
+      "en": "Collecting materials for later use is connected to an even more advanced dimension of problem-solving, planning.",
+      "zh": "为了日后使用而收集材料，关联到问题解决中更高级的维度：计划。",
+      "note": "for later use 表留待以后使用；planning 是同位解释。",
       "vocabs": [
         {
-          "word": "were given boxes",
-          "meaning": "被给了盒子",
-          "example": "The students were given boxes of cards for the activity."
+          "word": "dimension",
+          "meaning": "层面；维度",
+          "example": "This adds another dimension to the discussion."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 271314,
-      "endMs": 273953,
-      "en": "like latches, bolts, plugs, or push bars.",
-      "zh": "有的是卡扣，有的是插销、塞子或推杆。",
-      "note": "这是列举名词的结构，or 用来连接末项；这里仅给食盒装置类型。",
+      "startMs": 362080,
+      "endMs": 367600,
+      "en": "Planning means considering the activities required for a desired goal and putting them together in a plan.",
+      "zh": "计划意味着考虑实现预期目标所需的活动，并把它们组织成一个方案。",
+      "note": "required for 为过去分词修饰 activities；desired goal 指期望目标。",
       "vocabs": [
         {
-          "word": "latches, bolts, plugs, or push bars",
-          "meaning": "卡扣、插销、塞子或推杆",
-          "example": "The exhibit labels latches, bolts, plugs, or push bars in its photos."
+          "word": "desired goal",
+          "meaning": "期望目标",
+          "example": "The steps lead to the desired goal."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 274674,
-      "endMs": 278274,
-      "en": "They needed less than 10 attempts to figure out how to open each box,",
-      "zh": "影片转述的结果是，为解开每个食盒，它们试不到十次，就能找出办法拿到食物。",
-      "note": "可接 how 从句表示探索出做法；尝试次数是特定研究的结果，不适用于所有个体或其他装置。",
+      "startMs": 368360,
+      "endMs": 375480,
+      "en": "When unforeseen circumstances and new possibilities present themselves, they need to be assessed according to whether they match the plan or not.",
+      "zh": "当意想不到的情况和新的可能性出现时，需要根据它们是否符合计划进行评估。",
+      "note": "present themselves 意为自行出现；assessed 为被动语态。",
       "vocabs": [
         {
-          "word": "figure out",
-          "meaning": "弄明白；想出办法",
-          "example": "We eventually managed to figure out the new schedule."
+          "word": "unforeseen",
+          "meaning": "未预料的",
+          "example": "Unforeseen circumstances delayed the work."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 278833,
-      "endMs": 283073,
-      "en": "even when different locks were put together into increasingly difficult combinations",
-      "zh": "就算食盒需要应对好几种装置，组合越来越复杂，",
-      "note": "increasingly 放在 difficult 前，表示难度逐步上升；这只是食盒任务。",
+      "startMs": 375860,
+      "endMs": 379980,
+      "en": "An example of this intelligent behavior is hoarding food to eat it later.",
+      "zh": "这种智能行为的一个例子，是囤积食物留待以后吃。",
+      "note": "hoard 指大量储存；to eat it later 表目的。",
       "vocabs": [
         {
-          "word": "increasingly difficult combinations",
-          "meaning": "越来越难的组合",
-          "example": "The music book introduces increasingly difficult combinations of notes."
+          "word": "hoarding",
+          "meaning": "囤积；储存",
+          "example": "The birds are hoarding food."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 283073,
-      "endMs": 286754,
-      "en": "that had to be solved in the right order and with different amounts of strength.",
-      "zh": "还要求按一定顺序作出不同的操作，它们也能解开这道谜题。",
-      "note": "in 引出次序，right 指符合这项任务的要求，不是说有一套适用于其他装置的方法。",
+      "startMs": 379980,
+      "endMs": 390320,
+      "en": "This is an instinctive behavior in squirrels, but even though hiding food comes instinctively to them, they still need to use advanced thinking skills to make the best decisions.",
+      "zh": "这是松鼠的一种本能行为，但尽管藏食物对它们而言出于本能，它们仍需要运用更高级的思考能力作出最佳决定。",
+      "note": "even though 表让步；come instinctively to someone 表本能地会做。",
       "vocabs": [
         {
-          "word": "in the right order",
-          "meaning": "按正确的顺序",
-          "example": "Arrange the pictures in the right order."
+          "word": "instinctive",
+          "meaning": "本能的",
+          "example": "Some reactions are instinctive."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 287474,
-      "endMs": 291073,
-      "en": "A year later, the raccoons in that study still remembered how to open the boxes",
-      "zh": "影片称，一年后，这项研究里的浣熊仍记得怎么打开当时的食盒，",
-      "note": "later 以先前试验为起点计时；结果来自片中转述的参与个体，不能推广到所有浣熊。",
+      "startMs": 391160,
+      "endMs": 397800,
+      "en": "Squirrels examine every nut and weigh the time and effort it would take to hide it against the benefits they would get from each one.",
+      "zh": "松鼠检查每颗坚果，并权衡藏起它所需的时间和精力与每颗坚果能够提供的收益。",
+      "note": "weigh A against B 表权衡A与B；would 表将来可能付出的成本。",
       "vocabs": [
         {
-          "word": "A year later",
-          "meaning": "一年后",
-          "example": "A year later, we visited the same gallery."
+          "word": "weigh",
+          "meaning": "权衡",
+          "example": "We should weigh the costs against the benefits."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 291073,
-      "endMs": 294034,
-      "en": "and were as fast as when they had first solved the puzzle.",
-      "zh": "速度和最初解出谜题时一样快。",
-      "note": "first 修饰 solved 表示第一次完成；puzzle 在此是特定的食盒认知任务。",
+      "startMs": 398220,
+      "endMs": 404180,
+      "en": "Damaged or low-fat nuts are eaten right away, while nuts that still need to ripen go on the stockpile.",
+      "zh": "受损或低脂肪的坚果会立即被吃掉，而还需要成熟的坚果则被储存起来。",
+      "note": "while 表对比；stockpile 指储备。",
       "vocabs": [
         {
-          "word": "first solved the puzzle",
-          "meaning": "头一次解开谜题",
-          "example": "She remembered the day she first solved the puzzle."
+          "word": "ripen",
+          "meaning": "成熟",
+          "example": "Fruit can ripen after picking."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 295234,
-      "endMs": 298194,
-      "en": "Beyond our Library of Associations and Skills,",
-      "zh": "除了储存关联和技能的“图书馆”，",
-      "note": "beyond 表示再往上一层的能力；片名式大写标出影片自定义的概念。",
+      "startMs": 405000,
+      "endMs": 412760,
+      "en": "Squirrels also pretend to bury nuts when they feel watched. These empty caches distract rivals from their real treasure.",
+      "zh": "松鼠在感觉被观察时还会假装埋坚果。这些空的储藏处把竞争者从真正的宝藏处引开。",
+      "note": "pretend 表假装；cache 指隐蔽储藏处，动物行为科普。",
       "vocabs": [
         {
-          "word": "Beyond our Library of Associations and Skills",
-          "meaning": "除了我们的“关联与技能图书馆”",
-          "example": "Beyond our Library of Associations and Skills, the narrator introduces creativity."
+          "word": "distract",
+          "meaning": "分散注意；引开",
+          "example": "Noise can distract students."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 298194,
-      "endMs": 304594,
-      "en": "the most impressive tool in our box is Creativity, a sort of mental duct tape.",
-      "zh": "工具箱里最了不起的能力是创造力，就像一种能把不同想法粘起来的万能胶带。",
-      "note": "a sort of 弱化比喻；duct tape 在此强调能把想法临时联结，而不是字面上的物品。",
+      "startMs": 413660,
+      "endMs": 421880,
+      "en": "This is pretty advanced strategizing because to make a plan to distract someone else, you first have to be aware that there are others like you that want the same things.",
+      "zh": "这是相当高级的策略规划，因为要制定一个引开他者的计划，首先需要意识到还有和自己一样想得到同样事物的其他个体。",
+      "note": "strategizing 指制定策略；to make a plan 为目的状语。",
       "vocabs": [
         {
-          "word": "a sort of mental duct tape",
-          "meaning": "像是思维用的胶带",
-          "example": "The writer describes playful thinking as a sort of mental duct tape."
+          "word": "strategizing",
+          "meaning": "制定策略",
+          "example": "Strategizing takes time and information."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 304864,
-      "endMs": 311264,
-      "en": "Being creative means producing something new and valuable from apparently unrelated things.",
-      "zh": "有创意，是指从看似不相干的事物中，做出新鲜而有价值的东西。",
-      "note": "apparently 强调表面印象；原先看似无关，不代表彼此完全不能建立联系。",
+      "startMs": 422360,
+      "endMs": 427500,
+      "en": "The more complex the problem, the more tools are needed in combination to solve it.",
+      "zh": "问题越复杂，就越需要组合更多工具来解决。",
+      "note": "the more...the more... 是相关比较结构。",
       "vocabs": [
         {
-          "word": "apparently unrelated things",
-          "meaning": "看起来互不相关的事物",
-          "example": "The collage joins apparently unrelated things in one image."
+          "word": "in combination",
+          "meaning": "组合使用",
+          "example": "The techniques can be used in combination."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 311764,
-      "endMs": 316764,
-      "en": "In the context of intelligence, this means making new and unusual connections.",
-      "zh": "谈到智能，这指的是建立新的、不寻常的联系，",
-      "note": "in the context of 引出给词语下定义的讨论范围，不必将这个定义套到所有领域。",
+      "startMs": 427760,
+      "endMs": 433220,
+      "en": "So the more tools there are, the more flexibility a being has to solve the challenges life throws at them.",
+      "zh": "因此，工具越多，一个生命体就越有灵活性来解决生活抛给它的挑战。",
+      "note": "being 指生命个体；life throws at them 是拟人比喻。",
       "vocabs": [
         {
-          "word": "In the context of intelligence",
-          "meaning": "在讨论智能时；从智能的角度看",
-          "example": "In the context of intelligence, the course uses several examples from animal behavior."
+          "word": "flexibility",
+          "meaning": "灵活性",
+          "example": "Flexibility allows us to adapt."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 317064,
-      "endMs": 322264,
-      "en": "Pairing input with memories and skills to come up with a unique solution to a problem.",
-      "zh": "把新获得的信息和记忆、技能结合起来，想出独特的解决办法。",
-      "note": "come up with 是口语里常用的“想出”，后面直接接主意、方案或答案。",
+      "startMs": 433860,
+      "endMs": 438980,
+      "en": "But even for complex problems, each animal's individual situation is what counts.",
+      "zh": "不过即便面对复杂问题，真正重要的也是每种动物个体所处的具体情况。",
+      "note": "what counts 表最重要的因素；individual situation 指不同生活需求。",
       "vocabs": [
         {
-          "word": "come up with a unique solution",
-          "meaning": "想出独特的解决办法",
-          "example": "The group tried to come up with a unique solution to the lighting problem."
+          "word": "what counts",
+          "meaning": "重要的是……",
+          "example": "What counts is useful evidence."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 323164,
-      "endMs": 328364,
-      "en": "In another raccoon study, researchers showed the animals that by dropping pebbles into a water tank,",
-      "zh": "在另一项小规模浣熊研究中，研究人员演示了，把小石子丢进装水的容器，",
-      "note": "in … study 指这项观察发生在哪个研究里；这是单项小型研究的例子，不能概括所有浣熊。",
+      "startMs": 439680,
+      "endMs": 442940,
+      "en": "Squirrels are omnivores that defend their territories fiercely.",
+      "zh": "松鼠是会强烈防卫领地的杂食动物。",
+      "note": "omnivores 指杂食动物，that 引导定语从句。",
       "vocabs": [
         {
-          "word": "In another raccoon study",
-          "meaning": "在另一项浣熊研究中",
-          "example": "In another raccoon study, the researchers looked at how individuals explored a novel object."
+          "word": "omnivores",
+          "meaning": "杂食动物",
+          "example": "Many animals are omnivores."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 328364,
-      "endMs": 332364,
-      "en": "they could raise the water level enough to reach a marshmallow floating at the top.",
-      "zh": "就能让水位升到够得着水面上的棉花糖。",
-      "note": "raise 是及物动词，后面要明确被抬高的对象；rise 不及物，可以说 the water level rises。",
+      "startMs": 443800,
+      "endMs": 450560,
+      "en": "For them it makes sense to remember where there's food in different locations and trick their enemies to improve their chances of survival.",
+      "zh": "对它们而言，记住不同地点哪里有食物，并欺骗敌害以提升生存机会，是合乎情理的。",
+      "note": "make sense to do 表某行为有道理。",
       "vocabs": [
         {
-          "word": "raise the water level",
-          "meaning": "抬高水位",
-          "example": "The rain did not raise the water level enough to cover the stepping stones."
+          "word": "makes sense",
+          "meaning": "合乎情理",
+          "example": "The plan makes sense."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 332864,
-      "endMs": 336864,
-      "en": "One raccoon tried a different solution. It tipped the tub over.",
-      "zh": "有只浣熊却想出了另一种办法：把容器弄翻了。",
-      "note": "tip something over 指让东西翻倒；这一观察说明它采用了不同的办法，不能单由这个例子证明效率更高。",
+      "startMs": 451620,
+      "endMs": 458540,
+      "en": "Sheep don't have any such refined tricks up their sleeve, but they don't need to. They are grazers and live in flocks.",
+      "zh": "绵羊没有这些精巧的招数，但它们也不需要。它们是食草动物，成群生活。",
+      "note": "tricks up one's sleeve 是习语，指保留的巧妙招数；flock 指羊群或鸟群。",
       "vocabs": [
         {
-          "word": "It tipped the tub over",
-          "meaning": "它把容器弄翻了",
-          "example": "It tipped the tub over while chasing a ball around the garden."
+          "word": "grazers",
+          "meaning": "食草动物",
+          "example": "Grazers feed on grasses."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 337364,
-      "endMs": 342864,
-      "en": "Another facet of creativity is applying a new resource to a task – physical tools.",
-      "zh": "创造力的另一个方面，是用新的资源来完成任务，比如利用实体工具。",
-      "note": "apply X to Y 表示将 X 用于 Y；physical tools 在本段指能拿来使用的物理物件，而非抽象策略。",
+      "startMs": 459240,
+      "endMs": 467640,
+      "en": "The skills relevant to them are social. They recognize and remember many different sheep and even humans for years, a completely different skill.",
+      "zh": "对它们而言重要的是社交技能。它们能辨认并记住许多不同的羊，甚至人类，而且能记上多年，这是完全不同的技能。",
+      "note": "relevant to 表与……有关；a different skill 为前述能力的解释。",
       "vocabs": [
         {
-          "word": "applying a new resource to a task",
-          "meaning": "把一种新资源用在某项任务上",
-          "example": "The workshop encourages applying a new resource to a task you've done before."
+          "word": "recognize",
+          "meaning": "辨认",
+          "example": "Children learn to recognize faces."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 343364,
-      "endMs": 346864,
-      "en": "Like primates that use sticks to fish for termites in trees,",
-      "zh": "比如有些灵长类动物会用树枝探取树里的白蚁，",
-      "note": "fish for 原指钓取，片中用它形容用树枝够取食物，并不是真的在钓鱼。",
+      "startMs": 468640,
+      "endMs": 474960,
+      "en": "Evolving and retaining a complex set of mental abilities they might never use would be a waste of resources for them.",
+      "zh": "演化并保留一套它们可能永远不会用到的复杂心智能力，对它们而言将浪费资源。",
+      "note": "动名词短语作主语；might never use 为省略定语从句。",
       "vocabs": [
         {
-          "word": "use sticks to fish for",
-          "meaning": "用树枝探取；用棒状物钓取",
-          "example": "The children use sticks to fish for paper stars in the game."
+          "word": "retaining",
+          "meaning": "保留",
+          "example": "Retaining information takes practice."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 346864,
-      "endMs": 351264,
-      "en": "or some octopuses which assemble collected coconut shells around themselves",
-      "zh": "有些章鱼则会把收集到的椰子壳拢在自己身边，",
-      "note": "collected 作定语，表示已经收集起来的；这是对部分章鱼使用便携藏身处的观察。",
+      "startMs": 475580,
+      "endMs": 481060,
+      "en": "Humans went the opposite way and invested in an unusually diverse intelligence toolkit.",
+      "zh": "人类走了相反的道路，并投入资源发展异常多样化的智能工具箱。",
+      "note": "invest in 比喻演化资源投入；toolkit 指一组工具或技能。",
       "vocabs": [
         {
-          "word": "collected coconut shells",
-          "meaning": "收集来的椰子壳",
-          "example": "The shop displayed bowls made from collected coconut shells."
+          "word": "diverse",
+          "meaning": "多样化的",
+          "example": "The team has diverse skills."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 351264,
-      "endMs": 354364,
-      "en": "as a sort of portable armour to hide from enemies.",
-      "zh": "像搭一个可以带着走的掩蔽物，用来藏身。",
-      "note": "a sort of 表示比喻性近似；armour 在这里说遮挡、藏身，不是说章鱼在使用武器。",
+      "startMs": 481840,
+      "endMs": 486780,
+      "en": "While this was helpful, by accident, we added another set of tools on top, culture.",
+      "zh": "虽然这很有帮助，但我们又意外地在其基础上增加了另一组工具：文化。",
+      "note": "on top 表在已有基础上进一步添加；culture 概括跨个体传递的知识和行为。",
       "vocabs": [
         {
-          "word": "a sort of portable armour",
-          "meaning": "像是一种便携的护甲；可移动的遮蔽物",
-          "example": "The costume designer called the stiff raincoat a sort of portable armour."
+          "word": "by accident",
+          "meaning": "偶然地",
+          "example": "They discovered it by accident."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 354764,
-      "endMs": 361364,
-      "en": "Collecting materials for later use is connected to an even more advanced dimension of problem-solving – planning.",
-      "zh": "把东西收起来等以后再用，还联系到解决问题的另一个层面：规划。",
-      "note": "for 表示用途；延后使用的表现能给规划研究提供线索，但单个行为也可能有别的解释。",
+      "startMs": 487960,
+      "endMs": 496720,
+      "en": "No single person could ever build a space rocket or particle accelerator. But thanks to our ability to work together and to share knowledge across generations,",
+      "zh": "没有哪个个体能独自建成一枚太空火箭或一座粒子加速器。但得益于我们共同合作以及跨世代分享知识的能力，",
+      "note": "no single person 强调个体局限；across generations 指跨世代。",
       "vocabs": [
         {
-          "word": "for later use",
-          "meaning": "留作日后使用",
-          "example": "We saved a few blank labels for later use."
+          "word": "across generations",
+          "meaning": "跨世代",
+          "example": "Knowledge can be shared across generations."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 361864,
-      "endMs": 367864,
-      "en": "Planning means considering the activities required for a desired goal and putting them together in a plan.",
-      "zh": "规划就是先想清楚实现某个目标要做哪些事，再把这些事排进一个计划里。",
-      "note": "desired 作形容词表示想要达到的；原句 activities 指实现目标需要完成的行为。",
+      "startMs": 497260,
+      "endMs": 501100,
+      "en": "we can overcome challenges beyond any single individual's ability.",
+      "zh": "我们能够克服超越任何单个个体能力的挑战。",
+      "note": "beyond...ability 表超出某人的能力范围；overcome 表克服。",
       "vocabs": [
         {
-          "word": "for a desired goal",
-          "meaning": "为了要达到的目标",
-          "example": "The diagram lists the steps needed for a desired goal."
+          "word": "overcome",
+          "meaning": "克服",
+          "example": "The team overcame several obstacles."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 368364,
-      "endMs": 372364,
-      "en": "When unforeseen circumstances and new possibilities present themselves,",
-      "zh": "如果出现原先没料到的情况，或者冒出新的可能性，",
-      "note": "unforeseen 由 un- 和 foresee 的过去分词构成，强调之前没想到，而非永远无法预见。",
+      "startMs": 501860,
+      "endMs": 504320,
+      "en": "This allowed us to shape the planet to our liking.",
+      "zh": "这让我们能按自己的喜好塑造地球。",
+      "note": "to our liking 表符合自己的喜好。",
       "vocabs": [
         {
-          "word": "unforeseen circumstances",
-          "meaning": "意料之外的情况",
-          "example": "The performance was moved indoors due to unforeseen circumstances."
+          "word": "to our liking",
+          "meaning": "符合我们的喜好",
+          "example": "The room was arranged to our liking."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 372364,
-      "endMs": 375364,
-      "en": "they need to be assessed according to whether they match the plan or not.",
-      "zh": "就要评估一下：它们和原计划合不合。",
-      "note": "whether 引出“是否”；跟在 according to 后，表示要依据什么来评估。",
+      "startMs": 504880,
+      "endMs": 513900,
+      "en": "We also created new problems in the process, Sudoku, tax forms, string theory, but also rapid climate change and antibiotic resistance.",
+      "zh": "我们也在这个过程中制造了新问题：数独、税务表格、弦理论，以及迅速的气候变化和抗生素耐药性。",
+      "note": "前半幽默列举难题，后半转向严重社会问题；antibiotic resistance 指微生物抗药性。",
       "vocabs": [
         {
-          "word": "whether they match the plan",
-          "meaning": "它们是否与原计划相符",
-          "example": "The organizers check the changes to see whether they match the plan."
+          "word": "in the process",
+          "meaning": "在这个过程中",
+          "example": "They learned a lot in the process."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 375864,
-      "endMs": 379864,
-      "en": "An example of this intelligent behaviour is hoarding food to eat it later.",
-      "zh": "囤积食物、留到以后吃，就可能体现这种规划能力。",
-      "note": "hoard 强调收存起来以备以后；是否必须用未来规划解释，还需要与其他可能性区分。",
+      "startMs": 514760,
+      "endMs": 520320,
+      "en": "To solve these, we'll need to look past short-term survival and think about the distant future.",
+      "zh": "为了解决这些问题，我们需要超越短期生存需要，思考遥远未来。",
+      "note": "look past 表超越目前关注范围；short-term 指短期的。",
       "vocabs": [
         {
-          "word": "hoarding food",
-          "meaning": "储藏食物；囤积食物",
-          "example": "The film shows a small animal hoarding food in autumn."
+          "word": "distant future",
+          "meaning": "遥远未来",
+          "example": "We plan for the distant future."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 380364,
-      "endMs": 382864,
-      "en": "Caching food includes an instinctive behaviour in squirrels.",
-      "zh": "对松鼠来说，储藏食物有本能成分。",
-      "note": "instinctive 表示与本能相关，但不排除经验、环境或情境也会影响具体表现。",
+      "startMs": 520920,
+      "endMs": 524260,
+      "en": "We have the toolbox. We just need to use it.",
+      "zh": "我们已经拥有工具箱。我们只需要利用它。",
+      "note": "toolbox 回应开头对智能和共享知识的比喻。",
       "vocabs": [
         {
-          "word": "an instinctive behaviour",
-          "meaning": "一种本能行为",
-          "example": "The course asks what counts as an instinctive behaviour."
+          "word": "toolbox",
+          "meaning": "工具箱",
+          "example": "The toolkit includes several methods."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 383364,
-      "endMs": 386364,
-      "en": "But even though hiding food comes instinctively to them,",
-      "zh": "不过，即便藏食物是它们很自然就会做的事，",
-      "note": "come instinctively to somebody 表示某种行为并非从零教起；even though 引出的是让步。",
+      "startMs": 526920,
+      "endMs": 532440,
+      "en": "Speaking of tools for learning, we've heard from many teachers that are using our infographic posters in class.",
+      "zh": "说到学习工具，我们收到许多教师的反馈，他们正在课堂上使用我们的信息图海报。",
+      "note": "speaking of 表说到；infographic 指图形表达信息。",
       "vocabs": [
         {
-          "word": "comes instinctively to them",
-          "meaning": "它们本能地就会做",
-          "example": "The coach says that balancing on the beam comes instinctively to them."
+          "word": "infographic",
+          "meaning": "信息图",
+          "example": "The lesson included an infographic."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 386364,
-      "endMs": 390364,
-      "en": "they can still respond to local conditions to make the best decisions.",
-      "zh": "每次具体怎么做，仍可能要依情境调整。",
-      "note": "best 在这里指随环境作有益选择；表现灵活不一定等于已证明松鼠在用与人类相同的规划过程。",
+      "startMs": 532800,
+      "endMs": 539500,
+      "en": "So we asked what would help them the most and made an education edition for teachers, students and everyone else.",
+      "zh": "因此，我们询问什么对他们最有帮助，并制作了一套面向教师、学生及所有人的教育版海报。",
+      "note": "what would help 为宾语从句；education edition 指面向教育的版本。",
       "vocabs": [
         {
-          "word": "make the best decisions",
-          "meaning": "作出最有利的决定",
-          "example": "The team needs time to make the best decisions."
+          "word": "education edition",
+          "meaning": "教育版",
+          "example": "The publisher released an education edition."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 390864,
-      "endMs": 395364,
-      "en": "Some squirrels examine nuts and balance the time and effort of hiding each one",
-      "zh": "例如，一些松鼠会检查坚果，仿佛在掂量藏它要花多少时间和精力，",
-      "note": "原片中的 weigh … against … 表示权衡两方面；every nut 是概括化措辞，不宜理解为所有种类、每次都会一样。",
+      "startMs": 540100,
+      "endMs": 547720,
+      "en": "They're slightly larger posters about various things that will expand over time, from a periodic table to a world map or the human body.",
+      "zh": "这些是尺寸稍大的不同主题海报，主题还会逐渐扩充，从元素周期表到世界地图或人体。",
+      "note": "slightly 修饰比较级；expand over time 指系列逐渐扩充。",
       "vocabs": [
         {
-          "word": "the time and effort",
-          "meaning": "时间和精力",
-          "example": "We considered the time and effort needed to move the piano."
+          "word": "periodic table",
+          "meaning": "元素周期表",
+          "example": "The periodic table organizes elements."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 395364,
-      "endMs": 397864,
-      "en": "against the benefits they would get from each one.",
-      "zh": "再和每颗坚果可能带来的好处比较。",
-      "note": "they would get 是省去 that 的关系从句，修饰 the benefits；would 表示预期收益，不是已测到的主观判断。",
+      "startMs": 548620,
+      "endMs": 555380,
+      "en": "You can get them in our shop and support us if you want. And let us know which poster topics you want for your room or classroom.",
+      "zh": "如果你愿意，可以在我们的商店购买它们并支持我们。也请告诉我们你想在房间或课堂里使用哪些主题的海报。",
+      "note": "if you want 表选择权；which topics 引导宾语从句，原视频的宣传提示。",
       "vocabs": [
         {
-          "word": "the benefits they would get",
-          "meaning": "它们能得到的好处",
-          "example": "The students listed the benefits they would get from a second rehearsal."
+          "word": "classroom",
+          "meaning": "课堂；教室",
+          "example": "The classroom has learning materials."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 398364,
-      "endMs": 404364,
-      "en": "Some nuts are eaten right away, while others are stored. Choices vary with the food and conditions.",
-      "zh": "有时它们会马上吃掉某些坚果，把另一些留着。坚果状况和食物种类等因素，都可能左右选择。",
-      "note": "right away 强调马上；不同松鼠、食物与时节会有不同取舍，也可能与发芽快慢有关，并非所有受损或低脂坚果都会立刻吃掉。",
+      "startMs": 555380,
+      "endMs": 565820,
+      "en": "This video was part two of a three-part video series relating to big questions of life and the universe, made possible thanks to a grant from the Templeton World Charity Foundation.",
+      "zh": "这部视频是有关生命与宇宙重大问题的三集系列视频第二集，得益于邓普顿世界慈善基金会的资助。",
+      "note": "made possible thanks to... 表能够实现是由于某种支持；grant 为资助。",
       "vocabs": [
         {
-          "word": "eaten right away",
-          "meaning": "立刻吃掉；马上吃",
-          "example": "The ripe berries are best eaten right away."
+          "word": "grant",
+          "meaning": "资助；拨款",
+          "example": "The team received a research grant."
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 404864,
-      "endMs": 408364,
-      "en": "In some studies, squirrels seem to pretend to bury nuts when competitors are nearby.",
-      "zh": "在某些观察情境里，松鼠察觉附近有同类时，也会做出像是在埋坚果的动作。",
-      "note": "pretend 字面暗示有意假装；动物行为里可说明动作看似埋藏却没有放下食物，并不直接证明其意图。",
+      "startMs": 566400,
+      "endMs": 569700,
+      "en": "You'll find our sources and further reading in the video description.",
+      "zh": "你可以在视频简介中找到我们的资料来源和延伸阅读。",
+      "note": "further reading 指扩展阅读材料；原视频结束语。",
       "vocabs": [
         {
-          "word": "pretend to bury nuts",
-          "meaning": "像是在假埋坚果",
-          "example": "The children pretend to bury nuts during the autumn play."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 408864,
-      "endMs": 412864,
-      "en": "These empty caches distract rivals from their real treasure.",
-      "zh": "这些空藏点可能会把别的松鼠的注意力从真正的食物藏点引开。",
-      "note": "cache 可指藏匿物，也可指存放它的地点；empty caches 在此是有埋藏动作却没有放食物的点位。",
-      "vocabs": [
-        {
-          "word": "empty caches",
-          "meaning": "空的藏食点",
-          "example": "The wildlife guide points out several empty caches in the diagram."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 413364,
-      "endMs": 417864,
-      "en": "If the animals intend to distract others, that would be an example of what it means to make a plan.",
-      "zh": "如果这是有意引开对方，那确实需要相当复杂的策略。",
-      "note": "原句在用“如果有计划”解释这种表现；观察到的转移效果本身不足以证明松鼠在揣摩对方怎么想。",
-      "vocabs": [
-        {
-          "word": "to make a plan",
-          "meaning": "为了制订计划；要想先做打算",
-          "example": "We sat down to make a plan for the exhibit."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 417864,
-      "endMs": 421864,
-      "en": "Other explanations remain possible: the behavior alone does not prove squirrels reason about what others want or why they want the same things.",
-      "zh": "因为这样一来，首先就得察觉周围还有别的个体也对同一份食物感兴趣。",
-      "note": "the same 是“一样的”，things 在此指同一类资源；这是上述策略解释的前提，不是从一个动作直接测出动物在想什么。",
-      "vocabs": [
-        {
-          "word": "want the same things",
-          "meaning": "想要同样的东西",
-          "example": "The two neighbors want the same things from the shared garden."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 422364,
-      "endMs": 427364,
-      "en": "The more complex the problem, the more tools are needed in combination to solve it.",
-      "zh": "在影片的框架里，问题越复杂，往往越需要把多种能力结合起来。",
-      "note": "in combination 表示多种方法协同；tools 在这里可比喻各种认知能力，不只指实体工具。",
-      "vocabs": [
-        {
-          "word": "in combination",
-          "meaning": "组合起来；结合使用",
-          "example": "The colors work better in combination than on their own."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 427864,
-      "endMs": 433364,
-      "en": "So the more tools there are, the more flexibility a being has to solve the challenges life throws at them.",
-      "zh": "可用的办法越多，应对生活挑战时也就越灵活。",
-      "note": "throw something at someone 在这里是比喻遭遇困难；前面的 the more 对应后面的 the more，表示两方面随之变化。",
-      "vocabs": [
-        {
-          "word": "the challenges life throws at them",
-          "meaning": "生活给它们带来的挑战",
-          "example": "The characters learn to face the challenges life throws at them."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 433864,
-      "endMs": 438864,
-      "en": "But even for complex problems, each animal's individual situation is what counts.",
-      "zh": "但即使遇到复杂问题，关键也还是看每种动物实际处在怎样的环境里。",
-      "note": "count 在这里不是数数，而是“重要、起作用”；what 引出对关键因素的概括。",
-      "vocabs": [
-        {
-          "word": "what counts",
-          "meaning": "真正重要的事；关键所在",
-          "example": "What counts is whether visitors can find the entrance."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 439364,
-      "endMs": 442864,
-      "en": "Some squirrels are omnivores and defend their territories vigorously.",
-      "zh": "一些松鼠吃的食物种类很多，也会积极守护自己的活动范围。",
-      "note": "territory 在动物语境指会维护的活动范围；食性、守域程度及与同类的互动都随松鼠种类和环境而变化。",
-      "vocabs": [
-        {
-          "word": "defend their territories",
-          "meaning": "守护自己的活动范围",
-          "example": "The field guide discusses why some birds defend their territories."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 443364,
-      "endMs": 447364,
-      "en": "For them, it makes sense to remember where there's food in different locations",
-      "zh": "对这些松鼠来说，记住食物分散在什么地方，",
-      "note": "in different locations 表示多个地点，不是一个藏点反复使用；记忆这些地点对某些松鼠有利。",
-      "vocabs": [
-        {
-          "word": "food in different locations",
-          "meaning": "分布在不同地方的食物",
-          "example": "The festival map shows where to find food in different locations."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 447364,
-      "endMs": 450364,
-      "en": "and trick their enemies to improve their chances of survival.",
-      "zh": "以及避免同类发现自己的藏食处，可能有利于生存。",
-      "note": "chance of 加名词表示某结果的可能性；这里的好处是假设性的，trick 不表示已证明松鼠能读懂对方意图。",
-      "vocabs": [
-        {
-          "word": "improve their chances of survival",
-          "meaning": "提高它们的存活机会",
-          "example": "Good winter shelter can improve their chances of survival."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 451364,
-      "endMs": 455864,
-      "en": "Sheep may have different tricks up their sleeve. They face different problems.",
-      "zh": "绵羊未必会用同样的技巧，因为它们面对的任务也不一样。",
-      "note": "have a trick up one's sleeve 比喻有未显露的办法。不同动物适应不同任务，不能由这一项行为判定绵羊整体更不聪明。",
-      "vocabs": [
-        {
-          "word": "up their sleeve",
-          "meaning": "留有一手；藏着备用办法",
-          "example": "The puzzle designer still had one surprise up their sleeve."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 456364,
-      "endMs": 458864,
-      "en": "They are grazers and live in flocks.",
-      "zh": "它们主要吃草，成群生活。",
-      "note": "flock 常用于鸟群或羊群；这里点出绵羊的生活和取食环境不同，不是在比较智能高低。",
-      "vocabs": [
-        {
-          "word": "live in flocks",
-          "meaning": "成群生活",
-          "example": "The sheep on the island live in flocks."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 459864,
-      "endMs": 464623,
-      "en": "The skills relevant to them are social. They recognize and remember many sheep and may recognize some human faces.",
-      "zh": "对绵羊而言，最切身的问题关乎群体交往。它们能认出并记得许多不同的羊，甚至",
-      "note": "recognize 指再见时认出来，remember 指保留相关记忆；绵羊研究既有对熟悉羊脸的长期结果，也有对部分人脸的识别结果，不等于各种脸都记得一样久。",
-      "vocabs": [
-        {
-          "word": "They recognize and remember",
-          "meaning": "它们能认出并记得",
-          "example": "They recognize and remember many of the regular visitors."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 464623,
-      "endMs": 471104,
-      "en": "They can remember some sheep faces for years. A completely different skill. Evolving and retaining a complex set of mental",
-      "zh": "能认出一些人。这是完全不同的一种本事。有研究发现，它们能记住一些羊脸两年多。演化并维持一套复杂的",
-      "note": "这是省略主谓的口语短句，突出技能差别而非高低；多年记忆特指部分实验中的羊脸，不应推广到所有人脸。",
-      "vocabs": [
-        {
-          "word": "A completely different skill",
-          "meaning": "一种完全不同的技能",
-          "example": "Finding the error and explaining it are a completely different skill from remembering a formula."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 471104,
-      "endMs": 476184,
-      "en": "abilities they might never use would be a waste of resources for them.",
-      "zh": "心智能力，如果这些能力可能从来都用不上，对它们而言就不划算。",
-      "note": "a waste of 指付出与用途不相称；这里突显环境与演化上的取舍，不是在贬低动物能力。",
-      "vocabs": [
-        {
-          "word": "a waste of resources",
-          "meaning": "浪费资源",
-          "example": "Printing another copy would be a waste of resources."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 476184,
-      "endMs": 481984,
-      "en": "Humans went the opposite way and invested in an unusually diverse intelligence toolkit.",
-      "zh": "人类走的是另一条路，发展出一套异常多样的认知工具。",
-      "note": "go the opposite way 可以是反向走，也可比喻采取另一种发展路线；这里不是人类有意识地挑选演化方向。",
-      "vocabs": [
-        {
-          "word": "went the opposite way",
-          "meaning": "走了相反的路",
-          "example": "One team simplified the layout; the other went the opposite way."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 481984,
-      "endMs": 488024,
-      "en": "While this was helpful, by accident we added another set of tools on top – culture.",
-      "zh": "这套工具很有用，而在这个过程中，人类还发展出了另一套工具：能逐代累积的文化。",
-      "note": "tool 在这里不只指实物，而指有助解决问题的能力或做法；by accident 是原片口语比喻，并非已经证明文化源于某个偶然事件。",
-      "vocabs": [
-        {
-          "word": "another set of tools",
-          "meaning": "另一套工具",
-          "example": "The new workshop gave us another set of tools for solving the problem."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 488024,
-      "endMs": 493303,
-      "en": "No single person builds a modern space rocket or particle accelerator in isolation. But thanks",
-      "zh": "没有人能只靠自己从零造出太空火箭或粒子加速器。但得益于",
-      "note": "single 强调单个人；这是一句修辞，突出大型工程依赖跨时代的知识、材料和组织，而非可检验的绝对否定。",
-      "vocabs": [
-        {
-          "word": "No single person",
-          "meaning": "没有任何一个人能独自……",
-          "example": "No single person planned every detail of the festival."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 493303,
-      "endMs": 497903,
-      "en": "to our ability to work together and to share knowledge across generations, we can overcome",
-      "zh": "合作以及跨代传递知识的能力，我们能克服",
-      "note": "across generations 表示知识在不同代之间流动；share 在这里不只是与同时代的人交流。",
-      "vocabs": [
-        {
-          "word": "share knowledge across generations",
-          "meaning": "跨代传递知识",
-          "example": "Libraries help communities share knowledge across generations."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 497903,
-      "endMs": 503583,
-      "en": "challenges beyond any single individual's ability. This allowed us to shape the planet",
-      "zh": "远超个人能力范围的难题。这让我们能按自己的需要塑造",
-      "note": "beyond 表示超过某个范围或限度；前面的 challenges 是被补充说明的对象。",
-      "vocabs": [
-        {
-          "word": "beyond any single individual's ability",
-          "meaning": "超出任何单个人的能力",
-          "example": "The project was beyond any single individual's ability."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 503583,
-      "endMs": 509364,
-      "en": "to our liking. We also created new problems in the process – Sudoku, tax forms, string",
-      "zh": "地球。过程中我们也创造了一些新难题，比如数独、税表、弦",
-      "note": "to one's liking 表示符合某人的偏好；并排举数独、税表和理论是在开玩笑，不把它们等同于下一条的现实挑战。",
-      "vocabs": [
-        {
-          "word": "to our liking",
-          "meaning": "按我们的喜好或需要",
-          "example": "We rearranged the room to our liking."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 509364,
-      "endMs": 515743,
-      "en": "theory – but also rapid climate change and antibiotic resistance. To solve these,",
-      "zh": "理论，但也包括气候快速变化和抗生素耐药性。要解决这些问题，",
-      "note": "resistance 在这里是科学名词；原片将它列作需要共同应对的全球问题，没有展开成因或技术细节。",
-      "vocabs": [
-        {
-          "word": "antibiotic resistance",
-          "meaning": "抗生素耐药性",
-          "example": "The public health lesson identifies antibiotic resistance as a global challenge."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 516184,
-      "endMs": 521184,
-      "en": "we'll need to look past short-term survival and think about the distant future.",
-      "zh": "我们就得把眼光放到短期生存之外，思考遥远的未来。",
-      "note": "look past 可比喻不局限于眼前因素；short-term 作前置定语，通常带连字符。",
-      "vocabs": [
-        {
-          "word": "look past short-term survival",
-          "meaning": "把眼光放到短期生存之外",
-          "example": "The novel asks its characters to look past short-term survival."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 521184,
-      "endMs": 527184,
-      "en": "We have the toolbox. We just need to use it.",
-      "zh": "我们已经有了工具箱，只需要把它用起来。",
-      "note": "toolbox 在此是合作、推理和逐代积累知识等多种能力的总称，并非一箱实体工具。",
-      "vocabs": [
-        {
-          "word": "We have the toolbox",
-          "meaning": "我们已有工具箱",
-          "example": "We have the toolbox; now we need a plan."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 527184,
-      "endMs": 530864,
-      "en": "Speaking of tools for learning, we've heard from many teachers that are using our",
-      "zh": "说到学习工具，当时有不少老师告诉我们，他们正在课堂上使用我们的",
-      "note": "Speaking of 常用来顺势转换话题；此处原片进入当年的推广口播，不代表正在进行的调查。",
-      "vocabs": [
-        {
-          "word": "Speaking of tools for learning",
-          "meaning": "说到学习工具",
-          "example": "Speaking of tools for learning, have you seen the new glossary?"
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 530864,
-      "endMs": 535904,
-      "en": "infographic posters in class. So we asked what would help them the most and made",
-      "zh": "信息图海报。于是我们问他们，什么最有帮助，随后做出了",
-      "note": "what would… 在这里是间接问句，would 表示设想中的帮助，不等于该产品效果已经验证。",
-      "vocabs": [
-        {
-          "word": "what would help them the most",
-          "meaning": "什么最能帮到他们",
-          "example": "We asked the volunteers what would help them the most."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 535904,
-      "endMs": 541023,
-      "en": "an education edition for teachers, students and everyone else. They're slightly larger",
-      "zh": "面向教师、学生和其他读者的教育版。它们是尺寸稍大一些的",
-      "note": "edition 指同一种作品为某群体或用途发行的版本；当时的规格不等于现在仍有相同商品。",
-      "vocabs": [
-        {
-          "word": "an education edition",
-          "meaning": "一个教育版",
-          "example": "The museum produced an education edition of its guide."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 541023,
-      "endMs": 546424,
-      "en": "posters about various things that will expand over time, from a periodic table to a world",
-      "zh": "海报，主题还会逐渐增加，从元素周期表，到世界",
-      "note": "periodic table 专指按规律排列化学元素的表；from…to… 在下条补足范围。",
-      "vocabs": [
-        {
-          "word": "a periodic table",
-          "meaning": "一张元素周期表",
-          "example": "The classroom had a periodic table by the door."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 546424,
-      "endMs": 551984,
-      "en": "map or the human body. You can get them in our shop and support us if you want.",
-      "zh": "地图或人体。原片说，当时可以在他们的商店购买，自愿支持团队。",
-      "note": "if you want 突出自愿，us 指原片创作者；这里只转述历史广告，不确认现在的供应情况。",
-      "vocabs": [
-        {
-          "word": "support us if you want",
-          "meaning": "如果愿意，可以支持我们",
-          "example": "You can share the announcement and support us if you want."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 551984,
-      "endMs": 556463,
-      "en": "And let us know which poster topics you want for your room or classroom.",
-      "zh": "创作者也邀请观众告诉他们，想在房间或教室里挂哪些主题的海报。",
-      "note": "for 在这里表示使用场景；let us know 是当时视频对观众留言的邀请，不是本任务的对外操作。",
-      "vocabs": [
-        {
-          "word": "for your room or classroom",
-          "meaning": "用于你的房间或教室",
-          "example": "Choose a poster that's easy to read for your room or classroom."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 556463,
-      "endMs": 560504,
-      "en": "This video was part two of a three-part video series relating to big questions",
-      "zh": "这期是一个三集系列的第二集，讨论的是关于",
-      "note": "part two 是序号，three-part 带连字符表示由三部分组成；这里是当时系列的说明。",
-      "vocabs": [
-        {
-          "word": "part two of a three-part video series",
-          "meaning": "三集视频系列的第二集",
-          "example": "This lecture is part two of a three-part video series."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 560504,
-      "endMs": 564924,
-      "en": "of life and the universe, made possible thanks to a grant from the Templeton World",
-      "zh": "生命与宇宙的大问题，由邓普顿世界慈善基金会的",
-      "note": "made possible 是过去分词结构；grant 在此指项目资助，反映的是原片披露的来源。",
-      "vocabs": [
-        {
-          "word": "made possible thanks to a grant",
-          "meaning": "因获得一笔资助而得以制作",
-          "example": "The workshop was made possible thanks to a grant."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 564924,
-      "endMs": 569823,
-      "en": "Charity Foundation. You'll find our sources and further reading in the video description.",
-      "zh": "一笔资助支持制作。按原片说明，资料来源和延伸阅读都放在视频简介里。",
-      "note": "sources 是内容所据来源，further reading 指读者可再探索的材料；这句是原片说明，不是我们已经打开了链接。",
-      "vocabs": [
-        {
-          "word": "sources and further reading",
-          "meaning": "资料来源和延伸阅读",
-          "example": "The guide lists sources and further reading on its final page."
+          "word": "further reading",
+          "meaning": "延伸阅读",
+          "example": "The report lists further reading."
         }
       ]
     }
