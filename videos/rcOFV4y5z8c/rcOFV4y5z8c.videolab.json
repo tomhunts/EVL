@@ -7,1080 +7,795 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 3500,
+      "endMs": 3200,
       "en": "Have you ever been in an argument about nuclear power?",
-      "zh": "【民用核能史·科学整理】你有没有跟人争论过核电？",
-      "note": "argument about 在这里指争论，和 argument for 表示支持理由的用法不同。",
+      "zh": "你有没有跟人争论过核能？",
+      "note": "have you ever 表询问曾经的经历。",
       "vocabs": [
         {
-          "word": "an argument about nuclear power",
-          "meaning": "一场关于核电的争论",
-          "example": "The dinner conversation turned into an argument about nuclear power."
+          "word": "an argument about",
+          "meaning": "关于……的争论",
+          "example": "We had an argument about the schedule."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 3500,
-      "endMs": 6799,
-      "en": "We have, and we found it frustrating and confusing.",
-      "zh": "我们就有过，觉得又让人挫败，又让人困惑。",
-      "note": "find A 加形容词表示主观评价；it 回指前面的争论，不是把评价套在所有核电讨论上。",
+      "startMs": 3700,
+      "endMs": 9060,
+      "en": "We have, and we found it frustrating and confusing. So let's try and get to grips with this topic.",
+      "zh": "我们有过，而且觉得很挫败、很困惑。所以，让我们试着理解这个话题。",
+      "note": "get to grips with 表开始掌握复杂问题。",
       "vocabs": [
         {
-          "word": "we found it frustrating and confusing",
-          "meaning": "我们觉得这让人挫败又困惑",
-          "example": "We tried the new booking process and found it frustrating and confusing."
+          "word": "get to grips with",
+          "meaning": "着手理解；掌握",
+          "example": "It takes time to get to grips with the new system."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 6799,
-      "endMs": 9500,
-      "en": "So let's try and get to grips with this topic.",
-      "zh": "所以，我们来试着把这个话题弄明白。",
-      "note": "get to grips with 是习语，指认真弄清或开始应付一件不容易的事。",
+      "startMs": 15860,
+      "endMs": 18020,
+      "en": "It all started in the 1940s.",
+      "zh": "这一切始于 20 世纪 40 年代。",
+      "note": "it all 指接下来的核能史叙述。",
       "vocabs": [
         {
-          "word": "get to grips with this topic",
-          "meaning": "弄明白这个话题",
-          "example": "It took me a week to get to grips with this topic."
+          "word": "started in",
+          "meaning": "始于……",
+          "example": "The project started in spring."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 16000,
-      "endMs": 18199,
-      "en": "This story begins in the middle of the twentieth century.",
-      "zh": "这段历史从二十世纪中叶说起。",
-      "note": "in the middle of 可以指时间的中段，不必是正中间的某一年。",
+      "startMs": 18460,
+      "endMs": 27060,
+      "en": "After the shock and horror of the war and the use of the atomic bomb, nuclear energy promised to be a peaceful spin-off of the new technology, helping the world get back on its feet.",
+      "zh": "经历战争和原子弹使用的震惊与恐怖之后，核能有望成为这种新技术的和平衍生应用，帮助世界恢复元气。",
+      "note": "spin-off 指衍生产品；get back on its feet 比喻恢复。",
       "vocabs": [
         {
-          "word": "in the middle of the twentieth century",
-          "meaning": "在二十世纪中叶",
-          "example": "The theater opened in the middle of the twentieth century."
+          "word": "get back on its feet",
+          "meaning": "恢复元气",
+          "example": "The town began to get back on its feet."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 18199,
-      "endMs": 21400,
-      "en": "After the devastation of World War II,",
-      "zh": "第二次世界大战造成巨大破坏之后，",
-      "note": "devastation 概括严重破坏；After 引出的时间状语要与下一条主句连读。",
+      "startMs": 27640,
+      "endMs": 31860,
+      "en": "Everyone's imagination was running wild. Would electricity become free?",
+      "zh": "每个人都在天马行空地想象。电会变成免费的吗？",
+      "note": "run wild 表不受约束地发挥。",
       "vocabs": [
         {
-          "word": "After the devastation",
-          "meaning": "在巨大破坏之后",
-          "example": "After the devastation, the community began to rebuild."
+          "word": "running wild",
+          "meaning": "天马行空；不受控制",
+          "example": "Her imagination was running wild."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 21400,
-      "endMs": 25100,
-      "en": "many people hoped the new science would also have peaceful applications.",
-      "zh": "许多人希望这门新科学也能用于和平目的。",
-      "note": "application 在此指科学成果的用途，不是申请；hoped 标明是当时的期望。",
+      "startMs": 32260,
+      "endMs": 38320,
+      "en": "Could nuclear power help settle the Antarctic? Would there be nuclear-powered cars, planes or houses?",
+      "zh": "核能能帮助人类在南极定居吗？会有核动力汽车、飞机或住宅吗？",
+      "note": "could 和 would 用于假想当时的技术愿景，并非已实现。",
       "vocabs": [
         {
-          "word": "have peaceful applications",
-          "meaning": "有和平用途",
-          "example": "The speakers discussed whether the research could have peaceful applications."
+          "word": "nuclear-powered",
+          "meaning": "核动力的",
+          "example": "The article discusses nuclear-powered ships."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 25100,
-      "endMs": 27300,
-      "en": "Electricity generation was one of them.",
-      "zh": "发电就是设想中的一种用途。",
-      "note": "generation 在这里是「产生」，不是人口世代；one of them 回指和平用途。",
+      "startMs": 38620,
+      "endMs": 41880,
+      "en": "It seemed that this was just a few years of hard work away.",
+      "zh": "似乎距离这一切实现只差几年的努力。",
+      "note": "be ... away 表距离某个目标还需的时间。",
       "vocabs": [
         {
-          "word": "Electricity generation",
-          "meaning": "发电",
-          "example": "Electricity generation is the subject of the first chapter."
+          "word": "a few years",
+          "meaning": "几年",
+          "example": "The trees will mature in a few years."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 27400,
-      "endMs": 30100,
-      "en": "Public expectations were sometimes extraordinary.",
-      "zh": "公众的期待有时高得惊人。",
-      "note": "expectations 是人们对未来的想法；sometimes 保留「有时」，并非所有人都如此。",
+      "startMs": 42400,
+      "endMs": 45540,
+      "en": "One thing was certain, the future was atomic.",
+      "zh": "有一点是确定的，未来属于原子时代。",
+      "note": "certain 表确定；这是原片对历史乐观情绪的概括。",
       "vocabs": [
         {
-          "word": "Public expectations",
-          "meaning": "公众的期待",
-          "example": "Public expectations changed as the project progressed."
+          "word": "One thing was certain",
+          "meaning": "有一点是确定的",
+          "example": "One thing was certain: we needed more time."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 30100,
-      "endMs": 32200,
-      "en": "Might electricity become much cheaper?",
-      "zh": "电价会不会低得多？",
-      "note": "much 用来加强比较级；Might 将这句话限定在当时的设想。",
+      "startMs": 46200,
+      "endMs": 49720,
+      "en": "Just a few years later, there was a sort of atomic age hangover.",
+      "zh": "仅仅几年以后，就出现了一种原子时代的宿醉。",
+      "note": "hangover 原指宿醉，这里比喻热潮后遗留的不良感受。",
       "vocabs": [
         {
-          "word": "become much cheaper",
-          "meaning": "变得便宜得多",
-          "example": "The organizers hoped tickets might become much cheaper."
+          "word": "hangover",
+          "meaning": "宿醉；后遗症",
+          "example": "The market experienced a hangover after the boom."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 32200,
-      "endMs": 34899,
-      "en": "Could nuclear power reach remote regions?",
-      "zh": "核电能不能惠及偏远地区？",
-      "note": "reach 后直接接地点；这里问的是电力供应是否能覆盖这些地区，不是陈述已实现。",
+      "startMs": 50180,
+      "endMs": 54860,
+      "en": "As it turned out, nuclear power was very complicated and very expensive.",
+      "zh": "事实证明，核能非常复杂，也非常昂贵。",
+      "note": "as it turned out 引出后来发现的结果。",
       "vocabs": [
         {
-          "word": "reach remote regions",
-          "meaning": "覆盖偏远地区",
-          "example": "The new library service hopes to reach remote regions."
+          "word": "As it turned out",
+          "meaning": "事实证明",
+          "example": "As it turned out, the train was late."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 34899,
-      "endMs": 38899,
-      "en": "Would it become common in homes or transport?",
-      "zh": "它会不会在家庭或交通领域普及？",
-      "note": "become common 描述从少见到普及的变化；Would 引出历史上的疑问，不是现状结论。",
+      "startMs": 55340,
+      "endMs": 59980,
+      "en": "Turning physics into engineering was easy on paper, but hard in real life.",
+      "zh": "把物理学转化成工程实现，纸上容易，现实中困难。",
+      "note": "on paper 与 in real life 对比理论和实施。",
       "vocabs": [
         {
-          "word": "become common in homes or transport",
-          "meaning": "在家庭或交通领域变得常见",
-          "example": "People wondered whether the invention would become common in homes or transport."
+          "word": "on paper",
+          "meaning": "在理论上；纸面上",
+          "example": "The idea looks simple on paper."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 38899,
-      "endMs": 42399,
-      "en": "Some imagined that such ideas were only years away.",
-      "zh": "有些人想象，这些构想只要再过几年就能实现。",
-      "note": "时间加 away 表示距离某个时点还有多久；imagined 说明是预期，不是实际时间表。",
+      "startMs": 59980,
+      "endMs": 64880,
+      "en": "Also, private companies thought that nuclear power was much too risky as an investment.",
+      "zh": "此外，私营企业认为，把核能作为投资风险太大。",
+      "note": "much too 加强 too；as an investment 限定评价角度。",
       "vocabs": [
         {
-          "word": "only years away",
-          "meaning": "只隔着几年；再过几年就会实现",
-          "example": "They thought the opening was only years away."
+          "word": "much too risky",
+          "meaning": "风险太大",
+          "example": "The plan was much too risky."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 42399,
-      "endMs": 46299,
-      "en": "That optimism helped define the early atomic age.",
-      "zh": "这种乐观心态成了原子时代早期的一个鲜明特征。",
-      "note": "helped define 说的是部分影响；define 在此指塑造特征，而非下定义。",
+      "startMs": 65260,
+      "endMs": 68320,
+      "en": "Most of them would much rather stick with gas, coal and oil.",
+      "zh": "他们多数更愿意继续使用天然气、煤炭和石油。",
+      "note": "would rather 表宁愿；stick with 表坚持原有选择。",
       "vocabs": [
         {
-          "word": "helped define the early atomic age",
-          "meaning": "参与塑造了原子时代早期的特点",
-          "example": "Public optimism helped define the early years of the project."
+          "word": "stick with",
+          "meaning": "继续采用",
+          "example": "Let's stick with the original plan."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 46299,
-      "endMs": 50000,
-      "en": "Experience soon revealed the gap between the vision and reality.",
-      "zh": "实际经验很快揭示出，愿景与现实之间有差距。",
-      "note": "gap between 既可指物理间隙，也可指抽象差距；这里对照原先的想象与后来现实。",
+      "startMs": 68780,
+      "endMs": 72440,
+      "en": "But there were many people who didn't just want to abandon the promise of the atomic age.",
+      "zh": "但很多人并不想就此放弃原子时代的希望。",
+      "note": "abandon 指放弃；promise 在这里表示前景。",
       "vocabs": [
         {
-          "word": "the gap between the vision and reality",
-          "meaning": "愿景与现实之间的差距",
-          "example": "The pilot exposed the gap between the vision and reality."
+          "word": "abandon the promise",
+          "meaning": "放弃希望",
+          "example": "They did not abandon the promise of a better future."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 50000,
-      "endMs": 55299,
-      "en": "Nuclear power plants turned out to be complex and expensive to develop.",
-      "zh": "事实证明，开发核电站复杂而昂贵。",
-      "note": "turn out to be 引出实际显现的情况，往往与早先的预期形成对照。",
+      "startMs": 72800,
+      "endMs": 80100,
+      "en": "An exciting new technology, the prospect of enormously cheap electricity, the prospect of being independent of oil and gas imports,",
+      "zh": "令人兴奋的新技术、极其便宜的电力前景、不再依赖油气进口的前景，",
+      "note": "the prospect of 后接名词或动名词，指未来可能性。",
       "vocabs": [
         {
-          "word": "turned out to be",
-          "meaning": "结果是；事实证明是",
-          "example": "The repairs turned out to be cheaper than we expected."
+          "word": "the prospect of",
+          "meaning": "……的前景",
+          "example": "The prospect of working abroad excited her."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 55300,
-      "endMs": 60200,
-      "en": "Turning a scientific principle into a dependable plant was difficult.",
-      "zh": "要把一项科学原理变成能可靠运行的电站，并不容易。",
-      "note": "dependable 强调可以信赖；plant 在这里指发电设施，不是植物。",
+      "startMs": 80400,
+      "endMs": 87080,
+      "en": "and in some cases, a secret desire to possess atomic weapons provided a strong motivation to keep going.",
+      "zh": "在某些情况下还有拥有原子武器的秘密愿望，这些都提供了继续下去的强大动力。",
+      "note": "in some cases 限定适用范围；这里是历史动机的报道，不是建议。",
       "vocabs": [
         {
-          "word": "a dependable plant",
-          "meaning": "一座能可靠运行的电站",
-          "example": "The town needed a dependable plant to process its wastewater."
+          "word": "a strong motivation",
+          "meaning": "强大动力",
+          "example": "Curiosity provides a strong motivation to learn."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 60200,
-      "endMs": 65100,
-      "en": "Some companies saw the cost and uncertainty as a barrier to investment.",
-      "zh": "有些公司认为，成本和不确定性是投资的障碍。",
-      "note": "barrier to 后接受到阻碍的活动；原句用 saw A as B 表示把 A 视作 B。",
+      "startMs": 87080,
+      "endMs": 96220,
+      "en": "Nuclear power's finest hour finally came in the early 1970s, when war in the Middle East caused oil prices to skyrocket worldwide.",
+      "zh": "核能的辉煌时刻终于在 20 世纪 70 年代初到来，当时中东战争导致世界油价飙升。",
+      "note": "finest hour 比喻辉煌时刻；skyrocket 指价格急剧上涨。",
       "vocabs": [
         {
-          "word": "a barrier to investment",
-          "meaning": "投资障碍",
-          "example": "Unclear ownership can be a barrier to investment."
+          "word": "skyrocket",
+          "meaning": "急剧上涨",
+          "example": "Housing costs began to skyrocket."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 65100,
-      "endMs": 68600,
-      "en": "They often favored established fuels and infrastructure.",
-      "zh": "这些公司往往更倾向采用已有的燃料和基础设施。",
-      "note": "established 指已形成、应用成熟，并不等于技术上一定更好。",
+      "startMs": 96720,
+      "endMs": 100740,
+      "en": "Now, commercial interest and investment picked up at a dazzling pace.",
+      "zh": "商业兴趣和投资开始以令人眩目的速度增长。",
+      "note": "pick up 在此指增加速度或活动。",
       "vocabs": [
         {
-          "word": "established fuels and infrastructure",
-          "meaning": "已广泛使用的燃料和现有基础设施",
-          "example": "The plan initially relied on established fuels and infrastructure."
+          "word": "picked up",
+          "meaning": "回升；加快",
+          "example": "Business activity picked up in spring."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 68600,
-      "endMs": 72600,
-      "en": "Nevertheless, governments and industry continued to explore civilian nuclear power.",
-      "zh": "尽管如此，政府和业界仍继续探索民用核能发电。",
-      "note": "continue to do 表示此前已经开始，后来仍在进行；nevertheless 表示转折。",
+      "startMs": 101100,
+      "endMs": 106120,
+      "en": "More than half of all the nuclear reactors in the world were built between 1970 and 1985.",
+      "zh": "全世界超过一半的核反应堆建于 1970 至 1985 年之间。",
+      "note": "were built 为过去时被动；这是 2015 年影片对当时存量的回顾。",
       "vocabs": [
         {
-          "word": "continued to explore",
-          "meaning": "继续探索",
-          "example": "The team continued to explore alternatives after the first trial."
+          "word": "more than half of",
+          "meaning": "超过……的一半",
+          "example": "More than half of the seats were filled."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 72600,
-      "endMs": 76800,
-      "en": "They saw a possible source of large amounts of electricity",
-      "zh": "他们认为，这可能提供大量电力，",
-      "note": "possible 保留可能性；source of 后引出它所提供的东西。",
+      "startMs": 106820,
+      "endMs": 110880,
+      "en": "But which type of reactor to build, given how many different types there were to choose from?",
+      "zh": "但鉴于有如此多不同类型可供选择，应该建设哪一种反应堆？",
+      "note": "given 表考虑到；疑问句省略前提。",
       "vocabs": [
         {
-          "word": "a possible source",
-          "meaning": "一种可能的来源",
-          "example": "The committee identified a possible source of funding."
+          "word": "choose from",
+          "meaning": "从……中选择",
+          "example": "There are several colors to choose from."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 76800,
-      "endMs": 80200,
-      "en": "and a way to diversify energy supplies.",
-      "zh": "也可能让能源供应更加多元化。",
-      "note": "diversify 强调来源或种类变得更多，不等于总供应量一定增加。",
+      "startMs": 111400,
+      "endMs": 115600,
+      "en": "A surprising underdog candidate won the day, the light water reactor.",
+      "zh": "一个出人意料、不被看好的候选者取得了胜利：轻水反应堆。",
+      "note": "underdog 指不被看好的竞争者；won the day 为习语。",
       "vocabs": [
         {
-          "word": "diversify energy supplies",
-          "meaning": "使能源供应多元化",
-          "example": "The region looked for ways to diversify energy supplies."
+          "word": "won the day",
+          "meaning": "取得胜利",
+          "example": "The simplest proposal won the day."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 80299,
-      "endMs": 84500,
-      "en": "Public policy and national priorities",
-      "zh": "公共政策和国家层面的优先事项，",
-      "note": "priority 指优先考虑的事项；复数形式说明可能有多个方面。",
+      "startMs": 115600,
+      "endMs": 121780,
+      "en": "It wasn't very innovative, and it wasn't too popular with scientists, but it had some decisive advantages.",
+      "zh": "它并不十分创新，也不太受科学家欢迎，但它有一些决定性的优势。",
+      "note": "popular with 表受某群体欢迎；decisive 表起决定作用。",
       "vocabs": [
         {
-          "word": "national priorities",
-          "meaning": "国家层面的优先事项",
-          "example": "The report explains how national priorities changed after the recession."
+          "word": "decisive advantages",
+          "meaning": "决定性的优势",
+          "example": "The design offered two decisive advantages."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 84500,
-      "endMs": 87700,
-      "en": "also shaped those decisions.",
-      "zh": "也影响了这些决定。",
-      "note": "shape 在这里不指塑造外形，而是对决定的形成产生影响。",
+      "startMs": 122380,
+      "endMs": 125940,
+      "en": "It was there, it worked, and it wasn't terribly expensive.",
+      "zh": "它已经存在，能运转，而且并不是特别昂贵。",
+      "note": "terribly 在此作程度副词；三项并列强调可用性。",
       "vocabs": [
         {
-          "word": "shaped those decisions",
-          "meaning": "影响了那些决定",
-          "example": "Budget limits and feedback from residents shaped those decisions."
+          "word": "terribly expensive",
+          "meaning": "特别昂贵",
+          "example": "The repair was not terribly expensive."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 87700,
-      "endMs": 92200,
-      "en": "Interest rose in a number of countries in the early 1970s",
-      "zh": "20 世纪 70 年代初，不少国家对核电的兴趣上升，",
-      "note": "the 1970s 表示十年，early 指这个年代的前段，不指定具体一年。",
+      "startMs": 126620,
+      "endMs": 131580,
+      "en": "So, what does a light water reactor do? Well, the basic principle is shockingly simple.",
+      "zh": "那么轻水反应堆是做什么的？嗯，基本原理简单得令人吃惊。",
+      "note": "basic principle 指基本原理，不表示整个设施简单。",
       "vocabs": [
         {
-          "word": "in the early 1970s",
-          "meaning": "在 20 世纪 70 年代初",
-          "example": "My grandparents moved to the city in the early 1970s."
+          "word": "the basic principle",
+          "meaning": "基本原理",
+          "example": "The basic principle is easy to understand."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 92200,
-      "endMs": 96599,
-      "en": "when oil prices rose sharply.",
-      "zh": "当时油价急剧上涨。",
-      "note": "rose 是 rise 的过去式，不需要宾语；sharply 表示上涨幅度或势头明显。",
+      "startMs": 131980,
+      "endMs": 134980,
+      "en": "It heats up water using an artificial chain reaction.",
+      "zh": "它通过人为的链式反应加热水。",
+      "note": "using 表方式；这里仅介绍民用反应堆的基本物理概念。",
       "vocabs": [
         {
-          "word": "oil prices rose sharply",
-          "meaning": "油价急剧上涨",
-          "example": "The archive shows how transport companies reacted when oil prices rose sharply."
+          "word": "heats up",
+          "meaning": "加热",
+          "example": "The kettle heats up the water."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 96599,
-      "endMs": 101000,
-      "en": "Investment in nuclear power picked up in that period.",
-      "zh": "那段时间，核电投资也增加了。",
-      "note": "pick up 可指活动、交易或投资增加，不是这里“捡起”的意思。",
+      "startMs": 135660,
+      "endMs": 140440,
+      "en": "Nuclear fission releases several million times more energy than any chemical reaction could.",
+      "zh": "核裂变释放的能量可以比化学反应多数百万倍。",
+      "note": "times more than 表数量级比较；原片为概括性的原子尺度比较。",
       "vocabs": [
         {
-          "word": "picked up in that period",
-          "meaning": "在那段时期有所增长",
-          "example": "Ticket sales picked up in that period."
+          "word": "Nuclear fission",
+          "meaning": "核裂变",
+          "example": "Nuclear fission is a physical process."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 101000,
-      "endMs": 106799,
-      "en": "Many commercial reactors were built during the 1970s and 1980s.",
-      "zh": "20 世纪 70 至 80 年代，人们建造了许多商用核反应堆。",
-      "note": "were built 用被动语态将焦点放在建设成果；during 后接时间区间。",
+      "startMs": 140860,
+      "endMs": 146320,
+      "en": "Really heavy elements on the brink of stability, like uranium-235, get bombarded with neutrons.",
+      "zh": "处在稳定性边缘的很重的元素，例如铀-235，会受到中子的轰击。",
+      "note": "on the brink of 指接近边界。此处讲公开基础核物理，非具体设备或操作方案。",
       "vocabs": [
         {
-          "word": "were built during",
-          "meaning": "在……期间建成",
-          "example": "Several community centers were built during the 1980s."
+          "word": "on the brink of",
+          "meaning": "处于……边缘",
+          "example": "The company was on the brink of failure."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 106799,
-      "endMs": 111500,
-      "en": "Several broad reactor concepts were available.",
-      "zh": "当时有几类反应堆总体构想可供选择。",
-      "note": "broad 指概括层级较高；concept 不等于某座设施的具体设计。",
+      "startMs": 146880,
+      "endMs": 149980,
+      "en": "The neutron is absorbed, but the result is unstable.",
+      "zh": "中子被吸收，但产生的结果不稳定。",
+      "note": "is absorbed 为被动语态。",
       "vocabs": [
         {
-          "word": "Several broad reactor concepts",
-          "meaning": "几类反应堆总体构想",
-          "example": "Several broad reactor concepts appear by name in the historical overview."
+          "word": "is absorbed",
+          "meaning": "被吸收",
+          "example": "The light is absorbed by the material."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 111500,
-      "endMs": 116099,
-      "en": "Light-water reactors became the most common commercial category.",
-      "zh": "轻水堆后来成为最常见的商用反应堆类别。",
-      "note": "the most common 是最高级，限定的是商用类别中常见的程度，不是在评价性能。",
+      "startMs": 150560,
+      "endMs": 158460,
+      "en": "Most of the time, it immediately splits into fast-moving, lighter elements, some additional free neutrons, and energy in the form of radiation.",
+      "zh": "大多数情况下，它立刻分裂为高速运动的较轻元素、一些额外的自由中子，以及以辐射形式存在的能量。",
+      "note": "splits into 表分裂成；描述裂变的基本现象。",
       "vocabs": [
         {
-          "word": "the most common commercial category",
-          "meaning": "最常见的商用类别",
-          "example": "Small vans became the most common commercial category in the old catalog."
+          "word": "splits into",
+          "meaning": "分裂成",
+          "example": "The group splits into two teams."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 116099,
-      "endMs": 120000,
-      "en": "One reason was accumulated experience",
-      "zh": "原因之一是，人们积累了相关经验，",
-      "note": "accumulated 作过去分词修饰 experience，强调经验不是一次就能获得的。",
+      "startMs": 158940,
+      "endMs": 165620,
+      "en": "The radiation heats the surrounding water, while the neutrons repeat the process with other atoms, releasing more neutrons and radiation",
+      "zh": "辐射加热周围的水，同时中子在其他原子中重复这个过程，释放更多中子和辐射，",
+      "note": "while 表同时；记住这只是民用发电核物理的通俗概念。",
       "vocabs": [
         {
-          "word": "accumulated experience",
-          "meaning": "积累起来的经验",
-          "example": "The accumulated experience of the staff made the move easier."
+          "word": "surrounding water",
+          "meaning": "周围的水",
+          "example": "The spring warms the surrounding water."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 120000,
-      "endMs": 122299,
-      "en": "with technologies that could be built and used for electricity generation.",
-      "zh": "涉及那些可以实际建设并用于发电的技术。",
-      "note": "be used for 后接名词或动名词，说明用途；technology 在这里用复数，泛指不止一种技术。",
+      "startMs": 165620,
+      "endMs": 172660,
+      "en": "in a closely controlled chain reaction, very different from the fast, destructive runaway reaction in an atomic bomb.",
+      "zh": "在受到严密控制的链式反应中，这与原子弹中迅速、破坏性的失控反应很不相同。",
+      "note": "very different from 用于比较；仅说明控制与失控的概念差异，不涉及武器设计。",
       "vocabs": [
         {
-          "word": "used for electricity generation",
-          "meaning": "用于发电",
-          "example": "The museum displays an early device once used for electricity generation."
+          "word": "closely controlled",
+          "meaning": "受到严密控制的",
+          "example": "The laboratory experiment is closely controlled."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 122299,
-      "endMs": 126500,
-      "en": "That does not imply every plant was inexpensive.",
-      "zh": "这并不意味着每座发电厂都建得便宜。",
-      "note": "imply 指让人推得某种结论；这里的否定提醒读者不要从普及程度推断每座电厂的成本。",
+      "startMs": 172900,
+      "endMs": 178000,
+      "en": "In our light water reactor, a moderator is needed to control the neutron's energy.",
+      "zh": "在我们的轻水反应堆中，需要慢化剂来控制中子的能量。",
+      "note": "moderator 在核物理语境指慢化剂；这里只介绍常见反应堆概念。",
       "vocabs": [
         {
-          "word": "does not imply",
-          "meaning": "并不意味着",
-          "example": "A short menu does not imply fewer choices for vegetarians."
+          "word": "moderator",
+          "meaning": "慢化剂；调节者",
+          "example": "The word moderator has several meanings."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 126500,
-      "endMs": 129199,
-      "en": "What is the basic purpose of a civilian power reactor?",
-      "zh": "民用发电反应堆的基本用途是什么？",
-      "note": "purpose of 的 of 后接所谈对象；basic 表示此处只问主要功能。",
+      "startMs": 178420,
+      "endMs": 184020,
+      "en": "Simple, ordinary water does the job, which is very practical since water is used to drive the turbines anyway.",
+      "zh": "普通的水就能发挥这个作用，这很实用，因为反正也要用水驱动涡轮机。",
+      "note": "does the job 指起到所需作用；原片简化了不同反应堆冷却与蒸汽回路。",
       "vocabs": [
         {
-          "word": "the basic purpose of",
-          "meaning": "……的基本用途",
-          "example": "What is the basic purpose of this form?"
+          "word": "does the job",
+          "meaning": "起作用",
+          "example": "This simple tool does the job."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 129199,
-      "endMs": 131900,
-      "en": "It provides a source of heat for generating electricity.",
-      "zh": "它为发电提供热源。",
-      "note": "source of 后接所提供的东西；for generating electricity 单独说明这股热量的用途。",
+      "startMs": 184600,
+      "endMs": 187860,
+      "en": "The light water reactor became prevalent because it's simple and cheap.",
+      "zh": "轻水反应堆之所以变得普遍，是因为它简单又便宜。",
+      "note": "prevalent 指普遍存在；成本和复杂性是影片相对技术比较。",
       "vocabs": [
         {
-          "word": "a source of heat",
-          "meaning": "一种热源",
-          "example": "Sunlight was a source of heat in the old greenhouse."
+          "word": "became prevalent",
+          "meaning": "变得普遍",
+          "example": "The method became prevalent in the industry."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 131900,
-      "endMs": 135599,
-      "en": "The heat comes from controlled nuclear fission.",
-      "zh": "热量来自受控的核裂变。",
-      "note": "come from 说明来源；这里是对民用发电中热量来源的概括，不涉及操作方式。",
+      "startMs": 188380,
+      "endMs": 193140,
+      "en": "However, it's neither the safest, most efficient, nor technically elegant nuclear reactor.",
+      "zh": "不过，它并不是最安全、最高效或技术上最优雅的核反应堆。",
+      "note": "neither ... nor ... 表否定并列选择；安全和效率需按具体设施判断。",
       "vocabs": [
         {
-          "word": "comes from",
-          "meaning": "来自",
-          "example": "The bright color comes from the paper itself."
+          "word": "technically elegant",
+          "meaning": "技术上精巧的",
+          "example": "It is a technically elegant solution."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 135699,
-      "endMs": 140900,
-      "en": "Fission can release much more energy per event than a chemical reaction.",
-      "zh": "与一次化学反应相比，一次核裂变可能释放多得多的能量。",
-      "note": "much 强化比较级 more；per event 把比较限定在单次事件，不是整套系统的总能耗。",
+      "startMs": 193520,
+      "endMs": 196940,
+      "en": "The renewed nuclear hype lasted barely a decade, though.",
+      "zh": "然而，这波重新兴起的核能热潮只持续了十年左右。",
+      "note": "barely 表仅仅；hype 指热炒或热潮。",
       "vocabs": [
         {
-          "word": "much more energy per event",
-          "meaning": "每次反应释放的能量多得多",
-          "example": "The chart shows why the first example involves much more energy per event."
+          "word": "barely a decade",
+          "meaning": "仅仅十年左右",
+          "example": "The trend lasted barely a decade."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 140900,
-      "endMs": 144799,
-      "en": "At a general level, an atomic nucleus splits into smaller nuclei",
-      "zh": "概括来说，核裂变时，一个原子核分裂成较小的原子核，",
-      "note": "这个句首短语提示后面只概述基本原理，不说明操作细节。",
+      "startMs": 197460,
+      "endMs": 204100,
+      "en": "In 1979, the Three Mile Island nuclear plant in Pennsylvania barely escaped a catastrophe when its core melted.",
+      "zh": "1979 年，宾夕法尼亚州三里岛核电站的堆芯熔化，险些酿成灾难。",
+      "note": "barely escaped 表险些未能避免；这是民用核事故历史。",
       "vocabs": [
         {
-          "word": "At a general level",
-          "meaning": "概括来说；从总体上讲",
-          "example": "At a general level, the two plans serve the same goal."
+          "word": "barely escaped",
+          "meaning": "险些未能避免",
+          "example": "The hikers barely escaped the storm."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 144799,
-      "endMs": 146799,
-      "en": "and releases energy.",
-      "zh": "同时释放能量。",
-      "note": "releases 和上一条的 splits 共用主语；and 将核分裂与能量释放连起来。",
+      "startMs": 204100,
+      "endMs": 209740,
+      "en": "In 1986, the Chernobyl catastrophe directly threatened Central Europe with a radioactive cloud,",
+      "zh": "1986 年，切尔诺贝利灾难产生的放射性云团直接威胁中欧，",
+      "note": "threaten with 表以某事物构成威胁；这是历史事故。",
       "vocabs": [
         {
-          "word": "releases energy",
-          "meaning": "释放能量",
-          "example": "A glowing object releases energy as light."
+          "word": "radioactive cloud",
+          "meaning": "放射性云团",
+          "example": "Researchers modeled the radioactive cloud."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 146799,
-      "endMs": 150400,
-      "en": "Some of the energy heats material in the system.",
-      "zh": "其中一部分能量使系统里的物质升温。",
-      "note": "some of 加定冠词表示从前面提到的总量中取一部分，不是全部。",
+      "startMs": 210080,
+      "endMs": 215180,
+      "en": "and in 2011, the drawn-out Fukushima disaster sparked new discussions and concerns.",
+      "zh": "而在 2011 年，持续时间漫长的福岛灾难引发了新的讨论和担忧。",
+      "note": "drawn-out 表拖长的；spark 指引发。",
       "vocabs": [
         {
-          "word": "Some of the energy",
-          "meaning": "能量中的一部分",
-          "example": "Some of the energy in the room came from sunlight."
+          "word": "sparked new discussions",
+          "meaning": "引发新的讨论",
+          "example": "The report sparked new discussions."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 150400,
-      "endMs": 154500,
-      "en": "A power plant is built to use that heat,",
-      "zh": "发电厂建造出来，是为了利用这些热量，",
-      "note": "is built 是被动语态；to use 表示建造的目的，本句下一条仍继续。",
+      "startMs": 215760,
+      "endMs": 227500,
+      "en": "While in the 1980s, 218 new nuclear power reactors went live, their number and nuclear's global share of electricity production has stagnated since the end of the 80s.",
+      "zh": "虽然在 20 世纪 80 年代有 218 座新核反应堆投运，但此后直到原片发布时，反应堆数量和核电在全球发电中所占份额都停滞不前。",
+      "note": "go live 指投入运行；2015 年历史统计和判断不能直接当作现在数据。",
       "vocabs": [
         {
-          "word": "is built to use",
-          "meaning": "被建造来利用……",
-          "example": "The greenhouse is built to use the warmth of the afternoon sun."
+          "word": "went live",
+          "meaning": "投入运行",
+          "example": "The new system went live in July."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 154500,
-      "endMs": 155000,
-      "en": "with equipment and safeguards that serve very different purposes.",
-      "zh": "其中不同的设备和安全保障措施各有其用途。",
-      "note": "serve a purpose 表示有某种功能或用途；purposes 用复数说明各项作用并不一样。",
+      "startMs": 227580,
+      "endMs": 229460,
+      "en": "So what's the situation today?",
+      "zh": "那么今天的情况如何？",
+      "note": "today 指 2015 年影片发布时。",
       "vocabs": [
         {
-          "word": "serve very different purposes",
-          "meaning": "承担很不相同的功能",
-          "example": "The reception desk and the reading room serve very different purposes."
+          "word": "the situation today",
+          "meaning": "今天的情况",
+          "example": "The report describes the situation today."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 155000,
-      "endMs": 158940,
-      "en": "The reactor is built to manage the rate of energy release.",
-      "zh": "反应堆的建造目的之一，是控制能量释放的速率。",
-      "note": "rate 指单位时间内的变化，不等于能量总量；is built to 说明设计目的。",
+      "startMs": 229620,
+      "endMs": 234040,
+      "en": "Today, nuclear energy meets around 10% of the world's energy demand.",
+      "zh": "今天，核能满足了全球大约 10% 的能源需求。",
+      "note": "meet demand 表满足需求；原片数字实际应区分发电份额与总能源需求，且为历史说法。",
       "vocabs": [
         {
-          "word": "the rate of energy release",
-          "meaning": "能量释放的速率",
-          "example": "The chart labels the rate of energy release."
+          "word": "energy demand",
+          "meaning": "能源需求",
+          "example": "Energy demand rises during winter."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 158940,
-      "endMs": 163019,
-      "en": "The plant transfers heat",
-      "zh": "发电厂把热量传递",
-      "note": "transfer 在这里作及物动词，表示把热量从一处传至另一处；去向接下条。",
+      "startMs": 234100,
+      "endMs": 239000,
+      "en": "There are about 439 nuclear reactors in 31 countries.",
+      "zh": "31 个国家共有大约 439 座核反应堆。",
+      "note": "about 表约数；这是 2015 年影片数字，不是现在的统计。",
       "vocabs": [
         {
-          "word": "transfers heat",
-          "meaning": "传递热量",
-          "example": "The diagram shows how the system transfers heat."
+          "word": "nuclear reactors",
+          "meaning": "核反应堆",
+          "example": "The book introduces nuclear reactors."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 163019,
-      "endMs": 168500,
-      "en": "to the equipment that produces steam and electricity.",
-      "zh": "给产生蒸汽和电力的设备。",
-      "note": "produces 由单数主语 equipment 决定；本句概括各环节的作用。",
+      "startMs": 239340,
+      "endMs": 245100,
+      "en": "About 70 new reactors are under construction in 2015, most of them in countries which are growing quickly.",
+      "zh": "2015 年有大约 70 座新反应堆正在建设，其中大多数位于快速增长的国家。",
+      "note": "under construction 表在建；明确限定在 2015 年。",
       "vocabs": [
         {
-          "word": "produces steam and electricity",
-          "meaning": "产生蒸汽和电力",
-          "example": "The exhibit labels equipment that produces steam and electricity."
+          "word": "under construction",
+          "meaning": "在建设中",
+          "example": "The bridge is under construction."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 168500,
-      "endMs": 173339,
-      "en": "That is the purpose of civilian power generation.",
-      "zh": "这正是民用发电的目的。",
-      "note": "civilian 限定为民用；power generation 是发电这一过程。",
+      "startMs": 245500,
+      "endMs": 249380,
+      "en": "All in all, 160 new reactors are planned worldwide.",
+      "zh": "总而言之，全球计划新建 160 座反应堆。",
+      "note": "all in all 汇总信息；计划为原片当时数据。",
       "vocabs": [
         {
-          "word": "civilian power generation",
-          "meaning": "民用发电",
-          "example": "The course introduces civilian power generation."
+          "word": "All in all",
+          "meaning": "总而言之",
+          "example": "All in all, the trip went well."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 173339,
-      "endMs": 178719,
-      "en": "Different plant designs transfer the heat in different ways.",
-      "zh": "不同的电厂设计，传递热量的方式也不同。",
-      "note": "in ways 说明进行某项活动的方式；原句只说明设计有差别。",
+      "startMs": 249940,
+      "endMs": 254460,
+      "en": "Most nuclear reactors were built more than 25 years ago with pretty old technology.",
+      "zh": "大多数核反应堆建于 25 年以前，使用相当老旧的技术。",
+      "note": "pretty 为程度副词；25 年以前是相对影片 2015 年。",
       "vocabs": [
         {
-          "word": "in different ways",
-          "meaning": "以不同方式",
-          "example": "Two buildings can use daylight in different ways."
+          "word": "more than",
+          "meaning": "超过",
+          "example": "The process takes more than an hour."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 178719,
-      "endMs": 182660,
-      "en": "Steam can turn a turbine,",
-      "zh": "蒸汽可以带动涡轮机转动，",
-      "note": "turn 在这里是使某物转动，不是改变方向；can 说明可发生的作用。",
+      "startMs": 254960,
+      "endMs": 258540,
+      "en": "More than 80% are various types of light water reactor.",
+      "zh": "超过 80% 属于各种类型的轻水反应堆。",
+      "note": "various 表多种类型；比例为原片当时统计。",
       "vocabs": [
         {
-          "word": "turn a turbine",
-          "meaning": "带动涡轮机转动",
-          "example": "The illustration shows steam that can turn a turbine."
+          "word": "various types of",
+          "meaning": "各种类型的",
+          "example": "The shop sells various types of tea."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 182660,
-      "endMs": 184580,
-      "en": "and the turbine drives an electrical generator.",
-      "zh": "涡轮机再驱动发电机。",
-      "note": "drive 作及物动词表示给另一装置提供动力；and 承接上条。",
+      "startMs": 259020,
+      "endMs": 261560,
+      "en": "Today, many countries are faced with a choice.",
+      "zh": "如今，许多国家面临一种选择。",
+      "note": "be faced with 指面对问题或抉择，today 是影片发布时。",
       "vocabs": [
         {
-          "word": "drives an electrical generator",
-          "meaning": "驱动发电机",
-          "example": "The model shows how a turbine drives an electrical generator."
+          "word": "are faced with",
+          "meaning": "面临",
+          "example": "Many teams are faced with a choice."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 184580,
-      "endMs": 188160,
-      "en": "Light-water designs became especially widespread.",
-      "zh": "其中，轻水型设计曾得到尤其广泛的应用。",
-      "note": "became 指历史变化，widespread 说应用广泛，不等于唯一。",
+      "startMs": 261560,
+      "endMs": 267260,
+      "en": "The expensive replacement of the aging reactors, possibly with more efficient but less tested models,",
+      "zh": "以高昂成本更换老化的反应堆，可能用更高效但测试较少的型号，",
+      "note": "possibly 标明不确定，less tested 指验证较少。",
       "vocabs": [
         {
-          "word": "became especially widespread",
-          "meaning": "变得尤其普遍",
-          "example": "The format became especially widespread in schools."
+          "word": "aging reactors",
+          "meaning": "老化的反应堆",
+          "example": "The report addresses aging reactors."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 188160,
-      "endMs": 193859,
-      "en": "Their performance and safety depend on the design, operation, and regulatory context.",
-      "zh": "它们的性能和安全性取决于设计、运行和监管环境。",
-      "note": "performance 与 safety 是两个不同评价维度；depend on 提醒须结合条件来判断。",
+      "startMs": 267700,
+      "endMs": 274120,
+      "en": "or a move away from nuclear power towards newer or older technology with different cost and environmental impacts.",
+      "zh": "或者摆脱核能，转向具有不同成本和环境影响的更新或更旧的技术。",
+      "note": "move away from ... towards ... 表由一种选择转向另一种；实际权衡因地区而异。",
       "vocabs": [
         {
-          "word": "their performance and safety",
-          "meaning": "它们的性能和安全性",
-          "example": "The report compares their performance and safety."
+          "word": "environmental impacts",
+          "meaning": "环境影响",
+          "example": "The assessment includes environmental impacts."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 193859,
-      "endMs": 197460,
-      "en": "Public attitudes changed after several serious accidents.",
-      "zh": "几起严重事故之后，公众态度发生了变化。",
-      "note": "public attitudes 指公众的看法；after 说明先后顺序，不表示所有人的态度都一样。",
+      "startMs": 274680,
+      "endMs": 276860,
+      "en": "So, should we use nuclear energy?",
+      "zh": "那么，我们应该使用核能吗？",
+      "note": "should 表政策选择。",
       "vocabs": [
         {
-          "word": "Public attitudes changed",
-          "meaning": "公众态度发生变化",
-          "example": "Public attitudes changed after the debate."
+          "word": "should we",
+          "meaning": "我们应该……吗",
+          "example": "Should we review the alternatives?"
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 197460,
-      "endMs": 203180,
-      "en": "Three Mile Island renewed debate over safety in the United States.",
-      "zh": "三里岛核事故让美国重新讨论核电安全问题。",
-      "note": "renew 作动词表示让原有讨论再次展开；over 引出讨论议题。",
+      "startMs": 277560,
+      "endMs": 280980,
+      "en": "The pro and contra arguments will be presented here next week.",
+      "zh": "赞成和反对的论点将在下周于这里呈现。",
+      "note": "pro and contra 表赞成与反对；next week 指原片发布后的下一周。",
       "vocabs": [
         {
-          "word": "renewed debate over safety",
-          "meaning": "重新引发安全方面的讨论",
-          "example": "The closure renewed debate over safety on the old bridge."
+          "word": "pro and contra",
+          "meaning": "正方和反方；利弊",
+          "example": "The debate covers pro and contra arguments."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 203180,
-      "endMs": 204660,
-      "en": "It also brought attention to training and emergency preparedness.",
-      "zh": "这起事故也让培训和应急准备受到关注。",
-      "note": "bring attention to 表示让某个议题受到关注，to 后接受到关注的对象。",
+      "startMs": 281440,
+      "endMs": 283100,
+      "en": "Subscribe and then you won't miss it.",
+      "zh": "订阅，这样你就不会错过。",
+      "note": "then 表接续结果；是原发布视频的口播。",
       "vocabs": [
         {
-          "word": "brought attention to",
-          "meaning": "引起了对……的关注",
-          "example": "The exhibition brought attention to the town's overlooked buildings."
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "startMs": 204660,
-      "endMs": 209340,
-      "en": "Chernobyl had consequences well beyond the plant itself.",
-      "zh": "切尔诺贝利核事故的影响远远超出了电站本身。",
-      "note": "well 加强 beyond 的程度；itself 强调这里作为界限的是电站本身。",
-      "vocabs": [
-        {
-          "word": "well beyond the plant itself",
-          "meaning": "远远超出电站本身",
-          "example": "The effects of the closure extended well beyond the shop itself."
-        }
-      ]
-    },
-    {
-      "id": 55,
-      "startMs": 210220,
-      "endMs": 216060,
-      "en": "Fukushima prompted further reassessments of severe-accident risks.",
-      "zh": "福岛核事故促使人们进一步重新评估严重事故的风险。",
-      "note": "prompt 后可直接接表示回应的名词；reassessment 指在原有评估基础上重新判断。",
-      "vocabs": [
-        {
-          "word": "prompted further reassessments of",
-          "meaning": "促使人们进一步重新评估……",
-          "example": "The leak prompted further reassessments of the building's condition."
-        }
-      ]
-    },
-    {
-      "id": 56,
-      "startMs": 216060,
-      "endMs": 222300,
-      "en": "Worldwide construction did not keep up the same pace after the rapid buildout of the 1980s.",
-      "zh": "经过 20 世纪 80 年代的快速扩建，全球核电建设没有维持当时的速度。",
-      "note": "keep up the same pace 指维持此前的推进速度；原句并不是说建设完全停止。",
-      "vocabs": [
-        {
-          "word": "did not keep up the same pace",
-          "meaning": "没有维持原来的速度",
-          "example": "After the first hour, the group did not keep up the same pace."
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "startMs": 222300,
-      "endMs": 228020,
-      "en": "The contribution to electricity also varied across countries and over time.",
-      "zh": "核电对电力供应的贡献也因国家和时期而异。",
-      "note": "across countries 表示横向比较不同国家；over time 表示纵向看随时间变化。",
-      "vocabs": [
-        {
-          "word": "varied across countries and over time",
-          "meaning": "因国家和时期而异",
-          "example": "Attendance varied across schools and over time."
-        }
-      ]
-    },
-    {
-      "id": 58,
-      "startMs": 228020,
-      "endMs": 230020,
-      "en": "The original film used a snapshot of the industry in 2015.",
-      "zh": "原片展示的是 2015 年核电行业的一个截面。",
-      "note": "snapshot 从“快照”引申为某一时点的概况，不表示当前状态或长期趋势。",
-      "vocabs": [
-        {
-          "word": "a snapshot of the industry",
-          "meaning": "行业在特定时点的概况",
-          "example": "The survey offers a snapshot of the industry before the merger."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 230020,
-      "endMs": 234900,
-      "en": "A share of electricity generation is not the same as a share of all energy use.",
-      "zh": "占发电量的比例，并不等于占整体能源用量的比例。",
-      "note": "share of 表示占某一总量的比例；electricity generation 的范围不等于所有能源使用。",
-      "vocabs": [
-        {
-          "word": "A share of electricity generation",
-          "meaning": "发电量中的占比",
-          "example": "The chart compares each source's share of electricity generation."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 234940,
-      "endMs": 239540,
-      "en": "Plant counts and construction plans also change from year to year.",
-      "zh": "电站数量和建设计划也会逐年变化。",
-      "note": "from year to year 表示每年之间可能有变化，不意味着始终朝同一方向变化。",
-      "vocabs": [
-        {
-          "word": "change from year to year",
-          "meaning": "逐年变化",
-          "example": "Visitor numbers change from year to year."
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "startMs": 239540,
-      "endMs": 244140,
-      "en": "New plants are built in some countries,",
-      "zh": "有些国家会建设新的核电站，",
-      "note": "are built 是一般现在时的被动，用来描述普遍情况；some 不是所有。",
-      "vocabs": [
-        {
-          "word": "are built in some countries",
-          "meaning": "在一些国家被建造",
-          "example": "New public libraries are built in some countries through local partnerships."
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "startMs": 244140,
-      "endMs": 245540,
-      "en": "while other countries hold output steady or close plants.",
-      "zh": "……而其他国家则维持发电量不变，或关闭电站。",
-      "note": "hold 后接宾语和形容词，表示让某个量保持在同一水平；while 和前一条形成对照。",
-      "vocabs": [
-        {
-          "word": "hold output steady",
-          "meaning": "保持产量或发电量稳定",
-          "example": "The factory plans to hold output steady through the winter."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 245540,
-      "endMs": 250180,
-      "en": "A planned project is not the same as an operating reactor.",
-      "zh": "规划中的项目，并不等于已经投入运行的反应堆。",
-      "note": "operating 作前置修饰语，强调已经在运转；与 planned 只处于规划阶段形成对照。",
-      "vocabs": [
-        {
-          "word": "an operating reactor",
-          "meaning": "一座在运行的反应堆",
-          "example": "The report distinguishes buildings under construction from an operating reactor."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 250180,
-      "endMs": 255180,
-      "en": "An aging fleet can raise decisions about retirement or continued operation.",
-      "zh": "反应堆群日益老化，就可能需要决定哪些要退役、哪些继续运行。",
-      "note": "retirement 在这里说设备退出使用，而非人员退休；continued 修饰 operation。",
-      "vocabs": [
-        {
-          "word": "retirement or continued operation",
-          "meaning": "退役或继续运行",
-          "example": "The review considered retirement or continued operation for the old bus fleet."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 255180,
-      "endMs": 259060,
-      "en": "Different countries have different mixes of reactor types.",
-      "zh": "不同国家使用的反应堆类型组合也不同。",
-      "note": "mix 作名词，指不同成分的组合；复数 mixes 表示各国的组合不尽相同。",
-      "vocabs": [
-        {
-          "word": "different mixes of",
-          "meaning": "不同的……组合",
-          "example": "The two parks have different mixes of trees and flowering plants."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 259060,
-      "endMs": 261980,
-      "en": "The common policy question is how electricity should be supplied.",
-      "zh": "共同的政策问题是：电力应该怎样供应？",
-      "note": "how 从句解释政策问题；should be supplied 是含情态动词的被动语态。",
-      "vocabs": [
-        {
-          "word": "how electricity should be supplied",
-          "meaning": "电力应如何供应",
-          "example": "The panel discussed how electricity should be supplied to the new library."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 261980,
-      "endMs": 266939,
-      "en": "Some options involve maintaining or replacing existing plants,",
-      "zh": "有些办法是维护或替换现有电站，",
-      "note": "involve 后接动名词；or 表明两种可能的做法。",
-      "vocabs": [
-        {
-          "word": "maintaining or replacing",
-          "meaning": "维护或替换",
-          "example": "The plan involves maintaining or replacing the old benches."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 266939,
-      "endMs": 272380,
-      "en": "while others involve using a different mix of technologies,",
-      "zh": "……另一些则是采用不同的技术组合，",
-      "note": "while others 对照另一组办法；mix 指技术配置，不是把材料搅在一起。",
-      "vocabs": [
-        {
-          "word": "a different mix of technologies",
-          "meaning": "一种不同的技术组合",
-          "example": "The museum uses a different mix of technologies in each gallery."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 272380,
-      "endMs": 274740,
-      "en": "with different costs and environmental impacts.",
-      "zh": "……各种组合的成本和环境影响也不一样。",
-      "note": "with 引出的短语补充说明前面的选择会有哪些方面的差异。",
-      "vocabs": [
-        {
-          "word": "different costs and environmental impacts",
-          "meaning": "不同的成本与环境影响",
-          "example": "The two routes have different costs and environmental impacts."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 274740,
-      "endMs": 277620,
-      "en": "So should we use nuclear energy?",
-      "zh": "那么，我们应该使用核能吗？",
-      "note": "should 用来讨论应当如何选择；这里是原片提出的开放问题，不给出指令。",
-      "vocabs": [
-        {
-          "word": "should we use nuclear energy",
-          "meaning": "我们应不应该使用核能",
-          "example": "The debate opened with the question, “Should we use nuclear energy?”"
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 277620,
-      "endMs": 281380,
-      "en": "The original series also presented cases for and against nuclear power.",
-      "zh": "原系列也呈现了支持与反对核电的理由。",
-      "note": "case 在这里指一组论据；for 和 against 分别表示支持与反对。",
-      "vocabs": [
-        {
-          "word": "cases for and against",
-          "meaning": "支持和反对……的理由",
-          "example": "The students presented cases for and against extending library hours."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 281380,
-      "endMs": 283180,
-      "en": "This was the introductory installment.",
-      "zh": "本片是该系列的导论篇。",
-      "note": "installment 指分期推出内容中的一篇或一集；introductory 指用于入门或开篇。",
-      "vocabs": [
-        {
-          "word": "the introductory installment",
-          "meaning": "系列的导论篇",
-          "example": "The introductory installment explains the basic rules of the game."
+          "word": "won't miss it",
+          "meaning": "不会错过",
+          "example": "Set an alert so you won't miss it."
         }
       ]
     }
