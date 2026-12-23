@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2000,
+      "endMs": 2100,
       "en": "I think you're a machine.",
       "zh": "我觉得你是一台机器。",
       "note": "I think 先交代判断，再接自己相信的情况。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 2000,
-      "endMs": 7000,
+      "startMs": 2840,
+      "endMs": 6880,
       "en": "What do you mean? You're an AI voice, and I'm Steve, a human being.",
       "zh": "你什么意思？你才是 AI 配音，我是史蒂夫，是个人。",
       "note": "human being 指具体的人；这里用来强调他不是程序。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 7000,
-      "endMs": 9000,
+      "startMs": 7640,
+      "endMs": 8400,
       "en": "Can you prove it?",
       "zh": "你能证明吗？",
       "note": "it 回指对方刚说的“我是人”。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 9000,
-      "endMs": 13000,
+      "startMs": 9180,
+      "endMs": 12680,
       "en": "Well, just for the fun of it, why not? Tell me how.",
       "zh": "好吧，就当玩玩，何乐而不为？告诉我怎么做。",
       "note": "why not 在这里用来轻松地表示同意。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 13000,
-      "endMs": 18000,
+      "startMs": 13300,
+      "endMs": 17800,
       "en": "I'll ask you some questions, and if your answers convince me, I'll change my verdict.",
       "zh": "我问你几个问题，要是你的回答能说服我，我就改判。",
       "note": "verdict 原指裁决，在这里被借来指对方是不是人的判断。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 18000,
-      "endMs": 21000,
+      "startMs": 18780,
+      "endMs": 20720,
       "en": "That sounds like the Turing test to me.",
       "zh": "这听起来像图灵测试。",
       "note": "to me 把判断限定为说话人自己的印象。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 21000,
-      "endMs": 23000,
+      "startMs": 21560,
+      "endMs": 22240,
       "en": "What's that?",
       "zh": "那是什么？",
       "note": "that 回指上句刚提到的 Turing test。",
@@ -111,10 +111,10 @@
     },
     {
       "id": 8,
-      "startMs": 23000,
-      "endMs": 27000,
+      "startMs": 22900,
+      "endMs": 27260,
       "en": "The Turing test is still the most popular test for intelligent behavior in a machine.",
-      "zh": "图灵测试至今仍是判断机器是否表现出智能行为的最知名测试。",
+      "zh": "图灵测试现在仍是测试机器智能行为的最流行的测试。",
       "note": "这里说的是可观察的表现，不等于已经判定机器有思想。",
       "vocabs": [
         {
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 27000,
-      "endMs": 34000,
+      "startMs": 27780,
+      "endMs": 34340,
       "en": "Three players are connected via messenger, one of them asking questions to determine if one of the other two players is a machine.",
       "zh": "三个人通过即时通讯聊天，其中一人负责提问，判断另外两名参与者中是否有一位是机器。",
       "note": "后半句的 one of them asking questions 补充交代其中一人的角色。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 34000,
-      "endMs": 37000,
+      "startMs": 35140,
+      "endMs": 37400,
       "en": "They in turn try to establish that they're human.",
-      "zh": "另外两位则试图让提问者相信自己是人。",
+      "zh": "而他们则试图证明自己是人类。",
       "note": "结合上下文，这是说另外两名参与者的对应任务，不一定强调发言次序。",
       "vocabs": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 37000,
-      "endMs": 41000,
+      "startMs": 37960,
+      "endMs": 41560,
       "en": "Any question is allowed, and the game is played with different players over and over.",
       "zh": "什么问题都可以问，游戏会反复进行，每次换不同的参与者。",
       "note": "is played 是被动语态，强调它是这样进行的。",
@@ -171,10 +171,10 @@
     },
     {
       "id": 12,
-      "startMs": 41000,
-      "endMs": 48000,
+      "startMs": 42380,
+      "endMs": 48540,
       "en": "If a machine manages to fool the interrogators in more than 30% of the rounds, it passes the Turing test.",
-      "zh": "如果机器能在超过30%的轮次中骗过提问者，就算通过图灵测试。",
+      "zh": "如果机器成功在超过 30% 的轮次中骗过提问者，它就通过了图灵测试。",
       "note": "fool 表示使某人信以为真；30%是视频介绍的判定方式，并非所有版本通用的标准。",
       "vocabs": [
         {
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 48000,
-      "endMs": 51000,
+      "startMs": 49220,
+      "endMs": 51100,
       "en": "Why do humans care about that?",
       "zh": "人类为什么在意这个？",
       "note": "about 后接关心的对象，这里指测试结果。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 51000,
-      "endMs": 58000,
+      "startMs": 51640,
+      "endMs": 58320,
       "en": "Nowadays, AI is all around us. It plays chess, wins on Jeopardy, writes texts, and generates art.",
       "zh": "如今，AI 无处不在。它会下国际象棋，能赢下《危险边缘》智力竞赛，还会写作和创作艺术。",
       "note": "Jeopardy 是美国电视智力竞赛节目的名称。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 58000,
-      "endMs": 63000,
+      "startMs": 58320,
+      "endMs": 62600,
       "en": "There are intelligent people around that don't do half as well as artificial intelligence.",
       "zh": "有些聪明人，做这些事的表现还比不上人工智能的一半。",
       "note": "not half as well as 带夸张语气，重点在于表现差得多。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 63000,
-      "endMs": 68000,
+      "startMs": 63420,
+      "endMs": 67580,
       "en": "Now we want to know if AI can think like us, or might outperform us one day.",
       "zh": "我们现在想知道，AI 能不能像我们一样思考，或者有朝一日会不会超越我们。",
       "note": "outperform 直接带比较对象，不用再加 than。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 68000,
-      "endMs": 71000,
+      "startMs": 68480,
+      "endMs": 70500,
       "en": "And passing the Turing test means it can?",
       "zh": "通过图灵测试就意味着它能做到？",
       "note": "passing the Turing test 整体是句子的主语；can 之后省略了前句已说过的动作。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 71000,
-      "endMs": 74000,
+      "startMs": 71400,
+      "endMs": 73700,
       "en": "That's been under discussion for 70 years already.",
       "zh": "这个问题已经讨论了70年。",
       "note": "has been under discussion 把讨论从过去延续到现在。",
@@ -276,10 +276,10 @@
     },
     {
       "id": 19,
-      "startMs": 74000,
-      "endMs": 79000,
+      "startMs": 74200,
+      "endMs": 78460,
       "en": "The test basically says if it quacks like a human, it probably thinks like a human.",
-      "zh": "这项测试的基本想法是：如果它叫起来像人，那它多半也像人一样思考。",
+      "zh": "这项测试基本上是说，如果它叫得像人类，它可能也像人类一样思考。",
       "note": "这里套用“叫起来像鸭子”的说法，又故意把鸭子换成人，制造笑点。",
       "vocabs": [
         {
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 79000,
-      "endMs": 82000,
+      "startMs": 79140,
+      "endMs": 81980,
       "en": "So imitating humans is a sign of thinking?",
       "zh": "所以，模仿人类就是会思考的迹象？",
       "note": "sign 表示提示或征兆，不等于证据已经确凿。",
@@ -306,10 +306,10 @@
     },
     {
       "id": 21,
-      "startMs": 82000,
-      "endMs": 86000,
+      "startMs": 82820,
+      "endMs": 86260,
       "en": "Of course, just copying a behavior is not enough to be able to do it.",
-      "zh": "当然，只照着模仿一种行为，并不等于有能力真正做成那件事。",
+      "zh": "当然，仅仅模仿一种行为，并不足以说明就能真正做出这种行为。",
       "note": "enough 后接不定式，说明要达成什么。",
       "vocabs": [
         {
@@ -321,7 +321,7 @@
     },
     {
       "id": 22,
-      "startMs": 86000,
+      "startMs": 86260,
       "endMs": 90000,
       "en": "Humans didn't learn to fly by flapping their arms like birds, for example.",
       "zh": "比如，人类并不是像鸟一样扇动手臂才学会飞行的。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 90000,
-      "endMs": 93000,
+      "startMs": 90680,
+      "endMs": 93200,
       "en": "Human and bird flight are just two different things.",
       "zh": "人类飞行和鸟类飞行根本就是两回事。",
       "note": "flight 在这里是名词，指飞行，不是“一趟航班”。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 93000,
-      "endMs": 101000,
+      "startMs": 93800,
+      "endMs": 100920,
       "en": "So maybe machine intelligence and human intelligence just aren't the same, and the Turing test is looking for the wrong thing to begin with.",
       "zh": "所以，也许机器智能和人类智能本来就不一样，图灵测试从一开始就找错了目标。",
       "note": "放在句末回看事情的起点，而非为清单开头。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 101000,
-      "endMs": 107000,
+      "startMs": 101880,
+      "endMs": 106760,
       "en": "But wouldn't the AI still need to have some amount of general intelligence to pass the test?",
       "zh": "可是想通过这个测试，AI 不还是得具备一定的通用智能吗？",
       "note": "wouldn't 引出的问法带有反问语气，说话人觉得这个条件仍然必要。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 107000,
-      "endMs": 112000,
+      "startMs": 107300,
+      "endMs": 111400,
       "en": "Any question is possible. That means many unpredictable situations to adapt to.",
       "zh": "什么问题都可能出现，也就意味着要适应很多不可预料的情况。",
       "note": "to 后接需要适应的对象或状况，不是不定式标记。",
@@ -397,9 +397,9 @@
     {
       "id": 27,
       "startMs": 112000,
-      "endMs": 119000,
+      "endMs": 117960,
       "en": "Hmm. You know, we better stop this conversation right here. Have you made up your mind?",
-      "zh": "嗯，你知道吗，我们最好就聊到这儿。你拿定主意了吗？",
+      "zh": "嗯。你知道，我们最好就此打住。你拿定主意了吗？",
       "note": "we better 是口语里的 we had better，语气比 should 更直接。",
       "vocabs": [
         {
@@ -411,8 +411,8 @@
     },
     {
       "id": 28,
-      "startMs": 119000,
-      "endMs": 124000,
+      "startMs": 119180,
+      "endMs": 124060,
       "en": "Steve, I'm afraid there's no question about it. You answered everything I asked perfectly.",
       "zh": "史蒂夫，恐怕这已经毫无疑问了。我的问题你全都答得完美。",
       "note": "I'm afraid 在这里只是委婉铺垫，不是真的害怕。",
@@ -426,8 +426,8 @@
     },
     {
       "id": 29,
-      "startMs": 124000,
-      "endMs": 129000,
+      "startMs": 124580,
+      "endMs": 129100,
       "en": "Something a human most certainly would not be capable of. So...",
       "zh": "人类可绝对做不到这一点。所以……",
       "note": "of 后可接动名词；so 后故意不说结论，让观众听出最后的反转。",
