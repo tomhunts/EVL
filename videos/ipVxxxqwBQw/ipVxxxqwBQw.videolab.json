@@ -6,38 +6,38 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 10000,
-      "en": "Since the Industrial Revolution, humans had released over 1.5 trillion tonnes of CO2 by the period measured in the film's dataset.",
-      "zh": "按影片当时采用的累计数据，自工业革命以来，人类已向地球大气排放超过 1.5 万亿吨二氧化碳，也就是 CO₂。",
-      "note": "since 配合现在完成时，表示从过去累积到叙述时点；总量依数据集、起止年份以及排放范围而异。",
+      "startMs": 580,
+      "endMs": 9320,
+      "en": "Since the Industrial Revolution, humans have released over 1.5 trillion tons of carbon dioxide or CO2 into the Earth's atmosphere.",
+      "zh": "自工业革命以来，人类向地球大气排放了超过1.5万亿吨二氧化碳，也就是CO2。",
+      "note": "since 配合完成时，从过去累积到叙述时点；这里是2020年影片所使用的历史数据，非当前累计量。",
       "vocabs": [
         {
           "word": "Since the Industrial Revolution",
           "meaning": "自工业革命以来",
-          "example": "The town has changed considerably since the Industrial Revolution."
+          "example": "Since the Industrial Revolution, energy use has changed."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 10000,
-      "endMs": 15000,
-      "en": "In the year 2019, energy use and industry produced roughly another 37 billion tonnes of CO2.",
-      "zh": "2019 年，全球化石燃料和工业活动当年又排放了约 370 亿吨二氧化碳。",
-      "note": "in 加年份界定当年总量；more 是在此前累计量上再增加，不是比前一年多排了 370 亿吨。",
+      "startMs": 10340,
+      "endMs": 15240,
+      "en": "In the year 2019, we were still pumping out around 37 billion more.",
+      "zh": "在2019年，我们仍然又排放了约370亿吨。",
+      "note": "pump out 在此指大量排放；more 是在累积总量上增加，不是比上年多370亿吨。",
       "vocabs": [
         {
-          "word": "In the year 2019",
-          "meaning": "在 2019 年",
-          "example": "The hall reopened in the year 2019."
+          "word": "pumping out",
+          "meaning": "大量排放",
+          "example": "The factory was pumping out emissions."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 15000,
-      "endMs": 22000,
+      "startMs": 15880,
+      "endMs": 21940,
       "en": "That's 50% more than the year 2000, and almost three times as much as 50 years ago.",
       "zh": "这比 2000 年大约多了五成，也接近影片所作五十年前对比的三倍。",
       "note": "倍数后接 as much 表相对于基准的数量；这里比较年度化石燃料和工业 CO₂ 排放，年份按影片口径。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 23000,
-      "endMs": 31000,
+      "startMs": 22980,
+      "endMs": 30940,
       "en": "And it's not just CO2. We're also pumping out growing volumes of other greenhouse gases, such as methane and nitrous oxide.",
       "zh": "而且不只二氧化碳。甲烷和氧化亚氮等其他温室气体的排放量也在增加。",
       "note": "such as 用于列举，不是完整清单；gases 是把气体按种类区分时的复数。",
@@ -66,38 +66,38 @@
     },
     {
       "id": 5,
-      "startMs": 31000,
-      "endMs": 39000,
-      "en": "Combining greenhouse gases using carbon dioxide equivalents, the film cited roughly 51 billion tonnes a year around that period.",
-      "zh": "把各种温室气体合起来，影片采用的当时估算是，每年排放约 510 亿吨二氧化碳当量。",
-      "note": "这是将不同气体的增温作用折成同一单位，不是说全都是纯 CO₂；结果取决于数据年份、涵盖气体和换算尺度。",
+      "startMs": 31860,
+      "endMs": 39100,
+      "en": "Combining all of our greenhouse gases, we're emitting 51 billion tons of carbon dioxide equivalents each year.",
+      "zh": "把我们所有温室气体加起来换算，每年排放510亿吨二氧化碳当量。",
+      "note": "CO2当量将不同温室气体的增温效应折为同一单位，数据属于原片当时口径。",
       "vocabs": [
         {
           "word": "carbon dioxide equivalents",
           "meaning": "二氧化碳当量",
-          "example": "The table reports total emissions in carbon dioxide equivalents."
+          "example": "Emissions are expressed in carbon dioxide equivalents."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 39000,
-      "endMs": 45000,
-      "en": "In the period covered, emissions were still rising. To limit warming, global CO2 must reach net zero and other greenhouse gases must fall sharply.",
-      "zh": "排放还在上升。为了限制增温，人为二氧化碳需要达到净零，其他温室气体也须大幅削减。",
-      "note": "reach 表示达到一个目标；净零是剩余排放与相应移除量相抵，不是说每个环节都会消除所有排放。",
+      "startMs": 39960,
+      "endMs": 44760,
+      "en": "And emissions keep rising. But they need to get down to zero.",
+      "zh": "排放还在增加。但它们必须降到零。",
+      "note": "原片通俗说法；严格说，限制升温要求全球CO2净零并大幅降低其他温室气体排放。",
       "vocabs": [
         {
-          "word": "reach net zero",
-          "meaning": "达到净零",
-          "example": "The plan sets separate milestones to reach net zero."
+          "word": "get down to zero",
+          "meaning": "降至零",
+          "example": "The goal is to get down to zero net emissions."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 46000,
-      "endMs": 50000,
+      "startMs": 45680,
+      "endMs": 50200,
       "en": "In recent years, the consequences have become more serious and visible.",
       "zh": "按片中叙述，最近几年，后果已经变得更严重，也更容易看出来。",
       "note": "两个比较含义并列，强调程度与可见性；In recent years 是相对影片当时的时点。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 50000,
-      "endMs": 53000,
+      "startMs": 50860,
+      "endMs": 53620,
       "en": "Almost every year breaks some horrible record.",
       "zh": "几乎每年都会出现某项令人忧虑的新纪录。",
       "note": "break a record 表打破纪录；horrible 体现旁白的担忧，some 不指每项指标都破纪录。",
@@ -126,38 +126,38 @@
     },
     {
       "id": 9,
-      "startMs": 53000,
-      "endMs": 60000,
-      "en": "The film points to more heat waves, shrinking glaciers, and unusually low Arctic sea ice extent.",
-      "zh": "影片举的例子包括更频繁的热浪、冰川消融，以及北极海冰范围出现有记录以来的低值。",
-      "note": "wave 在这里指持续一段时间的热天气；谈北极海冰时宜用北极海冰覆盖范围，而不是北极点一个位置的冰量。",
+      "startMs": 53940,
+      "endMs": 60840,
+      "en": "We've had more heat waves, the most glaciers melting, and the lowest amount of ice ever recorded at the North Pole.",
+      "zh": "我们经历了更多热浪、最多的冰川融化，以及有记录以来北极最少的冰。",
+      "note": "这里是2020年原片气候背景；北极海冰通常以覆盖范围等指标衡量，并非北极点单点冰量。",
       "vocabs": [
         {
-          "word": "more heat waves",
-          "meaning": "更多热浪",
-          "example": "The model projects more heat waves in some regions."
+          "word": "the lowest amount",
+          "meaning": "最低的数量",
+          "example": "The lowest amount was recorded in the survey."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 60000,
-      "endMs": 65000,
-      "en": "At the time of the cited WMO assessment, 20 of the preceding 22 years were among the hottest on record.",
-      "zh": "按影片当时引用的记录，此前 22 年中有 20 年位列最热年份。",
-      "note": "on record 表有记录可查的范围；22 年是 2020 年影片的历史窗口，不是从今天滚动回算。",
+      "startMs": 61640,
+      "endMs": 65380,
+      "en": "Of the last 22 years, 20 have been the hottest on record.",
+      "zh": "过去22年里，有20年是有记录以来最热的年份。",
+      "note": "on record 指有记录可查；22年指原片所用历史窗口，不从今天滚动回算。",
       "vocabs": [
         {
           "word": "the hottest on record",
           "meaning": "有记录以来最热的",
-          "example": "It was one of the hottest on record at the weather station."
+          "example": "The summer was one of the hottest on record."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 65000,
-      "endMs": 72000,
+      "startMs": 66120,
+      "endMs": 71960,
       "en": "The only way to limit this rapid climate change is to decrease our collective emissions quickly.",
       "zh": "要遏制快速的气候变化，关键是迅速减少我们的总排放。",
       "note": "collective 指各方合计，不是每个人排放相同；quickly 修饰 decrease。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 73000,
-      "endMs": 81000,
+      "startMs": 72820,
+      "endMs": 80800,
       "en": "But although all countries agree on this goal in principle, they do not agree who is responsible or who should bear the heaviest load.",
       "zh": "尽管各国原则上同意这个目标，却没有一致意见：谁该负责，谁又该担起最大的责任？",
       "note": "agree on 表就议题达成一致；in principle 不表示已经同意具体做法或分担办法。",
@@ -186,40 +186,40 @@
     },
     {
       "id": 13,
-      "startMs": 81000,
+      "startMs": 81680,
       "endMs": 85000,
-      "en": "The developed countries point at their own efforts to reduce emissions,",
-      "zh": "按旁白的归纳，发达国家指出，它们自己已经在努力减排，",
-      "note": "own 强调自己的行动；point at 在此是把某项理由提出来，并非作者裁定其责任。",
+      "en": "The developed countries point at their own efforts to reduce emissions",
+      "zh": "发达国家指出它们自己为减少排放所作的努力，",
+      "note": "point at 在这里指指出论据或关注对象；下文继续列举其论点。",
       "vocabs": [
         {
-          "word": "their own efforts to reduce emissions",
-          "meaning": "它们自己的减排努力",
-          "example": "The countries described their own efforts to reduce emissions."
+          "word": "their own efforts",
+          "meaning": "它们自身的努力",
+          "example": "They pointed at their own efforts to reduce waste."
         }
       ]
     },
     {
       "id": 14,
       "startMs": 85000,
-      "endMs": 92000,
-      "en": "and to the large emerging economies, especially China, emitting more CO2 in the annual data the film cites.",
-      "zh": "并强调，在影片讨论的时期，尤其是中国等快速发展的大型发展中国家，当年排放了大量二氧化碳。",
-      "note": "especially 用来从一组对象中特别指出例子；这里转述一方在历史年度总量口径下的论点，不是当前、人均或历史累积比较。",
+      "endMs": 91560,
+      "en": "and the fact that the large developing countries on the rise, especially China, are currently releasing much more CO2.",
+      "zh": "并指出正在崛起的大型发展中国家，尤其中国，当时正在排放多得多的二氧化碳。",
+      "note": "the fact that 引出同位语从句；currently 是原片历史时点，比较年度总量而非人均或累积。",
       "vocabs": [
         {
-          "word": "especially China",
-          "meaning": "尤其是中国",
-          "example": "The chapter covers several countries, especially China."
+          "word": "on the rise",
+          "meaning": "正在崛起",
+          "example": "The new industry is on the rise."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 92000,
-      "endMs": 97000,
-      "en": "On the other hand, developing countries argue that emissions by the West are lifestyle emissions,",
-      "zh": "另一方面，有发展中国家认为，西方的许多排放来自生活方式，",
+      "startMs": 92500,
+      "endMs": 100800,
+      "en": "On the other hand, developing countries argue that emissions by the West are lifestyle emissions, while for developing countries, they are survival emissions.",
+      "zh": "另一方面，有发展中国家认为，西方的许多排放来自生活方式，而它们自己的排放，许多是为了满足基本生存需要。",
       "note": "argue that 引出一方的论点；lifestyle emissions 是政策争论中的说法，不是严格统计分类。",
       "vocabs": [
         {
@@ -231,25 +231,10 @@
     },
     {
       "id": 16,
-      "startMs": 97000,
-      "endMs": 101000,
-      "en": "while for developing countries, they are survival emissions.",
-      "zh": "而它们自己的排放，许多是为了满足基本生存需要。",
-      "note": "while 表对照双方说法；survival emissions 是所引论点中的价值区分，不能据此判断每一吨排放。",
-      "vocabs": [
-        {
-          "word": "survival emissions",
-          "meaning": "满足基本生存需要所产生的排放",
-          "example": "The essay asks how survival emissions should be defined."
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "startMs": 101000,
-      "endMs": 106000,
-      "en": "Others call rich countries hypocrites that got rich by polluting without restraint,",
-      "zh": "批评者甚至说，富裕国家过去肆无忌惮地污染、借此致富，今天却很虚伪，",
+      "startMs": 101640,
+      "endMs": 109900,
+      "en": "Others call rich countries hypocrites that got rich by polluting without restraint, and now expect others not to industrialize and stay poor.",
+      "zh": "批评者甚至说，富裕国家过去肆无忌惮地污染、借此致富，今天却很虚伪，要求其他国家不要工业化，继续贫穷。",
       "note": "without 加动名词或名词表缺少某种限制；hypocrites 是批评者的道德指责，不是影片证明的事实。",
       "vocabs": [
         {
@@ -260,24 +245,9 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 106000,
-      "endMs": 110000,
-      "en": "and now expect others not to industrialize and stay poor.",
-      "zh": "要求其他国家不要工业化，继续贫穷。",
-      "note": "expect + 宾语 + not to do；承接批评者对双重标准的指控，并非实际概括各国政策。",
-      "vocabs": [
-        {
-          "word": "expect others not to industrialize",
-          "meaning": "要求或期待别国不进行工业化",
-          "example": "The speaker says it is unrealistic to expect others not to industrialize."
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "startMs": 110000,
-      "endMs": 115000,
+      "id": 17,
+      "startMs": 110840,
+      "endMs": 115280,
       "en": "So, who is responsible for climate change and CO2 emissions?",
       "zh": "那么，谁该为气候变化和二氧化碳排放担责？",
       "note": "responsible for 可问排放贡献，也可问道德或政策责任；两者采用的衡量标准不一定相同。",
@@ -290,9 +260,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 115000,
-      "endMs": 120000,
+      "id": 18,
+      "startMs": 115880,
+      "endMs": 119960,
       "en": "And, regardless of the past, who needs to do the most today?",
       "zh": "先不论过去，今天谁需要做得最多？",
       "note": "regardless of 表暂时不将某因素纳入该问题；不等于历史排放不重要。",
@@ -305,9 +275,9 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 120000,
-      "endMs": 124000,
+      "id": 19,
+      "startMs": 121200,
+      "endMs": 124540,
       "en": "In this video, we'll talk exclusively about nation-states.",
       "zh": "这期视频只从国家这一层面讨论。",
       "note": "exclusively 表限定讨论范围；nation-state 此处重点是核算和政策主体，而不是民族构成。",
@@ -320,9 +290,9 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 124000,
-      "endMs": 128000,
+      "id": 20,
+      "startMs": 125220,
+      "endMs": 127840,
       "en": "We'll look at the fossil fuel industry in another video.",
       "zh": "化石燃料行业，我们会放在另一部视频里讲。",
       "note": "industry 是产业整体；in another video 标出这一期的范围之外。",
@@ -335,24 +305,24 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 129000,
-      "endMs": 134000,
-      "en": "Question one of three: Which countries emit the most carbon dioxide in the 2017 dataset used here?",
-      "zh": "第一个问题：按影片采用的当年统计，哪些国家排放的二氧化碳最多？",
-      "note": "疑问词 Which 修饰主语 countries，所以不加 do；today 要按随即给出的 2017 年数据理解。",
+      "id": 21,
+      "startMs": 129240,
+      "endMs": 133860,
+      "en": "Question one of three: Which countries emit the most carbon dioxide today?",
+      "zh": "三个问题中的第一个：今天哪些国家排放二氧化碳最多？",
+      "note": "which 修饰主语 countries；today 指下文2017年年度数据，并非此刻。",
       "vocabs": [
         {
-          "word": "Which countries emit",
-          "meaning": "哪些国家排放",
-          "example": "Which countries emit the most under this accounting method?"
+          "word": "emit the most carbon dioxide",
+          "meaning": "排放最多的二氧化碳",
+          "example": "The chart shows which sectors emit the most carbon dioxide."
         }
       ]
     },
     {
-      "id": 24,
-      "startMs": 134000,
-      "endMs": 140000,
+      "id": 22,
+      "startMs": 134720,
+      "endMs": 139960,
       "en": "In 2017, humans emitted about 36 billion tons of CO2.",
       "zh": "2017 年，按影片的年度核算，人类排放了约 360 亿吨二氧化碳。",
       "note": "emitted 是过去时；about 表约数。影片此处采用年度领土排放口径，不是累计或按人均分配。",
@@ -365,9 +335,9 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 140000,
-      "endMs": 143000,
+      "id": 23,
+      "startMs": 140740,
+      "endMs": 142760,
       "en": "More than 50% came from Asia.",
       "zh": "按同一口径，当年一半以上来自亚洲。",
       "note": "come from 表来源；按排放发生地归属，不等同于最终消费地，也不描述每个人的排放。",
@@ -380,9 +350,9 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 143000,
-      "endMs": 148000,
+      "id": 24,
+      "startMs": 143500,
+      "endMs": 147540,
       "en": "North America and Europe followed with 18% and 17%.",
       "zh": "排在后面的是北美和欧洲，按片中数据分别约占 18% 和 17%。",
       "note": "follow 在这里表示排序；两个百分比与两个地区依次对应，且只适用于影片列举的 2017 年口径。",
@@ -395,9 +365,9 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 147934,
-      "endMs": 153934,
+      "id": 25,
+      "startMs": 148580,
+      "endMs": 153740,
       "en": "while Africa, South America and Oceania together only contributed 8%.",
       "zh": "按影片引用的2017年数据，非洲、南美洲和大洋洲合计约占8%。",
       "note": "together 说明是三地相加；分母是影片采用的全球属地化石二氧化碳排放总量。",
@@ -410,39 +380,24 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 153934,
-      "endMs": 156934,
-      "en": "In that 2017 accounting, China was by far the largest annual emitter.",
-      "zh": "在这一年度口径下，中国的排放量居全球首位，领先幅度很大，",
-      "note": "常加强最高级；这里说的是2017年属地年度排放排名，并非当前数据或人均排放。",
+      "id": 26,
+      "startMs": 154660,
+      "endMs": 162000,
+      "en": "China is by far the world's largest emitter, with 10 billion tonnes of CO2 every year, or 27% of global emissions.",
+      "zh": "中国是世界上远远领先的最大排放国，全年约排放100亿吨二氧化碳，占全球约27%。",
+      "note": "by far 加强最高级；按原片2017年属地年度排放总量，不是现时排名或人均数据。",
       "vocabs": [
         {
-          "word": "by far",
-          "meaning": "遥遥领先；远远地",
-          "example": "That was by far the longest line at the station."
+          "word": "the world's largest emitter",
+          "meaning": "世界最大的排放者",
+          "example": "The report compares the world’s largest emitters."
         }
       ]
     },
     {
-      "id": 29,
-      "startMs": 156934,
-      "endMs": 161934,
-      "en": "with 10 billion tonnes of CO2 every year, or 27% of global emissions.",
-      "zh": "全年约排放100亿吨二氧化碳，占全球约27%。",
-      "note": "这里的全球排放量限于影片采用的化石二氧化碳口径，不是所有温室气体。",
-      "vocabs": [
-        {
-          "word": "global emissions",
-          "meaning": "全球排放量",
-          "example": "The chart explains what was counted in global emissions."
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "startMs": 161934,
-      "endMs": 167934,
+      "id": 27,
+      "startMs": 162900,
+      "endMs": 167720,
       "en": "It's followed by the USA with 15% and the European Union with around 10%.",
       "zh": "排在后面的是美国，约占15%；欧盟作为一个整体，约占10%。",
       "note": "around 表示估算；欧盟按影片当时采用的成员范围合计，成员范围变化会影响比较。",
@@ -455,9 +410,9 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 167934,
-      "endMs": 172934,
+      "id": 28,
+      "startMs": 168600,
+      "endMs": 171900,
       "en": "Together, this is more than half of the world's CO2 emissions.",
       "zh": "三个经济体合计占当年全球二氧化碳排放的一半以上。",
       "note": "more than 给出高于某个值的范围；这里仍是相同年度和同一统计分母。",
@@ -470,9 +425,9 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 172934,
-      "endMs": 176934,
+      "id": 29,
+      "startMs": 172960,
+      "endMs": 177060,
       "en": "So it's clear that without the willingness and action of these three industrial blocs,",
       "zh": "因此，影片认为，如果这三个工业经济体都没有意愿采取行动，",
       "note": "并列意愿与行为；three industrial blocs 把欧盟作为一个统计整体，并非三个单一国家。",
@@ -485,9 +440,9 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 176934,
-      "endMs": 182934,
+      "id": 30,
+      "startMs": 177720,
+      "endMs": 182060,
       "en": "humanity will not be able to become carbon neutral and prevent severe climate change.",
       "zh": "人类就很难实现碳中和，并避免严重的气候变化。",
       "note": "carbon neutral 指在规定范围内实现净排放平衡；这里是作者对这些经济体重要性的判断。",
@@ -500,9 +455,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 182934,
-      "endMs": 188934,
+      "id": 31,
+      "startMs": 183200,
+      "endMs": 189720,
       "en": "Next on our list is India at 7%, Russia at 5%, Japan at 3%",
       "zh": "按当年的数据，接下来是印度，约7%；俄罗斯，约5%；日本，约3%；",
       "note": "list 回指影片所用的2017年年度榜单；不宜拿这里的顺序代替最新排名。",
@@ -515,9 +470,9 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 188934,
-      "endMs": 195934,
+      "id": 32,
+      "startMs": 189720,
+      "endMs": 195280,
       "en": "and Iran, Saudi Arabia, South Korea and Canada, all just short of 2%.",
       "zh": "再往后是伊朗、沙特阿拉伯、韩国和加拿大，各自都略低于2%。",
       "note": "just short of 强调刚好没到；all 表示所列各项分别低于该值，不是加起来。",
@@ -530,9 +485,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 195934,
-      "endMs": 202934,
+      "id": 33,
+      "startMs": 195280,
+      "endMs": 202000,
       "en": "Together with the first three, the top 10 are responsible for 75% of global emissions.",
       "zh": "加上最前面的三个，前十个统计单位合计约占全球排放的75%。",
       "note": "together with 表示把其他项一并计入；这里仍以欧盟为一个统计单位，用的是当年全球总量。",
@@ -545,9 +500,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 203934,
-      "endMs": 208934,
+      "id": 34,
+      "startMs": 203380,
+      "endMs": 208180,
       "en": "But if we only look at the current situation, we're not getting the full picture.",
       "zh": "但只看某一年的排放，我们看到的就不是全貌。",
       "note": "picture 是比喻，指把多项指标放在一起后看到的整体；current 是片中的时间视角。",
@@ -560,9 +515,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 208934,
-      "endMs": 214934,
+      "id": 35,
+      "startMs": 209580,
+      "endMs": 213420,
       "en": "Question two of three, which countries have emitted the most in total?",
       "zh": "三个问题中的第二个：哪些国家或地区历来累计排放最多？",
       "note": "in total 在这里说截至数据终点的历史累计，区别于某一年的排放量。",
@@ -575,41 +530,41 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 214934,
-      "endMs": 220934,
-      "en": "If we look at cumulative emissions up to the film's data cutoff, the outlook changes drastically.",
-      "zh": "如果改看截至影片数据终点的历史累计排放，看到的结果就大不一样。",
-      "note": "outlook 在这里指换口径后的总体观感；历史覆盖区间、能源和工业范围及土地利用处理都会影响结果。",
+      "id": 36,
+      "startMs": 214740,
+      "endMs": 220400,
+      "en": "If we look at emissions throughout history until today, the outlook changes drastically.",
+      "zh": "如果看从历史上一直到今天的排放，局面就会大为不同。",
+      "note": "throughout 表贯穿整个时间区间；today 按影片数据终点。",
       "vocabs": [
         {
           "word": "the outlook changes drastically",
-          "meaning": "看到的情形大幅改变",
-          "example": "If you include the smaller towns, the outlook changes drastically."
+          "meaning": "局面发生巨大变化",
+          "example": "Under the new assumptions, the outlook changes drastically."
         }
       ]
     },
     {
-      "id": 40,
-      "startMs": 220934,
-      "endMs": 225934,
-      "en": "The US took the top spot and the EU also ranked above China in that comparison.",
-      "zh": "按影片当时的累计核算，美国和欧盟的历史排放量都高于中国。",
-      "note": "影片把年度榜单与历史累计榜单放在一起比较；两个统计单位超过中国，不是说二者同时并列第一。",
+      "id": 37,
+      "startMs": 221460,
+      "endMs": 225200,
+      "en": "The US and the EU both knock China off the top spot.",
+      "zh": "美国和欧盟都把中国从榜首挤了下去。",
+      "note": "knock off the top spot 表从榜首挤下；从年度切换为累计口径，两个统计单位分别超过中国。",
       "vocabs": [
         {
-          "word": "the top spot",
-          "meaning": "榜首；第一名",
-          "example": "The final match moved her into the top spot."
+          "word": "off the top spot",
+          "meaning": "从榜首位置下来",
+          "example": "The challenger knocked him off the top spot."
         }
       ]
     },
     {
-      "id": 41,
-      "startMs": 225934,
-      "endMs": 230934,
-      "en": "The US is responsible for 25% of the world's historical emissions,",
-      "zh": "在这组历史数据里，美国约占世界累计排放量的25%，",
+      "id": 38,
+      "startMs": 226220,
+      "endMs": 234660,
+      "en": "The US is responsible for 25% of the world's historical emissions, emitting 400 billion tonnes, mostly in the 20th century.",
+      "zh": "在这组历史数据里，美国约占世界累计排放量的25%，约4000亿吨二氧化碳，其中大部分排放发生在20世纪。",
       "note": "historical 是截至影片数据时点的累积量；该比较采用生产地口径，不把进口商品排放按消费地重新分配。",
       "vocabs": [
         {
@@ -620,24 +575,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 230934,
-      "endMs": 235934,
-      "en": "emitting 400 billion tonnes, mostly in the 20th century.",
-      "zh": "约4000亿吨二氧化碳，其中大部分排放发生在20世纪。",
-      "note": "mostly 表示主要部分，不排除更早或更晚的排放；吨数是影片的历史估计。",
-      "vocabs": [
-        {
-          "word": "mostly in the 20th century",
-          "meaning": "大部分发生在20世纪",
-          "example": "The collection was assembled mostly in the 20th century."
-        }
-      ]
-    },
-    {
-      "id": 43,
-      "startMs": 235934,
-      "endMs": 239934,
+      "id": 39,
+      "startMs": 234660,
+      "endMs": 239640,
       "en": "In second place is the EU at 22%.",
       "zh": "按这组数据，欧盟约占22%，位列第二。",
       "note": "名次针对该历史累计数据，欧盟仍是按片中定义的合计单位。",
@@ -650,9 +590,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 239934,
-      "endMs": 246934,
+      "id": 40,
+      "startMs": 239640,
+      "endMs": 246160,
       "en": "China comes in third at just under 13%, around half of the USA's contribution.",
       "zh": "中国居第三，略低于13%，约为美国份额的一半。",
       "note": "just under 表示接近但低于；影片给的是全球累计份额，而非人均或年度。",
@@ -665,9 +605,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 246934,
-      "endMs": 252934,
+      "id": 41,
+      "startMs": 247100,
+      "endMs": 252000,
       "en": "India's contribution shrinks to 3% along with the whole of Africa and South America.",
       "zh": "印度的累计份额降到约3%，和影片中非洲、南美洲各自的量级接近。",
       "note": "contribution 这里是对总量的占比，没有褒义；shrinks 指口径改变带来的份额变化，不是排放从历史上回落。",
@@ -680,71 +620,41 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 252934,
-      "endMs": 257934,
-      "en": "The UK accounted for roughly 1% of annual global emissions in the period compared,",
-      "zh": "影片数据显示，英国在所比较的年份约占全球年度排放的1%，",
-      "note": "annual 限定一年内的总量；下一条对照的是截至影片数据终点的历史累计。",
+      "id": 42,
+      "startMs": 252840,
+      "endMs": 261240,
+      "en": "The UK is responsible for 1% of annual global emissions, but takes 5% of the historical responsibility.",
+      "zh": "英国占全球年度排放的1%，但承担了5%的历史排放份额。",
+      "note": "annual 指年度；这里是原片数据时点。",
       "vocabs": [
         {
           "word": "annual global emissions",
-          "meaning": "全球年度排放量",
-          "example": "The chart contrasts annual global emissions with a cumulative total."
+          "meaning": "全球年度排放",
+          "example": "The chart compares annual global emissions."
         }
       ]
     },
     {
-      "id": 47,
-      "startMs": 257934,
-      "endMs": 262934,
-      "en": "but around 5% of historical CO2 emissions in that dataset.",
-      "zh": "但约占历史累计排放的5%。",
-      "note": "历史累计量与某一年的排放份额不是同一个量，也不是单凭一项数字就能决定的法律责任。",
-      "vocabs": [
-        {
-          "word": "historical CO2 emissions",
-          "meaning": "历史累计二氧化碳排放",
-          "example": "The chart counts historical CO2 emissions by source."
-        }
-      ]
-    },
-    {
-      "id": 48,
-      "startMs": 262934,
-      "endMs": 268934,
-      "en": "Germany, at roughly 2% of annual emissions in the comparison, has contributed almost 6% of the historical total,",
-      "zh": "德国在该年度约占2%，而在累计排放中约占6%，",
-      "note": "现在完成时用于说明截至所设时点累积的结果；almost 表示不到但接近。",
+      "id": 43,
+      "startMs": 263100,
+      "endMs": 272000,
+      "en": "Germany, producing 2% of emissions per year today, has contributed almost 6%, as much as the whole of Africa and South America combined.",
+      "zh": "德国当时的每年排放占2%，累计贡献却接近6%，在这组数据中，约等于非洲和南美洲合起来的份额。",
+      "note": "producing 是分词说明当期排放；today 指原片数据时点，后半是历史累计。",
       "vocabs": [
         {
           "word": "has contributed almost 6%",
-          "meaning": "累计已占近百分之六",
-          "example": "The smallest branch has contributed almost 6% of the total so far."
+          "meaning": "累计贡献接近6%",
+          "example": "The category has contributed almost 6% of the total."
         }
       ]
     },
     {
-      "id": 49,
-      "startMs": 268934,
-      "endMs": 273934,
-      "en": "as much as the whole of Africa and South America combined.",
-      "zh": "在这组数据中，约等于非洲和南美洲合起来的份额。",
-      "note": "combined 后置表示加总；这里比较的是两大洲合计与德国的累计份额，而非当年排放。",
-      "vocabs": [
-        {
-          "word": "Africa and South America combined",
-          "meaning": "非洲和南美洲合计",
-          "example": "The table has a separate row for Africa and South America combined."
-        }
-      ]
-    },
-    {
-      "id": 50,
-      "startMs": 273934,
-      "endMs": 278934,
-      "en": "So the narrative that rapid climate change is really the responsibility of the developing world",
-      "zh": "所以，作者认为，把快速气候变化主要归责于发展中国家，",
+      "id": 44,
+      "startMs": 273220,
+      "endMs": 281880,
+      "en": "So the narrative that rapid climate change is really the responsibility of the developing world is hard to defend if facts matter to you.",
+      "zh": "所以，作者认为，把快速气候变化主要归责于发展中国家，按这样的历史数据并不容易站得住脚。",
       "note": "responsibility of 问的是由谁承担；此处是影片要反驳的叙事，不是对个人进行道德归责。",
       "vocabs": [
         {
@@ -755,27 +665,12 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 278934,
-      "endMs": 282934,
-      "en": "is hard to defend if facts matter to you.",
-      "zh": "按这样的历史数据并不容易站得住脚。",
-      "note": "defend 在此是为某个观点提供理由，并非应对实体攻击；这是影片的论证结论。",
-      "vocabs": [
-        {
-          "word": "hard to defend",
-          "meaning": "难以辩护；难以站得住脚",
-          "example": "That claim is hard to defend without supporting records."
-        }
-      ]
-    },
-    {
-      "id": 52,
-      "startMs": 282934,
-      "endMs": 287934,
-      "en": "But this is still not the whole story, because focusing on countries mixes two things,",
-      "zh": "不过，这还是没说完，因为只按国家看，会把两件事混在一起，",
-      "note": "focusing on 是作主语的动名词短语；下一条列出总量分析中的两个因素。",
+      "id": 45,
+      "startMs": 282420,
+      "endMs": 290820,
+      "en": "But this is still not the whole story, because focusing on countries mixes two things, population numbers and total emissions.",
+      "zh": "不过，这还是没说完，因为只按国家看，会把两件事混在一起，也就是人口规模和排放总量。",
+      "note": "focusing on 是作主语的动名词短语；接下来的话列出总量分析中的两个因素。",
       "vocabs": [
         {
           "word": "focusing on countries",
@@ -785,39 +680,24 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 287934,
-      "endMs": 291934,
-      "en": "population numbers and total emissions.",
-      "zh": "也就是人口规模和排放总量。",
-      "note": "两个并列量分别是人数和排放合计，为后面换用人均指标作铺垫。",
+      "id": 46,
+      "startMs": 291820,
+      "endMs": 296400,
+      "en": "If a country has more people in general, its emissions are of course higher.",
+      "zh": "一般而言，一个国家的人口越多，它的排放当然也更高。",
+      "note": "原片是通俗概括；总排放=人口×人均排放，须控制人均排放才能直接比较人口效应。",
       "vocabs": [
         {
-          "word": "population numbers and total emissions",
-          "meaning": "人口数量和排放总量",
-          "example": "The table lists population numbers and total emissions."
+          "word": "in general",
+          "meaning": "一般而言",
+          "example": "In general, larger groups require more supplies."
         }
       ]
     },
     {
-      "id": 54,
-      "startMs": 291934,
-      "endMs": 296934,
-      "en": "If a country has more people, it will have higher total emissions if per-capita emissions stay the same.",
-      "zh": "如果其他条件相同，特别是人均排放一样，那么一个国家的人越多，总排放就越高。",
-      "note": "总排放等于人均排放乘人口；只有控制人均排放等条件，才能直接按人口推断总量差异。",
-      "vocabs": [
-        {
-          "word": "If a country has more people",
-          "meaning": "如果一个国家人口更多",
-          "example": "If a country has more people, its total can be higher even at the same rate per person."
-        }
-      ]
-    },
-    {
-      "id": 55,
-      "startMs": 296934,
-      "endMs": 301934,
+      "id": 47,
+      "startMs": 297380,
+      "endMs": 302080,
       "en": "Things look very different if we look at individuals like you, dear viewer.",
       "zh": "亲爱的观众，如果换成你我这样的个人来看，结果又会不一样。",
       "note": "if 引出观察视角的变化；这里转向人均或个人层面的比较，不是从国家份额推算某个个体。",
@@ -830,9 +710,9 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 302551,
-      "endMs": 309551,
+      "id": 48,
+      "startMs": 303780,
+      "endMs": 308880,
       "en": "Question 3 of 3, which countries emit the most carbon dioxide per person?",
       "zh": "第三个，也是最后一个问题：哪些国家的人均二氧化碳排放量最高？",
       "note": "per person 表示总量除以人口。这一段用的是按排放地统计的国家平均值，并非按商品消费归属或个人实测排放排名。",
@@ -845,24 +725,24 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 309551,
-      "endMs": 317551,
-      "en": "In that dataset the global average was around 5 tonnes of CO2 per person per year, but averages can be misleading.",
-      "zh": "按片中数据，当时全球平均每人每年约排放五吨二氧化碳，但平均值可能让人误判。",
-      "note": "can 表示可能；总体平均值会掩盖国家间和各国内部差异，也不是说真实的人都恰好排放这个量。",
+      "id": 49,
+      "startMs": 310140,
+      "endMs": 317300,
+      "en": "The average human is responsible for around 5 tons of CO2 each year, but averages can be misleading.",
+      "zh": "平均每个人每年约排放5吨二氧化碳，但平均值可能造成误导。",
+      "note": "around 表近似；原片历史全球平均值不能代表每个人的真实排放。",
       "vocabs": [
         {
           "word": "averages can be misleading",
-          "meaning": "平均值可能产生误导",
-          "example": "Averages can be misleading when most houses are small but a few are very large."
+          "meaning": "平均值可能误导",
+          "example": "When data are uneven, averages can be misleading."
         }
       ]
     },
     {
-      "id": 58,
-      "startMs": 317551,
-      "endMs": 324551,
+      "id": 50,
+      "startMs": 317300,
+      "endMs": 324600,
       "en": "The countries with the largest CO2 emissions per person are some of the world's major oil and gas producers.",
       "zh": "在当时人均排放最高的国家中，有一些是世界主要的石油和天然气生产国。",
       "note": "producer 可指生产企业或国家；此处指列出的若干国家，并非所有主要油气生产国都排在前列。",
@@ -875,9 +755,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 325551,
-      "endMs": 333551,
+      "id": 51,
+      "startMs": 325620,
+      "endMs": 333660,
       "en": "In 2017, Qatar had the highest emissions at a hefty 49 tons per person, followed by Trinidad and Tobago,",
       "zh": "2017 年，在片中采用的口径下，卡塔尔排名最高，人均高达 49 吨，其后是特立尼达和多巴哥，",
       "note": "hefty 放在数字前表示数值可观；这是当年按排放地算出的化石二氧化碳人均数，不是当前排名。",
@@ -890,9 +770,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 333551,
-      "endMs": 339551,
+      "id": 52,
+      "startMs": 334060,
+      "endMs": 338840,
       "en": "Kuwait, the United Arab Emirates, Brunei, Bahrain and Saudi Arabia.",
       "zh": "以及科威特、阿拉伯联合酋长国、文莱、巴林和沙特阿拉伯。",
       "note": "这个国名按惯用形式带 the，常缩写为 the UAE；该名单承接上条的历史数据。",
@@ -905,9 +785,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 339551,
-      "endMs": 341551,
+      "id": 53,
+      "startMs": 339700,
+      "endMs": 341040,
       "en": "But those are outliers.",
       "zh": "不过，这些国家属于数值特别高的个例。",
       "note": "outlier 在统计和日常语境中都可指明显偏离常态的数据点，不带道德评价。",
@@ -920,9 +800,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 341551,
-      "endMs": 347551,
+      "id": 54,
+      "startMs": 341960,
+      "endMs": 347280,
       "en": "Australians have one of the highest carbon footprints per person, 17 tons a year.",
       "zh": "按当时的数据，澳大利亚也属人均碳排放较高的国家之一，每年约 17 吨。",
       "note": "carbon footprint 的通用范围常更广，这里按影片的历史比较理解为人均生产侧化石二氧化碳，并不含完整消费侧足迹。",
@@ -935,9 +815,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 347551,
-      "endMs": 355551,
+      "id": 55,
+      "startMs": 347300,
+      "endMs": 354660,
       "en": "That's more than triple the global average and slightly more than the average US American and Canadian at 16 tons.",
       "zh": "这比当时全球平均值的三倍还高，也略高于美国和加拿大约 16 吨的人均水平。",
       "note": "triple 表示达到三倍；more than triple 是超过这个倍数，不是原值再加上三个原值。",
@@ -950,9 +830,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 355551,
-      "endMs": 361551,
+      "id": 56,
+      "startMs": 355420,
+      "endMs": 361340,
       "en": "The Germans do a little better at close to 10 tons, but this is still twice the global average.",
       "zh": "德国稍低一些，接近人均十吨，但仍约为全球平均值的两倍。",
       "note": "twice 意为两倍；do a little better 是旁白的价值措辞，比较对象仅是当时同一排放指标。",
@@ -965,24 +845,39 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 361551,
-      "endMs": 373551,
-      "en": "China was the world's largest emitter and most populous country in the period discussed, with about 1.4 billion people. [Update] India overtook it in 2023.",
-      "zh": "在影片讨论的时期，中国排放总量最高，人口约 14 亿，当时也是全球人口最多的国家。【更新】印度在 2023 年超过了中国。",
-      "note": "largest emitter 此处比较国家排放总量，不是人均值；人口排名也仅是当时背景，联合国称印度已于 2023 年超过中国。",
+      "id": 57,
+      "startMs": 362100,
+      "endMs": 367140,
+      "en": "China may be the world's largest emitter, but it's also the world's most populous country",
+      "zh": "中国可能是世界最大排放国，但它当时也是世界上人口最多的国家，",
+      "note": "这是影片2020年用于比较的历史表述；联合国人口估计中印度已于2023年超过中国。",
       "vocabs": [
         {
-          "word": "world's largest emitter",
-          "meaning": "全球排放总量最大的国家或主体",
-          "example": "The chart labels the world's largest emitter for that particular year."
+          "word": "most populous country",
+          "meaning": "人口最多的国家",
+          "example": "The report compares the most populous countries."
         }
       ]
     },
     {
-      "id": 66,
-      "startMs": 373551,
-      "endMs": 376551,
+      "id": 58,
+      "startMs": 367140,
+      "endMs": 372700,
+      "en": "with over 1.4 billion people, 18.5% of the world population.",
+      "zh": "有超过14亿人口，占世界人口的18.5%。",
+      "note": "with 引出补充信息；两项数字为原片历史时点。",
+      "vocabs": [
+        {
+          "word": "the world population",
+          "meaning": "世界人口",
+          "example": "The report estimates the world population."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 373540,
+      "endMs": 376640,
       "en": "Per person, it's above average at 7 tons.",
       "zh": "分摊到人均，则约为七吨，高于当时的全球平均值。",
       "note": "above 与 below 可用于表示相对平均值的位置；人均仍是国家总量除以人口，不代表每个人的实际数值。",
@@ -995,9 +890,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 378551,
-      "endMs": 383551,
+      "id": 60,
+      "startMs": 379260,
+      "endMs": 383660,
       "en": "Historically, CO2 emissions have been closely tied to a high standard of living.",
       "zh": "从历史上看，更高的物质生活水平往往与较高的二氧化碳排放相伴。",
       "note": "be tied to 可表示两个现象相关，不足以单独证明一种现象必然导致另一种。",
@@ -1010,9 +905,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 383551,
-      "endMs": 389551,
+      "id": 61,
+      "startMs": 384600,
+      "endMs": 389980,
       "en": "Wealth is one of the strongest indicators of our carbon footprint because as we move from poor to rich,",
       "zh": "按影片的概括，财富是排放水平的重要指标之一，因为收入和生活条件有所提升时，",
       "note": "one of 后接最高级和复数名词；indicator 是用于观察或关联的指标，不等于不受能源结构等因素影响的因果定律。",
@@ -1025,9 +920,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 389551,
-      "endMs": 396551,
+      "id": 62,
+      "startMs": 390460,
+      "endMs": 396820,
       "en": "we gain access to electricity, heating, air conditioning, lighting, modern cooking, cars or planes,",
       "zh": "人们有条件用电、取暖、开空调、使用照明和现代炊具，也能乘车或坐飞机，",
       "note": "gain access to 后接设施、资源或服务；列举的是在宏观上变得较易获得的东西，并不代表所有人同步用上。",
@@ -1040,9 +935,9 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 396551,
-      "endMs": 401551,
+      "id": 63,
+      "startMs": 397200,
+      "endMs": 401540,
       "en": "smartphones, computers and interact with people across the world online.",
       "zh": "用智能手机和电脑，在网上与世界各地的人交流。",
       "note": "interact with 强调双方互动；across the world 表示地理范围广。",
@@ -1055,9 +950,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 402551,
-      "endMs": 409551,
+      "id": 64,
+      "startMs": 402280,
+      "endMs": 409320,
       "en": "The enormous rise of China's CO2 emissions is coupled with the greatest reduction of poverty in history.",
       "zh": "在中国，二氧化碳排放量大幅上升，与历史上规模很大的减贫同时发生。",
       "note": "be coupled with 在此描述两种历史变化相伴，不表明高排放是减贫的必要条件，也不等于为排放作辩护。",
@@ -1070,9 +965,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 409551,
-      "endMs": 421551,
+      "id": 65,
+      "startMs": 410440,
+      "endMs": 421220,
       "en": "If we order CO2 emissions by income, we see that the richest half of countries are responsible for 86% of global emissions and the bottom half for only 14%.",
       "zh": "如果按国家收入水平分组，据影片的数据，较富裕的一半国家约占全球排放的 86%，另一半约占 14%。",
       "note": "half of countries 说的是按国家划分的两组，不是全球个人收入最高的半数人口；百分比依年份、排放和收入分组口径而变。",
@@ -1085,9 +980,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 421551,
-      "endMs": 426551,
+      "id": 66,
+      "startMs": 422160,
+      "endMs": 426460,
       "en": "The average German emits more than five times as much as the average Indian.",
       "zh": "按当时的对应口径，德国的人均排放超过印度人均排放的五倍。",
       "note": "times as much as 比较两个数量；the average German 和 the average Indian 都是国家平均值，不是任意两个国民的比较。",
@@ -1100,69 +995,69 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 426551,
-      "endMs": 434551,
-      "en": "[Data correction] Using 2017 figures for the USA and Nigeria, the average American emits in about 13 days as much as the average Nigerian does in a year.",
-      "zh": "【数据更正】按 2017 年的美、尼两国人均排放，美国约 13 天的排放相当于尼日利亚人均一年的排放。",
-      "note": "the average American 是把国家人均数值拟作一名典型居民；按日与按年互换只是示意，也不能代表每个人。原音说 2.3 天并说的是 Nigeria。按 Global Carbon Budget 经 Our World in Data 整理的 2017 年化石与工业 CO₂ 数据，美国约 15.63 吨/人，尼日利亚约 0.57；简单按年均换算约 13 天。与 2.3 天接近的是尼日尔 Niger，二者是不同国家。",
+      "id": 67,
+      "startMs": 427340,
+      "endMs": 434040,
+      "en": "In just 2.3 days, the average American emits as much as the average Nigerian in a year.",
+      "zh": "在短短2.3天里，普通美国人的排放量相当于普通尼日利亚人一年的排放量。",
+      "note": "原片口播确为 2.3 天、Nigeria；按 Global Carbon Budget/Our World in Data 2017 化石和工业 CO₂ 人均数据（美国约15.63吨，尼日利亚约0.57吨），简单年均换算约为13天。Niger（尼日尔）与Nigeria（尼日利亚）不同；保留原音，不将原片数值当作准确结论。",
       "vocabs": [
         {
-          "word": "the average American emits",
-          "meaning": "美国人均排放；以美国平均水平计会排放",
-          "example": "The chart shows what the average American emits under the study's definition."
+          "word": "in just 2.3 days",
+          "meaning": "短短2.3天",
+          "example": "The first test was completed in just 2.3 days."
         }
       ]
     },
     {
-      "id": 75,
-      "startMs": 434551,
-      "endMs": 443551,
-      "en": "Some of the countries that have contributed least also stand to lose a great deal from rapid climate change.",
-      "zh": "还不止如此：一些对问题贡献很小的国家，却可能在快速气候变化中承受很大的损失。",
-      "note": "stand to 加动词原形表示处于可能遭受或获得某结果的地位；风险还取决于暴露程度、脆弱性和适应能力。",
+      "id": 68,
+      "startMs": 434040,
+      "endMs": 443560,
+      "en": "And not only that, the harsh reality is that it's the countries that contribute least to the problem that stand to lose the most from rapid climate change.",
+      "zh": "不仅如此，残酷的现实是，对问题贡献最少的国家，恰恰可能在快速气候变化中损失最多。",
+      "note": "stand to 表可能受到的后果；实际风险随地区暴露、脆弱性和适应能力改变。",
       "vocabs": [
         {
-          "word": "stand to lose",
-          "meaning": "可能损失；面临损失风险",
-          "example": "Small shops stand to lose business if the bridge stays closed."
+          "word": "stand to lose the most",
+          "meaning": "可能损失最多",
+          "example": "Those with fewer resources stand to lose the most."
         }
       ]
     },
     {
-      "id": 76,
-      "startMs": 444551,
-      "endMs": 447551,
-      "en": "The developing world includes many of the places most vulnerable to its impacts.",
-      "zh": "影片认为，很多发展中地区面临着尤其严峻的风险。",
-      "note": "这个集合用语涵盖处境差异很大的国家和地区；片中比较的是风险格局，不是断言每个地区一定受最重打击。",
+      "id": 69,
+      "startMs": 445160,
+      "endMs": 447600,
+      "en": "The developing world will be hit the hardest.",
+      "zh": "发展中国家将受到最严重的冲击。",
+      "note": "be hit 是被动；原片强调总体风险，不能认定每个国家一定受最重影响。",
       "vocabs": [
         {
-          "word": "The developing world",
-          "meaning": "发展中世界；发展中地区",
-          "example": "The exhibit's data tables treat the developing world as a broad category."
+          "word": "be hit the hardest",
+          "meaning": "受到最严重冲击",
+          "example": "The coastal areas could be hit the hardest."
         }
       ]
     },
     {
-      "id": 77,
-      "startMs": 447551,
-      "endMs": 457551,
-      "en": "The consequences could include food insecurity, conflicts over resources, some worsening hazards, and climate-related displacement.",
-      "zh": "后果可能包括粮食不安全、资源争端、更严重或更频繁的自然灾害，以及大规模气候相关迁移。",
-      "note": "insecurity 在这里指对能否稳定获得粮食缺少保障；could 表示后果的可能性，气候迁移也并不自动取得法律上的难民身份。",
+      "id": 70,
+      "startMs": 448560,
+      "endMs": 457820,
+      "en": "The consequences could be food insecurity, conflicts over resources, harsher and more frequent natural disasters and large climate refugee movements.",
+      "zh": "后果可能包括粮食不安全、资源冲突、更严重且更频繁的自然灾害，以及大规模气候移民。",
+      "note": "could 表可能性；气候迁移不自动赋予法律上的难民身份。",
       "vocabs": [
         {
           "word": "food insecurity",
-          "meaning": "粮食不安全；无法稳定获得充足食物",
-          "example": "The panel discussed food insecurity without relying on a single national average."
+          "meaning": "粮食不安全",
+          "example": "Drought can contribute to food insecurity."
         }
       ]
     },
     {
-      "id": 78,
-      "startMs": 457551,
-      "endMs": 464551,
+      "id": 71,
+      "startMs": 459480,
+      "endMs": 464320,
       "en": "Question four of three. So who should take responsibility?",
       "zh": "三个问题里的第四个：那么，谁该承担责任？",
       "note": "four of three 故意让编号超过总数，是旁白打破原定结构的玩笑，不是计数错误。",
@@ -1175,9 +1070,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 464551,
-      "endMs": 468551,
+      "id": 72,
+      "startMs": 465920,
+      "endMs": 469080,
       "en": "Many of today's richest countries are in a convenient position.",
       "zh": "如今许多最富裕的国家，处在一个对自己颇为有利的位置。",
       "note": "position 在这里是处境，不是地点；convenient 带有旁白对历史与当下口径不同的批评意味。",
@@ -1190,9 +1085,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 468551,
-      "endMs": 473551,
+      "id": 73,
+      "startMs": 469380,
+      "endMs": 474180,
       "en": "They have become rich over centuries of fossil fuel burning and industrial production.",
       "zh": "它们经过几个世纪的化石燃料燃烧与工业生产，逐渐变得富裕。",
       "note": "over 表示一段跨度；原片在这里谈工业化历史，不是说国家富裕只有一个原因。",
@@ -1205,9 +1100,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 473551,
-      "endMs": 480551,
+      "id": 74,
+      "startMs": 474580,
+      "endMs": 480600,
       "en": "They have a large historical footprint, and their wealth means they still emit a lot per person.",
       "zh": "它们的历史累计排放很高，富裕的生活也让它们的人均排放仍然偏高。",
       "note": "historical footprint 此处近于长期累计排放；每人排放是另一口径，不等于国家每年排放总量。",
@@ -1220,9 +1115,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 480551,
-      "endMs": 484551,
+      "id": 75,
+      "startMs": 481060,
+      "endMs": 484960,
       "en": "But their country's annual emissions are now dwarfed by other countries",
       "zh": "但按当时片中的年度总量比较，有些国家的年排放量已经远超它们。",
       "note": "dwarf 作动词表示相形见绌；比较口径是国家年度总量，不是累计或人均。",
@@ -1235,9 +1130,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 484551,
-      "endMs": 490551,
+      "id": 76,
+      "startMs": 484960,
+      "endMs": 490880,
       "en": "because the giant that is China is finally catching up and other giants like India are on their way.",
       "zh": "中国这个体量巨大的国家已追赶上来，印度等人口大国的排放也在上升，原片这样解释。",
       "note": "catch up 表示追上前面的对象；这里指片中当时的排放趋势，不是对当前排名或未来增长的保证。",
@@ -1250,9 +1145,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 490551,
-      "endMs": 497551,
+      "id": 77,
+      "startMs": 491740,
+      "endMs": 498160,
       "en": "Many Germans, for example, wonder how, if Germany only accounts for 2% of yearly emissions,",
       "zh": "比如，很多德国人会问：如果德国只占全球年排放量的约 2%，",
       "note": "account for 表示构成份额；2% 是 2020 年原片的约数，指其比较采用的全球年排放总量。",
@@ -1265,9 +1160,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 497551,
-      "endMs": 501551,
+      "id": 78,
+      "startMs": 498540,
+      "endMs": 501760,
       "en": "it can have a meaningful impact on reducing emissions.",
       "zh": "它还能在减排上产生实质影响吗？",
       "note": "have an impact on 表示对某事产生影响；这里从直接的年度份额转入作者对间接带动作用的讨论。",
@@ -1280,9 +1175,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 501551,
-      "endMs": 506551,
+      "id": 79,
+      "startMs": 502560,
+      "endMs": 506700,
       "en": "The answer is simple. For one, the richest countries have the resources,",
       "zh": "旁白的回答很直接。首先，最富裕的国家拥有资源，",
       "note": "for one 常引出若干理由中的第一个；simple 是作者对论证的口语化组织。",
@@ -1295,11 +1190,11 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 506551,
-      "endMs": 512551,
-      "en": "highly educated workforces and technology to develop low-cost, low-carbon solutions",
-      "zh": "也有受教育程度较高的劳动力和技术来研发低成本、低碳的解决方案，",
+      "id": 80,
+      "startMs": 507200,
+      "endMs": 514340,
+      "en": "highly educated workforces and technology to develop low-cost, low-carbon solutions and spread them around the world.",
+      "zh": "也有受教育程度较高的劳动力和技术来研发低成本、低碳的解决方案，并把它们推广到全世界。",
       "note": "两个带连字符的前置形容词说明成本和排放属性；low-carbon 并不表示零排放。",
       "vocabs": [
         {
@@ -1310,26 +1205,11 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 512551,
-      "endMs": 515551,
-      "en": "and spread them around the world.",
-      "zh": "并把它们推广到全世界。",
-      "note": "them 回指前一句的技术解决方案；spread 在此表示扩大采用范围，而非保证全球都会采用。",
-      "vocabs": [
-        {
-          "word": "spread them around the world",
-          "meaning": "把它们推广到世界各地",
-          "example": "The library digitized the guides to spread them around the world."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 515551,
-      "endMs": 519551,
-      "en": "If we don't want poorer countries to become as fossil fuel dependent as we are,",
-      "zh": "如果我们不希望较贫穷的国家也和我们一样依赖化石燃料，",
+      "id": 81,
+      "startMs": 515240,
+      "endMs": 523040,
+      "en": "If we don't want poorer countries to become as fossil fuel dependent as we are, we need low-carbon technology to be cheap and available.",
+      "zh": "如果我们不希望较贫穷的国家也和我们一样依赖化石燃料，就得让低碳技术既价格低廉，又方便获得。",
       "note": "as…as 比较依赖程度；the countries in question 不是单一状况，这里是作者的条件性政策讨论。",
       "vocabs": [
         {
@@ -1340,26 +1220,11 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 519551,
-      "endMs": 523551,
-      "en": "we need low-carbon technology to be cheap and available.",
-      "zh": "就得让低碳技术既价格低廉，又方便获得。",
-      "note": "两个并列形容词分别说明价格与可及性，便宜不一定意味着每个地方都容易获得。",
-      "vocabs": [
-        {
-          "word": "cheap and available",
-          "meaning": "便宜而且容易获得",
-          "example": "The organizers chose materials that were cheap and available."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 523551,
-      "endMs": 527551,
-      "en": "And we're getting there. The cost of renewables is falling quickly",
-      "zh": "原片认为，我们正在接近这个目标。可再生能源的成本正在迅速下降，",
+      "id": 82,
+      "startMs": 524060,
+      "endMs": 531580,
+      "en": "And we're getting there. The cost of renewables is falling quickly and a variety of solutions are on the horizon for many different sectors.",
+      "zh": "原片认为，我们正在接近这个目标。可再生能源的成本正在迅速下降，许多不同领域也陆续有了新的解决思路。",
       "note": "renewables 是 renewable energy 的简称；这里的成本趋势是影片制作当时的观察，不代表各地各技术降幅相同。",
       "vocabs": [
         {
@@ -1370,24 +1235,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 527551,
-      "endMs": 532551,
-      "en": "and a variety of solutions are on the horizon for many different sectors.",
-      "zh": "许多不同领域也陆续有了新的解决思路。",
-      "note": "原意是出现在地平线上，引申为可能不久出现；不表示方案已经成熟。",
-      "vocabs": [
-        {
-          "word": "on the horizon",
-          "meaning": "有望出现；已现苗头",
-          "example": "The team sees several improvements on the horizon."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 532551,
-      "endMs": 535551,
+      "id": 83,
+      "startMs": 532120,
+      "endMs": 534800,
       "en": "But it needs to happen much faster.",
       "zh": "不过，旁白认为，这个进程还得快得多。",
       "note": "much 修饰比较级 faster，加强所需的速度差距；needs to 是作者对紧迫度的判断。",
@@ -1400,11 +1250,11 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 535551,
-      "endMs": 539551,
-      "en": "If the rich countries of the West decide to seriously tackle rapid climate change,",
-      "zh": "如果西方富裕国家决定认真应对气候快速变化，",
+      "id": 84,
+      "startMs": 535160,
+      "endMs": 543240,
+      "en": "If the rich countries of the West decide to seriously tackle rapid climate change, the rest of the world would follow, because it has no choice.",
+      "zh": "如果西方富裕国家决定认真应对气候快速变化，世界其他地方也会跟进，因为别无选择。",
       "note": "tackle 意为主动着手解决难题；if 设定条件，不保证后面所说的国际反应。",
       "vocabs": [
         {
@@ -1415,24 +1265,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 539551,
-      "endMs": 543551,
-      "en": "the world could follow more readily if low-carbon options became affordable and widely available.",
-      "zh": "旁白认为，其他国家也会跟进，按他的说法，几乎没有别的选择。",
-      "note": "affordable 描述成本负担；available 强调买得到或用得上。两者不是一回事。",
-      "vocabs": [
-        {
-          "word": "affordable and widely available",
-          "meaning": "价格可负担、且能广泛获得",
-          "example": "The treatment is not yet affordable and widely available."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 543551,
-      "endMs": 547551,
+      "id": 85,
+      "startMs": 543880,
+      "endMs": 547960,
       "en": "Just like when the European Union enforced energy efficiency standards for technology,",
       "zh": "原片用欧盟为例：欧盟曾对技术产品实施能效标准，",
       "note": "enforce 不只是提出规则，也包含执行；欧盟标准可影响进入其市场的商品。",
@@ -1445,24 +1280,24 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 547551,
-      "endMs": 553551,
-      "en": "some producers elsewhere adopted them to continue trading with the bloc.",
-      "zh": "为了继续与欧盟贸易，其他地方的一些出口商也得遵守这些标准。",
-      "note": "continue 后可接 -ing，表示让活动持续；原片概括为全球跟进，但市场准入要求不等于外国内部普遍采用欧盟政策。",
+      "id": 86,
+      "startMs": 547960,
+      "endMs": 553700,
+      "en": "the rest of the world adopted them too because they wanted to be able to continue trading with the bloc.",
+      "zh": "世界其他地方也采用了这些标准，因为它们希望继续与欧盟进行贸易。",
+      "note": "continue 后接动名词；原片是概括，市场准入要求不等同于各国内部全面实施同样政策。",
       "vocabs": [
         {
           "word": "continue trading",
-          "meaning": "继续贸易往来",
-          "example": "The companies updated their labels so they could continue trading."
+          "meaning": "继续贸易",
+          "example": "The countries agreed to continue trading."
         }
       ]
     },
     {
-      "id": 98,
-      "startMs": 553551,
-      "endMs": 557551,
+      "id": 87,
+      "startMs": 554660,
+      "endMs": 557700,
       "en": "Still, this doesn't absolve others of their responsibility.",
       "zh": "不过，旁白认为，这并不免除其他国家的责任。",
       "note": "absolve someone of something 表示免除责任或义务；这里是道德政策论证，不是法律认定。",
@@ -1475,39 +1310,39 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 557551,
-      "endMs": 560551,
-      "en": "China was the largest CO2 emitter by annual total in the comparison used by the film.",
-      "zh": "按 2020 年片中采用的年度排放口径，中国是二氧化碳排放总量最大的国家。",
-      "note": "largest 在这里是当时年度总量排名，非人均、累计或法律归责，也要看数据口径。",
+      "id": 88,
+      "startMs": 558400,
+      "endMs": 561020,
+      "en": "China is the largest CO2 emitter today,",
+      "zh": "在当时，中国是最大的二氧化碳排放国，",
+      "note": "today 为原片时间；此处按年度总量，并非人均、累计或当前数字。",
       "vocabs": [
         {
           "word": "the largest CO2 emitter",
-          "meaning": "二氧化碳排放量最大的排放方",
-          "example": "The chart identifies the largest CO2 emitter in its chosen year."
+          "meaning": "最大的二氧化碳排放者",
+          "example": "The chart shows the largest CO2 emitter in that period."
         }
       ]
     },
     {
-      "id": 100,
-      "startMs": 560551,
-      "endMs": 568551,
-      "en": "In the film’s view, China should grow in ways that make it possible to transition to a net-zero CO2 world in time.",
-      "zh": "旁白认为，中国有责任以一种能让世界及时走向碳净零的发展方式继续增长。",
-      "note": "make it possible to 后接动作；碳净零指排放与移除相抵，不要求每个过程都完全没有排放。",
+      "id": 89,
+      "startMs": 561460,
+      "endMs": 568260,
+      "en": "and it's China's responsibility to grow in a way that will make it possible to transition to a zero-carbon world in time.",
+      "zh": "而中国有责任以一种能让世界及时向零碳转型的方式发展。",
+      "note": "make it possible to 表使……成为可能；这是原片立场。零碳转型常涉及净零而不是每个环节绝对零排放。",
       "vocabs": [
         {
-          "word": "make it possible to transition",
-          "meaning": "让转型成为可能",
-          "example": "More frequent buses could make it possible to transition to fewer car trips."
+          "word": "transition to a zero-carbon world",
+          "meaning": "向零碳世界转型",
+          "example": "The discussion considers how to transition to a zero-carbon world."
         }
       ]
     },
     {
-      "id": 101,
-      "startMs": 568551,
-      "endMs": 576551,
+      "id": 90,
+      "startMs": 569020,
+      "endMs": 575880,
       "en": "Others acting irresponsibly yesterday is a horrible excuse for repeating the same mistakes today.",
       "zh": "在作者看来，别人昨天做得不负责任，绝不是今天重蹈覆辙的好理由。",
       "note": "for 后用动名词 repeating；yesterday 和 today 在此泛指过去与当前。",
@@ -1520,9 +1355,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 576551,
-      "endMs": 581551,
+      "id": 91,
+      "startMs": 576800,
+      "endMs": 581020,
       "en": "Climate change is a global problem, and no country alone can fix it.",
       "zh": "气候变化是全球问题，任何单一国家都无法独自解决。",
       "note": "alone 强调单独行动，it 回指气候变化；主旨是作者强调国际共同应对。",
@@ -1535,11 +1370,11 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 581551,
-      "endMs": 587551,
-      "en": "Working out who's responsible is not as simple as it seems, and in a way it's a daft question,",
-      "zh": "弄清谁该负责，并不像表面上那么简单；旁白甚至觉得，从某个角度说，这个问题问得有点傻，",
+      "id": 92,
+      "startMs": 581940,
+      "endMs": 590560,
+      "en": "Working out who's responsible is not as simple as it seems, and in a way it's a daft question, but one that has plagued international politics for decades.",
+      "zh": "弄清谁该负责，并不像表面上那么简单；旁白甚至觉得，从某个角度说，这个问题问得有点傻，但它确实让国际政治争论了几十年。",
       "note": "daft 偏英式口语，带调侃和自我质疑；in a way 缓和评价，它不是对提问者的指责。",
       "vocabs": [
         {
@@ -1550,24 +1385,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 587551,
-      "endMs": 590551,
-      "en": "but one that has plagued international politics for decades.",
-      "zh": "但它确实让国际政治争论了几十年。",
-      "note": "plague 作动词比喻长期困扰；现在完成时连起过去与说话的当时。",
-      "vocabs": [
-        {
-          "word": "has plagued international politics for decades",
-          "meaning": "困扰国际政治数十年",
-          "example": "The essay asks why this issue has plagued international politics for decades."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 590551,
-      "endMs": 593551,
+      "id": 93,
+      "startMs": 591260,
+      "endMs": 592800,
       "en": "In the end, it's pretty simple.",
       "zh": "可归根结底，旁白觉得，道理其实很简单。",
       "note": "这既可指时间上的最终，也可用于总结，更接近“说到底”。",
@@ -1580,9 +1400,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 593551,
-      "endMs": 596551,
+      "id": 94,
+      "startMs": 593580,
+      "endMs": 595660,
       "en": "Everybody needs to do the best they can.",
       "zh": "每个人都应尽自己的能力去做。",
       "note": "the best they can 省略了结尾重复的 do；needs to 是作者呼吁，而不是对个体责任的法律结论。",
@@ -1595,10 +1415,10 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 596551,
-      "endMs": 600551,
-      "en": "Right now, we are all not doing that.",
+      "id": 95,
+      "startMs": 596220,
+      "endMs": 599600,
+      "en": "And right now, we are all not doing that.",
       "zh": "而按当时旁白的评价，我们谁都还没做到。",
       "note": "历史视频里的 right now 指影片的叙述时点，不自动更新为今天。",
       "vocabs": [
@@ -1610,9 +1430,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 600551,
-      "endMs": 603551,
+      "id": 96,
+      "startMs": 600220,
+      "endMs": 602860,
       "en": "But we can begin today.",
       "zh": "但我们可以从今天开始。",
       "note": "can 表示有机会或能力；today 是倡议式结尾，不是列出具体政策。",
@@ -1625,11 +1445,11 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 605551,
-      "endMs": 610551,
-      "en": "This video is part of a series about climate change supported by Breakthrough Energy,",
-      "zh": "这支视频是气候变化系列的一部分，该系列当时获得了 Breakthrough Energy 的支持。",
+      "id": 97,
+      "startMs": 605780,
+      "endMs": 614480,
+      "en": "This video is part of a series about climate change supported by Breakthrough Energy, a coalition founded by Bill Gates that's working to expand clean energy investment",
+      "zh": "这支视频是气候变化系列的一部分，该系列当时获得了 Breakthrough Energy 的支持。这是一个由比尔·盖茨创立的联盟；按当时介绍，它致力于扩大清洁能源投资，",
       "note": "过去分词短语说明资助；这是 2020 年原片的披露，不表示今天仍有合作关系。",
       "vocabs": [
         {
@@ -1640,24 +1460,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 610551,
-      "endMs": 614551,
-      "en": "a coalition founded by Bill Gates that's working to expand clean energy investment",
-      "zh": "这是一个由比尔·盖茨创立的联盟；按当时介绍，它致力于扩大清洁能源投资，",
-      "note": "founded by 省略了 which was，修饰 coalition；working 描述原片当时介绍的工作。",
-      "vocabs": [
-        {
-          "word": "a coalition founded by Bill Gates",
-          "meaning": "由比尔·盖茨创立的联盟",
-          "example": "The press release described a coalition founded by Bill Gates."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 614551,
-      "endMs": 618551,
+      "id": 98,
+      "startMs": 614480,
+      "endMs": 618400,
       "en": "and support the innovations that will lead the world to net-zero carbon emissions.",
       "zh": "并支持能帮助世界走向碳净零排放的创新。",
       "note": "net-zero 的净值含义是排放与移除相抵；这里是原片介绍的机构目标，不代表目标实现了。",
@@ -1670,9 +1475,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 618551,
-      "endMs": 624551,
+      "id": 99,
+      "startMs": 618840,
+      "endMs": 624320,
       "en": "Also, a special thanks to the team at Our World in Data for helping us out with data and research.",
       "zh": "另外，感谢 Our World in Data 团队协助提供数据和研究。",
       "note": "help somebody out 强调搭把手；with 引出帮助范围，是原片创作者当时的致谢。",
@@ -1681,21 +1486,6 @@
           "word": "helping us out with data and research",
           "meaning": "在数据和研究方面帮了我们",
           "example": "Thanks for helping us out with data and research before the presentation."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 626551,
-      "endMs": 631551,
-      "en": "Thank you for watching!",
-      "zh": "感谢观看！",
-      "note": "thank you for 后接动名词，说明感谢的缘由；这是视频常见收尾语。",
-      "vocabs": [
-        {
-          "word": "Thank you for watching",
-          "meaning": "感谢观看",
-          "example": "Thank you for watching our short documentary."
         }
       ]
     }
