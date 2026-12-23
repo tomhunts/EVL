@@ -6,1246 +6,991 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 7000,
-      "en": "Space travel is one of humanity’s most demanding undertakings.",
-      "zh": "太空旅行是人类面临的最艰巨的事业之一。",
-      "note": "one of 后接复数名词；demanding 指需要投入很多资源或精力。",
+      "startMs": 1100,
+      "endMs": 7040,
+      "en": "Space travel is the most exciting and challenging adventure humanity has ever undertaken.",
+      "zh": "太空旅行是人类迄今开展过的最激动人心、最具挑战性的冒险。",
+      "note": "现在完成时与 ever 强调迄今全部经历。",
       "vocabs": [
         {
-          "word": "one of humanity’s most demanding undertakings",
-          "meaning": "人类最艰巨的事业之一",
-          "example": "Restoring the archive was one of the team's most demanding undertakings."
+          "word": "undertaken",
+          "meaning": "承担；开展",
+          "example": "The team has undertaken several projects."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 7000,
-      "endMs": 13000,
-      "en": "But some of the things left behind by launches and spacecraft can make later missions harder.",
-      "zh": "但发射和航天器留下的一些东西，会给后续任务带来困难。",
-      "note": "make + 宾语 + 形容词表示使某事发生变化；later 指在这之后的任务。",
+      "startMs": 7780,
+      "endMs": 13420,
+      "en": "But in an irony of history, we may stop ourselves from going into space the more we do it.",
+      "zh": "但具有历史讽刺意味的是，我们进入太空的次数越多，反而可能越阻碍自己继续进入太空。",
+      "note": "the more we do it 表示行为越频繁，后果随之变化。",
       "vocabs": [
         {
-          "word": "make later missions harder",
-          "meaning": "让后续任务变得更困难",
-          "example": "An incomplete record can make later missions harder to plan."
+          "word": "irony",
+          "meaning": "讽刺",
+          "example": "The irony was obvious."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 13000,
-      "endMs": 17000,
-      "en": "Each mission has to consider what it leaves in orbit,",
-      "zh": "每次任务都要考虑会在轨道上留下什么，",
-      "note": "what 引导作 consider 宾语的间接问句，里面使用陈述语序。",
+      "startMs": 13640,
+      "endMs": 23080,
+      "en": "With every rocket launched and with every satellite deployed, we're creating a trap for ourselves that gets deadlier and more dangerous every year.",
+      "zh": "每发射一枚火箭、每部署一颗卫星，我们都在为自己制造一个每年变得更加危险、更加致命的陷阱。",
+      "note": "with every 引出逐步积累的原因；trap 比喻轨道碎片风险。",
       "vocabs": [
         {
-          "word": "what it leaves in orbit",
-          "meaning": "它会在轨道上留下什么",
-          "example": "The review considers what it leaves in orbit."
+          "word": "deployed",
+          "meaning": "部署的",
+          "example": "The sensors were deployed across the field."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 17000,
-      "endMs": 23000,
-      "en": "where debris can add to collision risk.",
-      "zh": "因为碎片会增加轨道上的碰撞风险。",
-      "note": "add to 表在已有风险上进一步增加，并非保证事件会发生。",
+      "startMs": 23500,
+      "endMs": 30760,
+      "en": "If it's ever activated, it could end the space age and trap us on our planet for decades, or even centuries.",
+      "zh": "如果这一陷阱被触发，它可能终结太空时代，把我们困在地球上数十年甚至数百年。",
+      "note": "if...could... 构成条件性风险设想，并不意味着这一情景必然发生。",
       "vocabs": [
         {
-          "word": "add to collision risk",
-          "meaning": "增加碰撞风险",
-          "example": "Poor visibility can add to collision risk."
+          "word": "space age",
+          "meaning": "太空时代",
+          "example": "The space age brought new scientific discoveries."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 23000,
-      "endMs": 29000,
-      "en": "A chain of debris-producing collisions could make some orbits hard to use for a long time.",
-      "zh": "一连串产生碎片的碰撞，可能让某些轨道长期难以使用。",
-      "note": "chain 比喻相继发生的事件；debris-producing 用连字符连接，修饰 collisions。",
+      "startMs": 41220,
+      "endMs": 44460,
+      "en": "Getting something into space is incredibly hard.",
+      "zh": "把物体送入太空极其困难。",
+      "note": "动名词短语作主语。",
       "vocabs": [
         {
-          "word": "A chain of debris-producing collisions",
-          "meaning": "一连串会产生碎片的碰撞",
-          "example": "The model represents a chain of debris-producing collisions."
+          "word": "incredibly",
+          "meaning": "极其",
+          "example": "The task was incredibly hard."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 29000,
-      "endMs": 31000,
-      "en": "That is a risk to manage, not an inevitable end to all spaceflight.",
-      "zh": "这是一项需要管理的风险，不是所有航天活动不可避免的终结。",
-      "note": "inevitable 表无法避免；not 在这里区分可管理的风险和必然结局。",
+      "startMs": 44980,
+      "endMs": 54540,
+      "en": "To do so, you need to move very, very fast, at first straight up to leave the atmosphere, then sideways to begin a sort of circling around the Earth, still very, very fast.",
+      "zh": "要做到这一点，就需要移动得非常快，先向上摆脱大气层，再横向开始绕地球运行，速度仍然非常快。",
+      "note": "原片为民用轨道运动的简化科普，不是发射设计或操作方案。",
       "vocabs": [
         {
-          "word": "not an inevitable end",
-          "meaning": "并非不可避免的终结",
-          "example": "The setback was not an inevitable end to the project."
+          "word": "atmosphere",
+          "meaning": "大气层",
+          "example": "The planet has a thin atmosphere."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 41000,
-      "endMs": 44000,
-      "en": "Getting something into space is incredibly hard.",
-      "zh": "把东西送进太空极其困难。",
-      "note": "动名词短语作主语；get A into B 表将 A 送到 B 里面。",
+      "startMs": 54800,
+      "endMs": 62060,
+      "en": "If you do that successfully, you can enter a low Earth orbit. And once in orbit, it's very hard to get out of orbit.",
+      "zh": "如果成功做到，就可以进入近地轨道。一旦入轨，再离开轨道就十分困难。",
+      "note": "once 引出已经入轨的条件；低地球轨道并非单一高度。",
       "vocabs": [
         {
-          "word": "Getting something into space",
-          "meaning": "把某样东西送进太空",
-          "example": "The film explains why getting something into space is difficult."
+          "word": "low Earth orbit",
+          "meaning": "近地轨道",
+          "example": "Many satellites operate in low Earth orbit."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 44000,
-      "endMs": 49000,
-      "en": "A launcher has to gain altitude and build up substantial sideways speed,",
-      "zh": "运载火箭既得升到足够高，也得获得相当大的横向速度，",
-      "note": "build up 表逐步积累；sideways 指横向，不是单纯朝上。",
+      "startMs": 62780,
+      "endMs": 67620,
+      "en": "Unless you have energy to spare, you're sort of locked in here, falling around the Earth forever.",
+      "zh": "除非你有多余的能量，否则就像被锁在这里，持续地绕地球自由下落。",
+      "note": "unless 表示除非；forever 是近似表达，实际大气阻力会影响轨道。",
       "vocabs": [
         {
-          "word": "build up substantial sideways speed",
-          "meaning": "逐渐获得相当大的横向速度",
-          "example": "The diagram shows the craft build up substantial sideways speed in the model."
+          "word": "to spare",
+          "meaning": "多余的；可供使用",
+          "example": "We have a few minutes to spare."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 49000,
-      "endMs": 54000,
-      "en": "so a spacecraft can keep falling around Earth rather than straight back down.",
-      "zh": "这样航天器就能绕着地球一直“下落”，而不是直落回地面。",
-      "note": "keep 后接动名词强调持续；falling 是对受引力作用而沿轨道运动的通俗描述。",
+      "startMs": 68480,
+      "endMs": 72920,
+      "en": "That's great for things we want to stay up, like space stations and satellites.",
+      "zh": "这对我们想留在太空的物体来说很不错，比如空间站和卫星。",
+      "note": "stay up 在此指持续在轨。",
       "vocabs": [
         {
-          "word": "keep falling around Earth",
-          "meaning": "持续绕着地球“下落”",
-          "example": "The animation shows how a spacecraft can keep falling around Earth."
+          "word": "space stations",
+          "meaning": "空间站",
+          "example": "Space stations support research in orbit."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 54000,
-      "endMs": 58000,
-      "en": "That can place it in a low Earth orbit.",
-      "zh": "航天器由此可以进入低地球轨道。",
-      "note": "low Earth orbit 指围绕地球运行、离地相对较近的轨道。",
+      "startMs": 73480,
+      "endMs": 80020,
+      "en": "And so we moved the majority of humanity's space infrastructure to this place, just a few hundred kilometers above the surface,",
+      "zh": "于是我们把人类大部分太空基础设施搬到这个地方，距离地表只有几百公里，",
+      "note": "a majority of 表示大多数；高度为原片概括。",
       "vocabs": [
         {
-          "word": "a low Earth orbit",
-          "meaning": "一条低地球轨道",
-          "example": "The diagram shows a satellite in a low Earth orbit."
+          "word": "infrastructure",
+          "meaning": "基础设施",
+          "example": "The city improved its infrastructure."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 58000,
-      "endMs": 62000,
-      "en": "Staying there or leaving it depends on the orbit and on forces such as atmospheric drag.",
-      "zh": "它是留在那里还是离开，要看轨道本身，也要看大气阻力等作用力。",
-      "note": "such as 引出例子；atmospheric drag 是来自穿过稀薄大气的阻力。",
+      "startMs": 80680,
+      "endMs": 89600,
+      "en": "just high enough so that the atmosphere is so thin that orbiting things can stay up for centuries before air resistance can slow them enough to bring them back to Earth.",
+      "zh": "其高度刚好使大气十分稀薄，以至于轨道物体可能停留数百年，直到空气阻力让它们减速到足以返回地球。",
+      "note": "so...that... 说明条件和结果；原片时间量级取决于具体轨道与物体特征。",
       "vocabs": [
         {
-          "word": "forces such as atmospheric drag",
-          "meaning": "大气阻力等作用力",
-          "example": "The model considers forces such as atmospheric drag."
+          "word": "air resistance",
+          "meaning": "空气阻力",
+          "example": "Air resistance affects falling objects."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 62000,
-      "endMs": 68000,
-      "en": "A deliberate change in orbit requires an appropriate change in velocity.",
-      "zh": "如果要主动改变轨道，就需要相应地改变速度。",
-      "note": "velocity 包含大小与方向；appropriate 说明变化须与所讨论的轨道改变相匹配。",
+      "startMs": 90580,
+      "endMs": 93560,
+      "en": "But this is also the source of our deadly trap.",
+      "zh": "但这也是我们致命陷阱的来源。",
+      "note": "source of 引出轨道空间碎片形成因素。",
       "vocabs": [
         {
-          "word": "an appropriate change in velocity",
-          "meaning": "适当的速度变化",
-          "example": "The worksheet asks what counts as an appropriate change in velocity."
+          "word": "source",
+          "meaning": "来源",
+          "example": "The river is a source of water."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 68000,
-      "endMs": 73000,
-      "en": "Orbits are useful for space stations and satellites.",
-      "zh": "轨道可供空间站和卫星使用。",
-      "note": "useful for 后接受用的对象；space stations 和 satellites 并列。",
+      "startMs": 94360,
+      "endMs": 98440,
+      "en": "Rockets are really metal cylinders that keep big piles of fuel in place.",
+      "zh": "火箭其实是装着大量燃料的金属圆筒。",
+      "note": "原片用粗略比喻描述运载火箭，不是结构设计说明。",
       "vocabs": [
         {
-          "word": "useful for space stations and satellites",
-          "meaning": "对空间站和卫星有用",
-          "example": "The editor asks why orbits are useful for space stations and satellites."
+          "word": "cylinders",
+          "meaning": "圆筒；圆柱体",
+          "example": "The containers are shaped like cylinders."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 73000,
-      "endMs": 77000,
-      "en": "Much of our space infrastructure is in low Earth orbit,",
-      "zh": "我们的太空基础设施，有很大一部分在低地球轨道上，",
-      "note": "much of 修饰作为整体概念的 infrastructure；不是说全部都在那里。",
+      "startMs": 98960,
+      "endMs": 103980,
+      "en": "Whenever a portion of the fuel has been spent, the empty tanks are dropped to make the rocket lighter.",
+      "zh": "每当一部分燃料被消耗，空的燃料箱便被抛离，好让火箭减轻重量。",
+      "note": "spent 在此表示已消耗；描述民用运载火箭的通俗原理。",
       "vocabs": [
         {
-          "word": "Much of our space infrastructure",
-          "meaning": "我们很大一部分太空基础设施",
-          "example": "The panel describes where much of our space infrastructure is located."
+          "word": "spent",
+          "meaning": "已耗尽的",
+          "example": "The spent battery was recycled."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 77000,
-      "endMs": 80000,
-      "en": "often hundreds of kilometres above the surface.",
-      "zh": "常在地表上方数百公里处。",
-      "note": "above 给出高度的参照面；hundreds of 表大致量级，非固定轨道高度。",
+      "startMs": 104680,
+      "endMs": 107660,
+      "en": "Some parts crash down to Earth or burn up in the atmosphere.",
+      "zh": "一些部件坠回地球，或者在大气层中烧毁。",
+      "note": "burn up 表示完全烧毁。",
       "vocabs": [
         {
-          "word": "hundreds of kilometres above the surface",
-          "meaning": "地表上方数百公里",
-          "example": "The sketch places the object hundreds of kilometres above the surface."
+          "word": "burn up",
+          "meaning": "烧毁",
+          "example": "The small fragment may burn up."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 80000,
-      "endMs": 86000,
-      "en": "Earth’s atmosphere is thin there, but not absent.",
-      "zh": "那里地球大气已经很稀薄，却没有完全消失。",
-      "note": "but 连接两个程度不同的描述；thin 不等于完全没有。",
+      "startMs": 108340,
+      "endMs": 112400,
+      "en": "But most of the useless rocket parts stay up and begin to orbit the planet.",
+      "zh": "但大部分无用的火箭部件留在太空，开始绕地球运行。",
+      "note": "most of 为原片概括，不视为当前发射数据。",
       "vocabs": [
         {
-          "word": "thin there, but not absent",
-          "meaning": "那里很稀薄，但并非不存在",
-          "example": "The mist is thin there, but not absent."
+          "word": "orbit",
+          "meaning": "绕……运行",
+          "example": "Satellites orbit the Earth."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 86000,
-      "endMs": 90000,
-      "en": "How long debris stays in orbit depends on altitude, shape and changing atmospheric conditions.",
-      "zh": "碎片能在轨道上留多久，取决于轨道高度、物体形状，以及不断变化的大气条件。",
-      "note": "depends on 引出影响条件；句中 how long 从句整体作主语。",
+      "startMs": 113060,
+      "endMs": 123580,
+      "en": "After decades of space travel, low Earth orbit is a junkyard of spent boosters, broken satellites and millions of pieces of shrapnel from missile tests and explosions.",
+      "zh": "经过几十年的太空旅行，近地轨道已成为由废弃助推器、损坏的卫星以及导弹试验和爆炸产生的数百万碎片组成的垃圾场。",
+      "note": "junkyard 为太空垃圾比喻；原片描述碎片历史来源，不是武器操作。",
       "vocabs": [
         {
-          "word": "depends on altitude, shape",
-          "meaning": "取决于高度、形状等因素",
-          "example": "The result depends on altitude, shape and local conditions."
+          "word": "junkyard",
+          "meaning": "垃圾场",
+          "example": "The old car was taken to a junkyard."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 90000,
-      "endMs": 94000,
-      "en": "Some objects can stay long enough to threaten later missions.",
-      "zh": "有些物体会留得足够久，对后续任务构成威胁。",
-      "note": "enough 放在 long 后，再用 to 引出可能产生的结果。",
+      "startMs": 124180,
+      "endMs": 130740,
+      "en": "Right now, we know of around 2,600 defunct satellites, 10,000 objects bigger than a monitor,",
+      "zh": "当时我们已知大约有两千六百颗失效卫星、一万个比显示器更大的物体，",
+      "note": "defunct 指不再运行；所有数量均为原片当年的统计口径。",
       "vocabs": [
         {
-          "word": "stay long enough to",
-          "meaning": "停留得足够久，以至于……",
-          "example": "The guests may stay long enough to see the lights."
+          "word": "defunct",
+          "meaning": "失效的；不再运行的",
+          "example": "The company is now defunct."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 94000,
-      "endMs": 99000,
-      "en": "Many launch vehicles have several stages.",
-      "zh": "许多运载火箭由多个级段组成。",
-      "note": "stage 在航天语境中可指火箭级段，不仅是过程的时间阶段。",
+      "startMs": 131220,
+      "endMs": 139900,
+      "en": "20,000 as large as an apple, 500,000 pieces the size of a marble, and at least 100 million parts so small they can't be tracked.",
+      "zh": "两万个苹果大小的物体、五十万块弹珠大小的碎片，以及至少一亿块小到无法追踪的碎片。",
+      "note": "列举分级尺寸；数值是原片历史估计，而非实时轨道目录。",
       "vocabs": [
         {
-          "word": "have several stages",
-          "meaning": "有几个级段",
-          "example": "Some launch vehicles have several stages."
+          "word": "tracked",
+          "meaning": "被追踪的",
+          "example": "The packages are tracked during shipping."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 99000,
-      "endMs": 104000,
-      "en": "A spent stage can separate when it is no longer needed.",
-      "zh": "某一级段用完、不再需要时，可以和飞行器分离。",
-      "note": "spent 此处指已经完成用途的；can 表可能采用的设计方式，不表示每个级段都如此。",
+      "startMs": 140560,
+      "endMs": 148760,
+      "en": "This debris is moving at speeds of up to 30,000 kilometers per hour, circling Earth on criss-crossing orbits multiple times a day.",
+      "zh": "这些碎片的移动速度高达每小时三万公里，每天在交错的轨道上绕地球数次。",
+      "note": "criss-crossing 指交错；速度为轨道碎片的科普量级。",
       "vocabs": [
         {
-          "word": "A spent stage",
-          "meaning": "一个用完的级段",
-          "example": "The exhibit labels the object “A spent stage.”"
+          "word": "debris",
+          "meaning": "碎片；残骸",
+          "example": "Debris covered the old path."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 104000,
-      "endMs": 108000,
-      "en": "Some stages re-enter the atmosphere or come down as planned.",
-      "zh": "有些级段会重新进入大气层，或按计划落下。",
-      "note": "re- 表“再一次”；re-enter 可直接接所进入的范围。",
+      "startMs": 149420,
+      "endMs": 155760,
+      "en": "Orbital speeds are so fast that being hit by debris the size of a pea is like being shot by a plasma gun.",
+      "zh": "轨道速度如此之快，被豌豆大小的碎片击中，就好像被等离子枪击中一样。",
+      "note": "plasma gun 是夸张的科幻比喻，指高速碰撞危害，不是实际武器。",
       "vocabs": [
         {
-          "word": "re-enter the atmosphere",
-          "meaning": "重新进入大气层",
-          "example": "The model shows an object beginning to re-enter the atmosphere."
+          "word": "orbital",
+          "meaning": "轨道的",
+          "example": "The report describes orbital motion."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 108000,
-      "endMs": 113000,
-      "en": "Others are left in orbit and can become debris if they are not removed safely.",
-      "zh": "另一些会留在轨道上；如果未得到安全清除，就可能变成碎片。",
-      "note": "are left 是被动，重在描述留下的状态；if 明确后果不是必然。",
+      "startMs": 156200,
+      "endMs": 161340,
+      "en": "On impact, the debris vaporizes, releasing enough energy to punch holes straight through solid metal.",
+      "zh": "发生碰撞时，碎片会汽化，释放出足以在坚实金属上打出贯穿孔洞的能量。",
+      "note": "on impact 表示发生碰撞时，描述航天器碎片危险的物理后果。",
       "vocabs": [
         {
-          "word": "are left in orbit",
-          "meaning": "被留在轨道上",
-          "example": "The diagram identifies which objects are left in orbit."
+          "word": "vaporizes",
+          "meaning": "汽化",
+          "example": "Water vaporizes when heated."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 113000,
-      "endMs": 118000,
-      "en": "Decades of activity have left behind spent stages,",
-      "zh": "几十年来的航天活动留下了废弃级段，",
-      "note": "decades of 指活动持续了数十年；清单延续到下一条。",
+      "startMs": 162060,
+      "endMs": 166820,
+      "en": "So we've covered the space around our planet with millions of deadly pieces of destruction.",
+      "zh": "因此，我们已经让地球周围的太空布满数百万块危险碎片。",
+      "note": "pieces of destruction 是强调碎片危害的修辞。",
       "vocabs": [
         {
-          "word": "Decades of activity",
-          "meaning": "几十年的活动",
-          "example": "Decades of activity left the community with a large archive."
+          "word": "covered",
+          "meaning": "覆盖；布满",
+          "example": "Snow covered the ground."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 118000,
-      "endMs": 124000,
-      "en": "defunct satellites and fragments from collisions, break-ups and other events.",
-      "zh": "还有失效卫星，以及碰撞、解体和其他事件产生的碎片。",
-      "note": "defunct 表已不再运作；fragments 与 satellites 是不同类别的物体。",
+      "startMs": 167220,
+      "endMs": 172200,
+      "en": "And we also put a trillion-dollar global infrastructure network right in the danger zone.",
+      "zh": "而且我们还把一个价值万亿美元的全球基础设施网络放在危险区域中。",
+      "note": "trillion-dollar 为复合形容词；金额是原片规模估计。",
       "vocabs": [
         {
-          "word": "defunct satellites",
-          "meaning": "失效卫星",
-          "example": "The catalog distinguishes defunct satellites from working spacecraft."
+          "word": "danger zone",
+          "meaning": "危险区域",
+          "example": "The map identifies a danger zone."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 124000,
-      "endMs": 128000,
-      "en": "[Data update] On 17 November 2026, ESA listed about 47,620 regularly tracked space objects around Earth.",
-      "zh": "【数据更新】截至 2026 年 11 月 17 日，欧洲航天局列出的地球周围常规跟踪物体约有 47,620 个。",
-      "note": "regularly tracked 说的是跟踪目录的口径；数字是 ESA 当日快照，不是只数碎片。",
+      "startMs": 172200,
+      "endMs": 176080,
+      "en": "It performs critical duties essential to the modern world,",
+      "zh": "它承担着对现代世界必不可少的关键职责，",
+      "note": "essential to 意为对某事必不可少。",
       "vocabs": [
         {
-          "word": "regularly tracked space objects",
-          "meaning": "定期跟踪的空间物体",
-          "example": "The chart reports regularly tracked space objects on a specified date."
+          "word": "critical duties",
+          "meaning": "关键职责",
+          "example": "The team performs critical duties."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 128000,
-      "endMs": 133000,
-      "en": "That catalogue includes working spacecraft as well as debris.",
-      "zh": "这份目录同时包括仍在工作的航天器和碎片。",
-      "note": "working 作前置修饰表示仍在运行；as well as 补充第二类对象。",
+      "startMs": 176500,
+      "endMs": 186780,
+      "en": "global communication, GPS and navigation, collecting weather data, looking out for asteroids, and all manner of scientific discoveries.",
+      "zh": "包括全球通信、GPS 和导航、收集气象数据、监测小行星，以及各种科学发现。",
+      "note": "all manner of 表示多种多样。",
       "vocabs": [
         {
-          "word": "working spacecraft as well as debris",
-          "meaning": "在工作的航天器以及碎片",
-          "example": "The catalog includes working spacecraft as well as debris."
+          "word": "asteroids",
+          "meaning": "小行星",
+          "example": "Astronomers observe asteroids."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 133000,
-      "endMs": 140000,
-      "en": "Models estimate roughly 1.5 million debris objects between 1 and 10 centimetres; many small objects are not routinely tracked.",
-      "zh": "模型估计，尺寸在 1 至 10 厘米之间的碎片约有 150 万个；许多小物体并不在常规跟踪范围内。",
-      "note": "between ... and ... 划定尺寸区间；150 万是这一区间的模型估计，不等于已跟踪数量。",
+      "startMs": 187540,
+      "endMs": 191140,
+      "en": "Things we would miss very much if they suddenly went away.",
+      "zh": "如果这些事物突然消失，我们会非常怀念它们。",
+      "note": "would...if... 表示假设。",
       "vocabs": [
         {
-          "word": "between 1 and 10 centimetres",
-          "meaning": "介于一到十厘米之间",
-          "example": "The collection includes samples between 1 and 10 centimetres."
+          "word": "went away",
+          "meaning": "消失；离去",
+          "example": "The clouds went away."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 140000,
-      "endMs": 145000,
-      "en": "Objects in low Earth orbit often move at several kilometres per second,",
-      "zh": "低地球轨道上的物体，速度往往达到每秒几公里，",
-      "note": "per second 表每秒；这是单个物体的速度量级，不是任意两个物体的相对速度。",
+      "startMs": 191800,
+      "endMs": 198620,
+      "en": "If just one pea-sized bullet hits one of our 1,100 working satellites, it will be destroyed instantly.",
+      "zh": "如果仅有一块豌豆大小的高速碎片击中我们当时一千一百颗在用卫星中的一颗，该卫星就会瞬间被毁。",
+      "note": "bullet 是碎片比喻；数量与描述为原片风险情景，不是当前在轨统计或攻击参数。",
       "vocabs": [
         {
-          "word": "several kilometres per second",
-          "meaning": "每秒数公里",
-          "example": "The model shows objects moving at several kilometres per second."
+          "word": "instantly",
+          "meaning": "瞬间",
+          "example": "The screen lit up instantly."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 145000,
-      "endMs": 149000,
-      "en": "and the relative speed of two objects depends on how their orbits meet.",
-      "zh": "而两个物体的相对速度，要看它们的轨道怎样相遇。",
-      "note": "relative 强调彼此相比；how their orbits meet 是取决因素，不保证轨道一定相撞。",
+      "startMs": 198900,
+      "endMs": 203000,
+      "en": "Three or four satellites are already being destroyed this way every year.",
+      "zh": "当时，每年已有三四颗卫星因此被毁。",
+      "note": "现在进行时被动结构；属原片历史说法。",
       "vocabs": [
         {
-          "word": "the relative speed of two objects",
-          "meaning": "两个物体的相对速度",
-          "example": "The class compared the relative speed of two objects."
+          "word": "this way",
+          "meaning": "以这种方式",
+          "example": "This way, we save space."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 149000,
-      "endMs": 155000,
-      "en": "At those speeds, even a small piece of debris can damage a spacecraft.",
-      "zh": "在这种速度下，即使一小块碎片也可能损坏航天器。",
-      "note": "even 强调小碎片也可能造成问题；debris 通常不可数，单块用 a piece of。",
+      "startMs": 203900,
+      "endMs": 210980,
+      "en": "As the number of satellites and the amount of junk in orbit is expected to grow tenfold in the next decade, we're approaching a tipping point.",
+      "zh": "当时预计未来十年在轨卫星数量和碎片量将增长至十倍，我们正在接近一个临界点。",
+      "note": "tipping point 指系统状态可能发生重大改变的阈值；是视频发表时预测。",
       "vocabs": [
         {
-          "word": "even a small piece of debris",
-          "meaning": "即使是一小块碎片",
-          "example": "Even a small piece of debris can obstruct the opening."
+          "word": "tenfold",
+          "meaning": "十倍",
+          "example": "The number increased tenfold."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 155000,
-      "endMs": 160360,
-      "en": "A high-speed impact deposits energy very quickly",
-      "zh": "高速撞击会在极短时间内传递能量，",
-      "note": "deposit 在物理语境中可指把能量传递到某处，不是存钱。",
+      "startMs": 211780,
+      "endMs": 214840,
+      "en": "But the worst thing in space is not tiny pieces of junk.",
+      "zh": "但太空中最糟糕的并非这些小碎片本身。",
+      "note": "not 强调真正关切在后文的连锁碰撞。",
       "vocabs": [
         {
-          "word": "deposits energy very quickly",
-          "meaning": "很快把能量传给受撞击物",
-          "example": "The animation shows how the impact deposits energy very quickly."
+          "word": "junk",
+          "meaning": "废弃物",
+          "example": "The drawer was full of junk."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 160360,
-      "endMs": 165640,
-      "en": "and can perforate or seriously damage spacecraft materials.",
-      "zh": "可能击穿航天器材料，或使其严重受损。",
-      "note": "seriously 修饰动词 damage，强调损坏程度；can 表示可能，而非每次结果都一样。",
+      "startMs": 215280,
+      "endMs": 221200,
+      "en": "The worst thing would be an unstoppable chain reaction that turns a lot of non-junk things into junk.",
+      "zh": "最糟糕的情况是出现不可阻止的连锁反应，将许多原本不是垃圾的物体变成垃圾。",
+      "note": "chain reaction 指一个事件引发后续事件；此处是轨道环境风险。",
       "vocabs": [
         {
-          "word": "seriously damage spacecraft materials",
-          "meaning": "严重损坏航天器材料",
-          "example": "The exhibit explains why debris can seriously damage spacecraft materials."
+          "word": "chain reaction",
+          "meaning": "连锁反应",
+          "example": "The change started a chain reaction."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 165640,
-      "endMs": 170919,
-      "en": "We also depend on satellites that operate alongside this debris.",
-      "zh": "而我们也依赖那些和碎片同处轨道环境的卫星。",
-      "note": "alongside 在这里表示共存，不是说两者必须并排移动。",
+      "startMs": 221900,
+      "endMs": 225380,
+      "en": "For example, if two satellites hit each other in just the right way.",
+      "zh": "例如，两颗卫星恰好以某种方式彼此相撞。",
+      "note": "for example 引出意外碰撞情景。",
       "vocabs": [
         {
-          "word": "operate alongside this debris",
-          "meaning": "和这些碎片同处一个环境运行",
-          "example": "The article describes satellites that operate alongside this debris."
+          "word": "hit each other",
+          "meaning": "彼此碰撞",
+          "example": "The two objects hit each other."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 170919,
-      "endMs": 176359,
-      "en": "They provide services that are important to everyday life.",
-      "zh": "这些卫星提供的服务，对日常生活很重要。",
-      "note": "everyday 是形容词，意为日常的；every day 则是“每天”。",
+      "startMs": 225920,
+      "endMs": 232120,
+      "en": "If satellites collide, they don't stop and fall out of the sky. It's more of a splash than a crash.",
+      "zh": "如果卫星发生碰撞，它们不会停下来从天上掉下去。那更像一次水花飞溅，而不是单纯撞击。",
+      "note": "more of A than B 对比两种概念；飞溅用来比喻碎片扩散。",
       "vocabs": [
         {
-          "word": "important to everyday life",
-          "meaning": "对日常生活很重要",
-          "example": "Clean water is important to everyday life."
+          "word": "collide",
+          "meaning": "碰撞",
+          "example": "The two particles may collide."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 176359,
-      "endMs": 183160,
-      "en": "Those include communication, navigation, weather forecasting and",
-      "zh": "这些服务包括通信、导航、天气预报，",
-      "note": "forecasting 指作出预报的活动；也可以用 forecast 指某一份预报。",
+      "startMs": 232980,
+      "endMs": 244240,
+      "en": "Orbital speeds are so fast, solid pieces spray right through each other, transforming the two satellites into clouds of thousands of little things, still fast enough to destroy more satellites.",
+      "zh": "轨道速度如此之快，固体部件会穿过彼此向四周飞散，把两颗卫星化为由数千个小碎片组成的云团，这些碎片仍有足够高的速度对其他卫星造成破坏。",
+      "note": "transform A into B 表示把 A 转化成 B；描述偶发碰撞后碎片形成的自然风险。",
       "vocabs": [
         {
-          "word": "weather forecasting",
-          "meaning": "天气预报",
-          "example": "The station collects data for weather forecasting."
+          "word": "transforming",
+          "meaning": "转变；转化",
+          "example": "The process is transforming the material."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 183160,
-      "endMs": 190359,
-      "en": "many kinds of scientific observations.",
-      "zh": "以及许多种科学观测。",
-      "note": "many kinds of 强调类别很多；这一条继续列举前面说的卫星服务。",
+      "startMs": 245000,
+      "endMs": 251060,
+      "en": "This could trigger the slowest and most destructive sort of domino effect, a collision cascade.",
+      "zh": "这可能触发一种缓慢而极具破坏性的多米诺效应，也就是碰撞级联。",
+      "note": "cascade 表示相互触发的连锁过程，即轨道碎片累积的概念。",
       "vocabs": [
         {
-          "word": "many kinds of scientific observations",
-          "meaning": "许多种科学观测",
-          "example": "The archive contains many kinds of scientific observations."
+          "word": "collision cascade",
+          "meaning": "碰撞级联",
+          "example": "A collision cascade is an orbital debris risk."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 190359,
-      "endMs": 197399,
-      "en": "A small fragment can cause severe damage,",
-      "zh": "一小块碎片就可能造成严重损伤，",
-      "note": "damage 作名词通常不可数；severe 强调严重程度。",
+      "startMs": 251940,
+      "endMs": 255680,
+      "en": "Like a shotgun spray, each collision creates more bullets.",
+      "zh": "就像散射的霰弹一样，每次碰撞都会产生更多高速碎片。",
+      "note": "shotgun spray 和 bullets 只是对扩散碎片的修辞比喻，不是现实武器描述。",
       "vocabs": [
         {
-          "word": "can cause severe damage",
-          "meaning": "可能造成严重损伤",
-          "example": "A small roof leak can cause severe damage if it goes unnoticed."
+          "word": "collision",
+          "meaning": "碰撞",
+          "example": "The collision caused damage."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 197399,
-      "endMs": 202840,
-      "en": "but whether a particular satellite fails depends on the impact and the spacecraft.",
-      "zh": "但某一颗卫星是否会因此失效，取决于撞击情况和航天器本身。",
-      "note": "depend on 引出影响结果的因素，并非只看其中一个。",
+      "startMs": 255980,
+      "endMs": 263420,
+      "en": "What was once a single tiny target, very unlikely to hit anything, becomes a wall of destruction, hungry to make more.",
+      "zh": "曾经只是一小块不太可能撞到任何东西的物体，如今成为具有巨大破坏性的碎片区域，并可能继续产生更多碎片。",
+      "note": "what was once ... 为主语从句；hungry 为拟人化修辞。",
       "vocabs": [
         {
-          "word": "depends on the impact and the spacecraft",
-          "meaning": "取决于撞击和航天器本身",
-          "example": "The outcome in the model depends on the impact and the spacecraft."
+          "word": "unlikely",
+          "meaning": "不太可能的",
+          "example": "Rain is unlikely today."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 203640,
-      "endMs": 208280,
-      "en": "As space activity grows, the number and distribution of objects in orbit change,",
-      "zh": "随着太空活动增多，轨道上物体的数量和分布也会变化，",
-      "note": "number 说有多少，distribution 说怎样分布；两项都可随时间改变。",
+      "startMs": 264380,
+      "endMs": 271740,
+      "en": "As more and more satellites are destroyed, the destruction accelerates exponentially, eventually destroying everything parked in orbit.",
+      "zh": "随着越来越多卫星被毁，破坏过程呈指数加速，最终可能损毁停留在轨道上的全部物体。",
+      "note": "exponentially 指成倍增长；原片为最坏情景而非确定预报。",
       "vocabs": [
         {
-          "word": "the number and distribution",
-          "meaning": "数量与分布",
-          "example": "The report compares the number and distribution of trees across the city."
+          "word": "exponentially",
+          "meaning": "呈指数地",
+          "example": "The amount grew exponentially in the model."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 208280,
-      "endMs": 213960,
-      "en": "making effective tracking and planning more important.",
-      "zh": "因此，更有效的追踪和规划变得更加重要。",
-      "note": "两个动名词并列：一项是掌握物体情况，另一项是据此作安排。",
+      "startMs": 272860,
+      "endMs": 276840,
+      "en": "But space is very empty, so the first few collisions may take a long time.",
+      "zh": "但太空非常空旷，所以最初几次碰撞可能需要很长时间才会发生。",
+      "note": "may 保留不确定性。",
       "vocabs": [
         {
-          "word": "effective tracking and planning",
-          "meaning": "有效的追踪与规划",
-          "example": "The project needed effective tracking and planning."
+          "word": "a long time",
+          "meaning": "很长时间",
+          "example": "It took a long time to finish."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 213960,
-      "endMs": 219240,
-      "en": "A major long-term concern is that new collisions could generate more debris.",
-      "zh": "长期来看，一个重要担忧是新的碰撞可能产生更多碎片。",
-      "note": "long-term 是带连字符的前置定语；concern 指需要关注的潜在问题。",
+      "startMs": 277620,
+      "endMs": 280260,
+      "en": "By the time we realize what's happening, it's too late.",
+      "zh": "等我们意识到发生什么时，就已经太晚了。",
+      "note": "by the time 表示到……时候。",
       "vocabs": [
         {
-          "word": "A major long-term concern",
-          "meaning": "一个重要的长期担忧",
-          "example": "A major long-term concern is the rising cost of repairs."
+          "word": "by the time",
+          "meaning": "到……时候",
+          "example": "By the time we arrived, the shop was closed."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 219240,
-      "endMs": 225319,
-      "en": "A collision between two large objects can be a source of many fragments.",
-      "zh": "两个大型物体相撞，就有可能产生许多碎片。",
-      "note": "source of 表示产出的来源；can 不是说每次都产生同样多的碎片。",
+      "startMs": 280960,
+      "endMs": 284240,
+      "en": "One year, one satellite is destroyed, and that's no big deal.",
+      "zh": "某一年，一颗卫星被毁，似乎不算大事。",
+      "note": "举出假设逐年碰撞序列，不是实际事故统计。",
       "vocabs": [
         {
-          "word": "a source of many fragments",
-          "meaning": "许多碎片的来源",
-          "example": "In the model, a damaged panel was a source of many fragments."
+          "word": "no big deal",
+          "meaning": "没什么大不了",
+          "example": "A short delay is no big deal."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 226120,
-      "endMs": 231480,
-      "en": "After an orbital collision, the objects do not necessarily fall back to Earth.",
-      "zh": "发生轨道碰撞后，这些物体不一定会坠回地球。",
-      "note": "not necessarily 是“不一定”，也不能反过来理解为一定不会。",
+      "startMs": 284900,
+      "endMs": 290280,
+      "en": "The next year, five. The year after, fifty. Until there's nothing left.",
+      "zh": "下一年，五颗。再下一年，五十颗。直到什么都不剩。",
+      "note": "省略重复成分的递进列举，原片为假想风险模型。",
       "vocabs": [
         {
-          "word": "do not necessarily fall back to Earth",
-          "meaning": "不一定会落回地球",
-          "example": "The film notes that these objects do not necessarily fall back to Earth."
+          "word": "the year after",
+          "meaning": "再下一年",
+          "example": "We moved the year after."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 231480,
-      "endMs": 237640,
-      "en": "The fragments can continue moving around Earth at high speed",
-      "zh": "碎片可能继续高速绕地球运动，",
-      "note": "continue 后接动名词表示同一过程接着进行；around 指环绕。",
+      "startMs": 290920,
+      "endMs": 296540,
+      "en": "The situation in orbit is rapidly worsening, and we may already be past the point of no return.",
+      "zh": "轨道环境正在迅速恶化，我们可能已经越过了无法挽回的临界点。",
+      "note": "point of no return 为不可逆转点；原片风险判断需结合当时模型。",
       "vocabs": [
         {
-          "word": "continue moving around Earth",
-          "meaning": "继续绕地球运动",
-          "example": "The animation shows how the fragments continue moving around Earth."
+          "word": "point of no return",
+          "meaning": "不可挽回的临界点",
+          "example": "The story reaches a point of no return."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 237640,
-      "endMs": 242760,
-      "en": "on a range of new orbits.",
-      "zh": "进入一系列不同的新轨道。",
-      "note": "a range of 表示许多不同情况，并非所有碎片都沿同一条轨道。",
+      "startMs": 297320,
+      "endMs": 302620,
+      "en": "Within ten years, space around Earth may no longer be viable for long-term satellites or rockets.",
+      "zh": "在当时预估的十年内，地球周围太空可能将不再适合卫星或火箭的长期运行。",
+      "note": "may 表示可能性；十年从原视频发表时算起，并非当前核验结论。",
       "vocabs": [
         {
-          "word": "on a range of new orbits",
-          "meaning": "在多条不同的新轨道上",
-          "example": "The diagram shows debris on a range of new orbits."
+          "word": "viable",
+          "meaning": "可行的；适合持续运行的",
+          "example": "The solution is viable."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 242760,
-      "endMs": 249640,
-      "en": "Some fragments can strike other satellites or debris objects, creating more fragments.",
-      "zh": "其中一些碎片还可能撞上其他卫星或轨道碎片，产生更多碎片。",
-      "note": "分词短语补充碰撞的后果；some 限定不是每块碎片都会发生后续碰撞。",
+      "startMs": 303180,
+      "endMs": 305860,
+      "en": "The worst-case scenario is horrifying.",
+      "zh": "最坏情况令人恐惧。",
+      "note": "worst-case scenario 指极端假设。",
       "vocabs": [
         {
-          "word": "creating more fragments",
-          "meaning": "产生更多碎片",
-          "example": "The plate cracked along a second line, creating more fragments."
+          "word": "worst-case scenario",
+          "meaning": "最坏情况",
+          "example": "We considered the worst-case scenario."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 249640,
-      "endMs": 256840,
-      "en": "That feedback is called a collision cascade, or the Kessler syndrome.",
-      "zh": "这种反馈叫作碰撞级联，也称凯斯勒综合征。",
-      "note": "cascade 原指层层下落，这里比喻一轮碰撞产生的碎片又可能促成后续碰撞。",
+      "startMs": 306260,
+      "endMs": 313700,
+      "en": "A debris field made of hundreds of millions of pieces, many too small to track, moving at 30,000 kilometers per hour.",
+      "zh": "一个由数亿块碎片组成的碎片区域，其中许多小到无法追踪，以每小时三万公里的速度运动。",
+      "note": "made of 和 moving 描述风险情景；不是现实攻击安排。",
       "vocabs": [
         {
-          "word": "a collision cascade",
-          "meaning": "碰撞级联",
-          "example": "The chapter explains how a collision cascade could develop."
+          "word": "debris field",
+          "meaning": "碎片区域",
+          "example": "The agency studies the debris field."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 256840,
-      "endMs": 262200,
-      "en": "One large object can become many smaller potential collision hazards.",
-      "zh": "单个大型物体，可能变成许多较小的潜在碰撞源。",
-      "note": "potential 表示可能造成风险，不意味着这些小物体都会撞上航天器。",
+      "startMs": 314000,
+      "endMs": 319920,
+      "en": "It would effectively create a deadly barrier around Earth, possibly too dangerous to cross.",
+      "zh": "它实际上会在地球周围形成危险屏障，可能危险到无法穿越。",
+      "note": "would 表示假想结果，possibly 表示不确定性。",
       "vocabs": [
         {
-          "word": "potential collision hazards",
-          "meaning": "潜在碰撞危险源",
-          "example": "The diagram marks several potential collision hazards."
+          "word": "barrier",
+          "meaning": "屏障",
+          "example": "The fence forms a barrier."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 262200,
-      "endMs": 268040,
-      "en": "In crowded orbital regions, repeated collisions could sustain",
-      "zh": "在拥挤的轨道区域，反复碰撞可能让",
-      "note": "crowded 形容物体相对集中；这一条的结果还要接下文。",
+      "startMs": 320680,
+      "endMs": 326500,
+      "en": "Dreams of moon bases, Mars colonies or space travel at all may be set back centuries.",
+      "zh": "月球基地、火星殖民地，甚至任何形式的太空旅行梦想，都可能因此延后数百年。",
+      "note": "be set back 表示遭到延误；为原片极端预测。",
       "vocabs": [
         {
-          "word": "In crowded orbital regions",
-          "meaning": "在拥挤的轨道区域",
-          "example": "In crowded orbital regions, long-term trends can be harder to predict."
+          "word": "set back",
+          "meaning": "使延后",
+          "example": "Bad weather can set back progress."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 268040,
-      "endMs": 274200,
-      "en": "or increase the debris population over time.",
-      "zh": "碎片总量长期维持在一定水平，甚至逐渐增加。",
-      "note": "population 在此指同一区域内轨道碎片的总体数量，不是人口。",
+      "startMs": 327420,
+      "endMs": 333740,
+      "en": "And the loss of our space infrastructure would send some of the technology we rely on daily back to the 1970s.",
+      "zh": "失去太空基础设施还可能使我们每日依赖的一些技术退回到二十世纪七十年代的水平。",
+      "note": "send ... back to 是技术倒退的比喻。",
       "vocabs": [
         {
-          "word": "the debris population over time",
-          "meaning": "碎片数量随时间的变化",
-          "example": "The researchers studied the debris population over time."
+          "word": "rely on",
+          "meaning": "依赖",
+          "example": "We rely on public transport."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 274200,
-      "endMs": 279400,
-      "en": "The rates depend on altitude, traffic, and how long the fragments remain in orbit.",
-      "zh": "这种变化有多快，要看高度、轨道活动有多频繁，以及碎片能在轨道上留多久。",
-      "note": "how long 在间接问句中用陈述语序；remain in orbit 强调还留在轨道上。",
+      "startMs": 334360,
+      "endMs": 337140,
+      "en": "But it might not be too late to clean up our mess.",
+      "zh": "不过，现在清理我们制造的麻烦或许还不算太迟。",
+      "note": "might 表示仍然存在可能性。",
       "vocabs": [
         {
-          "word": "how long the fragments remain in orbit",
-          "meaning": "碎片在轨道上会留多久",
-          "example": "The exhibit asks how long the fragments remain in orbit."
+          "word": "clean up",
+          "meaning": "清理",
+          "example": "We need to clean up the room."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 279400,
-      "endMs": 285159,
-      "en": "The examples in this film illustrate a possible feedback,",
-      "zh": "影片里的例子展示的是一种可能的反馈过程，",
-      "note": "illustrate 说明是在举例解释；possible 划清假想过程与已确定结果的区别。",
+      "startMs": 337440,
+      "endMs": 344480,
+      "en": "While the space industry has become better at avoiding space junk, it's still growing fast and occasional weapon tests don't help.",
+      "zh": "虽然航天工业更善于减少太空垃圾，但垃圾仍在快速增长，偶尔发生的武器试验也无济于事。",
+      "note": "don't help 强调不利因素；原片没有提供武器试验方法。",
       "vocabs": [
         {
-          "word": "illustrate a possible feedback",
-          "meaning": "展示一种可能的反馈",
-          "example": "The diagrams illustrate a possible feedback."
+          "word": "occasional",
+          "meaning": "偶尔的",
+          "example": "There are occasional showers in spring."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 285159,
-      "endMs": 293240,
-      "en": "not a forecast of how many satellites will be damaged in any particular year.",
-      "zh": "并不是在预测哪一年会有多少颗卫星受损。",
-      "note": "particular 表示某一个特定的；not a forecast 排除了把例子当年度预测的解读。",
+      "startMs": 345040,
+      "endMs": 354560,
+      "en": "So there have been a couple of wild but also serious suggestions about how to quickly remove as much deadly space junk as possible without creating more in the process.",
+      "zh": "因此出现了一些听起来大胆却很认真的建议，设想怎样尽可能多地快速清除危险太空垃圾，同时避免产生更多垃圾。",
+      "note": "without...in the process 表示同时避免额外后果；目的为轨道环境治理。",
       "vocabs": [
         {
-          "word": "in any particular year",
-          "meaning": "在任何一个具体年份",
-          "example": "Membership may vary in any particular year."
+          "word": "suggestions",
+          "meaning": "建议；构想",
+          "example": "They discussed several suggestions."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 293240,
-      "endMs": 298359,
-      "en": "High collision risk can make some orbital regions harder to use.",
-      "zh": "碰撞风险高，可能使某些轨道区域更难利用。",
-      "note": "harder 是比较级，只说难度增加，不等于已经无法使用。",
+      "startMs": 355320,
+      "endMs": 363620,
+      "en": "Lots of ideas are being thrown around, and some of the most seriously considered involve capture and return missions, which are being tested now.",
+      "zh": "人们提出了许多构想，其中一些比较认真考虑的方案涉及捕获和返回任务，当时正在进行试验。",
+      "note": "being thrown around 表示提出讨论；视频介绍当时民用碎片治理研究构想。",
       "vocabs": [
         {
-          "word": "harder to use",
-          "meaning": "更难利用",
-          "example": "The old entrance is harder to use after heavy rain."
+          "word": "capture and return",
+          "meaning": "捕获与返回",
+          "example": "The mission study considered capture and return."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 298359,
-      "endMs": 302599,
-      "en": "That does not mean that all spaceflight will become impossible by a fixed date.",
-      "zh": "但这并不意味着到了某个指定日期，所有航天飞行都会变得不可能。",
-      "note": "by 表示以该日期为界；这里否定的是一个适用于所有航天活动的统一期限。",
+      "startMs": 364240,
+      "endMs": 373400,
+      "en": "One method involves meeting a piece of junk in orbit with a small satellite loaded with a net. Once caught, a small rocket could be used to bring it down towards Earth.",
+      "zh": "一种方案是使用携带网具的小型卫星在轨道上与垃圾会合。一旦捕获，便可以利用小型火箭使垃圾向地球方向返回。",
+      "note": "原片为民用空间垃圾清理的概念性介绍，未给出设计或实际任务操作。",
       "vocabs": [
         {
-          "word": "by a fixed date",
-          "meaning": "到某个指定日期为止",
-          "example": "We were not asked to finish the work by a fixed date."
+          "word": "loaded with",
+          "meaning": "装载着",
+          "example": "The truck was loaded with boxes."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 303319,
-      "endMs": 309400,
-      "en": "A severe scenario would leave many more fragments in orbit,",
-      "zh": "在严重的情景下，轨道上会留下多得多的碎片，",
-      "note": "many 加强 more；would 表示该结果属于假想的严重情景。",
+      "startMs": 374400,
+      "endMs": 385920,
+      "en": "Targets too large for a net might be instead caught with a harpoon on a tether. Instead of firing a rocket, the cleaner would deploy a large sail to produce atmospheric drag and accelerate orbital decay.",
+      "zh": "对于大到无法被网具捕获的碎片，可能改用带系绳的捕捞叉捕获。清理装置不发射火箭，而是展开大帆，通过大气阻力加快轨道衰减。",
+      "note": "orbital decay 为轨道衰减；这里只是原片公共民用垃圾治理设想，不是装置建造方法。",
       "vocabs": [
         {
-          "word": "many more fragments",
-          "meaning": "多得多的碎片",
-          "example": "The second box contained many more fragments than the first."
+          "word": "orbital decay",
+          "meaning": "轨道衰减",
+          "example": "Orbital decay affects objects in low orbit."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 309400,
-      "endMs": 309800,
-      "en": "including some that are difficult to track.",
-      "zh": "其中有一些很难追踪。",
-      "note": "difficult 后接不定式说明难在哪里；including 表示这是上一条数量中的一部分。",
+      "startMs": 386140,
+      "endMs": 390240,
+      "en": "And there are lots of other wild sci-fi sounding proposals too.",
+      "zh": "此外还有许多听起来像科幻作品一样大胆的提案。",
+      "note": "sci-fi 是 science fiction 的缩写。",
       "vocabs": [
         {
-          "word": "difficult to track",
-          "meaning": "难以追踪",
-          "example": "The small sensors can be difficult to track on a busy display."
+          "word": "proposals",
+          "meaning": "提案；方案",
+          "example": "The committee reviewed several proposals."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 310000,
-      "endMs": 317160,
-      "en": "Small objects at orbital speeds would add risk in the affected regions.",
-      "zh": "即使是小物体，以轨道速度运动时也会给受影响的区域增加风险。",
-      "note": "at 后接速度；would 表示假设情形下的后果，而非所有轨道上的风险都一样。",
+      "startMs": 390960,
+      "endMs": 393080,
+      "en": "Some might use giant electromagnets.",
+      "zh": "有些方案可能采用巨大的电磁铁。",
+      "note": "might 指设想的技术路线而非确立可用的工程方案。",
       "vocabs": [
         {
-          "word": "at orbital speeds",
-          "meaning": "以轨道速度；在轨道速度下",
-          "example": "The museum animation compares objects moving at orbital speeds."
+          "word": "electromagnets",
+          "meaning": "电磁铁",
+          "example": "Electromagnets use electric current."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 317160,
-      "endMs": 323960,
-      "en": "That could increase the cost or difficulty of some missions,",
-      "zh": "这可能提高某些任务的成本或难度；",
-      "note": "increase 可作及物动词；some missions 限定为受具体条件影响的任务，并非所有任务都会变贵。",
+      "startMs": 393740,
+      "endMs": 403480,
+      "en": "These magnetic tugs work by pushing on the magnetic components inside satellites that they use to stabilize and orientate themselves in Earth's magnetic field.",
+      "zh": "这些磁力拖船通过与卫星内部用于地磁场中稳定和定向的磁性部件相互作用而工作。",
+      "note": "magnetic tugs 为轨道碎片治理概念；作者仅作总体原理描述。",
       "vocabs": [
         {
-          "word": "increase the cost or difficulty",
-          "meaning": "增加成本或难度",
-          "example": "Adding a second venue might increase the cost or difficulty of the event."
+          "word": "magnetic components",
+          "meaning": "磁性部件",
+          "example": "The exhibit shows magnetic components."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 323960,
-      "endMs": 329600,
-      "en": "and disrupting satellite services would affect people on Earth.",
-      "zh": "卫星服务一旦受干扰，地球上的人们也会受到影响。",
-      "note": "动名词短语作主语；这里强调卫星服务受影响所带来的后果，不是在讲如何造成中断。",
+      "startMs": 403900,
+      "endMs": 414940,
+      "en": "These may be safer and more reliable than nets and harpoons because they never have to make contact with the junk they're handling, so there's no risk of accidentally breaking up their target into more junk.",
+      "zh": "它们可能比网具和捕捉钩更安全、更可靠，因为无需接触正在处理的碎片，就不易因接触意外使对象破碎为更多垃圾。",
+      "note": "may 表示未确定的比较；原片没有实际安全性证明。",
       "vocabs": [
         {
-          "word": "disrupting satellite services",
-          "meaning": "干扰卫星服务；使卫星服务中断",
-          "example": "The paper considers the effects of a storm disrupting satellite services."
+          "word": "make contact with",
+          "meaning": "接触",
+          "example": "The two surfaces make contact with each other."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 329600,
-      "endMs": 334960,
-      "en": "How serious the effects would be depends on which orbits and services are affected.",
-      "zh": "影响会有多严重，取决于受到波及的是哪些轨道和服务。",
-      "note": "which 引出间接疑问，用 orbits and services are 的陈述语序；are affected 是被动。",
+      "startMs": 415800,
+      "endMs": 421020,
+      "en": "As for the tiniest bits of junk, lasers might be the key to vaporizing them entirely.",
+      "zh": "至于最微小的太空碎片，激光可能是使其完全汽化的关键。",
+      "note": "as for 引出另一类碎片清理概念；属于原片设想，非实际操作说明。",
       "vocabs": [
         {
-          "word": "which orbits and services are affected",
-          "meaning": "哪些轨道和服务受到影响",
-          "example": "The report explains which orbits and services are affected in the example."
+          "word": "as for",
+          "meaning": "至于",
+          "example": "As for the second question, I have no answer."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 334960,
-      "endMs": 338920,
-      "en": "Debris prevention and removal could help limit this risk.",
-      "zh": "预防新碎片产生并清除现有碎片，都可能有助于限制风险。",
-      "note": "could 表示可能，help 后可接动词原形；limit 是降低或控制，而不是让风险归零。",
+      "startMs": 421780,
+      "endMs": 426460,
+      "en": "Satellites with lasers wouldn't need to visit their targets. They can shoot them from far away.",
+      "zh": "携带激光的卫星不必与待清理碎片会合，可以从远距离照射碎片。",
+      "note": "target 在本段指废弃太空碎片，讨论民用轨道环境治理，并非攻击其他卫星。",
       "vocabs": [
         {
-          "word": "could help limit this risk",
-          "meaning": "可能有助于限制这种风险",
-          "example": "A clearer sign could help limit this risk."
+          "word": "from far away",
+          "meaning": "从远处",
+          "example": "We could see the lighthouse from far away."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 338960,
-      "endMs": 343800,
-      "en": "Better practices include tracking objects, avoiding collisions and planning disposal at the end of a mission.",
-      "zh": "更好的做法包括跟踪轨道物体、避免碰撞，以及预先考虑任务结束后的处置。",
-      "note": "planning 与 tracking、avoiding 并列；disposal 在此泛指合法安全处置，不特指某一种手段。",
+      "startMs": 427280,
+      "endMs": 436420,
+      "en": "Large objects can't exactly be shot down, but lasers can be used to ablate them, or burn tiny amounts of material off the side, to push the junk to a safer orbit.",
+      "zh": "较大的物体并不能简单地被击落，但可以设想利用激光烧蚀，也就是烧掉侧面少量物质，以将碎片推向较安全的轨道。",
+      "note": "ablate 意为烧蚀；原片是未给出工程参数的民用减缓碎片风险概念。",
       "vocabs": [
         {
-          "word": "planning disposal at the end of a mission",
-          "meaning": "为任务结束后的处置做规划",
-          "example": "The lecture includes planning disposal at the end of a mission as a general topic."
+          "word": "ablate",
+          "meaning": "烧蚀；去除表层",
+          "example": "The research discussed how materials ablate."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 343800,
-      "endMs": 349400,
-      "en": "Another idea is to remove selected pieces of debris",
-      "zh": "另一个设想是，清除经选定、获准处理的个别轨道碎片，",
-      "note": "debris 通常不可数，数具体碎片可说 pieces of debris；这里讨论的是获准处置的废弃物。",
+      "startMs": 436420,
+      "endMs": 441820,
+      "en": "Whatever technology we use in the end, we better start doing something soon.",
+      "zh": "不论最终采用何种技术，我们最好尽快开始采取行动。",
+      "note": "whatever 引导让步；讨论国际空间环境治理。",
       "vocabs": [
         {
-          "word": "selected pieces of debris",
-          "meaning": "经过选定的碎片；待处理的指定碎片",
-          "example": "The display contains selected pieces of debris from an old building."
+          "word": "in the end",
+          "meaning": "最终",
+          "example": "In the end, they found a solution."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 349400,
-      "endMs": 354079,
-      "en": "without generating additional fragments.",
-      "zh": "同时不产生更多碎片。",
-      "note": "without 后接动名词；additional 说明目标是在处置现有碎片时避免制造新的碎片。",
+      "startMs": 442140,
+      "endMs": 447100,
+      "en": "Before 100 million bullets become a trillion and the trap is set.",
+      "zh": "在一亿块高速碎片变成一万亿块、陷阱被触发之前。",
+      "note": "bullets 是碎片比喻；数字描述灾难性假想规模。",
       "vocabs": [
         {
-          "word": "without generating additional fragments",
-          "meaning": "不产生额外碎片",
-          "example": "The model was removed without generating additional fragments."
+          "word": "a trillion",
+          "meaning": "一万亿",
+          "example": "A trillion is one followed by twelve zeros."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 354079,
-      "endMs": 359760,
-      "en": "Several cleanup approaches have been proposed.",
-      "zh": "目前已有几种清理思路被提出。",
-      "note": "现在完成时的被动说明已有提案；proposed 与 tested 或 operational 不同，不代表技术已实际部署。",
+      "startMs": 447680,
+      "endMs": 453240,
+      "en": "If we don't act, our adventure in space might end before it's even begun.",
+      "zh": "如果不采取行动，我们的太空冒险或许还没真正开始就会结束。",
+      "note": "might 保留可能性；结尾呼吁减少空间碎片风险。",
       "vocabs": [
         {
-          "word": "have been proposed",
-          "meaning": "已经被提出",
-          "example": "Several designs have been proposed for the new entrance."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 359760,
-      "endMs": 365600,
-      "en": "Some missions have tested parts of the rendezvous and capture process for authorised targets.",
-      "zh": "一些任务已获授权，测试了交会与捕获过程中的部分环节。",
-      "note": "authorised 强调事先获得许可；此处泛指获准处理的民用试验对象，并非任意在轨物体。",
-      "vocabs": [
-        {
-          "word": "for authorised targets",
-          "meaning": "针对经授权的对象",
-          "example": "The policy document limits any trial to procedures for authorised targets."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 365600,
-      "endMs": 370679,
-      "en": "In some concepts a cleanup spacecraft would approach an object that is no longer in use.",
-      "zh": "在某些概念方案中，清理航天器会接近一个已经停用的物体。",
-      "note": "that 引导关系从句；no longer in use 仅表示不再使用，实际处置仍要获授权。",
-      "vocabs": [
-        {
-          "word": "an object that is no longer in use",
-          "meaning": "已经停用的物体",
-          "example": "The display features an object that is no longer in use."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 370679,
-      "endMs": 375400,
-      "en": "The aim would be to remove it from the most crowded orbital region",
-      "zh": "目的在于把它从最拥挤的轨道区域移走，",
-      "note": "crowded 指该处在轨物体比较多；句首 would 表明这是上条方案中的目标。",
-      "vocabs": [
-        {
-          "word": "the most crowded orbital region",
-          "meaning": "最拥挤的轨道区域",
-          "example": "The chart highlights the most crowded orbital region."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 375400,
-      "endMs": 380719,
-      "en": "and arrange safe disposal.",
-      "zh": "并安排安全处置。",
-      "note": "arrange 强调预先安排；safe disposal 描述待满足的目标，不是对某种具体处置结果的保证。",
-      "vocabs": [
-        {
-          "word": "arrange safe disposal",
-          "meaning": "安排安全处置",
-          "example": "The caretaker will arrange safe disposal of the damaged display boards."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 380719,
-      "endMs": 385439,
-      "en": "Atmospheric drag can help some objects re-enter from low orbit,",
-      "zh": "对某些低轨物体来说，大气阻力有助于它们再入大气层，",
-      "note": "drag 这里指空气对物体运动带来的阻力；some objects 说明不是所有低轨物体都会同样再入。",
-      "vocabs": [
-        {
-          "word": "Atmospheric drag",
-          "meaning": "大气阻力",
-          "example": "The lesson introduces atmospheric drag as a general physical effect."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 385439,
-      "endMs": 391519,
-      "en": "but disposal depends on the object and the orbit.",
-      "zh": "但处置方式要视物体和轨道而定。",
-      "note": "depend on 后列出两项条件；这里说明不能用单一方案概括所有轨道物体。",
-      "vocabs": [
-        {
-          "word": "depends on the object and the orbit",
-          "meaning": "取决于物体本身与所在轨道",
-          "example": "The estimate depends on the object and the orbit in the example."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 391519,
-      "endMs": 398319,
-      "en": "Other proposals consider different ways to handle large debris objects.",
-      "zh": "还有一些提案在考虑如何处理大型轨道碎片。",
-      "note": "debris 作名词修饰 objects，说明所讨论的是碎片物体；proposal 不等于经过验证的方案。",
-      "vocabs": [
-        {
-          "word": "large debris objects",
-          "meaning": "大型轨道碎片；大块残骸",
-          "example": "The chart groups large debris objects separately."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 398319,
-      "endMs": 403359,
-      "en": "How well these could work depends on the condition of the object and how it is moving.",
-      "zh": "这些方案的效果如何，取决于物体的状况及其运动状态。",
-      "note": "condition 指保存或当前状态，不是“前置条件”；下一部分 how it is moving 另外说明运动情况。",
-      "vocabs": [
-        {
-          "word": "the condition of the object",
-          "meaning": "该物体的状况",
-          "example": "The conservator recorded the condition of the object before moving it."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 403359,
-      "endMs": 408920,
-      "en": "Any removal method would have to avoid fragmenting the target",
-      "zh": "任何清除方法，都必须避免把待处理物体弄碎，",
-      "note": "avoid 后接动名词；这里强调不能在清理时制造新碎片。",
-      "vocabs": [
-        {
-          "word": "avoid fragmenting",
-          "meaning": "避免使……碎裂",
-          "example": "The workers lifted the clay panel slowly to avoid fragmenting the edges."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 408920,
-      "endMs": 413199,
-      "en": "and would require careful authorisation and coordination.",
-      "zh": "并且需要经过审慎授权和协调。",
-      "note": "authorisation 指获得正式许可，coordination 指各方配合；两者是前提，不是清理技术。",
-      "vocabs": [
-        {
-          "word": "careful authorisation and coordination",
-          "meaning": "审慎的授权与协调",
-          "example": "The public event required careful authorisation and coordination."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 413199,
-      "endMs": 419439,
-      "en": "[Scope note] Researchers are also studying how to deal with small fragments.",
-      "zh": "【范围说明】研究人员也在研究如何处置较小的轨道碎片。",
-      "note": "deal with 泛指应对问题，并未指明具体手段；这里限于获得授权的民用轨道碎片清理。",
-      "vocabs": [
-        {
-          "word": "deal with small fragments",
-          "meaning": "处理细小碎片；应对小碎片问题",
-          "example": "The conservation team discussed how to deal with small fragments of the vase."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 419439,
-      "endMs": 424480,
-      "en": "Many are hard to track,",
-      "zh": "其中不少碎片难以持续跟踪，",
-      "note": "track 指持续掌握位置或动态；hard 描述观测存在困难，不是绝对不可能。",
-      "vocabs": [
-        {
-          "word": "hard to track",
-          "meaning": "难以跟踪；不容易持续追踪",
-          "example": "The paper boat was hard to track in the fog."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 424480,
-      "endMs": 429319,
-      "en": "and techniques for changing their paths are not ready for widespread use.",
-      "zh": "而改变这些碎片运动路径的技术，还没到能广泛应用的阶段。",
-      "note": "ready for 表示已达到能做某事的状态；widespread 强调规模化应用，与提出概念不同。",
-      "vocabs": [
-        {
-          "word": "not ready for widespread use",
-          "meaning": "尚不具备广泛使用的条件",
-          "example": "The new filing system is not ready for widespread use."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 429319,
-      "endMs": 434400,
-      "en": "Precision, safety and the risk to other spacecraft remain important questions.",
-      "zh": "精度、安全，以及对其他航天器造成的风险，都还是重要问题。",
-      "note": "remain 表示这些问题尚未解决；questions 在这里是需要研究或验证的事项。",
-      "vocabs": [
-        {
-          "word": "remain important questions",
-          "meaning": "仍是重要问题",
-          "example": "Cost and accessibility remain important questions."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 434400,
-      "endMs": 439360,
-      "en": "No single technology can solve the whole problem.",
-      "zh": "没有哪一种技术能单独解决整个问题。",
-      "note": "single 强调靠一项手段不够，不等于每项技术都没有作用。",
-      "vocabs": [
-        {
-          "word": "No single technology",
-          "meaning": "没有任何一种单独的技术",
-          "example": "No single technology solved every problem in the trial."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 439360,
-      "endMs": 446199,
-      "en": "Reducing new debris and managing what is already in orbit both matter",
-      "zh": "既要减少新碎片，也要管理已经在轨的碎片，",
-      "note": "what 引出 managing 的宾语；both matter 表示两方面都重要，而非二选一。",
-      "vocabs": [
-        {
-          "word": "managing what is already in orbit",
-          "meaning": "管理已经在轨的物体或碎片",
-          "example": "The seminar distinguishes prevention from managing what is already in orbit."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 446199,
-      "endMs": 453239,
-      "en": "for keeping space usable in the long term.",
-      "zh": "这样才能让太空在长远上继续可用。",
-      "note": "keep + 宾语 + 形容词表示维持状态；in the long term 强调长期目标，并非短期结果保证。",
-      "vocabs": [
-        {
-          "word": "keeping space usable in the long term",
-          "meaning": "让太空在长期内保持可用",
-          "example": "The committee discussed international cooperation for keeping space usable in the long term."
+          "word": "act",
+          "meaning": "采取行动",
+          "example": "We need to act before the deadline."
         }
       ]
     }
