@@ -6,1456 +6,946 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6000,
-      "en": "The Solar System",
-      "zh": "【科学校订版】太阳系",
-      "note": "这是标题式名词短语；Solar 描述与太阳有关，System 指彼此关联的整体。",
+      "startMs": 3420,
+      "endMs": 7840,
+      "en": "The Solar System, Our Home in Space.",
+      "zh": "太阳系，我们在太空中的家园。",
+      "note": "solar system 为太阳系；标题用同位语补充解释。",
       "vocabs": [
         {
-          "word": "The Solar System",
+          "word": "solar system",
           "meaning": "太阳系",
-          "example": "The Solar System is the title of the first panel."
+          "example": "The solar system contains the Sun and its orbiting objects."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 10000,
-      "en": "Our home in space",
-      "zh": "我们在太空中的家园",
-      "note": "home 在这里是比喻性的家园，不是单指一所房屋。",
+      "startMs": 9820,
+      "endMs": 12180,
+      "en": "We live in a peaceful part of the Milky Way.",
+      "zh": "我们生活在银河系里一个宁静的区域。",
+      "note": "Milky Way 是银河系名称；peaceful 是原片形象化描写。",
       "vocabs": [
         {
-          "word": "Our home in space",
-          "meaning": "我们在太空中的家园",
-          "example": "The planetarium calls Earth our home in space."
+          "word": "Milky Way",
+          "meaning": "银河系",
+          "example": "The Milky Way contains our solar system."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 10000,
-      "endMs": 13000,
-      "en": "We live in a region of the Milky Way far from its center.",
-      "zh": "我们住在银河系中一个远离银心的区域。",
-      "note": "its 回指 Milky Way；far from 表示距离远，不涉及城市一般的中心概念。",
+      "startMs": 13820,
+      "endMs": 27620,
+      "en": "Our home is the solar system, a 4.5 billion-year-old formation that races around the galactic center at 200,000 kilometers per hour and circles it once every 250 million years.",
+      "zh": "我们的家园是太阳系，一个已有45亿年历史的天体系统，它以每小时20万公里的速度绕银河系中心运行，每2.5亿年绕行一圈。",
+      "note": "galactic center 表银河中心；速度和周期保留2013年原片所述，原片数字不宜当作精确现行数据。",
       "vocabs": [
         {
-          "word": "far from its center",
-          "meaning": "远离它的中心",
-          "example": "Our seats were far from its center."
+          "word": "galactic center",
+          "meaning": "银河系中心",
+          "example": "The documentary describes the galactic center."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 13000,
-      "endMs": 16000,
-      "en": "Our home is the Solar System,",
-      "zh": "我们的家园就是太阳系，",
-      "note": "home 作主语，the Solar System 说明所指；后面的同位语接下一条。",
+      "startMs": 29220,
+      "endMs": 32640,
+      "en": "Our star, the Sun, is at the center of the solar system.",
+      "zh": "我们的恒星太阳位于太阳系的中心。",
+      "note": "the Sun 是 our star 的同位语；at the center of 表位于中心。",
       "vocabs": [
         {
-          "word": "Our home is the Solar System",
-          "meaning": "我们的家园是太阳系",
-          "example": "Our home is the Solar System, as the opening panel explains."
+          "word": "at the center of",
+          "meaning": "位于……中心",
+          "example": "The fountain is at the center of the square."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 16000,
-      "endMs": 18000,
-      "en": "a system that formed about 4.6 billion years ago",
-      "zh": "这一系统形成于约 46 亿年前，",
-      "note": "billion 是十亿；about 表示年代并非精确到该数。NASA：https://science.nasa.gov/solar-system/solar-system-facts/。",
+      "startMs": 33680,
+      "endMs": 39600,
+      "en": "It's orbited by eight planets, trillions of asteroids and comets and a few dwarf planets.",
+      "zh": "八颗行星、数万亿颗小行星和彗星，以及一些矮行星围绕它运行。",
+      "note": "is orbited by 为被动结构；dwarf planet 指矮行星。",
       "vocabs": [
         {
-          "word": "formed about 4.6 billion years ago",
-          "meaning": "形成于约 46 亿年前",
-          "example": "The chart shows a system that formed about 4.6 billion years ago."
+          "word": "dwarf planets",
+          "meaning": "矮行星",
+          "example": "Pluto is among the dwarf planets."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 18000,
-      "endMs": 20000,
-      "en": "that races around the galactic centre",
-      "zh": "它绕着银河系中心高速运行，",
-      "note": "race 作动词形容速度快，不是竞争；centre 是英式拼写。",
+      "startMs": 41220,
+      "endMs": 51780,
+      "en": "The eight planets are divided into four planets like ours, Mercury, Venus, Earth and Mars, and four gas giants, Jupiter, Saturn, Uranus and Neptune.",
+      "zh": "八颗行星分为四颗像地球一样的行星：水星、金星、地球和火星，以及四颗气体巨行星：木星、土星、天王星和海王星。",
+      "note": "be divided into 表分为；原片采用广义通俗分类，天王星和海王星常另称冰巨行星。",
       "vocabs": [
         {
-          "word": "races around the galactic centre",
-          "meaning": "绕着银河系中心高速运行",
-          "example": "The animation shows how the Solar System races around the galactic centre."
+          "word": "gas giants",
+          "meaning": "气体巨行星",
+          "example": "Jupiter and Saturn are gas giants."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 20000,
-      "endMs": 23000,
-      "en": "at hundreds of thousands of kilometers per hour",
-      "zh": "速度达每小时数十万公里，",
-      "note": "速度前用 at，per hour 是每小时；复数短语表示大致量级。",
+      "startMs": 54000,
+      "endMs": 56840,
+      "en": "Mercury is the smallest and lightest of all the planets.",
+      "zh": "水星是所有行星中最小、最轻的。",
+      "note": "smallest 和 lightest 是最高级，light 在此指质量较小。",
       "vocabs": [
         {
-          "word": "at hundreds of thousands of kilometers per hour",
-          "meaning": "以每小时数十万公里的速度",
-          "example": "The animation depicts motion at hundreds of thousands of kilometers per hour."
+          "word": "lightest",
+          "meaning": "最轻的",
+          "example": "This is the lightest bag in the store."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 23000,
-      "endMs": 29000,
-      "en": "and takes a little over 200 million years to go around it once.",
-      "zh": "绕行一周要用略多于两亿年。",
-      "note": "a little over 指比所给数值稍多；it 在后半句回指星系中心。",
+      "startMs": 56840,
+      "endMs": 62220,
+      "en": "A Mercury year is shorter than a Mercury day, which leads to enormous fluctuations in temperature.",
+      "zh": "水星的一年比水星的一天还短，这导致温度产生极大的波动。",
+      "note": "此处 day 指水星的太阳日；fluctuations 表波动，而非单次变化。",
       "vocabs": [
         {
-          "word": "a little over 200 million years",
-          "meaning": "略多于两亿年",
-          "example": "One orbit takes a little over 200 million years in this estimate."
+          "word": "fluctuations",
+          "meaning": "波动",
+          "example": "The graph shows fluctuations in temperature."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 29000,
-      "endMs": 34000,
-      "en": "Our star, the Sun, is at the centre of the Solar System.",
-      "zh": "我们的恒星，也就是太阳，位于太阳系的中心。",
-      "note": "the Sun 是同位语，用逗号隔开，补充说明 our star 指什么。",
+      "startMs": 64080,
+      "endMs": 66520,
+      "en": "Mercury does not have an atmosphere or a moon.",
+      "zh": "水星没有大气层，也没有卫星。",
+      "note": "原片用没有大气层作简化解释，水星存在极稀薄的外逸层。",
       "vocabs": [
         {
-          "word": "Our star, the Sun",
-          "meaning": "我们的恒星，也就是太阳",
-          "example": "The first diagram focuses on our star, the Sun."
+          "word": "atmosphere",
+          "meaning": "大气层",
+          "example": "Earth's atmosphere contains several gases."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 34000,
-      "endMs": 36000,
-      "en": "It's orbited by eight planets,",
-      "zh": "绕太阳运行的有八颗行星，",
-      "note": "orbit 作动词可直接带所绕行的天体；被动式着眼于太阳，清单仍未列完。",
+      "startMs": 68760,
+      "endMs": 77520,
+      "en": "Venus is one of the brightest objects in the solar system, and by far the hottest planet, with atmospheric pressure that is 92 times higher than on Earth.",
+      "zh": "金星是太阳系中最明亮的天体之一，也是远远最热的行星，大气压是地球上的92倍。",
+      "note": "by far 修饰最高级加强程度；气压比例为原片近似数值。",
       "vocabs": [
         {
-          "word": "It's orbited by eight planets",
-          "meaning": "有八颗行星绕它运行",
-          "example": "The panel states that it is orbited by eight planets."
+          "word": "atmospheric pressure",
+          "meaning": "大气压",
+          "example": "Atmospheric pressure changes with altitude."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 36000,
-      "endMs": 38000,
-      "en": "many smaller objects, including asteroids and comets,",
-      "zh": "还有包括小行星和彗星在内的许多较小天体，",
-      "note": "including 引出例子，不表示前面的较小天体只有这两种。",
+      "startMs": 80260,
+      "endMs": 86420,
+      "en": "An out-of-control greenhouse effect means that Venus never cools below 437 degrees Celsius.",
+      "zh": "失控的温室效应意味着金星的温度从未降至437摄氏度以下。",
+      "note": "out-of-control 表失去控制；保留原片温度说法，不把它当作所有地点的精确温度。",
       "vocabs": [
         {
-          "word": "including asteroids and comets",
-          "meaning": "包括小行星和彗星",
-          "example": "The chart shows smaller objects, including asteroids and comets."
+          "word": "greenhouse effect",
+          "meaning": "温室效应",
+          "example": "The greenhouse effect influences planetary temperatures."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 38000,
-      "endMs": 41000,
-      "en": "as well as dwarf planets.",
-      "zh": "以及矮行星。",
-      "note": "as well as 补充一项；这里把矮行星与八颗行星分别列出。",
+      "startMs": 89140,
+      "endMs": 91280,
+      "en": "Venus also doesn't have a moon.",
+      "zh": "金星也没有卫星。",
+      "note": "also 表示与前面水星的情况相同；moon 指自然卫星。",
       "vocabs": [
         {
-          "word": "as well as dwarf planets",
-          "meaning": "以及矮行星",
-          "example": "The exhibit covers comets as well as dwarf planets."
+          "word": "moon",
+          "meaning": "卫星；月球",
+          "example": "Earth has one natural moon."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 41000,
-      "endMs": 44000,
-      "en": "The eight planets are divided into four planets like ours,",
-      "zh": "这八颗行星分成若干类，其中四颗和我们的地球相似，",
-      "note": "ours 在这里代指 our planet；like 表示在行星类别上相似，不是所有性质都相同。",
+      "startMs": 92980,
+      "endMs": 99840,
+      "en": "Earth is our home, and the only planet with temperatures that are moderate enough to allow for a surplus of liquid water.",
+      "zh": "地球是我们的家，也是唯一温度足够温和、能够拥有大量液态水的行星。",
+      "note": "moderate enough to 表足够适中而能够；原片强调地球表面的丰富液态水。",
       "vocabs": [
         {
-          "word": "four planets like ours",
-          "meaning": "四颗与地球相似的行星",
-          "example": "The chapter introduces four planets like ours."
+          "word": "moderate",
+          "meaning": "适中的；温和的",
+          "example": "The area has a moderate climate."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 44000,
-      "endMs": 47000,
-      "en": "Mercury, Venus, Earth and Mars,",
-      "zh": "分别是水星、金星、地球和火星，",
-      "note": "行星专名首字母大写；这里补充上一条的四颗行星，逗号保留后续内容。",
+      "startMs": 100420,
+      "endMs": 104720,
+      "en": "Furthermore, it's so far the only place where life is known to exist.",
+      "zh": "此外，到目前为止，它是唯一已知存在生命的地方。",
+      "note": "so far 表到目前为止，where 引出地点的定语从句；保留原片知识时点。",
       "vocabs": [
         {
-          "word": "Mercury, Venus, Earth and Mars",
-          "meaning": "水星、金星、地球和火星",
-          "example": "The model labels Mercury, Venus, Earth and Mars."
+          "word": "furthermore",
+          "meaning": "此外；而且",
+          "example": "Furthermore, the method saves time."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 47000,
-      "endMs": 49000,
-      "en": "and four giant outer planets:",
-      "zh": "以及四颗巨大的外行星：",
-      "note": "and 承接上文的分类；outer 指相对靠外的位置。",
+      "startMs": 106000,
+      "endMs": 107720,
+      "en": "The Earth has one moon.",
+      "zh": "地球有一颗卫星。",
+      "note": "moon 在此指天然卫星；the Earth 是常用表达。",
       "vocabs": [
         {
-          "word": "four giant outer planets",
-          "meaning": "四颗巨大的外行星",
-          "example": "The poster groups the four giant outer planets together."
+          "word": "moon",
+          "meaning": "天然卫星",
+          "example": "The moon reflects sunlight."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 49000,
-      "endMs": 54000,
-      "en": "the gas giants Jupiter and Saturn, and the ice giants Uranus and Neptune.",
-      "zh": "气态巨行星木星和土星，以及冰巨星天王星和海王星。",
-      "note": "ice giant 是行星分类名称，不能按字面理解成整颗行星都是固态冰。",
+      "startMs": 110040,
+      "endMs": 115800,
+      "en": "Mars is the second smallest planet in the solar system, and hardly massive enough to keep a very thin atmosphere.",
+      "zh": "火星是太阳系中第二小的行星，质量勉强足以保持极其稀薄的大气层。",
+      "note": "hardly ... enough 表几乎不足；原片用质量解释大气保留的部分因素。",
       "vocabs": [
         {
-          "word": "the ice giants Uranus and Neptune",
-          "meaning": "冰巨星天王星和海王星",
-          "example": "The final chapter introduces the ice giants Uranus and Neptune."
+          "word": "hardly",
+          "meaning": "几乎不；勉强",
+          "example": "There was hardly enough room."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 54000,
-      "endMs": 57000,
-      "en": "Mercury is the smallest and lightest of all the planets.",
-      "zh": "在所有行星中，水星体积最小，质量也最小。",
-      "note": "两个最高级分别说明大小和质量；lightest 在行星比较里用来指质量，而非所在地点测出的重量。",
+      "startMs": 116380,
+      "endMs": 122540,
+      "en": "Its Olympus Mons is the largest mountain in the solar system, more than three times as high as Mount Everest.",
+      "zh": "其奥林波斯山是太阳系中最大的一座山，高度超过珠穆朗玛峰的三倍。",
+      "note": "three times as high as 表高度为三倍；高度比较受所选基准面影响。",
       "vocabs": [
         {
-          "word": "the smallest and lightest",
-          "meaning": "最小、质量最轻",
-          "example": "The smallest and lightest camera still took excellent photos."
+          "word": "Mount Everest",
+          "meaning": "珠穆朗玛峰",
+          "example": "Mount Everest is in the Himalayas."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 57000,
-      "endMs": 60000,
-      "en": "A solar day on Mercury lasts longer than a Mercury year,",
-      "zh": "水星上的一个太阳日，比水星上的一年还长，",
-      "note": "solar day 指当地太阳重复经过同一位置的周期，不是相对远方恒星的一次自转周期。NASA 行星资料：https://science.nasa.gov/solar-system/planets/ 。",
+      "startMs": 123980,
+      "endMs": 125920,
+      "en": "Mars has two small moons.",
+      "zh": "火星有两颗小卫星。",
+      "note": "small moons 指较小的天然卫星。",
       "vocabs": [
         {
-          "word": "A solar day on Mercury",
-          "meaning": "水星上的一个太阳日",
-          "example": "A solar day on Mercury is the starting point of the exercise."
+          "word": "Mars",
+          "meaning": "火星",
+          "example": "Mars has been visited by robotic probes."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 60000,
-      "endMs": 64000,
-      "en": "and its surface experiences large swings in temperature.",
-      "zh": "水星表面的温度起伏也很大。",
-      "note": "swing 在这里作名词，指明显起伏，并不表示物体在摆动。",
+      "startMs": 129140,
+      "endMs": 132300,
+      "en": "Jupiter is the largest and most massive planet in the solar system.",
+      "zh": "木星是太阳系中体积最大、质量最大的行星。",
+      "note": "massive 在天文学强调质量大，与 large 的大小概念有别。",
       "vocabs": [
         {
-          "word": "large swings in temperature",
-          "meaning": "温度大幅波动",
-          "example": "The cabin sees large swings in temperature between day and night."
+          "word": "massive",
+          "meaning": "质量巨大的",
+          "example": "The telescope observed a massive star."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 64000,
-      "endMs": 69000,
-      "en": "Mercury has only an extremely thin exosphere and has no moon.",
-      "zh": "水星只有一层极其稀薄的外逸层，没有天然卫星。",
-      "note": "thin 在此强调气体非常稀疏，不是量出厚度很薄的一层固体。",
+      "startMs": 133260,
+      "endMs": 139240,
+      "en": "It consists largely of hydrogen and helium and is the theater for the largest and most powerful storms we know.",
+      "zh": "它主要由氢和氦组成，也是我们已知最大、最强烈风暴的舞台。",
+      "note": "consist of 表由……组成；theater 比喻发生事件的场所。",
       "vocabs": [
         {
-          "word": "an extremely thin exosphere",
-          "meaning": "极其稀薄的外逸层",
-          "example": "The chart describes an extremely thin exosphere around the planet."
+          "word": "consists largely of",
+          "meaning": "主要由……组成",
+          "example": "The report consists largely of survey results."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 69000,
-      "endMs": 72000,
-      "en": "Venus is one of the brightest objects in the Solar System",
-      "zh": "金星是太阳系中最亮的天体之一，",
-      "note": "one of 后接最高级和复数名词；亮度描述不等于表面温度。",
+      "startMs": 140780,
+      "endMs": 144860,
+      "en": "Its largest storm, the Great Red Spot, is three times as large as Earth.",
+      "zh": "它最大的风暴大红斑有地球的三倍那么大。",
+      "note": "Great Red Spot 是木星大红斑；尺寸为原片2013年描述，风暴大小会变化。",
       "vocabs": [
         {
-          "word": "one of the brightest objects",
-          "meaning": "最明亮的天体之一",
-          "example": "The Moon is one of the brightest objects in our night sky."
+          "word": "Great Red Spot",
+          "meaning": "大红斑",
+          "example": "The Great Red Spot is a famous feature of Jupiter."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 72000,
-      "endMs": 74000,
-      "en": "and by far the hottest planet,",
-      "zh": "也是温度遥遥领先的那颗行星，",
-      "note": "by far 修饰最高级，表示明显超过其他成员；此处承接前一条的主语金星。",
+      "startMs": 145960,
+      "endMs": 148100,
+      "en": "Jupiter has 67 moons.",
+      "zh": "木星有67颗卫星。",
+      "note": "卫星数量为2013年原片所列的历史数字，不是当前最新统计。",
       "vocabs": [
         {
-          "word": "by far the hottest planet",
-          "meaning": "远比其他行星热的行星",
-          "example": "In the chart, Venus appears as by far the hottest planet."
+          "word": "moons",
+          "meaning": "天然卫星",
+          "example": "Some planets have many moons."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 74000,
-      "endMs": 80000,
-      "en": "with surface pressure roughly 90 times as high as Earth's at sea level.",
-      "zh": "表面气压约为地球海平面处气压的 90 倍。",
-      "note": "times as high as 直接表示比值，不是“在原值上再加 90 倍”；roughly 标明近似。",
+      "startMs": 150080,
+      "endMs": 154360,
+      "en": "Saturn is the second largest planet and possesses the smallest density of all the planets.",
+      "zh": "土星是第二大行星，而且在所有行星中密度最低。",
+      "note": "possess 表具有；density 表单位体积内的质量。",
       "vocabs": [
         {
-          "word": "90 times as high as",
-          "meaning": "约为……的 90 倍",
-          "example": "The display shows a pressure 90 times as high as the reference value."
+          "word": "density",
+          "meaning": "密度",
+          "example": "Density is mass per unit volume."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 80000,
-      "endMs": 83000,
-      "en": "A strong greenhouse effect helps keep its surface",
-      "zh": "强烈的温室效应使金星表面保持高温，",
-      "note": "greenhouse effect 是固定科学术语；helps 表示对结果有促成作用。",
+      "startMs": 155200,
+      "endMs": 159080,
+      "en": "If you had a sufficiently large bathtub, Saturn would swim in it.",
+      "zh": "如果你有一个足够大的浴缸，土星就会浮在里面。",
+      "note": "if 与 would 表假想；浴缸比喻土星平均密度低于水，并非现实实验。",
       "vocabs": [
         {
-          "word": "A strong greenhouse effect",
-          "meaning": "强烈的温室效应",
-          "example": "A strong greenhouse effect is the subject of the next lesson."
+          "word": "sufficiently",
+          "meaning": "足够地",
+          "example": "The instructions are sufficiently clear."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 83000,
-      "endMs": 89000,
-      "en": "at roughly 465 degrees Celsius.",
-      "zh": "大约为 465 摄氏度。",
-      "note": "roughly 表示近似；这一条补足上一条 keep its surface at 所说的温度。",
+      "startMs": 160500,
+      "endMs": 163840,
+      "en": "Saturn is also known for its extended, very visible ring system.",
+      "zh": "土星还因它延伸广阔、非常醒目的环系统而闻名。",
+      "note": "be known for 表因……而出名。",
       "vocabs": [
         {
-          "word": "roughly 465 degrees Celsius",
-          "meaning": "约 465 摄氏度",
-          "example": "The animation labels the surface temperature as roughly 465 degrees Celsius."
+          "word": "ring system",
+          "meaning": "环系统",
+          "example": "Saturn's ring system is easily recognized."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 89000,
-      "endMs": 93000,
-      "en": "Venus also doesn't have a moon.",
-      "zh": "金星也没有天然卫星。",
-      "note": "moon 小写泛指天然卫星，不一定是地球那颗月球；also 承接水星也无卫星。",
+      "startMs": 165520,
+      "endMs": 166900,
+      "en": "It has 62 moons.",
+      "zh": "它有62颗卫星。",
+      "note": "此数量为原片发布时的历史数据。",
       "vocabs": [
         {
-          "word": "doesn't have a moon",
-          "meaning": "没有天然卫星",
-          "example": "The fictional planet doesn't have a moon."
+          "word": "moons",
+          "meaning": "天然卫星",
+          "example": "Moons orbit their planets."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 93000,
-      "endMs": 96000,
-      "en": "Earth is our home and the only known planet with abundant",
-      "zh": "地球是我们的家园，也是目前唯一已知拥有大量",
-      "note": "known 限定当前认识，不是在断言宇宙中别处绝不可能有；abundant 的对象接下一条。",
+      "startMs": 168180,
+      "endMs": 171500,
+      "en": "Uranus is the third largest planet and one of the coldest.",
+      "zh": "天王星是第三大行星，也是最寒冷的行星之一。",
+      "note": "one of the + 最高级复数 表最……者之一。",
       "vocabs": [
         {
-          "word": "the only known planet",
-          "meaning": "唯一已知的行星",
-          "example": "The article describes Earth as the only known planet that supports life."
+          "word": "coldest",
+          "meaning": "最寒冷的",
+          "example": "January is often the coldest month."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 96000,
-      "endMs": 100000,
-      "en": "liquid water at its surface.",
-      "zh": "地表液态水的行星。",
-      "note": "at its surface 限定位置；liquid 限定相态，不能与地下水或冰直接画等号。",
+      "startMs": 172140,
+      "endMs": 174840,
+      "en": "Of all the gas giants, it's also the smallest.",
+      "zh": "在所有气体巨行星中，它也是最小的一颗。",
+      "note": "of all 表在所比较的集合中；保留原片广义巨行星分类和大小说法。",
       "vocabs": [
         {
-          "word": "liquid water at its surface",
-          "meaning": "位于其表面的液态水",
-          "example": "The team asked whether the world could have liquid water at its surface."
+          "word": "smallest",
+          "meaning": "最小的",
+          "example": "This is the smallest room in the house."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 100000,
-      "endMs": 106000,
-      "en": "Furthermore, it's so far the only place where life is known to exist.",
-      "zh": "此外，到目前为止，地球是唯一已知有生命存在的地方。",
-      "note": "so far 把判断限定在已有发现，不等于排除未来在别处发现生命。",
+      "startMs": 174860,
+      "endMs": 182420,
+      "en": "The special thing about Uranus is that its axis of rotation is tilted sideways, in contrast to the seven other planets.",
+      "zh": "天王星的特别之处在于，它的自转轴向侧面倾斜，与其他七颗行星形成鲜明对比。",
+      "note": "axis of rotation 指自转轴；in contrast to 表形成对照。",
       "vocabs": [
         {
-          "word": "so far",
-          "meaning": "到目前为止",
-          "example": "So far, only one of the boxes has arrived."
+          "word": "axis of rotation",
+          "meaning": "自转轴",
+          "example": "The model shows Earth's axis of rotation."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 106000,
-      "endMs": 110000,
-      "en": "The Earth has one moon.",
-      "zh": "地球有一颗天然卫星。",
-      "note": "谈其他行星时，moon 常泛指天然卫星；用大写 Moon 时通常特指地球的月球。",
+      "startMs": 183260,
+      "endMs": 184540,
+      "en": "It has 27 moons.",
+      "zh": "它有27颗卫星。",
+      "note": "数量为原片2013年所述，卫星发现与确认数量后来可能改变。",
       "vocabs": [
         {
-          "word": "one moon",
-          "meaning": "一颗天然卫星",
-          "example": "The fictional planet in the novel has one moon."
+          "word": "moons",
+          "meaning": "卫星",
+          "example": "Telescopes can reveal faint moons."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 110000,
-      "endMs": 113000,
-      "en": "Mars is the second smallest planet in the Solar System",
-      "zh": "火星是太阳系中第二小的行星，",
-      "note": "序数词 second 加最高级 smallest 表示按从小到大的顺序排第二；不是「比第二颗行星小」。",
+      "startMs": 186640,
+      "endMs": 190460,
+      "en": "Neptune is the last planet in the solar system and is similar to Uranus.",
+      "zh": "海王星是太阳系最外面的一颗行星，与天王星相似。",
+      "note": "last 在这里按离太阳距离排序；similar to 表与……相似。",
       "vocabs": [
         {
-          "word": "the second smallest planet",
-          "meaning": "第二小的行星",
-          "example": "The diagram labels Mars as the second smallest planet."
+          "word": "similar to",
+          "meaning": "类似于",
+          "example": "The second design is similar to the first."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 113000,
-      "endMs": 116000,
-      "en": "and has a very thin atmosphere.",
-      "zh": "它的大气十分稀薄。",
-      "note": "thin 在这里形容大气稀薄，并不是说大气像一张薄片。",
+      "startMs": 191360,
+      "endMs": 196120,
+      "en": "It's so far removed from the Sun that a Neptune year is 164 Earth years long.",
+      "zh": "它离太阳如此遥远，以至于海王星一年长达地球上的164年。",
+      "note": "so ... that 引出结果；原片为轨道周期的近似值。",
       "vocabs": [
         {
-          "word": "a very thin atmosphere",
-          "meaning": "十分稀薄的大气",
-          "example": "The story is set on a planet with a very thin atmosphere."
+          "word": "far removed",
+          "meaning": "相距遥远的",
+          "example": "The village is far removed from the city."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 116000,
-      "endMs": 120000,
-      "en": "Mars's Olympus Mons is the largest known volcano in the Solar System,",
-      "zh": "火星的奥林帕斯山是太阳系已知最大的火山。",
-      "note": "known 限定在当前已有发现的范围内；largest 是最高级。",
+      "startMs": 198000,
+      "endMs": 207320,
+      "en": "The highest wind speed ever measured was in a storm on Neptune, at just under 2,100 kilometers per hour.",
+      "zh": "有史以来测得的最高风速出现在海王星的一场风暴中，接近每小时2100公里。",
+      "note": "just under 表略低于；风速是原片当时所述的比较数字。",
       "vocabs": [
         {
-          "word": "the largest known volcano",
-          "meaning": "已知最大的火山",
-          "example": "The guide identifies the largest known volcano on its map."
+          "word": "wind speed",
+          "meaning": "风速",
+          "example": "The station records wind speed."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 120000,
-      "endMs": 124000,
-      "en": "rising more than 20 kilometers above the surrounding plains in some measurements.",
-      "zh": "有些测量显示，它比周围平原高出二十多千米。",
-      "note": "above 表示相对于周围平原的高差；in some measurements 提醒测量会因参考面等条件而有差异。",
+      "startMs": 207940,
+      "endMs": 209520,
+      "en": "Neptune has 14 moons.",
+      "zh": "海王星有14颗卫星。",
+      "note": "历史原片的卫星数量应与当前发现统计区分。",
       "vocabs": [
         {
-          "word": "above the surrounding plains",
-          "meaning": "高出周围平原",
-          "example": "From the lookout, we could see the hills rising above the surrounding plains."
+          "word": "Neptune",
+          "meaning": "海王星",
+          "example": "Neptune is far from the Sun."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 124000,
-      "endMs": 129000,
-      "en": "Mars has two small moons.",
-      "zh": "火星有两颗小卫星。",
-      "note": "moons 是可数名词复数；small 描述卫星的体积或大小，不表示距离火星近。",
+      "startMs": 212340,
+      "endMs": 216940,
+      "en": "If we compare the sizes of the planets, the differences between them become even clearer.",
+      "zh": "如果比较行星的大小，它们之间的差异就会变得更明显。",
+      "note": "even 修饰比较级 clearer，强调随着比较更加明显。",
       "vocabs": [
         {
-          "word": "two small moons",
-          "meaning": "两颗小卫星",
-          "example": "The textbook asks students to identify the planet with two small moons."
+          "word": "compare",
+          "meaning": "比较",
+          "example": "Compare the two graphs."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 129000,
-      "endMs": 133000,
-      "en": "Jupiter is the largest and most massive planet in the Solar System.",
-      "zh": "木星是太阳系中体积最大、质量也最大的行星。",
-      "note": "这两个并列的最高级分别描述大小和质量；massive 在这里着重指质量。",
+      "startMs": 218460,
+      "endMs": 221240,
+      "en": "Jupiter is the leader in terms of size and weight.",
+      "zh": "就大小和重量而言，木星是领头者。",
+      "note": "in terms of 表就某方面而言；原片用 weight 通俗表达质量比较。",
       "vocabs": [
         {
-          "word": "largest and most massive",
-          "meaning": "体积最大且质量最大",
-          "example": "The chart identifies the largest and most massive planet in the system."
+          "word": "in terms of",
+          "meaning": "就……而言",
+          "example": "The two options differ in terms of cost."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 133000,
-      "endMs": 136000,
-      "en": "It consists largely of hydrogen and helium",
-      "zh": "它主要由氢和氦组成，",
-      "note": "consist of 指组成，largely 表示成分以这些为主，而非只含这些。",
+      "startMs": 223000,
+      "endMs": 227740,
+      "en": "Small Mercury, on the other hand, is even smaller than one of Jupiter's moons, Ganymede.",
+      "zh": "另一方面，小水星甚至比木星的一颗卫星木卫三还小。",
+      "note": "on the other hand 引出对照；Ganymede 是木卫三。",
       "vocabs": [
         {
-          "word": "consists largely of",
-          "meaning": "主要由……组成",
-          "example": "The exhibit consists largely of drawings and photographs."
+          "word": "on the other hand",
+          "meaning": "另一方面",
+          "example": "On the other hand, the cheaper option is slower."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 136000,
-      "endMs": 141000,
-      "en": "and hosts some of the most powerful storms we know.",
-      "zh": "也有一些我们已知最强烈的风暴。",
-      "note": "some of 后接一组对象中的一部分，不是说所有最强烈的风暴都在这里。",
+      "startMs": 228680,
+      "endMs": 236800,
+      "en": "Jupiter is so massive that alone it contains roughly 70% of the mass of all the other planets, and has a massive impact on its surroundings.",
+      "zh": "木星质量如此巨大，仅它就占其他所有行星质量的大约70%，对周围环境产生巨大影响。",
+      "note": "原片百分比例与其说的 all the other planets 存在表述歧义；字幕照录，不把旧估算当作精确数据。",
       "vocabs": [
         {
-          "word": "some of the most powerful storms",
-          "meaning": "一些最强烈的风暴",
-          "example": "The film shows some of the most powerful storms recorded in the region."
+          "word": "surroundings",
+          "meaning": "周围环境",
+          "example": "The animal adapted to its surroundings."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 141000,
-      "endMs": 146000,
-      "en": "Its Great Red Spot is a giant storm whose size changes over time.",
-      "zh": "木星的大红斑是一场巨大的风暴，大小会随时间变化。",
-      "note": "whose 把 size 与前面的 storm 连起来；这里不应给大红斑套用一个固定大小。参见 NASA：https://science.nasa.gov/jupiter/facts/",
+      "startMs": 238300,
+      "endMs": 245060,
+      "en": "That's a blessing for Earth, since Jupiter draws most of the dangerously large asteroids that could wipe out life on Earth.",
+      "zh": "这对地球来说是件幸事，因为木星会吸引大多数可能使地球生命灭绝的危险大型小行星。",
+      "note": "a blessing 表有利之事；木星与小天体的真实相互作用较复杂，原片是简化叙述。",
       "vocabs": [
         {
-          "word": "whose size changes over time",
-          "meaning": "其大小会随时间变化",
-          "example": "The park has a pond whose size changes over time."
+          "word": "wipe out",
+          "meaning": "消灭；彻底毁灭",
+          "example": "A disease can wipe out a vulnerable crop."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 146000,
-      "endMs": 150000,
-      "en": "Jupiter has many moons, and the catalog changes as more are confirmed.",
-      "zh": "木星有许多卫星；随着更多卫星得到确认，名录也会变化。",
-      "note": "as 表示两个变化相伴；more 指更多卫星，名录不是固定不变的。",
+      "startMs": 246980,
+      "endMs": 251520,
+      "en": "But even Jupiter is a dwarf in comparison to our star, the Sun.",
+      "zh": "但即使是木星，与我们的恒星太阳相比也是个小矮子。",
+      "note": "in comparison to 表与……相比；dwarf 是大小反差的比喻。",
       "vocabs": [
         {
-          "word": "as more are confirmed",
-          "meaning": "随着更多对象得到确认",
-          "example": "The guest list is updated as more are confirmed."
+          "word": "in comparison to",
+          "meaning": "与……相比",
+          "example": "The garden is small in comparison to the park."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 150000,
-      "endMs": 152000,
-      "en": "Saturn is the second largest planet",
-      "zh": "土星是太阳系第二大的行星，",
-      "note": "序数词与最高级连用表示顺位；下条继续说土星的另一项特征。",
+      "startMs": 252100,
+      "endMs": 255100,
+      "en": "Calling it massive does not do justice to the Sun.",
+      "zh": "仅称太阳质量巨大，远不足以表现它的惊人规模。",
+      "note": "do justice to 表充分体现某事物的价值或特点。",
       "vocabs": [
         {
-          "word": "the second largest planet",
-          "meaning": "第二大的行星",
-          "example": "The quiz asks students to name the second largest planet."
+          "word": "do justice to",
+          "meaning": "充分体现",
+          "example": "The photo doesn't do justice to the view."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 152000,
-      "endMs": 155000,
-      "en": "and has the lowest average density of all the planets.",
-      "zh": "也是所有行星中平均密度最低的。",
-      "note": "average 限定为整体的平均密度，不能据此推断行星各处的密度都相同。",
+      "startMs": 255400,
+      "endMs": 259700,
+      "en": "It makes up 99.86% of the mass in our solar system.",
+      "zh": "它占太阳系总质量的99.86%。",
+      "note": "make up 在这里意为构成、占据一定比例。",
       "vocabs": [
         {
-          "word": "the lowest average density",
-          "meaning": "最低的平均密度",
-          "example": "In the classroom test, this sample had the lowest average density."
+          "word": "makes up",
+          "meaning": "构成；占",
+          "example": "This section makes up half of the report."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 155537,
-      "endMs": 159537,
-      "en": "Its average density is lower than water's: the giant bathtub is only a comparison.",
-      "zh": "土星的平均密度比水低；巨型浴缸只是拿来打比方的。",
-      "note": "only 限定比喻的作用；密度比较不是实际测试。",
+      "startMs": 260460,
+      "endMs": 268120,
+      "en": "For the most part, it consists of hydrogen and helium. Only less than 2% is made up of heavy elements like oxygen or iron.",
+      "zh": "它绝大部分由氢和氦组成。仅不到2%由氧、铁等较重元素构成。",
+      "note": "for the most part 表大部分；重元素是天文学常用概念。",
       "vocabs": [
         {
-          "word": "the giant bathtub is only a comparison",
-          "meaning": "巨型浴缸只是一个类比",
-          "example": "The teacher reminded the class that the giant bathtub is only a comparison."
+          "word": "for the most part",
+          "meaning": "大部分；总体而言",
+          "example": "The work is finished for the most part."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 160537,
-      "endMs": 164537,
-      "en": "Saturn is also known for its extended, very visible ring system.",
-      "zh": "土星也因范围广、清晰可见的环系而闻名。",
-      "note": "extended 在这里指覆盖范围广；ring system 是环系。",
+      "startMs": 269180,
+      "endMs": 279260,
+      "en": "At its core, the Sun fuses 620 million tons of hydrogen each second and generates enough energy to satisfy mankind's needs for years.",
+      "zh": "在核心处，太阳每秒聚变6.2亿吨氢，产生足以满足人类多年需求的能量。",
+      "note": "fuse 在天文学指核聚变；数量与能量比较为原片概略描述。",
       "vocabs": [
         {
-          "word": "its extended, very visible ring system",
-          "meaning": "它范围广、清晰可见的环系",
-          "example": "The illustration highlights its extended, very visible ring system."
+          "word": "fuses",
+          "meaning": "发生聚变；融合",
+          "example": "Hydrogen fuses into heavier nuclei in stars."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 165537,
-      "endMs": 167537,
-      "en": "It is also orbited by many moons.",
-      "zh": "还有许多卫星绕着土星运行。",
-      "note": "be orbited by 是被动形式；moons 指天然卫星。",
+      "startMs": 281180,
+      "endMs": 287400,
+      "en": "But not only the eight planets orbit our Sun, trillions of asteroids and comets also circle it.",
+      "zh": "但是，不仅八颗行星围绕太阳运行，数万亿颗小行星和彗星也绕它运行。",
+      "note": "not only 与 also 构成递进；orbit 和 circle 都可描述绕行。",
       "vocabs": [
         {
-          "word": "orbited by many moons",
-          "meaning": "有许多卫星绕行",
-          "example": "The fictional planet is orbited by many moons."
+          "word": "comets",
+          "meaning": "彗星",
+          "example": "Comets orbit the Sun."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 168537,
-      "endMs": 171537,
-      "en": "Uranus is the third largest planet by diameter and one of the coldest.",
-      "zh": "按直径算，天王星是第三大的行星，也是最寒冷的行星之一。",
-      "note": "by diameter 指排名的依据，不是在比较质量。",
+      "startMs": 288580,
+      "endMs": 297500,
+      "en": "Most of them are concentrated into two belts: the asteroid belt between Mars and Jupiter and the Kuiper belt at the edge of the solar system.",
+      "zh": "它们大多集中在两条带中：火星和木星之间的小行星带，以及位于太阳系边缘的柯伊伯带。",
+      "note": "concentrated into 指集中到区域中；Kuiper belt 是柯伊伯带。",
       "vocabs": [
         {
-          "word": "the third largest planet by diameter",
-          "meaning": "按直径算第三大的行星",
-          "example": "The chart identifies the third largest planet by diameter."
+          "word": "asteroid belt",
+          "meaning": "小行星带",
+          "example": "Ceres lies in the asteroid belt."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 172537,
-      "endMs": 175537,
-      "en": "It is classified as an ice giant, along with Neptune.",
-      "zh": "它和海王星一样，被归为冰巨星。",
-      "note": "classify A as B 表示把 A 归入 B 类；along with 补充同类对象。",
+      "startMs": 298600,
+      "endMs": 304640,
+      "en": "These belts are home to countless objects, some as large as a dust particle, others the size of dwarf planets.",
+      "zh": "这些带是无数天体的家园，有的小如尘粒，有的则与矮行星一样大。",
+      "note": "be home to 表是……所在地；some ... others ... 连接不同类型。",
       "vocabs": [
         {
-          "word": "classified as an ice giant",
-          "meaning": "被归为冰巨星",
-          "example": "The guide explains why Uranus is classified as an ice giant."
+          "word": "countless",
+          "meaning": "无数的",
+          "example": "The library contains countless stories."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 176537,
-      "endMs": 180537,
-      "en": "The special thing about Uranus is that its axis of rotation is tilted sideways,",
-      "zh": "天王星特别之处在于，它的自转轴几乎横了过来，",
-      "note": "axis of rotation 是自转轴；sideways 给出倾斜的方向感。",
+      "startMs": 306040,
+      "endMs": 308920,
+      "en": "The most well-known object in the asteroid belt is Ceres.",
+      "zh": "小行星带中最著名的天体是谷神星。",
+      "note": "Ceres 是谷神星；well-known 表著名的。",
       "vocabs": [
         {
-          "word": "its axis of rotation is tilted sideways",
-          "meaning": "它的自转轴向一侧倾斜",
-          "example": "The model shows that its axis of rotation is tilted sideways."
+          "word": "well-known",
+          "meaning": "著名的",
+          "example": "The author is well-known in her field."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 180537,
-      "endMs": 182537,
-      "en": "in contrast to the seven other planets.",
-      "zh": "与另外七颗行星形成对比。",
-      "note": "in contrast to 后接对照对象，此处承接上一条的自转轴描述。",
+      "startMs": 309920,
+      "endMs": 314740,
+      "en": "The most well-known objects in the Kuiper belt are Pluto, Makemake and Haumea.",
+      "zh": "柯伊伯带最著名的天体是冥王星、鸟神星和妊神星。",
+      "note": "三个名称分别是 Pluto、Makemake、Haumea；为天文学专名。",
       "vocabs": [
         {
-          "word": "in contrast to",
-          "meaning": "与……形成对比",
-          "example": "The second layout is very open, in contrast to the first."
+          "word": "Kuiper belt",
+          "meaning": "柯伊伯带",
+          "example": "Many icy objects are found in the Kuiper belt."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 182537,
-      "endMs": 184537,
-      "en": "Uranus has many moons of its own.",
-      "zh": "天王星也有自己的许多颗卫星。",
-      "note": "of its own 强调属于该天体的卫星系统。",
+      "startMs": 316420,
+      "endMs": 321500,
+      "en": "Usually, we describe the asteroid belt as a dense collection of bodies that constantly collide.",
+      "zh": "通常，我们把小行星带描述成密集聚集、不断相互碰撞的天体群。",
+      "note": "describe ... as 表将……描述为；body 在天文学中表示天体。",
       "vocabs": [
         {
-          "word": "many moons of its own",
-          "meaning": "它自己的许多颗卫星",
-          "example": "The fictional world has many moons of its own."
+          "word": "collide",
+          "meaning": "碰撞",
+          "example": "The two objects may collide."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 186537,
-      "endMs": 190537,
-      "en": "Neptune is the most distant of the eight planets and is similar to Uranus.",
-      "zh": "海王星是八大行星中离太阳最远的，与天王星相似。",
-      "note": "most distant 是最高级；of 引出比较所涵盖的范围。",
+      "startMs": 323100,
+      "endMs": 331120,
+      "en": "But in fact, the asteroids are distributed across an area that is so indescribably large that it's even difficult to see two asteroids at once.",
+      "zh": "但事实上，小行星分布在一个大得难以形容的区域，甚至很难同时看到两颗小行星。",
+      "note": "so ... that 引出结果；at once 在此指同时，而不是立即。",
       "vocabs": [
         {
-          "word": "the most distant of the eight planets",
-          "meaning": "八大行星中最远的一颗",
-          "example": "The diagram places the most distant of the eight planets at the far end."
+          "word": "indescribably",
+          "meaning": "难以形容地",
+          "example": "The view was indescribably beautiful."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 191537,
-      "endMs": 196537,
-      "en": "It is so far from the Sun that one Neptune year takes about 165 Earth years.",
-      "zh": "它离太阳很远，一个海王星年约等于 165 个地球年。",
-      "note": "这里的 year 指绕太阳公转一周所需的时间；about 表示近似值。",
+      "startMs": 332640,
+      "endMs": 341240,
+      "en": "Despite the billions of objects in them, the asteroid belts are fairly empty places, and nonetheless, there are collisions over and over again.",
+      "zh": "尽管包含数十亿颗天体，这些小行星带仍是相当空旷的地方，然而碰撞还是一次又一次地发生。",
+      "note": "despite 表尽管，nonetheless 表不过仍然；over and over again 表反复。",
       "vocabs": [
         {
-          "word": "one Neptune year",
-          "meaning": "一个海王星年",
-          "example": "The chart compares one Neptune year with the years of other planets."
+          "word": "nonetheless",
+          "meaning": "尽管如此；仍然",
+          "example": "The path was difficult, but we continued nonetheless."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 198537,
-      "endMs": 205537,
-      "en": "Neptune has the fastest known planetary winds in the Solar System.",
-      "zh": "太阳系已知风速最快的行星风出现在海王星上。",
-      "note": "known 限定比较只涉及已知观测；planetary 修饰 winds。",
+      "startMs": 342020,
+      "endMs": 344420,
+      "en": "The mass of both belts is also unimpressive.",
+      "zh": "这两条带的质量也并不惊人。",
+      "note": "unimpressive 指不令人惊叹；此处用于相对行星的质量比较。",
       "vocabs": [
         {
-          "word": "the fastest known planetary winds",
-          "meaning": "已知速度最快的行星风",
-          "example": "The exhibit describes the fastest known planetary winds."
+          "word": "unimpressive",
+          "meaning": "并不惊人的",
+          "example": "The first draft was unimpressive."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 207537,
-      "endMs": 209537,
-      "en": "It has a system of moons, including Triton.",
-      "zh": "海王星也有一组卫星，其中包括海卫一。",
-      "note": "including 引出部分例子；Triton 是海卫一的英文专名。",
+      "startMs": 344420,
+      "endMs": 353720,
+      "en": "The asteroid belt has a little less than 4% of our Moon's mass, and the Kuiper belt is only between one twenty-fifth and one tenth of Earth's mass.",
+      "zh": "小行星带的质量略低于月球质量的4%，柯伊伯带的质量也只有地球质量的二十五分之一至十分之一。",
+      "note": "a little less than 表略低于；分数使用序数词 twenty-fifth、tenth，保留原片估算。",
       "vocabs": [
         {
-          "word": "including Triton",
-          "meaning": "包括海卫一",
-          "example": "The display introduces several moons, including Triton."
+          "word": "mass",
+          "meaning": "质量",
+          "example": "The mass of an object can be measured."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 210537,
-      "endMs": 216537,
-      "en": "If we compare the sizes of the planets, the differences between them become even clearer.",
-      "zh": "把各行星的大小放在一起比较，差别就更明显了。",
-      "note": "between 引出被比较的对象；even clearer 中 even 加强比较级的语气。",
+      "startMs": 356960,
+      "endMs": 359540,
+      "en": "One day the solar system will cease to exist.",
+      "zh": "总有一天，太阳系将不复存在。",
+      "note": "cease to exist 表停止存在；此处是原片对遥远未来的概括。",
       "vocabs": [
         {
-          "word": "the differences between them",
-          "meaning": "它们之间的差别",
-          "example": "The two pictures make the differences between them easier to see."
+          "word": "cease to exist",
+          "meaning": "不复存在",
+          "example": "The old organization ceased to exist."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 217537,
-      "endMs": 221537,
-      "en": "Jupiter is the largest and most massive planet.",
-      "zh": "木星是体型最大、质量也最大的行星。",
-      "note": "largest 在这里说尺寸，most massive 说质量，是两项不同的比较。",
+      "startMs": 360680,
+      "endMs": 364780,
+      "en": "The Sun will die, and Mercury, Venus and maybe Earth too will be destroyed.",
+      "zh": "太阳将死亡，水星、金星，也许还有地球，都会被摧毁。",
+      "note": "maybe 表示不确定性；天体演化叙述使用将来时。",
       "vocabs": [
         {
-          "word": "the largest and most massive planet",
-          "meaning": "体型最大、质量也最大的行星",
-          "example": "The planet chart highlights the largest and most massive planet."
+          "word": "destroyed",
+          "meaning": "被摧毁",
+          "example": "The old bridge was destroyed in the storm."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 222537,
-      "endMs": 227537,
-      "en": "Small Mercury, on the other hand, is even smaller than one of Jupiter's moons, Ganymede.",
-      "zh": "相较之下，小小的水星比木星的一颗卫星木卫三还要小。",
-      "note": "even 加强比较级；此处比较尺寸，Ganymede 是木卫三。",
+      "startMs": 366360,
+      "endMs": 372840,
+      "en": "In 500 million years, it will become hotter and hotter until at some point it will melt Earth's crust.",
+      "zh": "五亿年后，它将越来越热，直到某个时刻融化地壳。",
+      "note": "hotter and hotter 表逐渐变热；时间和情景是原片2013年预测性说法，并非精确时间表。",
       "vocabs": [
         {
-          "word": "even smaller than",
-          "meaning": "甚至比……还小",
-          "example": "The last model is even smaller than the first."
+          "word": "crust",
+          "meaning": "地壳；外壳",
+          "example": "Earth's crust is its outer rocky layer."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 228537,
-      "endMs": 234537,
-      "en": "Jupiter alone accounts for about 70 percent of the combined mass of all eight planets",
-      "zh": "仅木星就约占八颗行星总质量的 70%，",
-      "note": "account for 在这里表示占某个份额；分母是八颗行星合计的质量，并非整个太阳系。",
+      "startMs": 375120,
+      "endMs": 381300,
+      "en": "Then the Sun will grow and grow and either swallow Earth, or at least turn it into a sea of lava.",
+      "zh": "接着，太阳会不断膨胀，要么吞没地球，要么至少将地球变成一片熔岩海洋。",
+      "note": "either ... or ... 连接两种可能；原片描写太阳演化的设想。",
       "vocabs": [
         {
-          "word": "accounts for about 70 percent",
-          "meaning": "约占 70%",
-          "example": "The largest category accounts for about 70 percent of the total in this chart."
+          "word": "swallow",
+          "meaning": "吞没",
+          "example": "The rising water swallowed the path."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 234537,
-      "endMs": 236537,
-      "en": "and has a massive impact on its surroundings.",
-      "zh": "并对周围环境有很大的影响。",
-      "note": "massive 在这里形容影响很大；and 把本条与上条的木星描述并列。",
+      "startMs": 384220,
+      "endMs": 395000,
+      "en": "When it has burnt up all its fuel and lost most of its mass, it will shrink to a white dwarf and burn gently for a few billion more years before it goes out entirely.",
+      "zh": "当它耗尽全部燃料并丧失大部分质量后，会缩小成一颗白矮星，温和地燃烧数十亿年，然后完全熄灭。",
+      "note": "burnt up 表耗尽；白矮星主要逐渐冷却，原片的燃烧是通俗比喻。",
       "vocabs": [
         {
-          "word": "a massive impact on its surroundings",
-          "meaning": "对周围环境的巨大影响",
-          "example": "The new railway had a massive impact on its surroundings."
+          "word": "white dwarf",
+          "meaning": "白矮星",
+          "example": "A white dwarf is a stellar remnant."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 237537,
-      "endMs": 242537,
-      "en": "Jupiter's gravity can send small bodies away from Earth's neighborhood,",
-      "zh": "木星的引力能让一些小天体远离地球附近区域，",
-      "note": "neighborhood 在这里比喻邻近的太空区域；can 表示可能，不是每个小天体都会如此。",
+      "startMs": 396500,
+      "endMs": 400580,
+      "en": "Then, at the latest, life in the solar system will no longer be possible.",
+      "zh": "到那时最迟，太阳系中将不再可能存在生命。",
+      "note": "at the latest 表最迟；原句是作者的遥远未来图景，非已验证结论。",
       "vocabs": [
         {
-          "word": "away from Earth's neighborhood",
-          "meaning": "远离地球附近区域",
-          "example": "The illustration shows an object moving away from Earth's neighborhood."
+          "word": "at the latest",
+          "meaning": "最迟",
+          "example": "Please arrive by eight at the latest."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 242537,
-      "endMs": 244537,
-      "en": "but it can also redirect others inward, so it isn't a simple shield.",
-      "zh": "但也可能让另一些小天体转向太阳系内侧，所以不能简单地把木星看作一面盾牌。",
-      "note": "shield 是比喻；but 与 also 说明可以有不同方向的影响，不是单向的保护。研究参考：https://arxiv.org/abs/0806.2795。",
+      "startMs": 401260,
+      "endMs": 403460,
+      "en": "The Milky Way will not even notice it.",
+      "zh": "银河系甚至不会注意到这一切。",
+      "note": "notice 在此将银河系拟人化，突出宇宙尺度的反差。",
       "vocabs": [
         {
-          "word": "it isn't a simple shield",
-          "meaning": "它并不是简单的一面盾牌",
-          "example": "The caption explains why it isn't a simple shield."
+          "word": "notice",
+          "meaning": "注意到",
+          "example": "Did you notice the small change?"
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 246537,
-      "endMs": 251537,
-      "en": "But even Jupiter is a dwarf in comparison to our star, the Sun.",
-      "zh": "但哪怕是木星，和我们的恒星太阳一比，也像个小个子。",
-      "note": "in comparison to 引出参照物；dwarf 在此是形象说法，并非木星的天体类别。",
+      "startMs": 403460,
+      "endMs": 411500,
+      "en": "A small part of it in one of its arms will become just a tiny bit darker, and mankind will cease to exist.",
+      "zh": "它某条旋臂中的一小部分只会暗一点点，而人类将不复存在。",
+      "note": "arms 指银河旋臂；just a tiny bit 强调程度很小。",
       "vocabs": [
         {
-          "word": "a dwarf in comparison to",
-          "meaning": "与……相比像个小个子",
-          "example": "The old station is a dwarf in comparison to the new terminal."
+          "word": "a tiny bit",
+          "meaning": "一点点",
+          "example": "The room became a tiny bit warmer."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 251537,
-      "endMs": 254537,
-      "en": "Calling it massive does not do justice to the Sun.",
-      "zh": "光说太阳质量巨大，还远不足以形容它。",
-      "note": "do justice to 是习语，表示充分体现事物的特点；否定表示形容得还不到位。",
+      "startMs": 412340,
+      "endMs": 416680,
+      "en": "Or leave the solar system in search of a new home.",
+      "zh": "或者离开太阳系，寻找一个新的家园。",
+      "note": "in search of 表为寻求；省略主语 mankind，承接前文另一种未来设想。",
       "vocabs": [
         {
-          "word": "does not do justice to",
-          "meaning": "不足以如实体现……",
-          "example": "That small drawing does not do justice to the landscape."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 255537,
-      "endMs": 259537,
-      "en": "It makes up 99.86% of the mass in our solar system.",
-      "zh": "太阳占太阳系总质量的 99.86%。",
-      "note": "百分比的比较对象是质量，不是体积或直径。参见 NASA 太阳系资料：https://science.nasa.gov/solar-system/solar-system-facts/。",
-      "vocabs": [
-        {
-          "word": "99.86% of the mass",
-          "meaning": "总质量的 99.86%",
-          "example": "The caption specifies a percentage of the mass rather than the volume."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 260537,
-      "endMs": 263537,
-      "en": "For the most part, it consists of hydrogen and helium.",
-      "zh": "太阳主要由氢和氦组成。",
-      "note": "放在句首限定总体情况，不表示完全由两种成分组成。",
-      "vocabs": [
-        {
-          "word": "For the most part",
-          "meaning": "大体上；主要",
-          "example": "For the most part, the plan stayed the same."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 263537,
-      "endMs": 267537,
-      "en": "Only less than 2% is made up of heavy elements like oxygen or iron.",
-      "zh": "氧、铁等比氢和氦重的元素，合计只占不到 2%。",
-      "note": "like 引出例子；在本句的天文学语境里，heavy 指比氢和氦重。",
-      "vocabs": [
-        {
-          "word": "heavy elements like oxygen or iron",
-          "meaning": "氧或铁等较重元素",
-          "example": "The chart mentions heavy elements like oxygen or iron."
-        }
-      ]
-    },
-    {
-      "id": 67,
-      "startMs": 269537,
-      "endMs": 274537,
-      "en": "In its core, the Sun fuses hydrogen into helium,",
-      "zh": "太阳核心中的氢聚变成氦，",
-      "note": "fuse A into B 说明形成的产物；地点由前面的 In its core 限定。",
-      "vocabs": [
-        {
-          "word": "the Sun fuses hydrogen into helium",
-          "meaning": "太阳把氢聚变成氦",
-          "example": "The text explains that the Sun fuses hydrogen into helium."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 274537,
-      "endMs": 278537,
-      "en": "releasing the energy that ultimately powers its light.",
-      "zh": "释放出的能量最终让太阳发光。",
-      "note": "ultimately 表示沿着过程追溯到最终效果；it 的所属对象是太阳。",
-      "vocabs": [
-        {
-          "word": "ultimately powers its light",
-          "meaning": "最终为它发光提供能量",
-          "example": "The battery ultimately powers its light."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 281537,
-      "endMs": 283537,
-      "en": "But not only the eight planets orbit our Sun.",
-      "zh": "不过，绕太阳运行的并不只有这八颗行星。",
-      "note": "外层的 not only 强调还有别的天体；orbit 作动词时可以直接带宾语。",
-      "vocabs": [
-        {
-          "word": "the eight planets orbit our Sun",
-          "meaning": "八颗行星绕太阳运行",
-          "example": "The chart shows how the eight planets orbit our Sun."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 284537,
-      "endMs": 287537,
-      "en": "Asteroids, comets and other small bodies also orbit it.",
-      "zh": "小行星、彗星和其他小天体也绕太阳运行。",
-      "note": "body 在天文学中指独立天体；other 说明列举并不完整。",
-      "vocabs": [
-        {
-          "word": "other small bodies",
-          "meaning": "其他小天体",
-          "example": "The map includes several other small bodies."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 288537,
-      "endMs": 291537,
-      "en": "Two prominent concentrations of small bodies are",
-      "zh": "小天体有两片主要的集中区域：",
-      "note": "concentration 在这里指空间上的聚集，不是液体浓度；具体区域接在下条。",
-      "vocabs": [
-        {
-          "word": "Two prominent concentrations",
-          "meaning": "两处显著的集中区域",
-          "example": "The map shows two prominent concentrations of buildings."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 291537,
-      "endMs": 294537,
-      "en": "the asteroid belt between Mars and Jupiter",
-      "zh": "火星和木星之间的小行星带，",
-      "note": "belt 指大致呈带状的区域；between 交代它夹在哪两个参照物之间。",
-      "vocabs": [
-        {
-          "word": "the asteroid belt",
-          "meaning": "小行星带",
-          "example": "The model labels the asteroid belt."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 294537,
-      "endMs": 297537,
-      "en": "and the Kuiper Belt beyond Neptune.",
-      "zh": "以及海王星轨道之外的柯伊伯带。",
-      "note": "beyond 在这里按距太阳的方向理解，表示在海王星轨道以外。",
-      "vocabs": [
-        {
-          "word": "the Kuiper Belt beyond Neptune",
-          "meaning": "海王星之外的柯伊伯带",
-          "example": "The diagram marks the Kuiper Belt beyond Neptune."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 298537,
-      "endMs": 302537,
-      "en": "These regions include small bodies of many sizes,",
-      "zh": "这些区域里有各种大小的小天体，",
-      "note": "of many sizes 作后置修饰，强调尺寸不是统一的；逗号接后续补充。",
-      "vocabs": [
-        {
-          "word": "small bodies of many sizes",
-          "meaning": "大小各异的小天体",
-          "example": "The exhibit compares small bodies of many sizes."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 302537,
-      "endMs": 304537,
-      "en": "and some Kuiper Belt objects are dwarf planets.",
-      "zh": "柯伊伯带的一些天体属于矮行星。",
-      "note": "some 只指其中一部分；dwarf planets 是天体分类，与第 62 条的小个子比喻不同。",
-      "vocabs": [
-        {
-          "word": "some Kuiper Belt objects are dwarf planets",
-          "meaning": "一些柯伊伯带天体是矮行星",
-          "example": "The exhibit notes that some Kuiper Belt objects are dwarf planets."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 306298,
-      "endMs": 309898,
-      "en": "The most well-known object in the asteroid belt is Ceres.",
-      "zh": "小行星带最有名的天体是谷神星。",
-      "note": "belt 在天文学中指天体分布的带状区域，不是实体环带。",
-      "vocabs": [
-        {
-          "word": "the asteroid belt",
-          "meaning": "小行星带",
-          "example": "The diagram shows where the asteroid belt lies."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 309898,
-      "endMs": 313298,
-      "en": "The most well-known objects in the Kuiper belt are Pluto,",
-      "zh": "柯伊伯带最有名的天体有冥王星、",
-      "note": "in 表示所属区域；天体名单在下一条继续。",
-      "vocabs": [
-        {
-          "word": "in the Kuiper belt",
-          "meaning": "在柯伊伯带",
-          "example": "The exhibit highlights several objects in the Kuiper belt."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 313298,
-      "endMs": 316298,
-      "en": "Makemake and Haumea.",
-      "zh": "鸟神星和妊神星。",
-      "note": "两者都是天体专名；and 连接跨字幕列举中的最后两项。",
-      "vocabs": [
-        {
-          "word": "Makemake and Haumea",
-          "meaning": "鸟神星和妊神星",
-          "example": "The poster gives Makemake and Haumea their own labels."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 316298,
-      "endMs": 322898,
-      "en": "Usually, we describe the asteroid belt as a dense collection of bodies that constantly collide.",
-      "zh": "我们往往把小行星带说成是天体密布、不断发生碰撞的地方。",
-      "note": "body 在天文学语境中指天体；这一描述是影片接下来要纠正的印象。",
-      "vocabs": [
-        {
-          "word": "a dense collection of bodies",
-          "meaning": "一群密集分布的天体",
-          "example": "The painting makes the distant lights look like a dense collection of bodies."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 322898,
-      "endMs": 328298,
-      "en": "But in fact, the asteroids are distributed across an area that is so indescribably large",
-      "zh": "但实际上，小行星散布在一片大得难以想象的区域里，",
-      "note": "across 强调跨越整个范围；so 的结果由下一条的 that 引出。",
-      "vocabs": [
-        {
-          "word": "are distributed across",
-          "meaning": "分布在……各处",
-          "example": "The observation stations are distributed across the island."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 328298,
-      "endMs": 332698,
-      "en": "that it's even difficult to see two asteroids at once.",
-      "zh": "以至于很难同时看到两颗小行星。",
-      "note": "at once 可指“同时”或“立刻”；这里和 two asteroids 连用，指同一时间。",
-      "vocabs": [
-        {
-          "word": "at once",
-          "meaning": "同时",
-          "example": "We couldn't hear two speakers at once."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 332698,
-      "endMs": 337898,
-      "en": "Despite the billions of objects in them, the asteroid belts are fairly empty places.",
-      "zh": "尽管其中有数十亿个天体，这些带状区域仍相当空旷。",
-      "note": "fairly 表示相当、还算；这里说相对稀疏，并不是没有天体。",
-      "vocabs": [
-        {
-          "word": "fairly empty places",
-          "meaning": "相当空旷的地方",
-          "example": "The platforms become fairly empty places after the last train."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 337898,
-      "endMs": 341898,
-      "en": "Collisions still happen over long spans of time.",
-      "zh": "不过，在漫长的时间里，碰撞还是会发生。",
-      "note": "over 引出过程延续的时段；still 表明稀疏不等于完全不会相撞。",
-      "vocabs": [
-        {
-          "word": "over long spans of time",
-          "meaning": "在漫长的时间跨度内",
-          "example": "Small changes add up over long spans of time."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 341898,
-      "endMs": 345098,
-      "en": "Neither belt contains much mass compared with a major planet.",
-      "zh": "与主要行星相比，这两处天体带的总质量都不大。",
-      "note": "compared with 引出比较对象；neither 表示这两个区域都不符合“质量大”的说法。",
-      "vocabs": [
-        {
-          "word": "compared with a major planet",
-          "meaning": "与主要行星相比",
-          "example": "The moons are small compared with a major planet."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 345098,
-      "endMs": 349698,
-      "en": "The asteroid belt contains only a few percent of the Moon's mass.",
-      "zh": "小行星带的总质量只有月球质量的百分之几。",
-      "note": "a few percent 表示一个不精确的小比例；后面的 of 引出比较基准。",
-      "vocabs": [
-        {
-          "word": "only a few percent",
-          "meaning": "仅有百分之几",
-          "example": "Only a few percent of the original pages were damaged."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 349698,
-      "endMs": 354298,
-      "en": "Estimates for the mass of the Kuiper Belt vary.",
-      "zh": "对柯伊伯带总质量的估算不尽相同。",
-      "note": "estimates 是推断值，不是对所有天体直接称重的结果；NASA 柯伊伯带资料：https://science.nasa.gov/resource/kuiper-belt-in-depth/ 。",
-      "vocabs": [
-        {
-          "word": "Estimates for the mass",
-          "meaning": "对质量的估算",
-          "example": "Estimates for the mass vary depending on the available measurements."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 357298,
-      "endMs": 360498,
-      "en": "One day, the Solar System will be very different from the one we know.",
-      "zh": "终有一天，太阳系会变得和我们熟悉的太阳系大不相同。",
-      "note": "different from 后接比较对象；the one 在这里代指前面提到的 Solar System。",
-      "vocabs": [
-        {
-          "word": "very different from",
-          "meaning": "与……大不相同",
-          "example": "The new library is very different from the one I remember."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 360498,
-      "endMs": 366498,
-      "en": "As the Sun becomes a red giant, Mercury and Venus are likely to be engulfed; Earth's fate is less certain.",
-      "zh": "太阳变成红巨星时，水星和金星很可能被吞没；地球的结局没那么确定。",
-      "note": "less certain 是比较级，指地球的结局比水星和金星更难确定，而非已经知道地球一定会幸存。参见 NASA：https://science.nasa.gov/sun/facts/",
-      "vocabs": [
-        {
-          "word": "Earth's fate is less certain",
-          "meaning": "地球的结局没那么确定",
-          "example": "In the fictional story, Earth's fate is less certain than the opening scene suggests."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 366498,
-      "endMs": 375498,
-      "en": "The Sun will brighten gradually long before the red giant stage, threatening Earth's habitability.",
-      "zh": "早在红巨星阶段之前，太阳就会逐渐变亮，威胁地球的宜居性。",
-      "note": "long 修饰 before，强调时间间隔很大；不是到了红巨星阶段才开始变亮。",
-      "vocabs": [
-        {
-          "word": "long before",
-          "meaning": "远早于；早在……之前",
-          "example": "The building served as a school long before it became a museum."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 375498,
-      "endMs": 384498,
-      "en": "As it expands, it could engulf Earth or at least leave it severely heated.",
-      "zh": "太阳在膨胀时可能吞没地球；即使没有，地球也会变得极其炎热。",
-      "note": "前面是较极端的可能，后面是范围较小的后果；这里并未断定太阳一定会吞没地球。",
-      "vocabs": [
-        {
-          "word": "or at least",
-          "meaning": "或者至少；即便不……也至少……",
-          "example": "We can try to finish the map, or at least mark the main roads."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 384498,
-      "endMs": 387498,
-      "en": "After shedding its outer layers,",
-      "zh": "太阳抛掉外层物质后，",
-      "note": "after 加 -ing 表示先后顺序；shedding 的逻辑主语是下一条的 the Sun。",
-      "vocabs": [
-        {
-          "word": "After shedding its outer layers",
-          "meaning": "在抛掉外层物质后",
-          "example": "After shedding its outer layers, the star leaves behind a compact remnant in the model."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 387498,
-      "endMs": 395498,
-      "en": "the Sun will leave behind a white dwarf that gradually cools.",
-      "zh": "会留下一颗逐渐冷却的白矮星。",
-      "note": "leave behind 表示变化结束后仍留下某物；white dwarf 是「白矮星」。参见 NASA 太阳演化概述：https://science.nasa.gov/sun/facts/",
-      "vocabs": [
-        {
-          "word": "leave behind a white dwarf",
-          "meaning": "留下一颗白矮星",
-          "example": "The model shows how a star like the Sun can leave behind a white dwarf."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 395498,
-      "endMs": 400498,
-      "en": "That will radically change conditions in the Solar System.",
-      "zh": "这将彻底改变太阳系的环境。",
-      "note": "radically 强调改变的程度；conditions 在此描述环境状况，不是「条款」。",
-      "vocabs": [
-        {
-          "word": "radically change conditions",
-          "meaning": "从根本上改变环境",
-          "example": "A long dry season can radically change conditions around the lake."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 400498,
-      "endMs": 403498,
-      "en": "On the scale of the Milky Way, the loss of a single Sun hardly registers.",
-      "zh": "但放到整个银河系的尺度上，少掉一颗像太阳这样的恒星，几乎察觉不到。",
-      "note": "hardly 是否定程度副词；register 在这里指引起注意，而不是办理登记。",
-      "vocabs": [
-        {
-          "word": "hardly registers",
-          "meaning": "几乎察觉不到",
-          "example": "The tiny wrinkle hardly registers from across the room."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 403498,
-      "endMs": 408498,
-      "en": "One small region will become a tiny bit darker.",
-      "zh": "只有一小片区域会暗上一点点。",
-      "note": "a tiny bit 修饰比较级 darker，强调变化很小。",
-      "vocabs": [
-        {
-          "word": "a tiny bit darker",
-          "meaning": "暗上一点点",
-          "example": "The new shade of blue is a tiny bit darker."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 408498,
-      "endMs": 411498,
-      "en": "We cannot predict whether humans will still exist then,",
-      "zh": "我们无法预测到那时人类是否还会存在，",
-      "note": "whether 引出两种可能，不预设哪一种为真；下一条用 or 接着提出另一种未知。",
-      "vocabs": [
-        {
-          "word": "We cannot predict whether",
-          "meaning": "我们无法预测是否……",
-          "example": "We cannot predict whether the outdoor show will go ahead."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 411498,
-      "endMs": 416498,
-      "en": "or whether distant descendants might have found another home.",
-      "zh": "也不知道遥远的后代是否可能已经找到了另一个家园。",
-      "note": "distant 在这里指相隔许多代，不是住得远；might have found 是对遥远未来的假想，不是预测。",
-      "vocabs": [
-        {
-          "word": "distant descendants",
-          "meaning": "遥远未来的后代",
-          "example": "The novel imagines distant descendants reading a letter from our time."
+          "word": "in search of",
+          "meaning": "寻找；寻求",
+          "example": "They traveled in search of new opportunities."
         }
       ]
     }
