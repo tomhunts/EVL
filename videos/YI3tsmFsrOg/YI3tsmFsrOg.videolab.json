@@ -6,1186 +6,1006 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
+      "startMs": 900,
       "endMs": 9000,
-      "en": "A microscopic contest has been going on for billions of years, largely unnoticed by us.",
-      "zh": "一场微观世界里的较量持续了数十亿年，我们却几乎没有察觉。",
-      "note": "largely 表很大程度上，不等于完全；unnoticed by 指没有引起谁的注意。 本条是带有【科学说明】【数据更新】【健康说明】【范围说明】的学习版，不是逐字字幕。",
+      "en": "A war has been raging for billions of years, killing trillions every single day while we don't even notice.",
+      "zh": "一场战争已持续数十亿年，每天造成数万亿个生命死亡，而我们甚至毫无察觉。",
+      "note": "has been raging 是现在完成进行时；这里的战争和数字是微生物生态的拟人化描述，非人类战争。",
       "vocabs": [
         {
-          "word": "largely unnoticed by us",
-          "meaning": "基本没被我们察觉",
-          "example": "The change went largely unnoticed by us."
+          "word": "raging",
+          "meaning": "激烈持续的",
+          "example": "A storm has been raging outside."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 10000,
-      "endMs": 17000,
-      "en": "The video calls one side the deadliest entity on Earth: the bacteriophage, or phage for short.",
-      "zh": "影片把其中一方称为地球上“最致命的存在”：噬菌体，英语简称 phage。",
-      "note": "for short 用来给出简称；“最致命”是片中的修辞，后面会限定对象。",
+      "startMs": 9560,
+      "endMs": 17060,
+      "en": "The war is fought by the single deadliest entity on our planet, the bacteriophage, or phage for short.",
+      "zh": "进行这场战争的是地球上最致命的一种存在：噬菌体，简称 phage。",
+      "note": "for short 表简称；标题的致命对象主要是细菌，而非人类。",
       "vocabs": [
         {
-          "word": "or phage for short",
-          "meaning": "简称 phage",
-          "example": "They call the reading room the North Library, or North for short."
+          "word": "bacteriophage",
+          "meaning": "噬菌体",
+          "example": "A bacteriophage is a virus that infects bacteria."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 17000,
-      "endMs": 34000,
-      "en": "A phage is a virus, not quite alive, not quite dead. Also, they look as if someone made them up.",
-      "zh": "噬菌体是一种病毒：说它是活的，似乎不完全对，说它是死的，也不太贴切。它们的样子还像是有人编出来的一样。",
-      "note": "as if 引出外观印象；make up 在这里是虚构，不是组成。",
+      "startMs": 25960,
+      "endMs": 30840,
+      "en": "A phage is a virus, not quite alive, not quite dead.",
+      "zh": "噬菌体是一种病毒，既不能完全算活着，也不能完全算死了。",
+      "note": "not quite 表不完全；作者以通俗方式表达病毒生命属性的概念争议。",
       "vocabs": [
         {
-          "word": "as if someone made them up",
-          "meaning": "仿佛是有人编出来的",
-          "example": "The names read as if someone made them up."
+          "word": "not quite",
+          "meaning": "不完全；还不算",
+          "example": "The answer is not quite correct."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 34000,
-      "endMs": 40000,
-      "en": "Some familiar phages have a head shaped like an icosahedron, a solid with 20 faces and 30 edges.",
-      "zh": "一些常见例子里的噬菌体，头部像二十面体：这种立体图形有二十个面、三十条棱。",
-      "note": "shaped like 表外形相似；some 限定这不是所有噬菌体共有的形状。",
+      "startMs": 31680,
+      "endMs": 34240,
+      "en": "Also, they look as if someone made them up.",
+      "zh": "而且，它们的外形仿佛是某人凭空编出来的。",
+      "note": "as if 表仿佛；make up 在此表示虚构。",
       "vocabs": [
         {
-          "word": "shaped like an icosahedron",
-          "meaning": "形状像二十面体",
-          "example": "The paper ornament is shaped like an icosahedron."
+          "word": "made them up",
+          "meaning": "把它们编造出来",
+          "example": "The stories sounded as if someone made them up."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 40000,
-      "endMs": 46000,
-      "en": "The head holds genetic material, and many of these phages also have a tail.",
-      "zh": "头部装着遗传物质，其中许多噬菌体还带有尾部。",
-      "note": "also 增补另一项特征；many of these 说的是片中这部分例子。",
+      "startMs": 35040,
+      "endMs": 39940,
+      "en": "Their head is an icosahedron, a sort of dice with 20 faces and 30 edges.",
+      "zh": "它们的头部是二十面体，一种有20个面和30条棱的骰子形状。",
+      "note": "icosahedron 为二十面体；dice 在此用于形状类比，非所有噬菌体形态相同。",
       "vocabs": [
         {
-          "word": "also have a tail",
-          "meaning": "还有尾部",
-          "example": "The models also have a tail."
+          "word": "icosahedron",
+          "meaning": "二十面体",
+          "example": "An icosahedron has twenty triangular faces."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 46000,
-      "endMs": 53000,
-      "en": "[Science note] Phages are among the most abundant biological particles on Earth; estimates vary.",
-      "zh": "【科学说明】噬菌体是地球上数量最多的生物颗粒之一，具体估算并不一致。",
-      "note": "vary 表数值有差异；among 把噬菌体放进数量最多的一组，不指定唯一名次。",
+      "startMs": 40660,
+      "endMs": 46540,
+      "en": "It contains the genetic material of the virus and often sits on a long tail that has leg-like fibers.",
+      "zh": "它包含病毒的遗传物质，通常位于一个长尾部上方，尾部具有类似腿的纤维。",
+      "note": "contains 表含有；leg-like 表形态像腿的。",
       "vocabs": [
         {
-          "word": "estimates vary",
-          "meaning": "估计值各不相同",
-          "example": "The total is uncertain because estimates vary."
+          "word": "genetic material",
+          "meaning": "遗传物质",
+          "example": "Genetic material carries biological information."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 53000,
-      "endMs": 57000,
-      "en": "And they are probably everywhere living things exist.",
-      "zh": "凡是有生物的地方，大概就能找到它们。",
-      "note": "probably 标出较宽泛的推测，不等于已经查遍全球。",
+      "startMs": 47620,
+      "endMs": 52820,
+      "en": "There are more phages on Earth than every other organism combined, including bacteria.",
+      "zh": "地球上的噬菌体比所有其他生物加起来还多，包括细菌。",
+      "note": "combined 表合计；原片数量是生态学估算和通俗概括。",
       "vocabs": [
         {
-          "word": "probably everywhere",
-          "meaning": "大概到处都有",
-          "example": "The tiny seeds are probably everywhere after the storm."
+          "word": "combined",
+          "meaning": "合计的",
+          "example": "The combined weight of the boxes was ten kilograms."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 57000,
-      "endMs": 63000,
-      "en": "They are found in and around the human body, including in the gut.",
-      "zh": "人体内外都发现过它们，肠道里也有。",
-      "note": "in 与 around 并列，分别说内部和周边；including 引出其中一个例子。",
+      "startMs": 54380,
+      "endMs": 57080,
+      "en": "And they are probably everywhere living things exist.",
+      "zh": "而且它们可能存在于所有有生命的地方。",
+      "note": "probably 表可能；everywhere 后跟限定存在地点的结构。",
       "vocabs": [
         {
-          "word": "in and around",
-          "meaning": "在……内部及周围",
-          "example": "There are benches in and around the courtyard."
+          "word": "probably",
+          "meaning": "可能；大概",
+          "example": "The results will probably change."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 63000,
-      "endMs": 68000,
-      "en": "The dramatic claim about deaths refers to bacteria, not people.",
-      "zh": "前面戏剧化说到的死亡，指的是细菌，不是人。",
-      "note": "refer to 表所指对象；not 对比修正了片头可能造成的误解。",
+      "startMs": 58200,
+      "endMs": 63300,
+      "en": "Billions are on your hands, in your intestines and your eyelids right now.",
+      "zh": "此刻就有数十亿个噬菌体在你的手上、肠道里和眼睑上。",
+      "note": "billions 表数十亿数量级；原片用于说明环境中广泛存在的噬菌体。",
       "vocabs": [
         {
-          "word": "refers to bacteria, not people",
-          "meaning": "指的是细菌，不是人",
-          "example": "The sentence refers to buildings, not streets."
+          "word": "intestines",
+          "meaning": "肠道",
+          "example": "The intestines are part of the digestive system."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 68000,
-      "endMs": 75000,
-      "en": "Bacteriophages infect bacteria, not human cells.",
-      "zh": "噬菌体感染的是细菌，不是人体细胞。",
-      "note": "not 引出对照；human 是修饰 cells 的定语。",
+      "startMs": 64120,
+      "endMs": 68840,
+      "en": "Which might make you nervous since phages are responsible for the majority of deaths on Earth.",
+      "zh": "这或许让你紧张，因为噬菌体造成地球上大多数死亡。",
+      "note": "which 承接上一句；此处强调微生物数量，死亡指细菌等微生物层面的原片修辞。",
       "vocabs": [
         {
-          "word": "not human cells",
-          "meaning": "不是人体细胞",
-          "example": "The models represent trees, not human cells."
+          "word": "majority",
+          "meaning": "大多数",
+          "example": "The majority of the group agreed."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 75000,
-      "endMs": 81000,
-      "en": "In ocean ecosystems, phages kill a substantial but variable share of bacteria.",
-      "zh": "在海洋生态系统中，噬菌体让相当一部分细菌死亡，不过这个比例会变化。",
-      "note": "substantial 说明比例不小，variable 表它不是固定值。",
+      "startMs": 69520,
+      "endMs": 75500,
+      "en": "But you're lucky. While they do commit genocide for breakfast, they only kill bacteria.",
+      "zh": "但你很幸运。虽然它们早饭就来一场种群大灭绝，但它们只杀死细菌。",
+      "note": "do 为强调，for breakfast 是夸张修辞；genocide 在此拟人化用于细菌，不是人类真实事件。",
       "vocabs": [
         {
-          "word": "a substantial but variable share",
-          "meaning": "相当大但会变化的比例",
-          "example": "The library receives a substantial but variable share of its books through donations."
+          "word": "while",
+          "meaning": "虽然；然而",
+          "example": "While the task is difficult, it is manageable."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 81000,
-      "endMs": 88000,
-      "en": "Phages depend on a suitable host to reproduce.",
-      "zh": "噬菌体要繁殖，离不开与之相容的宿主。",
-      "note": "depend on 引出所依赖的对象；suitable 表与具体对象相配。",
+      "startMs": 76220,
+      "endMs": 81080,
+      "en": "Up to 40% of all bacteria in the oceans are killed by them every single day.",
+      "zh": "每天海洋中多达40%的细菌被它们杀死。",
+      "note": "up to 表最高可达；比例是原片引用的生态估算，不能视为各海域的固定比例。",
       "vocabs": [
         {
-          "word": "depend on a suitable host",
-          "meaning": "依赖合适的宿主",
-          "example": "The fictional guest rooms depend on a suitable host."
+          "word": "up to",
+          "meaning": "高达",
+          "example": "The room holds up to forty people."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 88000,
-      "endMs": 93000,
-      "en": "They're not much more than genetic material in a hull, and they specialize.",
-      "zh": "它们的构造大致就是外壳加遗传物质，而且各有特定的宿主范围。",
-      "note": "这个短语用来把描述简化到核心，并不表示不存在其他区别。",
+      "startMs": 82460,
+      "endMs": 88560,
+      "en": "But phages also have major flaws. Like any other virus, phages need a host to survive and reproduce.",
+      "zh": "但噬菌体也有重大弱点。和任何其他病毒一样，它们需要宿主来存活和繁殖。",
+      "note": "host 表宿主；like any other ... 表与其他同类一样。",
       "vocabs": [
         {
-          "word": "not much more than",
-          "meaning": "大致不过是……",
-          "example": "The shelter was not much more than a roof and two walls."
+          "word": "host",
+          "meaning": "宿主",
+          "example": "A virus requires a suitable host."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 93000,
-      "endMs": 100000,
-      "en": "Many phages can infect only certain species or strains of bacteria.",
-      "zh": "许多噬菌体只能感染特定物种或特定菌株的细菌。",
-      "note": "only 限定范围；species 单复数同形，certain 表特定而非已无疑问。",
+      "startMs": 89200,
+      "endMs": 93740,
+      "en": "They're not much more than genetic material in a hull, and they specialize.",
+      "zh": "它们基本上只是外壳包裹的遗传物质，而且具有特异性。",
+      "note": "not much more than 指除此之外并无多少；hull 原指外壳，这里形容病毒结构。",
       "vocabs": [
         {
-          "word": "only certain species",
-          "meaning": "只有某些物种",
-          "example": "Only certain species appear in this illustrated guide."
+          "word": "specialize",
+          "meaning": "特化；专门针对",
+          "example": "Different cells specialize in different functions."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 100000,
-      "endMs": 102000,
-      "en": "These are its prey.",
-      "zh": "影片把这些细菌比作它的猎物。",
-      "note": "prey 泛指被捕食的对象；在这段解说里，“猎物”是感染关系的比喻。",
+      "startMs": 94420,
+      "endMs": 102220,
+      "en": "Usually, a phage has chosen one specific bacteria and maybe some of its very close relatives. These are its prey.",
+      "zh": "通常，一个噬菌体针对一种特定的细菌，也许还有一些与其关系非常近的细菌。这些就是它的猎物。",
+      "note": "specific 表特定的；原片 one specific bacteria 口语用词保留，规范单数通常为 bacterium。",
       "vocabs": [
         {
-          "word": "These are its prey.",
-          "meaning": "这些就是它的“猎物”。",
-          "example": "In the picture book, the owl sees two mice. These are its prey."
+          "word": "specific",
+          "meaning": "特定的",
+          "example": "Each group has a specific task."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 102000,
-      "endMs": 109000,
-      "en": "This narrow range is called host specificity.",
-      "zh": "这种狭窄的范围就叫宿主特异性。",
-      "note": "this 回指前面限定的对象；range 表适用范围而非物理距离。",
+      "startMs": 103160,
+      "endMs": 108980,
+      "en": "Imagine a phage as like a cruise missile that only hunts and kills members of one very unlucky family.",
+      "zh": "把噬菌体想象成一种只追踪并杀死某个倒霉家族成员的巡航导弹。",
+      "note": "作者借军事意象比喻噬菌体的宿主特异性，讨论对象是细菌，不涉及武器设计。",
       "vocabs": [
         {
-          "word": "This narrow range",
-          "meaning": "这个狭窄的范围",
-          "example": "This narrow range is enough for our first comparison."
+          "word": "unlucky",
+          "meaning": "不走运的",
+          "example": "We were unlucky with the weather."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 109000,
-      "endMs": 116000,
-      "en": "[Scope note] A phage must encounter a compatible bacterium.",
-      "zh": "【范围说明】噬菌体必须遇到与它相容的细菌。",
-      "note": "must 表必要条件，encounter 在这里是“遇到”，不是主动寻找或保证发生。",
+      "startMs": 109920,
+      "endMs": 116640,
+      "en": "When a phage finds its victim, it connects its tail fibers with receptors and uses a sort of syringe to puncture the surface.",
+      "zh": "当噬菌体找到目标时，它把尾部纤维与受体连接起来，并像用注射器一样刺穿表面。",
+      "note": "receptors 表受体；syringe 是原片对天然病毒结构的类比，非实验操作。",
       "vocabs": [
         {
-          "word": "must encounter",
-          "meaning": "必须遇到",
-          "example": "The traveler must encounter a guide before entering the maze."
+          "word": "receptors",
+          "meaning": "受体",
+          "example": "Cells contain many different receptors."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 116000,
-      "endMs": 122000,
-      "en": "It can then deliver its genetic material into that cell.",
-      "zh": "之后，它才可能把自身的遗传物质送入那个细胞。",
-      "note": "then 表在前述条件之后；can 指自然过程中可能发生，不是必然结果。",
+      "startMs": 116640,
+      "endMs": 122380,
+      "en": "In a weird motion, the phage squeezes its tail and injects its genetic information.",
+      "zh": "噬菌体以一种奇怪的动作收缩尾部，把遗传信息注入进去。",
+      "note": "in a weird motion 描述原片动画中的运动；这是天然噬菌体感染细菌的概念介绍。",
       "vocabs": [
         {
-          "word": "It can then",
-          "meaning": "之后它才可能……",
-          "example": "It can then show the result on the next screen."
+          "word": "injects",
+          "meaning": "注入",
+          "example": "The system injects fuel into the engine."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 122000,
-      "endMs": 129000,
-      "en": "A phage uses the bacterial cell's resources to make copies.",
-      "zh": "噬菌体利用细菌细胞的资源形成新的噬菌体。",
-      "note": "不定式交代用途；在这里是对自然复制过程的简略介绍。",
+      "startMs": 123180,
+      "endMs": 129660,
+      "en": "Within minutes, the bacteria is taken over. It's now forced to manufacture all the parts of new phages.",
+      "zh": "几分钟内，细菌就被接管。现在它被迫制造新噬菌体的所有组成部分。",
+      "note": "be taken over 表被接管；forced to 是被动结构，原片拟人化解释病毒利用宿主。",
       "vocabs": [
         {
-          "word": "to make copies",
-          "meaning": "为了产生副本",
-          "example": "We used the scanner to make copies."
+          "word": "taken over",
+          "meaning": "被接管",
+          "example": "The company was taken over last year."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 130000,
-      "endMs": 134000,
-      "en": "Some phages follow a cycle that eventually destroys the host cell.",
-      "zh": "有些噬菌体经历的感染周期，最终会使宿主细胞破裂。",
-      "note": "some 划出部分情况，不把这种结局套到每一种噬菌体。",
+      "startMs": 130400,
+      "endMs": 134300,
+      "en": "They only stop when the bacteria is filled up with brand-new phages.",
+      "zh": "它们只有在细菌被全新的噬菌体填满时才停下来。",
+      "note": "filled up with 表被填满；brand-new 指全新的。",
       "vocabs": [
         {
-          "word": "Some phages follow a cycle",
-          "meaning": "有些噬菌体会经历一个周期",
-          "example": "The exhibit begins with the line “Some phages follow a cycle.”"
+          "word": "brand-new",
+          "meaning": "全新的",
+          "example": "She bought a brand-new notebook."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 134000,
-      "endMs": 141000,
-      "en": "This type of infection is part of the lytic cycle.",
-      "zh": "这种感染属于裂解周期。",
-      "note": "part of 表属于某个过程；lytic 是与裂解有关的形容词。",
+      "startMs": 135000,
+      "endMs": 140820,
+      "en": "In the final step, they produce endolysin, a powerful enzyme that punches a hole in the bacteria.",
+      "zh": "在最后阶段，它们会产生内溶素，一种能在细菌上破开孔洞的强效酶。",
+      "note": "endolysin 为噬菌体内溶素；原片是天然裂解感染过程的通俗介绍，不是实施方案。",
       "vocabs": [
         {
-          "word": "part of the lytic cycle",
-          "meaning": "裂解周期的一部分",
-          "example": "The glossary includes the phrase “part of the lytic cycle.”"
+          "word": "enzyme",
+          "meaning": "酶",
+          "example": "Enzymes help catalyze reactions in living organisms."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 141000,
-      "endMs": 147000,
-      "en": "The bacterial cell breaks open in a process called lysis.",
-      "zh": "细菌细胞会破裂，这个过程叫作裂解。",
-      "note": "break 加 open 说明破开后的状态；后半句给这个自然现象命名。",
+      "startMs": 141260,
+      "endMs": 146940,
+      "en": "The pressure is so high that the bacteria sort of vomits out all of its insides and dies.",
+      "zh": "压力如此高，细菌仿佛把所有内部物质吐出来，然后死去。",
+      "note": "so ... that 表结果，sort of 表类似；这里是对细菌裂解的拟人化描写。",
       "vocabs": [
         {
-          "word": "breaks open",
-          "meaning": "破裂；裂开",
-          "example": "The paper case breaks open when the character tugs on the ribbon."
+          "word": "pressure",
+          "meaning": "压力",
+          "example": "The container is affected by pressure."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 147000,
-      "endMs": 152000,
-      "en": "New phages are released and the cycle can begin again.",
-      "zh": "新的噬菌体会被释放出来，这个周期也可能再次开始。",
-      "note": "again 表重新发生；can 表可能性，不保证一定持续。",
+      "startMs": 148320,
+      "endMs": 151520,
+      "en": "New phages are released and begin the cycle anew.",
+      "zh": "新的噬菌体被释放出来，并重新开始这一循环。",
+      "note": "anew 表重新，released 为被动语态。",
       "vocabs": [
         {
-          "word": "the cycle can begin again",
-          "meaning": "这个周期可能重新开始",
-          "example": "Once the hour ends, the cycle can begin again."
+          "word": "anew",
+          "meaning": "重新",
+          "example": "After a break, they began anew."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 152000,
-      "endMs": 155000,
-      "en": "In the years leading up to this 2018 video, bacteriophages...",
-      "zh": "在这段视频于 2018 年发布前的几年里，噬菌体……",
-      "note": "leading up to 表示临近某个事件的一段时间，后接名词短语。",
+      "startMs": 152380,
+      "endMs": 159020,
+      "en": "In the last few years, bacteriophages have enjoyed the attention of the second deadliest beings on Earth, humans.",
+      "zh": "过去几年，噬菌体受到地球上第二致命的生物——人类的关注。",
+      "note": "enjoy the attention 表受到关注；second deadliest 是原片修辞比较，非科学危害排序。",
       "vocabs": [
         {
-          "word": "In the years leading up to",
-          "meaning": "在……之前的几年里",
-          "example": "The team held weekly meetings in the years leading up to the merger."
+          "word": "attention",
+          "meaning": "关注；注意力",
+          "example": "The discovery attracted attention."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 155000,
-      "endMs": 160000,
-      "en": "attracted renewed attention from researchers.",
-      "zh": "再次引起了研究人员的关注。",
-      "note": "renewed 指已经存在过的关注再次升温；本条接续上文回顾的2018年。",
+      "startMs": 160140,
+      "endMs": 166300,
+      "en": "Recently, we've started looking into injecting millions of them into our bodies, because we're sort of getting desperate.",
+      "zh": "近期，人类开始研究将大量噬菌体注入体内，因为情况已经让我们有些绝望。",
+      "note": "look into 表研究、调查；recently 指2018年原片所述时点。这是临床研究主题，非自行实施建议。",
       "vocabs": [
         {
-          "word": "attracted renewed attention",
-          "meaning": "重新受到关注",
-          "example": "The restored mural attracted renewed attention from local historians."
+          "word": "looking into",
+          "meaning": "研究；调查",
+          "example": "Scientists are looking into the problem."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 160000,
-      "endMs": 165000,
-      "en": "Researchers were studying whether phages might help treat some bacterial infections,",
-      "zh": "研究人员当时在探讨，噬菌体能不能帮助治疗某些细菌感染，",
-      "note": "过去进行时交代当时的研究状态；whether 引出尚无定论的问题。",
+      "startMs": 166960,
+      "endMs": 167700,
+      "en": "We screwed up.",
+      "zh": "我们搞砸了。",
+      "note": "screw up 是口语表达，意为犯错或把事情搞砸。",
       "vocabs": [
         {
-          "word": "were studying whether",
-          "meaning": "当时正在研究是否……",
-          "example": "The planners were studying whether a second entrance would help."
+          "word": "screwed up",
+          "meaning": "搞砸了",
+          "example": "I screwed up the first attempt."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 165000,
-      "endMs": 169000,
-      "en": "because antibiotic resistance makes some infections harder to treat.",
-      "zh": "因为抗生素耐药性会让一些感染更难治疗。",
-      "note": "harder 加不定式说明难在哪里，并不表示完全无法治疗。",
+      "startMs": 168880,
+      "endMs": 173180,
+      "en": "In the past, a single cut or a sip from the wrong puddle could kill you.",
+      "zh": "在过去，一个小伤口或喝一口不干净的水坑里的水，都可能致命。",
+      "note": "a sip 表一小口；could 指过去可能发生的情况。",
       "vocabs": [
         {
-          "word": "harder to treat",
-          "meaning": "更难治疗",
-          "example": "The textbook explains why some conditions are harder to treat."
+          "word": "puddle",
+          "meaning": "水坑；小水洼",
+          "example": "The child stepped into a puddle."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 169000,
-      "endMs": 174000,
-      "en": "In the past, a single cut or a sip from the wrong puddle could kill you.",
-      "zh": "在过去，一道小伤口，或是误喝一口受污染的积水，都可能危及生命。",
-      "note": "sip 指小口喝下的量；could 表示一种可能后果，而非每次都会发生。",
+      "startMs": 173940,
+      "endMs": 178240,
+      "en": "Bacteria were our phages, tiny monsters that hunted us mercilessly.",
+      "zh": "细菌就像是我们的噬菌体，是无情追猎我们的小怪物。",
+      "note": "mercilessly 表毫不留情地，原片拟人化表现感染风险。",
       "vocabs": [
         {
-          "word": "a sip from",
-          "meaning": "从……喝一小口",
-          "example": "She took a sip from the glass before speaking."
+          "word": "mercilessly",
+          "meaning": "无情地",
+          "example": "The sun beat down mercilessly."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 174000,
-      "endMs": 179000,
-      "en": "Bacterial disease was particularly hard to treat before modern antibiotics.",
-      "zh": "在现代抗生素出现以前，细菌性疾病尤其难治。",
-      "note": "before 引出历史参照点；句中的 particularly 表示困难程度突出。",
+      "startMs": 179020,
+      "endMs": 182560,
+      "en": "But then, about 100 years ago, we found a solution in nature.",
+      "zh": "但随后，大约一百年前，我们在大自然中找到了一个解决办法。",
+      "note": "about 表大约；原片回顾抗生素发现的历史。",
       "vocabs": [
         {
-          "word": "before modern antibiotics",
-          "meaning": "在现代抗生素出现之前",
-          "example": "The exhibition describes hospital care before modern antibiotics."
+          "word": "solution",
+          "meaning": "解决办法",
+          "example": "We found a simple solution."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 179000,
-      "endMs": 183000,
-      "en": "About a century before this video, researchers found a promising clue in nature.",
-      "zh": "大约在这部影片问世前一个世纪，研究人员从自然界找到了一条很有希望的线索。",
-      "note": "promising 意为看起来有前景，不表示凭一条线索就已经证实结果。",
+      "startMs": 183200,
+      "endMs": 188240,
+      "en": "By accident, we found fungi that produced a compound that killed bacteria, antibiotics.",
+      "zh": "我们偶然发现，有些真菌能够产生杀死细菌的化合物，也就是抗生素。",
+      "note": "by accident 表偶然；fungi 是 fungus 的复数，原片概述抗生素发现。",
       "vocabs": [
         {
-          "word": "a promising clue",
-          "meaning": "一条有希望的线索",
-          "example": "The archivist found a promising clue in an old notebook."
+          "word": "fungi",
+          "meaning": "真菌",
+          "example": "Fungi are important decomposers."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 183000,
-      "endMs": 189000,
-      "en": "A mold yielded penicillin, one of the early antibiotics used in medicine.",
-      "zh": "一种霉菌产生了青霉素，它是较早用于医疗的抗生素之一。",
-      "note": "one of 后接复数；early 指应用历史较早，而不是药效开始得快。",
+      "startMs": 189220,
+      "endMs": 191480,
+      "en": "Suddenly, we had a powerful superweapon.",
+      "zh": "突然，我们拥有了一件强大的超级武器。",
+      "note": "superweapon 在这里是抗生素的比喻，描述医学历史意义。",
       "vocabs": [
         {
-          "word": "one of the early antibiotics",
-          "meaning": "较早的抗生素之一",
-          "example": "The display identifies penicillin as one of the early antibiotics."
+          "word": "powerful",
+          "meaning": "强大的",
+          "example": "Education is a powerful tool."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 189000,
-      "endMs": 192000,
-      "en": "Antibiotics transformed treatment for many bacterial infections.",
-      "zh": "抗生素改变了许多细菌感染的治疗方式。",
-      "note": "transform 比 change 更强调改变幅度；many 并非所有。",
+      "startMs": 193300,
+      "endMs": 197060,
+      "en": "Antibiotics were so effective that we stopped thinking of bacteria as monsters.",
+      "zh": "抗生素如此有效，以至于我们不再把细菌视为怪物。",
+      "note": "so ... that 表结果；think of ... as ... 表将某事物视为另一事物。",
       "vocabs": [
         {
-          "word": "transformed treatment",
-          "meaning": "改变了治疗方式",
-          "example": "The book describes discoveries that transformed treatment."
+          "word": "effective",
+          "meaning": "有效的",
+          "example": "The method was effective."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 192000,
-      "endMs": 197000,
-      "en": "Effective treatment made some formerly dangerous infections much less deadly.",
-      "zh": "有了有效治疗，一些过去很危险的感染就不那么致命了。",
-      "note": "formerly 指从前；some 和 much less 都限定了比较范围与程度。",
+      "startMs": 197780,
+      "endMs": 200300,
+      "en": "Only the old and weakest among us were killed by them.",
+      "zh": "我们当中只有年老和最虚弱的人才被它们夺去生命。",
+      "note": "only 表限制；原句是作者修辞概括，并非表示其他人不会死于细菌感染。",
       "vocabs": [
         {
-          "word": "formerly dangerous infections",
-          "meaning": "过去很危险的感染",
-          "example": "The timeline shows how doctors approached formerly dangerous infections."
+          "word": "weakest",
+          "meaning": "最虚弱的",
+          "example": "The weakest signal came from the farthest station."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 197000,
-      "endMs": 201000,
-      "en": "But bacteria can still cause serious disease, including in otherwise healthy people.",
-      "zh": "不过，细菌仍可能造成严重疾病，平时身体健康的人也不例外。",
-      "note": "otherwise 在此意为除所说疾病或情境以外，其余方面健康。",
+      "startMs": 201380,
+      "endMs": 205440,
+      "en": "We used antibiotics more and more for less and less serious causes.",
+      "zh": "我们越来越多地使用抗生素，用于越来越不严重的情况。",
+      "note": "more and more 与 less and less 形成对照；原片批评抗生素滥用。",
       "vocabs": [
         {
-          "word": "otherwise healthy people",
-          "meaning": "在其他方面健康的人",
-          "example": "The study included otherwise healthy people."
+          "word": "serious causes",
+          "meaning": "严重的原因",
+          "example": "The team investigated the serious causes of the failure."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 201000,
-      "endMs": 206000,
-      "en": "Antibiotics have sometimes been used when they were not necessary.",
-      "zh": "过去有时会在没有必要的情况下使用抗生素。",
-      "note": "when 引出不必要用药的情形；sometimes 不代表每种用途都是如此。",
+      "startMs": 206160,
+      "endMs": 209660,
+      "en": "We lost respect for the monsters and the weapon.",
+      "zh": "我们对这些怪物和这件武器都失去了敬畏。",
+      "note": "lost respect for 表失去尊重或敬畏；monsters 和 weapon 延续医学比喻。",
       "vocabs": [
         {
-          "word": "when they were not necessary",
-          "meaning": "在并无必要的时候",
-          "example": "The extra forms were printed when they were not necessary."
+          "word": "lost respect for",
+          "meaning": "失去了对……的尊重",
+          "example": "The audience lost respect for the dishonest speaker."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 206000,
-      "endMs": 210000,
-      "en": "That can contribute to antibiotic resistance.",
-      "zh": "这种做法可能助长抗生素耐药性。",
-      "note": "contribute to 表示促成某种结果，是因素之一，不是说只有这一个原因。",
+      "startMs": 210640,
+      "endMs": 216740,
+      "en": "But bacteria are living things that evolve, and one by one, they started to become immune against our weapons.",
+      "zh": "但细菌是会进化的生命，它们逐渐开始对我们的武器产生抵抗力。",
+      "note": "one by one 表逐个；原片用 immune 口语描述耐药性，专业用 resistant 更准确。",
       "vocabs": [
         {
-          "word": "contribute to antibiotic resistance",
-          "meaning": "助长抗生素耐药性",
-          "example": "The lecture reviews factors that can contribute to antibiotic resistance."
+          "word": "evolve",
+          "meaning": "进化；演变",
+          "example": "Species evolve over generations."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 210000,
-      "endMs": 217000,
-      "en": "Bacteria evolve, and resistance can make particular antibiotics less effective.",
-      "zh": "细菌会演化，而耐药性可能让某些抗生素没那么有效。",
-      "note": "make 加宾语和形容词比较级表示使有效性下降；particular 限定具体药物。",
+      "startMs": 217780,
+      "endMs": 224880,
+      "en": "This continued until we had created what are called superbugs, bacteria immune to almost everything we have.",
+      "zh": "这持续下去，直到出现所谓超级细菌，即几乎对我们拥有的一切手段都有抵抗力的细菌。",
+      "note": "superbugs 指多重耐药细菌等；immune 在此为原片口语，不代表对所有治疗方法都无效。",
       "vocabs": [
         {
-          "word": "make particular antibiotics less effective",
-          "meaning": "降低某些抗生素的有效性",
-          "example": "The chapter explains why resistance can make particular antibiotics less effective."
+          "word": "superbugs",
+          "meaning": "超级细菌",
+          "example": "Scientists study the spread of superbugs."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 217000,
-      "endMs": 222000,
-      "en": "Some resistant bacteria are informally called superbugs.",
-      "zh": "有些耐药细菌，常被非正式地称为“超级细菌”。",
-      "note": "informally 区分通俗称呼与严格的科学分类。",
+      "startMs": 226180,
+      "endMs": 229300,
+      "en": "This immunity is spreading across the world as we speak.",
+      "zh": "这种抵抗力就在我们说话时向全世界传播。",
+      "note": "as we speak 意为此时此刻；在本语境指抗微生物药物耐药性传播。",
       "vocabs": [
         {
-          "word": "are informally called",
-          "meaning": "被非正式地叫作……",
-          "example": "The round windows are informally called portholes."
+          "word": "as we speak",
+          "meaning": "此时此刻",
+          "example": "The engineers are checking the system as we speak."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 222000,
-      "endMs": 226000,
-      "en": "The term does not mean they are resistant to every available treatment.",
-      "zh": "这个称呼并不意味着所有现有治疗对它们都无效。",
-      "note": "does not mean 后接否定所针对的结论；不是说它们不耐任何治疗。",
+      "startMs": 230060,
+      "endMs": 233940,
+      "en": "By 2050, superbugs could kill more humans a year than cancer.",
+      "zh": "到2050年，超级细菌每年可能导致比癌症更多的人死亡。",
+      "note": "could 表可能，2050 数字比较是2018年原片援引的未来预测，而不是已经发生或确定事实。",
       "vocabs": [
         {
-          "word": "every available treatment",
-          "meaning": "所有现有治疗",
-          "example": "The review did not compare every available treatment."
+          "word": "by 2050",
+          "meaning": "到2050年",
+          "example": "The plan sets goals to be reached by 2050."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 226000,
-      "endMs": 230000,
-      "en": "Resistant bacteria are a public-health concern worldwide.",
-      "zh": "耐药细菌是全球性的公共卫生问题。",
-      "note": "concern 在这里指需要关注的问题，不单是某个人的担心。",
+      "startMs": 234640,
+      "endMs": 240740,
+      "en": "The days when a cut or bladder infection or a cough could kill you or your loved ones are coming back.",
+      "zh": "那些一个小伤口、膀胱感染或咳嗽就可能致命的日子，似乎又要回来了。",
+      "note": "when 引出修饰 days 的定语从句；原句是抗药性公共卫生风险的警示。",
       "vocabs": [
         {
-          "word": "a public-health concern",
-          "meaning": "一个公共卫生问题",
-          "example": "The report identifies unsafe drinking water as a public-health concern."
+          "word": "bladder infection",
+          "meaning": "膀胱感染",
+          "example": "A bladder infection requires medical assessment."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 230000,
-      "endMs": 235000,
-      "en": "[Data update] A 2024 analysis forecasts roughly 1.9 million deaths attributable to bacterial resistance worldwide in 2050 under its reference scenario.",
-      "zh": "【数据更新】一项2024年分析预计，在其基准情景下，2050年全球约有190万人死亡可归因于细菌耐药。",
-      "note": "reference scenario 是模型采用的一组基准假设；可归因死亡不同于所有伴有耐药感染的死亡。 研究：全球细菌耐药负担及预测 https://pubmed.ncbi.nlm.nih.gov/39299261/",
+      "startMs": 241140,
+      "endMs": 246720,
+      "en": "In the US alone, more than 23,000 people die from resistant bacteria each year.",
+      "zh": "仅在美国，每年就有超过23000人因耐药细菌死亡。",
+      "note": "alone 强调仅美国；数字为2018年原片引用的历史统计，不是当前估算。",
       "vocabs": [
         {
-          "word": "under its reference scenario",
-          "meaning": "在其基准情景下",
-          "example": "The projection holds under its reference scenario."
+          "word": "resistant bacteria",
+          "meaning": "耐药细菌",
+          "example": "Researchers monitor resistant bacteria in hospitals."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 235000,
-      "endMs": 241000,
-      "en": "This is a model projection, not an inevitable outcome or a comparison with cancer deaths.",
-      "zh": "这是模型预测，不是必然结果，也不是与癌症死亡人数的比较。",
-      "note": "inevitable 表示无法避免；前面的否定明确区分情景预测和必然结局。",
+      "startMs": 247700,
+      "endMs": 253460,
+      "en": "But it turns out that phages, our tiny killer virus robots, could save us.",
+      "zh": "但事实表明，噬菌体，这些微小的杀手病毒机器人，有可能拯救我们。",
+      "note": "it turns out 表结果或事实显示；机器人为原片比喻，could 指潜在医学价值。",
       "vocabs": [
         {
-          "word": "not an inevitable outcome",
-          "meaning": "不是必然结果",
-          "example": "A delay is not an inevitable outcome."
+          "word": "turns out",
+          "meaning": "结果表明；原来",
+          "example": "It turns out that the schedule has changed."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 241000,
-      "endMs": 248000,
-      "en": "The U.S. CDC's 2019 report estimated over 35,000 annual deaths from resistant bacterial and fungal infections in the U.S.",
-      "zh": "美国疾控中心2019年的报告估计，美国每年有超过3.5万人死于耐药细菌和耐药真菌感染。",
-      "note": "estimated 限定为报告估算；annual 指每年，且此处范围是美国及报告所列两类感染。 美国 CDC《2019 年抗生素耐药威胁报告》 https://archive.cdc.gov/www_cdc_gov/media/releases/2019/p1113-antibiotic-resistant.html",
+      "startMs": 253960,
+      "endMs": 256980,
+      "en": "We can inject them into our bodies to help cure infections.",
+      "zh": "我们可以将它们注入人体，帮助治愈感染。",
+      "note": "help cure 表协助治疗；原片讨论研究中的专业噬菌体疗法，并非自行注射或个体治疗建议。",
       "vocabs": [
         {
-          "word": "estimated over 35,000 annual deaths",
-          "meaning": "估计每年有超过3.5万人死亡",
-          "example": "The summary notes that the report estimated over 35,000 annual deaths."
+          "word": "infections",
+          "meaning": "感染",
+          "example": "Doctors assess infections and recommend treatment."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 248000,
-      "endMs": 254000,
-      "en": "Researchers are studying bacteriophages as a possible tool for some infections.",
-      "zh": "研究人员正在探讨，噬菌体是否能成为应对某些感染的一种工具。",
-      "note": "possible 和 some 分别限定可行性和适用范围，不能读成已有普遍适应证。",
+      "startMs": 257620,
+      "endMs": 263400,
+      "en": "Hold on, how can injecting millions of viruses into an infection be a good idea?",
+      "zh": "等等，向感染处注入数百万病毒怎么会是个好主意呢？",
+      "note": "hold on 用于口语打断或追问；动名词 injecting 作主语。这里提出原片临床研究问题。",
       "vocabs": [
         {
-          "word": "a possible tool for some infections",
-          "meaning": "可能用于某些感染的一种工具",
-          "example": "The article discusses the approach as a possible tool for some infections."
+          "word": "hold on",
+          "meaning": "等等",
+          "example": "Hold on, let me check the details."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 254000,
-      "endMs": 258000,
-      "en": "[Health note] Phage therapy remains investigational for many conditions. Potential benefits depend on the infection and evidence.",
-      "zh": "【健康说明】对很多病症来说，噬菌体疗法仍处于研究阶段。是否有潜在益处，要看感染类型和相关证据。",
-      "note": "remain 表示状态持续；investigational 不等于对所有病症都已获证实或可常规使用。",
+      "startMs": 264260,
+      "endMs": 271940,
+      "en": "Phages are very, very specialized killers of bacteria. So specialized, in fact, that humans are completely immune to them.",
+      "zh": "噬菌体是极其特化的细菌杀手。事实上，它们如此特化，以至于人类完全免疫于它们。",
+      "note": "原片 completely immune 是简化说法；噬菌体不以人体细胞为宿主，但人体可能产生免疫反应，不能据此认定疗法绝对安全。",
       "vocabs": [
         {
-          "word": "remains investigational",
-          "meaning": "仍处于研究阶段",
-          "example": "The approach remains investigational, the review notes."
+          "word": "specialized",
+          "meaning": "特化的；专门化的",
+          "example": "The team has specialized knowledge."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 258000,
-      "endMs": 264000,
-      "en": "Why might a virus that infects bacteria have a medical use?",
-      "zh": "为什么一种感染细菌的病毒，可能有医疗用途？",
-      "note": "might 提出可能性；have a use 指有应用价值，不表示已证实可用于所有情况。",
+      "startMs": 272520,
+      "endMs": 273620,
+      "en": "We are too different.",
+      "zh": "我们和细菌的差别太大了。",
+      "note": "too 修饰 different；承接细菌宿主与人体细胞的差异。",
       "vocabs": [
         {
-          "word": "have a medical use",
-          "meaning": "有医疗用途",
-          "example": "The lecturer asked whether the discovery could have a medical use."
+          "word": "different",
+          "meaning": "不同的",
+          "example": "The two results are different."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 264000,
-      "endMs": 268000,
-      "en": "Individual phages usually have a limited range of bacterial hosts.",
-      "zh": "单种噬菌体通常只能感染有限范围内的细菌。",
-      "note": "a limited range 强调种类有边界；usually 不表示所有噬菌体都完全一样。",
+      "startMs": 274480,
+      "endMs": 279880,
+      "en": "We encounter billions of phages every day and we just politely ignore each other.",
+      "zh": "我们每天都会遇见数十亿噬菌体，只是彼此礼貌地忽视对方。",
+      "note": "encounter 表遇到；politely ignore 是拟人化，形容日常共存。",
       "vocabs": [
         {
-          "word": "a limited range of bacterial hosts",
-          "meaning": "范围有限的细菌宿主",
-          "example": "The diagram describes a limited range of bacterial hosts."
+          "word": "encounter",
+          "meaning": "遇到",
+          "example": "We encountered several difficulties."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 268000,
-      "endMs": 272000,
-      "en": "Phages do not infect human cells, but the human immune system can respond to them.",
-      "zh": "噬菌体不会感染人体细胞，但人体免疫系统可能对它们作出反应。",
-      "note": "respond to 引出反应对象；不感染人体细胞并不等同于人体不产生反应。",
+      "startMs": 280780,
+      "endMs": 287700,
+      "en": "Antibiotics are like carpet bombing, killing everything, even the good bacteria in our intestines that we don't want to harm.",
+      "zh": "抗生素就像地毯式轰炸，杀死一切，甚至包括我们不想伤害的肠道有益细菌。",
+      "note": "原片军事比喻强调广谱影响，并非所有抗生素杀死所有细菌；不构成停药或改变治疗的建议。",
       "vocabs": [
         {
-          "word": "can respond to them",
-          "meaning": "可能对它们作出反应",
-          "example": "The interface can respond to them in different ways."
+          "word": "good bacteria",
+          "meaning": "有益细菌",
+          "example": "Good bacteria play roles in the gut microbiome."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 272000,
-      "endMs": 274000,
-      "en": "Targeting bacterial cells does not establish that a treatment is safe or effective.",
-      "zh": "能针对细菌细胞，并不能证明一种疗法既安全又有效。",
-      "note": "这两个是分别需要证据支持的判断；establish 表示凭证据确立。",
+      "startMs": 288700,
+      "endMs": 293320,
+      "en": "Phages are like guided missiles that only attack what they're supposed to.",
+      "zh": "噬菌体就像制导导弹，只攻击它们应当攻击的目标。",
+      "note": "be supposed to 表应该；此处只比喻噬菌体的宿主特异性，不涉及真实武器。",
       "vocabs": [
         {
-          "word": "safe or effective",
-          "meaning": "安全或有效",
-          "example": "The report did not establish whether the approach was safe or effective."
+          "word": "supposed to",
+          "meaning": "应该；理应",
+          "example": "We're supposed to arrive before noon."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 274000,
-      "endMs": 280000,
-      "en": "Natural exposure and a medical intervention are not the same thing.",
-      "zh": "自然接触和医疗干预是两回事。",
-      "note": "用来区分两个表面相似但不能直接类比的概念。",
+      "startMs": 294100,
+      "endMs": 300540,
+      "en": "Wait a minute, if we use phages to kill bacteria, won't bacteria develop ways of defending themselves?",
+      "zh": "等一下，如果我们用噬菌体杀死细菌，细菌难道不会发展出自我防御的方法吗？",
+      "note": "won't ...? 为否定疑问句，带质疑意味；defending themselves 指细菌的防御反应。",
       "vocabs": [
         {
-          "word": "are not the same thing",
-          "meaning": "并不是一回事",
-          "example": "A draft and a final agreement are not the same thing."
+          "word": "defending themselves",
+          "meaning": "保护自己；自我防御",
+          "example": "Animals have different ways of defending themselves."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 280000,
-      "endMs": 288000,
-      "en": "Some antibiotics affect a variety of bacteria, including beneficial ones in the gut.",
-      "zh": "有些抗生素会影响多种细菌，包括肠道里有益的细菌。",
-      "note": "a variety of 后接复数；including 引出其中一类，不表示所有有益细菌都会受到影响。",
+      "startMs": 301260,
+      "endMs": 305000,
+      "en": "Well, it's more complex than that. Phages evolve too.",
+      "zh": "嗯，情况比这复杂。噬菌体也会进化。",
+      "note": "more complex than 是比较结构；too 表同样如此。",
       "vocabs": [
         {
-          "word": "a variety of bacteria",
-          "meaning": "多种细菌",
-          "example": "The introductory chapter describes a variety of bacteria."
+          "word": "complex",
+          "meaning": "复杂的",
+          "example": "The ecosystem is complex."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 288000,
-      "endMs": 293000,
-      "en": "A phage may have a narrower target range than some antibiotics.",
-      "zh": "和某些抗生素相比，一种噬菌体所能针对的范围可能更窄。",
-      "note": "narrower 是比较级；此处范围窄不等于更安全或更有效。",
+      "startMs": 305880,
+      "endMs": 312020,
+      "en": "There has been an arms race between them and bacteria for billions of years, and so far they're doing great.",
+      "zh": "它们与细菌之间已进行数十亿年的军备竞赛，到目前为止它们表现得很好。",
+      "note": "arms race 为进化生物学中相互适应的比喻，不是实际军事活动。",
       "vocabs": [
         {
-          "word": "a narrower target range",
-          "meaning": "较窄的作用范围",
-          "example": "The revised study has a narrower target range."
+          "word": "arms race",
+          "meaning": "军备竞赛；相互适应的竞争",
+          "example": "The term arms race can also describe evolutionary competition."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 293000,
-      "endMs": 300000,
-      "en": "Can bacteria develop resistance to a phage as well?",
-      "zh": "细菌也可能对噬菌体产生抵抗吗？",
-      "note": "develop 强调随时间形成；to 引出抵抗的对象。",
+      "startMs": 312700,
+      "endMs": 317700,
+      "en": "This makes phages smart weapons that are constantly getting better at killing.",
+      "zh": "这让噬菌体成为不断提高杀菌能力的智能武器。",
+      "note": "getting better at 表越来越擅长；作者用武器比喻潜在的抗菌治疗手段。",
       "vocabs": [
         {
-          "word": "develop resistance to",
-          "meaning": "产生对……的抵抗性",
-          "example": "The chapter asks why organisms may develop resistance to certain pressures."
+          "word": "constantly",
+          "meaning": "不断地",
+          "example": "The field is constantly changing."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 300000,
-      "endMs": 303000,
-      "en": "Yes. That possibility is an important subject of research.",
-      "zh": "会。这种可能性也是一个重要的研究课题。",
-      "note": "subject 在这里指研究对象，不是从句的语法主语。",
+      "startMs": 319300,
+      "endMs": 324460,
+      "en": "But even if bacteria were to become immune against our phage, we still might be able to win.",
+      "zh": "但即便细菌对我们的噬菌体产生抵抗，我们也可能取得胜利。",
+      "note": "were to 表假设将来，might 表可能；原片对研究中抗菌方案的展望。",
       "vocabs": [
         {
-          "word": "an important subject of research",
-          "meaning": "重要的研究课题",
-          "example": "Language change remains an important subject of research."
+          "word": "even if",
+          "meaning": "即使",
+          "example": "I'll try even if it is difficult."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 303000,
-      "endMs": 305000,
-      "en": "Phages evolve too.",
-      "zh": "噬菌体也会演化。",
-      "note": "too 表示与前文的细菌一样也会演化，并没有暗示演化方向一致。",
+      "startMs": 325280,
+      "endMs": 334000,
+      "en": "It turns out that in order to become resistant to even just a few species of phages, bacteria have to give up their resistance to antibiotics.",
+      "zh": "原来，为了对哪怕只有几种噬菌体产生抵抗力，细菌也不得不放弃它们对抗生素的耐药性。",
+      "note": "in order to 引出目的；原片概括某些研究中进化上的权衡，不能推广到所有细菌与噬菌体。",
       "vocabs": [
         {
-          "word": "Phages evolve too",
-          "meaning": "噬菌体也会演化",
-          "example": "The chapter notes that phages evolve too."
+          "word": "resistance",
+          "meaning": "抵抗；耐药性",
+          "example": "Antibiotic resistance is a public health concern."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 305000,
-      "endMs": 310000,
-      "en": "Bacteria and phages have influenced one another's evolution for a long time.",
-      "zh": "长期以来，细菌和噬菌体一直相互影响着对方的演化。",
-      "note": "one another's 表示相互的所属关系；现在完成时强调影响延续了很长时间。",
+      "startMs": 334660,
+      "endMs": 338120,
+      "en": "We might be able to trap them in a Catch-22.",
+      "zh": "我们也许能让它们陷入一个进退两难的困境。",
+      "note": "Catch-22 指两条互相矛盾的条件形成的两难处境。",
       "vocabs": [
         {
-          "word": "influenced one another's evolution",
-          "meaning": "影响了彼此的演化",
-          "example": "The lecture explains how the two groups influenced one another's evolution."
+          "word": "Catch-22",
+          "meaning": "进退两难的困境",
+          "example": "It was a Catch-22: she needed experience to get experience."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 310000,
-      "endMs": 313000,
-      "en": "That coevolution continues today.",
-      "zh": "这种共同演化延续至今。",
-      "note": "coevolution 指彼此相关联的演化；continues today 强调这种关系没有停留在过去。",
+      "startMs": 339400,
+      "endMs": 344880,
+      "en": "This has already been successfully tested with a patient who had no other hope left.",
+      "zh": "这一点已经在一名几乎没有其他希望的患者身上成功接受过测试。",
+      "note": "has been tested 为现在完成被动；原片介绍个案，不能从一个成功病例推断人人适用。",
       "vocabs": [
         {
-          "word": "coevolution continues today",
-          "meaning": "共同演化延续至今",
-          "example": "The documentary explains why this coevolution continues today."
+          "word": "successfully",
+          "meaning": "成功地",
+          "example": "The prototype was successfully tested."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 313000,
-      "endMs": 319000,
-      "en": "Phages and bacteria can both adapt over time.",
-      "zh": "随着时间推移，噬菌体和细菌都可能发生适应性变化。",
-      "note": "both 指先前并列的两者；can 表示可能有适应变化，不是说任何情况下都发生同一种变化。",
+      "startMs": 345640,
+      "endMs": 351800,
+      "en": "The bacteria Pseudomonas aeruginosa, one of the most feared bacteria, infected the man's chest cavity.",
+      "zh": "一种令人十分担忧的细菌铜绿假单胞菌感染了这名男性的胸腔。",
+      "note": "Pseudomonas aeruginosa 为铜绿假单胞菌；这里叙述原片所述历史病例。",
       "vocabs": [
         {
-          "word": "can both adapt over time",
-          "meaning": "两者都能随时间适应",
-          "example": "The two departments can both adapt over time."
+          "word": "chest cavity",
+          "meaning": "胸腔",
+          "example": "The lungs are located in the chest cavity."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 319000,
-      "endMs": 325000,
-      "en": "Resistance to a phage can sometimes come with trade-offs.",
-      "zh": "对某种噬菌体产生抵抗力，有时也会伴随取舍。",
-      "note": "come with 引出某种变化附带的后果；sometimes 限定并非所有情况下都有同样代价。",
+      "startMs": 353160,
+      "endMs": 359180,
+      "en": "They are naturally resistant to most antibiotics and can even survive in alcoholic hand gel.",
+      "zh": "它们天然对多数抗生素有抵抗力，甚至可以在含酒精的洗手凝胶中存活。",
+      "note": "naturally resistant 表天然耐药；原片用语概括，实际耐药程度及消毒效果依具体菌株、产品和使用条件而异。",
       "vocabs": [
         {
-          "word": "come with trade-offs",
-          "meaning": "伴随取舍；有得也有失",
-          "example": "Simple designs can come with trade-offs."
+          "word": "resistant",
+          "meaning": "具有抵抗性的；耐药的",
+          "example": "Some bacteria are resistant to certain antibiotics."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 325000,
-      "endMs": 330000,
-      "en": "In some studies, bacteria that became resistant to a phage",
-      "zh": "在一些研究中，对某种噬菌体产生抵抗力的细菌，",
-      "note": "some 表明这不是所有研究的一致结论；本条的主句谓语接下一条。",
+      "startMs": 359940,
+      "endMs": 368300,
+      "en": "After years of suffering, a few thousand phages were directly inserted into his chest cavity, together with antibiotics the bacteria were immune to.",
+      "zh": "在多年病痛之后，数千个噬菌体与那些细菌原本具有耐药性的抗生素一起，被直接送入他的胸腔。",
+      "note": "were inserted 为被动语态；这是原片回述专业医疗个案，并非剂量、操作指南或通用治疗方案。",
       "vocabs": [
         {
-          "word": "In some studies",
-          "meaning": "在一些研究中",
-          "example": "In some studies, the newer layout was easier to read."
+          "word": "suffering",
+          "meaning": "痛苦",
+          "example": "The treatment aims to reduce suffering."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 330000,
-      "endMs": 335000,
-      "en": "became more susceptible to a particular antibiotic.",
-      "zh": "对某一种抗生素反而更加敏感。",
-      "note": "susceptible to 后接产生影响的因素；比较级说的是特定研究中观察到的变化。",
+      "startMs": 369000,
+      "endMs": 372720,
+      "en": "After a few weeks, the infections had completely disappeared.",
+      "zh": "几周后，感染已经完全消失。",
+      "note": "had disappeared 为过去完成时；这里是原片叙述的个案结果，不是对其他患者的预测。",
       "vocabs": [
         {
-          "word": "became more susceptible to",
-          "meaning": "变得对……更敏感；变得更容易受……影响",
-          "example": "The fabric became more susceptible to fading after years in the sun."
+          "word": "completely",
+          "meaning": "完全地",
+          "example": "The fog completely disappeared."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 335000,
-      "endMs": 339000,
-      "en": "That result depends on the organism and treatment; it is not a general rule.",
-      "zh": "这一结果取决于具体生物和治疗情境，并不是普遍规律。",
-      "note": "general rule 指通常能推广的规律；分号后的否定阻止将前面的个别结果套到其他情况。",
+      "startMs": 373540,
+      "endMs": 383160,
+      "en": "Unfortunately, this treatment is still experimental, and pharma companies are still reluctant to invest the necessary billions in a treatment that has no official approval yet.",
+      "zh": "遗憾的是，这种疗法当时仍处于实验阶段，制药公司还不愿向尚未取得正式批准的治疗方法投入所需的数十亿资金。",
+      "note": "experimental 表实验性的；reluctant to 表不情愿，审批描述是2018年原片当时状态。",
       "vocabs": [
         {
-          "word": "it is not a general rule",
-          "meaning": "它不是普遍规律",
-          "example": "This child liked the new routine, but it is not a general rule."
+          "word": "reluctant",
+          "meaning": "不情愿的",
+          "example": "They were reluctant to make a decision."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 339000,
-      "endMs": 345000,
-      "en": "The video discusses an individual patient who received experimental care.",
-      "zh": "视频讲到一名接受了试验性治疗的患者。",
-      "note": "individual 强调只是一例；who 后交代其经历，不表示这种经历可直接代表群体。",
+      "startMs": 384120,
+      "endMs": 392940,
+      "en": "But things are finally changing. In 2016, the largest phage clinical trial to date began, and phages are getting more and more attention.",
+      "zh": "但事情终于开始改变。2016年，当时最大规模的噬菌体临床试验启动，噬菌体正获得越来越多的关注。",
+      "note": "to date 表截至当时；clinical trial 指临床试验，不代表所有相应应用均获批准。",
       "vocabs": [
         {
-          "word": "an individual patient",
-          "meaning": "一名患者；一个个案中的患者",
-          "example": "The article opens with the experience of an individual patient."
+          "word": "clinical trial",
+          "meaning": "临床试验",
+          "example": "A clinical trial studies a treatment under controlled conditions."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 345000,
-      "endMs": 353000,
-      "en": "The patient's infection was caused by the bacterium Pseudomonas aeruginosa.",
-      "zh": "这名患者的感染由铜绿假单胞菌引起。",
-      "note": "was caused by 是过去时被动结构；by 引出该病例已说明的病因。",
+      "startMs": 394140,
+      "endMs": 400920,
+      "en": "And we better get used to it because the era in which antibiotics have been our superweapon is drawing to a close.",
+      "zh": "我们最好适应这种变化，因为抗生素作为我们的超级武器的时代正走向结束。",
+      "note": "get used to 表习惯，draw to a close 表逐渐结束；作者警示耐药性，不代表抗生素已无用。",
       "vocabs": [
         {
-          "word": "was caused by",
-          "meaning": "由……引起",
-          "example": "The delay was caused by an incorrect date."
+          "word": "drawing to a close",
+          "meaning": "即将结束",
+          "example": "The meeting is drawing to a close."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 353000,
-      "endMs": 359000,
-      "en": "Some strains of this bacterium are resistant to multiple antibiotics.",
-      "zh": "这种细菌的某些菌株对多种抗生素具有耐药性。",
-      "note": "resistant to 是固定搭配；some strains 只指一部分菌株，不是整个物种全部如此。",
+      "startMs": 401920,
+      "endMs": 411480,
+      "en": "It might be a weird concept, but injecting the deadliest being on planet Earth directly into our bodies could save millions of lives.",
+      "zh": "这可能是个奇怪的概念，但把地球上最致命的这种存在直接注入人体，可能挽救数百万人的生命。",
+      "note": "might、could 均表示可能性；原片愿景是受监管的临床研究方向，而非个人实施或疗效承诺。",
       "vocabs": [
         {
-          "word": "are resistant to multiple antibiotics",
-          "meaning": "对多种抗生素具有耐药性",
-          "example": "The review notes that some strains are resistant to multiple antibiotics."
+          "word": "concept",
+          "meaning": "概念",
+          "example": "The concept needs careful explanation."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 359000,
-      "endMs": 365000,
-      "en": "[Scope note] The video describes a specialist-managed case,",
-      "zh": "【范围说明】视频讲的是一个由专科团队处理的个案，",
-      "note": "specialist-managed 作复合定语，说明照护情境由专业团队负责；case 单数强调不是通用治疗方案。",
+      "startMs": 413420,
+      "endMs": 416840,
+      "en": "This video was made possible by a grant from the Bill and Melinda Gates Foundation.",
+      "zh": "这部视频得以制作，是因为得到比尔及梅琳达·盖茨基金会的资助。",
+      "note": "be made possible by 表由于某支持而得以实现；原片是历史资助致谢。",
       "vocabs": [
         {
-          "word": "a specialist-managed case",
-          "meaning": "由专科团队处理的个案",
-          "example": "The report discusses a specialist-managed case, not a general recommendation."
+          "word": "grant",
+          "meaning": "资助；拨款",
+          "example": "The university received a research grant."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 365000,
-      "endMs": 368000,
-      "en": "in which phages and antibiotics were used together.",
-      "zh": "在这个病例中，噬菌体和抗生素联合使用。",
-      "note": "were used 是过去时被动；in which 引出个案里发生的事，并不提供可照搬的用法。",
+      "startMs": 417120,
+      "endMs": 423480,
+      "en": "If you'd like to support Kurzgesagt, you can do so on Patreon.com slash Kurzgesagt and get fancy things in return.",
+      "zh": "如果你愿意支持Kurzgesagt，可以在Patreon.com斜杠Kurzgesagt上这样做，并获得一些精致的回馈。",
+      "note": "do so 指前述支持动作；slash 是网址中的斜杠，片尾为作者当时的历史口播。",
       "vocabs": [
         {
-          "word": "were used together",
-          "meaning": "被联合使用；一起使用",
-          "example": "Two methods were used together in the survey."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 368000,
-      "endMs": 373000,
-      "en": "The patient improved, but a single case cannot establish why or predict results for others.",
-      "zh": "患者情况好转，但仅凭一个病例不能确定好转的原因，也不能预测其他人的结果。",
-      "note": "establish 在这里是用证据确立结论；好转这一事实不能单独证明是哪一项照护带来的效果。",
-      "vocabs": [
-        {
-          "word": "a single case cannot establish why",
-          "meaning": "仅凭一个病例无法确定原因",
-          "example": "The reviewer explained that a single case cannot establish why the change occurred."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 373000,
-      "endMs": 378000,
-      "en": "Phage therapy is still being evaluated in clinical research.",
-      "zh": "噬菌体疗法仍在临床研究中接受评估。",
-      "note": "is being evaluated 是现在进行时被动；still 表示截至此时评估还在继续，不是疗效已普遍确立。",
-      "vocabs": [
-        {
-          "word": "is still being evaluated",
-          "meaning": "仍在接受评估",
-          "example": "The new exhibition layout is still being evaluated."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 378000,
-      "endMs": 383000,
-      "en": "Availability and authorization depend on the indication and jurisdiction.",
-      "zh": "其可获得性和授权情况，会随适应证及司法辖区而异。",
-      "note": "indication 是医疗上所针对的特定用途或病情，jurisdiction 指适用某地法律与监管的范围；本句不说明某地的具体规则。",
-      "vocabs": [
-        {
-          "word": "depend on the indication and jurisdiction",
-          "meaning": "取决于适应证与司法辖区",
-          "example": "Access may depend on the indication and jurisdiction."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 383000,
-      "endMs": 386000,
-      "en": "Interest in this field has grown.",
-      "zh": "人们对这一领域的关注增加了。",
-      "note": "interest in 后接感兴趣的对象；现在完成时表示增长联系到叙述时点，不等于证据已一致。",
-      "vocabs": [
-        {
-          "word": "Interest in this field has grown",
-          "meaning": "对这一领域的关注增加了",
-          "example": "Interest in this field has grown since the new course opened."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 386000,
-      "endMs": 393000,
-      "en": "Clinical studies have provided differing results, and larger controlled trials can clarify potential benefits.",
-      "zh": "临床研究得到过不同结果，更大规模的对照试验有助于厘清可能的益处。",
-      "note": "differing 表示结果之间存在差异；potential benefits 是潜在益处，并非已经验证或保证发生。 参考：PhagoBurn 对照试验 https://pubmed.ncbi.nlm.nih.gov/30292481/",
-      "vocabs": [
-        {
-          "word": "have provided differing results",
-          "meaning": "得出了不尽相同的结果",
-          "example": "The two survey methods have provided differing results."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 394000,
-      "endMs": 399000,
-      "en": "Antibiotics remain essential, even as resistance makes treating some infections harder.",
-      "zh": "尽管耐药性使某些感染更难治疗，抗生素仍然很重要。",
-      "note": "remain 加形容词表示状态持续；even as 将其重要性与并存的治疗难题对照。",
-      "vocabs": [
-        {
-          "word": "Antibiotics remain essential",
-          "meaning": "抗生素仍然不可或缺",
-          "example": "The lecture explains why antibiotics remain essential in clinical care."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 399000,
-      "endMs": 402000,
-      "en": "Researchers are investigating additional approaches alongside them.",
-      "zh": "研究人员也在探索可与抗生素并行的其他思路。",
-      "note": "additional 指在现有做法之外再找选项；alongside 表示并行，不是宣布替代。",
-      "vocabs": [
-        {
-          "word": "investigating additional approaches",
-          "meaning": "正在研究其他做法",
-          "example": "The team is investigating additional approaches alongside its current plan."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 402000,
-      "endMs": 407000,
-      "en": "Phages offer an example of how a basic finding in biology",
-      "zh": "噬菌体提供了一个例子：生物学中的一项基础发现，",
-      "note": "finding 是研究结果；how 引出这种基础发现怎样启发下游问题，谓语接下一句。",
-      "vocabs": [
-        {
-          "word": "a basic finding in biology",
-          "meaning": "生物学中的一项基础发现",
-          "example": "A basic finding in biology inspired the exhibit."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 407000,
-      "endMs": 413000,
-      "en": "can inspire a medical research question. Their public-health impact is not yet established.",
-      "zh": "可以启发一个医学研究问题。不过，噬菌体在公共卫生上的影响仍未确立。",
-      "note": "inspire 指引发新问题，而不是已经验证治疗方式；not yet established 明确公共卫生证据有限。",
-      "vocabs": [
-        {
-          "word": "can inspire a medical research question",
-          "meaning": "可以启发一个医学研究问题",
-          "example": "An unexpected observation can inspire a medical research question."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 413000,
-      "endMs": 417000,
-      "en": "This video was made possible by a grant from the Bill and Melinda Gates Foundation.",
-      "zh": "这支视频得到比尔及梅琳达·盖茨基金会的拨款支持。",
-      "note": "made possible by 引出使事情得以完成的条件；这里只说明原视频的资助来源。",
-      "vocabs": [
-        {
-          "word": "made possible by a grant",
-          "meaning": "得到拨款支持而得以制作",
-          "example": "The restoration was made possible by a grant."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 417000,
-      "endMs": 422000,
-      "en": "The original video also mentioned an audience support channel",
-      "zh": "原视频也提及了观众支持频道的途径，",
-      "note": "channel 在这里指途径或渠道，不必指另一个视频节目；original 表明是原片当时的内容。",
-      "vocabs": [
-        {
-          "word": "an audience support channel",
-          "meaning": "观众支持频道的渠道",
-          "example": "The program outlines an audience support channel for listener contributions."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 422000,
-      "endMs": 425000,
-      "en": "and associated supporter benefits.",
-      "zh": "以及与这类支持相应的回馈。",
-      "note": "associated 表示附随前面的支持渠道；这里是对原视频所提内容的回顾，不代表现在仍提供。",
-      "vocabs": [
-        {
-          "word": "associated supporter benefits",
-          "meaning": "相应的支持者回馈",
-          "example": "The archive lists associated supporter benefits from that year."
+          "word": "in return",
+          "meaning": "作为回报",
+          "example": "They offered a gift in return."
         }
       ]
     }
