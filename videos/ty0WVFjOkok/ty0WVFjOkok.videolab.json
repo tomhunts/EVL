@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 9000,
+      "startMs": 420,
+      "endMs": 8600,
       "en": "If you're standing on Earth's surface, you'll suddenly find yourself in free fall, like on a roller coaster, as the ground sinks away beneath you.",
       "zh": "如果你站在地球表面，脚下的地面突然下沉，你会像坐过山车一样一下子进入自由落体。",
       "note": "find yourself in 描述突然发现自己处于某种状态。整段以地球变成黄金为前提，是虚构的物理设想。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 9000,
-      "endMs": 18000,
+      "startMs": 9040,
+      "endMs": 17340,
       "en": "But since the ground is falling too, it doesn't move away from you. It feels like someone turned off gravity, and you and everything else would begin to float.",
       "zh": "但地面也在下落，所以你不会觉得它离你越来越远。感觉就像重力被关掉了，你和身边的东西都会开始漂浮。",
       "note": "这里说的是失重感，不代表重力真的消失；人和附近物体仍受重力作用，并一起下落。",
@@ -37,9 +37,9 @@
     {
       "id": 3,
       "startMs": 18000,
-      "endMs": 26000,
+      "endMs": 25160,
       "en": "But the ride doesn't last forever. It takes only 10 minutes for everything to crash down, and a weird 10 minutes it is indeed.",
-      "zh": "不过，这趟过山车不会一直开下去。按这个设想，大约十分钟后一切便会坍落。这十分钟还真够离奇。",
+      "zh": "可是这趟过山车不会永远持续。只要十分钟，一切就会坍落，而这十分钟确实很奇怪。",
       "note": "and a weird 10 minutes it is indeed 是强调语序；十分钟属于原视频虚构模型的估算，不是预测。",
       "vocabs": [
         {
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 26000,
-      "endMs": 35000,
+      "startMs": 25900,
+      "endMs": 34900,
       "en": "And then, as abruptly as it started, it stops. The collapsing Earth has reached its desired size, and gravity is suddenly turned back on for you.",
       "zh": "紧接着，坍缩像开始时那样突然停下。地球缩到了设想中的新尺寸，而对你来说，重力感又一下子回来了。",
       "note": "as ... as 比较突然的程度。重力感回来是叙事比喻，和自由落体阶段的体感作对照。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 35000,
-      "endMs": 46000,
+      "startMs": 35360,
+      "endMs": 45660,
       "en": "Hopefully you enjoyed your minutes of floating, because the ground and you with it crash into the planet at 30,000 km an hour, making your body splatter like a water balloon as it hits.",
-      "zh": "希望你享受了这几分钟漂浮，因为按影片的估算，你和地面会以每小时三万千米的速度猛撞向地球，原片把撞击结果比成水球撞破。",
+      "zh": "希望你享受了那几分钟的漂浮，因为地面和你会以每小时三万千米的速度撞向地球，你的身体会像撞破的水球一样飞溅。",
       "note": "crash into 强调猛烈碰撞。速度取决于影片的虚构模型，不是现实事件数值。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 46000,
-      "endMs": 51000,
+      "startMs": 45840,
+      "endMs": 50260,
       "en": "In one instant, basically all of humanity gets smashed into red puddles.",
-      "zh": "一眨眼，几乎所有人都会在撞击中丧生。",
+      "zh": "一瞬间，几乎全人类都会被压成一滩滩红色液体。",
       "note": "instant 强调时间几乎为零。颜色和形象是动画里夸张的描绘，本句关注的是虚构撞击的后果。",
       "vocabs": [
         {
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 51000,
-      "endMs": 56000,
+      "startMs": 50800,
+      "endMs": 55320,
       "en": "This is only the start of our problems, though, since Earth imploded supersonically.",
       "zh": "不过，麻烦才刚刚开始，因为地球刚以超音速向内坍缩。",
       "note": "implode 强调向内；supersonically 表超过当地介质中的声速。",
@@ -111,10 +111,10 @@
     },
     {
       "id": 8,
-      "startMs": 56000,
-      "endMs": 61000,
+      "startMs": 55320,
+      "endMs": 61140,
       "en": "The kinetic energy of the implosion is basically equivalent to detonating a planet made of TNT.",
-      "zh": "这场塌缩的动能，按影片的类比，相当于一整颗由 TNT 构成的行星释放的能量。",
+      "zh": "内爆的动能基本上相当于引爆一颗由 TNT 组成的行星。",
       "note": "kinetic energy 是物体运动具有的能量。旁白只用一个不可能实现的天体尺度比喻动能，并非实际工程或爆炸方案。",
       "vocabs": [
         {
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 61000,
-      "endMs": 72000,
+      "startMs": 61680,
+      "endMs": 71880,
       "en": "Crushed together under incredible forces, Earth's core reaches a million degrees Celsius, a temperature closer to the core of a star than anything we're used to finding on Earth.",
       "zh": "物质被巨大的力量挤压在一起，地核温度达到约一百万摄氏度，比我们熟悉的地球温度更接近恒星内部的高温。",
       "note": "under 在这里表示承受外力；数值是思想实验里的估算，不能拿来代表真实地核温度。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 72000,
-      "endMs": 81000,
+      "startMs": 72180,
+      "endMs": 80900,
       "en": "As the Earth crashes into itself, it generates an enormously powerful shockwave which plows upwards, catapulting the atmosphere up and off.",
       "zh": "地球撞向自己时，会产生猛烈的冲击波，向上推进，把大气抛离地面。",
       "note": "shockwave 指压力等物理量发生急剧变化的波。catapult 在这里是把大气抛出的比喻。",
@@ -156,10 +156,10 @@
     },
     {
       "id": 11,
-      "startMs": 81000,
-      "endMs": 93000,
+      "startMs": 81480,
+      "endMs": 92640,
       "en": "The Earth's surface temperature reaches hundreds of thousands of degrees, and everything on it is instantly vaporized to a fluffy plasma cloud that starts to expand, but not by much.",
-      "zh": "按这项设想，地表会升到数十万摄氏度，上面的一切瞬间化为一团疏松的等离子体，开始向外膨胀，但幅度不大。",
+      "zh": "地球表面温度达到数十万度，上面的一切瞬间汽化，变成一团蓬松的等离子体云，开始膨胀，但幅度不大。",
       "note": "plasma 是包含大量自由带电粒子的物质状态；fluffy 用日常物品的质感形象化描述。",
       "vocabs": [
         {
