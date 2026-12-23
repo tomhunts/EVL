@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 8500,
+      "endMs": 8180,
       "en": "Right now, the universe is lush and vibrant, alive with color and light from galaxies and stars just like it has been for over 10 billion years.",
       "zh": "如今的宇宙生机勃勃，星系与恒星发出光和色彩。一百多亿年来，大致一直如此。",
       "note": "把宇宙比作生机盎然的景象；for 接持续时长，年代是片中约数。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 8500,
-      "endMs": 16000,
+      "startMs": 8720,
+      "endMs": 15560,
       "en": "It won't always be like this, though. Our universe is dying, growing older and larger and colder with each passing year.",
       "zh": "不过，它不会一直这样。宇宙在走向衰老，一年一年变得更老、更大、更冷。",
       "note": "强调逐年变化；「死亡」是某种远期模型的比喻，不指宇宙是生物。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 16000,
-      "endMs": 23000,
+      "startMs": 16300,
+      "endMs": 22500,
       "en": "Though it's happening too slowly for us to notice, over eons our universe will become unrecognizable as it dies.",
       "zh": "这一切慢得让我们难以察觉；可在极漫长的年代里，走向衰亡的宇宙会变得让人认不出来。",
       "note": "eon 可用作漫长时间的泛称；这里依旧在叙述某种宇宙演化情景。",
@@ -51,10 +51,10 @@
     },
     {
       "id": 4,
-      "startMs": 23000,
-      "endMs": 27500,
+      "startMs": 23180,
+      "endMs": 26940,
       "en": "Let's fast forward through the future to see exactly how it will unfold.",
-      "zh": "我们把时间向未来快进，看看按这种设想，它会怎样演变。",
+      "zh": "让我们快进到未来，看看它究竟会怎样展开。",
       "note": "unfold 比喻过程逐渐显现；exactly 是叙事语气，不是保证远期细节。",
       "vocabs": [
         {
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 27500,
-      "endMs": 34000,
+      "startMs": 27520,
+      "endMs": 33800,
       "en": "When the universe is 10 times older, the pretty spiral galaxies we're used to seeing today will be virtually extinct.",
-      "zh": "等宇宙的年龄达到今天的十倍，我们熟悉的漂亮螺旋星系按片中设想就几乎绝迹了。",
+      "zh": "当宇宙的年龄是今天的十倍时，我们如今习惯看到的美丽螺旋星系将几乎绝迹。",
       "note": "virtually 在此等同于 almost；把星系形态的减少比作物种灭绝。",
       "vocabs": [
         {
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 34000,
-      "endMs": 41000,
+      "startMs": 34300,
+      "endMs": 40840,
       "en": "Gravity has long since pulled galaxy groups together, their stars mixing away into giant blobby elliptical galaxies.",
       "zh": "引力早把成群的星系拉到了一起，各自的恒星混在一起，组成巨大而浑圆的椭圆星系。",
       "note": "常与完成时同用；句子站在设想中的未来回看此前演化。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 41000,
-      "endMs": 47500,
+      "startMs": 41400,
+      "endMs": 47380,
       "en": "The spiral galaxies are today the star factories of our universe, pulling together gas in their arms to make new stars.",
       "zh": "今天的螺旋星系像一座座造星工厂，在旋臂里聚集气体，形成新的恒星。",
       "note": "工厂是恒星形成区域的比喻，不是人造设施；star factories 是上下文明显要求的两词。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 47500,
-      "endMs": 52000,
+      "startMs": 48040,
+      "endMs": 51680,
       "en": "In a future without them, star formation slows, though doesn't stop.",
       "zh": "未来没有了这些星系，恒星形成会放缓，但不会马上停止。",
       "note": "slows 表速率降低，不等同于停止；though 在后面作让步补充。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 52000,
-      "endMs": 59000,
+      "startMs": 51960,
+      "endMs": 58520,
       "en": "As stars die, they return much of their gas to their surroundings, providing a pinch of fuel to extend the life of the galaxy.",
       "zh": "恒星死亡时，会把自身不少气体归还周围空间，给星系留下一点延续活动的原料。",
       "note": "a pinch 本指用手捏起的一点；这里把可用于成星的气体比作燃料。",
@@ -141,10 +141,10 @@
     },
     {
       "id": 10,
-      "startMs": 59000,
-      "endMs": 65000,
+      "startMs": 59440,
+      "endMs": 64520,
       "en": "And it's not just our Milky Way. Every galaxy does this and they're now getting quite far apart.",
-      "zh": "而这不只发生在我们的银河系。按片中设想，其他星系也会这样，并且彼此越离越远。",
+      "zh": "而这不仅发生在我们的银河系。每个星系都会如此，而且它们现在正变得相距甚远。",
       "note": "apart 描述相互之间的距离；Every 是旁白概括，不代表引力束缚的星系必定彼此分离。",
       "vocabs": [
         {
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 65000,
-      "endMs": 71000,
+      "startMs": 65220,
+      "endMs": 70880,
       "en": "Galaxies right next door today will be driven billions of light years away by the accelerating expansion of the universe.",
       "zh": "今天看似就在隔壁的星系，会因宇宙加速膨胀而远到数十亿光年之外。",
       "note": "right 加强距离近；隔壁是以宇宙尺度作比较，光年是距离单位。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 71000,
-      "endMs": 76500,
+      "startMs": 71360,
+      "endMs": 75980,
       "en": "Galaxies become islands in an increasingly dark and cold universe.",
       "zh": "在越来越黑暗寒冷的宇宙里，星系成了一座座孤岛。",
       "note": "increasingly 修饰两个并列形容词；孤岛是分离状态的比喻。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 76500,
-      "endMs": 79000,
+      "startMs": 76480,
+      "endMs": 78400,
       "en": "Let's jump forward even further.",
       "zh": "让我们再向未来跳远一些。",
       "note": "时间线上的跳跃不是物体在空间中移动；even further 强调更远。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 79000,
-      "endMs": 84000,
+      "startMs": 78820,
+      "endMs": 83580,
       "en": "When the universe is tens of trillions of years old, other galaxies have become faint memories.",
       "zh": "等宇宙已有数十万亿年历史，其他星系就仿佛只剩模糊的记忆。",
       "note": "faint 表微弱模糊；影片从本地观测者的角度拟人化描述。",
@@ -216,10 +216,10 @@
     },
     {
       "id": 15,
-      "startMs": 84000,
+      "startMs": 83580,
       "endMs": 88000,
       "en": "The expansion of the universe has driven them all beyond the cosmic event horizon,",
-      "zh": "按影片的模型，宇宙膨胀已经让那些遥远星系越过宇宙事件视界。",
+      "zh": "宇宙膨胀已经把它们全都推到宇宙事件视界之外，",
       "note": "指远处此后发出的信号能否抵达观察者的因果边界，不是实体外壳，也不同于黑洞视界。",
       "vocabs": [
         {
@@ -232,7 +232,7 @@
     {
       "id": 16,
       "startMs": 88000,
-      "endMs": 93500,
+      "endMs": 93460,
       "en": "where they are at such great distances that the space between galaxies grows faster even than the speed of light.",
       "zh": "它们远到一定程度，星系之间的距离就会因空间膨胀而以超过光速的速率增加。",
       "note": "这里说大尺度距离增长率，不是星系或物体在局部空间里跑得比光快，也不单凭退行速度定义视界。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 93500,
-      "endMs": 97500,
+      "startMs": 93700,
+      "endMs": 97240,
       "en": "No light emitted from one galaxy can ever again make it to another.",
       "zh": "这样一来，这些彼此远离的星系之后发出的光，就再也到不了对方。",
       "note": "限制在假想中越过彼此视界的遥远星系，不等于已经发出的光立即消失。",
@@ -261,10 +261,10 @@
     },
     {
       "id": 18,
-      "startMs": 97500,
-      "endMs": 102000,
+      "startMs": 97540,
+      "endMs": 101160,
       "en": "Every galaxy is alone in an endless dark void.",
-      "zh": "每个遥远星系都像独自漂在无尽的黑暗里。",
+      "zh": "每一个星系都孤独地处在无尽的黑暗虚空之中。",
       "note": "void 在此强调空旷和孤立，不意味着连局部物质都不存在。",
       "vocabs": [
         {
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 102000,
-      "endMs": 105500,
+      "startMs": 101740,
+      "endMs": 105560,
       "en": "Within what remains of our galaxy, the last star has long since formed",
       "zh": "在银河系残存的部分里，最后一颗新生恒星也早已成形……",
       "note": "has long since formed 指早已形成，不是这颗星已经消亡。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 105500,
-      "endMs": 109500,
+      "startMs": 105560,
+      "endMs": 109280,
       "en": "and the once raging galactic fire has burned down to embers.",
       "zh": "曾经熊熊燃烧的星系之火，已经烧得只剩余烬。",
       "note": "once 指从前；火与余烬比喻明亮恒星减少及残骸存留。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 109500,
-      "endMs": 115500,
+      "startMs": 109840,
+      "endMs": 115280,
       "en": "Only the smallest, longest-lived stars still shine, and with each passing moment, they grow older.",
       "zh": "只有最小、寿命最长的恒星还在发光，而且每过一刻，它们也更老一点。",
       "note": "longest-lived 表寿命最长，不指亮度；此句承接模型中的衰老过程。",
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 115500,
-      "endMs": 117500,
+      "startMs": 115780,
+      "endMs": 117060,
       "en": "Let's jump forward again.",
       "zh": "让我们再往未来跳一次。",
       "note": "again 表再次切换时间尺度，而不是宇宙演化速度突然改变。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 117500,
-      "endMs": 123500,
+      "startMs": 117680,
+      "endMs": 123760,
       "en": "The last stars are now dead, and the galaxy is a dark ball of invisibly cold white dwarfs, neutron stars and black holes,",
       "zh": "最后的恒星也已熄灭。星系变成黑暗的一团，剩下冷暗难见的白矮星、中子星和黑洞……",
       "note": "此处是未来冷却后的设想；「冷暗难见」不等于温度严格为绝对零度。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 123500,
-      "endMs": 126500,
+      "startMs": 124120,
+      "endMs": 126100,
       "en": "silently orbiting about the galactic center.",
       "zh": "悄无声息地绕着星系中心运行。",
       "note": "orbit about 等于 orbit around；silently 写黑暗宇宙的氛围。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 126500,
-      "endMs": 128000,
+      "startMs": 126720,
+      "endMs": 127460,
       "en": "But not forever.",
       "zh": "但不会永远如此。",
       "note": "省略了完整主谓；承接残骸运行的状态，把叙事带到后来变化。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 128000,
-      "endMs": 135000,
+      "startMs": 128160,
+      "endMs": 134920,
       "en": "Though the odds are small at any given time, stars have a chance to collide, providing a rare blip of light and excitement.",
       "zh": "虽然在任何一刻碰撞的概率都很低，这些天体仍可能相撞，偶尔闪出一点光，打破沉寂。",
       "note": "odds 指机会或概率；blip 强调短促，不是恒星形成重新普遍发生。",
@@ -396,10 +396,10 @@
     },
     {
       "id": 27,
-      "startMs": 135500,
-      "endMs": 140500,
+      "startMs": 135860,
+      "endMs": 140580,
       "en": "Over time, the galaxy runs out of objects as those black holes gobble up the remaining matter",
-      "zh": "按影片描绘的情景，黑洞会逐步吞掉剩余物质，星系里的天体也越来越少……",
+      "zh": "随着时间推移，黑洞吞噬剩余物质，星系中的天体逐渐耗尽，",
       "note": "把黑洞吸积描写成吞咽；并不意味着附近一切都注定被吞。",
       "vocabs": [
         {
@@ -411,8 +411,8 @@
     },
     {
       "id": 28,
-      "startMs": 140500,
-      "endMs": 145500,
+      "startMs": 140580,
+      "endMs": 145080,
       "en": "until they too eventually are gobbled up by the supermassive black hole in the center.",
       "zh": "直到这些黑洞本身也最终被中心的超大质量黑洞吞并。",
       "note": "gobbled up 形象指并合或吸收；这是片中选择的远未来简化路线。",
@@ -426,10 +426,10 @@
     },
     {
       "id": 29,
-      "startMs": 145500,
-      "endMs": 152000,
+      "startMs": 146040,
+      "endMs": 151680,
       "en": "And then, with our observable universe containing only one single ultramassive black hole, we wait.",
-      "zh": "最后，在影片设定的可观测范围里，只剩一个质量极大的黑洞。接下来，就只能等待。",
+      "zh": "然后，我们的可观测宇宙只剩下一个超大质量的黑洞，我们就等待。",
       "note": "observable 强调观测范围；不表示整个宇宙实际上只剩同一个黑洞。",
       "vocabs": [
         {
@@ -441,10 +441,10 @@
     },
     {
       "id": 30,
-      "startMs": 152000,
-      "endMs": 157500,
+      "startMs": 152100,
+      "endMs": 157320,
       "en": "By radiating small numbers of particles near their event horizon in a process called Hawking radiation,",
-      "zh": "按理论，黑洞可以通过所谓的霍金辐射，以极微弱的方式向外辐射粒子……",
+      "zh": "通过在事件视界附近辐射少量粒子，这个过程称为霍金辐射，",
       "note": "这是理论预测；描绘为视界附近辐射粒子是直观说法，不是直接目击黑洞蒸发。",
       "vocabs": [
         {
@@ -456,8 +456,8 @@
     },
     {
       "id": 31,
-      "startMs": 157500,
-      "endMs": 160500,
+      "startMs": 157660,
+      "endMs": 160280,
       "en": "black holes can lose mass, albeit very slowly.",
       "zh": "并因此损失质量，只不过过程非常缓慢。",
       "note": "albeit 是较书面的让步用词；此处的速度判断针对所谈的大质量黑洞。",
@@ -471,8 +471,8 @@
     },
     {
       "id": 32,
-      "startMs": 160500,
-      "endMs": 166500,
+      "startMs": 160800,
+      "endMs": 166300,
       "en": "The last, final black hole in the universe may live an unimaginably long time, but not forever,",
       "zh": "宇宙里最后那个黑洞也许能存续久得难以想象，但不是永远……",
       "note": "may 保留模型条件；live 描写黑洞持续存在，不表示它有生命。",
@@ -486,10 +486,10 @@
     },
     {
       "id": 33,
-      "startMs": 166500,
-      "endMs": 171500,
+      "startMs": 166640,
+      "endMs": 171040,
       "en": "until finally evaporating away entirely in one final burst of light.",
-      "zh": "在这幅理论图景里，它最终也会完全蒸发；影片把结尾描绘成最后一道闪光。",
+      "zh": "直到它最终在最后一次闪光中完全蒸发。",
       "note": "这里不是液体汽化；蒸发最后阶段的具体表现仍有理论不确定性。",
       "vocabs": [
         {
@@ -501,10 +501,10 @@
     },
     {
       "id": 34,
-      "startMs": 171500,
-      "endMs": 174500,
+      "startMs": 171900,
+      "endMs": 174120,
       "en": "And with that, our universe is dead.",
-      "zh": "到那时，按这个设想，宇宙就「死了」。",
+      "zh": "就这样，我们的宇宙死了。",
       "note": "短语从最后黑洞的结局转入总结；「死」是叙述热寂的比喻。",
       "vocabs": [
         {
@@ -516,10 +516,10 @@
     },
     {
       "id": 35,
-      "startMs": 174500,
-      "endMs": 176500,
+      "startMs": 174740,
+      "endMs": 176140,
       "en": "Cold and empty, forever.",
-      "zh": "寒冷，空寂，仿佛会一直如此。",
+      "zh": "永远寒冷而空寂。",
       "note": "片尾的省略短语强调情景；冷不等同于严格零温，空也不是精确断言没有任何残余。",
       "vocabs": [
         {
@@ -531,8 +531,8 @@
     },
     {
       "id": 36,
-      "startMs": 176500,
-      "endMs": 178500,
+      "startMs": 177060,
+      "endMs": 177240,
       "en": "But...",
       "zh": "不过……",
       "note": "连词单独使用，刻意留下悬念，表示可能还有别的情景或转折。",
