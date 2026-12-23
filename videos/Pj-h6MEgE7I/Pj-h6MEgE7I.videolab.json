@@ -6,1396 +6,1186 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6000,
+      "startMs": 800,
+      "endMs": 5320,
       "en": "Look around you. Where are you? Where is this place you're occupying?",
-      "zh": "看看四周。你在哪儿？你所在的这个地方又在哪儿？",
-      "note": "occupy 可表示占据某个位置；you're occupying 是省略了关系代词的从句。",
+      "zh": "看看你的周围。你在哪里？你所占据的这个地方又在哪里？",
+      "note": "occupy 指占有一个空间位置。",
       "vocabs": [
         {
-          "word": "this place you're occupying",
-          "meaning": "你目前所在的这个地方",
-          "example": "Can you describe the place you're occupying on the map?"
+          "word": "occupying",
+          "meaning": "占据着",
+          "example": "Someone is occupying the seat."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 13000,
+      "startMs": 6380,
+      "endMs": 12760,
       "en": "Somewhere in a room, maybe in a city on a continent, on a planet orbiting a star in a galaxy among billions.",
-      "zh": "也许你在某个房间里，房间在大陆上的一座城市里，而那块大陆在一颗绕恒星运行的行星上。那颗恒星又属于无数星系中的一个。",
-      "note": "orbiting 是现在分词，修饰 a planet；旁白把不同空间层级一层一层套起来。",
+      "zh": "也许在一个房间里、某片大陆上的城市里，在无数星系之一中绕着恒星运行的一颗行星上。",
+      "note": "连续介词短语逐层扩大我们所在的物理尺度。",
       "vocabs": [
         {
-          "word": "a planet orbiting a star",
-          "meaning": "一颗绕恒星运行的行星",
-          "example": "The mural shows a planet orbiting a star."
+          "word": "orbiting",
+          "meaning": "绕……运行",
+          "example": "The satellite is orbiting Earth."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 13000,
-      "endMs": 16000,
+      "startMs": 13780,
+      "endMs": 15700,
       "en": "But where is all of that?",
-      "zh": "可这一切又在哪儿？",
-      "note": "all of that 总括前面列出的层级；问的是还能用什么来定位整套参照物。",
+      "zh": "但这一切又在哪里呢？",
+      "note": "反问从日常位置转向绝对位置概念。",
       "vocabs": [
         {
-          "word": "where is all of that",
-          "meaning": "这一切又在哪儿",
-          "example": "We packed three boxes yesterday, but where is all of that now?"
+          "word": "all of that",
+          "meaning": "这一切",
+          "example": "Where did all of that come from?"
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 16000,
-      "endMs": 24000,
+      "startMs": 16340,
+      "endMs": 23420,
       "en": "While this may feel like a daft question, it turns out that the concept of an absolute position is something humans made up.",
-      "zh": "这问题听起来可能有点傻，可所谓的“绝对位置”，原来是我们加上的概念。",
-      "note": "absolute 在这里指不借助参照物的位置；这是一种教学表述，不是否认有用的坐标能被定义。",
+      "zh": "这听起来或许是一个愚蠢的问题，但事实证明，绝对位置的概念是人类创造出来的。",
+      "note": "daft 是口语中的愚蠢、荒唐；absolute position 在这里是坐标选择问题。",
       "vocabs": [
         {
-          "word": "the concept of an absolute position",
-          "meaning": "绝对位置的概念",
-          "example": "The lesson introduces the concept of an absolute position before questioning it."
+          "word": "absolute position",
+          "meaning": "绝对位置",
+          "example": "A reference system can define an absolute position within a model."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 24000,
-      "endMs": 28000,
+      "startMs": 23820,
+      "endMs": 28040,
       "en": "In a nutshell, the universe is a big bag of space that has things in it.",
-      "zh": "简单说，宇宙就像一个装着各种东西的大空间袋。",
-      "note": "固定习语，提醒后面是一句高度简化的概括；袋子只是比喻，不等于宇宙有袋口和外壁。",
+      "zh": "简而言之，宇宙就像一个装着物体的大空间袋。",
+      "note": "in a nutshell 表示概括；bag 是比喻而非宇宙真实边界。",
       "vocabs": [
         {
-          "word": "In a nutshell",
+          "word": "in a nutshell",
           "meaning": "简而言之",
-          "example": "In a nutshell, we need a larger room."
+          "example": "In a nutshell, we need more time."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 28000,
-      "endMs": 35000,
+      "startMs": 28320,
+      "endMs": 34980,
       "en": "If someone removed all these things, the stars and planets and black holes and dust, there would just be empty space left.",
-      "zh": "要是把恒星、行星、黑洞和尘埃全拿走，就只剩下空荡荡的空间。",
-      "note": "if 加过去式与 would 构成假设；left 指剩余事物，不是说宇宙真实可被清空。",
+      "zh": "如果有人移除所有这些物体，包括恒星、行星、黑洞和尘埃，就只会剩下空旷的空间。",
+      "note": "if + 过去时与 would 构成假想条件。",
       "vocabs": [
         {
-          "word": "there would just be empty space left",
-          "meaning": "就只剩下空旷的空间",
-          "example": "In the drawing, there would just be empty space left if the central shape were removed."
+          "word": "empty space",
+          "meaning": "空旷空间",
+          "example": "The model represents empty space."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 35000,
-      "endMs": 43000,
-      "en": "In empty space, the concept of having a position loses all meaning. Empty space is uniform, the same everywhere.",
-      "zh": "在这个理想化的空旷空间里，各处都一样，单独说某处的位置也就没了意义。",
-      "note": "the same everywhere 解释 uniform；此处只适用于无可区分参照物的简化思想实验，不断言真实时空全局均匀。",
+      "startMs": 35900,
+      "endMs": 39300,
+      "en": "In empty space, the concept of having a position loses all meaning.",
+      "zh": "在空旷的空间里，拥有某个位置的概念失去了意义。",
+      "note": "原片以均匀空空间说明没有参照物时绝对位置不可区分，并非不能人为选取坐标。",
       "vocabs": [
         {
-          "word": "the same everywhere",
-          "meaning": "到处都一样",
-          "example": "The background color is the same everywhere."
+          "word": "loses all meaning",
+          "meaning": "失去全部意义",
+          "example": "Without context, the phrase loses all meaning."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 43000,
-      "endMs": 47000,
-      "en": "The space we occupy is not like a stage under our feet.",
-      "zh": "我们所处的空间，并不像脚底下搭的一座舞台。",
-      "note": "stage 在此作名词表示舞台；not like 否定的是可在实体表面打标记的类比。",
+      "startMs": 39880,
+      "endMs": 42620,
+      "en": "Empty space is uniform, the same everywhere.",
+      "zh": "空旷空间是均匀的，到处都一样。",
+      "note": "uniform 指一致均匀；为思想实验中的假设。",
       "vocabs": [
         {
-          "word": "a stage under our feet",
-          "meaning": "脚下的一座舞台",
-          "example": "The wide wooden platform felt like a stage under our feet."
+          "word": "uniform",
+          "meaning": "均匀的",
+          "example": "The surface is uniform."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 47000,
-      "endMs": 52000,
-      "en": "We can't mark specific points or staple something to space-time as an anchor.",
-      "zh": "我们不能直接在空间中标记独特的点，也不能把什么东西钉在时空上，当成定位的锚。",
-      "note": "anchor 可由船锚引申为固定参照；这里并不是说不能用物体作为坐标基准。",
+      "startMs": 43740,
+      "endMs": 47000,
+      "en": "The space we occupy is not like a stage under our feet.",
+      "zh": "我们所占据的空间并不像脚下的一座舞台。",
+      "note": "stage 为固定背景的比喻。",
       "vocabs": [
         {
-          "word": "as an anchor",
-          "meaning": "用作锚点；作为参照",
-          "example": "The blue dot serves as an anchor for the rest of the diagram."
+          "word": "under our feet",
+          "meaning": "在我们脚下",
+          "example": "Leaves crunched under our feet."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 52000,
-      "endMs": 55000,
-      "en": "Without things, there is no position.",
-      "zh": "没有参照物，就谈不上位置。",
-      "note": "there is no 表不存在某事；在影片限定下，说的是不能独立于参照描述位置。",
+      "startMs": 47420,
+      "endMs": 51720,
+      "en": "We can't mark specific points or staple something to spacetime as an anchor.",
+      "zh": "我们不能标记空间中的固定点，也无法把什么东西钉在时空上当作锚。",
+      "note": "anchor 指参照锚点的比喻；不是物理可固定的装置。",
       "vocabs": [
         {
-          "word": "there is no position",
-          "meaning": "就说不出位置",
-          "example": "On this form, there is no position for a second signature."
+          "word": "spacetime",
+          "meaning": "时空",
+          "example": "Relativity describes spacetime."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 55000,
-      "endMs": 60000,
-      "en": "We are really ever only at a position in relation to something else.",
-      "zh": "我们的位置，说到底只能相对于别的事物来描述。",
-      "note": "in relation to 常用来说明参照、比较或关联；这里着重讲空间定位的参照物。",
+      "startMs": 52500,
+      "endMs": 54940,
+      "en": "Without things, there is no position.",
+      "zh": "如果没有物体，就没有可区分的位置。",
+      "note": "without 引出思想实验条件。",
       "vocabs": [
         {
-          "word": "in relation to something else",
-          "meaning": "相对于别的事物",
-          "example": "The guide explains each landmark in relation to something else nearby."
+          "word": "position",
+          "meaning": "位置",
+          "example": "The object's position can be measured."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 60000,
-      "endMs": 65000,
-      "en": "Which also means that things we take for granted, like up and down, are actually relative too.",
-      "zh": "也就是说，我们视为理所当然的上和下，其实同样是相对的。",
-      "note": "take A for granted 指不加追问地接受 A；此句把位置的相对性过渡到方向的相对性。",
+      "startMs": 54940,
+      "endMs": 59760,
+      "en": "We are really ever only at a position in relation to something else.",
+      "zh": "实际上我们总是只能相对于其他事物确定自己的位置。",
+      "note": "in relation to 表示相对某参照对象。",
       "vocabs": [
         {
-          "word": "take for granted",
-          "meaning": "视为理所当然",
-          "example": "It's easy to take clean drinking water for granted."
+          "word": "in relation to",
+          "meaning": "相对于",
+          "example": "Describe the object in relation to the table."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 65000,
-      "endMs": 73000,
-      "en": "Ok, let's fill the universe up with things again and try to find out where you are right now, relative to everything else.",
-      "zh": "好，现在把东西都放回宇宙，看看此时此刻，和其他事物相比，你究竟在哪儿。",
-      "note": "relative to 可替换 in relation to；这个问法不要求所有物体共用一套绝对坐标。",
+      "startMs": 60160,
+      "endMs": 65260,
+      "en": "Which also means that things we take for granted, like up and down, are actually relative too.",
+      "zh": "这也意味着我们习以为常的东西，例如上下之分，实际上也是相对的。",
+      "note": "take for granted 表示认为理所当然。",
       "vocabs": [
         {
-          "word": "relative to everything else",
-          "meaning": "相对于一切其他事物",
-          "example": "The map shows where the theater is relative to everything else."
+          "word": "take for granted",
+          "meaning": "视为理所当然",
+          "example": "Don't take their help for granted."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 73000,
-      "endMs": 88000,
-      "en": "Let's start this video at a familiar place and then get increasingly weird.",
-      "zh": "我们从熟悉的地方讲起，再一步步走向更奇怪的情形。",
-      "note": "get 加形容词表示状态变化；increasingly 强调奇异程度逐步上升。",
+      "startMs": 65880,
+      "endMs": 72820,
+      "en": "Okay, let's fill the universe up with things again and try to find out where you are right now, relative to everything else.",
+      "zh": "好吧，让我们重新把事物放回宇宙，并试试找出你现在相对于其他一切处于什么位置。",
+      "note": "relative to 指相对于某对象，强调参考系。",
       "vocabs": [
         {
-          "word": "get increasingly weird",
-          "meaning": "变得越来越奇怪",
-          "example": "The puzzles get increasingly weird near the end of the book."
+          "word": "relative to",
+          "meaning": "相对于",
+          "example": "The position is measured relative to a fixed point."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 88000,
-      "endMs": 93000,
-      "en": "From your perspective, the world is seemingly flat and you can move in three dimensions.",
-      "zh": "在你看来，地面似乎是平的，而你可以在三维空间里移动。",
-      "note": "seemingly 表观察印象，并非断言地球整体是平的；这里说的是局部日常视角。",
+      "startMs": 83940,
+      "endMs": 88240,
+      "en": "Let's start this video at a familiar place and then get increasingly weird.",
+      "zh": "让我们从熟悉的地方开始，再逐步进入越来越奇异的情况。",
+      "note": "increasingly 表示程度逐步增加。",
       "vocabs": [
         {
-          "word": "seemingly flat",
-          "meaning": "看似平坦",
-          "example": "The route crosses a seemingly flat field."
+          "word": "increasingly",
+          "meaning": "越来越",
+          "example": "The puzzle becomes increasingly difficult."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 93000,
-      "endMs": 102000,
-      "en": "It's what physicists call a frame of reference, the perspective you have of the universe and how you see things moving around you, where your up and down is.",
-      "zh": "物理学家把这叫作参考系：它关系到你怎样观察宇宙和周围事物的运动，也界定了对你来说哪里是上、哪里是下。",
-      "note": "物理中是描述位置和运动所用的参照框架；perspective 是原片的直观解释，不只指主观意见。",
+      "startMs": 89080,
+      "endMs": 93220,
+      "en": "From your perspective, the world is seemingly flat, and you can move in three dimensions.",
+      "zh": "从你的视角看，世界似乎是平坦的，而你可以在三维空间中移动。",
+      "note": "seemingly 强调视觉或日常经验。",
       "vocabs": [
         {
-          "word": "a frame of reference",
-          "meaning": "参考系",
-          "example": "The diagram uses the train as a frame of reference."
+          "word": "dimensions",
+          "meaning": "维度",
+          "example": "A cube has three dimensions."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 102000,
-      "endMs": 108000,
-      "en": "Your frame of reference is correct, for you, but not for the rest of the universe.",
-      "zh": "你的参考系对你自己管用，却不必适用于宇宙的其他地方。",
-      "note": "for you 限定参考系的适用视角，不表示别的参考系就是错误的。",
+      "startMs": 93820,
+      "endMs": 102100,
+      "en": "It's what physicists call a frame of reference, the perspective you have of the universe and how you see things moving around you, where your up and down is.",
+      "zh": "这就是物理学家所说的参考系，也就是你观察宇宙以及周围事物运动的视角，决定你所认为的上和下。",
+      "note": "frame of reference 是描述位置及运动的参考系。",
       "vocabs": [
         {
-          "word": "correct, for you",
-          "meaning": "对你而言适用",
-          "example": "A map orientation can feel correct, for you, without being the only option."
+          "word": "frame of reference",
+          "meaning": "参考系",
+          "example": "Motion depends on the chosen frame of reference."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 108000,
-      "endMs": 114000,
-      "en": "Around five kilometers from you, where the horizon begins, the ground noticeably curves away from you.",
-      "zh": "在视野开阔、地势平坦的情况下，一个站立的人大约在五公里外看到地平线；那里的地面随地球曲率弯向视线下方。",
-      "note": "地平线距离受眼睛高度、地形和折射等影响；五公里只是常见站立视角下的约数，地面不是到那里才开始弯曲。",
+      "startMs": 102780,
+      "endMs": 107680,
+      "en": "Your frame of reference is correct, for you, but not for the rest of the universe.",
+      "zh": "你的参考系对你而言是正确的，但对宇宙中的其他事物未必如此。",
+      "note": "作者以日常语言强调参考系不同，不表示数学规律互相矛盾。",
       "vocabs": [
         {
-          "word": "where the horizon begins",
-          "meaning": "地平线出现的地方",
-          "example": "We could see a row of trees near where the horizon begins."
+          "word": "for you",
+          "meaning": "对你而言",
+          "example": "This arrangement works for you."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 114000,
-      "endMs": 119000,
-      "en": "If you could see through the ground, you'd see people from below or sideways.",
-      "zh": "假如你能看穿地面，从你的视角看，地球另一边的人可能像是倒着或侧着站。",
-      "note": "see through 这里是字面的透视，不是“看穿骗局”；整句仍是反事实想象。",
+      "startMs": 109220,
+      "endMs": 114520,
+      "en": "Around five kilometers from you, where the horizon begins, the ground noticeably curves away from you.",
+      "zh": "在离你约五公里的地方，也就是地平线开始之处，地面明显向远离你的方向弯曲。",
+      "note": "horizon 距离依观察高度地形而变；五公里为原片示例。",
       "vocabs": [
         {
-          "word": "see through the ground",
-          "meaning": "看穿地面",
-          "example": "The museum model lets you see through the ground to the old foundations."
+          "word": "horizon",
+          "meaning": "地平线",
+          "example": "The sun appeared above the horizon."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 119000,
-      "endMs": 124000,
-      "en": "But they don't fall down off the planet because gravity doesn't actually pull them down.",
-      "zh": "但他们不会从地球上掉下去，因为引力不会把他们往你所说的“下方”拉。",
-      "note": "off 表离开表面；这里否定的是用同一个方向定义全球的“下”，不是否定当地的向下引力。",
+      "startMs": 115380,
+      "endMs": 118860,
+      "en": "If you could see through the ground, you'd see people from below or sideways.",
+      "zh": "如果你能够看穿地面，就会从下方或者侧面看到其他人。",
+      "note": "虚拟条件句，以地球曲面引出局部方向差异。",
       "vocabs": [
         {
-          "word": "fall down off the planet",
-          "meaning": "从行星上掉下去",
-          "example": "In the cartoon, the child worries that people might fall down off the planet."
+          "word": "sideways",
+          "meaning": "从侧面；向侧面",
+          "example": "The shadow moved sideways."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 124000,
-      "endMs": 131000,
-      "en": "Down is an illusion of your reference frame. To Earth's reference frame, gravity just pulls in.",
-      "zh": "“下”取决于参考系。以地球为参照，近地表的引力大致指向地球内部。",
-      "note": "in 是朝内部，不是全宇宙公用的下方；对地球近表面而言，局部竖直方向大致指向地心。",
+      "startMs": 119700,
+      "endMs": 124020,
+      "en": "But they don't fall down off the planet because gravity doesn't actually pull them down.",
+      "zh": "但他们不会从地球上掉下去，因为引力实际上不是把他们朝你的下方拉。",
+      "note": "这里 down 的含义依人的局部参考方向而变。",
       "vocabs": [
         {
-          "word": "gravity just pulls in",
-          "meaning": "引力只是向内拉",
-          "example": "In this simple model, gravity just pulls in."
+          "word": "gravity",
+          "meaning": "引力",
+          "example": "Gravity attracts masses."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 131000,
-      "endMs": 137000,
-      "en": "But for humans there is an up and down, because within our frame of reference that just makes sense.",
-      "zh": "但对我们来说，上下当然存在，因为在自己的参考系里，这样区分很自然。",
-      "note": "within 强调适用范围；局部上下由当地重力方向等因素界定，不是毫无意义的感觉。",
+      "startMs": 124800,
+      "endMs": 127240,
+      "en": "Down is an illusion of your reference frame.",
+      "zh": "所谓下方，是你的参考系产生的一种感觉。",
+      "note": "illusion 为原片的修辞；局部竖直方向仍可以由重力定义。",
       "vocabs": [
         {
-          "word": "within our frame of reference",
-          "meaning": "在我们的参考系内",
-          "example": "The change looks much smaller within our frame of reference."
+          "word": "illusion",
+          "meaning": "错觉",
+          "example": "The drawing creates an illusion."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 137000,
-      "endMs": 144000,
-      "en": "Which is also why we think that the planet itself has an up and down, north and south, and we made our maps accordingly.",
-      "zh": "所以我们也容易把地球本身想成有上下，把北放在上面、南放在下面，并照这个习惯画地图。",
-      "note": "accordingly 指按前面说的规则去做；地图北朝上是一种惯例，不是物理规律。",
+      "startMs": 128020,
+      "endMs": 130960,
+      "en": "To Earth's reference frame, gravity just pulls in.",
+      "zh": "从地球的参考系看，引力只是把物体向内拉。",
+      "note": "pull in 指朝地心方向吸引的简化说法。",
       "vocabs": [
         {
-          "word": "made our maps accordingly",
-          "meaning": "据此绘制地图",
-          "example": "We chose a new orientation and made our maps accordingly."
+          "word": "pulls in",
+          "meaning": "向内拉",
+          "example": "The magnet pulls in the metal clip."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 144000,
-      "endMs": 149000,
-      "en": "But an observer looking at the solar system might disagree.",
-      "zh": "不过，从外面观察太阳系的人，可能就不认同这种画法。",
-      "note": "looking at 开头的分词短语修饰 observer；换一个位置或画法就能得到不同方向印象。",
+      "startMs": 131700,
+      "endMs": 136860,
+      "en": "But for humans there is an up and down, because within our frame of reference, that just makes sense.",
+      "zh": "但对我们人类来说，上下确实存在，因为在自己的参考系中这样很合理。",
+      "note": "within 表示在某范围内部。",
       "vocabs": [
         {
-          "word": "an observer looking at the solar system",
-          "meaning": "一名观察太阳系的人",
-          "example": "An observer looking at the solar system can choose a different orientation for the chart."
+          "word": "makes sense",
+          "meaning": "讲得通；合理",
+          "example": "The explanation makes sense."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 149000,
-      "endMs": 154000,
-      "en": "Our maps make sense to us because we're used to them, not because they are correct.",
-      "zh": "我们觉得这种地图画得顺眼，是因为已经看惯了，不是因为它的方向才是唯一正确的。",
-      "note": "be used to 加名词或动名词是“习惯于”；不是 used to do 的“过去常做”。",
+      "startMs": 137460,
+      "endMs": 143760,
+      "en": "Which is also why we think that the planet itself has an up and down, north and south, and we made our maps accordingly.",
+      "zh": "这也是为什么我们认为地球本身有上和下、有北和南，并据此绘制地图。",
+      "note": "accordingly 表示根据上述约定；地图方向可人为选定。",
       "vocabs": [
         {
-          "word": "we're used to them",
-          "meaning": "我们已经习惯了它们",
-          "example": "The old labels look natural because we're used to them."
+          "word": "accordingly",
+          "meaning": "相应地",
+          "example": "We adjusted the schedule accordingly."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 154000,
-      "endMs": 155000,
-      "en": "Okay, so...",
-      "zh": "好，那么……",
-      "note": "Okay 用来收束，so 提示转入下一步；这一条停在过渡处，不补全后面的内容。",
+      "startMs": 144860,
+      "endMs": 148360,
+      "en": "But an observer looking at the solar system might disagree.",
+      "zh": "但从外部观察太阳系的人也许会不认同。",
+      "note": "observer 指观察者。",
       "vocabs": [
         {
-          "word": "Okay, so",
-          "meaning": "好，那么",
-          "example": "Okay, so what shall we look at next?"
+          "word": "observer",
+          "meaning": "观察者",
+          "example": "An observer recorded the event."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 155000,
-      "endMs": 161000,
-      "en": "So this is step one. Your position on what feels like a flat surface, but is actually a sphere.",
-      "zh": "这就是第一步：确定你在一个看起来平坦、实际近似球形的表面上的位置。",
-      "note": "what 引导名词性从句；feels like 指身在其中的感受，不是说测出来是平面。",
+      "startMs": 149320,
+      "endMs": 153360,
+      "en": "Our maps make sense to us because we're used to them, not because they are correct.",
+      "zh": "我们的地图之所以对我们有意义，是因为我们习惯了这种画法，而非因为它们的方向是唯一正确的。",
+      "note": "be used to 意为习惯于；原片讨论方向约定。",
       "vocabs": [
         {
-          "word": "what feels like a flat surface",
-          "meaning": "看起来像平面的地方",
-          "example": "The path crosses what feels like a flat surface until you notice the slope."
+          "word": "used to",
+          "meaning": "习惯于",
+          "example": "I'm used to the routine."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 161000,
-      "endMs": 165000,
-      "en": "But this sphere is always moving, never staying in one position.",
-      "zh": "但这个球体一直在动，从没停在同一个位置。",
-      "note": "分词短语补充说明一直在动的状态；position 是空间位置。",
+      "startMs": 154460,
+      "endMs": 160360,
+      "en": "Okay, so this is step one. Your position on what feels like a flat surface, but is actually a sphere.",
+      "zh": "好吧，这就是第一步：你位于一个感觉平坦、实际上却是球体的表面。",
+      "note": "what feels like 引导名词性从句。",
       "vocabs": [
         {
-          "word": "never staying in one position",
-          "meaning": "从不停在同一个位置",
-          "example": "The dancer crosses the stage, never staying in one position."
+          "word": "sphere",
+          "meaning": "球体",
+          "example": "The model is a sphere."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 165000,
-      "endMs": 169000,
-      "en": "Earth is orbiting a star, the Sun at the center of the solar system.",
-      "zh": "地球绕着一颗恒星运行，那就是太阳系中心的太阳。",
-      "note": "orbit 可直接接环绕对象，不必再搭配 around；这里用进行时讲持续运动。",
+      "startMs": 160880,
+      "endMs": 164440,
+      "en": "But this sphere is always moving, never staying in one position.",
+      "zh": "但这个球体始终在运动，从不停留在一个位置。",
+      "note": "never staying 现在分词补充说明持续运动。",
       "vocabs": [
         {
-          "word": "is orbiting a star",
-          "meaning": "正在绕一颗恒星运行",
-          "example": "In the animation, a small planet is orbiting a star."
+          "word": "staying",
+          "meaning": "停留",
+          "example": "The bird is staying near the pond."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 169000,
-      "endMs": 176000,
-      "en": "While we usually imagine this as pretty orderly, someone looking at us from the outside would see something pretty messy.",
-      "zh": "我们往往把这一切想得井然有序；要是有人从外面看，见到的景象可就乱多了。",
-      "note": "可以指空间位置，也可指局外人的观察角度；这里在切换观察视角。",
+      "startMs": 165000,
+      "endMs": 168660,
+      "en": "Earth is orbiting a star, the Sun at the center of the solar system.",
+      "zh": "地球正在绕一颗恒星运行，也就是太阳系中心的太阳。",
+      "note": "the Sun 是对 a star 的同位语。",
       "vocabs": [
         {
-          "word": "from the outside",
-          "meaning": "从外部看",
-          "example": "From the outside, the workshop looks much smaller than it is."
+          "word": "solar system",
+          "meaning": "太阳系",
+          "example": "Earth is part of the solar system."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 176000,
-      "endMs": 181000,
-      "en": "To see this more clearly, we'll exaggerate all these movements. This is not to scale.",
-      "zh": "为看得更清楚，我们会把这些运动都夸大。画面并没有按比例绘制。",
-      "note": "图表、示意图或模型的常见标注，提醒各处大小不能按画面直接换算。",
+      "startMs": 169440,
+      "endMs": 175180,
+      "en": "While we usually imagine this as pretty orderly, someone looking at us from the outside would see something pretty messy.",
+      "zh": "尽管我们通常认为这一切相当井然有序，但在外部观察的人会看到相当杂乱的景象。",
+      "note": "orderly 与 messy 形成对照，表现参考系变化。",
       "vocabs": [
         {
-          "word": "not to scale",
-          "meaning": "不按比例",
-          "example": "The trail map is not to scale."
+          "word": "orderly",
+          "meaning": "有秩序的",
+          "example": "The desk looked orderly."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 181000,
-      "endMs": 191000,
-      "en": "First of all, our orbit really is an ellipse, so we spend half the year sinking a little bit closer to the Sun, speeding up, and half the year rising up a bit and slowing down.",
-      "zh": "首先，地球的轨道的确是椭圆。因此一年里大约有半程，地球慢慢靠近太阳、速度变快；另半程逐渐远离、速度变慢。",
-      "note": "分词给出伴随变化；别把 sinking 和 rising 理解为相对于地图的上下运动。",
+      "startMs": 175680,
+      "endMs": 180240,
+      "en": "To see this more clearly, we'll exaggerate all these movements. This is not to scale.",
+      "zh": "为了更清楚地看清情况，我们会夸张这些运动。这个示意图并不按实际比例绘制。",
+      "note": "not to scale 表示非实际比例，是动画重要说明。",
       "vocabs": [
         {
-          "word": "speeding up",
-          "meaning": "加速；变快",
-          "example": "We could hear the drummer speeding up near the end."
+          "word": "exaggerate",
+          "meaning": "夸张；放大",
+          "example": "Don't exaggerate the problem."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 191000,
-      "endMs": 196000,
-      "en": "And the ellipse itself changes its shape every 100,000 years too.",
-      "zh": "这个椭圆本身的形状也会变化，周期大约是十万年。",
-      "note": "这里说的是轨道偏心率变化的主要近似周期，不是每十万年突然变形。",
+      "startMs": 181400,
+      "endMs": 190260,
+      "en": "First of all, our orbit really is an ellipse, so we spend half the year sinking a little bit closer to the Sun, speeding up, and half the year rising up a bit and slowing down.",
+      "zh": "首先，我们的轨道确实是一条椭圆，因此我们在一半时间里略微靠近太阳、加快速度，另一半时间里略微远离太阳、放慢速度。",
+      "note": "ellipse 为椭圆，sinking/rising 是动画所使用的相对距离变化比喻。",
       "vocabs": [
         {
-          "word": "changes its shape",
-          "meaning": "形状发生变化",
-          "example": "The shadow changes its shape as the Sun moves across the sky."
+          "word": "ellipse",
+          "meaning": "椭圆",
+          "example": "An ellipse has two foci."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 196000,
-      "endMs": 204000,
-      "en": "And in another cycle of 112,000 years, the ellipse itself is drifting, which at least creates a beautiful shape.",
-      "zh": "还有一个约11.2万年的周期，椭圆轨道的方向会慢慢转动，画出来倒挺好看。",
-      "note": "itself 强调是轨道方向变化，不是单指行星沿轨道走；此处指拱线进动的近似周期。",
+      "startMs": 190840,
+      "endMs": 195080,
+      "en": "And the ellipse itself changes its shape every 100,000 years too.",
+      "zh": "而椭圆本身大约每十万年也会改变自身形状。",
+      "note": "周期为原片对地球轨道长期变化的简化量级。",
       "vocabs": [
         {
-          "word": "the ellipse itself is drifting",
-          "meaning": "椭圆轨道本身在缓慢转动",
-          "example": "In this animation, the ellipse itself is drifting while the dot runs around its edge."
+          "word": "changes its shape",
+          "meaning": "改变自身形状",
+          "example": "The orbit changes its shape over time."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 204000,
-      "endMs": 209000,
-      "en": "In the end, we get an orbital path that looks like a wobbly circle with wavy edges.",
-      "zh": "最后画出来的轨迹，像是边缘起伏、摇摇晃晃的圆。",
-      "note": "wobbly 可形容不稳或歪歪扭扭；此处是示意图的形状，不是精确轨道。",
+      "startMs": 196160,
+      "endMs": 203060,
+      "en": "And in another cycle of 112,000 years, the ellipse itself is drifting, which at least creates a beautiful shape.",
+      "zh": "在另一个十一万二千年的周期中，椭圆本身逐渐转动偏移，这至少形成一个美丽的形状。",
+      "note": "drifting 为轨道方向变化的通俗表达；周期按原片量级保留。",
       "vocabs": [
         {
-          "word": "a wobbly circle",
-          "meaning": "摇摇晃晃的圆",
-          "example": "The child drew a wobbly circle around the date."
+          "word": "drifting",
+          "meaning": "逐渐漂移",
+          "example": "The small boat is drifting."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 209000,
-      "endMs": 213000,
-      "en": "It gets worse as the Moon now starts to mess things up too.",
-      "zh": "接着月球也来搅局，情况变得更复杂了。",
-      "note": "mess things up 是口语；这里拟人化地写月球让运动图景更复杂。",
+      "startMs": 203840,
+      "endMs": 208260,
+      "en": "In the end, we get an orbital path that looks like a wobbly circle with wavy edges.",
+      "zh": "最后，我们得到了一条看起来像带波浪边缘、摇摆不定圆圈的轨道路径。",
+      "note": "wobbly 表示摆动不稳；动画轨道示意经过夸张。",
       "vocabs": [
         {
-          "word": "starts to mess things up",
-          "meaning": "开始把事情弄乱",
-          "example": "The change starts to mess things up if everyone keeps using the old schedule."
+          "word": "wobbly",
+          "meaning": "摇摆的",
+          "example": "The chair was wobbly."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 213000,
-      "endMs": 217000,
-      "en": "As the Moon is a pretty massive thing, it pulls on Earth.",
-      "zh": "月球有相当大的质量，因此也会通过引力拉动地球。",
-      "note": "pull on 在这里强调向某物施加牵引，指引力，不需要接触。",
+      "startMs": 208860,
+      "endMs": 212340,
+      "en": "And it gets worse as the Moon now starts to mess things up too.",
+      "zh": "情况变得更复杂，因为月球这时也开始搅乱这一切。",
+      "note": "mess things up 是原片的口语拟人表达，指月球引力。",
       "vocabs": [
         {
-          "word": "pulls on Earth",
-          "meaning": "对地球施加拉力",
-          "example": "The diagram shows how the Moon pulls on Earth."
+          "word": "mess things up",
+          "meaning": "把事情弄乱",
+          "example": "One typo can mess things up."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 217000,
-      "endMs": 224000,
-      "en": "Both objects orbit their common center of gravity that lies around 4,700 kilometers off to the side of Earth's core.",
-      "zh": "两个天体都绕着共同的质心运动。这个点距地心约4700公里。",
-      "note": "两体问题中这里指共同质心；所给距离从地球中心算起，质心仍在地球内部且会随两者间距变化。",
+      "startMs": 213140,
+      "endMs": 216400,
+      "en": "As the Moon is a pretty massive thing, it pulls on Earth.",
+      "zh": "由于月球质量相当大，它会对地球产生引力。",
+      "note": "massive 在天文学语境中表示具有较大质量。",
       "vocabs": [
         {
-          "word": "their common center of gravity",
-          "meaning": "它们共同的质心",
-          "example": "The animation traces two objects around their common center of gravity."
+          "word": "massive",
+          "meaning": "质量很大的",
+          "example": "Jupiter is a massive planet."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 224000,
-      "endMs": 231000,
-      "en": "In practice, this means that as the Moon orbits Earth, it's jerking Earth around a bit, enough to make it jiggle.",
-      "zh": "也就是说，月球绕地球运行时，多少会带着地球一起晃动。",
-      "note": "用于把抽象原理过渡到直接后果；影片的晃动是对共同绕质心运动的形象说法。",
+      "startMs": 216960,
+      "endMs": 223460,
+      "en": "Both objects orbit their common center of gravity that lies around 4,700 kilometers off to the side of Earth's core.",
+      "zh": "两个天体都绕着共同的质心运行，这个质心位于距离地球中心约四千七百公里的侧方。",
+      "note": "common center of gravity 指地月系统公共质心；数值是原片近似。",
       "vocabs": [
         {
-          "word": "In practice",
-          "meaning": "实际表现是；实际上",
-          "example": "In practice, most visitors use the side entrance."
+          "word": "center of gravity",
+          "meaning": "重心；质心",
+          "example": "The center of gravity affects balance."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 231000,
-      "endMs": 239000,
-      "en": "Okay, so you're standing on the surface of a rotating planet that is jiggling around the Sun in an elliptical orbit that changes a bit every year.",
-      "zh": "好吧，你就站在这样一颗自转的行星表面：它一边轻微晃动，一边沿每年都有细微变化的椭圆轨道绕太阳转。",
-      "note": "rotating 指行星绕自身轴转动，区别于 orbiting 指绕别的天体运动。",
+      "startMs": 223460,
+      "endMs": 229940,
+      "en": "In practice, this means that as the Moon orbits Earth, it's jerking Earth around a bit, enough to make it jiggle.",
+      "zh": "实际上，这意味着月球绕地球运行时，也会略微拉动地球，使它出现摆动。",
+      "note": "jiggle 为轻微晃动的口语表达。",
       "vocabs": [
         {
-          "word": "on the surface of a rotating planet",
-          "meaning": "在一颗自转行星的表面",
-          "example": "Every person in the story lives on the surface of a rotating planet."
+          "word": "jiggle",
+          "meaning": "轻微晃动",
+          "example": "The bowl began to jiggle."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 239000,
-      "endMs": 242000,
-      "en": "But who's to say the Earth is right?",
-      "zh": "可谁说一定要以地球作准呢？",
-      "note": "这是反问习语，在这里用来质疑刚才选择的参照标准。",
+      "startMs": 230500,
+      "endMs": 238600,
+      "en": "Okay, so you're standing on the surface of a rotating planet that is jiggling around the Sun in an elliptical orbit that changes a bit every year.",
+      "zh": "好吧，你正站在一颗旋转行星的表面，它沿一条每年略有变化的椭圆轨道绕太阳摆动前行。",
+      "note": "elliptical orbit 为椭圆轨道；多个定语从句叠加运动层级。",
       "vocabs": [
         {
-          "word": "who's to say",
-          "meaning": "谁能说得准；凭什么说",
-          "example": "But who's to say a garden must have straight paths?"
+          "word": "elliptical orbit",
+          "meaning": "椭圆轨道",
+          "example": "The planet follows an elliptical orbit."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 242000,
-      "endMs": 246000,
-      "en": "From the perspective of the Sun, the plane of the solar system is arbitrary.",
-      "zh": "从太阳的角度看，用哪个平面作为太阳系的基准，是人为选定的。",
-      "note": "plane 指几何平面；选地球轨道作基准并不否认太阳系有可物理定义的不变平面。",
+      "startMs": 239140,
+      "endMs": 240960,
+      "en": "But who's to say the Earth is right?",
+      "zh": "但谁能说以地球为准就是正确的呢？",
+      "note": "who's to say 是反问，表示没有唯一规定。",
       "vocabs": [
         {
-          "word": "the plane of the solar system",
-          "meaning": "太阳系的参考平面",
-          "example": "The class marked the plane of the solar system on a diagram."
+          "word": "who's to say",
+          "meaning": "谁能断定",
+          "example": "Who's to say which choice is best?"
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 246000,
-      "endMs": 251000,
-      "en": "It's defined as the plane the Earth orbits in because that is convenient for us.",
-      "zh": "为了方便，我们把地球的轨道平面定为这个参考面。",
-      "note": "for 指明对谁方便；地球轨道平面称作黄道面，是这里采用的参考面。",
+      "startMs": 241520,
+      "endMs": 245580,
+      "en": "From the perspective of the Sun, the plane of the solar system is arbitrary.",
+      "zh": "从太阳的角度看，太阳系的基准平面选择是人为约定的。",
+      "note": "arbitrary 指可约定选择；物体实际轨道倾角仍有物理意义。",
       "vocabs": [
         {
-          "word": "convenient for us",
-          "meaning": "对我们来说方便",
-          "example": "The earlier train is more convenient for us."
+          "word": "arbitrary",
+          "meaning": "任意选定的",
+          "example": "The starting point is arbitrary."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 251000,
-      "endMs": 256000,
-      "en": "In reality, the other planets are just a little bit inclined with respect to our plane.",
-      "zh": "实际上，其他行星的轨道平面相对于这个平面也只倾斜一点。",
-      "note": "with respect to 指明基准；相对倾角的大小不因谁当基准而消失。",
+      "startMs": 246220,
+      "endMs": 250280,
+      "en": "It's defined as the plane the Earth orbits in because that is convenient for us.",
+      "zh": "它被定义为地球所在的轨道平面，因为这样对我们很方便。",
+      "note": "be defined as 表示定义为；这里指黄道平面的一种参考。",
       "vocabs": [
         {
-          "word": "inclined with respect to",
-          "meaning": "相对于……倾斜",
-          "example": "The roof is inclined with respect to the plaza below."
+          "word": "defined as",
+          "meaning": "定义为",
+          "example": "A square is defined as a quadrilateral with equal sides and right angles."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 256000,
-      "endMs": 260000,
-      "en": "From their point of view, we're the ones with a slightly bent orbit.",
-      "zh": "如果换作以它们为参照，稍微有点倾斜的倒是我们的轨道。",
-      "note": "指参考视角转换；bent 不是说轨道真的被折弯了，而是说轨道平面相对倾斜。",
+      "startMs": 250680,
+      "endMs": 255560,
+      "en": "In reality, the other planets are just a little bit inclined with respect to our plane.",
+      "zh": "实际上，其他行星的轨道平面相对于我们的平面存在一定倾角。",
+      "note": "with respect to 表示相对于；不同天体的轨道倾角各异。",
       "vocabs": [
         {
-          "word": "From their point of view",
-          "meaning": "从它们的角度来看",
-          "example": "From their point of view, the extra detour saves time."
+          "word": "inclined",
+          "meaning": "倾斜的",
+          "example": "The surface is slightly inclined."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 260000,
-      "endMs": 262000,
-      "en": "But this isn't it. Far from it.",
-      "zh": "但还没完，差得远呢。",
-      "note": "可单独成句，强烈否定前面提到的可能；这里表示还有不少运动没算进去。",
+      "startMs": 256040,
+      "endMs": 259220,
+      "en": "From their point of view, we're the ones with a slightly bent orbit.",
+      "zh": "从它们的角度看，我们才是轨道平面略微偏斜的一方。",
+      "note": "point of view 指观察视角；bent 在此指相对平面倾角。",
       "vocabs": [
         {
-          "word": "Far from it",
-          "meaning": "远不是这样；差得远",
-          "example": "Are we finished already? Far from it."
+          "word": "point of view",
+          "meaning": "视角",
+          "example": "Consider the issue from another point of view."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 262000,
-      "endMs": 267000,
-      "en": "The solar system as a whole is orbiting the center of the Milky Way galaxy.",
-      "zh": "整个太阳系还绕着银河系中心运行。",
-      "note": "插入名词后强调这里观察的是整个系统，而非某个组成成员。",
+      "startMs": 259980,
+      "endMs": 262320,
+      "en": "But this isn't it, far from it.",
+      "zh": "但事情不止如此，远远不止。",
+      "note": "far from it 强烈否定此前已经完整解释。",
       "vocabs": [
         {
-          "word": "as a whole",
-          "meaning": "作为一个整体",
-          "example": "The committee reviewed the proposal as a whole."
+          "word": "far from it",
+          "meaning": "远非如此",
+          "example": "Is it finished? Far from it."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 267000,
-      "endMs": 275000,
-      "en": "If we look at the Milky Way, we can clearly make out a galactic plane in which the solar system orbits the center every 230 million years.",
-      "zh": "观察银河系时，可以辨认出银道面。太阳系绕银河系中心一圈大约要2.3亿年。",
-      "note": "make out 在这里指从观察中辨认，而不是编造；公转时长是近似估计。",
+      "startMs": 263000,
+      "endMs": 266700,
+      "en": "The solar system as a whole is orbiting the center of the Milky Way galaxy.",
+      "zh": "整个太阳系正在绕银河系中心运行。",
+      "note": "as a whole 强调整体。",
       "vocabs": [
         {
-          "word": "make out a galactic plane",
-          "meaning": "辨认出一个银道面",
-          "example": "From the image, we could make out a galactic plane."
+          "word": "Milky Way",
+          "meaning": "银河系",
+          "example": "The Solar System is in the Milky Way."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 275000,
-      "endMs": 278000,
-      "en": "But of course, it's not that simple.",
-      "zh": "但事情当然没那么简单。",
-      "note": "that 在这里修饰 simple，表示“到那种程度”，暗示还有条件没考虑。",
+      "startMs": 267500,
+      "endMs": 275360,
+      "en": "If we look at the Milky Way, we can clearly make out a galactic plane in which the solar system orbits the center every 230 million years.",
+      "zh": "如果观察银河系，我们可以清楚地辨认出银河平面，太阳系每约二点三亿年绕中心运行一次。",
+      "note": "make out 表示辨认；银河公转周期为原片估计。",
       "vocabs": [
         {
-          "word": "it's not that simple",
-          "meaning": "事情没那么简单",
-          "example": "I thought we could just repaint the doorway, but it's not that simple."
+          "word": "galactic plane",
+          "meaning": "银河平面",
+          "example": "The galactic plane is visible in sky surveys."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 278000,
-      "endMs": 283000,
-      "en": "First of all, the plane of the solar system is not aligned with the plane of the galaxy.",
-      "zh": "首先，太阳系的平面并没有和银河系的平面对齐。",
-      "note": "aligned with 可以表示方向一致；这里比较的是两个参考面的方向。",
+      "startMs": 275940,
+      "endMs": 277520,
+      "en": "But of course, it's not that simple.",
+      "zh": "但当然，事情并没有那么简单。",
+      "note": "not that simple 引出进一步复杂因素。",
       "vocabs": [
         {
-          "word": "not aligned with",
-          "meaning": "未与……对齐",
-          "example": "The print is not aligned with the edge of the frame."
+          "word": "that simple",
+          "meaning": "那么简单",
+          "example": "The answer isn't that simple."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 283000,
-      "endMs": 284000,
-      "en": "Nothing really is.",
-      "zh": "实际上，各自的轨道平面也并不整齐划一。",
-      "note": "is 后面省略 aligned with 等前文内容；影片用夸张强调各轨道平面不必重合。",
+      "startMs": 278300,
+      "endMs": 282660,
+      "en": "First of all, the plane of the solar system is not aligned with the plane of the galaxy.",
+      "zh": "首先，太阳系的轨道平面与银河系平面并不对齐。",
+      "note": "be aligned with 表示与……对齐。",
       "vocabs": [
         {
-          "word": "Nothing really is",
-          "meaning": "其实没几个是对齐的",
-          "example": "Is everything perfectly straight in this old house? Nothing really is."
+          "word": "aligned with",
+          "meaning": "与……对齐",
+          "example": "The door is aligned with the frame."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 284000,
-      "endMs": 291000,
-      "en": "Just like the planets in the solar system orbit the Sun on their own planes, so do all the stars orbiting the galactic center.",
-      "zh": "就像太阳系的行星在各自的轨道平面上绕太阳运行，恒星也各自绕着银河系中心运行。",
-      "note": "their own 强调每个对象都有自己的参考平面；实际星系中的运行可能更复杂。",
+      "startMs": 282700,
+      "endMs": 290740,
+      "en": "Nothing really is. Just like the planets in the solar system orbit the Sun on their own planes, so do all the stars orbiting the galactic center.",
+      "zh": "实际上没有什么会完全那样对齐。就像太阳系中的行星各自在自己的轨道平面上绕太阳运行一样，绕银河中心运行的恒星也是如此。",
+      "note": "so do 为倒装，表示后者也是如此；前句是口语概括。",
       "vocabs": [
         {
           "word": "on their own planes",
-          "meaning": "在各自的平面上",
-          "example": "The model shows the rings tilted on their own planes."
+          "meaning": "在各自的轨道平面上",
+          "example": "The objects move on their own planes."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 291000,
-      "endMs": 300000,
+      "startMs": 291200,
+      "endMs": 299640,
       "en": "The solar system as a whole is tilted about 60 degrees towards the galactic plane, speeding through space at almost a million kilometers per hour.",
-      "zh": "就整体而言，太阳系的参考面和银道面约成60度角。太阳系在太空中飞驰，速度接近每小时一百万公里。",
-      "note": "speeding 强调运动很快；原片给的是约数；NASA 给出的绕银心速度约为每小时 82.8 万公里，速度也依赖参照系。",
+      "zh": "太阳系整体相对于银河平面倾斜约六十度，并以接近每小时一百万公里的速度穿过太空。",
+      "note": "数值为原片的近似量级；轨道速度需明确参考系。",
       "vocabs": [
         {
-          "word": "speeding through space",
-          "meaning": "在太空中飞驰",
-          "example": "The novel begins with a spacecraft speeding through space."
+          "word": "tilted",
+          "meaning": "倾斜的",
+          "example": "The board was tilted slightly."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 300000,
-      "endMs": 305000,
-      "en": "Someone in the center of the galaxy would see the orbits of the planets moving through space in a helix shape,",
-      "zh": "如果以银河系中心为参照，行星运动的轨迹画出来会有点像螺旋，",
-      "note": "helix 是立体螺旋；这是特定参照下的示意，不是每条轨道严格成形。",
+      "startMs": 300540,
+      "endMs": 311280,
+      "en": "Someone in the center of the galaxy would see the orbits of the planets moving through space in a helix shape, which you can imagine as a corkscrew motion on the tilted plane of the solar system relative to the plane of the galaxy.",
+      "zh": "在银河中心观察的人会看到行星轨道以螺旋状在太空中行进，你可以将其想象成太阳系相对于银河平面倾斜时的开瓶器式旋转运动。",
+      "note": "helix shape 是参考系下的轨迹示意，不表示行星不再围绕太阳。",
       "vocabs": [
         {
-          "word": "in a helix shape",
-          "meaning": "呈螺旋形",
-          "example": "The staircase curves upward in a helix shape."
+          "word": "helix shape",
+          "meaning": "螺旋形",
+          "example": "The staircase has a helix shape."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 305000,
-      "endMs": 312000,
-      "en": "which you can imagine as a corkscrew motion on the tilted plane of the solar system relative to the plane of the galaxy.",
-      "zh": "可以想象成开瓶螺旋钻一般的运动，而太阳系平面相对于银道面又是倾斜的。",
-      "note": "corkscrew 作定语说明运动的外形；这里将相对倾斜和系统移动合成示意图。",
+      "startMs": 312040,
+      "endMs": 318420,
+      "en": "This orientation in space means that sometimes the planets are sort of in front of the Sun as it orbits around the galactic core.",
+      "zh": "这种空间方位意味着太阳绕银河核心运行时，行星有时会处在类似于太阳前方的位置。",
+      "note": "orientation 指方位；前方依选择的运动方向而定义。",
       "vocabs": [
         {
-          "word": "a corkscrew motion",
-          "meaning": "像开瓶螺旋钻一样的运动",
-          "example": "The ribbon traced a corkscrew motion in the breeze."
+          "word": "orientation",
+          "meaning": "朝向；方位",
+          "example": "The sensor measures orientation."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 312000,
-      "endMs": 319000,
-      "en": "This orientation in space means that sometimes the planets are sort of in front of the Sun as it orbits around the galactic core.",
-      "zh": "以这个角度看，太阳沿轨道绕银河系中心运动时，行星有时看起来像跑在它前面。",
-      "note": "sort of 软化判断；前后取决于这里选的运动方向和参照，不是绝对的空间方位。",
+      "startMs": 319140,
+      "endMs": 320360,
+      "en": "Let's just look at this for a moment.",
+      "zh": "让我们就这样看一会儿。",
+      "note": "for a moment 表示片刻。",
       "vocabs": [
         {
-          "word": "sort of in front of",
-          "meaning": "好像在……前面",
-          "example": "In the photo, the bench is sort of in front of the fountain."
+          "word": "for a moment",
+          "meaning": "片刻",
+          "example": "Wait here for a moment."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 319000,
-      "endMs": 321000,
-      "en": "Let's just look at this for a moment.",
-      "zh": "先让我们静静看一会儿。",
-      "note": "for a moment 指持续一小会儿，未规定准确时间。",
+      "startMs": 321780,
+      "endMs": 326060,
+      "en": "There is a strange and eerie beauty about how our planets and the Sun move through space.",
+      "zh": "行星与太阳在太空中的运动方式有一种奇异而近乎神秘的美。",
+      "note": "eerie 意为奇异而略带神秘感。",
       "vocabs": [
         {
-          "word": "look at this for a moment",
-          "meaning": "看一会儿",
-          "example": "Let's look at this for a moment before turning the page."
+          "word": "eerie",
+          "meaning": "奇异而神秘的",
+          "example": "The forest looked eerie at dusk."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 321000,
-      "endMs": 326000,
-      "en": "There is a strange and eerie beauty about how our planets and the Sun move through space.",
-      "zh": "行星和太阳在太空中的运动，有种奇异又幽深的美。",
-      "note": "eerie 可描述神秘、让人略感不安的气氛，并不一定有危险。",
+      "startMs": 326460,
+      "endMs": 329300,
+      "en": "Do you feel a bit dizzy? It gets worse.",
+      "zh": "你觉得有点头晕吗？情况还会更复杂。",
+      "note": "a bit 为口语程度副词；gets worse 是俏皮过渡。",
       "vocabs": [
         {
-          "word": "a strange and eerie beauty",
-          "meaning": "一种奇异又令人不安的美",
-          "example": "The empty theater had a strange and eerie beauty."
+          "word": "dizzy",
+          "meaning": "头晕的",
+          "example": "She felt dizzy after spinning."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 326000,
-      "endMs": 328000,
-      "en": "Do you feel a bit dizzy?",
-      "zh": "是不是有点晕了？",
-      "note": "a bit 表示程度轻；dizzy 可指生理头晕，也可形容被复杂画面绕晕。",
+      "startMs": 330060,
+      "endMs": 336560,
+      "en": "This is still not the whole story, because the mass of the galactic disk is constantly pulling on the solar system too.",
+      "zh": "这仍不是完整情况，因为银河盘的质量也在持续对太阳系产生引力。",
+      "note": "galactic disk 为银河系的盘状结构。",
       "vocabs": [
         {
-          "word": "a bit dizzy",
-          "meaning": "有点晕",
-          "example": "I felt a bit dizzy after looking down from the tower."
+          "word": "galactic disk",
+          "meaning": "银河盘",
+          "example": "The stars are distributed in the galactic disk."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 328111,
-      "endMs": 330470,
-      "en": "It gets worse.",
-      "zh": "接下来就更复杂了。",
-      "note": "get 加比较级表示状态变化；这是旁白拿空间方向越来越难讲来开玩笑，不是说出现了危险。",
+      "startMs": 337400,
+      "endMs": 346480,
+      "en": "Like a drunk dolphin, we're diving down and shooting up hundreds of light years through the galactic plane ten times every orbit, along arcs thousands of light years long.",
+      "zh": "我们就像一只喝醉的海豚，每次绕银河中心运行时，沿着数千光年长的弧线十次穿越银河平面，上下跨越数百光年。",
+      "note": "drunk dolphin 是上下振荡的比喻，次数和距离是原片天文模型的近似描述。",
       "vocabs": [
         {
-          "word": "gets worse",
-          "meaning": "变得更糟；更棘手了",
-          "example": "The puzzle gets worse when the labels start to repeat."
+          "word": "arcs",
+          "meaning": "弧线",
+          "example": "The diagram contains several arcs."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 330470,
-      "endMs": 334910,
-      "en": "This is still not the whole story, because the mass of the galactic disk is constantly",
-      "zh": "这还不是全部，因为银河盘的质量也在不断",
-      "note": "story 在此指对情况的完整说明，不是说前面的内容只是虚构故事；谓语要接下一条。",
+      "startMs": 347300,
+      "endMs": 356480,
+      "en": "We haven't mapped this motion out completely, as it takes the solar system tens of millions of years to go up and back once, and well, humanity is not that old.",
+      "zh": "我们还未完全绘制出这项运动的轨迹，因为太阳系一次上下往返需要数千万年，而人类存在的时间没有那么久。",
+      "note": "map out 表示绘制或勾勒；此处强调研究尺度。",
       "vocabs": [
         {
-          "word": "not the whole story",
-          "meaning": "还不是全部；还另有一层",
-          "example": "The price is not the whole story when time matters too."
+          "word": "tens of millions",
+          "meaning": "数千万",
+          "example": "The city has tens of millions of records."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 334910,
-      "endMs": 337491,
-      "en": "pulling on the solar system too.",
-      "zh": "对太阳系施加引力。",
-      "note": "pull on 说明力作用的对象；在此指引力作用，不是有东西在物理上拽着太阳系。",
+      "startMs": 357580,
+      "endMs": 359560,
+      "en": "Let's look at your relative position again.",
+      "zh": "让我们再次看看你的相对位置。",
+      "note": "relative position 表示相对于某对象的位置。",
       "vocabs": [
         {
-          "word": "pulling on",
-          "meaning": "拉动；对……施加拉力",
-          "example": "A loose branch was pulling on the garden net."
+          "word": "relative position",
+          "meaning": "相对位置",
+          "example": "The diagram shows the relative position of two objects."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 337491,
-      "endMs": 341571,
-      "en": "Like a drunk dolphin, we're diving down and shooting up hundreds of light years through",
-      "zh": "我们就像一只喝醉的海豚，时而俯冲、时而猛地上蹿，往返数百光年，穿过",
-      "note": "shoot up 在动作语境中指迅速向上；海豚和数百光年都是旁白为相对银河盘的运动做的示意。",
+      "startMs": 360040,
+      "endMs": 370440,
+      "en": "On a planet, tilted towards the Sun, jiggled around by the Moon, in a solar system tilted towards the galactic plane, moving forward in a helical shape, diving up and down through the plane.",
+      "zh": "位于一颗朝太阳倾斜、被月球引力拉得摆动的行星上，处于一个相对于银河平面倾斜的太阳系中，以螺旋形向前运动，同时上下穿越银河平面。",
+      "note": "多个分词短语串联运动；helical 指螺旋状参考轨迹。",
       "vocabs": [
         {
-          "word": "diving down and shooting up",
-          "meaning": "一会儿俯冲，一会儿猛地上蹿",
-          "example": "The animated bird kept diving down and shooting up over the hills."
+          "word": "helical",
+          "meaning": "螺旋状的",
+          "example": "The structure is helical."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 341571,
-      "endMs": 347731,
-      "en": "the galactic plane, ten times every orbit, along arcs thousands of light years long.",
-      "zh": "银河平面。按片中的示意，每绕行一圈大约有十次这样的起伏，沿着绵延数千光年的弧线前进。",
-      "note": "along 表示沿某一路径；起伏次数和弧线尺度采用片中的近似示意，会随运动模型和计数定义而变。",
+      "startMs": 370440,
+      "endMs": 373820,
+      "en": "Hmm, but where is up in a galaxy?",
+      "zh": "嗯，但在星系中哪里才是上方呢？",
+      "note": "复用上、下的相对性问题。",
       "vocabs": [
         {
-          "word": "along arcs",
-          "meaning": "沿着弧线",
-          "example": "The designer arranged the lamps along arcs."
+          "word": "galaxy",
+          "meaning": "星系",
+          "example": "Our galaxy contains many stars."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 347731,
-      "endMs": 352071,
-      "en": "We haven't mapped this motion out completely, as it takes the solar system tens of millions",
-      "zh": "我们还没完全描绘清楚这种运动，因为太阳系要花上几千万",
-      "note": "map out 表示详细勾勒；现在完成时加否定表示到目前为止还不完整。",
+      "startMs": 374520,
+      "endMs": 380760,
+      "en": "At this point the frame of reference becomes a bit arbitrary and pointless because of the nature of the universe at this scale.",
+      "zh": "到了这一步，由于该尺度下宇宙的性质，参考系变得有些任意而且不再具有特殊意义。",
+      "note": "pointless 指缺乏独特优先性，并非不同坐标体系无法用于计算。",
       "vocabs": [
         {
-          "word": "mapped this motion out",
-          "meaning": "把这种运动完整描绘出来",
-          "example": "The animation crew mapped this motion out before drawing the individual frames."
+          "word": "at this scale",
+          "meaning": "在这一尺度上",
+          "example": "At this scale, small details disappear."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 352071,
-      "endMs": 357790,
-      "en": "of years to go up and back once, and well, humanity is not that old.",
-      "zh": "年才会上下往返一次，而人类存在的时间可没那么长。",
-      "note": "It takes X time to do Y 表示某过程耗时；这里的几千万年是依银河运动模型作的量级估计。",
+      "startMs": 381540,
+      "endMs": 387200,
+      "en": "The Milky Way is part of a galaxy group that appears to be part of greater structures like the Laniakea Supercluster,",
+      "zh": "银河系是某个星系群的一部分，而该星系群似乎又属于更宏大的结构，例如拉尼亚凯亚超星系团，",
+      "note": "appears to be 表示观测解释；Laniakea 为专名。",
       "vocabs": [
         {
-          "word": "to go up and back once",
-          "meaning": "往返一次；上去再回来一次",
-          "example": "The cable car needs a few minutes to go up and back once."
+          "word": "Laniakea Supercluster",
+          "meaning": "拉尼亚凯亚超星系团",
+          "example": "The Laniakea Supercluster is a large-scale cosmic structure."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 357790,
-      "endMs": 360071,
-      "en": "Let's look at your relative position again.",
-      "zh": "再来看看你的相对位置。",
-      "note": "relative 表明位置要参照其他物体或坐标系，不是一个独立于所有参照物的绝对地址。",
+      "startMs": 387540,
+      "endMs": 398440,
+      "en": "which itself is part of the gigantic Pisces–Cetus Supercluster Complex and finally a galactic filament that spans hundreds of millions of light years in all directions and orientations.",
+      "zh": "它本身又属于巨大的双鱼—鲸鱼座超星系团复合体，最终属于一个在不同方向及方位延伸数亿光年的星系纤维结构。",
+      "note": "galactic filament 指宇宙大尺度纤维结构；层级是原片绘图解释。",
       "vocabs": [
         {
-          "word": "your relative position",
-          "meaning": "你的相对位置",
-          "example": "The map changes color when your relative position on the trail changes."
+          "word": "galactic filament",
+          "meaning": "星系纤维结构",
+          "example": "A galactic filament contains many galaxies."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 360071,
-      "endMs": 365130,
-      "en": "On a planet, tilted towards the sun, jiggled around by the moon, in a solar system, tilted",
-      "zh": "你在一颗相对于太阳有倾角、又被月球引力牵得微微晃动的行星上；这颗行星位于一个相对于",
-      "note": "jiggle 常指小幅度的摇动，这里是用生活词汇来形容叙述中的相对运动。",
+      "startMs": 398440,
+      "endMs": 404500,
+      "en": "Someone looking right at us from that far away will only see the End of Greatness.",
+      "zh": "从如此遥远的距离直视我们的人，只会看到所谓的巨大结构终止尺度。",
+      "note": "End of Greatness 为宇宙学非均匀性在足够大尺度趋于均匀的术语化表达。",
       "vocabs": [
         {
-          "word": "jiggled around",
-          "meaning": "被摇得微微晃动",
-          "example": "The coin jiggled around inside the little tin."
+          "word": "End of Greatness",
+          "meaning": "巨大结构终止尺度",
+          "example": "The term End of Greatness describes a large-scale transition."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 365130,
-      "endMs": 369991,
-      "en": "towards the galactic plane, moving forward in a helical shape, diving up and down through",
-      "zh": "银河平面也有倾角的太阳系里。太阳系沿着螺旋状的路径前进，时而向上、时而向下穿过",
-      "note": "helical 指像弹簧那样绕轴的三维形态；这里是选定参照下的示意，不是说有一条固定实体轨道。",
+      "startMs": 404960,
+      "endMs": 408200,
+      "en": "All stuff appears homogeneous, the same everywhere.",
+      "zh": "所有物质看起来都很均匀，各处都一样。",
+      "note": "homogeneous 表示均质；appears 强调该大尺度近似。",
       "vocabs": [
         {
-          "word": "in a helical shape",
-          "meaning": "以螺旋形状；呈螺旋状",
-          "example": "The artist twisted the ribbon in a helical shape."
+          "word": "homogeneous",
+          "meaning": "均匀的；均质的",
+          "example": "The mixture appeared homogeneous."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 369991,
-      "endMs": 370991,
-      "en": "the plane.",
-      "zh": "银河平面。",
-      "note": "定冠词 the 回指前面的 galactic plane；plane 在天文学语境是平面，不是飞机。",
+      "startMs": 408840,
+      "endMs": 414440,
+      "en": "Just like with empty space, when everything looks the same, who's to say anyone's view is better than anyone else's?",
+      "zh": "就像空旷空间一样，当一切看起来相同，谁能说某个人的视角比其他人的更好呢？",
+      "note": "anyone else's 表示任何其他人的；强调参考系选择。",
       "vocabs": [
         {
-          "word": "the plane",
-          "meaning": "这个平面",
-          "example": "Trace the point where the line meets the plane."
+          "word": "looks the same",
+          "meaning": "看起来相同",
+          "example": "The two models look the same."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 370991,
-      "endMs": 375091,
-      "en": "Hmm, but where is up in a galaxy?",
-      "zh": "嗯，可在一个星系里，哪里才算“上面”呢？",
-      "note": "up 作名词化的方向说法；问题在追问参照如何选，不是否认星系可以指定自身的平面和轴。",
+      "startMs": 415240,
+      "endMs": 419280,
+      "en": "We've reached the end of our little exercise in cosmic humility.",
+      "zh": "我们的这次宇宙谦卑意识小练习已经接近尾声。",
+      "note": "cosmic humility 表示意识到人类尺度局限的哲学修辞。",
       "vocabs": [
         {
-          "word": "where is up",
-          "meaning": "哪个方向算上方",
-          "example": "On the tilted stage, the actor joked, “Where is up?”"
+          "word": "cosmic humility",
+          "meaning": "宇宙尺度下的谦卑",
+          "example": "The essay explores cosmic humility."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 375091,
-      "endMs": 378910,
-      "en": "At this point, the frame of reference becomes a bit arbitrary, and pointless, because",
-      "zh": "到了这一步，参照系怎么选就有些随意，也没多大必要非选一个不可，因为",
-      "note": "a frame of reference 是描述位置或方向所依赖的基准；arbitrary 指没有一个天然的唯一选择，不等于所有选择都同样方便。",
+      "startMs": 419660,
+      "endMs": 424520,
+      "en": "Let's make the journey backwards again, from the indescribably large to the really large,",
+      "zh": "让我们再把旅程倒过来，从大到无法形容的尺度回到非常巨大的尺度，",
+      "note": "indescribably 为难以形容的程度副词。",
       "vocabs": [
         {
-          "word": "the frame of reference",
-          "meaning": "参照系；观察基准",
-          "example": "The diagram makes sense once you know the frame of reference."
+          "word": "backwards",
+          "meaning": "反向地",
+          "example": "Read the sequence backwards."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 378910,
-      "endMs": 381591,
-      "en": "of the nature of the universe at this scale.",
-      "zh": "宇宙在这个尺度上呈现的性质，与小尺度时不一样。",
-      "note": "scale 指观察所用的范围或量级；这里指下一段讨论的庞大宇宙尺度。",
+      "startMs": 424880,
+      "endMs": 431780,
+      "en": "to our galactic home, to our galaxy, to the solar system diving up and down through the Milky Way, to the jiggle of existence.",
+      "zh": "回到我们在宇宙中的家园，回到银河系，回到穿越银河平面上下摆动的太阳系，再回到存在本身的那一点晃动。",
+      "note": "连用 to 构成回缩尺度的节奏；jiggle 为地月相对运动比喻。",
       "vocabs": [
         {
-          "word": "at this scale",
-          "meaning": "在这个尺度上",
-          "example": "At this scale, the small lanes disappear from the map."
+          "word": "galactic home",
+          "meaning": "星系家园",
+          "example": "The Milky Way is our galactic home."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 381591,
-      "endMs": 385711,
-      "en": "The Milky Way is part of a galaxy group that appears to be part of greater structures",
-      "zh": "银河系属于一个星系群，从影片的示意来看，这个星系群似乎又是更大结构的一部分，",
-      "note": "appear to be 保留判断余地；这里是大尺度结构的示意连接，不是一套边界精准、永远不变的地址。",
+      "startMs": 432300,
+      "endMs": 436120,
+      "en": "And finally, back to you right now, watching this video.",
+      "zh": "最后，回到此时此刻正在观看这部视频的你。",
+      "note": "back to you 从宇宙尺度回到个人。",
       "vocabs": [
         {
-          "word": "appears to be part of",
-          "meaning": "似乎是……的一部分",
-          "example": "The missing scene appears to be part of an earlier draft."
+          "word": "right now",
+          "meaning": "此时此刻",
+          "example": "I'm working right now."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 385711,
-      "endMs": 391351,
-      "en": "like the Laniakea supercluster, which itself is part of the gigantic Pisces-Cetus supercluster",
-      "zh": "比如拉尼亚凯亚超星系团；按这种示意，它又连到庞大的双鱼座—鲸鱼座超星系团",
-      "note": "supercluster 指更大尺度的星系集合；影片是用它来呈现层级关系，按星系流动划分时边界会有不确定性。",
+      "startMs": 437320,
+      "endMs": 440140,
+      "en": "If this is all a bit much, don't feel bad.",
+      "zh": "如果这一切让你觉得有些难以消化，不用感到难过。",
+      "note": "a bit much 表示程度过多、难以接受。",
       "vocabs": [
         {
-          "word": "the Laniakea supercluster",
-          "meaning": "拉尼亚凯亚超星系团",
-          "example": "The textbook includes a diagram labeled the Laniakea supercluster."
+          "word": "a bit much",
+          "meaning": "有些难以承受",
+          "example": "The workload felt a bit much."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 391351,
-      "endMs": 396151,
-      "en": "complex and finally a galactic filament that spans hundreds of millions of light years",
-      "zh": "复合体，最后延伸到一条横跨数亿光年的宇宙丝状结构，",
-      "note": "span 着重一端到另一端的范围；light year 是距离单位。这里是范围示意，不是给出精确边界。",
+      "startMs": 440820,
+      "endMs": 448380,
+      "en": "The scale of the universe is brain-crushing, and trying to keep track of how everything is oriented or decide where the best up and down is, is hard.",
+      "zh": "宇宙的尺度让人头昏脑涨，试着追踪所有事物的朝向，或判断哪里的上下定义最好，都很困难。",
+      "note": "brain-crushing 为夸张说法；keep track of 意为追踪。",
       "vocabs": [
         {
-          "word": "spans hundreds of millions of light years",
-          "meaning": "横跨数亿光年",
-          "example": "The fictional nebula in the novel spans hundreds of millions of light years."
+          "word": "keep track of",
+          "meaning": "追踪；记录",
+          "example": "We keep track of our expenses."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 396151,
-      "endMs": 399611,
-      "en": "in all directions and orientations.",
-      "zh": "向各个方向和方位铺展开去。",
-      "note": "direction 偏重往哪里延展，orientation 偏重朝向怎样；将两者并列增强画面感，不是说结构在每个方向完全相同。",
+      "startMs": 448600,
+      "endMs": 451620,
+      "en": "But it doesn't really matter, because it doesn't change where you are.",
+      "zh": "但这些并不真正重要，因为它们不会改变你所在的位置。",
+      "note": "where you are 引导名词性从句。",
       "vocabs": [
         {
-          "word": "in all directions and orientations",
-          "meaning": "伸向各种方向和方位",
-          "example": "The narrow ribbons turned in all directions and orientations."
+          "word": "doesn't really matter",
+          "meaning": "并不真正重要",
+          "example": "The color doesn't really matter."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 399611,
-      "endMs": 405190,
-      "en": "Someone looking right at us from that far away will only see the end of greatness.",
-      "zh": "从那么远的地方朝我们看，细节将没入大尺度上趋于均匀的景象，也就是所谓“大结构的尽头”。",
-      "note": "这里不是说远望时所有局部都一样，而是把物质分布在足够大的范围内平均以后，明显的结构差别不再占上风。",
+      "startMs": 451900,
+      "endMs": 456580,
+      "en": "You're already in the best spot you possibly could be, right here, right now.",
+      "zh": "你已经处于你可能在的最好的地方，就在此地、此刻。",
+      "note": "spot 指位置；这是作者的哲学式收束并非物理命题。",
       "vocabs": [
         {
-          "word": "the end of greatness",
-          "meaning": "大结构的尽头；足够大尺度上的统计均匀",
-          "example": "The documentary uses the end of greatness as a phrase for large-scale uniformity."
+          "word": "right here",
+          "meaning": "就在这里",
+          "example": "The answer is right here."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 405190,
-      "endMs": 408990,
-      "en": "All stuff appears homogeneous, the same everywhere.",
-      "zh": "从统计上看，各处的物质分布趋于均匀。",
-      "note": "homogeneous 指在所讨论尺度下性质趋于一致；它不否定星系团、空洞等局部结构。",
+      "startMs": 457040,
+      "endMs": 463360,
+      "en": "For all you care, nothing can stop you from being right at the center of your own little universe.",
+      "zh": "对你而言，没有什么能够阻止你成为自己小小宇宙的中心。",
+      "note": "for all you care 表示就你所关心的而言；center 是个人视角的诗意比喻。",
       "vocabs": [
         {
-          "word": "appears homogeneous",
-          "meaning": "看起来是均匀的",
-          "example": "The landscape appears homogeneous from a distance, but the footpaths vary up close."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 408990,
-      "endMs": 412751,
-      "en": "Just like with empty space, when everything looks the same, who's to say anyone's",
-      "zh": "就像面对空无一物的太空，当四下看起来没有分别，凭什么说谁的",
-      "note": "这是反问式习语，用来质疑某个判断有没有非如此不可的理由；view 要接下一条。",
-      "vocabs": [
-        {
-          "word": "who's to say",
-          "meaning": "谁能断言；凭什么说",
-          "example": "Who's to say which garden has the loveliest view?"
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 412751,
-      "endMs": 415571,
-      "en": "view is better than anyone else's?",
-      "zh": "视角就比别人的更好？",
-      "note": "anyone else's 省略了重复的 view；比较的是方向视角，不意味着所有观测方法同样有效。",
-      "vocabs": [
-        {
-          "word": "better than anyone else's",
-          "meaning": "比其他任何人的更好",
-          "example": "I didn't think my sketch was better than anyone else's."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 415571,
-      "endMs": 420171,
-      "en": "We've reached the end of our little exercise in cosmic humility.",
-      "zh": "这场让人感到宇宙浩瀚、自己渺小的小练习，到这里就结束了。",
-      "note": "exercise 在这里是思想练习而非健身；cosmic humility 是旁白对观察尺度变化所带来感受的概括。",
-      "vocabs": [
-        {
-          "word": "our little exercise",
-          "meaning": "我们的小练习",
-          "example": "Our little exercise in perspective took only a sheet of paper."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 420171,
-      "endMs": 424171,
-      "en": "Let's make the journey backwards again, from the indescribably large, to the really",
-      "zh": "现在反过来重走一遍：从大到难以形容的尺度，回到非常",
-      "note": "backwards 描述回看顺序逆转；这段是在总结画面层级，不是实际穿越时空。",
-      "vocabs": [
-        {
-          "word": "make the journey backwards",
-          "meaning": "反过来重走这段旅程",
-          "example": "The museum guide asks visitors to make the journey backwards after the last room."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 424171,
-      "endMs": 429431,
-      "en": "large, to our galactic home, to our galaxy, to the solar system diving up and down through",
-      "zh": "大的尺度，再回到我们的星系家园、银河系，以及那个上下穿过",
-      "note": "galactic 表示与星系有关；这里承接镜头依次拉近的叙述，后半接下条银河系。",
-      "vocabs": [
-        {
-          "word": "our galactic home",
-          "meaning": "我们的星系家园",
-          "example": "The planetarium show introduces the Milky Way as our galactic home."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 429431,
-      "endMs": 432331,
-      "en": "the Milky Way, to the jiggle of existence.",
-      "zh": "银河系的太阳系，回到存在本身的轻轻晃动。",
-      "note": "jiggle 指小幅晃动；of existence 是旁白的诗意总结，不是术语，也不是新提出的物理运动。",
-      "vocabs": [
-        {
-          "word": "the jiggle of existence",
-          "meaning": "存在本身的轻轻晃动",
-          "example": "The critic called the animation a portrait of “the jiggle of existence.”"
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 432331,
-      "endMs": 437811,
-      "en": "And finally, back to you right now, watching this video.",
-      "zh": "最后，回到此时此刻正在看这段视频的你。",
-      "note": "back to 是叙述焦点的返回，right now 加强当下感，而不是一个天文位置的标注。",
-      "vocabs": [
-        {
-          "word": "back to you right now",
-          "meaning": "回到此时此刻的你",
-          "example": "And now back to you right now, for the final line of the scene."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 437811,
-      "endMs": 441091,
-      "en": "If this is all a bit much, don't feel bad.",
-      "zh": "如果这让你一下有些消化不过来，也别难为自己。",
-      "note": "a bit much 常用来温和表达信息、要求或刺激有些过多；本句用于安抚观众。",
-      "vocabs": [
-        {
-          "word": "a bit much",
-          "meaning": "有点难招架；有点超出承受范围",
-          "example": "Five changes in one meeting felt a bit much."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 441091,
-      "endMs": 445051,
-      "en": "The scale of the universe is brain-crushing and trying to keep track of how everything",
-      "zh": "宇宙的尺度大得让人头都大了，要跟上各种事物的",
-      "note": "keep track of 后面可接 how 引导的间接疑问；brain-crushing 是夸张形容理解起来吃力。",
-      "vocabs": [
-        {
-          "word": "keep track of",
-          "meaning": "跟上；弄清并持续记住",
-          "example": "I use sticky notes to keep track of the chapters I've read."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 445050,
-      "endMs": 448891,
-      "en": "is oriented or decide where the best up and down is, is hard.",
-      "zh": "朝向，或找一个最适合作为“上”和“下”的方向，本来就不容易。",
-      "note": "up 和 down 在这里被当作方向名称使用；best 指最方便解释的方向，不是唯一正确的宇宙上下。",
-      "vocabs": [
-        {
-          "word": "the best up and down",
-          "meaning": "最合适的“上”和“下”",
-          "example": "The cartoon asks how the astronauts would choose the best up and down."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 448891,
-      "endMs": 452370,
-      "en": "But it doesn't really matter, because it doesn't change where you are.",
-      "zh": "不过这其实无关紧要，因为它不会改变你所在的位置。",
-      "note": "where you are 是嵌入句中的间接疑问，用 you are 的陈述语序；这里把方向命名和实际所处位置区分开。",
-      "vocabs": [
-        {
-          "word": "doesn't change where you are",
-          "meaning": "不会改变你在哪里",
-          "example": "Renaming the street doesn't change where you are."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 452370,
-      "endMs": 457571,
-      "en": "You're already in the best spot you possibly could be, right here, right now.",
-      "zh": "你已经在自己此刻最好的位置上了：就在这里，就在现在。",
-      "note": "两个 right 都在加强语气；best spot 是片尾面向观众的感性说法，不是物理上的最优位置。",
-      "vocabs": [
-        {
-          "word": "right here, right now",
-          "meaning": "就在这里；就在此刻",
-          "example": "Let's take the photograph right here, right now."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 457571,
-      "endMs": 462411,
-      "en": "For all you care, nothing can stop you from being right at the centre of your own",
-      "zh": "只要从你自己的感受出发，没什么能阻止你站在自己那座",
-      "note": "right at 强调恰在某处；原片把个人视角称作“中心”，不是在定义宇宙的几何中心。",
-      "vocabs": [
-        {
-          "word": "right at the centre",
-          "meaning": "正处在中心",
-          "example": "There is a small fountain right at the centre of the courtyard."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 462411,
-      "endMs": 463611,
-      "en": "little universe.",
-      "zh": "小小宇宙的中心。",
-      "note": "little 有亲近、略带感情色彩的语气；这里只是指个人经验世界的片尾比喻。",
-      "vocabs": [
-        {
-          "word": "little universe",
-          "meaning": "小小的宇宙",
-          "example": "The kitchen window looked out on her little universe."
+          "word": "for all you care",
+          "meaning": "就你而言；你并不介意",
+          "example": "For all you care, the plan can change."
         }
       ]
     }
