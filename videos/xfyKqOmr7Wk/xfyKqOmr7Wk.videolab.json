@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 2879,
+      "endMs": 2600,
       "en": "A baby's brain is better than yours.",
       "zh": "婴儿的大脑比你的还厉害。",
       "note": "better 在这里是调侃式开场；后文比较某些感知和学习能力，不是给大脑整体排名。",
@@ -21,10 +21,10 @@
     },
     {
       "id": 2,
-      "startMs": 2879,
-      "endMs": 9439,
+      "startMs": 3100,
+      "endMs": 9460,
       "en": "At birth, a newborn's brain has roughly 100 billion neurons, 15% more than an adult's.",
-      "zh": "按影片的估算，新生儿大脑约有一千亿个神经元，比成人多约 15%。",
+      "zh": "出生时，新生儿的大脑大约有一千亿个神经元，比成人多 15%。",
       "note": "roughly 表示大致；an adult's 省略 brain。神经元数量不是衡量智力的单一标准。",
       "vocabs": [
         {
@@ -36,10 +36,10 @@
     },
     {
       "id": 3,
-      "startMs": 9439,
-      "endMs": 14480,
+      "startMs": 9680,
+      "endMs": 14340,
       "en": "Soon, synapses start forming at a rate of around 100 million per second,",
-      "zh": "很快，突触就以惊人的速度形成，影片估计每秒约一亿个。",
+      "zh": "很快，突触就开始以每秒约一亿个的速度形成，",
       "note": "at a rate of 后跟每单位时间的数量；数字是片中的尺度比较，并非给单个婴儿的检测值。",
       "vocabs": [
         {
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 14480,
-      "endMs": 18960,
+      "startMs": 14640,
+      "endMs": 18540,
       "en": "as new experiences trigger chemical signals and build new connections.",
       "zh": "新的体验引发化学信号，带来新的神经连接。",
       "note": "as 引出同时发生的背景；trigger 强调使一个过程开始，不是全过程。",
@@ -66,10 +66,10 @@
     },
     {
       "id": 5,
-      "startMs": 18960,
-      "endMs": 23519,
+      "startMs": 19180,
+      "endMs": 23280,
       "en": "Having a brain that's still wiring itself makes babies better linguists than adults.",
-      "zh": "大脑还在搭建连接，这让婴儿在某些语言学习能力上胜过成年人。",
+      "zh": "大脑仍在为自己建立神经连接，这让婴儿比成年人更擅长语言。",
       "note": "wire 的字面义是布线，这里指神经连接发展；better linguists 是口语夸张，不表示擅长语言学理论。",
       "vocabs": [
         {
@@ -81,10 +81,10 @@
     },
     {
       "id": 6,
-      "startMs": 23519,
-      "endMs": 26240,
+      "startMs": 23740,
+      "endMs": 26160,
       "en": "They can distinguish sounds from any language on Earth,",
-      "zh": "他们能分辨许多不同语言中的语音差异，",
+      "zh": "他们能分辨地球上任何一种语言的语音，",
       "note": "distinguish 可与 between 搭配；影片用 any 概括婴儿早期较宽的语音辨别范围。",
       "vocabs": [
         {
@@ -96,10 +96,10 @@
     },
     {
       "id": 7,
-      "startMs": 26240,
-      "endMs": 29039,
+      "startMs": 26560,
+      "endMs": 28620,
       "en": "and could pick up any of them before they turn one.",
-      "zh": "不到一岁就能开始习得接触到的任何一种语言。",
+      "zh": "不到一岁时就可能学会其中任何一种。",
       "note": "pick up 在学习语境指通过接触逐渐学会；这不是说一岁前就流利掌握。",
       "vocabs": [
         {
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 29039,
-      "endMs": 30800,
+      "startMs": 28620,
+      "endMs": 30660,
       "en": "They're also super perceptive.",
       "zh": "他们的感知也非常敏锐。",
       "note": "super 是口语里的程度副词，相当于 very。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 30800,
-      "endMs": 34960,
+      "startMs": 30980,
+      "endMs": 34860,
       "en": "Unlike most adults, babies can tell individual monkey faces apart,",
       "zh": "和大多数成年人不同，婴儿甚至能分辨不同的猴子脸，",
       "note": "tell A apart 指能区分 A；这里概括的是部分年龄段婴儿的实验结果，不是所有婴儿的固定能力。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 34960,
-      "endMs": 36719,
+      "startMs": 34860,
+      "endMs": 36380,
       "en": "just like they can with humans.",
       "zh": "就像他们分辨不同的人脸一样。",
       "note": "can 后省略 tell faces apart；with humans 是拿人脸作对照。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 36719,
-      "endMs": 39119,
+      "startMs": 36840,
+      "endMs": 38860,
       "en": "And at the same time, they're learning to move.",
       "zh": "与此同时，他们还在学习怎么控制身体。",
       "note": "learn to 后接动词原形；move 在这里泛指逐步获得动作能力。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 39119,
-      "endMs": 42879,
+      "startMs": 39220,
+      "endMs": 42740,
       "en": "Wrestling with gravity is as much a mental challenge as it is a physical one,",
       "zh": "和重力较劲，既是身体上的挑战，也是头脑上的挑战。",
       "note": "as much A as B 强调两面同样重要；physical one 中的 one 指 challenge。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 42879,
-      "endMs": 46960,
+      "startMs": 43000,
+      "endMs": 46680,
       "en": "like trying to surf while doubling your size and quadrupling your weight.",
       "zh": "就像一边学冲浪，一边身体长到原来的两倍、体重涨到四倍。",
       "note": "quadruple 是变成四倍或使之变成四倍；冲浪是表现适应难度的比喻，不是建议。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 46960,
-      "endMs": 50799,
+      "startMs": 47120,
+      "endMs": 50420,
       "en": "When it comes to this pace of learning, adults just can't compete.",
       "zh": "论这种学习速度，成年人实在很难比得上。",
       "note": "when it comes to 后接名词、动名词等；这里把比较限在一类学习速度。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 50799,
-      "endMs": 55039,
+      "startMs": 50960,
+      "endMs": 54880,
       "en": "With all those synapses, babies don't need to be so ruthless about headspace.",
       "zh": "突触那么多，婴儿还不必那么狠下心来腾出大脑空间。",
       "note": "headspace 通常指心理空间；这里把突触资源比作空间，并非脑袋里真的堆满了东西。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 55039,
-      "endMs": 58399,
+      "startMs": 55180,
+      "endMs": 58340,
       "en": "But as we grow, our brains have to use these new connections,",
       "zh": "但随着我们长大，大脑得用上这些新连接，",
       "note": "as 表示两个过程同步；use these connections 后面接 or lose them，形成对照。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 58399,
-      "endMs": 59519,
+      "startMs": 58400,
+      "endMs": 59220,
       "en": "or lose them.",
       "zh": "否则就可能失去它们。",
       "note": "or 在这里近似 otherwise；them 指之前提到的神经连接。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 59519,
-      "endMs": 61679,
+      "startMs": 59680,
+      "endMs": 61560,
       "en": "Frequently used synapses get stronger,",
       "zh": "经常用到的突触会变得更强，",
       "note": "frequently 修饰过去分词 used；加强是指连接的功能效应变化。",
@@ -276,10 +276,10 @@
     },
     {
       "id": 19,
-      "startMs": 61679,
-      "endMs": 64400,
+      "startMs": 61560,
+      "endMs": 64160,
       "en": "and the ones that aren't are marked for destruction.",
-      "zh": "而那些不常用的，则可能被标记并清除。",
+      "zh": "而那些不常用的则被标记为需要清除。",
       "note": "the ones that aren't 省略 frequently used；这里讲发育中的突触修剪，不是说所有少用的突触必然消失。",
       "vocabs": [
         {
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 64400,
-      "endMs": 65920,
+      "startMs": 64700,
+      "endMs": 66020,
       "en": "But this doesn't make you dumber.",
       "zh": "但这可不会让你变笨。",
       "note": "make 后面的 dumber 是比较级作宾补；作者反驳连接变少等于能力变差的直觉。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 65920,
-      "endMs": 68400,
+      "startMs": 66140,
+      "endMs": 68200,
       "en": "Specialization gives you the power of speech,",
       "zh": "大脑的专门化让你拥有说话的能力、",
       "note": "power 在此指能力，不是电力；后面两条继续列举专门化带来的东西。",
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 68400,
-      "endMs": 69679,
+      "startMs": 68520,
+      "endMs": 69480,
       "en": "memories that stick,",
       "zh": "能够留住的记忆，",
       "note": "stick 在此表示留在脑海里；that 引导修饰 memories 的定语从句。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 69679,
-      "endMs": 72799,
+      "startMs": 69480,
+      "endMs": 71960,
       "en": "and a brain that's truly your own.",
       "zh": "以及一个真正属于你自己的大脑。",
       "note": "your own 强调个人独特性；truly 加强语气，呼应发育如何形成独一无二的连接。",
