@@ -7,1470 +7,1050 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 6000,
+      "endMs": 5980,
       "en": "Neutron stars are one of the most extreme and violent things in the universe.",
-      "zh": "中子星是宇宙中最极端、最剧烈的天体之一。",
-      "note": "one of 后接可数名词复数；violent 是形容天体环境剧烈，不指有意行为。",
+      "zh": "中子星是宇宙中最极端、最剧烈的事物之一。",
+      "note": "one of + 最高级 + 复数名词 表示某类事物之一。",
       "vocabs": [
         {
-          "word": "one of the most extreme",
-          "meaning": "最极端的……之一",
-          "example": "That was one of the most extreme winters in the local record."
+          "word": "neutron stars",
+          "meaning": "中子星",
+          "example": "Neutron stars are compact stellar remnants."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 7000,
+      "startMs": 7400,
       "endMs": 13000,
-      "en": "They are sometimes compared with giant atomic nuclei, but they are stars’ remnants, usually about 20 to 30 kilometres across,",
-      "zh": "人们有时把它们比作巨大的原子核，但它们其实是恒星残骸，直径通常约为二十到三十公里，",
-      "note": "nuclei 是 nucleus 的复数；这是密度等性质的类比，不表示中子星就是一个原子核。",
+      "en": "Giant atomic nuclei only a few kilometers in diameter, but as massive as stars.",
+      "zh": "巨大的原子核，直径仅数公里，却拥有恒星般的质量。",
+      "note": "as massive as 表示质量相当；原子核形象是科普比喻。",
       "vocabs": [
         {
-          "word": "compared with giant atomic nuclei",
-          "meaning": "被拿来和巨大的原子核相比",
-          "example": "The exhibit explains why neutron stars are compared with giant atomic nuclei."
+          "word": "in diameter",
+          "meaning": "直径为",
+          "example": "The pond is ten meters in diameter."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 13000,
-      "endMs": 18000,
-      "en": "and they owe their existence to the death of a massive star.",
-      "zh": "它们诞生于大质量恒星走向终结之后。",
-      "note": "owe A to B 可指把某项结果归因于 B，不是说这里欠什么债。",
+      "startMs": 13920,
+      "endMs": 17620,
+      "en": "And they owe their existence to the death of something majestic.",
+      "zh": "而它们的存在归因于某种壮丽事物的死亡。",
+      "note": "owe one's existence to 意为因……而存在。",
       "vocabs": [
         {
-          "word": "owe their existence to",
-          "meaning": "它们之所以存在，是因为……",
-          "example": "The lakes owe their existence to a retreating glacier."
+          "word": "majestic",
+          "meaning": "壮丽的",
+          "example": "The mountains looked majestic."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 18000,
-      "endMs": 32000,
+      "startMs": 28620,
+      "endMs": 32040,
       "en": "Stars exist because of a fragile balance.",
-      "zh": "恒星能够维持，靠的是一种微妙的平衡。",
-      "note": "fragile 可形容容易受扰动的状态，而非只能指易碎实物。",
+      "zh": "恒星之所以存在，是因为一种脆弱的平衡。",
+      "note": "balance 指引力与内部压力之间的平衡。",
       "vocabs": [
         {
-          "word": "a fragile balance",
-          "meaning": "一种脆弱的平衡",
-          "example": "The garden depends on a fragile balance of light and shade."
+          "word": "fragile",
+          "meaning": "脆弱的",
+          "example": "The ecosystem is fragile."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 32000,
-      "endMs": 39000,
-      "en": "Gravity pulls a star’s hot plasma inward,",
-      "zh": "引力把恒星中炽热的等离子体向内拉，",
-      "note": "inward 是方向副词；本句交代平衡中的向内作用。",
+      "startMs": 32980,
+      "endMs": 44120,
+      "en": "The mass of millions of billions of trillions of tons of hot plasma are being pulled inwards by gravity and squeeze material together with so much force that nuclei fuse.",
+      "zh": "数百万个十亿个万亿吨的炽热等离子体质量被引力向内拉拢，并将物质挤压在一起，产生的力大到让原子核发生聚变。",
+      "note": "so much force that 引出结果；数值是原片夸张尺度表达。",
       "vocabs": [
         {
-          "word": "pulls a star’s hot plasma inward",
-          "meaning": "把恒星炽热的等离子体向内拉",
-          "example": "The animation shows how gravity pulls a star’s hot plasma inward."
+          "word": "inwards",
+          "meaning": "向内",
+          "example": "The door opens inwards."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 39000,
-      "endMs": 44000,
-      "en": "and the high temperature and pressure in its core let light nuclei fuse.",
-      "zh": "核心的高温和高压则使较轻的原子核能够聚变。",
-      "note": "let + 宾语 + 动词原形表示让某过程发生；light 指质量较小，不指明亮。",
+      "startMs": 44700,
+      "endMs": 46720,
+      "en": "Hydrogen fuses into helium.",
+      "zh": "氢聚变为氦。",
+      "note": "fuse into 在此为核聚变形成新核素的表达。",
       "vocabs": [
         {
-          "word": "let light nuclei fuse",
-          "meaning": "使轻原子核能够聚变",
-          "example": "The caption describes conditions that let light nuclei fuse."
+          "word": "fuses into",
+          "meaning": "聚变成",
+          "example": "Hydrogen fuses into helium in stars."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 44000,
-      "endMs": 52000,
-      "en": "Hydrogen fuses into helium. The released energy helps maintain the pressure that balances gravity.",
-      "zh": "氢聚变成氦。释放的能量有助于维持与引力相平衡的压力。",
-      "note": "that 从句修饰 pressure；聚变释放的能量有助于维持压力，并不是直接产生一股独立反向力。",
+      "startMs": 47620,
+      "endMs": 51800,
+      "en": "This releases energy which pushes against gravity and tries to escape.",
+      "zh": "这释放出能量，它抵抗引力并试图向外逸出。",
+      "note": "原片用拟人表达压力与能量传输。",
       "vocabs": [
         {
-          "word": "the pressure that balances gravity",
-          "meaning": "与引力相平衡的压力",
-          "example": "The schematic labels the pressure that balances gravity."
+          "word": "releases",
+          "meaning": "释放",
+          "example": "The reaction releases energy."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 52000,
-      "endMs": 56000,
+      "startMs": 52440,
+      "endMs": 55700,
       "en": "As long as this balance exists, stars are pretty stable.",
-      "zh": "只要这种平衡维持着，恒星就相当稳定。",
-      "note": "as long as 在这里引出条件，不是在比较两个持续时间。",
+      "zh": "只要这种平衡存在，恒星就相当稳定。",
+      "note": "as long as 引导条件。",
       "vocabs": [
         {
-          "word": "As long as this balance exists",
-          "meaning": "只要这种平衡还存在",
-          "example": "As long as this balance exists, the model stays upright."
+          "word": "as long as",
+          "meaning": "只要",
+          "example": "You can join as long as you register."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 56000,
-      "endMs": 60000,
-      "en": "Eventually, the hydrogen in the core will be exhausted.",
-      "zh": "但核心里的氢终归会耗尽。",
-      "note": "be exhausted 是被动结构；主语是资源时表示耗尽，不是人感到疲倦。",
+      "startMs": 57100,
+      "endMs": 59520,
+      "en": "Eventually, the hydrogen will be exhausted.",
+      "zh": "最终，氢将被耗尽。",
+      "note": "be exhausted 意为耗尽；在这里指恒星可用于当前阶段的燃料。",
       "vocabs": [
         {
-          "word": "will be exhausted",
-          "meaning": "将会耗尽",
-          "example": "Without rain, the reserve will be exhausted by midsummer."
+          "word": "exhausted",
+          "meaning": "耗尽的",
+          "example": "The supply was exhausted."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 60000,
-      "endMs": 66000,
-      "en": "Stars like our Sun swell into giants and later fuse helium into carbon and oxygen,",
-      "zh": "像太阳这样的恒星会膨胀成为巨星，后来将氦聚变成碳和氧，",
-      "note": "swell 表体积增大；into 指变化后的形态，giants 是此处的恒星类别。",
+      "startMs": 60600,
+      "endMs": 68840,
+      "en": "Medium stars like our sun go through a giant phase where they burn helium into carbon and oxygen before they eventually turn into white dwarfs.",
+      "zh": "像太阳这样质量中等的恒星会经历巨星阶段，在此期间将氦燃烧成碳和氧，最终演化为白矮星。",
+      "note": "burn 在恒星演化语境中指核反应，不是普通化学燃烧。",
       "vocabs": [
         {
-          "word": "swell into giants",
-          "meaning": "膨胀成巨星",
-          "example": "The film shows how some stars swell into giants."
+          "word": "white dwarfs",
+          "meaning": "白矮星",
+          "example": "White dwarfs are stellar remnants."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 66000,
-      "endMs": 69000,
-      "en": "before they eventually turn into white dwarfs.",
-      "zh": "最终变成白矮星。",
-      "note": "turn into 说明转变结果；本句承接像太阳这样的恒星，不指所有恒星。",
+      "startMs": 69800,
+      "endMs": 75020,
+      "en": "But in stars many times the mass of our sun, things get interesting when the helium is exhausted.",
+      "zh": "但在质量为太阳数倍的恒星中，氦耗尽时，事情开始变得有趣。",
+      "note": "many times the mass of 表明质量倍数。",
       "vocabs": [
         {
-          "word": "turn into white dwarfs",
-          "meaning": "变成白矮星",
-          "example": "The next panel shows which stars turn into white dwarfs."
+          "word": "many times",
+          "meaning": "许多倍",
+          "example": "The new building is many times larger."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 69000,
-      "endMs": 75000,
-      "en": "In much more massive stars, fusion can continue beyond helium.",
-      "zh": "在质量大得多的恒星中，聚变还能越过氦燃烧阶段，继续下去。",
-      "note": "beyond 指越过一个阶段，can 表可能性，不指每颗恒星都沿相同路线演化。",
+      "startMs": 75020,
+      "endMs": 82540,
+      "en": "For a moment, the balance of pressure and radiation tips and gravity wins, squeezing the star tighter than before.",
+      "zh": "有一段时间，压力和辐射的平衡发生倾斜，引力占据上风，把恒星挤得比之前更紧。",
+      "note": "tips 原意倾斜，引申为平衡被打破。",
       "vocabs": [
         {
-          "word": "fusion can continue beyond helium",
-          "meaning": "聚变可以继续超过氦阶段",
-          "example": "The lesson explains when fusion can continue beyond helium."
+          "word": "tips",
+          "meaning": "发生倾斜",
+          "example": "The balance tips to one side."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 75000,
-      "endMs": 82000,
-      "en": "When a fuel runs low, the core can contract and become hot enough for a new stage of fusion.",
-      "zh": "一种燃料快用完时，核心可能收缩，温度升高到足以开启下一阶段的聚变。",
-      "note": "run low 表所剩不多，区别于 run out 所指的已经耗尽。",
+      "startMs": 83280,
+      "endMs": 90600,
+      "en": "The core burns hotter and faster, while the outer layers of the star swell by hundreds of times, fusing heavier and heavier elements.",
+      "zh": "恒星核心燃烧得更热、更快，而外层膨胀到原先的数百倍，同时聚变出越来越重的元素。",
+      "note": "while 引出同时发生的另一过程；具体倍数取决于恒星模型。",
       "vocabs": [
         {
-          "word": "When a fuel runs low",
-          "meaning": "一种燃料快耗尽时",
-          "example": "The chart shows what can happen when a fuel runs low."
+          "word": "outer layers",
+          "meaning": "外层",
+          "example": "The outer layers protect the fruit."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 82000,
-      "endMs": 90000,
-      "en": "The centre can get hotter while the outer layers swell, and successive stages build heavier nuclei.",
-      "zh": "中心可以变得更热，外层却会膨胀。相继发生的聚变阶段会产生更重的原子核。",
-      "note": "successive 表一个接一个；while 在此对照中心和外层同时发生的不同变化。",
+      "startMs": 91360,
+      "endMs": 100040,
+      "en": "Carbon burns to neon in centuries, neon to oxygen in a year, oxygen to silicon in months, and silicon to iron in a day.",
+      "zh": "碳经过几个世纪燃烧成氖，氖在一年内燃烧成氧，氧在数月内燃烧成硅，而硅在一天内燃烧成铁。",
+      "note": "后半列举省略 burns，表示不同核反应阶段；尺度为原片简化估计。",
       "vocabs": [
         {
-          "word": "successive stages",
-          "meaning": "相继发生的阶段",
-          "example": "The diagram shows the successive stages of the cycle."
+          "word": "centuries",
+          "meaning": "数世纪",
+          "example": "The building has stood for centuries."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 90000,
-      "endMs": 97000,
-      "en": "These stages are usually shorter toward the end: carbon burning makes products such as neon,",
-      "zh": "这些阶段通常越到后面越短：例如，碳燃烧可产生氖等产物，",
-      "note": "toward the end 指接近末尾的部分；这里的“燃烧”指天然核反应阶段，不是化学燃烧。",
+      "startMs": 100920,
+      "endMs": 102580,
+      "en": "And then, death.",
+      "zh": "然后，是死亡。",
+      "note": "简短句子呈现恒星演化转折。",
       "vocabs": [
         {
-          "word": "usually shorter toward the end",
-          "meaning": "接近末尾时通常更短",
-          "example": "The intervals are usually shorter toward the end."
+          "word": "death",
+          "meaning": "死亡；终结",
+          "example": "The book describes the death of a star."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 97000,
-      "endMs": 100000,
-      "en": "and silicon burning eventually produces iron-group nuclei.",
-      "zh": "而硅燃烧最终会产生铁族原子核。",
-      "note": "iron-group 是带连字符的复合定语，指铁峰附近的一组核素，并非只指铁。",
+      "startMs": 103380,
+      "endMs": 108360,
+      "en": "Iron is nuclear ash. It has no energy to give and cannot be fused.",
+      "zh": "铁是核反应的灰烬。它不再能提供能量，也不能继续聚变。",
+      "note": "nuclear ash 是比喻；铁核不再能借聚变提供净能量，不表示物理上绝不能发生核反应。",
       "vocabs": [
         {
-          "word": "iron-group nuclei",
-          "meaning": "铁族原子核",
-          "example": "The predicted mix includes several iron-group nuclei."
+          "word": "ash",
+          "meaning": "灰烬",
+          "example": "The fire left a pile of ash."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 100000,
-      "endMs": 103000,
-      "en": "And then, death.",
-      "zh": "接下来，就是恒星的终结。",
-      "note": "省略谓语的短句突出叙事转折；death 指大质量恒星走向生命末期。",
+      "startMs": 108640,
+      "endMs": 111740,
+      "en": "The fusion suddenly stops and the balance ends.",
+      "zh": "聚变突然停止，平衡被打破。",
+      "note": "suddenly 表示骤然变化。",
       "vocabs": [
         {
-          "word": "And then, death.",
-          "meaning": "接下来，就是终结。",
-          "example": "The narrator pauses before saying, “And then, death.”"
+          "word": "fusion",
+          "meaning": "聚变",
+          "example": "Nuclear fusion powers many stars."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 103000,
-      "endMs": 108000,
-      "en": "Iron-group nuclei mark a turning point: fusing them into heavier nuclei does not normally release usable energy.",
-      "zh": "铁族原子核标志着一个转折：再把它们聚变成更重的原子核，通常不会释放能用于支撑恒星的能量。",
-      "note": "mark 在这里是标志；normally 限定说法，重点是进一步聚变不能继续提供可用的净能量。",
+      "startMs": 112480,
+      "endMs": 117560,
+      "en": "Without the outward pressure from fusion, the core is crushed by the enormous weight of the star above it.",
+      "zh": "失去由聚变提供的向外压力之后，核心被上方恒星物质的巨大重量压缩。",
+      "note": "without 引导条件缺失；is crushed 为被动语态。",
       "vocabs": [
         {
-          "word": "mark a turning point",
-          "meaning": "标志一个转折点",
-          "example": "The first successful test could mark a turning point."
+          "word": "outward pressure",
+          "meaning": "向外的压力",
+          "example": "The outward pressure pushes against the surface."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 108000,
-      "endMs": 112000,
-      "en": "The core no longer gets support from further energy-producing fusion.",
-      "zh": "核心不再能靠进一步释放能量的聚变得到支撑。",
-      "note": "energy-producing 修饰 fusion；further 是“接下来的、进一步的”，不是空间距离。",
+      "startMs": 118160,
+      "endMs": 121720,
+      "en": "What happens now is awesome and scary.",
+      "zh": "接下来发生的事情既令人惊叹又令人害怕。",
+      "note": "what happens now 是主语从句。",
       "vocabs": [
         {
-          "word": "further energy-producing fusion",
-          "meaning": "进一步释放能量的聚变",
-          "example": "The diagram marks where the core can no longer rely on further energy-producing fusion."
+          "word": "awesome",
+          "meaning": "令人惊叹的",
+          "example": "The waterfall was awesome."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 112000,
-      "endMs": 118000,
-      "en": "As the massive core loses pressure support, gravity can drive it to collapse.",
-      "zh": "大质量核心失去压力支撑，引力便可能使它坍缩。",
-      "note": "lose support 指原有支撑变弱或失去；can 表坍缩取决于这种恒星核心的状态。",
+      "startMs": 122240,
+      "endMs": 126100,
+      "en": "Particles like electrons and protons really don't want to be near each other,",
+      "zh": "电子和质子这类粒子并不愿靠得太近，",
+      "note": "want 是拟人化比喻，不是对普通电荷相互作用的完整解释。",
       "vocabs": [
         {
-          "word": "loses pressure support",
-          "meaning": "失去压力支撑",
-          "example": "The model shows how the object changes when it loses pressure support."
+          "word": "particles",
+          "meaning": "粒子",
+          "example": "Tiny particles float in the air."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 118000,
-      "endMs": 122000,
-      "en": "What happens now is awesome and scary.",
-      "zh": "接下来发生的事，既震撼又可怕。",
-      "note": "awesome 在此强调令人敬畏，不只是口语里的“棒”；两个形容词并列体现双重感受。",
+      "startMs": 126520,
+      "endMs": 136020,
+      "en": "but the pressure of the collapsing star is so great that electrons and protons fuse into neutrons, which then get squeezed together as tightly as in atomic nuclei.",
+      "zh": "但塌缩恒星的压力如此巨大，电子和质子结合形成中子，而它们随即被挤压得像原子核中一样紧密。",
+      "note": "which 指中子；原片概括电子俘获和极端物质压缩过程。",
       "vocabs": [
         {
-          "word": "awesome and scary",
-          "meaning": "震撼而可怕",
-          "example": "The thunder sounded awesome and scary from the porch."
+          "word": "collapsing",
+          "meaning": "正在塌缩的",
+          "example": "Astronomers observed a collapsing star."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 122000,
-      "endMs": 126000,
-      "en": "At very high densities, the particles in the core behave differently than in ordinary matter.",
-      "zh": "密度极高时，核心粒子的行为与普通物质中的粒子不同。",
-      "note": "at 引出某种物理条件；densities 的复数可泛指一类密度范围。",
+      "startMs": 136800,
+      "endMs": 142880,
+      "en": "An iron ball the size of the Earth is squeezed into a ball of pure nuclear matter the size of a city.",
+      "zh": "一个地球大小的铁球被挤压成只有城市大小的纯核物质球。",
+      "note": "the size of 对比塌缩前后的尺度。",
       "vocabs": [
         {
-          "word": "At very high densities",
-          "meaning": "在极高的密度下",
-          "example": "The model predicts different behavior at very high densities."
+          "word": "the size of",
+          "meaning": "……大小",
+          "example": "The stone is the size of an egg."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 126000,
-      "endMs": 132000,
-      "en": "During the collapse, many protons capture electrons and become neutrons, releasing neutrinos,",
-      "zh": "坍缩过程中，许多质子俘获电子，转变成中子，并释放中微子，",
-      "note": "capture 在物理语境译“俘获”；releasing 补充反应结果，中微子和中子不是同一类粒子。",
+      "startMs": 143260,
+      "endMs": 150880,
+      "en": "But not just the core, the whole star implodes, gravity pulling the outer layers in at 25% the speed of light.",
+      "zh": "但不仅是核心，整颗恒星都向内坍塌，引力以光速的百分之二十五拉拢外层物质。",
+      "note": "implode 指向内崩塌，区别于 explode；速度为原片的模型量级。",
       "vocabs": [
         {
-          "word": "capture electrons and become neutrons",
-          "meaning": "俘获电子并转变为中子",
-          "example": "The illustration shows how protons can capture electrons and become neutrons."
+          "word": "implodes",
+          "meaning": "向内坍塌",
+          "example": "A structure implodes when it collapses inward."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 132000,
-      "endMs": 136000,
-      "en": "and the core can reach a density comparable to that of atomic nuclei.",
-      "zh": "核心密度可达到和原子核密度相近的量级。",
-      "note": "that 代指 density，避免重复；comparable to 意为可比或接近，并非完全相等。",
+      "startMs": 151600,
+      "endMs": 159620,
+      "en": "This implosion bounces off the iron core, producing a shock wave that explodes outwards and catapults the rest of the star into space.",
+      "zh": "这种内爆在铁核处发生反弹，产生向外扩展的冲击波，把恒星其余部分抛入太空。",
+      "note": "catapult 在此比喻迅速抛出物质；描述天体塌缩。",
       "vocabs": [
         {
-          "word": "a density comparable to that of atomic nuclei",
-          "meaning": "与原子核密度相近的密度",
-          "example": "The figure compares the modeled core with a density comparable to that of atomic nuclei."
+          "word": "catapults",
+          "meaning": "抛射",
+          "example": "The mechanism catapults the object forward."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 136000,
-      "endMs": 143000,
-      "en": "A core that was thousands of kilometres across collapses to an object roughly the size of a city.",
-      "zh": "原本直径数千公里的核心，坍缩到差不多一座城市那么大。",
-      "note": "roughly 提醒尺度是约数；the size of 表大小类比，不比较形状或结构。",
+      "startMs": 159620,
+      "endMs": 166020,
+      "en": "This is what we call a supernova explosion, and it will outshine entire galaxies.",
+      "zh": "这就是我们所说的超新星爆发，它会比整个星系还耀眼。",
+      "note": "outshine 表示亮度胜过；这里是天体爆发现象。",
       "vocabs": [
         {
-          "word": "roughly the size of a city",
-          "meaning": "差不多一座城市那么大",
-          "example": "The island is roughly the size of a city."
+          "word": "supernova",
+          "meaning": "超新星",
+          "example": "A supernova can be extremely bright."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 143000,
-      "endMs": 151000,
-      "en": "Material in the layers above the core also plunges inward.",
-      "zh": "核心上方各层的物质，也会迅速向内落去。",
-      "note": "plunge 强调急剧运动，inward 说明方向；material 在这里是不可数名词，所以用 plunges。",
+      "startMs": 167240,
+      "endMs": 170360,
+      "en": "What remains of the star is now a neutron star.",
+      "zh": "恒星剩下的部分现在变成了一颗中子星。",
+      "note": "what remains 表示剩余部分。",
       "vocabs": [
         {
-          "word": "plunges inward",
-          "meaning": "迅速向内落去",
-          "example": "In the animation, the outer material plunges inward."
+          "word": "remains",
+          "meaning": "剩余物",
+          "example": "Only the remains of the old wall stood."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 151000,
-      "endMs": 155000,
-      "en": "When the inner core stiffens, it launches an outward shock; in some stars the shock and heating by neutrinos help drive a supernova.",
-      "zh": "内核变得较难继续压缩时，会产生向外传播的激波；在某些恒星中，激波和中微子加热共同推动超新星爆发。",
-      "note": "some 明确限于部分情形；help drive 表有助促成，不是说激波一定会独自造成爆发。",
+      "startMs": 170680,
+      "endMs": 177120,
+      "en": "Its mass is around a million times the mass of the Earth, but compressed to an object about 25 kilometers wide.",
+      "zh": "它的质量大约是地球质量的一百万倍，却被压缩成直径约二十五公里的天体。",
+      "note": "compressed to 强调被压缩后的尺寸；数据为原片近似值。",
       "vocabs": [
         {
-          "word": "in some stars",
-          "meaning": "在某些恒星中",
-          "example": "The diagram shows how the process differs in some stars."
+          "word": "compressed",
+          "meaning": "被压缩的",
+          "example": "The gas is compressed into a smaller volume."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 155000,
-      "endMs": 160759,
-      "en": "The explosion can eject much of the material surrounding the dense core into space.",
-      "zh": "爆发可能把致密核心周围的大量物质抛入太空。",
-      "note": "surrounding 短语修饰 material，指出被抛出物质原先所在的位置。",
+      "startMs": 177880,
+      "endMs": 184140,
+      "en": "It's so dense that the mass of all living humans would fit into one cubic centimeter of neutron star matter.",
+      "zh": "它的密度如此之高，全部在世人类的总质量相当于一立方厘米的中子星物质。",
+      "note": "would fit 是假设尺度比较，并非现实可实施操作。",
       "vocabs": [
         {
-          "word": "surrounding the dense core",
-          "meaning": "围绕致密核心的",
-          "example": "The illustration shows layers surrounding the dense core."
+          "word": "cubic centimeter",
+          "meaning": "立方厘米",
+          "example": "One cubic centimeter is a unit of volume."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 160759,
-      "endMs": 167839,
-      "en": "A supernova can briefly rival the light of an entire galaxy.",
-      "zh": "一颗超新星可以在短时间内亮得堪比整个星系。",
-      "note": "rival 作动词表示可与之相比；briefly 限定持续时间。",
+      "startMs": 184560,
+      "endMs": 188960,
+      "en": "That's roughly a billion tons in a space the size of a sugar cube.",
+      "zh": "相当于约十亿吨的物质集中在一块方糖大小的空间内。",
+      "note": "roughly 表示大约。",
       "vocabs": [
         {
-          "word": "briefly rival",
-          "meaning": "在短时间内比得上",
-          "example": "The local event could briefly rival the city festival in attendance."
+          "word": "roughly",
+          "meaning": "大约",
+          "example": "The journey takes roughly an hour."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 167839,
-      "endMs": 171140,
-      "en": "If the remnant is stable against further collapse, it can become a neutron star.",
-      "zh": "如果留下的天体没有继续坍缩，它就可能成为一颗中子星。",
-      "note": "against 引出需要抵抗的变化；if 和 can 表明中子星只是可能的结果。",
+      "startMs": 188960,
+      "endMs": 193180,
+      "en": "Put another way, that's Mount Everest in a cup of coffee.",
+      "zh": "换一种说法，等于把珠穆朗玛峰装进一杯咖啡里。",
+      "note": "put another way 用另一个比喻复述前述尺度。",
       "vocabs": [
         {
-          "word": "stable against further collapse",
-          "meaning": "能抵抗进一步坍缩；不会继续坍缩",
-          "example": "The model asks whether the structure is stable against further collapse."
+          "word": "put another way",
+          "meaning": "换言之",
+          "example": "Put another way, we need more time."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 171140,
-      "endMs": 175240,
-      "en": "A typical neutron star can have more mass than the Sun, or several hundred thousand times Earth’s mass,",
-      "zh": "一颗典型的中子星，质量可以比太阳还大，相当于地球质量的几十万倍，",
-      "note": "这里比较的是质量而非尺寸；后一句才给出天体的宽度。",
+      "startMs": 194620,
+      "endMs": 197920,
+      "en": "From the outside, a neutron star is unbelievably extreme.",
+      "zh": "从外面看，中子星极端得令人难以置信。",
+      "note": "unbelievably 作程度副词。",
       "vocabs": [
         {
-          "word": "more mass than the Sun",
-          "meaning": "质量比太阳更大",
-          "example": "The caption describes a star with more mass than the Sun."
+          "word": "unbelievably",
+          "meaning": "难以置信地",
+          "example": "The view was unbelievably beautiful."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 175240,
-      "endMs": 178400,
-      "en": "packed into an object only about 20 to 30 kilometres wide.",
-      "zh": "却挤在一个直径只有约20到30公里的天体里。",
-      "note": "packed 是过去分词，说的是前一条提到的质量集中在很小的空间里。",
+      "startMs": 198580,
+      "endMs": 204400,
+      "en": "Its gravity is the strongest outside black holes, and if it were any denser, it would become one.",
+      "zh": "除黑洞外，它拥有最强的引力，如果密度再高一些，就会变成黑洞。",
+      "note": "if it were...would... 为虚拟条件句；坍缩还取决于质量及物质状态。",
       "vocabs": [
         {
-          "word": "packed into an object",
-          "meaning": "被压缩进一个天体里",
-          "example": "The exhibit shows how much detail can be packed into an object that small."
+          "word": "denser",
+          "meaning": "密度更高的",
+          "example": "The lower layer is denser."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 178400,
-      "endMs": 182940,
-      "en": "At a representative interior density, a cubic centimetre of neutron star matter could weigh",
-      "zh": "按一种有代表性的内部密度估算，一立方厘米的中子星物质，质量就可能达到",
-      "note": "representative 指作为示例选取的数值，并不表示整颗星的密度处处一样。",
+      "startMs": 205340,
+      "endMs": 209560,
+      "en": "Light is bent around it, meaning you can see the front and parts of the back.",
+      "zh": "光在它周围发生弯曲，意味着你能看到它的正面，也能看到背面的一部分。",
+      "note": "meaning 引出结果；现象源于强引力对光传播的影响。",
       "vocabs": [
         {
-          "word": "At a representative interior density",
-          "meaning": "按有代表性的内部密度计算",
-          "example": "At a representative interior density, the simulation gives a useful estimate."
+          "word": "is bent",
+          "meaning": "发生弯曲",
+          "example": "The light is bent by the lens."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 182940,
-      "endMs": 185100,
-      "en": "hundreds of millions of tonnes.",
-      "zh": "数亿吨。",
-      "note": "hundreds of millions 表示数亿这一量级，并非精确值。",
+      "startMs": 210460,
+      "endMs": 215980,
+      "en": "Their surfaces reach a million degrees Celsius, compared to a measly 6,000 degrees for our sun.",
+      "zh": "它们的表面可达一百万摄氏度，而我们的太阳相比之下才六千度左右。",
+      "note": "measly 是口语，强调相对少；表面温度随天体演化改变。",
       "vocabs": [
         {
-          "word": "hundreds of millions of tonnes",
-          "meaning": "数亿吨",
-          "example": "The estimate covers hundreds of millions of tonnes of rock."
+          "word": "measly",
+          "meaning": "微不足道的",
+          "example": "They were given a measly allowance."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 185100,
-      "endMs": 189980,
-      "en": "That gives an idea of how much mass can fit into a space the size of a sugar cube.",
-      "zh": "换句话说，小小一块方糖的空间，也可能容纳这么多质量。",
-      "note": "the size of 引出大小参照；这里只比体积，不是用方糖比成分。",
+      "startMs": 216660,
+      "endMs": 219300,
+      "en": "Okay, let's look inside a neutron star.",
+      "zh": "好吧，让我们看看中子星里面。",
+      "note": "look inside 引出内部结构。",
       "vocabs": [
         {
-          "word": "the size of a sugar cube",
-          "meaning": "一块方糖的大小",
-          "example": "The tiny model was the size of a sugar cube."
+          "word": "look inside",
+          "meaning": "向内看",
+          "example": "Let's look inside the box."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 189980,
-      "endMs": 194740,
-      "en": "Comparing it to an enormous mountain in a cup is a metaphor for that density.",
-      "zh": "把它比成一座装进杯子里的巨山，是为了让人感受到这种密度。",
-      "note": "metaphor for 引出比喻所说明的概念；杯子里并不真的有山。",
+      "startMs": 220080,
+      "endMs": 227660,
+      "en": "Although these giant atomic nuclei are stars, in many ways they're also like planets, with solid crusts over a liquid core.",
+      "zh": "尽管这些巨大的原子核是恒星，但它们在许多方面也类似于行星，液态核心外面覆盖着固态外壳。",
+      "note": "although 引导让步；内部结构来自物理模型。",
       "vocabs": [
         {
-          "word": "a metaphor for that density",
-          "meaning": "形容这种密度的比喻",
-          "example": "The mountain in a cup is a metaphor for that density."
+          "word": "crusts",
+          "meaning": "外壳；壳层",
+          "example": "The planets have different crusts."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 194740,
-      "endMs": 198719,
-      "en": "From the outside a neutron star is unbelievably extreme.",
-      "zh": "从外面看，中子星的性质极端得令人难以置信。",
-      "note": "unbelievably 在此强化程度，相当于“非常”，不是说观察本身不可信。",
+      "startMs": 228720,
+      "endMs": 230340,
+      "en": "The crust is extremely hard.",
+      "zh": "它们的外壳极其坚硬。",
+      "note": "extremely 为强调程度的副词。",
       "vocabs": [
         {
-          "word": "unbelievably extreme",
-          "meaning": "极端得令人难以置信",
-          "example": "The range in the fictional climate was unbelievably extreme."
+          "word": "crust",
+          "meaning": "外壳",
+          "example": "The Earth has a solid crust."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 198719,
-      "endMs": 203820,
-      "en": "Its surface gravity is extraordinarily strong. If too much mass accumulates for pressure to support it,",
-      "zh": "中子星表面的引力特别强。如果积累的质量太大，内部压力撑不住，",
-      "note": "too much…for…to… 表示条件超过承受范围；后面的结果并非必然发生。",
+      "startMs": 231120,
+      "endMs": 238740,
+      "en": "The outermost layers are made of iron left over from the supernova, squeezed together in a crystal lattice with a sea of electrons flowing through them.",
+      "zh": "最外层由超新星爆发后留下的铁构成，被压缩在晶格结构中，其中流动着如海洋般的大量电子。",
+      "note": "crystal lattice 指规则排列的晶格；sea of 是数量比喻。",
       "vocabs": [
         {
-          "word": "for pressure to support it",
-          "meaning": "以至于压力无法支撑它",
-          "example": "The diagram marks a point beyond which it is too dense for pressure to support it."
+          "word": "crystal lattice",
+          "meaning": "晶格",
+          "example": "Atoms in a crystal lattice are arranged in a pattern."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 203820,
-      "endMs": 205560,
-      "en": "it can collapse into a black hole.",
-      "zh": "它可能坍缩成黑洞。",
-      "note": "into 引出坍缩后形成的天体；can 表示满足一定条件时的可能结果。",
+      "startMs": 239720,
+      "endMs": 243000,
+      "en": "Going deeper, gravity squeezes nuclei closer together.",
+      "zh": "继续深入，引力将原子核挤得更紧。",
+      "note": "going deeper 引出空间层次变化。",
       "vocabs": [
         {
-          "word": "collapse into a black hole",
-          "meaning": "坍缩成黑洞",
-          "example": "The model shows a remnant that could collapse into a black hole."
+          "word": "squeezes",
+          "meaning": "挤压",
+          "example": "The press squeezes the material."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 205560,
-      "endMs": 210700,
-      "en": "Its gravity bends light enough that observers can see parts of the far side, depending on the star’s compactness.",
-      "zh": "它的引力能让光线弯曲，观察者可能因此看见背面的一部分，具体要看这颗星有多紧致。",
-      "note": "depending on 交代限制条件；能看见多少背面，并不是每颗中子星都相同。",
+      "startMs": 243720,
+      "endMs": 250120,
+      "en": "We find fewer and fewer protons, as most merge to neutrons, until we reach the base of the crust.",
+      "zh": "我们发现质子越来越少，因为大多数都转变成中子，直至我们抵达壳层底部。",
+      "note": "fewer and fewer 表示数量不断减少；因为极端条件下粒子组成发生变化。",
       "vocabs": [
         {
-          "word": "depending on the star’s compactness",
-          "meaning": "取决于这颗星的紧致程度",
-          "example": "The image can change depending on the star’s compactness."
+          "word": "fewer and fewer",
+          "meaning": "越来越少",
+          "example": "Fewer and fewer seats remained."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 210700,
-      "endMs": 215640,
-      "en": "A young neutron star’s surface can be around a million degrees or hotter, much hotter than the visible surface of our",
-      "zh": "年轻中子星的表面温度可以达到约百万度，甚至更高，比我们所见的",
-      "note": "around 表示约数；can 限定为年轻中子星可能达到的温度，不代表所有中子星。",
+      "startMs": 250720,
+      "endMs": 254600,
+      "en": "Here, nuclei are squeezed together so hard that they start to touch.",
+      "zh": "在这里，原子核被挤压得如此紧密，以至于开始彼此接触。",
+      "note": "so...that... 描述极高密度下的结果。",
       "vocabs": [
         {
-          "word": "around a million degrees or hotter",
-          "meaning": "大约一百万度或更高",
-          "example": "The diagram labels parts of the plasma as around a million degrees or hotter."
+          "word": "squeezed together",
+          "meaning": "被挤在一起",
+          "example": "The books were squeezed together on the shelf."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 215640,
-      "endMs": 216640,
-      "en": "Sun, which is around 5,500 degrees Celsius.",
-      "zh": "太阳表面热得多，后者约为5500摄氏度。",
-      "note": "degrees Celsius 是摄氏温标；这里比的是太阳可见表面的温度，而非太阳核心。",
+      "startMs": 255240,
+      "endMs": 266820,
+      "en": "Protons and neutrons rearrange, making long cylinders or sheets, enormous nuclei with millions of protons and neutrons shaped like spaghetti and lasagna, which physicists call nuclear pasta.",
+      "zh": "质子和中子重新排列，形成长圆柱或片状结构。由数百万个质子和中子构成的巨大核结构，形似意大利面和千层面，被物理学家称为核面食。",
+      "note": "nuclear pasta 为中子星壳层特定密度结构的理论名称；食物名称形容不同几何形状。",
       "vocabs": [
         {
-          "word": "around 5,500 degrees Celsius",
-          "meaning": "约5500摄氏度",
-          "example": "The chart puts the visible solar surface at around 5,500 degrees Celsius."
+          "word": "nuclear pasta",
+          "meaning": "核面食",
+          "example": "Models of neutron stars include nuclear pasta."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 216640,
-      "endMs": 220140,
-      "en": "Okay, let's look inside a neutron star.",
-      "zh": "好，我们往中子星内部看看。",
-      "note": "look inside 引导观众转到内部结构，不表示可以直接实地看到。",
+      "startMs": 267580,
+      "endMs": 273800,
+      "en": "Nuclear pasta is so dense that it may be the strongest material in the universe, basically unbreakable.",
+      "zh": "核面食密度极高，或许是宇宙中最坚固的材料，基本无法破坏。",
+      "note": "may be 表示尚不完全确定，强度来自理论模型。",
       "vocabs": [
         {
-          "word": "look inside a neutron star",
-          "meaning": "看看中子星内部",
-          "example": "The animation lets readers look inside a neutron star."
+          "word": "unbreakable",
+          "meaning": "难以破坏的",
+          "example": "The story features an unbreakable shield."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 220140,
-      "endMs": 225379,
-      "en": "Although a neutron star is sometimes compared with a giant atomic nucleus, it can have distinct layers,",
-      "zh": "虽然中子星有时被比作一个巨大的原子核，但它可能有不同层次，",
-      "note": "compared with 引出对照对象；这里只是类比，不代表中子星就是一个无分层的原子核。",
+      "startMs": 274720,
+      "endMs": 283160,
+      "en": "Lumps of pasta inside a neutron star can even make mountains, at most a few centimeters high, but many times as massive as the Himalayas.",
+      "zh": "中子星内成团的核面食甚至可以形成山峰，最多仅几厘米高，但质量却可以达到喜马拉雅山脉的许多倍。",
+      "note": "lumps 指团块；山峰是中子星表面形貌比喻，数值为原片模型估计。",
       "vocabs": [
         {
-          "word": "compared with a giant atomic nucleus",
-          "meaning": "被比作巨大的原子核",
-          "example": "In the lecture, the star is compared with a giant atomic nucleus."
+          "word": "lumps",
+          "meaning": "团块",
+          "example": "The mixture formed small lumps."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 225379,
-      "endMs": 228760,
-      "en": "including a solid crust above an interior where some matter may be superfluid.",
-      "zh": "比如外面是一层固态星壳，而更深处的一部分物质可能处于超流态。",
-      "note": "some 和 may 都限定说法；superfluid 指一种特殊的流体状态，并非整个内部都如此。",
+      "startMs": 284320,
+      "endMs": 286840,
+      "en": "Eventually, beneath the pasta, we reach the core.",
+      "zh": "最终，在核面食下方，我们到达了核心。",
+      "note": "beneath 表示在某物下面。",
       "vocabs": [
         {
-          "word": "some matter may be superfluid",
-          "meaning": "有些物质可能处于超流态",
-          "example": "According to the model, some matter may be superfluid."
+          "word": "beneath",
+          "meaning": "在……下方",
+          "example": "The roots grow beneath the soil."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 228760,
-      "endMs": 231159,
-      "en": "The crust is extremely hard.",
-      "zh": "星壳极其坚硬。",
-      "note": "hard 在这里形容材料，不是“很难”；extremely 加强程度。",
+      "startMs": 287540,
+      "endMs": 291400,
+      "en": "We're not really sure what the properties of matter are when they're squeezed this hard.",
+      "zh": "我们并不真正确定，物质在遭受如此剧烈的挤压时会具有什么性质。",
+      "note": "not really sure 明确科学不确定性。",
       "vocabs": [
         {
-          "word": "extremely hard",
-          "meaning": "极为坚硬",
-          "example": "The coating is extremely hard once it sets."
+          "word": "properties",
+          "meaning": "性质",
+          "example": "The material has unusual properties."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 231159,
-      "endMs": 235200,
-      "en": "The outer crust is thought to contain a lattice of atomic nuclei,",
-      "zh": "一般认为，外层星壳含有由原子核排成的晶格，",
-      "note": "lattice 指规则排列的网格状结构；is thought to 标出这是模型推断。",
+      "startMs": 291780,
+      "endMs": 296860,
+      "en": "Protons and neutrons might dissolve into an ocean of quarks, a so-called quark-gluon plasma.",
+      "zh": "质子和中子或许会溶解成夸克的海洋，即所谓的夸克胶子等离子体。",
+      "note": "might 说明这是中子星内部的假说，并未得到确定观测。",
       "vocabs": [
         {
-          "word": "a lattice of atomic nuclei",
-          "meaning": "由原子核构成的晶格",
-          "example": "The illustration represents a lattice of atomic nuclei."
+          "word": "quark-gluon plasma",
+          "meaning": "夸克胶子等离子体",
+          "example": "Researchers study quark-gluon plasma."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 235200,
-      "endMs": 239980,
-      "en": "with electrons able to move through it.",
-      "zh": "电子则可以在其中移动。",
-      "note": "through 强调穿过一个空间；it 回指前面提到的晶格。",
+      "startMs": 297500,
+      "endMs": 306040,
+      "en": "Some of those quarks might turn into strange quarks, making a sort of strange matter with properties so extreme that we made a whole video about it.",
+      "zh": "其中一些夸克也许会变成奇异夸克，形成某种奇异物质，其性质如此极端，以至于我们还为它专门制作过一整部视频。",
+      "note": "strange 是物理学中的夸克类型名称；奇异物质仍是理论设想。",
       "vocabs": [
         {
-          "word": "able to move through it",
-          "meaning": "能够在其中穿行",
-          "example": "The tunnel was wide enough for visitors to be able to move through it."
+          "word": "strange quarks",
+          "meaning": "奇异夸克",
+          "example": "Strange quarks are a type of quark."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 239980,
-      "endMs": 243780,
-      "en": "Going deeper, gravity squeezes nuclei closer together.",
-      "zh": "越往深处，引力把原子核挤得越近。",
-      "note": "squeeze 描述压挤；closer together 强调彼此间距缩小。",
+      "startMs": 306360,
+      "endMs": 312480,
+      "en": "Or maybe they just stay protons and neutrons. No one knows for sure, and that's why we do science.",
+      "zh": "或者也许它们仍然是质子和中子。没有人确切知道，这就是我们开展科学研究的原因。",
+      "note": "for sure 表示确定；原片给出竞争性理论可能性。",
       "vocabs": [
         {
-          "word": "squeezes nuclei closer together",
-          "meaning": "把原子核挤得更近",
-          "example": "The animation shows a force that squeezes nuclei closer together."
+          "word": "for sure",
+          "meaning": "确定无疑",
+          "example": "We can't say for sure."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 243780,
-      "endMs": 249740,
-      "en": "As pressure increases, the nuclei tend to become more neutron-rich; deeper still, free neutrons appear toward the base of the",
-      "zh": "随着压力增大，原子核往往会变得更富含中子。再往深处，靠近",
-      "note": "tend to 表示趋势，不是没有例外；neutron-rich 是带连字符的复合形容词。",
+      "startMs": 313420,
+      "endMs": 317980,
+      "en": "That's all pretty heavy stuff, literally, so let's go back out into space.",
+      "zh": "这些事情都相当沉重，真的是字面意义上的沉重，所以让我们回到太空。",
+      "note": "heavy stuff 兼有难理解和质量大的双关。",
       "vocabs": [
         {
-          "word": "tend to become more neutron-rich",
-          "meaning": "往往变得更富含中子",
-          "example": "The graph shows which nuclei tend to become more neutron-rich in the model."
+          "word": "literally",
+          "meaning": "字面意义上",
+          "example": "The box was literally heavy."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 249740,
-      "endMs": 250740,
-      "en": "crust.",
-      "zh": "星壳底部时，就开始出现不再束缚于原子核的中子。",
-      "note": "这里的 crust 是中子星的外层，不能按日常用法理解为面包皮。",
+      "startMs": 318880,
+      "endMs": 325020,
+      "en": "When neutron stars first collapse, they begin to spin very, very fast, like a ballerina pulling her arms in.",
+      "zh": "当中子星刚塌缩形成时，它们开始极其快速地旋转，就像收拢双臂的芭蕾舞者。",
+      "note": "舞者收臂是角动量守恒的形象类比。",
       "vocabs": [
         {
-          "word": "crust",
-          "meaning": "星壳；外壳",
-          "example": "The model shows a solid crust above a denser layer."
+          "word": "ballerina",
+          "meaning": "芭蕾舞者",
+          "example": "The ballerina spun gracefully."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 250740,
-      "endMs": 255680,
-      "en": "Near the crust’s inner edge, nuclear matter may form structures more complex than isolated nuclei.",
-      "zh": "靠近星壳内缘，核物质可能形成比孤立原子核更复杂的结构。",
-      "note": "isolated 指彼此分开；may 表示这些结构由理论提出。",
+      "startMs": 326100,
+      "endMs": 330180,
+      "en": "Neutron stars are celestial ballerinas spinning many times per second.",
+      "zh": "中子星就是天体芭蕾舞者，每秒旋转许多次。",
+      "note": "celestial 表示天体或天空的。",
       "vocabs": [
         {
-          "word": "more complex than isolated nuclei",
-          "meaning": "比孤立原子核更复杂",
-          "example": "The diagram compares patterns more complex than isolated nuclei."
+          "word": "celestial",
+          "meaning": "天体的",
+          "example": "The telescope tracks celestial objects."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 255680,
-      "endMs": 260300,
-      "en": "Models suggest that parts of the matter can arrange into rods or sheets",
-      "zh": "模型表明，其中一些物质可能排列成棒状或薄片状，",
-      "note": "arrange into 说明物质组成何种形态；此处都是模型中的可能结构。",
+      "startMs": 330620,
+      "endMs": 337560,
+      "en": "This creates pulses because their magnetic field creates a beam of radio waves which passes every time they spin.",
+      "zh": "这会产生脉冲，因为它们的磁场形成一束无线电波，每次自转时该波束都会扫过。",
+      "note": "beam 表示束状传播；脉冲需看波束与观察者的相对几何关系。",
       "vocabs": [
         {
-          "word": "arrange into rods or sheets",
-          "meaning": "排列成棒状或薄片状",
-          "example": "The particles in the simulation arrange into rods or sheets."
+          "word": "radio waves",
+          "meaning": "无线电波",
+          "example": "Antennas detect radio waves."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 260300,
-      "endMs": 265320,
-      "en": "that resemble spaghetti or lasagna, which physicists",
-      "zh": "看起来像意大利细面或千层面，物理学家把它们",
-      "note": "resemble 是及物动词，直接接相似对象，不用加 like。",
+      "startMs": 338680,
+      "endMs": 344680,
+      "en": "These radio pulsars are the best-known type of neutron star. About 2,000 are known of in the Milky Way.",
+      "zh": "这些射电脉冲星是最为人熟知的一类中子星。银河系中已知大约有两千颗。",
+      "note": "known of 表示已被探知；数量为原片发表时统计。",
       "vocabs": [
         {
-          "word": "resemble spaghetti or lasagna",
-          "meaning": "类似意大利细面或千层面",
-          "example": "Some shapes in the display resemble spaghetti or lasagna."
+          "word": "pulsars",
+          "meaning": "脉冲星",
+          "example": "Pulsars emit periodic signals."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 265320,
-      "endMs": 268180,
-      "en": "call nuclear pasta.",
-      "zh": "称为“核意面”。",
-      "note": "这是借形状命名的一类假想核物质结构，不指真正的食物。",
+      "startMs": 345740,
+      "endMs": 352120,
+      "en": "These magnetic fields are the strongest in the universe, a quadrillion times stronger than Earth's after they're born.",
+      "zh": "这些磁场是宇宙中最强的，诞生后可比地球磁场强一千万亿倍。",
+      "note": "quadrillion 在英语短尺度中为 10^15；原片为量级比较。",
       "vocabs": [
         {
-          "word": "nuclear pasta",
-          "meaning": "核意面",
-          "example": "The caption introduces the term nuclear pasta."
+          "word": "quadrillion",
+          "meaning": "一千万亿",
+          "example": "A quadrillion is one followed by fifteen zeros."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 268180,
-      "endMs": 272940,
-      "en": "Some simulations suggest this material could be exceptionally strong,",
-      "zh": "部分模拟显示，这种材料可能异常坚固，",
-      "note": "could 保留可能性；exceptionally 说明程度远高于一般水平。",
+      "startMs": 352920,
+      "endMs": 356060,
+      "en": "They're called magnetars until they calm down a little.",
+      "zh": "直到它们稍稍平静下来之前，它们被称为磁星。",
+      "note": "magnetar 是具有超强磁场的一类中子星。",
       "vocabs": [
         {
-          "word": "could be exceptionally strong",
-          "meaning": "可能异常坚固",
-          "example": "The bridge model uses a material that could be exceptionally strong."
+          "word": "magnetars",
+          "meaning": "磁星",
+          "example": "Magnetars are a type of neutron star."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 272940,
-      "endMs": 274940,
-      "en": "but it is not literally unbreakable, and the structures have not been observed directly.",
-      "zh": "但不是说它真的不会破裂，这些结构也还没有被直接观测到。",
-      "note": "现在完成时的被动结构表示截至所讨论时点缺少直接观测，并非否定所有间接证据。",
+      "startMs": 356760,
+      "endMs": 361260,
+      "en": "But the absolute best kind of neutron stars are friends with other neutron stars.",
+      "zh": "但最最棒的那类中子星，会与其他中子星成为朋友。",
+      "note": "friends 为双中子星系统的拟人化比喻。",
       "vocabs": [
         {
-          "word": "have not been observed directly",
-          "meaning": "还没有被直接观测到",
-          "example": "The smallest features have not been observed directly."
+          "word": "absolute best",
+          "meaning": "绝对最棒的",
+          "example": "That was the absolute best part."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 274940,
-      "endMs": 279900,
-      "en": "An uneven crust could in principle give the star tiny “mountains”,",
-      "zh": "理论上，星壳如果不够平整，就可能形成一些微小的“山峰”。",
-      "note": "用来区分理论许可与实测存在；引号里的山峰是形象称呼。",
+      "startMs": 361600,
+      "endMs": 366200,
+      "en": "By radiating away energy as gravitational waves, ripples in spacetime,",
+      "zh": "通过以引力波，也就是时空中的涟漪形式辐射掉能量，",
+      "note": "gravitational waves 为时空扰动的传播现象；by 描述能量损失途径。",
       "vocabs": [
         {
-          "word": "in principle",
-          "meaning": "原则上；理论上",
-          "example": "In principle, both routes could be open at once."
+          "word": "gravitational waves",
+          "meaning": "引力波",
+          "example": "Gravitational waves carry information about distant events."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 279900,
-      "endMs": 284340,
-      "en": "although their height depends on the star’s gravity and the properties of the crust.",
-      "zh": "不过，这些凸起能有多高，要看中子星的引力和星壳的性质。",
-      "note": "properties 指材料属性而非财产；这里没有假定所有中子星有统一的凸起高度。",
+      "startMs": 366340,
+      "endMs": 373620,
+      "en": "their orbits can decay and they can crash into and kill each other in a kilonova explosion that spews out a lot of their guts.",
+      "zh": "它们的轨道会逐渐衰减，随后会彼此碰撞，在千新星爆发中相互毁灭，并喷出大量内部物质。",
+      "note": "kilonova 是致密天体合并相关的天文爆发现象；guts 是拟人化用词。",
       "vocabs": [
         {
-          "word": "the properties of the crust",
-          "meaning": "星壳的性质",
-          "example": "The calculation depends on the properties of the crust."
+          "word": "kilonova",
+          "meaning": "千新星",
+          "example": "A kilonova can accompany a neutron star merger."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 284340,
-      "endMs": 286939,
-      "en": "Beneath the deep crust is the core, whose properties are still being investigated.",
-      "zh": "穿过深层星壳，下面就是核心。它有哪些性质，仍在研究中。",
-      "note": "现在进行时的被动强调研究尚在继续，主语是核心的性质。",
+      "startMs": 374220,
+      "endMs": 379940,
+      "en": "When they do, the conditions become so extreme that for a moment heavy nuclei are made again.",
+      "zh": "当这种情况发生时，条件变得极其极端，以至于有一瞬间再次形成了重原子核。",
+      "note": "when they do 承接中子星合并；原片说明元素形成。",
       "vocabs": [
         {
-          "word": "are still being investigated",
-          "meaning": "仍在研究中",
-          "example": "The causes of the unusual pattern are still being investigated."
+          "word": "for a moment",
+          "meaning": "一瞬间",
+          "example": "The lights went out for a moment."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 287356,
-      "endMs": 291596,
-      "en": "We're not really sure what the properties of matter are when they're squeezed this hard.",
-      "zh": "物质被压缩到这种程度时，究竟有哪些性质，我们还不太确定。",
-      "note": "property 在科学语境是特性，不是财产；when 后面的 they 泛指被压缩到极端状态的物质。",
+      "startMs": 380560,
+      "endMs": 387060,
+      "en": "It's not fusion putting nuclei together this time, but heavy neutron-rich matter falling apart and reassembling.",
+      "zh": "这次不是聚变将原子核结合起来，而是富含中子的重物质分解后重新组合。",
+      "note": "not...but... 对比不同元素形成机制；这是原片的简化表述。",
       "vocabs": [
         {
-          "word": "the properties of matter",
-          "meaning": "物质的性质",
-          "example": "The exhibit compares the properties of matter in different states."
+          "word": "neutron-rich",
+          "meaning": "富含中子的",
+          "example": "The model describes neutron-rich matter."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 291596,
-      "endMs": 296875,
-      "en": "Some models allow matter in the centre to contain quarks no longer confined within individual protons and neutrons.",
-      "zh": "在某些模型中，中心的物质可能包含不再被束缚在单个质子和中子内部的夸克。",
-      "note": "confined within 是后置分词修饰 quarks；这里以 Some models 限定假说，并未观测到中子星中心的成分。",
+      "startMs": 388000,
+      "endMs": 397980,
+      "en": "Only very recently, we've learned that this is probably the origin of most of the heavy elements in the universe, like gold, uranium and platinum, and dozens more.",
+      "zh": "直到不久前，我们才认识到，这可能是宇宙中大多数重元素的起源，比如金、铀、铂，以及其他数十种元素。",
+      "note": "probably 表明研究推断，元素形成还存在其他天体过程。",
       "vocabs": [
         {
-          "word": "no longer confined within",
-          "meaning": "不再被限制在……内部",
-          "example": "The design is no longer confined within the original square frame."
+          "word": "heavy elements",
+          "meaning": "重元素",
+          "example": "Astronomers study the origin of heavy elements."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 297516,
-      "endMs": 302795,
-      "en": "Another possibility in some models is matter containing strange quarks,",
-      "zh": "另一些模型还容许一种可能：物质中含有奇夸克。",
-      "note": "containing 是修饰 matter 的分词；strange quark 是“奇夸克”，strange 不是对异常或不可信的评价。",
+      "startMs": 399120,
+      "endMs": 403820,
+      "en": "So then our two neutron stars collapse and become a black hole, dying yet again.",
+      "zh": "于是这两颗中子星坍塌并形成黑洞，再一次走向死亡。",
+      "note": "yet again 表示又一次；合并后是否形成黑洞取决于系统质量等。",
       "vocabs": [
         {
-          "word": "matter containing strange quarks",
-          "meaning": "含奇夸克的物质",
-          "example": "The course introduces matter containing strange quarks as a theoretical possibility."
+          "word": "yet again",
+          "meaning": "又一次",
+          "example": "The experiment failed yet again."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 302795,
-      "endMs": 305915,
-      "en": "but there is no direct observation confirming it in neutron stars.",
-      "zh": "但还没有直接观测确认中子星里存在这种物质。",
-      "note": "direct 与由模型或间接证据推断相对；没有直接观测并不意味着已经排除所有可能。",
+      "startMs": 404740,
+      "endMs": 409460,
+      "en": "Not only do stars have to die to create elements, they have to die twice.",
+      "zh": "为了形成元素，恒星不但要死亡，还得死亡两次。",
+      "note": "not only 引发部分倒装；这是对部分重元素产生途径的修辞表达。",
       "vocabs": [
         {
-          "word": "no direct observation",
-          "meaning": "没有直接观测",
-          "example": "There is no direct observation supporting that part of the reconstruction."
+          "word": "not only",
+          "meaning": "不仅",
+          "example": "Not only did she finish, she helped others."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 306636,
-      "endMs": 309116,
-      "en": "Other models keep protons and neutrons as the main constituents.",
-      "zh": "其他模型则仍以质子和中子作为物质的主要组成成分。",
-      "note": "constituent 是构成整体的成分；as 引出这些粒子在模型里所处的角色。",
+      "startMs": 410660,
+      "endMs": 414700,
+      "en": "Over millions of years, these atoms will mix back into the galaxy,",
+      "zh": "经过数百万年，这些原子会重新混入星系，",
+      "note": "over 表示跨越一段时间。",
       "vocabs": [
         {
-          "word": "the main constituents",
-          "meaning": "主要组成成分",
-          "example": "The label names the main constituents of the mixture."
+          "word": "mix back into",
+          "meaning": "重新混入",
+          "example": "The particles mix back into the air."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 309676,
-      "endMs": 312395,
-      "en": "No one knows for sure, and that's why we do science.",
-      "zh": "谁也不能确定，而这正是我们做科学研究的原因。",
-      "note": "for sure 强调有把握地确认；旁白用它说明研究的空间，不是否定已有间接证据。",
+      "startMs": 415220,
+      "endMs": 421000,
+      "en": "but some of them end up in a cloud which gravity pulls together to form stars and planets, repeating the cycle.",
+      "zh": "但其中一些最终进入气体云，引力将它们拉拢，形成恒星和行星，重复这一循环。",
+      "note": "end up in 表示最终处于某地；元素循环是宇宙演化主题。",
       "vocabs": [
         {
-          "word": "No one knows for sure",
-          "meaning": "没人能确定；没有确切答案",
-          "example": "No one knows for sure when the old path was laid."
+          "word": "repeating",
+          "meaning": "重复",
+          "example": "The design uses a repeating pattern."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 313275,
-      "endMs": 317915,
-      "en": "That's all pretty heavy stuff, literally, so let's go back out into space.",
-      "zh": "这些内容有点“重”，字面上也是。现在让我们回到星空。",
-      "note": "heavy 一语双关，既说话题不轻松，又呼应极度致密的物质；pretty 在此是“相当”。",
+      "startMs": 421000,
+      "endMs": 428060,
+      "en": "Our solar system is one example, and the remains of those neutron stars that came before us are all around us.",
+      "zh": "我们的太阳系就是一个例子，而那些早于我们存在的中子星的残余物就遍布我们周围。",
+      "note": "that came before us 描述时间上的先后。",
       "vocabs": [
         {
-          "word": "pretty heavy stuff",
-          "meaning": "挺沉重的内容；挺难啃的东西",
-          "example": "The final chapter is pretty heavy stuff for a short book."
+          "word": "remains",
+          "meaning": "残余物",
+          "example": "The remains of ancient stars can be studied."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 318715,
-      "endMs": 323196,
-      "en": "As a stellar core shrinks, the remnant can begin spinning very fast,",
-      "zh": "恒星核心收缩时，留下的致密残骸可能开始非常快地自转，",
-      "note": "remnant 指某过程后留下来的东西；can 表示快速自转是一种可能，而不是所有遗留物速度都相同。",
+      "startMs": 428640,
+      "endMs": 435300,
+      "en": "Our entire technological modern world was built out of the elements neutron stars made in eons past,",
+      "zh": "我们的整个现代技术世界，是由中子星在漫长远古时期制造的元素构成的，",
+      "note": "eons 指极其漫长的时代；表达重元素来自恒星过程。",
       "vocabs": [
         {
-          "word": "the remnant",
-          "meaning": "遗留物；恒星残骸",
-          "example": "The museum displays the remnant of an old stone arch."
+          "word": "eons",
+          "meaning": "极漫长的年代",
+          "example": "The rock formed eons ago."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 323196,
-      "endMs": 324956,
-      "en": "like a ballerina pulling her arms in.",
-      "zh": "就像芭蕾舞者收拢手臂时一样。",
-      "note": "pull … in 的 in 指向身体里面或中心；芭蕾舞比喻说明收拢时自转可变快。",
+      "startMs": 435720,
+      "endMs": 441720,
+      "en": "sending these atoms on a 13-billion-year journey to come together and make us and our world.",
+      "zh": "让这些原子开启了长达一百三十亿年的旅程，最终汇聚起来，构成了我们与我们的世界。",
+      "note": "a ... year journey 表示历时；这是原片对宇宙元素循环的宏观叙述。",
       "vocabs": [
         {
-          "word": "pulling her arms in",
-          "meaning": "把双臂收拢",
-          "example": "The dancer sped up by pulling her arms in."
+          "word": "journey",
+          "meaning": "旅程",
+          "example": "The journey took several weeks."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 325916,
-      "endMs": 330075,
-      "en": "Some neutron stars turn many times per second.",
-      "zh": "有些中子星一秒就能自转许多圈。",
-      "note": "per 表示“每”；这里 Some 限定部分中子星，数字没有概括所有中子星。",
-      "vocabs": [
-        {
-          "word": "many times per second",
-          "meaning": "每秒许多次；每秒多圈",
-          "example": "The sensor takes measurements many times per second."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 330875,
-      "endMs": 335676,
-      "en": "A rotating neutron star can emit beams of radiation associated with its magnetic field.",
-      "zh": "旋转的中子星可以发出与磁场有关的辐射束。",
-      "note": "beam 指具有方向性的一束辐射；associated with 表示有关联，并未详述辐射形成机制。",
-      "vocabs": [
-        {
-          "word": "beams of radiation",
-          "meaning": "辐射束",
-          "example": "The diagram represents beams of radiation with narrow cones."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 335676,
-      "endMs": 337435,
-      "en": "We detect pulses when a beam sweeps past Earth as the star spins.",
-      "zh": "随着中子星旋转，辐射束扫过地球方向时，我们就能探测到脉冲信号。",
-      "note": "sweep past 强调随旋转掠过；观测到周期信号取决于辐射束是否恰好指向我们这一带。",
-      "vocabs": [
-        {
-          "word": "a beam sweeps past Earth",
-          "meaning": "一束辐射扫过地球方向",
-          "example": "The animation pauses when a beam sweeps past Earth."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 338395,
-      "endMs": 342235,
-      "en": "Radio pulsars are a familiar way to detect neutron stars,",
-      "zh": "射电脉冲星是探测中子星时常见的一类信号来源，",
-      "note": "pulsar 是脉冲星，radio 指探测到的是射电波段的脉冲；并不是所有中子星都会被这样检测到。",
-      "vocabs": [
-        {
-          "word": "Radio pulsars",
-          "meaning": "射电脉冲星",
-          "example": "Radio pulsars are the focus of the observing exercise."
-        }
-      ]
-    },
-    {
-      "id": 74,
-      "startMs": 342235,
-      "endMs": 344636,
-      "en": "and thousands of pulsars have been identified in our galaxy.",
-      "zh": "我们已在银河系中识别出数千颗脉冲星。",
-      "note": "现在完成时的被动说明截至所述时点已有发现；数千颗是量级，并非银河系全部脉冲星的数量。",
-      "vocabs": [
-        {
-          "word": "have been identified",
-          "meaning": "已被识别出",
-          "example": "Several plants have been identified from the old illustrations."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 345996,
-      "endMs": 349115,
-      "en": "The strongest magnetic fields known among stars are found in magnetars.",
-      "zh": "恒星及其遗迹中已知最强的磁场，出现在磁星中。",
-      "note": "最高级的比较范围是片中所说的恒星类天体；magnetar 的标准译名是“磁星”。",
-      "vocabs": [
-        {
-          "word": "The strongest magnetic fields",
-          "meaning": "最强的磁场",
-          "example": "The strongest magnetic fields in the chart are shown in dark blue."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 349115,
-      "endMs": 352075,
-      "en": "These are neutron stars whose magnetic fields are vastly stronger than Earth’s.",
-      "zh": "磁星是磁场强度远超过地球的中子星。",
-      "note": "vastly 修饰比较级，强调差别极大；Earth’s 省略了后面的 magnetic field。",
-      "vocabs": [
-        {
-          "word": "vastly stronger than",
-          "meaning": "远强于……",
-          "example": "The second signal was vastly stronger than the first."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 353196,
-      "endMs": 356075,
-      "en": "Not every young neutron star is a magnetar.",
-      "zh": "并不是所有年轻的中子星都是磁星。",
-      "note": "not every 是部分否定，意思是“并非全部”，不等于“一个都不是”。",
-      "vocabs": [
-        {
-          "word": "Not every young neutron star",
-          "meaning": "并非每一颗年轻中子星",
-          "example": "“Not every young neutron star” is how the guide begins the comparison."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 357115,
-      "endMs": 361196,
-      "en": "Some neutron stars are in pairs with other neutron stars.",
-      "zh": "有些中子星会与另一颗中子星组成双星。",
-      "note": "be in pairs with 指和另一对象成对；双中子星是一些中子星所处的系统，不是所有中子星的状态。",
-      "vocabs": [
-        {
-          "word": "in pairs with",
-          "meaning": "与……成对",
-          "example": "The students worked in pairs with classmates from another group."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 361916,
-      "endMs": 366476,
-      "en": "As they lose orbital energy through gravitational waves—ripples in space-time—",
-      "zh": "随着它们以引力波，也就是时空涟漪的形式失去轨道能量，",
-      "note": "破折号内的短语给 gravitational waves 作通俗解释；As 引出伴随变化，结果接下一条。",
-      "vocabs": [
-        {
-          "word": "ripples in space-time",
-          "meaning": "时空中的涟漪",
-          "example": "The lecturer describes gravitational waves as ripples in space-time."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 366476,
-      "endMs": 370156,
-      "en": "their orbits can shrink until the stars merge.",
-      "zh": "彼此的轨道间距可能逐渐缩小，直到两颗星合并。",
-      "note": "can 表示在这类双星条件下可能发生；until 标出这一段演化达到合并时的结果，并承接前一条的能量损失。",
-      "vocabs": [
-        {
-          "word": "their orbits can shrink",
-          "meaning": "它们的轨道可能收缩",
-          "example": "The simulation shows how their orbits can shrink over time."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 370156,
-      "endMs": 373516,
-      "en": "Ejected material can produce a bright transient called a kilonova.",
-      "zh": "抛出的物质可以产生明亮而短暂的天文现象，称为千新星。",
-      "note": "transient 可作名词，指亮度等特征在相对短时间内变化的天文现象；kilonova 译作千新星。",
-      "vocabs": [
-        {
-          "word": "a bright transient",
-          "meaning": "一个明亮的暂现源",
-          "example": "The survey recorded a bright transient in a distant galaxy."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 374556,
-      "endMs": 377356,
-      "en": "The merger ejecta can be extremely rich in neutrons,",
-      "zh": "并合时抛出的物质可以富含中子，",
-      "note": "be rich in 表示含有大量某物；ejecta 是指被抛出的物质，不是合并后的致密天体。",
-      "vocabs": [
-        {
-          "word": "rich in neutrons",
-          "meaning": "富含中子",
-          "example": "The illustration marks the region that is rich in neutrons."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 377356,
-      "endMs": 379916,
-      "en": "which allows new heavy nuclei to form.",
-      "zh": "为形成新的重原子核提供条件。",
-      "note": "allow A to do 指为事情发生提供条件；nuclei 是 nucleus 的复数，这里指原子核。",
-      "vocabs": [
-        {
-          "word": "allows new heavy nuclei to form",
-          "meaning": "使新的重原子核得以形成",
-          "example": "The diagram labels a region that allows new heavy nuclei to form."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 380636,
-      "endMs": 383515,
-      "en": "This is different from the fusion stages inside a shining star.",
-      "zh": "这个过程和发光恒星内部依次经历的核聚变阶段不同。",
-      "note": "stage 表示一个过程中的阶段；这里的 fusion 指原子核聚变，different from 引出对比对象。",
-      "vocabs": [
-        {
-          "word": "the fusion stages",
-          "meaning": "核聚变的各个阶段",
-          "example": "The exhibit compares the fusion stages in two kinds of stars."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 383515,
-      "endMs": 387036,
-      "en": "In the rapid neutron-capture process, nuclei capture neutrons and then undergo radioactive decays.",
-      "zh": "在快中子俘获过程中，原子核俘获中子，随后发生放射性衰变。",
-      "note": "undergo 常用于描述对象经历某种过程；这里谈的是自然天体中的核合成概念。",
-      "vocabs": [
-        {
-          "word": "undergo radioactive decays",
-          "meaning": "发生放射性衰变",
-          "example": "The booklet notes that some unstable nuclei undergo radioactive decays."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 388236,
-      "endMs": 392795,
-      "en": "[Science clarification] Observations show that neutron star mergers make some heavy elements,",
-      "zh": "【科学说明】观测表明，中子星并合会产生一些重元素，",
-      "note": "some 明确只涉及部分元素；Observations show 用来引出观测所支持的结论，范围不能扩大到全部重元素。",
-      "vocabs": [
-        {
-          "word": "make some heavy elements",
-          "meaning": "产生一些重元素",
-          "example": "The astronomy exhibit explains how stars make some heavy elements."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 392795,
-      "endMs": 397916,
-      "en": "including elements from the same process that produces gold, platinum and uranium. Their share varies by element and other sites may contribute.",
-      "zh": "包括由与金、铂、铀相同的过程产生的元素。中子星并合所作的贡献因元素而异，也可能有其他天体环境参与。",
-      "note": "share 是总量中的份额；varies by 表示按某个因素而变，这里不把单一地点视为重元素的唯一来源。",
-      "vocabs": [
-        {
-          "word": "Their share varies by element",
-          "meaning": "它们所占的份额因元素而异",
-          "example": "The notes explain that their share varies by element in the simplified model."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 398955,
-      "endMs": 403756,
-      "en": "Some mergers form a black hole quickly; others can leave a massive neutron star for a time.",
-      "zh": "有些并合会很快形成黑洞，另一些则可能暂时留下一颗质量很大的中子星。",
-      "note": "can 表示一种可能的结局，不是必然；for a time 是一段不指定长度的时间。",
-      "vocabs": [
-        {
-          "word": "can leave a massive neutron star for a time",
-          "meaning": "可能暂时留下一颗大质量中子星",
-          "example": "The animation shows how a merger can leave a massive neutron star for a time."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 405035,
-      "endMs": 409435,
-      "en": "The earlier lives of the stars and their eventual merger are both stages in the story of these elements.",
-      "zh": "恒星此前的演化和最终的并合，都是这些元素来历的一部分。",
-      "note": "eventual 表示经过一段过程后终于发生；both 把先前的演化和后续的并合并列。",
-      "vocabs": [
-        {
-          "word": "their eventual merger",
-          "meaning": "它们最终的并合",
-          "example": "The timeline follows the two objects until their eventual merger."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 410955,
-      "endMs": 415036,
-      "en": "Over millions of years, these atoms will mix back into the galaxy,",
-      "zh": "经过数百万年，这些原子会重新混入星系中的物质，",
-      "note": "back 表示回到原先所属的环境；over millions of years 指过程跨越数百万年。",
-      "vocabs": [
-        {
-          "word": "mix back into the galaxy",
-          "meaning": "重新混入星系中的物质",
-          "example": "The animation shows dust beginning to mix back into the galaxy."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 415036,
-      "endMs": 418316,
-      "en": "but some of them end up in a cloud which gravity pulls together",
-      "zh": "其中有些最终进入气体云，而引力会让云中的物质聚拢，",
-      "note": "end up 指最后落在某处或处于某种状态，并不表示一开始就有明确目标。",
-      "vocabs": [
-        {
-          "word": "end up in a cloud",
-          "meaning": "最终进入一团云",
-          "example": "In the picture, the scattered particles end up in a cloud."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 418316,
-      "endMs": 421036,
-      "en": "to form stars and planets, repeating the cycle.",
-      "zh": "形成恒星和行星，让这个循环继续下去。",
-      "note": "现在分词短语承接前面的动作；cycle 在这里指恒星形成与物质重新进入星际环境的循环。",
-      "vocabs": [
-        {
-          "word": "repeating the cycle",
-          "meaning": "重复这个循环",
-          "example": "The model cools down before repeating the cycle."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 421836,
-      "endMs": 423916,
-      "en": "Our solar system formed in such a cloud,",
-      "zh": "我们的太阳系就是在这样一团气体云里形成的，",
-      "note": "such a 指前面介绍的同类对象；formed 此处为不及物用法，意为逐渐形成。",
-      "vocabs": [
-        {
-          "word": "formed in such a cloud",
-          "meaning": "在这样一团云里形成",
-          "example": "The story imagines a small system that formed in such a cloud."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 423916,
-      "endMs": 427916,
-      "en": "using matter enriched by earlier cosmic events, including likely neutron star mergers.",
-      "zh": "所用的物质经更早的宇宙事件补充了各种元素，其中很可能包括中子星并合的贡献。",
-      "note": "enriched by 是过去分词短语修饰 matter；likely 表示来源推断，不是每个原子都能追溯到确定事件。",
-      "vocabs": [
-        {
-          "word": "matter enriched by earlier cosmic events",
-          "meaning": "经更早宇宙事件富集的物质",
-          "example": "The exhibit describes matter enriched by earlier cosmic events."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 428955,
-      "endMs": 434316,
-      "en": "Our world contains some elements made in such mergers, alongside many elements made in other ways,",
-      "zh": "地球上有些元素来自这类并合，也有许多元素是通过别的方式形成的。",
-      "note": "alongside 表示同在或并存；made in other ways 说明其余元素不一定来自同一过程。",
-      "vocabs": [
-        {
-          "word": "alongside many elements made in other ways",
-          "meaning": "以及许多以其他方式形成的元素",
-          "example": "The chart shows several products of stellar fusion alongside many elements made in other ways."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 434316,
-      "endMs": 438795,
-      "en": "with histories stretching back billions of years",
-      "zh": "它们的历史可追溯到数十亿年前，",
-      "note": "stretch back 把时间比作能够向后延展的距离；billions of 是数量级。",
-      "vocabs": [
-        {
-          "word": "with histories stretching back billions of years",
-          "meaning": "历史可以追溯到数十亿年前",
-          "example": "The exhibit tells stories of rocks with histories stretching back billions of years."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 438795,
-      "endMs": 441596,
-      "en": "before they came together to make our solar system and eventually us.",
-      "zh": "后来它们汇聚起来，形成太阳系，最终也构成了我们。",
-      "note": "eventually 强调经过漫长过程后才有的结果；us 承接前面的 make。",
-      "vocabs": [
-        {
-          "word": "eventually us",
-          "meaning": "最终也构成了我们",
-          "example": "The film traces a long journey from ancient ecosystems to eventually us."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 442636,
-      "endMs": 445451,
+      "startMs": 442280,
+      "endMs": 444180,
       "en": "And that's pretty cool.",
-      "zh": "这还真挺酷。",
-      "note": "pretty 作程度副词表示“相当、挺”，cool 在口语中表示赞叹，不指温度。",
+      "zh": "而这实在太酷了。",
+      "note": "pretty 强调程度；口语收尾。",
       "vocabs": [
         {
-          "word": "that's pretty cool",
-          "meaning": "这还真挺酷",
-          "example": "The whole model folds into a single sheet, and that's pretty cool."
+          "word": "pretty cool",
+          "meaning": "相当酷",
+          "example": "The new telescope is pretty cool."
         }
       ]
     }
