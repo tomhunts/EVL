@@ -6,1366 +6,1276 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5000,
-      "en": "Organic food has become more widely available in many places.",
-      "zh": "在很多地方，有机食品比过去更容易买到了。",
-      "note": "widely 修饰 available，强调分布或供应范围扩大，不是说处处都有。",
+      "startMs": 760,
+      "endMs": 4840,
+      "en": "Over the last few years, organic food has spread like wildfire.",
+      "zh": "过去几年里，有机食品像野火般迅速流行起来。",
+      "note": "spread like wildfire 是习语，形容传播极快；时间指视频发布前数年。",
       "vocabs": [
         {
-          "word": "more widely available",
-          "meaning": "更容易在各处获得",
-          "example": "Public Wi-Fi has become more widely available."
+          "word": "spread like wildfire",
+          "meaning": "迅速蔓延",
+          "example": "The news spread like wildfire."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 13000,
-      "en": "It can cost more, and people choose it for different reasons.",
-      "zh": "它可能更贵，而人们选择它的理由各不相同。",
-      "note": "for 引出做某事的理由；can 说明价格可能较高，不是每样都更贵。",
+      "startMs": 5560,
+      "endMs": 12860,
+      "en": "Despite higher prices, buying organic is turning from an alternative into a moral and social responsibility.",
+      "zh": "尽管价格更高，购买有机食品正从一种备选方式变成一种道德和社会责任。",
+      "note": "turn from A into B 表由 A 转变成 B；这里描述消费观念。",
       "vocabs": [
         {
-          "word": "for different reasons",
-          "meaning": "出于不同的原因",
-          "example": "Visitors come to the garden for different reasons."
+          "word": "alternative",
+          "meaning": "备选方式",
+          "example": "The train is an alternative to driving."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 13000,
+      "startMs": 13940,
       "endMs": 18000,
-      "en": "It is often marketed as healthier, more natural or more ethical.",
-      "zh": "宣传中常说它更健康、更天然，或更符合道德理念。",
-      "note": "market A as B 表把 A 按 B 来宣传；被这样宣传不等于这些说法已经证实。",
+      "en": "Organic food is supposedly healthier, more natural and more ethical.",
+      "zh": "人们认为有机食品更健康、更天然，也更符合伦理。",
+      "note": "supposedly 用于大家普遍认为但尚需核实的说法。",
       "vocabs": [
         {
-          "word": "is often marketed as",
-          "meaning": "常被宣传为……",
-          "example": "The device is often marketed as easy to carry."
+          "word": "supposedly",
+          "meaning": "据称，一般认为",
+          "example": "The product is supposedly more durable."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 18000,
-      "endMs": 22000,
+      "startMs": 19120,
+      "endMs": 21580,
       "en": "But what do we even mean when we say organic?",
-      "zh": "不过，我们说“有机”时，到底是什么意思？",
-      "note": "even 加强追问语气，提醒一个常见的词未必有明确统一的含义。",
+      "zh": "但我们说“有机”时，到底是什么意思？",
+      "note": "even 加强疑问；organic 在这里指有机生产食品。",
       "vocabs": [
         {
-          "word": "what do we even mean",
-          "meaning": "我们到底是指什么",
-          "example": "What do we even mean when we call a design simple?"
+          "word": "mean",
+          "meaning": "意味着",
+          "example": "What do you mean by that term?"
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 22000,
-      "endMs": 28000,
-      "en": "Organic production standards differ by country and certifying system.",
-      "zh": "各国及不同认证体系，对有机生产的要求并不一样。",
-      "note": "differ by 后接造成差异的分类依据；certifying 说明此处讨论的是认证规则。",
+      "startMs": 22580,
+      "endMs": 27780,
+      "en": "There's no global consensus, so different regions have different definitions and rules.",
+      "zh": "全球没有统一共识，所以不同地区有不同定义和规则。",
+      "note": "consensus 表普遍共识；实际认证规则应以地区和时期为准。",
       "vocabs": [
         {
-          "word": "differ by country and certifying system",
-          "meaning": "因国家和认证体系而异",
-          "example": "The requirements differ by country and certifying system."
+          "word": "consensus",
+          "meaning": "共识",
+          "example": "There is no consensus on the definition."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 28000,
-      "endMs": 35000,
-      "en": "In systems such as those of the United States and the EU, organic standards restrict genetic engineering and many synthetic inputs.",
-      "zh": "以美国和欧盟等认证体系为例，有机标准会限制基因工程和许多合成投入品。",
-      "note": "inputs 指生产中投入的物品或资源；restrict 表限制，不应泛化为所有地区标准相同。",
+      "startMs": 27780,
+      "endMs": 35220,
+      "en": "In general, organic food is farmed without GMO seeds, synthetic fertilizers or synthetic pesticides.",
+      "zh": "一般而言，有机食品的种植不使用转基因种子、合成肥料或合成农药。",
+      "note": "in general 表概括；这是视频对有机农业规则的简化说明，并非所有地区的认证条文。",
       "vocabs": [
         {
-          "word": "many synthetic inputs",
-          "meaning": "许多合成投入品",
-          "example": "The report distinguishes natural materials from many synthetic inputs."
+          "word": "synthetic",
+          "meaning": "合成的",
+          "example": "Some materials are natural, others are synthetic."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 35000,
-      "endMs": 41000,
-      "en": "They often emphasise practices such as crop rotation,",
-      "zh": "这些标准往往强调轮作等农业做法，",
-      "note": "such as 用来举例，不是列出全部做法；句意还会接到下一条。",
+      "startMs": 35900,
+      "endMs": 40940,
+      "en": "Instead, organic farmers use more traditional ways of producing food like crop rotation",
+      "zh": "相反，有机农户使用更传统的食品生产方式，例如作物轮作，",
+      "note": "crop rotation 指按一定顺序轮换种植作物；instead 表替代。",
       "vocabs": [
         {
-          "word": "practices such as crop rotation",
-          "meaning": "轮作等做法",
-          "example": "The handbook surveys practices such as crop rotation."
+          "word": "crop rotation",
+          "meaning": "作物轮作",
+          "example": "Crop rotation can diversify a farming system."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 41000,
-      "endMs": 45000,
-      "en": "and allow certain fertilisers and pesticides. Organic does not mean that none are used.",
-      "zh": "同时允许使用某些肥料和农药。“有机”不等于完全不用这些东西。",
-      "note": "certain 在此指一部分获准的品类；none 是否定全部使用，不能用来定义有机标签。",
+      "startMs": 40940,
+      "endMs": 44800,
+      "en": "and use organic fertilizers such as compost or manure.",
+      "zh": "并使用堆肥或粪肥之类的有机肥料。",
+      "note": "such as 用于列举示例；manure 表动物粪肥。",
       "vocabs": [
         {
-          "word": "allow certain fertilisers and pesticides",
-          "meaning": "允许使用某些肥料和农药",
-          "example": "The standards allow certain fertilisers and pesticides."
+          "word": "compost",
+          "meaning": "堆肥",
+          "example": "Compost is made from decomposed organic material."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 45000,
-      "endMs": 49000,
-      "en": "The label describes how a food was produced.",
-      "zh": "这个标签说明的是食物如何生产。",
-      "note": "how 从句按陈述语序排列；标签描述生产方式，不是整体优劣的承诺。",
+      "startMs": 45320,
+      "endMs": 54700,
+      "en": "While the motivation to buy organic food is clearly noble, is it actually effective or just another costly trend we can skip without feeling guilty?",
+      "zh": "虽然购买有机食品的动机显然高尚，但它真的有效吗？还是另一种我们可以毫无愧疚地跳过的昂贵潮流？",
+      "note": "while 表让步；skip 指不参与某种消费趋势。",
       "vocabs": [
         {
-          "word": "how a food was produced",
-          "meaning": "一种食品是怎样生产的",
-          "example": "The guide explains how a food was produced."
+          "word": "motivation",
+          "meaning": "动机",
+          "example": "Her motivation was to reduce waste."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 49000,
-      "endMs": 55000,
-      "en": "Whether it is the best choice depends on what outcome we are comparing.",
-      "zh": "它是不是最好的选择，取决于我们在比较什么结果。",
-      "note": "depend on 后可接间接问句；outcome 是要衡量的结果或指标。",
+      "startMs": 63540,
+      "endMs": 65580,
+      "en": "Is organic food healthier?",
+      "zh": "有机食品更健康吗？",
+      "note": "问句引出对营养相关研究的讨论；并未先下结论。",
       "vocabs": [
         {
-          "word": "depends on what outcome we are comparing",
-          "meaning": "取决于我们比较的是哪种结果",
-          "example": "The answer depends on what outcome we are comparing."
+          "word": "healthier",
+          "meaning": "更健康的",
+          "example": "They are looking for healthier habits."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 58000,
-      "endMs": 63000,
-      "en": "Is organic food healthier?",
-      "zh": "有机食品更健康吗？",
-      "note": "healthier 是比较级；标题提出比较问题，并没有先给出答案。",
+      "startMs": 66680,
+      "endMs": 73660,
+      "en": "One idea associated with organic crops is that their natural cultivation is supposed to make them more nutritious and healthier.",
+      "zh": "关于有机作物有一种观点：它们的天然培育方式被认为会使它们更有营养、更健康。",
+      "note": "be supposed to 表被认为应该产生某效果；这里介绍观点而非事实承诺。",
       "vocabs": [
         {
-          "word": "Is organic food healthier?",
-          "meaning": "有机食品更健康吗？",
-          "example": "The first section asks, “Is organic food healthier?”"
+          "word": "cultivation",
+          "meaning": "栽培",
+          "example": "The study compares methods of cultivation."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 63000,
-      "endMs": 71000,
-      "en": "One common claim is that organic crops are more nutritious.",
-      "zh": "一种常见说法是，有机作物更有营养。",
-      "note": "claim 在此是待检验的说法；common 只说明流传广，不说明真假。",
+      "startMs": 74260,
+      "endMs": 78900,
+      "en": "Indeed, several studies found that organic foods contain more antioxidants.",
+      "zh": "确实，有几项研究发现有机食品含有更多抗氧化物质。",
+      "note": "several studies found 指视频引用的研究结果；含量与实际健康结果是不同问题。",
       "vocabs": [
         {
-          "word": "One common claim",
-          "meaning": "一种常见的说法",
-          "example": "One common claim is that the older route is shorter."
+          "word": "antioxidants",
+          "meaning": "抗氧化物质",
+          "example": "Many foods contain antioxidants."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 71000,
-      "endMs": 76000,
-      "en": "Some studies have found higher levels of certain plant compounds in some organic crops.",
-      "zh": "有些研究发现，部分有机作物中的某些植物化合物含量更高。",
-      "note": "level 在此指含量；两个 some 和 certain 一起限制了研究与发现的范围。",
+      "startMs": 79680,
+      "endMs": 82900,
+      "en": "Plants produce them as a sort of homemade pesticide.",
+      "zh": "植物制造这些物质，作为一种自制的防虫剂。",
+      "note": "a sort of 表一种类似的东西；homemade 是比喻植物自身合成的化合物。",
       "vocabs": [
         {
-          "word": "higher levels of certain plant compounds",
-          "meaning": "某些植物化合物的含量更高",
-          "example": "The analysis found higher levels of certain plant compounds in these samples."
+          "word": "homemade",
+          "meaning": "自制的",
+          "example": "She brought homemade bread."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 76000,
-      "endMs": 80000,
-      "en": "Plants make such compounds for many reasons, including responses to environmental conditions.",
-      "zh": "植物产生这些化合物的原因很多，其中包括对环境条件作出反应。",
-      "note": "response to 搭配介词 to；including 只引出原因之一。",
+      "startMs": 83640,
+      "endMs": 89160,
+      "en": "Organic plants seem to have to work a little harder, while regular plants have plenty of help from humans.",
+      "zh": "有机作物似乎不得不更努力一些，而常规作物则获得了大量人类帮助。",
+      "note": "seem to have to 表表面上的必要性；拟人化比较不是字面劳动。",
       "vocabs": [
         {
-          "word": "responses to environmental conditions",
-          "meaning": "对环境条件的反应",
-          "example": "The lecture examines plant responses to environmental conditions."
+          "word": "plenty of",
+          "meaning": "大量的",
+          "example": "There is plenty of time to prepare."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 80000,
-      "endMs": 83000,
-      "en": "Their amounts can vary with the crop variety, the growing conditions",
-      "zh": "这些化合物的含量，会因作物品种、生长条件",
-      "note": "vary with 指某项数值随条件不同而改变；后面还有并列条件。",
+      "startMs": 90420,
+      "endMs": 95920,
+      "en": "Antioxidants are believed to have some health benefits, although scientists are still on the fence about them in general.",
+      "zh": "人们认为抗氧化物质有某些健康益处，但总体而言，科学家对它们的看法仍未完全确定。",
+      "note": "be on the fence 表尚未决定或观点摇摆；保留当时研究语境。",
       "vocabs": [
         {
-          "word": "vary with the crop variety",
-          "meaning": "随作物品种而变",
-          "example": "The results can vary with the crop variety."
+          "word": "on the fence",
+          "meaning": "尚未决定",
+          "example": "I'm still on the fence about the proposal."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 83000,
-      "endMs": 89000,
-      "en": "and the time of harvest, as well as farming practices.",
-      "zh": "和收获时间而不同，也受到农业做法的影响。",
-      "note": "as well as 补充一项因素；它没有断言哪个因素的影响最大。",
+      "startMs": 96440,
+      "endMs": 103480,
+      "en": "We have no idea if and how exactly they help us, or how much produce you'd have to eat to absorb a certain amount.",
+      "zh": "我们并不清楚它们是否、以及究竟如何对我们有帮助，也不知道需要吃多少农产品才能吸收一定量。",
+      "note": "if and how 两个问题并列；这里是2019年视频对研究不确定性的描述。",
       "vocabs": [
         {
-          "word": "as well as farming practices",
-          "meaning": "也包括农业做法",
-          "example": "The survey considers local weather as well as farming practices."
+          "word": "absorb",
+          "meaning": "吸收",
+          "example": "The material can absorb water."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 89000,
-      "endMs": 96000,
-      "en": "Antioxidants can be important in a healthy diet, but the term covers many different substances.",
-      "zh": "抗氧化物质可能是健康饮食中的重要成分，但这个名称涵盖多种不同物质。",
-      "note": "cover 在这里指概念所包括的范围，不是物理覆盖。",
+      "startMs": 104320,
+      "endMs": 106820,
+      "en": "What about organic being more nutritious?",
+      "zh": "那么有机食品更有营养这一说法呢？",
+      "note": "what about 后接动名词短语，引出另一个讨论角度。",
       "vocabs": [
         {
-          "word": "the term covers many different substances",
-          "meaning": "这个词涵盖多种不同物质",
-          "example": "The term covers many different substances, not just one."
+          "word": "nutritious",
+          "meaning": "有营养的",
+          "example": "The recipe uses several nutritious ingredients."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 96000,
-      "endMs": 104000,
-      "en": "A higher level of a compound in the crop does not by itself prove a health benefit from eating it.",
-      "zh": "作物中某种化合物含量更高，单凭这一点，并不能证明吃它就会对健康有益。",
-      "note": "by itself 指只靠这一项证据；要区分检测出的成分与实际健康结果。",
+      "startMs": 108000,
+      "endMs": 109800,
+      "en": "Well, the evidence is mixed.",
+      "zh": "嗯，证据并不一致。",
+      "note": "mixed 指研究结果不完全相同。",
       "vocabs": [
         {
-          "word": "does not by itself prove",
-          "meaning": "单凭这一点并不能证明",
-          "example": "One measurement does not by itself prove the theory."
+          "word": "mixed",
+          "meaning": "有分歧的，混合的",
+          "example": "The test results were mixed."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 104000,
-      "endMs": 107000,
-      "en": "What about organic being more nutritious?",
-      "zh": "那有机食品更有营养这一说法呢？",
-      "note": "being 短语承接 What about，用来提出要评估的说法，不是把它说成结论。",
+      "startMs": 110480,
+      "endMs": 116780,
+      "en": "Some studies found that organic food can have slightly higher concentrations of vitamin C and omega-3 fatty acids,",
+      "zh": "有些研究发现有机食品中维生素C和欧米伽-3脂肪酸的浓度可能略高，",
+      "note": "can have 表可能；slightly 修饰 higher，说明幅度不大。",
       "vocabs": [
         {
-          "word": "organic being more nutritious",
-          "meaning": "有机食品更有营养的说法",
-          "example": "The class discussed the claim about organic being more nutritious."
+          "word": "concentrations",
+          "meaning": "浓度，含量",
+          "example": "The samples had different mineral concentrations."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 107000,
-      "endMs": 110000,
-      "en": "Well, the evidence is mixed.",
-      "zh": "证据并不一致。",
-      "note": "evidence 通常不可数；mixed 表研究结果有不同方向或强弱。",
+      "startMs": 117260,
+      "endMs": 120040,
+      "en": "while others did not find significant differences.",
+      "zh": "而其他研究并没有发现显著差异。",
+      "note": "while 引出结果对比；significant 在研究语境可能指统计显著性。",
       "vocabs": [
         {
-          "word": "the evidence is mixed",
-          "meaning": "证据并不一致",
-          "example": "The evidence is mixed on that question."
+          "word": "significant",
+          "meaning": "显著的",
+          "example": "There was no significant difference."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 110000,
-      "endMs": 117000,
-      "en": "Some studies report differences in particular nutrients, such as vitamin C in some crops or fatty acids in some animal products,",
-      "zh": "有些研究在个别营养素上发现差异，比如一些作物的维生素 C，或一些动物性产品中的脂肪酸。",
-      "note": "particular 表具体的个别项目；差异并不自动意味着所有营养素都较高。",
+      "startMs": 121200,
+      "endMs": 126600,
+      "en": "Overall, the mixed evidence suggests that there are only small differences in nutritional value.",
+      "zh": "总体而言，这些不一致的证据表明，两者的营养价值只有小幅差异。",
+      "note": "suggests 表证据支持某解释，并非绝对证明；这里是原视频总结。",
       "vocabs": [
         {
-          "word": "differences in particular nutrients",
-          "meaning": "某些特定营养素的差异",
-          "example": "The analysis reports differences in particular nutrients."
+          "word": "nutritional value",
+          "meaning": "营养价值",
+          "example": "The study examined nutritional value."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 117000,
-      "endMs": 121000,
-      "en": "while other studies find small or inconsistent differences.",
-      "zh": "另一些研究发现，差异很小，或者结果并不一致。",
-      "note": "inconsistent 指结果不稳定或不同研究互不一致；while 引出和前条的对照。",
+      "startMs": 127720,
+      "endMs": 133260,
+      "en": "So, from the science available so far, it doesn't look like organic food has significant health benefits.",
+      "zh": "因此，从截至当时已有的科学研究看，有机食品似乎没有显著的额外健康益处。",
+      "note": "so far 在原视频时间点为止；讨论的是有机与常规的额外优势。",
       "vocabs": [
         {
-          "word": "small or inconsistent differences",
-          "meaning": "很小或不一致的差异",
-          "example": "The two surveys found small or inconsistent differences."
+          "word": "so far",
+          "meaning": "迄今为止",
+          "example": "So far, the results look promising."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 121000,
-      "endMs": 127000,
-      "en": "The size and direction of those differences depend on the food and the study.",
-      "zh": "这些差异有多大、朝哪个方向变化，要看具体食品和研究。",
-      "note": "size 指差异的幅度；direction 指谁高谁低，不是空间方位。",
+      "startMs": 134040,
+      "endMs": 140140,
+      "en": "What we do know is that eating fruit and veggies in general is good for you, and most of us don't do that enough.",
+      "zh": "我们确实知道的是，总体而言吃水果和蔬菜对人有益，而我们大多数人吃得不够。",
+      "note": "do know 以助动词加强肯定；veggies 为 vegetables 的口语形式。",
       "vocabs": [
         {
-          "word": "The size and direction",
-          "meaning": "大小与方向",
-          "example": "The size and direction of the change varied across the samples."
+          "word": "veggies",
+          "meaning": "蔬菜",
+          "example": "She added more veggies to the soup."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 127000,
-      "endMs": 134000,
-      "en": "Overall, the evidence does not establish a broad health advantage from an organic label alone.",
-      "zh": "总体而言，现有证据并不能证明，单凭有机标签就有普遍的健康优势。",
-      "note": "alone 限定证据所依据的单个标志；这不是对每项健康结局下相同判断。",
+      "startMs": 140900,
+      "endMs": 145280,
+      "en": "Eating veggies is more important for your health than how they were produced.",
+      "zh": "对健康而言，吃蔬菜比它们是如何生产的更重要。",
+      "note": "比较级 more important than 对比摄入与生产方式；此处保留原作者概述。",
       "vocabs": [
         {
-          "word": "from an organic label alone",
-          "meaning": "仅凭有机标签",
-          "example": "You cannot judge every feature from an organic label alone."
+          "word": "more important",
+          "meaning": "更重要的",
+          "example": "Accuracy is more important than speed."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 134000,
-      "endMs": 141000,
-      "en": "Fruit and vegetables can be valuable parts of a varied diet regardless of how they are labelled.",
-      "zh": "无论标签怎么标，水果和蔬菜都可以是多样化饮食中有价值的一部分。",
-      "note": "regardless of 表不受该条件影响；labelled 是英式拼法。",
+      "startMs": 146520,
+      "endMs": 148980,
+      "en": "Is organic food more natural?",
+      "zh": "有机食品更天然吗？",
+      "note": "natural 在日常语境含义宽泛，不能直接等同于安全。",
       "vocabs": [
         {
-          "word": "regardless of how they are labelled",
-          "meaning": "不论它们怎样标示",
-          "example": "The archive stores the photos regardless of how they are labelled."
+          "word": "natural",
+          "meaning": "天然的",
+          "example": "The product uses natural fibers."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 141000,
-      "endMs": 147000,
-      "en": "The overall eating pattern tells us more about nutrition than a single production label.",
-      "zh": "要了解营养，整体的饮食模式比某一个生产标签更能说明问题。",
-      "note": "single 强调只有一项信息；production 限定这是对生产方式的描述。",
+      "startMs": 150320,
+      "endMs": 157680,
+      "en": "People don't only buy organic to get extra vitamins, but to avoid something toxic: artificial pesticides and fertilizers.",
+      "zh": "人们购买有机食品不仅是为了获取额外维生素，也是为了避开有毒的东西：人工农药和肥料。",
+      "note": "not only...but... 说明消费者的两种动机；并非断定全部人工物质危险。",
       "vocabs": [
         {
-          "word": "a single production label",
-          "meaning": "单一的生产方式标签",
-          "example": "The team avoided drawing conclusions from a single production label."
+          "word": "artificial",
+          "meaning": "人工的",
+          "example": "They compared natural and artificial materials."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 147000,
-      "endMs": 150000,
-      "en": "Is organic food more natural?",
-      "zh": "有机食品更天然吗？",
-      "note": "more natural 没有在本条给出衡量标准；问句是下一节的话题。",
+      "startMs": 158840,
+      "endMs": 164700,
+      "en": "And indeed, several studies show that there actually is less pesticide residue on organic produce.",
+      "zh": "确实，有几项研究显示有机农产品上的农药残留确实更少。",
+      "note": "residue 指使用产品后留下的物质痕迹；原片概述相关研究。",
       "vocabs": [
         {
-          "word": "Is organic food more natural?",
-          "meaning": "有机食品更天然吗？",
-          "example": "The next section asks, “Is organic food more natural?”"
+          "word": "pesticide residue",
+          "meaning": "农药残留",
+          "example": "The laboratory measures pesticide residue."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 150000,
-      "endMs": 155000,
-      "en": "Some people choose organic because they are concerned about pesticide residues.",
-      "zh": "有些人选择有机食品，是因为担心农药残留。",
-      "note": "be concerned about 后接所担忧的对象；这里说明选择动机，并不等于有机就没有农药残留。",
+      "startMs": 165440,
+      "endMs": 167160,
+      "en": "But here's where things get complicated.",
+      "zh": "但是，事情从这里开始变得复杂了。",
+      "note": "here's where 引出需要区分的细节。",
       "vocabs": [
         {
-          "word": "concerned about pesticide residues",
-          "meaning": "担心农药残留",
-          "example": "The survey asked why some shoppers were concerned about pesticide residues."
+          "word": "complicated",
+          "meaning": "复杂的",
+          "example": "The explanation became complicated."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 155000,
-      "endMs": 160679,
-      "en": "Some studies detect fewer residues from certain pesticides on organic produce.",
-      "zh": "有些研究在有机农产品上较少检出某些农药的残留。",
-      "note": "detect 指检测到；fewer 用在可数复数前，这里不等于没有残留。",
+      "startMs": 168360,
+      "endMs": 171120,
+      "en": "Less pesticide does not mean none at all.",
+      "zh": "农药较少不意味着完全没有。",
+      "note": "none at all 强调完全为零；less 表相对减少。",
       "vocabs": [
         {
-          "word": "detect fewer residues",
-          "meaning": "检出的残留更少",
-          "example": "The team expected to detect fewer residues in the second set of samples."
+          "word": "none at all",
+          "meaning": "完全没有",
+          "example": "I expected some delay, but there was none at all."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 160679,
-      "endMs": 166000,
-      "en": "But the patterns differ by food and by which substances were tested.",
-      "zh": "但具体情况因食品和所检测的物质而异。",
-      "note": "differ by 引出结果有所不同的维度；后面还有一项并列条件。",
+      "startMs": 171540,
+      "endMs": 177200,
+      "en": "While pesticides are supposed to be a last resort in organic farming, they're not forbidden.",
+      "zh": "虽然农药在有机农业中理应是最后的手段，但它们并非完全被禁止。",
+      "note": "last resort 指其他可行办法不足后的最后选项；具体限制因认证规范而异。",
       "vocabs": [
         {
-          "word": "differ by food",
-          "meaning": "因食品而异",
-          "example": "The categories differ by food in the reference table."
+          "word": "last resort",
+          "meaning": "最后的手段",
+          "example": "Replacing the entire device is a last resort."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 166000,
-      "endMs": 172120,
-      "en": "A lower chance of detecting a residue is not the same as having no residue.",
-      "zh": "检出残留的可能性较低，并不等于没有残留。",
-      "note": "用于明确区分两个容易被误当成一回事的说法。",
+      "startMs": 178180,
+      "endMs": 184700,
+      "en": "Most organic pesticides are natural toxins like vegetable oils, hot ash soap, sulfur or copper sulfates,",
+      "zh": "多数有机农药是天然来源的有毒物质，例如植物油、灰碱皂、硫或硫酸铜类物质，",
+      "note": "原片列举名称以说明天然不等于无毒；此处不涉及使用方法。",
       "vocabs": [
         {
-          "word": "is not the same as",
-          "meaning": "并不等于……",
-          "example": "A lower price is not the same as better value."
+          "word": "toxins",
+          "meaning": "有毒物质",
+          "example": "Some organisms produce toxins."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 172120,
-      "endMs": 176719,
-      "en": "Organic rules can restrict which products are used and when they can be applied,",
-      "zh": "有机生产规则可以限制允许使用的产品和使用时间，",
-      "note": "which 引导间接疑问，采用陈述语序；restrict 表示设限，不等于一律禁止。",
+      "startMs": 185220,
+      "endMs": 187460,
+      "en": "but there are synthetic substances as well.",
+      "zh": "但也存在合成物质。",
+      "note": "as well 表也；说明视频所述分类并非完全天然与合成二分。",
       "vocabs": [
         {
-          "word": "restrict which products are used",
-          "meaning": "限制使用哪些产品",
-          "example": "The venue rules restrict which products are used during cleaning."
+          "word": "as well",
+          "meaning": "也",
+          "example": "The report covers costs as well."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 176719,
-      "endMs": 181679,
-      "en": "but do not ban all pesticides.",
-      "zh": "但并没有禁用所有农药。",
-      "note": "not all 是部分否定，意思是没有全部禁止，而非所有都允许。",
+      "startMs": 188020,
+      "endMs": 193260,
+      "en": "What's the difference between organic and regular pesticides? Not a lot, actually.",
+      "zh": "有机农药与常规农药之间有什么区别？实际上并没有多少。",
+      "note": "what's the difference between... 是询问差别；not a lot 是省略回答。",
       "vocabs": [
         {
-          "word": "do not ban all pesticides",
-          "meaning": "并不禁用所有农药",
-          "example": "The article explains why some standards do not ban all pesticides."
+          "word": "difference",
+          "meaning": "区别",
+          "example": "What is the difference between the two terms?"
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 182399,
-      "endMs": 186960,
-      "en": "Some allowed substances are naturally derived, and some are synthetic.",
-      "zh": "获准使用的物质，有的来源于天然材料，有的则是人工合成的。",
-      "note": "派生自天然来源与是否有危险，是两个不同的问题。",
+      "startMs": 194100,
+      "endMs": 198000,
+      "en": "Organic pesticides are not necessarily safer than conventional ones.",
+      "zh": "有机农药不一定比常规农药更安全。",
+      "note": "not necessarily 表不能从一个属性必然推出另一个属性。",
       "vocabs": [
         {
-          "word": "are naturally derived",
-          "meaning": "来源于天然材料",
-          "example": "The glossary explains what it means when ingredients are naturally derived."
+          "word": "not necessarily",
+          "meaning": "不一定",
+          "example": "More expensive is not necessarily better."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 186960,
-      "endMs": 192840,
-      "en": "Whether a substance is authorised for organic farming is a question about the production standard.",
-      "zh": "一种物质能不能用于有机农业，要看生产标准怎么规定。",
-      "note": "这里是规定生产如何进行的标准，不能把许可状态与安全性直接画等号。",
+      "startMs": 198620,
+      "endMs": 204000,
+      "en": "Toxic is toxic, no matter if the substance is manufactured or derived from nature.",
+      "zh": "有毒就是有毒，无论这种物质是制造出来的，还是来源于自然。",
+      "note": "no matter if 表无论；derived from 指源自。",
       "vocabs": [
         {
-          "word": "the production standard",
-          "meaning": "生产标准",
-          "example": "The cooperative keeps a copy of the production standard."
+          "word": "derived from",
+          "meaning": "来源于",
+          "example": "The word is derived from Latin."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 192840,
-      "endMs": 197600,
-      "en": "It is not the same as saying the substance is always safer.",
-      "zh": "获准使用，并不等于这种物质总是更安全。",
-      "note": "always 加入了无例外的含义；前面的否定表示不能作这样的绝对推论。",
+      "startMs": 204360,
+      "endMs": 208840,
+      "en": "In fact, in the case of copper sulfate, often used on organic apples,",
+      "zh": "事实上，以常用于有机苹果的硫酸铜为例，",
+      "note": "in the case of 表以具体案例说明；此处仅保留原片例子。",
       "vocabs": [
         {
-          "word": "the substance is always safer",
-          "meaning": "这种物质总是更安全",
-          "example": "The label does not prove that the substance is always safer."
+          "word": "in the case of",
+          "meaning": "就……而言，以……为例",
+          "example": "In the case of this study, the sample was small."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 197600,
-      "endMs": 203399,
-      "en": "A naturally derived substance can pose a hazard, just as a synthetic one can.",
-      "zh": "天然来源的物质和合成物质一样，也可能本身具有危害性。",
-      "note": "hazard 指能造成伤害的属性；risk 则还要看接触情况。",
+      "startMs": 209380,
+      "endMs": 213000,
+      "en": "the organic pesticide of choice is actually more harmful to humans.",
+      "zh": "这种常选用的有机农药实际上对人体更有害。",
+      "note": "of choice 表常选用的、首选的；危害比较与具体暴露条件有关，视频为特定例子。",
       "vocabs": [
         {
-          "word": "can pose a hazard",
-          "meaning": "可能有危害性",
-          "example": "Loose paving stones can pose a hazard."
+          "word": "of choice",
+          "meaning": "首选的",
+          "example": "The method of choice depends on the task."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 203399,
-      "endMs": 208480,
-      "en": "Health risk depends on the particular substance, the dose",
-      "zh": "健康风险取决于具体是什么物质、接触剂量有多大，",
-      "note": "particular 在这里是特指某一个；具体结果不能只看天然或合成的标签。",
+      "startMs": 213880,
+      "endMs": 220900,
+      "en": "The toxicity of any substance depends on its concentration and your exposure to it, not if it's natural or not.",
+      "zh": "任何物质的毒性都取决于其浓度以及你对它的暴露程度，而不是它是否天然。",
+      "note": "depends on 引出判断因素；exposure 表接触、暴露。",
       "vocabs": [
         {
-          "word": "the particular substance",
-          "meaning": "具体是哪一种物质",
-          "example": "The report identifies the particular substance discussed in each row."
+          "word": "toxicity",
+          "meaning": "毒性",
+          "example": "The study evaluates the material's toxicity."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 208480,
-      "endMs": 213960,
-      "en": "and how someone is exposed.",
-      "zh": "以及是怎样接触到它的。",
-      "note": "how 引导间接问句，采用陈述语序；exposure 不等于必然发生伤害。",
+      "startMs": 221640,
+      "endMs": 227880,
+      "en": "There are few recent studies about how our current level of pesticide exposure affects our long-term health.",
+      "zh": "关于当时的农药暴露水平如何影响长期健康，近年的研究还比较少。",
+      "note": "few 表少数；recent/current 以视频2019年发表时的背景为准。",
       "vocabs": [
         {
-          "word": "how someone is exposed",
-          "meaning": "某个人是怎样接触到它的",
-          "example": "The training material discusses how someone is exposed to loud noise."
+          "word": "long-term",
+          "meaning": "长期的",
+          "example": "The team studied long-term outcomes."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 213960,
-      "endMs": 218720,
-      "en": "A trace residue on food is not the same kind of exposure as handling a concentrated product.",
-      "zh": "食品上的微量残留，和接触浓缩产品，不是同一种暴露情形。",
-      "note": "trace 在名词前表示量极少；区别在于暴露情形，不用此句判断任何个案安全。",
+      "startMs": 228260,
+      "endMs": 234500,
+      "en": "A 2018 study from France associated never eating organic food with a higher risk of certain cancers.",
+      "zh": "法国2018年的一项研究将从不食用有机食品与某些癌症的较高风险联系起来。",
+      "note": "associate A with B 表发现关联，不自动证明因果。",
       "vocabs": [
         {
-          "word": "A trace residue on food",
-          "meaning": "食物上的微量残留",
-          "example": "A trace residue on food is discussed in a separate section."
+          "word": "associated",
+          "meaning": "联系，关联",
+          "example": "The study associated sleep with performance."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 218720,
-      "endMs": 224000,
-      "en": "Researchers have investigated links between food choices and health outcomes over time.",
-      "zh": "研究者一直在考察，食物选择和长期健康结局之间有没有联系。",
-      "note": "link 表示关联；outcome 是研究观察的结果，不说明它一定由食物造成。",
+      "startMs": 235400,
+      "endMs": 237680,
+      "en": "The study was criticized a lot, though.",
+      "zh": "但这项研究也受到了很多批评。",
+      "note": "though 句尾转折；was criticized 为被动。",
       "vocabs": [
         {
-          "word": "links between food choices and health outcomes",
-          "meaning": "食物选择与健康结局之间的联系",
-          "example": "The review looks at links between food choices and health outcomes."
+          "word": "criticized",
+          "meaning": "受到批评",
+          "example": "The method was criticized for its limitations."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 224000,
-      "endMs": 229480,
-      "en": "A French study published in 2018",
-      "zh": "一项发表于2018年的法国研究，",
-      "note": "过去分词短语修饰 study；in 引出发表年份而非研究对象的出生年份。",
+      "startMs": 238760,
+      "endMs": 245060,
+      "en": "The participants reported their dietary habits themselves, while no actual tests of pesticide levels in their bodies were done.",
+      "zh": "参与者自行报告饮食习惯，而研究没有实际检测他们体内的农药水平。",
+      "note": "themselves 强调自我报告；while 对比缺少的直接测量。",
       "vocabs": [
         {
-          "word": "published in 2018",
-          "meaning": "发表于2018年",
-          "example": "The article published in 2018 is still in the archive."
+          "word": "dietary habits",
+          "meaning": "饮食习惯",
+          "example": "The survey asked about dietary habits."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 229480,
-      "endMs": 233159,
-      "en": "reported an association between more frequent organic food consumption and lower incidence of some cancers.",
-      "zh": "报告说，更常吃有机食品的人，某些癌症的发病率较低。",
-      "note": "reported 说明是研究中的发现；association 不等于已经证明有因果关系。",
+      "startMs": 246200,
+      "endMs": 251760,
+      "en": "Complicating things even more, a Danish study from 2018 found that the danger from pesticides for an adult",
+      "zh": "使事情更加复杂的是，丹麦2018年的一项研究发现，农药对成年人的风险",
+      "note": "complicating... 分词结构引出额外复杂性；句子继续到下一条比较。",
       "vocabs": [
         {
-          "word": "reported an association",
-          "meaning": "报告观察到关联",
-          "example": "The paper reported an association between two survey responses."
+          "word": "complicating",
+          "meaning": "使复杂化",
+          "example": "A new variable is complicating the analysis."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 233159,
-      "endMs": 239439,
-      "en": "That observational result did not establish that buying organic prevented cancer.",
-      "zh": "这项观察性研究还不能说明，买有机食品就能预防癌症。",
-      "note": "establish that 比简单的 suggest 更强；否定它表示证据还不足以得出该结论。",
+      "startMs": 251760,
+      "endMs": 254680,
+      "en": "was similar to drinking a glass of wine every three months.",
+      "zh": "与每三个月喝一杯葡萄酒的风险相近。",
+      "note": "similar to 表相近；这是原视频转述特定研究中的比较，不是饮酒或暴露建议。",
       "vocabs": [
         {
-          "word": "did not establish that",
-          "meaning": "并未确立……",
-          "example": "The records did not establish that the two events were connected."
+          "word": "similar to",
+          "meaning": "与……相似",
+          "example": "The pattern is similar to the earlier result."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 239439,
-      "endMs": 243039,
-      "en": "Participants reported what they ate, and people in the groups could differ in other ways.",
-      "zh": "参与者自行报告饮食，而各组人还可能有其他方面的区别。",
-      "note": "in other ways 引出所谈变量之外的不同，可能影响组间比较。",
+      "startMs": 255160,
+      "endMs": 258980,
+      "en": "The pesticides on your vegetables are nothing to lose sleep over.",
+      "zh": "蔬菜上的农药并不是什么值得让你彻夜担忧的事情。",
+      "note": "lose sleep over 是因……忧虑而失眠；这是作者当时的概括性评论。",
       "vocabs": [
         {
-          "word": "could differ in other ways",
-          "meaning": "还可能在其他方面有差异",
-          "example": "The groups looked similar at first but could differ in other ways."
+          "word": "lose sleep over",
+          "meaning": "为……焦虑失眠",
+          "example": "She refused to lose sleep over a minor delay."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 243039,
-      "endMs": 247799,
-      "en": "The study did not directly measure every individual’s pesticide exposure.",
-      "zh": "研究也没有直接测量每位参与者接触农药的情况。",
-      "note": "directly 区分直接检测与依靠报告或其他间接信息。",
+      "startMs": 259780,
+      "endMs": 263840,
+      "en": "Despite this, we should continue to demand strict standards for our food.",
+      "zh": "尽管如此，我们仍应继续要求严格的食品标准。",
+      "note": "despite 表让步；demand 指要求坚持标准。",
       "vocabs": [
         {
-          "word": "did not directly measure",
-          "meaning": "没有直接测量",
-          "example": "The first test did not directly measure the noise level."
+          "word": "strict standards",
+          "meaning": "严格标准",
+          "example": "The laboratory follows strict standards."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 247799,
-      "endMs": 251439,
-      "en": "Some risk assessments use measured residues and estimates of food consumption.",
-      "zh": "有些风险评估会结合检出的残留量与对食物摄入量的估算。",
-      "note": "estimate 表示非逐项精确测量的估算；of 引出被估算的量。",
+      "startMs": 264500,
+      "endMs": 269780,
+      "en": "All pesticides are regulated and tested very strictly in the EU and the US.",
+      "zh": "在欧盟和美国，所有农药都受到非常严格的监管和检测。",
+      "note": "regulated 是被动；这句话保留视频发表时的概括，不是现行法规清单。",
       "vocabs": [
         {
-          "word": "estimates of food consumption",
-          "meaning": "对食物摄入量的估计",
-          "example": "The chart includes estimates of food consumption for several groups."
+          "word": "regulated",
+          "meaning": "受监管的",
+          "example": "The industry is regulated by law."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 251439,
-      "endMs": 255759,
-      "en": "Results depend on which foods and substances were studied and on the assumptions used.",
-      "zh": "结果取决于研究了哪些食物和物质，也取决于采用了哪些假设。",
-      "note": "used 是过去分词，放在 assumptions 后修饰它。",
+      "startMs": 270380,
+      "endMs": 274000,
+      "en": "Every year, thousands of food samples are screened for pesticides.",
+      "zh": "每年都会有数千份食品样本接受农药筛查。",
+      "note": "screen for 指筛查是否存在目标物质；是检测术语。",
       "vocabs": [
         {
-          "word": "the assumptions used",
-          "meaning": "采用的假设",
-          "example": "The appendix lists the assumptions used."
+          "word": "screened",
+          "meaning": "接受筛查的",
+          "example": "The samples were screened for contaminants."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 255759,
-      "endMs": 260439,
-      "en": "They should not be turned into a blanket promise that every pesticide exposure is harmless.",
-      "zh": "不能把这些结果变成“任何农药暴露都无害”这样的保证。",
-      "note": "blanket 作定语表示覆盖所有情况，不留个别差异。",
+      "startMs": 274940,
+      "endMs": 279920,
+      "en": "The majority of samples have no residues or just a fraction of the tolerance level.",
+      "zh": "大多数样本没有农药残留，或者只有允许限量的一小部分。",
+      "note": "a fraction of 表很小一部分；tolerance level 指允许的限值。",
       "vocabs": [
         {
-          "word": "a blanket promise",
-          "meaning": "一概而论的承诺",
-          "example": "The notice avoids making a blanket promise about delivery times."
+          "word": "tolerance level",
+          "meaning": "允许限量",
+          "example": "The measurement was below the tolerance level."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 260480,
-      "endMs": 264840,
-      "en": "Food safety standards and monitoring matter for all types of farming.",
-      "zh": "不论采用哪种农业生产方式，食品安全标准和监测都很重要。",
-      "note": "all types of 表示不同生产方式都包括在内，不表示各地采用相同规定。",
+      "startMs": 280840,
+      "endMs": 285260,
+      "en": "Right now, contamination from bacteria and fungi is much more dangerous,",
+      "zh": "在当时，细菌和真菌造成的污染更为危险，",
+      "note": "right now 指原视频时点；不同食品具体风险不宜用一句话概括。",
       "vocabs": [
         {
-          "word": "for all types of farming",
-          "meaning": "对所有类型的农业都……",
-          "example": "The guide explains why recordkeeping matters for all types of farming."
+          "word": "contamination",
+          "meaning": "污染",
+          "example": "Proper handling reduces contamination."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 264840,
-      "endMs": 269679,
-      "en": "The EU and the United States set residue limits for many pesticides and conduct monitoring.",
-      "zh": "欧盟和美国都给许多农药设定了残留限量，并开展监测。",
-      "note": "set 在这里表示设定标准；limit 指相应统计对象的最高允许量，不是零残留。",
+      "startMs": 285760,
+      "endMs": 290160,
+      "en": "and on this front, the risk is the same, be it organic or regular food.",
+      "zh": "在这一方面，无论有机还是常规食品，风险都一样。",
+      "note": "be it A or B 是让步结构；on this front 表在这一方面。",
       "vocabs": [
         {
-          "word": "set residue limits",
-          "meaning": "设定残留限量",
-          "example": "The policy chapter discusses why authorities set residue limits."
+          "word": "on this front",
+          "meaning": "在这一方面",
+          "example": "Progress on this front has been slow."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 269679,
-      "endMs": 275039,
-      "en": "Monitoring programmes regularly collect and test food samples.",
-      "zh": "监测项目会定期收集并检测食物样本。",
-      "note": "regularly 同时修饰 collect 和 test，强调这不是一次性安排。",
+      "startMs": 291320,
+      "endMs": 294080,
+      "en": "Is organic food better for the environment?",
+      "zh": "有机食品对环境更好吗？",
+      "note": "新章节引出环境指标，而非单独评价营养。",
       "vocabs": [
         {
-          "word": "regularly collect and test food samples",
-          "meaning": "定期采集并检测食品样本",
-          "example": "The report says the programmes regularly collect and test food samples."
+          "word": "environment",
+          "meaning": "环境",
+          "example": "The study considers the environment."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 275039,
-      "endMs": 279560,
-      "en": "Detecting a residue does not necessarily mean the applicable legal limit has been exceeded.",
-      "zh": "检出残留，并不一定表示超出了适用的法定限量。",
-      "note": "applicable 指对眼前对象有效的规定；是否检出与是否超标是不同问题。",
+      "startMs": 295120,
+      "endMs": 302680,
+      "en": "In 2017, a meta-analysis looked at organic farming in detail and analyzed organic and regular foods",
+      "zh": "2017年，一项荟萃分析详细考察了有机农业，分析了有机与常规食品，",
+      "note": "meta-analysis 指综合多项研究的统计分析；时间限定研究背景。",
       "vocabs": [
         {
-          "word": "the applicable legal limit",
-          "meaning": "适用的法定限量",
-          "example": "The chart marks the applicable legal limit separately."
+          "word": "meta-analysis",
+          "meaning": "荟萃分析",
+          "example": "A meta-analysis combines results from multiple studies."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 279560,
-      "endMs": 284800,
-      "en": "Microbial contamination is another important source of foodborne illness,",
-      "zh": "微生物污染也是食源性疾病的重要来源，",
-      "note": "microbial 是形容词，说明污染与微生物有关；这里只讲风险类别。",
+      "startMs": 302680,
+      "endMs": 310000,
+      "en": "from over 700 production sources and their impact on categories like greenhouse gas emissions, energy consumption and land needs.",
+      "zh": "涉及七百多个生产来源，以及它们在温室气体排放、能源消耗和土地需求等方面的影响。",
+      "note": "categories like 引出指标举例；数字保留原片。",
       "vocabs": [
         {
-          "word": "Microbial contamination",
-          "meaning": "微生物污染",
-          "example": "Microbial contamination is discussed in a separate chapter."
+          "word": "greenhouse gas emissions",
+          "meaning": "温室气体排放",
+          "example": "The report compares greenhouse gas emissions."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 284800,
-      "endMs": 289199,
-      "en": "and organic certification does not make food immune to it.",
-      "zh": "而有机认证并不能让食品免于这种污染。",
-      "note": "make 加宾语和形容词表示造成某种状态；it 回指微生物污染。",
+      "startMs": 311000,
+      "endMs": 314460,
+      "en": "The result? No production method is clearly better for the environment.",
+      "zh": "结果呢？没有一种生产方式明显对环境更好。",
+      "note": "clearly 表优势明显；这指所引研究的综合结果，并非所有情况下都相同。",
       "vocabs": [
         {
-          "word": "does not make food immune to it",
-          "meaning": "不会让食品免于这种情况",
-          "example": "The article notes that changing the label does not make food immune to it."
+          "word": "production method",
+          "meaning": "生产方式",
+          "example": "Each production method has trade-offs."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 289319,
-      "endMs": 297399,
-      "en": "What about the environment? A wide-ranging analysis published in 2017",
-      "zh": "那环境影响呢？2017年发表的一项覆盖面较广的分析，",
-      "note": "wide-ranging 描述包含的范围广；这里用年份标出所引用的历史分析。",
+      "startMs": 315780,
+      "endMs": 321100,
+      "en": "Organic systems use less energy than conventional ones, but have similar greenhouse gas emissions.",
+      "zh": "有机生产系统比常规系统消耗更少能源，但温室气体排放相近。",
+      "note": "ones 代指 systems；but 表指标之间的权衡。",
       "vocabs": [
         {
-          "word": "A wide-ranging analysis",
-          "meaning": "一项覆盖面广的分析",
-          "example": "A wide-ranging analysis looked at several transport options."
+          "word": "conventional",
+          "meaning": "常规的",
+          "example": "The study compares conventional and newer methods."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 297399,
-      "endMs": 301879,
-      "en": "compared environmental impacts across different kinds of food and production systems,",
-      "zh": "对比了不同食物和生产体系的环境影响，",
-      "note": "impacts 用复数，因为环境影响可以分成多个指标，而不是一个数值。",
+      "startMs": 321100,
+      "endMs": 327460,
+      "en": "Organic farms use less pesticide but need much more land to produce the same amount of crop.",
+      "zh": "有机农场使用较少农药，但需要更多土地才能生产同等数量的作物。",
+      "note": "same amount 表比较所用的相同产出基准；具体结果依作物与地区变化。",
       "vocabs": [
         {
-          "word": "environmental impacts",
-          "meaning": "环境影响",
-          "example": "The report compares environmental impacts across regions."
+          "word": "same amount",
+          "meaning": "相同数量",
+          "example": "Both systems produced the same amount of food."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 301879,
-      "endMs": 305639,
-      "en": "including organic and conventional production,",
-      "zh": "包括有机生产与常规生产，",
-      "note": "并列的是生产体系；conventional 意为通常采用，不自带好坏评价。",
+      "startMs": 328220,
+      "endMs": 332900,
+      "en": "These mixed results were also confirmed by a report from the Swedish Food Agency.",
+      "zh": "这些不同指标上的混合结果也得到了瑞典食品局一份报告的印证。",
+      "note": "confirmed by 是被动结构；指视频所引报告。",
       "vocabs": [
         {
-          "word": "organic and conventional production",
-          "meaning": "有机生产和常规生产",
-          "example": "The exhibit compares organic and conventional production."
+          "word": "confirmed",
+          "meaning": "证实，印证",
+          "example": "The finding was confirmed by another study."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 305639,
-      "endMs": 309560,
-      "en": "looking at outcomes such as greenhouse gas emissions, energy use",
-      "zh": "考察了温室气体排放、能源使用等指标，",
-      "note": "such as 引出具体例子，不表示完整清单；outcomes 在这里可译为所考察的指标。",
+      "startMs": 333840,
+      "endMs": 336620,
+      "en": "Organic and regular were equal in most regards.",
+      "zh": "有机与常规生产方式在大多数方面相当。",
+      "note": "in most regards 表在多数比较方面，而不是所有方面。",
       "vocabs": [
         {
-          "word": "outcomes such as greenhouse gas emissions",
-          "meaning": "温室气体排放等指标",
-          "example": "The study tracked outcomes such as greenhouse gas emissions."
+          "word": "in most regards",
+          "meaning": "在多数方面",
+          "example": "The two designs are similar in most regards."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 309560,
-      "endMs": 309959,
-      "en": "and land use.",
-      "zh": "也包括土地利用。",
-      "note": "land 作定语，说明如何利用土地；and 与上一条所列指标并列。",
+      "startMs": 337580,
+      "endMs": 341480,
+      "en": "The biggest difference was land use, and here conventional farming clearly won,",
+      "zh": "最大的差异是土地使用，在这一项上常规农业明显占优，",
+      "note": "land use 指土地占用或使用；won 是指标表现占优的比喻。",
       "vocabs": [
         {
           "word": "land use",
-          "meaning": "土地利用",
-          "example": "The diagram compares land use around three towns."
+          "meaning": "土地使用",
+          "example": "The planners assessed land use."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 310000,
-      "endMs": 315000,
-      "en": "Its results show why a single environmental ranking is difficult.",
-      "zh": "研究结果说明，为什么很难给环境表现排出一个放之四海而皆准的顺序。",
-      "note": "single 在这里指能适用于所有对象的同一个排名；比较结果随指标和产品而变。",
+      "startMs": 342180,
+      "endMs": 346100,
+      "en": "and ecotoxicity, where organic farming has a clear advantage.",
+      "zh": "还有生态毒性，有机农业在这一项上具有明显优势。",
+      "note": "ecotoxicity 指对生态系统的毒害影响；where 对应评估项目。",
       "vocabs": [
         {
-          "word": "a single environmental ranking",
-          "meaning": "一种统一的环境表现排名",
-          "example": "The report did not give the projects a single environmental ranking."
+          "word": "ecotoxicity",
+          "meaning": "生态毒性",
+          "example": "The assessment includes ecotoxicity."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 315000,
-      "endMs": 321000,
-      "en": "Organic systems used less energy for some products, while greenhouse gas results depended on what was produced and how.",
-      "zh": "一些产品采用有机方式生产时耗能较少，但温室气体排放结果取决于种的是什么、又是怎么种的。",
-      "note": "how 后省略重复的 it was produced；while 对照能耗与排放这两个指标，二者不是一回事。",
+      "startMs": 346840,
+      "endMs": 354380,
+      "en": "So according to these results, conventional farming actually has a little bit less impact on the environment compared to organic.",
+      "zh": "所以根据这些研究结果，与有机农业相比，常规农业实际上对环境的影响略小。",
+      "note": "according to 限定结论来源；a little bit less 强调差异不大。",
       "vocabs": [
         {
-          "word": "depended on what was produced and how",
-          "meaning": "取决于生产了什么，以及如何生产",
-          "example": "The cost depended on what was produced and how."
+          "word": "compared to",
+          "meaning": "与……相比",
+          "example": "Energy use is lower compared to the previous model."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 321000,
-      "endMs": 328000,
-      "en": "Lower average yields can mean more land is needed for the same output, although yield gaps vary.",
-      "zh": "平均产量较低，可能意味着收获同样多的产品要用更多土地，不过产量差距各不相同。",
-      "note": "for 在这里说明比较双方达到同等产出；不能把每公顷产量与每公斤耗地量混为一谈。",
+      "startMs": 355140,
+      "endMs": 360820,
+      "en": "The bottom line is, organic food isn't superior to regular produce as far as we know.",
+      "zh": "总的结论是，据当时所知，有机食品并不优于常规农产品。",
+      "note": "bottom line 表核心结论；as far as we know 限定认知范围。",
       "vocabs": [
         {
-          "word": "for the same output",
-          "meaning": "为了取得相同的产出",
-          "example": "The second machine needs less power for the same output."
+          "word": "superior to",
+          "meaning": "优于",
+          "example": "The newer model is not necessarily superior to the older one."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 328000,
-      "endMs": 333000,
-      "en": "Other reviews have also reported trade-offs rather than a universal result.",
-      "zh": "其他综述也发现了各有取舍的情况，而不是一个普遍成立的结果。",
-      "note": "trade-off 指某方面改进可能和另一方面代价并存；rather than 用来明确对照。",
+      "startMs": 361760,
+      "endMs": 364960,
+      "en": "But organic agriculture also has an impact at a broader level.",
+      "zh": "但有机农业在更广泛的层面上也有影响。",
+      "note": "at a broader level 引入供应链和市场背景。",
       "vocabs": [
         {
-          "word": "trade-offs rather than a universal result",
-          "meaning": "需要权衡的结果，而不是普遍定论",
-          "example": "The reviews showed trade-offs rather than a universal result."
+          "word": "broader",
+          "meaning": "更广泛的",
+          "example": "Consider the broader impact of the decision."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 333000,
-      "endMs": 337000,
-      "en": "It matters whether impacts are measured per hectare or per kilogram of food.",
-      "zh": "要看按什么单位比较影响：每公顷土地，还是每公斤食物。",
-      "note": "per 引出计算的分母；同一种方法按土地算和按食物产量算，比较排序可能不同。",
+      "startMs": 365620,
+      "endMs": 372780,
+      "en": "Demand is rising constantly, and the struggle to supply the market can lead to production methods that are less sustainable in other ways.",
+      "zh": "需求持续上升，而满足市场供应的压力可能导致在其他方面不那么可持续的生产方式。",
+      "note": "lead to 表导致；can 表可能；sustainable 指可持续。",
       "vocabs": [
         {
-          "word": "per hectare or per kilogram of food",
-          "meaning": "每公顷土地或每公斤食物",
-          "example": "The chart lets readers compare results per hectare or per kilogram of food."
+          "word": "sustainable",
+          "meaning": "可持续的",
+          "example": "The project aims to be more sustainable."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 337000,
-      "endMs": 342000,
-      "en": "Conventional production can use less land per kilogram for some crops.",
-      "zh": "对某些作物来说，常规生产每产出一公斤食物，可能需要较少的土地。",
-      "note": "per kilogram 指单位食物的用地量，不是整座农场的总用地量；some crops 限定比较对象。",
+      "startMs": 373460,
+      "endMs": 380080,
+      "en": "Spain, for example, grows tons of regular and organic vegetables destined for export in vast greenhouse areas",
+      "zh": "例如，西班牙在大片温室种植区生产大量供出口的常规及有机蔬菜，",
+      "note": "destined for export 表预定用于出口；tons of 常用于大量。",
       "vocabs": [
         {
-          "word": "less land per kilogram",
-          "meaning": "每公斤产品用地较少",
-          "example": "The report asks why some systems use less land per kilogram."
+          "word": "destined for",
+          "meaning": "预定用于",
+          "example": "The goods are destined for export."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 342000,
-      "endMs": 347000,
-      "en": "Organic practices can improve some local environmental outcomes, although results depend on the crop and farm.",
-      "zh": "有机耕作则可能改善当地一些环境指标，但具体结果取决于作物和农场。",
-      "note": "local 说明观察的是农场所在区域；outcome 是所衡量的结果，并不代指所有环境影响。",
+      "startMs": 380080,
+      "endMs": 387040,
+      "en": "which use a lot of energy and have other environmental impacts, such as significantly higher greenhouse gas emissions.",
+      "zh": "这些温室消耗大量能源，并产生其他环境影响，例如显著更高的温室气体排放。",
+      "note": "which 指温室种植区；such as 提供例子，保留视频的案例性描述。",
       "vocabs": [
         {
-          "word": "local environmental outcomes",
-          "meaning": "当地的环境结果或表现",
-          "example": "The study compares local environmental outcomes across three projects."
+          "word": "environmental impacts",
+          "meaning": "环境影响",
+          "example": "The report evaluates environmental impacts."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 347000,
-      "endMs": 355000,
-      "en": "Neither label alone tells us the total environmental cost of a product.",
-      "zh": "单凭这两种标签中的任何一种，都看不出产品的整体环境成本。",
-      "note": "cost 在此指环境负担而不只是货币开支；neither … alone 强调两种标签都不能单独回答。",
+      "startMs": 388240,
+      "endMs": 394740,
+      "en": "And because growing demand can't be covered by domestic production, the global trade in organic foods is also increasing.",
+      "zh": "由于不断增长的需求无法单靠国内生产满足，有机食品的全球贸易也在增加。",
+      "note": "be covered by 表由……满足；这是原片当时的市场趋势描述。",
       "vocabs": [
         {
-          "word": "the total environmental cost",
-          "meaning": "整体环境成本；综合环境代价",
-          "example": "The class asked how to estimate the total environmental cost."
+          "word": "domestic production",
+          "meaning": "国内生产",
+          "example": "Domestic production increased last year."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 355000,
-      "endMs": 361000,
-      "en": "So a comparison should identify the food, production system and environmental outcome being measured.",
-      "zh": "因此，比较时应明确是哪种食物、怎样生产，以及在测量哪个环境指标。",
-      "note": "being measured 是被动分词短语，限定 outcome 是实际被拿来比较的那个指标。",
+      "startMs": 395760,
+      "endMs": 400980,
+      "en": "As supply chains get more and more complex to make all kinds of foods available in organic quality,",
+      "zh": "随着供应链变得越来越复杂，以让各种食品都能以有机标准供应，",
+      "note": "as 表随着；more and more 表逐渐增加程度。",
       "vocabs": [
         {
-          "word": "environmental outcome being measured",
-          "meaning": "正在测量的环境结果或指标",
-          "example": "The first page identifies the environmental outcome being measured."
+          "word": "supply chains",
+          "meaning": "供应链",
+          "example": "Supply chains connect producers with consumers."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 361000,
-      "endMs": 365000,
-      "en": "Wider supply chains can change the picture as well.",
-      "zh": "把范围扩大到整个供应链，情况也可能不一样。",
-      "note": "picture 在这里比喻事情的全貌；as well 表示供应链是前面因素之外的另一项考虑。",
+      "startMs": 401000,
+      "endMs": 406100,
+      "en": "ensuring organic quality standards and regulations gets ever more difficult.",
+      "zh": "确保有机质量标准和法规得到遵守变得愈发困难。",
+      "note": "ensuring... 作主语，谓语用单数 gets；ever more 表愈加。",
       "vocabs": [
         {
-          "word": "change the picture",
-          "meaning": "改变整体情况；让判断不同",
-          "example": "Including the missing receipts could change the picture."
+          "word": "ever more",
+          "meaning": "愈发",
+          "example": "The task became ever more complex."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 365000,
-      "endMs": 373000,
-      "en": "Meeting demand involves trade-offs in where and how crops are grown.",
-      "zh": "为了满足需求，在哪里种、怎么种，都需要权衡。",
-      "note": "两个疑问词分别指出地点和方法，共用 crops are grown；它们不是两个选购指令。",
+      "startMs": 406100,
+      "endMs": 414080,
+      "en": "This has led to instances of fraud where conventional food was labeled and sold as expensive organic produce.",
+      "zh": "这导致了一些欺诈案例，常规食品被贴上标签并当作昂贵的有机农产品销售。",
+      "note": "instances 指具体案例；where 说明欺诈方式，不涉及仿冒操作。",
       "vocabs": [
         {
-          "word": "where and how crops are grown",
-          "meaning": "作物在哪里、用什么方式种植",
-          "example": "The map and notes show where and how crops are grown."
+          "word": "fraud",
+          "meaning": "欺诈",
+          "example": "The authorities investigated fraud."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 373000,
-      "endMs": 381000,
-      "en": "Vegetables for export can be grown in greenhouses under either system.",
-      "zh": "用于出口的蔬菜，两种生产方式都可以用温室栽培。",
-      "note": "either 指两者中的任意一个；under 表示按某种体系运作，而不是“在其下方”。",
+      "startMs": 415120,
+      "endMs": 419520,
+      "en": "But organic versus conventional food isn't even an objective discussion.",
+      "zh": "但有机食品与常规食品之争甚至不是完全客观的讨论。",
+      "note": "versus 表与……对比；objective 表客观的。",
       "vocabs": [
         {
-          "word": "under either system",
-          "meaning": "两种体系的任意一种都可以；按其中任一体系",
-          "example": "The forms are accepted under either system."
+          "word": "objective",
+          "meaning": "客观的",
+          "example": "We need an objective comparison."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 381000,
-      "endMs": 387000,
-      "en": "Energy demand and emissions vary with whether the greenhouse needs heating or lighting and which energy sources it uses.",
-      "zh": "能耗与排放会随温室是否需要取暖或照明、以及使用哪种能源而变化。",
-      "note": "whether 引出有或没有的条件，which energy sources 则进一步指出能源种类的影响。",
+      "startMs": 420560,
+      "endMs": 425000,
+      "en": "Organic is not simply a production method; for many it's an ideology.",
+      "zh": "有机并不仅是一种生产方式，对很多人来说，它是一种理念。",
+      "note": "not simply 表不只是；ideology 指一套观念或信念。",
       "vocabs": [
         {
-          "word": "whether the greenhouse needs heating or lighting",
-          "meaning": "温室是否需要加热或照明",
-          "example": "The estimate depends on whether the greenhouse needs heating or lighting."
+          "word": "ideology",
+          "meaning": "理念，意识形态",
+          "example": "The policy reflects a broader ideology."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 387000,
-      "endMs": 394000,
-      "en": "Organic products also move through international supply chains.",
-      "zh": "有机产品也会通过国际供应链流通。",
-      "note": "supply chain 不只意味着运货，还可以包括生产和经手等环节；international 说明环节可能跨国。",
+      "startMs": 425880,
+      "endMs": 427760,
+      "en": "Buying organic feels right.",
+      "zh": "购买有机食品让人感觉是正确的选择。",
+      "note": "feels right 表主观价值感受。",
       "vocabs": [
         {
-          "word": "international supply chains",
-          "meaning": "国际供应链；跨国供货网络",
-          "example": "The documentary follows international supply chains for everyday goods."
+          "word": "feels right",
+          "meaning": "感觉正确",
+          "example": "The decision feels right to her."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 395000,
-      "endMs": 401000,
-      "en": "Certification has to cover the relevant stages of production and handling,",
-      "zh": "认证需要覆盖相关的生产和经手环节，",
-      "note": "relevant 限定需要考虑的环节；handling 泛指产品在流程中的经手与处理，不在这里扩展具体法规。",
+      "startMs": 428860,
+      "endMs": 433240,
+      "en": "People want to do the correct thing for the health of their children and the well-being of the planet.",
+      "zh": "人们想为孩子的健康和地球的福祉做正确的事。",
+      "note": "well-being 指总体良好状态；这里描述消费者目标。",
       "vocabs": [
         {
-          "word": "the relevant stages of production and handling",
-          "meaning": "相关的生产和经手环节",
-          "example": "The diagram lists the relevant stages of production and handling."
+          "word": "well-being",
+          "meaning": "福祉，健康状态",
+          "example": "The initiative supports community well-being."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 401000,
-      "endMs": 406000,
-      "en": "and longer supply chains can make verification more complicated.",
-      "zh": "供应链一长，核查可能就更复杂。",
-      "note": "make 加宾语和比较级形容词表示使事情变得怎样；can 不表示只要链条长就无法核查。",
+      "startMs": 433240,
+      "endMs": 442500,
+      "en": "But our instinct to think of organic as good and conventional as bad can get in the way of making the most reasonable decision.",
+      "zh": "但我们本能地将有机视为好、常规视为坏，这可能妨碍做出最合理的决定。",
+      "note": "think of A as B 表将 A 视为 B；get in the way of 表阻碍。",
       "vocabs": [
         {
-          "word": "make verification more complicated",
-          "meaning": "使核查变得更复杂",
-          "example": "Missing labels can make verification more complicated."
+          "word": "get in the way of",
+          "meaning": "妨碍",
+          "example": "Assumptions can get in the way of learning."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 406000,
-      "endMs": 414000,
-      "en": "Fraud is possible, which is why traceability and enforcement matter for organic claims.",
-      "zh": "确实存在冒用标签的可能，所以产品是否可追溯、标准是否执行到位，都很重要。",
-      "note": "traceability 是能否查到来源与流转，enforcement 是能否执行要求；可能有造假，不代表所有产品都造假。",
+      "startMs": 443480,
+      "endMs": 448620,
+      "en": "The solution could be to stop seeing organic and conventional farming as irreconcilable.",
+      "zh": "解决办法可能是，不再把有机与常规农业看成不可调和的两方。",
+      "note": "stop doing 表停止某种做法；irreconcilable 表难以调和。",
       "vocabs": [
         {
-          "word": "traceability and enforcement",
-          "meaning": "可追溯性与标准执行",
-          "example": "The guide explains why traceability and enforcement matter."
+          "word": "irreconcilable",
+          "meaning": "不可调和的",
+          "example": "The views are not necessarily irreconcilable."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 414000,
-      "endMs": 420000,
-      "en": "People also approach the question with different values and priorities.",
-      "zh": "人们也会根据不同的价值观和优先考虑，来看待这个问题。",
-      "note": "value 偏重看重什么，priority 偏重在取舍时哪个更重要。",
+      "startMs": 449020,
+      "endMs": 456020,
+      "en": "They both have pros and cons, and the best way to produce healthy food efficiently would be a combination of their best features.",
+      "zh": "它们各有利弊，而高效生产健康食品的最佳方式可能是结合两者的优势。",
+      "note": "pros and cons 固定表达利弊；would 表建议性假设。",
       "vocabs": [
         {
-          "word": "different values and priorities",
-          "meaning": "不同的价值观与优先考虑",
-          "example": "Different values and priorities shaped the design discussion."
+          "word": "pros and cons",
+          "meaning": "利弊",
+          "example": "We weighed the pros and cons."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 420000,
-      "endMs": 425000,
-      "en": "Organic is a production label, but buyers may see it as expressing wider concerns.",
-      "zh": "“有机”是生产方式的标签，但消费者也可能把它看成是对更多事情的关切。",
-      "note": "see X as doing Y 表示把 X 理解为体现 Y；这里区分标签实际指向的标准与人们赋予的含义。",
+      "startMs": 457100,
+      "endMs": 463220,
+      "en": "And as for your personal shopping, what food you should buy depends on what you expect from it.",
+      "zh": "至于个人购物，买什么食品取决于你期待从中获得什么。",
+      "note": "as for 引入新话题；depends on 后接嵌入式疑问从句。",
       "vocabs": [
         {
-          "word": "expressing wider concerns",
-          "meaning": "表达更广泛的关切",
-          "example": "The writer saw the letter as expressing wider concerns."
+          "word": "as for",
+          "meaning": "至于",
+          "example": "As for the budget, we need more information."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 425000,
-      "endMs": 428000,
-      "en": "For some, it feels like a way to act on those concerns.",
-      "zh": "对一些人来说，这像是一种把关切付诸行动的办法。",
-      "note": "act on 指依据某种想法或关切去做事；for some 表明这是部分人的感受。",
+      "startMs": 463240,
+      "endMs": 470280,
+      "en": "If you simply want to eat healthily, you should buy more fruit and veggies of any kind, not necessarily organic.",
+      "zh": "如果你只是想吃得健康，就应该多买各种水果和蔬菜，不一定非得有机。",
+      "note": "not necessarily 表并非必然；此处是视频中的一般性消费观点。",
       "vocabs": [
         {
-          "word": "act on those concerns",
-          "meaning": "针对那些关切采取行动",
-          "example": "The committee wanted time to act on those concerns."
+          "word": "healthily",
+          "meaning": "健康地",
+          "example": "They want to eat healthily."
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 428000,
-      "endMs": 434000,
-      "en": "Their priorities can include health, farm practices or the environment.",
-      "zh": "他们可能看重健康、农业生产方式，或环境。",
-      "note": "practice 作可数名词可指惯常做法，无“练习”之意；can include 表示这些是可能的优先项。",
+      "startMs": 470860,
+      "endMs": 476560,
+      "en": "If your concern is for the environment, then simply buying organic won't solve this problem for you.",
+      "zh": "如果你关心的是环境，那么单纯购买有机食品并不能替你解决这个问题。",
+      "note": "concern 指关心的问题；simply 强调仅凭单一选择。",
       "vocabs": [
         {
-          "word": "farm practices",
-          "meaning": "农业生产做法；农场惯例",
-          "example": "The interview focuses on how farm practices differ across the valley."
+          "word": "concern",
+          "meaning": "关注，关心",
+          "example": "Her main concern is the environment."
         }
       ]
     },
     {
       "id": 82,
-      "startMs": 434000,
-      "endMs": 443000,
-      "en": "Treating one label as automatically good or bad can hide important trade-offs.",
-      "zh": "如果认定一种标签天生就好或不好，反而容易忽略重要取舍。",
-      "note": "hide 在这里是比喻，让本应看见的条件或成本被忽略；automatically 指不加辨别就下结论。",
+      "startMs": 477260,
+      "endMs": 481200,
+      "en": "The easiest option is to buy local food that's in season.",
+      "zh": "最简单的选项是购买本地应季食品。",
+      "note": "in season 表当前处在自然供应季；实际环境足迹仍与生产运输条件有关。",
       "vocabs": [
         {
-          "word": "hide important trade-offs",
-          "meaning": "掩盖重要取舍",
-          "example": "A simple score can hide important trade-offs."
+          "word": "in season",
+          "meaning": "应季的",
+          "example": "These berries are in season."
         }
       ]
     },
     {
       "id": 83,
-      "startMs": 443000,
-      "endMs": 449000,
-      "en": "Organic and conventional producers can learn from practices used in the other system.",
-      "zh": "有机与常规生产者都可以借鉴另一套体系的做法。",
-      "note": "learn from 引出学习来源；other system 在此随所指生产者变化，并不是固定指有机或常规中的一种。",
+      "startMs": 481960,
+      "endMs": 484620,
+      "en": "Basically, seasonal is the true organic.",
+      "zh": "基本上，应季才是所谓真正的有机。",
+      "note": "这是作者的修辞总结，不是有机认证的正式定义。",
       "vocabs": [
         {
-          "word": "learn from practices",
-          "meaning": "借鉴做法；从实践做法中学习",
-          "example": "The two groups can learn from practices used in the other workshop."
+          "word": "seasonal",
+          "meaning": "季节性的，应季的",
+          "example": "The restaurant serves seasonal dishes."
         }
       ]
     },
     {
       "id": 84,
-      "startMs": 449000,
-      "endMs": 457000,
-      "en": "What works best can depend on the crop, the soil, local conditions and the goal.",
-      "zh": "何种做法最合适，取决于作物、土壤、当地条件，以及想达到的目标。",
-      "note": "并列名词说明没有用同一个指标就能对所有情形下判断；what works best 以场景为前提。",
+      "startMs": 485480,
+      "endMs": 493040,
+      "en": "To sum up, an organic label is a manufacturing notice, not a security certificate or a silver bullet for your diet.",
+      "zh": "总而言之，有机标签是一种生产方式说明，不是安全证明，也不是解决饮食问题的万灵药。",
+      "note": "silver bullet 是能一举解决复杂问题的手段；这里否定单靠标签的做法。",
       "vocabs": [
         {
-          "word": "the crop, the soil, local conditions and the goal",
-          "meaning": "作物、土壤、当地条件与目标",
-          "example": "The plan takes into account the crop, the soil, local conditions and the goal."
+          "word": "silver bullet",
+          "meaning": "万能解决方案",
+          "example": "There is no silver bullet for every problem."
         }
       ]
     },
     {
       "id": 85,
-      "startMs": 457000,
-      "endMs": 464000,
-      "en": "The usefulness of a label therefore depends on the question a person is asking.",
-      "zh": "所以，标签有多大用，要看你想用它回答什么问题。",
-      "note": "usefulness 指适用程度，不是真伪；depends on the question 表明不同信息需求不能都靠同一标签满足。",
+      "startMs": 493960,
+      "endMs": 497820,
+      "en": "What you eat is much more important than how it's produced.",
+      "zh": "你吃什么，远比它是如何生产的重要。",
+      "note": "两个名词性从句作比较；这是原视频总结，而非针对个人的医疗建议。",
       "vocabs": [
         {
-          "word": "The usefulness of a label",
-          "meaning": "标签的用处；标签能有多大参考价值",
-          "example": "The lesson asks students to consider the usefulness of a label."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 464000,
-      "endMs": 471000,
-      "en": "For nutrition, a varied eating pattern with fruit and vegetables can include organic or conventional produce.",
-      "zh": "从营养角度看，蔬果丰富、种类多样的饮食，可以包括有机农产品，也可以包括常规农产品。",
-      "note": "pattern 指长期的搭配习惯，不是一顿饭；句子说两种生产来源都能包含在内，并无购买建议。",
-      "vocabs": [
-        {
-          "word": "a varied eating pattern",
-          "meaning": "多样化的饮食模式",
-          "example": "The worksheet uses a varied eating pattern as an example."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 471000,
-      "endMs": 477000,
-      "en": "For environmental impact, production, transport and storage can all make a difference.",
-      "zh": "至于环境影响，生产、运输和储存方式都能带来差别。",
-      "note": "make a difference 此处指改变结果，未限定变好或变坏；all 强调三个环节均有可能贡献。",
-      "vocabs": [
-        {
-          "word": "can all make a difference",
-          "meaning": "都可能产生影响；都会使结果不同",
-          "example": "Timing, lighting, and staging can all make a difference."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 477000,
-      "endMs": 481000,
-      "en": "Local or seasonal produce can sometimes have lower impacts, but that is not guaranteed.",
-      "zh": "本地或当季农产品的影响有时较低，但并不保证如此。",
-      "note": "be guaranteed 表示得到保证；not 和前面的 sometimes 都使比较仅在部分条件下成立。",
-      "vocabs": [
-        {
-          "word": "is not guaranteed",
-          "meaning": "并无保证；不一定如此",
-          "example": "A quieter room is not guaranteed."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 481000,
-      "endMs": 485000,
-      "en": "Seasonal and organic describe different things.",
-      "zh": "“当季”和“有机”描述的是不同的事。",
-      "note": "describe 可以指出标签的含义；当季强调时间，有机描述生产方式，二者都不是另一者的必然条件。",
-      "vocabs": [
-        {
-          "word": "describe different things",
-          "meaning": "描述的是不同的方面；所指不同",
-          "example": "The two signs describe different things."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 485000,
-      "endMs": 493000,
-      "en": "An organic label certifies specified production methods; it does not guarantee better nutrition or zero environmental impact.",
-      "zh": "有机标签认证的是特定的生产方式；它并不保证营养更高，也不代表对环境毫无影响。",
-      "note": "certify 表示按规则确认符合特定要求；specified 强调标签覆盖的范围有限，并不覆盖全部营养和环境结果。",
-      "vocabs": [
-        {
-          "word": "certifies specified production methods",
-          "meaning": "认证规定的生产方式",
-          "example": "The document certifies specified production methods, not consumer preferences."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 493000,
-      "endMs": 498000,
-      "en": "Both what we eat and how it is produced can matter, depending on the outcome.",
-      "zh": "我们吃什么、它又是怎么生产的，都可能重要，具体要看考察的结果是什么。",
-      "note": "depending on 交代判断成立的条件；outcome 在此指营养或某项环境表现等所要评估的指标。",
-      "vocabs": [
-        {
-          "word": "depending on the outcome",
-          "meaning": "取决于所考察的结果；视结果类别而定",
-          "example": "The panel may use two different measures, depending on the outcome."
+          "word": "much more important",
+          "meaning": "重要得多",
+          "example": "Long-term quality is much more important than appearance."
         }
       ]
     }
