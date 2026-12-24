@@ -7,25 +7,40 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 10000,
-      "en": "Today, we're answering the stupidest, hmm, okay wait, the best and most amazing questions from you, our viewers.",
-      "zh": "今天我们要回答各位观众提的最蠢的，嗯，等等，最棒、最不可思议的问题。",
-      "note": "自我打断把吐槽改成夸奖，制造开场笑点。",
+      "endMs": 2880,
+      "en": "Today, we're answering the stupidest...",
+      "zh": "今天我们要回答最蠢的……",
+      "note": "旁白自我打断，形成笑点。",
       "vocabs": [
         {
-          "word": "the best and most amazing questions",
-          "meaning": "最棒、最让人惊叹的问题",
-          "example": "We saved the best and most amazing questions for the final session."
+          "word": "the stupidest",
+          "meaning": "最蠢的",
+          "example": "He joked about the stupidest question."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 10000,
-      "endMs": 14000,
-      "en": "At Kurzgesagt, we're experts when it comes to tackling stupid questions,",
-      "zh": "说到解决傻问题，我们 Kurzgesagt 可是专家……",
-      "note": "to 是介词，后接动名词 tackling；傻问题是自嘲式说法。",
+      "startMs": 3040,
+      "endMs": 9340,
+      "en": "Hmm, okay wait, the best and most amazing questions from you, our viewers.",
+      "zh": "嗯，好吧等等，各位观众提出的最棒、最不可思议的问题。",
+      "note": "okay wait 是口语自我修正。",
+      "vocabs": [
+        {
+          "word": "the best and most amazing questions",
+          "meaning": "最棒、最不可思议的问题",
+          "example": "The audience asked the best and most amazing questions."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 10300,
+      "endMs": 18000,
+      "en": "At Kurzgesagt, we're experts when it comes to tackling stupid questions, and on top of our own, we get hundreds from you on an almost daily basis.",
+      "zh": "说到解决傻问题，我们 Kurzgesagt 可是专家……除了我们自己想的，还几乎每天都会收到大家发来的数百个问题。",
+      "note": "to 是介词，后接动名词 tackling；傻问题是自嘲式说法。 on a ... basis 表发生频率；almost 说明不是天天如此。",
       "vocabs": [
         {
           "word": "when it comes to",
@@ -35,24 +50,9 @@
       ]
     },
     {
-      "id": 3,
-      "startMs": 14000,
-      "endMs": 18000,
-      "en": "and on top of our own, we get hundreds from you on an almost daily basis.",
-      "zh": "除了我们自己想的，还几乎每天都会收到大家发来的数百个问题。",
-      "note": "on a ... basis 表发生频率；almost 说明不是天天如此。",
-      "vocabs": [
-        {
-          "word": "on an almost daily basis",
-          "meaning": "几乎每天",
-          "example": "The station updates its timetable on an almost daily basis."
-        }
-      ]
-    },
-    {
       "id": 4,
-      "startMs": 18000,
-      "endMs": 24000,
+      "startMs": 18740,
+      "endMs": 23180,
       "en": "So, let's very seriously and scientifically answer some of them.",
       "zh": "那就让我们特别认真、特别科学地回答其中几个吧。",
       "note": "them 回指观众问题；very seriously 与荒诞题目形成反差。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 24000,
-      "endMs": 28000,
+      "startMs": 23760,
+      "endMs": 27800,
       "en": "Question 1. How many jellyfish do you need to power Tokyo?",
       "zh": "第一个问题：要多少只水母才能给东京供电？",
       "note": "power 作及物动词表示给城市提供电力；这是影片的假设题。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 28000,
-      "endMs": 35000,
+      "startMs": 28640,
+      "endMs": 34940,
       "en": "Tokyo is a hungry beast, gobbling up around 280 terawatt hours of electricity every year.",
       "zh": "东京像头胃口惊人的野兽，每年吞下大约 280 太瓦时的电。",
       "note": "这里用吃东西形容耗电；太瓦时是能量单位，不是功率单位。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 35000,
-      "endMs": 40000,
+      "startMs": 35240,
+      "endMs": 40240,
       "en": "That's more energy than these 20 countries combined and more than all of Australia.",
       "zh": "按影片用的数据比较，这比图中二十个国家加在一起还多，也超过全澳大利亚。",
       "note": "combined 放在复数名词后表示合计；数据对比依年份与统计口径而异。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 40000,
-      "endMs": 45000,
+      "startMs": 41040,
+      "endMs": 44560,
       "en": "Can we power Tokyo with our innovative renewable energy source?",
       "zh": "我们能用这个别出心裁的可再生能源设想给东京供电吗？",
       "note": "can we 引出假设；innovative 带玩笑语气，不是技术可行性声明。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 45000,
-      "endMs": 51000,
+      "startMs": 45520,
+      "endMs": 51540,
       "en": "Some jelly species like Aequorea victoria or crystal jelly contain fluorescent proteins and glow in the dark.",
       "zh": "某些水母，比如维多利亚多管发光水母，也叫水晶水母，含有荧光蛋白，并能在黑暗中发光。",
       "note": "Aequorea victoria 是学名；荧光和生物发光不是同义词，旁白这里只作简述。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 51000,
-      "endMs": 57000,
+      "startMs": 52040,
+      "endMs": 57040,
       "en": "If you put one of them in front of a tiny solar panel, you'd end up with something like a microwatt hour of energy.",
       "zh": "按片中的假想，拿一块微型太阳能板接收一只水母发出的光，大概只能得到一微瓦时的能量。",
       "note": "you'd 是 you would；end up with 强调结果，something like 表约数。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 57000,
-      "endMs": 65000,
+      "startMs": 57040,
+      "endMs": 64720,
       "en": "To meet Tokyo's outrageous energy demands, you'd need a quintillion, three hundred quadrillion glowing jellies.",
       "zh": "要满足东京这惊人的用电需求，按片中换算，需要十三亿亿只发光水母。",
       "note": "one quintillion 加 three hundred quadrillion 等于 1.3×10¹⁸；是影片假设下的数量级，不是实际规划。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 65000,
-      "endMs": 69000,
+      "startMs": 65340,
+      "endMs": 68740,
       "en": "Hmm, that's too many. Can we use bigger ones?",
       "zh": "嗯，太多了。能不能换成大一点的？",
       "note": "ones 代替 jellies，避免重复；用反问推进下一种设想。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 69000,
-      "endMs": 73000,
+      "startMs": 69020,
+      "endMs": 72480,
       "en": "How about Nemopilema nomurai, the Nomura jellyfish?",
       "zh": "那不如试想一下野村水母，学名 Nemopilema nomurai？",
       "note": "how about 引出备选；英文常用 Nomura's jellyfish，学名拼写不同于原始误听。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 73000,
-      "endMs": 78000,
+      "startMs": 72940,
+      "endMs": 78040,
       "en": "Really chunky boys, weighing about as much as a piano and growing up to two meters wide,",
       "zh": "这些大块头，重量大约相当于一架钢琴，宽度最大可达两米……",
       "note": "up to 给出最大值；钢琴是让观众感受重量的比较，不是精确换算。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 78000,
-      "endMs": 85000,
+      "startMs": 78340,
+      "endMs": 85180,
       "en": "they're armed with around a thousand spindly tentacles that grow up to four meters long and help them suck up plankton from the water.",
       "zh": "它们还长着约一千根细长触手，最长可达四米，有助于从水中捕获浮游生物。",
       "note": "spindly 形容细而长；armed with 是拟人式写法，这里谈摄食构造。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 85000,
-      "endMs": 90000,
+      "startMs": 85180,
+      "endMs": 90280,
       "en": "In recent years, their numbers have been exploding, wreaking havoc on local ecosystems.",
       "zh": "旁白说，近年来这些水母的数量曾急剧增加，严重扰动当地生态系统。",
       "note": "分词写前述数量增长的影响；in recent years 以视频录制时点为参照。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 90000,
-      "endMs": 96000,
+      "startMs": 90980,
+      "endMs": 96180,
       "en": "Using these fridge-sized jellies to power Tokyo will finally give them something more useful to do.",
       "zh": "用这些冰箱大小的水母给东京发电，终于能给它们找点更有用的事做了。",
       "note": "复合形容词提供有趣的尺度参照；「有用」是作者在虚构情景里的玩笑。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 96000,
-      "endMs": 100000,
+      "startMs": 96600,
+      "endMs": 100200,
       "en": "They don't glow in the dark, but jellyfish are kind of electric, aren't they?",
       "zh": "它们不会在黑暗中发光，可水母多少带点电，对吧？",
       "note": "kind of 缓和说法；这里故意用被蜇刺时的感觉，铺垫下一条否定。",
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 100000,
-      "endMs": 102000,
+      "startMs": 100840,
+      "endMs": 102020,
       "en": "Unfortunately, no.",
       "zh": "可惜，并不是。",
       "note": "省略谓语，否定上条「水母的蜇刺是电」的猜想。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 102000,
-      "endMs": 107000,
+      "startMs": 102960,
+      "endMs": 107800,
       "en": "If you've ever been stung by a jellyfish, you know it feels like a painful electric jolt.",
       "zh": "如果被水母蜇过，你就知道那感觉像挨了一下很痛的电击。",
       "note": "feels like 指感觉相似，不表示疼痛是由电流造成的。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 107000,
-      "endMs": 114000,
+      "startMs": 108140,
+      "endMs": 114240,
       "en": "But the pain actually comes from hundreds of nematocysts inside their tentacles, tiny dart guns filled with venom.",
       "zh": "但疼痛实际上来自触手里的许多刺丝囊；旁白把它们形容成装有毒液的微型「飞镖发射器」。",
       "note": "刺丝囊是自然细胞结构；dart guns 是科普比喻，不是说水母身上真有机械装置。",
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 114000,
-      "endMs": 117000,
+      "startMs": 114240,
+      "endMs": 117220,
       "en": "So how do we get energy from jellyfish?",
       "zh": "那要怎么从水母身上取得能量呢？",
       "note": "get A from B 引出来源；仍是影片的假想问题，不代表有实际方案。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 117000,
-      "endMs": 122000,
+      "startMs": 118000,
+      "endMs": 120540,
       "en": "We'll squeeze it out of them with the power of piezoelectricity.",
       "zh": "影片给出的设想是：借压电效应把能量「挤」出来。",
       "note": "with 表借助；squeeze 是影片用于引出物理概念的玩笑。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 122000,
-      "endMs": 130000,
+      "startMs": 123380,
+      "endMs": 129900,
       "en": "Piezoelectricity is an electric charge that builds up in certain solid materials like crystals or bone when you stress and squeeze them.",
       "zh": "有些固体，例如晶体或骨骼，在受到机械应力时会产生电荷分离，这就是压电效应。",
       "note": "certain 限定部分材料；严格说压电是应力与电极化的耦合现象，不是电荷凭空产生。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 130000,
-      "endMs": 136000,
+      "startMs": 130460,
+      "endMs": 136540,
       "en": "For example, a quartz crystal is made up of positive and negatively charged atoms arranged in repeating pyramid shapes.",
       "zh": "比如，片中用一种简化图示说明：石英晶体里的正负电荷以重复的金字塔状单元排列。",
       "note": "过去分词补充排列方式；这是示意模型，不是石英全部晶体结构的完整定义。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 136000,
-      "endMs": 139000,
+      "startMs": 137080,
+      "endMs": 139300,
       "en": "Their charges usually cancel each other out.",
       "zh": "通常，这些电荷的作用会相互抵消。",
       "note": "each other 表相互；在这里指无应力时整体极化的抵消，不是电荷被消灭。",
@@ -396,8 +396,8 @@
     },
     {
       "id": 27,
-      "startMs": 139000,
-      "endMs": 145000,
+      "startMs": 139860,
+      "endMs": 145400,
       "en": "But if you apply enough pressure, atoms shift out of place and the pyramids become kind of wonky.",
       "zh": "但如果受到足够的压力，原子就会偏离原位，示意图里的金字塔也会有点变形。",
       "note": "wonky 是口语「歪斜的」；描述相对位置改变，而不是原子从晶体中脱落。",
@@ -411,8 +411,8 @@
     },
     {
       "id": 28,
-      "startMs": 145000,
-      "endMs": 150000,
+      "startMs": 146040,
+      "endMs": 150360,
       "en": "Positively charged on one side and negatively charged on the other, like a battery.",
       "zh": "结果就是一边带正电，另一边带负电，像电池一样。",
       "note": "与 negatively charged 构成对照；电池是两端极性类比，不代表储能与工作机制相同。",
@@ -426,8 +426,8 @@
     },
     {
       "id": 29,
-      "startMs": 150000,
-      "endMs": 154000,
+      "startMs": 151080,
+      "endMs": 153840,
       "en": "Together, they add up to a charge across the whole crystal.",
       "zh": "许多单元的效应叠加起来，整个晶体两端就形成了电荷分离。",
       "note": "together 表累积；across 指晶体两端出现差异，不是凭空增加净电荷。",
@@ -441,10 +441,10 @@
     },
     {
       "id": 30,
-      "startMs": 155000,
-      "endMs": 160839,
-      "en": "electricity powers sonar, times quartz watches, and some night clubs use it to keep the lights on",
-      "zh": "这种电能可用于声呐和石英表计时。据旁白说，有些夜店还用它来维持照明，",
+      "startMs": 154500,
+      "endMs": 160660,
+      "en": "Piezoelectricity powers sonar, times quartz watches, and some nightclubs use it to keep the lights on",
+      "zh": "压电效应可为声呐供能，并给石英表计时；有些夜店也用它维持照明，",
       "note": "也可比喻维持运作。这里的 electricity 承接前文的压电现象。",
       "vocabs": [
         {
@@ -456,8 +456,8 @@
     },
     {
       "id": 31,
-      "startMs": 160839,
-      "endMs": 167960,
+      "startMs": 160660,
+      "endMs": 167940,
       "en": "just from the stamping of dancers' feet. So here's the plan. We'll create a ginormous battery from",
       "zh": "靠的只是舞者跺脚。于是，视频提出这么一个怪点子：造一块大得离谱的「电池」，用的材料竟然是……",
       "note": "ginormous 是口语夸张；battery 在片中泛指供能设想，不等于电化学电池。",
@@ -471,8 +471,8 @@
     },
     {
       "id": 32,
-      "startMs": 167960,
-      "endMs": 173080,
+      "startMs": 167940,
+      "endMs": 173020,
       "en": "jellyfish by harnessing the hypnotic movements of Nomura's hundreds of long, thin tentacles.",
       "zh": "水母，设想利用野村水母几百条细长触手那种让人看入迷的摆动。",
       "note": "hypnotic 在此是吸引人的视觉感受，不是医学或心理意义上的催眠。",
@@ -486,8 +486,8 @@
     },
     {
       "id": 33,
-      "startMs": 173960,
-      "endMs": 179000,
+      "startMs": 173760,
+      "endMs": 179060,
       "en": "First, we squeeze our jellyfish, one tentacle at a time, into a kind of wetsuit made from",
       "zh": "画面中，水母被想象成穿着一件潜水服似的东西，连每条触手也各自包了起来，材料是……",
       "note": "a kind of 表近似类别；这是荒诞的动画设想，不是接触或处理水母的指南。",
@@ -501,10 +501,10 @@
     },
     {
       "id": 34,
-      "startMs": 179000,
-      "endMs": 184039,
-      "en": "nylon 1111, a cutting-edge material that's been optimized for power production and has the",
-      "zh": "尼龙 1111。旁白把它描述为一种面向发电应用优化过的前沿材料，具有……",
+      "startMs": 179060,
+      "endMs": 184120,
+      "en": "nylon-11,11, a cutting-edge material that's been optimized for power production and has the",
+      "zh": "尼龙-11,11。旁白把它描述为一种面向发电应用优化过的前沿材料，具有……",
       "note": "cutting-edge 意为技术新、处于前沿；这里只转述片中对材料的介绍。",
       "vocabs": [
         {
@@ -516,8 +516,8 @@
     },
     {
       "id": 35,
-      "startMs": 184039,
-      "endMs": 190119,
+      "startMs": 184120,
+      "endMs": 190180,
       "en": "same piezoelectric properties as quartz. Next, we watch as each twitch of a tentacle bends the",
       "zh": "与石英相似的压电性质。然后，画面设想触手每抽动一下，就会弄弯……",
       "note": "指材料受力变形时可产生电响应；有此性质不代表能作为实用能源。",
@@ -531,8 +531,8 @@
     },
     {
       "id": 36,
-      "startMs": 190119,
-      "endMs": 195479,
+      "startMs": 190180,
+      "endMs": 194900,
       "en": "tiny nylon nanofibers of the jelly suit, converting its movements into electricity.",
       "zh": "水母服里的微小尼龙纳米纤维，把动作转化成电。",
       "note": "convert A into B 表转换；是用画面说明概念，不是实际验证的流程。",
@@ -546,8 +546,8 @@
     },
     {
       "id": 37,
-      "startMs": 195479,
-      "endMs": 200359,
+      "startMs": 195580,
+      "endMs": 200160,
       "en": "All we need to do now is to plug our jelly into a current collector with a copper cable",
       "zh": "在这个假想装置里，水母的「电」还有铜导线连到一个集流装置，",
       "note": "collector 指收集或汇集的部件；画面只是提出假想连接，下一句反转。",
@@ -561,8 +561,8 @@
     },
     {
       "id": 38,
-      "startMs": 200359,
-      "endMs": 205799,
+      "startMs": 200160,
+      "endMs": 205900,
       "en": "to be utterly disappointed. Even with around 1,000 tentacles wrapped in energy-generating",
       "zh": "结果却大失所望。即便约一千条触手都被设定为套上了能发电的……",
       "note": "utterly 加强程度；上条看似顺利，to be 在本条转出荒诞结果。",
@@ -576,8 +576,8 @@
     },
     {
       "id": 39,
-      "startMs": 205799,
-      "endMs": 211879,
+      "startMs": 205900,
+      "endMs": 212080,
       "en": "nylon, the electricity generated only adds up to around 1 watt or 10 kilowatt hours per year,",
       "zh": "尼龙，按片中的粗略估计，也只相当于约一瓦，或者一年约十千瓦时。",
       "note": "瓦是功率，千瓦时是能量；片中两个近似量按持续时间折算，不能混用单位。",
@@ -591,8 +591,8 @@
     },
     {
       "id": 40,
-      "startMs": 212520,
-      "endMs": 217800,
+      "startMs": 212540,
+      "endMs": 217860,
       "en": "enough energy to run your laptop for 20 days. Not bad, but we want to power Tokyo here.",
       "zh": "按旁白的比较，只够笔记本电脑用二十天。似乎还行，但我们说的是给整个东京供电。",
       "note": "power 作动词是供给动力或电力；笔记本续航仅是片中尺度比方。",
@@ -606,8 +606,8 @@
     },
     {
       "id": 41,
-      "startMs": 218520,
-      "endMs": 225079,
+      "startMs": 218280,
+      "endMs": 225100,
       "en": "We need more jellies, way more, about 29 billion. Sounds like a lot, and it is,",
       "zh": "那就得要更多水母，多得多，约两百九十亿只。听起来很多？确实很多。",
       "note": "这重复一句是口语笑点；数字仍是虚构估算，不是规划需求。",
@@ -621,8 +621,8 @@
     },
     {
       "id": 42,
-      "startMs": 225079,
-      "endMs": 230520,
+      "startMs": 225200,
+      "endMs": 230560,
       "en": "but right now there are 27 billion chickens alive on Earth, so it's mostly a matter of",
       "zh": "不过按旁白举的参照，地球上当时有两百七十亿只鸡，所以它打趣说，剩下的主要就是……",
       "note": "数量和时点沿用影片口径，拿鸡作数量类比不等于水母也能这样生产。",
@@ -636,11 +636,11 @@
     },
     {
       "id": 43,
-      "startMs": 230520,
-      "endMs": 235719,
-      "en": "motivation on our part. A single Nomura can produce millions of jelly babies a month,",
-      "zh": "看我们有没有劲头了。旁白还说，一只野村水母每月可产生数百万个后代，",
-      "note": "on our part 表在我们这边；幼体数字不等于长成的个体数。",
+      "startMs": 230560,
+      "endMs": 239360,
+      "en": "motivation on our part. A single Nomura can produce millions of jelly babies a month, and with enough plankton to eat, they can grow from the size of a grain of rice",
+      "zh": "看我们有没有劲头了。旁白还说，一只野村水母每月可产生数百万个后代，在食物充分的设想下，它们能从一粒米那么大……",
+      "note": "on our part 表在我们这边；幼体数字不等于长成的个体数。 the size of 用熟悉物体作参照；这里不是饲养条件或方法。",
       "vocabs": [
         {
           "word": "motivation on our part",
@@ -651,23 +651,8 @@
     },
     {
       "id": 44,
-      "startMs": 235719,
-      "endMs": 239480,
-      "en": "and with enough plankton to eat, they can grow from the size of a grain of rice",
-      "zh": "在食物充分的设想下，它们能从一粒米那么大……",
-      "note": "the size of 用熟悉物体作参照；这里不是饲养条件或方法。",
-      "vocabs": [
-        {
-          "word": "the size of a grain of rice",
-          "meaning": "一粒米那么大",
-          "example": "The tiny screw was the size of a grain of rice."
-        }
-      ]
-    },
-    {
-      "id": 45,
-      "startMs": 239480,
-      "endMs": 244760,
+      "startMs": 239360,
+      "endMs": 244520,
       "en": "to the size of a person in less than a year. If we want to breed a lot of them and fast,",
       "zh": "不到一年就长到一个人那么大。可如果想让数量一下子变得既多又快，",
       "note": "less than 标出时间上限；是视频讲的增长情景，不能推广到所有个体。",
@@ -680,9 +665,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 244760,
-      "endMs": 249240,
+      "id": 45,
+      "startMs": 244920,
+      "endMs": 249260,
       "en": "all we need to do is basically empty the Pacific of plankton. And of course,",
       "zh": "按旁白的夸张说法，太平洋的浮游生物几乎都不够用。当然，",
       "note": "夸张强调生态负担，意在显示设想荒诞，并非做法。",
@@ -695,9 +680,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 249240,
-      "endMs": 254600,
+      "id": 46,
+      "startMs": 249460,
+      "endMs": 254620,
       "en": "we'll need space to store them all. Giving each Nomura a cube of space measuring five meters",
       "zh": "还得有地方装下它们。片中设想每只野村水母占一个立方体，边长五米，",
       "note": "cube 是六面相同的立方体；此处尺寸只支持荒诞的总体量比较。",
@@ -710,9 +695,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 254600,
-      "endMs": 259640,
+      "id": 47,
+      "startMs": 254620,
+      "endMs": 259680,
       "en": "on each side sounds generous, but it barely contains the tentacles. All those jelly cubes",
       "zh": "听上去挺宽敞，实际上却刚够容下触手。把一格格这样的水母空间加起来，",
       "note": "generous 可指给出的空间或余量多，和 barely 容得下形成对照。",
@@ -725,9 +710,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 259640,
-      "endMs": 264520,
+      "id": 48,
+      "startMs": 259680,
+      "endMs": 264600,
       "en": "add up to a tank that's about seven times the total volume of Mount Fuji. With all those",
       "zh": "就得用一个大水箱，总容积约等于七座富士山的体积。而那么多……",
       "note": "是片中用来表现巨大尺度的类比，不是精确测绘数据。",
@@ -740,9 +725,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 264519,
-      "endMs": 271399,
+      "id": 49,
+      "startMs": 264600,
+      "endMs": 271320,
       "en": "tentacles and cables, our biggest issue will be short circuits. We need to insulate all 29 billion",
       "zh": "触手和电缆挤在一起，旁白说，最大的麻烦是短路。二百九十亿条电缆都得考虑绝缘，",
       "note": "是虚构方案的故障点；字幕不展开装置设计、施工或实验操作。",
@@ -755,9 +740,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 271399,
-      "endMs": 276759,
+      "id": 50,
+      "startMs": 271320,
+      "endMs": 276620,
       "en": "cables, and don't forget the tentacles themselves. Now, even if the jellies get tangled up,",
       "zh": "触手也不能忘了。这样，在纸面设想里，就算水母缠在一起，",
       "note": "get 加过去分词表进入某种状态；这里引出想象中的可靠性。",
@@ -770,9 +755,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 276759,
-      "endMs": 281959,
+      "id": 51,
+      "startMs": 276920,
+      "endMs": 281780,
       "en": "we can maintain a steady power supply for the good people of Tokyo. In reality, of course,",
       "zh": "也还能给东京居民稳定供电。当然，要是在现实里，",
       "note": "steady 形容持续而少波动；这是片中假设的结果，不是承诺。",
@@ -785,9 +770,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 281959,
-      "endMs": 287800,
+      "id": 52,
+      "startMs": 282300,
+      "endMs": 287740,
       "en": "our jellyfish power station would be pretty difficult to maintain. Nomura would probably die",
       "zh": "这种水母电站会很难维护。野村水母恐怕会不断死去，",
       "note": "maintain 表让系统持续运行；语境突出了动物和资源方面的不切实际。",
@@ -800,9 +785,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 287800,
-      "endMs": 292680,
+      "id": 53,
+      "startMs": 287740,
+      "endMs": 292700,
       "en": "constantly and need to be replaced, and the cost of building this whole mess and killing",
       "zh": "需要一次次更换；建造这摊东西，还得损害海洋生态才能维持供给，",
       "note": "need 后接被动不定式；killing the ocean 是突显后果的夸张。",
@@ -815,9 +800,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 292680,
-      "endMs": 297640,
+      "id": 54,
+      "startMs": 292700,
+      "endMs": 297700,
       "en": "the ocean to feed them would be like spending one million dollars to buy a single dollar bill.",
       "zh": "花费就好比拿一百万美元去买一张一美元的纸币。",
       "note": "single 加强「仅仅一张」；整句比喻成本远大于收益，不是预算。",
@@ -830,12 +815,12 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 298200,
-      "endMs": 301480,
-      "en": "We're not saying any of this is a good idea, but now we've done the maths,",
-      "zh": "我们可没说这是什么好主意；不过，既然已经算过这笔账，",
-      "note": "maths 是英式用法；此前只是粗略数量估算，不等于通过安全或可行性验证。",
+      "id": 55,
+      "startMs": 297960,
+      "endMs": 306820,
+      "en": "We're not saying any of this is a good idea, but now we've done the maths, there's nothing to stop you from giving it a try. Okay, bring on the next totally dumb,",
+      "zh": "我们可没说这是什么好主意；不过，既然已经算过这笔账，旁白开玩笑说，似乎就没什么能阻止人尝试了。好，接下来再看一个看上去很离谱、",
+      "note": "maths 是英式用法；此前只是粗略数量估算，不等于通过安全或可行性验证。 give it a try 常作鼓励，但这里是反讽式收尾，不是动手接触水母的建议。",
       "vocabs": [
         {
           "word": "we've done the maths",
@@ -845,24 +830,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 301480,
-      "endMs": 306680,
-      "en": "there's nothing to stop you from giving it a try. Okay, bring on the next totally dumb,",
-      "zh": "旁白开玩笑说，似乎就没什么能阻止人尝试了。好，接下来再看一个看上去很离谱、",
-      "note": "give it a try 常作鼓励，但这里是反讽式收尾，不是动手接触水母的建议。",
-      "vocabs": [
-        {
-          "word": "giving it a try",
-          "meaning": "试一试",
-          "example": "I'm nervous about pottery, but I'm giving it a try."
-        }
-      ]
-    },
-    {
-      "id": 58,
-      "startMs": 307879,
-      "endMs": 320439,
+      "id": 56,
+      "startMs": 307740,
+      "endMs": 309620,
       "en": "completely reasonable question.",
       "zh": "却又完全说得通的问题。",
       "note": "completely reasonable 与上一条 totally dumb 形成故意反差。",
@@ -875,9 +845,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 310300,
-      "endMs": 316300,
+      "id": 57,
+      "startMs": 310800,
+      "endMs": 315780,
       "en": "Question 2. What if it rained bananas instead of water for a whole day?",
       "zh": "问题二：如果整整一天，天上落下的不是雨水，而是香蕉，会怎样？",
       "note": "instead of 引出被替换的对象；这是虚构设问。",
@@ -890,9 +860,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 316300,
-      "endMs": 323300,
+      "id": 58,
+      "startMs": 316220,
+      "endMs": 322840,
       "en": "Okay, so first we tried to calculate what would happen if for one day every single raindroplet was now a banana.",
       "zh": "我们先试着算了算：假设一整天里每一滴雨都变成一根香蕉，会发生什么？",
       "note": "single 强调一个都不漏；what would happen if 引出假想结果。",
@@ -905,9 +875,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 323300,
-      "endMs": 328300,
+      "id": 59,
+      "startMs": 323580,
+      "endMs": 327920,
       "en": "Turns out, in a storm, several million raindrops can fall on a single square meter,",
       "zh": "原来，一场暴雨中，单单一平方米就可能落下几百万滴雨。",
       "note": "square meter 是面积单位，不是长度；single 再次强调范围小。",
@@ -920,9 +890,9 @@
       ]
     },
     {
-      "id": 62,
+      "id": 60,
       "startMs": 328300,
-      "endMs": 333300,
+      "endMs": 333080,
       "en": "which stacks quickly to the equivalent of a banana asteroid smashing into the planet and killing all life.",
       "zh": "累加起来，按片中的夸张想象，就像一颗香蕉小行星撞上地球，足以毁灭所有生命。",
       "note": "equivalent of 引出类比，后面是虚构场面的夸张推演。",
@@ -935,9 +905,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 333300,
-      "endMs": 336300,
+      "id": 61,
+      "startMs": 333420,
+      "endMs": 335440,
       "en": "While fun, this is a bit too much.",
       "zh": "这个想法虽然好玩，可也有点太过了。",
       "note": "a bit 让批评口吻更轻，too much 可指程度过强。",
@@ -950,9 +920,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 336300,
-      "endMs": 343300,
+      "id": 62,
+      "startMs": 335940,
+      "endMs": 342940,
       "en": "Instead, let's take the average volume of rain that falls on our planet in a single day, about 1.33 trillion tons of water,",
       "zh": "那就换个设定：取地球平均一天的降雨量，约一点三三万亿吨水。",
       "note": "single 强调时间范围只有一天；降雨量是片中采用的平均估计。",
@@ -965,9 +935,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 343300,
-      "endMs": 347300,
+      "id": 63,
+      "startMs": 343320,
+      "endMs": 346440,
       "en": "a massive wobbly orb of water 14 kilometers across.",
       "zh": "这些水合起来，就像一个直径十四公里、晃来晃去的大水球。",
       "note": "wobbly 形容不稳、会晃，across 表横向直径。",
@@ -980,9 +950,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 347300,
-      "endMs": 350300,
+      "id": 64,
+      "startMs": 346440,
+      "endMs": 349740,
       "en": "Now, let's swap this water for bananas.",
       "zh": "现在，把这些水换成香蕉。",
       "note": "swap A for B 表拿 B 替代 A；这里是修改思想实验的前提。",
@@ -995,24 +965,39 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 350300,
-      "endMs": 360300,
-      "en": "Each fruit weighs about 120 grams, which will give us a daily banana fall of 11.1 quadrillion bananas, weighing 1.33 trillion tons in total.",
-      "zh": "每根约一百二十克，这样一天会落下约 1.11 × 10¹⁶ 根香蕉，总重约一点三三万亿吨。",
-      "note": "weighing 补充总重量；quadrillion 按美制是 10¹⁵。",
+      "id": 65,
+      "startMs": 350400,
+      "endMs": 356420,
+      "en": "Each fruit weighs about 120 grams, which will give us a daily banana fall of 11.1 quadrillion bananas,",
+      "zh": "每根香蕉约一百二十克，那么一天就会落下约1.11×10¹⁶根香蕉，",
+      "note": "quadrillion 按美制为10¹⁵；数字是虚构假设中的估算。",
       "vocabs": [
         {
-          "word": "weighing 1.33 trillion tons in total",
-          "meaning": "总重一点三三万亿吨",
-          "example": "The diagram labels the imaginary harvest as weighing 1.33 trillion tons in total."
+          "word": "a daily banana fall",
+          "meaning": "一天的香蕉降落量",
+          "example": "The hypothetical model calculates a daily banana fall."
         }
       ]
     },
     {
-      "id": 68,
-      "startMs": 360300,
-      "endMs": 367300,
+      "id": 66,
+      "startMs": 357360,
+      "endMs": 360000,
+      "en": "weighing 1.33 trillion tons in total.",
+      "zh": "总重量约为1.33万亿吨。",
+      "note": "weighing 引出总重量。",
+      "vocabs": [
+        {
+          "word": "in total",
+          "meaning": "总计",
+          "example": "There were ten boxes in total."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "startMs": 360700,
+      "endMs": 366580,
       "en": "If we match average global rainfall patterns, even the Sahara Desert would receive around 15 trillion bananas.",
       "zh": "如果按全球平均降雨分布来落，就连撒哈拉沙漠也会收到约十五万亿根香蕉。",
       "note": "match 表按同样的地域分布模拟，不表示每个地方分到一样多。",
@@ -1025,9 +1010,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 367300,
-      "endMs": 376300,
+      "id": 68,
+      "startMs": 367360,
+      "endMs": 376100,
       "en": "If a medium-sized banana has about 105 calories, 15 trillion Sahara bananas alone could already feed the world's population for over two months.",
       "zh": "如果一根中等大小的香蕉约有一百零五千卡，光是撒哈拉落下的十五万亿根，按能量粗算就够全球人口吃两个多月。",
       "note": "over 表超过；这里仅比较总能量，不是现实的营养或供给方案。",
@@ -1040,9 +1025,9 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 376300,
-      "endMs": 383300,
+      "id": 69,
+      "startMs": 376660,
+      "endMs": 382700,
       "en": "For the world as a whole, the calories of all rain bananas add up to a grand total of 1.2 quintillion calories.",
       "zh": "放眼全球，所有从天而降的香蕉一共约有 1.2 × 10¹⁸ 千卡。",
       "note": "美制 quintillion 是 10¹⁸；食品语境里的 calories 通常指千卡。",
@@ -1055,9 +1040,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 383300,
-      "endMs": 389300,
+      "id": 70,
+      "startMs": 383400,
+      "endMs": 388420,
       "en": "With just one day of banana rain, we could go on feeding everyone on Earth for over a hundred years.",
       "zh": "按这个能量账，区区一天的香蕉雨，就能给地球上所有人供给一百多年。",
       "note": "just 强调所需时间短；能量账不等于实际上可保存、运输和分配。",
@@ -1070,9 +1055,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 389300,
-      "endMs": 393300,
+      "id": 71,
+      "startMs": 389160,
+      "endMs": 392580,
       "en": "Of course, in reality, the banana rain would be pretty catastrophic.",
       "zh": "当然，真要陷入这种假想场景，香蕉雨反而会是一场灾难。",
       "note": "pretty 是程度副词；in reality 表在设定里考虑更实际的后果，并非真实事件。",
@@ -1085,9 +1070,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 393300,
-      "endMs": 398300,
+      "id": 72,
+      "startMs": 393260,
+      "endMs": 397920,
       "en": "A banana falling from about 3,000 meters, the height of a mid-altitude rain cloud,",
       "zh": "按片中的简化估算，一根香蕉从约三千米高的地方落下，也就是中层雨云的高度，",
       "note": "此处用云层作高度参照；真实下落速度还受空气阻力和形状等影响。",
@@ -1100,9 +1085,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 398300,
-      "endMs": 406300,
+      "id": 73,
+      "startMs": 398260,
+      "endMs": 406320,
       "en": "would reach a velocity of 240 meters per second and strike the ground with the same kinetic energy you'd get from dropping a bowling ball off a 50-meter building.",
       "zh": "片中估算它会达到每秒二百四十米，落地时的动能相当于保龄球从五十米高处落下。",
       "note": "kinetic 指与运动有关；速度与能量比较只用于片中的简化假设。",
@@ -1115,9 +1100,9 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 406300,
-      "endMs": 411300,
+      "id": 74,
+      "startMs": 407140,
+      "endMs": 410580,
       "en": "And we're dropping over 11 quadrillion of them across the planet.",
       "zh": "而在这个设定里，全球落下的香蕉超过 1.1 × 10¹⁶ 根。",
       "note": "across 强调遍布范围，不是指每根香蕉都穿过整个地球。",
@@ -1130,9 +1115,9 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 411300,
-      "endMs": 415300,
+      "id": 75,
+      "startMs": 411420,
+      "endMs": 415340,
       "en": "One of the rainiest and therefore worst affected cities is London.",
       "zh": "按这个例子，伦敦属于雨水较多、因而受影响较重的城市之一。",
       "note": "one of 后接复数；这是片中用于举例的相对判断。",
@@ -1145,9 +1130,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 415300,
-      "endMs": 420300,
+      "id": 76,
+      "startMs": 415780,
+      "endMs": 421000,
       "en": "It would face a storm of 21 billion bananas, or 2.5 million tons.",
       "zh": "这座城将迎来二百一十亿根香蕉，总重约二百五十万吨。",
       "note": "would 表假设；storm of 也可比喻同一事物大量涌来。",
@@ -1160,9 +1145,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 420300,
-      "endMs": 427300,
+      "id": 77,
+      "startMs": 421520,
+      "endMs": 427760,
       "en": "The shower of yellow death breaks roofs, shatters windows, and decimates national monuments.",
       "zh": "这阵黄色暴雨会砸坏屋顶、震碎玻璃，还会严重损坏一些国家纪念建筑。",
       "note": "shatter 表裂成很多碎片；原片用强烈语气描写虚构后果。",
@@ -1175,9 +1160,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 427300,
-      "endMs": 434300,
+      "id": 78,
+      "startMs": 428360,
+      "endMs": 434620,
       "en": "Human bones are no match for this monsoon, so we'd need to take shelter from a banana blitz inside or underground.",
       "zh": "人体根本抵挡不了这种暴雨，在这个假设场景里，人只能躲进屋内或地下。",
       "note": "惯用说法比较两者力量差异；此处是虚构情景中的描写。",
@@ -1190,9 +1175,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 434300,
-      "endMs": 440300,
+      "id": 79,
+      "startMs": 435340,
+      "endMs": 440760,
       "en": "All around the world, cities and infrastructure, rivers and rainforests are severely damaged",
       "zh": "世界各地的城市、基础设施、河流和雨林都会受到严重破坏，",
       "note": "被动结构聚焦受损对象；severely 强调程度。",
@@ -1205,9 +1190,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 440300,
-      "endMs": 445300,
+      "id": 80,
+      "startMs": 440760,
+      "endMs": 445360,
       "en": "and clotted with a layer of banana smoothie that's already beginning to rot.",
       "zh": "还会被一层已经开始腐烂的香蕉糊堵住。",
       "note": "beginning 表过程刚开始；smoothie 是形象比喻，不是真做成饮料。",
@@ -1220,9 +1205,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 445300,
-      "endMs": 450300,
+      "id": 81,
+      "startMs": 445860,
+      "endMs": 449840,
       "en": "Trillions of mashed bananas are floating in the ocean, clogging up coastlines.",
       "zh": "数万亿根被砸烂的香蕉会漂在海上，堵在沿岸。",
       "note": "clog up 原指堵管道，这里作形象描写。",
@@ -1235,9 +1220,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 450300,
-      "endMs": 457300,
+      "id": 82,
+      "startMs": 450640,
+      "endMs": 457160,
       "en": "Picture the aftermath of all the worst oil spills and super storms combined, but way worse and kind of everywhere.",
       "zh": "想象一下最严重的漏油和超级风暴留下的烂摊子全加起来，但还要糟得多，而且到处都是。",
       "note": "aftermath 指事件过后留下的状况，不是事件进行中。",
@@ -1250,9 +1235,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 457300,
-      "endMs": 460300,
+      "id": 83,
+      "startMs": 457840,
+      "endMs": 459580,
       "en": "And our problems are just getting started.",
       "zh": "而麻烦才刚刚开始。",
       "note": "just 强调后面还有发展；用于段落转折。",
@@ -1265,9 +1250,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 460300,
-      "endMs": 464300,
+      "id": 84,
+      "startMs": 460220,
+      "endMs": 464200,
       "en": "The rotting banana mush contains 160 billion tons of methane,",
       "zh": "按片中的估算，这些腐烂的香蕉糊含有约一千六百亿吨甲烷，",
       "note": "mush 指被压成或泡成的稠软糊状物；数值沿用视频虚构假设。",
@@ -1280,25 +1265,10 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 464300,
-      "endMs": 465300,
-      "en": "280...",
-      "zh": "相当于……",
-      "note": "下条接 times，合起来读作 two hundred and eighty times，表示比较的倍数。",
-      "vocabs": [
-        {
-          "word": "280",
-          "meaning": "二百八十",
-          "example": "The hall has 280 seats."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 465300,
-      "endMs": 470260,
-      "en": "times our current annual emissions as a planet. Methane traps around 28 times",
+      "id": 85,
+      "startMs": 464620,
+      "endMs": 470300,
+      "en": "280 times our current annual emissions as a planet. Methane traps around 28 times",
       "zh": "全球目前甲烷年排放量的 280 倍。按约百年尺度，等质量甲烷的全球增温潜势大约",
       "note": "280 倍承接上句；annual 是以一年为单位，后半句用的是另一项比较。",
       "vocabs": [
@@ -1310,12 +1280,12 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 470260,
-      "endMs": 474860,
-      "en": "more heat than CO2. Adding this much greenhouse gas this quickly will lead to",
-      "zh": "为二氧化碳的 28 倍。这么短的时间里增加这么多温室气体，会让",
-      "note": "约 28 倍指按等质量排放、在约百年尺度比较的全球增温潜势，不是所有时点的固定倍数。见 [IPCC 报告说明](https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-II.pdf)。",
+      "id": 86,
+      "startMs": 470300,
+      "endMs": 479300,
+      "en": "more heat than CO2. Adding this much greenhouse gas this quickly will lead to a catastrophic and sudden spike in global temperatures. Most ecosystems",
+      "zh": "为二氧化碳的 28 倍。这么短的时间里增加这么多温室气体，会让全球气温突然灾难性飙升。多数生态系统",
+      "note": "约 28 倍指按等质量排放、在约百年尺度比较的全球增温潜势，不是所有时点的固定倍数。见 [IPCC 报告说明](https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_Annex-II.pdf)。 spike 指短期内迅速抬升；这是视频虚构情景的推演。",
       "vocabs": [
         {
           "word": "greenhouse gas",
@@ -1325,24 +1295,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 474860,
-      "endMs": 479460,
-      "en": "a catastrophic and sudden spike in global temperatures. Most ecosystems",
-      "zh": "全球气温突然灾难性飙升。多数生态系统",
-      "note": "spike 指短期内迅速抬升；这是视频虚构情景的推演。",
-      "vocabs": [
-        {
-          "word": "a catastrophic and sudden spike",
-          "meaning": "灾难性的急剧飙升",
-          "example": "The broken sensor showed a catastrophic and sudden spike in the fictional control room."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 479460,
-      "endMs": 483060,
+      "id": 87,
+      "startMs": 479300,
+      "endMs": 482940,
       "en": "won't be able to handle it and will witness a devastating mass extinction",
       "zh": "将无法承受，并面临毁灭性的大灭绝",
       "note": "mass 在这里表示广泛、大规模；devastating 强调后果严重。",
@@ -1355,9 +1310,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 483060,
-      "endMs": 489499,
+      "id": 88,
+      "startMs": 482940,
+      "endMs": 489400,
       "en": "event. In short banana rain is an apocalypse level catastrophe. Okay",
       "zh": "事件。总之，下香蕉雨就是一场末日级灾难。好吧，",
       "note": "放在总结前，压缩前面的情景和推论。",
@@ -1370,12 +1325,12 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 489499,
-      "endMs": 493380,
-      "en": "hopefully your question has been properly answered. It's time to wrap up",
-      "zh": "希望我们已经把你的问题好好回答了。今天就要收尾",
-      "note": "是较口语的结束表达，可用于会议、活动或视频。",
+      "id": 89,
+      "startMs": 490160,
+      "endMs": 497840,
+      "en": "hopefully your question has been properly answered. It's time to wrap up for the day. Please keep sending us your amazing questions even and especially if",
+      "zh": "希望我们已经把你的问题好好回答了。今天就要收尾啦。请继续把有意思的问题发给我们，哪怕，或者说尤其是，",
+      "note": "是较口语的结束表达，可用于会议、活动或视频。 even 和 especially 连用形成幽默反转；if 从句接下一条。",
       "vocabs": [
         {
           "word": "wrap up",
@@ -1385,24 +1340,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 493380,
-      "endMs": 497740,
-      "en": "for today. Please keep sending us your amazing questions even and especially if",
-      "zh": "啦。请继续把有意思的问题发给我们，哪怕，或者说尤其是，",
-      "note": "even 和 especially 连用形成幽默反转；if 从句接下一条。",
-      "vocabs": [
-        {
-          "word": "even and especially if",
-          "meaning": "即便如此，而且尤其在这种情况下",
-          "example": "Show me the sketch, even and especially if it looks unfinished."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 497740,
-      "endMs": 501060,
+      "id": 90,
+      "startMs": 497840,
+      "endMs": 501020,
       "en": "they're stupid. We're collecting them and we'll answer more of them in the",
       "zh": "那些听起来傻乎乎的问题。我们会把它们收集起来，之后再回答更多。",
       "note": "them 回指观众的问题，进行时表示正在持续。",
@@ -1415,9 +1355,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 501060,
-      "endMs": 507379,
+      "id": 91,
+      "startMs": 501020,
+      "endMs": 507320,
       "en": "future. Wow that escalated quickly. Like that time I downloaded some random",
       "zh": "哇，事情升级得可真快。就像我那次随手下载了某个来路不明的",
       "note": "escalate 表升级；常以调侃口吻评论事态急转。",
@@ -1430,8 +1370,8 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 507379,
+      "id": 92,
+      "startMs": 507320,
       "endMs": 512860,
       "en": "software from a sketchy website. Not stupid at all. We tried out NordVPN to",
       "zh": "网站上的软件。那可一点都不傻。原片说，他们试过用 NordVPN 来",
@@ -1445,9 +1385,9 @@
       ]
     },
     {
-      "id": 97,
+      "id": 93,
       "startMs": 512860,
-      "endMs": 517960,
+      "endMs": 517940,
       "en": "avoid that sort of catastrophe. Go to NordVPN.com slash Kurzgesagt to make",
       "zh": "避免这类麻烦。广告当时给出了赞助页面，声称能帮助确保",
       "note": "sort of 在这里是“某种类型的”，不是“有一点”；仅转述历史广告。",
@@ -1460,9 +1400,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 517960,
-      "endMs": 522540,
+      "id": 94,
+      "startMs": 517940,
+      "endMs": 522640,
       "en": "sure malicious websites are blocked, web trackers stopped and pesky ads are",
       "zh": "恶意网站被拦截、网络追踪器被挡住、烦人的广告被",
       "note": "pesky 是轻松口语，指某物很恼人；这些是当时的产品宣称。",
@@ -1475,10 +1415,10 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 522580,
-      "endMs": 527540,
-      "en": "hidden. NordVPN threat protection scans files during downloads and removes",
+      "id": 95,
+      "startMs": 522640,
+      "endMs": 527640,
+      "en": "hidden. NordVPN's Threat protection scans files during downloads and removes",
       "zh": "隐藏。广告还称，NordVPN 的威胁防护功能会在下载时扫描文件，并",
       "note": "scan 指检查内容；这里只复述功能宣传，不作安全保证。",
       "vocabs": [
@@ -1490,9 +1430,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 527540,
-      "endMs": 531659,
+      "id": 96,
+      "startMs": 527640,
+      "endMs": 531700,
       "en": "malware and trackers automatically and they warn you of any apps that seem",
       "zh": "自动移除恶意软件和追踪器，也会对看起来有风险的应用",
       "note": "warn someone of 后接危险或问题；功能范围为当时的宣传。",
@@ -1505,8 +1445,8 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 531659,
+      "id": 97,
+      "startMs": 531700,
       "endMs": 537060,
       "en": "risky. I'm looking at you there. On top NordVPN offers many more features.",
       "zh": "发出提醒。说的就是你。赞助方还称，NordVPN 有许多其他功能。",
@@ -1520,12 +1460,12 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 537060,
-      "endMs": 540820,
-      "en": "Summer is travel season and NordVPN encrypts your connection when you",
-      "zh": "夏天是出游旺季。原片称，NordVPN 会为你的连接加密，当你",
-      "note": "season 指某活动较集中的时段；后半句仍是历史广告说法。",
+      "id": 98,
+      "startMs": 537480,
+      "endMs": 545120,
+      "en": "Summer is travel season and NordVPN encrypts your connection when you connect to unknown Wi-Fi stations in hotels, airports or cafes. You can",
+      "zh": "夏天是出游旺季。原片称，NordVPN 会为你的连接加密，当你连上酒店、机场或咖啡馆里不熟悉的 Wi‑Fi 时也是如此。",
+      "note": "season 指某活动较集中的时段；后半句仍是历史广告说法。 connect to 常搭配网络或系统；此处只复述片中场景。",
       "vocabs": [
         {
           "word": "travel season",
@@ -1535,24 +1475,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 540820,
-      "endMs": 545080,
-      "en": "connect to unknown Wi-Fi stations in hotels, airports or cafes. You can",
-      "zh": "连上酒店、机场或咖啡馆里不熟悉的 Wi‑Fi 时也是如此。",
-      "note": "connect to 常搭配网络或系统；此处只复述片中场景。",
-      "vocabs": [
-        {
-          "word": "connect to",
-          "meaning": "连接到……",
-          "example": "The projector can connect to the classroom display."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 545080,
-      "endMs": 550260,
+      "id": 99,
+      "startMs": 545120,
+      "endMs": 550300,
       "en": "choose from over 7,000 fast servers in 111 countries around the world. So you",
       "zh": "按当时的广告，服务有七千多台高速服务器可选，分布在全球 111 个国家。于是，",
       "note": "from 引出可选范围；数字是片中宣传口径，不代表现在。",
@@ -1565,12 +1490,12 @@
       ]
     },
     {
-      "id": 105,
+      "id": 100,
       "startMs": 550300,
-      "endMs": 554740,
-      "en": "can also access your home content from abroad. You can also book flights, hotels",
-      "zh": "广告说，身在国外也可以访问家乡的内容；还说航班、酒店",
-      "note": "abroad 是副词，不需要另加冠词；仅转述广告，不说明实际操作。",
+      "endMs": 558080,
+      "en": "can also access your home content from abroad. You can also book flights, hotels or rental cars more cheaply thanks to the price difference in different",
+      "zh": "广告说，身在国外也可以访问家乡的内容；还说航班、酒店和租车可能更便宜，理由是不同国家存在价格差异。",
+      "note": "abroad 是副词，不需要另加冠词；仅转述广告，不说明实际操作。 difference 可指两地或两种方式下的差别；优惠是广告说法，不作保证。",
       "vocabs": [
         {
           "word": "from abroad",
@@ -1580,27 +1505,12 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 554740,
-      "endMs": 558180,
-      "en": "or rental cars more cheaply thanks to the price difference in different",
-      "zh": "和租车可能更便宜，理由是不同国家存在价格差异。",
-      "note": "difference 可指两地或两种方式下的差别；优惠是广告说法，不作保证。",
-      "vocabs": [
-        {
-          "word": "price difference",
-          "meaning": "价格差异",
-          "example": "The price difference between the two editions surprised me."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 558180,
-      "endMs": 561960,
-      "en": "countries regardless of whether you're surfing with a computer, tablet or",
-      "zh": "无论用电脑还是平板上网，",
-      "note": "whether 从句列出可选情况，下一句补上手机。",
+      "id": 101,
+      "startMs": 558080,
+      "endMs": 566540,
+      "en": "countries regardless of whether you're surfing with a computer, tablet or smartphone. NordVPN is compatible with all major platforms and can be used on",
+      "zh": "无论用电脑还是平板上网，或用智能手机。原片称，NordVPN 兼容各大平台，并可在",
+      "note": "whether 从句列出可选情况，下一句补上手机。 with 后接能配合使用的系统；兼容范围来自当时广告。",
       "vocabs": [
         {
           "word": "regardless of whether",
@@ -1610,27 +1520,12 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 561960,
-      "endMs": 566500,
-      "en": "smartphone. NordVPN is compatible with all major platforms and can be used on",
-      "zh": "或用智能手机。原片称，NordVPN 兼容各大平台，并可在",
-      "note": "with 后接能配合使用的系统；兼容范围来自当时广告。",
-      "vocabs": [
-        {
-          "word": "compatible with",
-          "meaning": "与……兼容",
-          "example": "The spare cable is compatible with the old projector."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 566500,
-      "endMs": 570940,
-      "en": "10 devices simultaneously. If you want to discover all the services NordVPN",
-      "zh": "十台设备上同时使用。原片还介绍了想了解更多服务时的",
-      "note": "simultaneously 表示在同一时间；设备数量为原片宣传。",
+      "id": 102,
+      "startMs": 566540,
+      "endMs": 575540,
+      "en": "10 devices simultaneously. If you want to discover all the services NordVPN offers go to NordVPN.com slash Kurzgesagt to get four months extra on",
+      "zh": "十台设备上同时使用。原片还介绍了想了解更多服务时的活动详情：当时两年期套餐宣传额外赠送四个月。",
+      "note": "simultaneously 表示在同一时间；设备数量为原片宣传。 extra 这里跟在时间量之后；是当时的广告，不代表现在。",
       "vocabs": [
         {
           "word": "10 devices simultaneously",
@@ -1640,24 +1535,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 570940,
-      "endMs": 575540,
-      "en": "offers go to NordVPN.com slash Kurzgesagt to get four months extra on",
-      "zh": "活动详情：当时两年期套餐宣传额外赠送四个月。",
-      "note": "extra 这里跟在时间量之后；是当时的广告，不代表现在。",
-      "vocabs": [
-        {
-          "word": "four months extra",
-          "meaning": "额外四个月",
-          "example": "The library offered four months extra on the loan during renovations."
-        }
-      ]
-    },
-    {
-      "id": 111,
+      "id": 103,
       "startMs": 575540,
-      "endMs": 582060,
+      "endMs": 580680,
       "en": "a two-year plan. All risk-free with NordVPN's 30-day money-back guarantee.",
       "zh": "原片还用三十天退款保证来宣传这项优惠，称没有风险。",
       "note": "money-back 作复合定语；“无风险”和条款均为当时广告措辞，不作确认。",
@@ -1670,9 +1550,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 582060,
-      "endMs": 588260,
+      "id": 104,
+      "startMs": 582540,
+      "endMs": 588340,
       "en": "It's time to reveal our darkest secret. This may come as a surprise to you",
       "zh": "现在来揭晓我们最深的秘密。这事可能会让你吃惊，",
       "note": "come as 表事情给人的感受或影响。",
@@ -1685,9 +1565,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 588260,
-      "endMs": 594700,
+      "id": 105,
+      "startMs": 588760,
+      "endMs": 594660,
       "en": "but Kurzgesagt is not actually run by birbs but by humans. Now you might",
       "zh": "但 Kurzgesagt 其实不是由小鸟运营，而是由人运营。你或许会",
       "note": "run 在被动结构中是经营或运营；birbs 是 bird 的俏皮写法。",
@@ -1700,8 +1580,8 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 594700,
+      "id": 106,
+      "startMs": 594660,
       "endMs": 599820,
       "en": "wonder how's this possible? So many people spending hundreds of hours on",
       "zh": "纳闷：这是怎么做到的？这么多人投入数百个小时",
@@ -1715,7 +1595,7 @@
       ]
     },
     {
-      "id": 115,
+      "id": 107,
       "startMs": 599820,
       "endMs": 603700,
       "en": "research writing and animating the Kurzgesagt videos that are then",
@@ -1730,9 +1610,9 @@
       ]
     },
     {
-      "id": 116,
+      "id": 108,
       "startMs": 603700,
-      "endMs": 609060,
+      "endMs": 609100,
       "en": "released for free. Well the answer is simple, it's possible because of our",
       "zh": "免费发布。答案很简单：之所以做得到，是因为有我们的",
       "note": "for free 指观众不需要为获取视频付费，不表示制作没有成本。",
@@ -1745,9 +1625,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 609060,
-      "endMs": 614260,
+      "id": 109,
+      "startMs": 609100,
+      "endMs": 614520,
       "en": "shop. Our products are a piece of Kurzgesagt that you can touch, read and",
       "zh": "商店。这些商品是你能摸到、读到、带在身边的",
       "note": "a piece of 把频道的风格或精神比作可带走的一部分；属原片商店口播。",
@@ -1760,12 +1640,12 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 614260,
-      "endMs": 618780,
-      "en": "have around you. Just like our videos they're a vital part of our dream to",
-      "zh": "Kurzgesagt。和视频一样，它们也是我们梦想中很重要的一部分：",
-      "note": "vital 表示非常重要，of 引出它归属的整体。",
+      "id": 110,
+      "startMs": 614520,
+      "endMs": 620780,
+      "en": "have around you. Just like our videos they're a vital part of our dream to inspire people all around the world.",
+      "zh": "Kurzgesagt。和视频一样，它们也是我们梦想中很重要的一部分：给全世界的人带来启发。",
+      "note": "vital 表示非常重要，of 引出它归属的整体。 all 加强范围；这里表示创作者的愿望。",
       "vocabs": [
         {
           "word": "a vital part",
@@ -1775,24 +1655,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 618780,
-      "endMs": 622220,
-      "en": "inspire people all around the world.",
-      "zh": "给全世界的人带来启发。",
-      "note": "all 加强范围；这里表示创作者的愿望。",
-      "vocabs": [
-        {
-          "word": "all around the world",
-          "meaning": "世界各地",
-          "example": "The festival drew performers from all around the world."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 620300,
-      "endMs": 626340,
+      "id": 111,
+      "startMs": 621500,
+      "endMs": 626300,
       "en": "Our carefully researched infographic posters are now part of so many people's homes",
       "zh": "我们精心研究制作的信息图海报，如今已走进许多人的家里，",
       "note": "carefully 修饰过去分词 researched，整个短语修饰海报，强调背后的研究。",
@@ -1805,9 +1670,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 626340,
-      "endMs": 631840,
+      "id": 112,
+      "startMs": 626300,
+      "endMs": 631720,
       "en": "teaching them about evolution, black holes and the night sky, while our gratitude journal",
       "zh": "帮大家了解演化、黑洞和夜空；至于我们的感恩手账，",
       "note": "分词短语承接上一句，补充说明海报在读者家中发挥的作用。",
@@ -1820,9 +1685,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 631840,
-      "endMs": 637080,
+      "id": 113,
+      "startMs": 631720,
+      "endMs": 637100,
       "en": "helps improve lives every day. A special thanks goes out to everyone who appreciates",
       "zh": "也每天为大家的生活带来一点改善。特别感谢所有欣赏",
       "note": "go out to 在这里不是“外出”，而是表示把谢意送给某人；前半句是频道自己的产品表述。",
@@ -1835,9 +1700,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 637080,
-      "endMs": 643200,
+      "id": 114,
+      "startMs": 637100,
+      "endMs": 643020,
       "en": "our weirder product ideas. Every Kurzgesagt product you buy directly funds another moment",
       "zh": "我们那些古怪一点的产品点子的人。每买一件 Kurzgesagt 的产品，就能直接支持我们再多花一点时间",
       "note": "fund 在这里是动词；这是频道解释产品收入用途的说法。",
@@ -1850,9 +1715,9 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 643200,
-      "endMs": 648159,
+      "id": 115,
+      "startMs": 643020,
+      "endMs": 648020,
       "en": "we get to spend working on our videos, and you get a special piece of Kurzgesagt",
       "zh": "制作视频，而你也会收到一件特别的 Kurzgesagt 收藏品，",
       "note": "get to 表示有机会做某事；spend time 后可接动名词。",
@@ -1865,9 +1730,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 648159,
-      "endMs": 653800,
+      "id": 116,
+      "startMs": 648020,
+      "endMs": 653740,
       "en": "in return. Thank you so much for being a part of our story and for making this channel",
       "zh": "作为回报。非常感谢你成为我们故事的一部分，也感谢你让这个频道",
       "note": "与上一条一起读，表示观众的支持和收到的东西之间的对应。",
@@ -1880,9 +1745,9 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 653800,
-      "endMs": 658800,
+      "id": 117,
+      "startMs": 653740,
+      "endMs": 658680,
       "en": "possible. The birb humans of Kurzgesagt are eternally grateful.",
       "zh": "得以存在。Kurzgesagt 的“鸟鸟人类”永远心怀感激。",
       "note": "eternally 带夸张的感谢语气；birb 是 bird 的俏皮网络拼法。",
