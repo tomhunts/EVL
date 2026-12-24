@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 4000,
+      "endMs": 3220,
       "en": "You will never leave the solar system.",
       "zh": "你永远不会离开太阳系。",
       "note": "will never 用绝对口吻开场；这是旁白要讨论的判断。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 4000,
-      "endMs": 6000,
+      "startMs": 4080,
+      "endMs": 5600,
       "en": "Nobody alive today will.",
       "zh": "今天活着的人，谁都不会。",
       "note": "will 后省略前条的动词短语；alive 修饰 nobody。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 6000,
-      "endMs": 8000,
+      "startMs": 6360,
+      "endMs": 7660,
       "en": "And maybe no human ever.",
       "zh": "也许永远不会有人做到。",
       "note": "短句继续省略动作；maybe 表示推测而非定论。",
@@ -51,11 +51,11 @@
     },
     {
       "id": 4,
-      "startMs": 8000,
-      "endMs": 11000,
-      "en": "Locked in by an invisible barrier,",
-      "zh": "我们被一道看不见的屏障困住了。",
-      "note": "locked in 是省略主语的被动片段，接前文的限制。",
+      "startMs": 8440,
+      "endMs": 14280,
+      "en": "Locked in by an invisible barrier, impossible to overcome for carbon-based animals like us.",
+      "zh": "我们被一道看不见的屏障困住了。对我们这样的碳基动物来说，它无法跨越。",
+      "note": "locked in 是省略主语的被动片段，接前文的限制。 overcome 多搭配障碍或困难；此处强调距离给生物带来的限制。",
       "vocabs": [
         {
           "word": "an invisible barrier",
@@ -66,26 +66,11 @@
     },
     {
       "id": 5,
-      "startMs": 11000,
-      "endMs": 15000,
-      "en": "impossible to overcome for carbon-based animals like us.",
-      "zh": "对我们这样的碳基动物来说，它无法跨越。",
-      "note": "overcome 多搭配障碍或困难；此处强调距离给生物带来的限制。",
-      "vocabs": [
-        {
-          "word": "impossible to overcome",
-          "meaning": "无法克服；无法跨越",
-          "example": "The delay was difficult, but not impossible to overcome."
-        }
-      ]
-    },
-    {
-      "id": 6,
-      "startMs": 15000,
-      "endMs": 20000,
-      "en": "And not just us, there may be millions of alien civilizations in the universe,",
-      "zh": "而且可能不只是我们：宇宙里或许存在数百万个外星文明……",
-      "note": "there may be 只提出可能存在，数字不是已观测到的数量。",
+      "startMs": 14860,
+      "endMs": 23860,
+      "en": "And not just us, there may be millions of alien civilizations in the universe, none of them ever able to venture into deep space in a meaningful way.",
+      "zh": "而且可能不只是我们：宇宙里或许存在数百万个外星文明……却没有任何一个能真正深入探索太空。",
+      "note": "there may be 只提出可能存在，数字不是已观测到的数量。 venture 比 go 多一层未知或风险；in a meaningful way 排除形式上短暂到达。",
       "vocabs": [
         {
           "word": "alien civilizations",
@@ -95,24 +80,9 @@
       ]
     },
     {
-      "id": 7,
-      "startMs": 20000,
-      "endMs": 25000,
-      "en": "none of them ever able to venture into deep space in a meaningful way.",
-      "zh": "却没有任何一个能真正深入探索太空。",
-      "note": "venture 比 go 多一层未知或风险；in a meaningful way 排除形式上短暂到达。",
-      "vocabs": [
-        {
-          "word": "venture into",
-          "meaning": "冒险进入；迈入未知领域",
-          "example": "Few hikers venture into the canyon after sunset."
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "startMs": 25000,
-      "endMs": 27000,
+      "id": 6,
+      "startMs": 24580,
+      "endMs": 26620,
       "en": "Okay, but how can this be?",
       "zh": "好，可这怎么可能呢？",
       "note": "this 指前述令人意外的判断，用问句转向解释。",
@@ -125,12 +95,12 @@
       ]
     },
     {
-      "id": 9,
-      "startMs": 27000,
-      "endMs": 32000,
-      "en": "We've made countless videos imagining how the exploration of the galaxy and beyond",
-      "zh": "我们做过无数视频，想象探索银河系乃至更远的地方……",
-      "note": "and beyond 把范围延伸到前面事物之外。",
+      "id": 7,
+      "startMs": 27120,
+      "endMs": 33720,
+      "en": "We've made countless videos imagining how the exploration of the galaxy and beyond should just be a question of time,",
+      "zh": "我们做过无数视频，想象探索银河系乃至更远的地方……应该只是时间问题……",
+      "note": "and beyond 把范围延伸到前面事物之外。 这里不指要回答有关时间的问题，而是认为结果迟早会发生。",
       "vocabs": [
         {
           "word": "the galaxy and beyond",
@@ -140,24 +110,9 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 32000,
-      "endMs": 34000,
-      "en": "should just be a question of time,",
-      "zh": "应该只是时间问题……",
-      "note": "这里不指要回答有关时间的问题，而是认为结果迟早会发生。",
-      "vocabs": [
-        {
-          "word": "a question of time",
-          "meaning": "时间问题；只是早晚的事",
-          "example": "With enough practice, it was only a question of time."
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "startMs": 34000,
-      "endMs": 38000,
+      "id": 8,
+      "startMs": 34040,
+      "endMs": 37280,
       "en": "sort of mandatory for civilizations at a certain point.",
       "zh": "文明到了一定阶段，好像就非做不可。",
       "note": "sort of 缓和 mandatory；形容先前设想，不是通行法则。",
@@ -170,9 +125,9 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 38000,
-      "endMs": 40000,
+      "id": 9,
+      "startMs": 37920,
+      "endMs": 39020,
       "en": "But there's a catch.",
       "zh": "可事情没那么简单。",
       "note": "catch 指乍看没察觉的障碍，而非抓住东西。",
@@ -185,9 +140,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 40000,
-      "endMs": 42000,
+      "id": 10,
+      "startMs": 39580,
+      "endMs": 41720,
       "en": "We're pushing up against fundamental physics.",
       "zh": "我们遇到的是基础物理规律的限制。",
       "note": "比喻想继续向前时碰到约束；fundamental 是基础性的。",
@@ -200,9 +155,9 @@
       ]
     },
     {
-      "id": 14,
-      "startMs": 42000,
-      "endMs": 46000,
+      "id": 11,
+      "startMs": 42340,
+      "endMs": 45440,
       "en": "What is this barrier made of dust and nothingness?",
       "zh": "这道由尘埃和空寂构成的屏障，到底是什么？",
       "note": "nothingness 形容太空空旷；屏障是比喻，不是物质墙。",
@@ -215,9 +170,9 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 46000,
-      "endMs": 49000,
+      "id": 12,
+      "startMs": 46040,
+      "endMs": 48060,
       "en": "And why is it so hard to overcome?",
       "zh": "为什么它这么难以跨越？",
       "note": "so 加强 hard，it 回指无形的屏障。",
@@ -230,9 +185,9 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 49000,
-      "endMs": 52000,
+      "id": 13,
+      "startMs": 48760,
+      "endMs": 51260,
       "en": "You don't understand how large space is.",
       "zh": "你其实不知道太空有多大。",
       "note": "嵌入式疑问句用陈述语序；space 在此指宇宙空间。",
@@ -245,9 +200,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 52000,
-      "endMs": 54000,
+      "id": 14,
+      "startMs": 51800,
+      "endMs": 52540,
       "en": "We don't either.",
       "zh": "我们也不知道。",
       "note": "否定句用 either 表示「也」；省略上条已知的动词短语。",
@@ -260,12 +215,12 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 54000,
-      "endMs": 58000,
-      "en": "Realizing the size of space is impossible for our ape brains",
-      "zh": "对我们这颗猿类大脑来说，要概念化太空的尺度是不可能的……",
-      "note": "realizing 作主语；ape brains 是旁白对人类直觉的调侃。",
+      "id": 15,
+      "startMs": 53560,
+      "endMs": 62200,
+      "en": "Conceptualizing the size of space is impossible for our ape brains that evolved to understand distances like right here and over the next hill.",
+      "zh": "对我们这颗猿类大脑来说，要概念化太空的尺度是不可能的……它演化出来理解的是「就在这儿」或「翻过前面那座山」这样的距离。",
+      "note": "Conceptualizing 在此是动名词作主语，表示形成对巨大尺度的概念；ape brains 是旁白对人类直觉的调侃。 like 引出适于生活经验的尺度例子。",
       "vocabs": [
         {
           "word": "the size of space",
@@ -275,24 +230,9 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 58000,
-      "endMs": 63000,
-      "en": "that evolved to understand distances like right here and over the next hill.",
-      "zh": "它演化出来理解的是「就在这儿」或「翻过前面那座山」这样的距离。",
-      "note": "like 引出适于生活经验的尺度例子。",
-      "vocabs": [
-        {
-          "word": "over the next hill",
-          "meaning": "越过前面那座山",
-          "example": "The campsite is just over the next hill."
-        }
-      ]
-    },
-    {
-      "id": 20,
-      "startMs": 63000,
-      "endMs": 69000,
+      "id": 16,
+      "startMs": 62940,
+      "endMs": 68620,
       "en": "Space is so absurdly huge that we just check out and just hear very far.",
       "zh": "太空大得离谱，我们索性不再细想，听到的只剩「很远」。",
       "note": "不指办理退房；so ... that 表示规模之大让人不再深入理解。",
@@ -305,9 +245,9 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 69000,
-      "endMs": 74000,
+      "id": 17,
+      "startMs": 68860,
+      "endMs": 73460,
       "en": "Very far and a million times very far feels the same.",
       "zh": "「很远」和「很远的一百万倍」，感觉没两样。",
       "note": "把两个短语作为粗略的心理印象对比，不是说距离相等。",
@@ -320,9 +260,9 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 74000,
-      "endMs": 76000,
+      "id": 18,
+      "startMs": 74020,
+      "endMs": 75220,
       "en": "But it's not.",
       "zh": "但实际不是。",
       "note": "not 省略前条的相同判断；短句用以突然纠正直觉。",
@@ -335,9 +275,9 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 76000,
-      "endMs": 80000,
+      "id": 19,
+      "startMs": 76060,
+      "endMs": 79560,
       "en": "To help our brains, let's start with what makes us cross distances.",
       "zh": "为了给大脑一点帮助，先从让我们跨越距离的东西说起。",
       "note": "what 引出开始讨论的对象；下条才揭晓答案。",
@@ -350,9 +290,9 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 80000,
-      "endMs": 82000,
+      "id": 20,
+      "startMs": 79560,
+      "endMs": 80560,
       "en": "Speed.",
       "zh": "速度。",
       "note": "用单独的名词揭晓前一条提出的主题。",
@@ -365,12 +305,12 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 82000,
-      "endMs": 87000,
-      "en": "The fastest a human ever traveled in space were astronauts at 40,000 kilometers an hour,",
-      "zh": "旁白给出的人类太空旅行速度纪录，是宇航员达到的每小时 40,000 公里……",
-      "note": "an hour 表每小时；这里是节目对历史纪录取整后的表达。",
+      "id": 21,
+      "startMs": 81480,
+      "endMs": 89040,
+      "en": "The fastest a human ever traveled in space were astronauts at 40,000 kilometers an hour, returning from the moon in 1969.",
+      "zh": "旁白给出的人类太空旅行速度纪录，是宇航员达到的每小时 40,000 公里……当时是 1969 年，他们正从月球返回。",
+      "note": "an hour 表每小时；这里是节目对历史纪录取整后的表达。 分词短语补充宇航员当时的飞行背景。",
       "vocabs": [
         {
           "word": "kilometers an hour",
@@ -380,24 +320,9 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 87000,
-      "endMs": 90000,
-      "en": "returning from the moon in 1969.",
-      "zh": "当时是 1969 年，他们正从月球返回。",
-      "note": "分词短语补充宇航员当时的飞行背景。",
-      "vocabs": [
-        {
-          "word": "returning from the moon",
-          "meaning": "从月球返回",
-          "example": "The documentary follows a crew returning from the moon."
-        }
-      ]
-    },
-    {
-      "id": 27,
+      "id": 22,
       "startMs": 90000,
-      "endMs": 93000,
+      "endMs": 91940,
       "en": "Not bad, but way too slow.",
       "zh": "不错，可还是太慢了。",
       "note": "way 是口语程度副词，加强 too slow。",
@@ -410,12 +335,12 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 93000,
-      "endMs": 97000,
-      "en": "The fastest thing humans have ever built by far is the Parker solar probe,",
-      "zh": "按影片说法，人类造过的东西里，最快的也远超其他，那就是帕克太阳探测器。",
-      "note": "by far 加强最高级，强调领先幅度。",
+      "id": 23,
+      "startMs": 92660,
+      "endMs": 99240,
+      "en": "The fastest thing humans have ever built by far is the Parker solar probe, which at this moment uses a physics cheat code",
+      "zh": "按影片说法，人类造过的东西里，最快的也远超其他，那就是帕克太阳探测器。故事讲到这里时，它用了一招像是在物理规则里开了外挂的办法……",
+      "note": "by far 加强最高级，强调领先幅度。 cheat code 借自游戏；这里夸张说借物理现象实现飞行目标，并未违反规律。",
       "vocabs": [
         {
           "word": "by far",
@@ -425,24 +350,9 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 97000,
-      "endMs": 100000,
-      "en": "which at this moment uses a physics cheat code",
-      "zh": "故事讲到这里时，它用了一招像是在物理规则里开了外挂的办法……",
-      "note": "cheat code 借自游戏；这里夸张说借物理现象实现飞行目标，并未违反规律。",
-      "vocabs": [
-        {
-          "word": "a physics cheat code",
-          "meaning": "物理上的「外挂」；借物理规律取巧的办法",
-          "example": "The teacher called the shortcut a physics cheat code."
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "startMs": 100000,
-      "endMs": 104000,
+      "id": 24,
+      "startMs": 99240,
+      "endMs": 103240,
       "en": "hurling around the gravity well of Venus, accelerating to get closer to the sun.",
       "zh": "它高速飞掠金星的引力井，并在向太阳靠近时加速。",
       "note": "引力井是对引力势的形象描述；不要把飞掠与随后靠近太阳时加速简单当成同一步。",
@@ -455,12 +365,12 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 104000,
-      "endMs": 106000,
-      "en": "After seven years of doing this,",
-      "zh": "这样做了七年之后……",
-      "note": "this 指反复进行的前述飞行动作；after 引出时间框架。",
+      "id": 25,
+      "startMs": 103680,
+      "endMs": 110460,
+      "en": "After seven years of doing this, the probe is shooting through space at a breathtaking 635,000 kilometers an hour,",
+      "zh": "这样做了七年之后……这架探测器正在太空中疾驰，时速达到惊人的 635,000 公里。",
+      "note": "this 指反复进行的前述飞行动作；after 引出时间框架。 breathtaking 表令人惊叹；这里保留影片用于比较的速度，不是当前纪录。",
       "vocabs": [
         {
           "word": "seven years of doing this",
@@ -470,24 +380,9 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 106000,
-      "endMs": 111000,
-      "en": "the probe is shooting through space at a breathtaking 635,000 kilometers an hour,",
-      "zh": "这架探测器正在太空中疾驰，时速达到惊人的 635,000 公里。",
-      "note": "breathtaking 表令人惊叹；这里保留影片用于比较的速度，不是当前纪录。",
-      "vocabs": [
-        {
-          "word": "at a breathtaking",
-          "meaning": "以惊人的……",
-          "example": "The company expanded at a breathtaking pace."
-        }
-      ]
-    },
-    {
-      "id": 33,
-      "startMs": 111000,
-      "endMs": 117000,
+      "id": 26,
+      "startMs": 110820,
+      "endMs": 116140,
       "en": "fast enough to go around the world in four minutes or to cover the distance from Earth to the moon in 36.",
       "zh": "快到四分钟就能绕地球一圈，或用三十六分钟走完地月间的距离。",
       "note": "cover 在此是行进一段距离；36 省略了上一分句的 minutes。",
@@ -500,9 +395,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 117000,
-      "endMs": 123000,
+      "id": 27,
+      "startMs": 116520,
+      "endMs": 122200,
       "en": "So let's pretend we had a spaceship that fast with a human crew ready to explore the universe.",
       "zh": "现在就假设，我们有一艘飞得这么快、载着人类船员、准备探索宇宙的飞船。",
       "note": "pretend 此处提出思想实验，不是指骗观众；had 用过去式表示假设。",
@@ -515,12 +410,12 @@
       ]
     },
     {
-      "id": 35,
+      "id": 28,
       "startMs": 123000,
-      "endMs": 126000,
-      "en": "Current rockets would need seven to ten months to reach Mars,",
-      "zh": "现在的火箭抵达火星要七到十个月……",
-      "note": "不定式给出这段时间用来完成什么；是旁白用于对比的粗略场景。",
+      "endMs": 129280,
+      "en": "Current rockets would need seven to ten months to reach Mars, but our new spaceship covers the distance in just two weeks.",
+      "zh": "现在的火箭抵达火星要七到十个月……而我们的新飞船只要两周就能飞完这段距离。",
+      "note": "不定式给出这段时间用来完成什么；是旁白用于对比的粗略场景。 in 在此表示完成所需时长；just 突出和前文的落差。",
       "vocabs": [
         {
           "word": "to reach Mars",
@@ -530,24 +425,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 126000,
-      "endMs": 130000,
-      "en": "but our new spaceship covers the distance in just two weeks.",
-      "zh": "而我们的新飞船只要两周就能飞完这段距离。",
-      "note": "in 在此表示完成所需时长；just 突出和前文的落差。",
-      "vocabs": [
-        {
-          "word": "in just two weeks",
-          "meaning": "只需要两周",
-          "example": "The volunteers built the shelter in just two weeks."
-        }
-      ]
-    },
-    {
-      "id": 37,
-      "startMs": 130000,
-      "endMs": 131000,
+      "id": 29,
+      "startMs": 129740,
+      "endMs": 130320,
       "en": "Pretty good.",
       "zh": "还真不错。",
       "note": "pretty 修饰 good 表程度，不是说外观漂亮；语气随意。",
@@ -560,10 +440,10 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 131000,
-      "endMs": 134000,
-      "en": "The next stop is Pluto, which we'll reach after about a year.",
+      "id": 30,
+      "startMs": 131040,
+      "endMs": 134160,
+      "en": "The next stop is Pluto, which we will reach after about a year.",
       "zh": "下一站是冥王星，大约一年后就到。",
       "note": "about 表约数；which 引导非限定性定语从句，指前面提到的冥王星。",
       "vocabs": [
@@ -575,9 +455,9 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 134000,
-      "endMs": 137000,
+      "id": 31,
+      "startMs": 134540,
+      "endMs": 136580,
       "en": "Okay, much longer, but still okay.",
       "zh": "好吧，久多了，但还可以接受。",
       "note": "much 加强比较级；but still okay 继续用简短的口语评价。",
@@ -590,12 +470,12 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 137000,
-      "endMs": 142000,
-      "en": "It only takes two more years to pass the heliopause and one more to pass Voyager 2,",
-      "zh": "再过两年就能穿过日球层顶，再过一年就能超过旅行者 2 号。",
-      "note": "这里按设想旅程逐段累计；日球层顶不是后文所说的奥尔特云外缘。",
+      "id": 32,
+      "startMs": 137160,
+      "endMs": 144580,
+      "en": "It only takes two more years to pass the heliopause and one more to pass Voyager 2, which traveled over 50 years to get this far.",
+      "zh": "再过两年就能穿过日球层顶，再过一年就能超过旅行者 2 号。而它飞了五十多年才到这么远。",
+      "note": "这里按设想旅程逐段累计；日球层顶不是后文所说的奥尔特云外缘。 this far 指达到的距离；这里的时间比较来自节目设定。",
       "vocabs": [
         {
           "word": "pass the heliopause",
@@ -605,24 +485,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 142000,
-      "endMs": 145000,
-      "en": "which traveled over 50 years to get this far.",
-      "zh": "而它飞了五十多年才到这么远。",
-      "note": "this far 指达到的距离；这里的时间比较来自节目设定。",
-      "vocabs": [
-        {
-          "word": "to get this far",
-          "meaning": "抵达这么远的地方",
-          "example": "It took years of practice to get this far."
-        }
-      ]
-    },
-    {
-      "id": 42,
-      "startMs": 145000,
-      "endMs": 146000,
+      "id": 33,
+      "startMs": 144940,
+      "endMs": 145460,
       "en": "Great.",
       "zh": "太好了。",
       "note": "作为独立感叹语，承接前面看起来可接受的航程。",
@@ -635,9 +500,9 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 146000,
-      "endMs": 152000,
+      "id": 34,
+      "startMs": 145460,
+      "endMs": 151860,
       "en": "The next stop is the end of the Oort cloud, the true edge of the solar system where open space begins.",
       "zh": "下一站是奥尔特云的尽头。按影片的说法，那才是太阳系真正的边缘，再往外就是开阔的星际空间。",
       "note": "旁白用云团外缘作为边界；太阳系可用不同现象定义边界。",
@@ -650,9 +515,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 152000,
-      "endMs": 154000,
+      "id": 35,
+      "startMs": 152420,
+      "endMs": 153300,
       "en": "We reach it in...",
       "zh": "要多久才能到呢……",
       "note": "in 后预期接时长；原句刻意停顿，让后面的数字形成反差。",
@@ -665,11 +530,11 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 155000,
-      "endMs": 162280,
-      "en": "hundred years. Oh, oh no. Not only did we travel for the amount of time it took to get from the",
-      "zh": "……百年。哦，不会吧。我们飞了那么久，时间都够从……",
+      "id": 36,
+      "startMs": 153300,
+      "endMs": 162320,
+      "en": "2,500 years. Oh, oh no. Not only did we travel for the amount of time it took to get from the",
+      "zh": "……两千五百年。哦，不会吧。我们飞了那么久，时间都够从……",
       "note": "it took 引出比较用的耗时；开头是上一条的数字续接。",
       "vocabs": [
         {
@@ -680,9 +545,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 162280,
-      "endMs": 168439,
+      "id": 37,
+      "startMs": 162320,
+      "endMs": 168360,
       "en": "founding of the Roman Republic to the present day, there's nothing out here. This is the invisible",
       "zh": "罗马共和国建立一直走到今天了，可这里什么也没有。这就是那道看不见的……",
       "note": "与上条的 from 构成历史时段，强调航程漫长。",
@@ -695,9 +560,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 168439,
-      "endMs": 173400,
+      "id": 38,
+      "startMs": 168360,
+      "endMs": 173360,
       "en": "barrier, the barrier of nothingness that might trap us in the solar system forever.",
       "zh": "屏障。一道由虚无构成的屏障，可能会把我们永远困在太阳系里。",
       "note": "此处没有实体墙；旁白把星际间巨大的空旷距离称作障碍。",
@@ -710,9 +575,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 174359,
-      "endMs": 179640,
+      "id": 39,
+      "startMs": 174220,
+      "endMs": 179660,
       "en": "Space tends to be like that. There is a place that's very far away, but with human ingenuity",
       "zh": "宇宙常常就是这样。有个地方远得很，可凭借人类的聪明才智……",
       "note": "ingenuity 常指面对困难时想出巧妙办法的能力。",
@@ -725,9 +590,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 179640,
-      "endMs": 185240,
+      "id": 40,
+      "startMs": 179660,
+      "endMs": 185300,
       "en": "and billions of dollars, we can get there. Then you zoom out one more time and all hope leaves",
       "zh": "再加上数十亿美元，我们还是能到。可视角再拉远一层，希望顿时……",
       "note": "zoom out 本指缩小画面比例、看更广范围；此处也比喻扩大空间尺度。",
@@ -740,8 +605,8 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 185240,
+      "id": 41,
+      "startMs": 185300,
       "endMs": 190600,
       "en": "your body. And the problem is that we've barely started zooming out. Why don't we just go faster?",
       "zh": "全没了。问题是，我们才刚把视角拉远呢。那为什么不飞快点？",
@@ -755,9 +620,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 191399,
-      "endMs": 197320,
+      "id": 42,
+      "startMs": 191260,
+      "endMs": 197120,
       "en": "Well, we don't know of a non-magic way to travel faster than light, teleport or freeze people. So",
       "zh": "因为我们不知道有什么不靠魔法的办法能超光速旅行、瞬移，或让人进入冷冻休眠。所以……",
       "note": "比较级 faster 后用 than；语境是在区分科幻设定和已知可行性。",
@@ -770,9 +635,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 197320,
-      "endMs": 202280,
+      "id": 43,
+      "startMs": 197120,
+      "endMs": 202320,
       "en": "no warp drive for now. But things like a propulsion system that uses nuclear fusion or",
       "zh": "曲速引擎暂时就别想了。不过，像利用核聚变或……",
       "note": "科幻术语；这里和下文在物理上讨论的推进设想形成对照。",
@@ -785,9 +650,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 202280,
-      "endMs": 206920,
+      "id": 44,
+      "startMs": 202320,
+      "endMs": 207020,
       "en": "antimatter powerful enough to reach a substantial fraction of the speed of light are in the realm",
       "zh": "反物质的推进系统，若能达到光速的相当一部分，在物理上仍属于……",
       "note": "fraction 在这里指占比，并未在这条字幕指定具体比例。",
@@ -800,12 +665,12 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 206920,
-      "endMs": 211240,
-      "en": "of the physically possible. Ignoring the technical details and various problems that",
-      "zh": "可能的范围。如果先不管技术细节，以及……",
-      "note": "the 加形容词在此表示一类事物；physically possible 不等于已能造出来。",
+      "id": 45,
+      "startMs": 207020,
+      "endMs": 215180,
+      "en": "of the physically possible. Ignoring the technical details and various problems that these energy sources have, we will be very optimistic and make the reasonable assumption",
+      "zh": "可能的范围。如果先不管技术细节，以及……这些能源本身存在的各种问题，我们就乐观地作一个有理的假设：",
+      "note": "the 加形容词在此表示一类事物；physically possible 不等于已能造出来。 make an assumption 是常用搭配；这里的合理性以暂不考虑现实难题为前提。",
       "vocabs": [
         {
           "word": "the physically possible",
@@ -815,24 +680,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 211240,
-      "endMs": 215160,
-      "en": "these energy sources have, we'll be very optimistic and make the reasonable assumption",
-      "zh": "这些能源本身存在的各种问题，我们就乐观地作一个有理的假设：",
-      "note": "make an assumption 是常用搭配；这里的合理性以暂不考虑现实难题为前提。",
-      "vocabs": [
-        {
-          "word": "make the reasonable assumption",
-          "meaning": "作出合理的假设",
-          "example": "We can make the reasonable assumption that both teams used the same rules."
-        }
-      ]
-    },
-    {
-      "id": 56,
-      "startMs": 215160,
-      "endMs": 221079,
+      "id": 46,
+      "startMs": 215180,
+      "endMs": 220840,
       "en": "that we can get a spaceship to fly at around 20% the speed of light, which is extremely fast,",
       "zh": "我们能让飞船加速到光速的约 20%，这已经非常快了。",
       "note": "around 修饰数值表示接近；twenty percent of the speed of light 是更完整的写法。",
@@ -845,9 +695,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 221079,
-      "endMs": 227560,
+      "id": 47,
+      "startMs": 222420,
+      "endMs": 227640,
       "en": "60,000 kilometers per second, 216 million kilometers per hour. Fast enough to reach",
       "zh": "每秒六万千米，换算成每小时就是两亿一千六百万千米。这足以……",
       "note": "per 引出单位时间；速度数值换算不意味着已经有飞船达到它。",
@@ -860,9 +710,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 227560,
-      "endMs": 232520,
+      "id": 48,
+      "startMs": 227640,
+      "endMs": 232300,
       "en": "the edge of the solar system in just 3.5 days and the outer edge of the Oort cloud",
       "zh": "用三天半抵达视频所说的太阳系边缘，并在……",
       "note": "该外缘和前面所说的较近边缘是不同尺度的标记，不是同一地点。",
@@ -875,9 +725,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 232599,
-      "endMs": 239159,
+      "id": 49,
+      "startMs": 232300,
+      "endMs": 239140,
       "en": "in eight years. Alpha Centauri, the closest star system to our own in 20 years. We can work with",
       "zh": "八年内抵达奥尔特云外缘。飞到最近的恒星系统半人马座 α 星，估计要二十年。这个还算……",
       "note": "our own 省略 star system；三组时间都是按旁白的简化设想估算。",
@@ -890,9 +740,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 239159,
-      "endMs": 247879,
+      "id": 50,
+      "startMs": 239140,
+      "endMs": 247940,
       "en": "that. There's only one small problem. We don't have internet. Wait, what? Just kidding. But",
       "zh": "能接受。只有一个小麻烦：我们没网。等等，什么？开个玩笑。不过……",
       "note": "故意把大问题转成上网笑点，为赞助口播铺垫。",
@@ -905,9 +755,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 247879,
-      "endMs": 253479,
+      "id": 51,
+      "startMs": 247940,
+      "endMs": 253480,
       "en": "our sponsor, Saily, can help you with that problem while traveling. Saily is the eSIM service app",
       "zh": "本期赞助商 Saily 可以帮你应对旅途中没网的问题。按节目介绍，Saily 是一款 eSIM 服务应用，",
       "note": "while 后省略了 you are，说明问题出现的场景。",
@@ -920,9 +770,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 253479,
-      "endMs": 258519,
+      "id": 52,
+      "startMs": 253480,
+      "endMs": 258320,
       "en": "from the creators of NordVPN. You can choose from a wide range of affordable eSIM plans",
       "zh": "由 NordVPN 的开发团队推出。节目称，你可以从多种价格实惠的 eSIM 套餐中挑选，",
       "note": "a wide range of 后接套餐等复数名词，强调选择多。",
@@ -935,9 +785,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 258519,
-      "endMs": 263399,
+      "id": 53,
+      "startMs": 258320,
+      "endMs": 262960,
       "en": "for over 200 destinations, so you'll never be without an internet connection while traveling.",
       "zh": "覆盖两百多个目的地，节目宣传称出门也不必担心断网。",
       "note": "never be without 是广告式绝对表述，不当成服务保证。",
@@ -950,9 +800,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 263399,
-      "endMs": 269399,
+      "id": 54,
+      "startMs": 263620,
+      "endMs": 269400,
       "en": "Just download the app, pick a data plan, use the code Kurzgesagt for a 15% discount on your",
       "zh": "广告说，下载应用、挑选流量套餐，并用代码 Kurzgesagt，就能在……",
       "note": "pick 是口语的 choose；下条说明折扣适用于哪一次购买。",
@@ -965,9 +815,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 269399,
-      "endMs": 274519,
+      "id": 55,
+      "startMs": 269400,
+      "endMs": 274560,
       "en": "first data package and install the eSIM in advance. It'll activate automatically when you",
       "zh": "首个流量包上享受八五折，然后提前安装 eSIM。它会在你……",
       "note": "修饰 install，而不是说 eSIM 当即激活；优惠细节是节目口播。",
@@ -980,9 +830,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 274519,
-      "endMs": 279719,
+      "id": 56,
+      "startMs": 274560,
+      "endMs": 279540,
       "en": "arrive and you can start browsing right away. You can also use Saily to feel like a local.",
       "zh": "抵达时自动启用，你就能立刻上网了。节目还说，用 Saily 可以让人感觉更像当地人。",
       "note": "right away 强调不用等；feel like a local 属于营销话术。",
@@ -995,9 +845,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 279719,
-      "endMs": 284439,
+      "id": 57,
+      "startMs": 279840,
+      "endMs": 284460,
       "en": "It now comes with an app-based phone number for voice calls and SMS that stays the same",
       "zh": "据广告介绍，现在它还提供用于通话和收发短信的应用内号码，而且这个号码……",
       "note": "SMS 指短信；that stays the same 修饰 phone number。",
@@ -1010,9 +860,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 284439,
-      "endMs": 290199,
+      "id": 58,
+      "startMs": 284460,
+      "endMs": 290220,
       "en": "everywhere. Perfect for local apps, shops and travel companions and to keep your real",
       "zh": "到哪儿都不变。节目称，这方便使用当地应用、联系店家与旅伴，也能让你的真实……",
       "note": "companion 是一起活动的人，语境不是雇用的导游。",
@@ -1025,9 +875,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 290199,
-      "endMs": 294919,
+      "id": 59,
+      "startMs": 290220,
+      "endMs": 294940,
       "en": "number private. With just one app download, you've solved your internet problem while",
       "zh": "号码保持私密。广告说，只下载这一个应用，就能解决你在……",
       "note": "with 引出达成效果的方式，just 强调步骤少；效果仍是宣传说法。",
@@ -1040,9 +890,9 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 294919,
-      "endMs": 301159,
+      "id": 60,
+      "startMs": 294940,
+      "endMs": 301260,
       "en": "traveling once and for all, saving time and expensive roaming fees. Download Saily and use",
       "zh": "旅途中上网的问题，省去时间和高额漫游费。广告还提到，下载 Saily 并使用……",
       "note": "惯用短语强调从此不用再处理；不要把广告里的绝对承诺当成事实。",
@@ -1055,12 +905,12 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 301159,
-      "endMs": 307639,
-      "en": "the code Kurzgesagt at checkout or go to saily.com slash Kurzgesagt. All you have to do is",
-      "zh": "优惠码 Kurzgesagt，或者访问节目提到的赞助商页面。剩下你要做的……",
-      "note": "checkout 此处是付款环节；字幕转述口播，不另添加跳转链接。",
+      "id": 61,
+      "startMs": 301260,
+      "endMs": 309940,
+      "en": "the code Kurzgesagt at checkout or go to saily.com slash Kurzgesagt. All you have to do is pick your next destination. We'll",
+      "zh": "优惠码 Kurzgesagt，或者访问节目提到的赞助商页面。剩下你要做的……就是挑选下一个目的地。我们接下来会……",
+      "note": "checkout 此处是付款环节；字幕转述口播，不另添加跳转链接。 结束赞助口播，末尾 we'll 转入下一条。",
       "vocabs": [
         {
           "word": "at checkout",
@@ -1070,25 +920,10 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 307640,
-      "endMs": 309800,
-      "en": "pick your next destination. We'll",
-      "zh": "就是挑选下一个目的地。我们接下来会……",
-      "note": "结束赞助口播，末尾 we'll 转入下一条。",
-      "vocabs": [
-        {
-          "word": "pick your next destination",
-          "meaning": "挑选你下一个目的地",
-          "example": "Once you've checked the train map, pick your next destination."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 310000,
-      "endMs": 315520,
-      "en": "back to solving our trickier travel problems. Everything should be sorted out now, right?",
+      "id": 62,
+      "startMs": 309940,
+      "endMs": 315000,
+      "en": "go back to solving our trickier travel problems. Everything should be sorted out now, right?",
       "zh": "回过头来，继续解决那些更棘手的旅行难题。这下应该都搞定了吧？",
       "note": "be sorted out 在这里说难题已处理，不是把行李分类。",
       "vocabs": [
@@ -1100,9 +935,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 315520,
-      "endMs": 324400,
+      "id": 63,
+      "startMs": 315380,
+      "endMs": 323980,
       "en": "Well, there's only one small issue. Space hates you. The barrier of dust. Unfortunately,",
       "zh": "呃，还有一个小问题：太空可不待见你。尘埃，就是一道障碍。",
       "note": "小标题之后解释「并非空无一物」如何给飞船造成麻烦。",
@@ -1115,9 +950,9 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 324400,
-      "endMs": 330559,
+      "id": 64,
+      "startMs": 324640,
+      "endMs": 330280,
       "en": "we'll run into a few obstacles on the way. Literally. Because while space is very empty,",
       "zh": "不幸的是，路上会撞上一些障碍。不是比喻，是真会撞上。因为太空虽然很空，",
       "note": "先像是在说碰到困难，再用 literally 转成实体碰撞。",
@@ -1130,11 +965,11 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 330559,
-      "endMs": 337280,
-      "en": "it's not actually empty. There are energetic particles, gas, dust and things bigger than",
-      "zh": "却并不是空无一物。有高能粒子、气体、尘埃，还有比这些更大的东西。",
+      "id": 65,
+      "startMs": 330680,
+      "endMs": 337640,
+      "en": "it's not actually empty. There are energetic particles, gas, dust and things bigger than dust.",
+      "zh": "却并不是空无一物。有高能粒子、气体、尘埃，还有比尘埃更大的东西。",
       "note": "energetic 在物理语境说能量高，不是精力旺盛。",
       "vocabs": [
         {
@@ -1145,9 +980,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 338160,
-      "endMs": 343600,
+      "id": 66,
+      "startMs": 338360,
+      "endMs": 343420,
       "en": "As a lot of unhappy people experience every day, if you're going really fast and smash into something,",
       "zh": "许多人倒霉时都体会过：如果你速度飞快，又一头撞上什么东西，",
       "note": "比 bump into 的撞击更重；这里为太空撞击作类比。",
@@ -1160,9 +995,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 343600,
-      "endMs": 349039,
+      "id": 67,
+      "startMs": 343720,
+      "endMs": 349140,
       "en": "you have a huge problem. And at 20% the speed of light, this is true even if the thing you're",
       "zh": "麻烦就大了。速度要是达到光速的百分之二十，即便你撞到的",
       "note": "百分比修饰速度；后面说尺度极小的物质也有影响。",
@@ -1175,9 +1010,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 349039,
-      "endMs": 355439,
+      "id": 68,
+      "startMs": 349140,
+      "endMs": 355240,
       "en": "smashing into is just an atom. An individual iron atom that hits your spaceship at this speed",
       "zh": "只是一个原子也一样。一颗铁原子以这种速度撞上飞船，",
       "note": "individual 强调单个，而非一团铁颗粒。",
@@ -1190,24 +1025,24 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 355439,
-      "endMs": 359920,
-      "en": "has enough energy to carve a damaged track tenths of a millimetre deep. Over time,",
+      "id": 69,
+      "startMs": 355240,
+      "endMs": 359980,
+      "en": "has enough energy to carve a damage track tenths of a millimetre deep. Over time,",
       "zh": "也有足够能量留下深达零点几毫米的损伤痕迹。时间久了，",
       "note": "track 指粒子穿过材料后留下的路径。",
       "vocabs": [
         {
-          "word": "a damaged track",
+          "word": "a damage track",
           "meaning": "一道损伤轨迹",
-          "example": "The microscope image showed a damaged track across the sample."
+          "example": "The microscope image showed a damage track across the sample."
         }
       ]
     },
     {
-      "id": 81,
-      "startMs": 359920,
-      "endMs": 364719,
+      "id": 70,
+      "startMs": 360120,
+      "endMs": 364580,
       "en": "its hull will be riddled with microscopic bullet holes, which is not great. Of course,",
       "zh": "船壳就会布满微小的孔洞，这显然不是好事。当然，",
       "note": "常用于洞、缺陷等不希望出现的东西。",
@@ -1220,11 +1055,11 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 364799,
-      "endMs": 369679,
-      "en": "our engineers knew this and created a shield for our ship, a sort of protective cell that",
-      "zh": "我们的工程师早想到这一点，给飞船做了防护罩，就像一层外壳，",
+      "id": 71,
+      "startMs": 364940,
+      "endMs": 369660,
+      "en": "our engineers knew this and created a shield for our ship, a sort of protective sail that",
+      "zh": "我们的工程师早想到这一点，给飞船做了防护罩，就像一道防护帆，",
       "note": "用于比较近似形状或用途，不是精确定义。",
       "vocabs": [
         {
@@ -1235,9 +1070,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 369679,
-      "endMs": 374560,
+      "id": 72,
+      "startMs": 369660,
+      "endMs": 374600,
       "en": "absorbs or at least slows down most molecules we smash into. And while this makes the journey",
       "zh": "能吸收撞上来的大多数分子，或至少让它们慢下来。这让旅行",
       "note": "或与 absorbs 并列，描述保护罩的作用，不是在说它会给整艘船减速。",
@@ -1250,12 +1085,12 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 374560,
-      "endMs": 379200,
-      "en": "much safer, there are things floating around in space that are larger than atoms. Running",
-      "zh": "安全多了，但太空里还漂着比原子大的东西。如果你撞上",
-      "note": "around 不指定运动方向，只强调分散在周围。",
+      "id": 73,
+      "startMs": 374600,
+      "endMs": 383460,
+      "en": "much safer, there are things floating around in space that are larger than atoms. Running into a single grain of dust at 20% the speed of light is like running into a grenade,",
+      "zh": "安全多了，但太空里还漂着比原子大的东西。如果你撞上一颗尘埃，以光速百分之二十的速度相撞，也会造成猛烈冲击。",
+      "note": "around 不指定运动方向，只强调分散在周围。 single 强调数量虽只有一个，仍可造成影响；原文在此用了夸张类比。",
       "vocabs": [
         {
           "word": "floating around",
@@ -1265,27 +1100,12 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 379200,
-      "endMs": 383680,
-      "en": "into a single grain of dust at 20% the speed of light is like running into a grenade,",
-      "zh": "一颗尘埃，以光速百分之二十的速度相撞，也会造成猛烈冲击。",
-      "note": "single 强调数量虽只有一个，仍可造成影响；原文在此用了夸张类比。",
-      "vocabs": [
-        {
-          "word": "a single grain of dust",
-          "meaning": "仅仅一颗尘埃",
-          "example": "A single grain of dust was visible in the beam."
-        }
-      ]
-    },
-    {
-      "id": 86,
-      "startMs": 383680,
-      "endMs": 388239,
-      "en": "causing a tiny detonation as the dust explosively evaporates, grinding away our",
-      "zh": "尘埃会猛烈汽化，产生微小爆发，逐渐侵蚀飞船的",
-      "note": "away 暗示材料一点点被耗去。",
+      "id": 74,
+      "startMs": 383780,
+      "endMs": 392460,
+      "en": "causing a tiny detonation as the dust explosively evaporates, grinding away our protective shield. But you can also hit something bigger than a grain of dust,",
+      "zh": "尘埃会猛烈汽化，产生微小爆发，逐渐侵蚀飞船的防护罩。可你还可能撞到比尘埃更大的东西，",
+      "note": "away 暗示材料一点点被耗去。 than 引出比较基准，这里是上一条尘埃颗粒。",
       "vocabs": [
         {
           "word": "grinding away",
@@ -1295,24 +1115,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 388239,
-      "endMs": 392879,
-      "en": "protective shield. But you can also hit something bigger than a grain of dust,",
-      "zh": "防护罩。可你还可能撞到比尘埃更大的东西，",
-      "note": "than 引出比较基准，这里是上一条尘埃颗粒。",
-      "vocabs": [
-        {
-          "word": "bigger than",
-          "meaning": "比……更大",
-          "example": "The second seed is bigger than the first."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 392879,
-      "endMs": 397920,
+      "id": 75,
+      "startMs": 393000,
+      "endMs": 397780,
       "en": "like a small rock the size of a golf ball. Hitting that at 20% the speed of light",
       "zh": "比如高尔夫球大小的石块。以光速的百分之二十撞上它，",
       "note": "名词短语修饰石块，用熟悉物品说明大小。",
@@ -1325,9 +1130,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 397920,
-      "endMs": 402640,
+      "id": 76,
+      "startMs": 397780,
+      "endMs": 402140,
       "en": "releases more than double the energy of the nuclear bomb that was dropped over Hiroshima.",
       "zh": "释放的能量会超过广岛原子弹爆炸能量的两倍。",
       "note": "releases 的主语是上一条的 Hitting that，指这次假想撞击；more than double 表示超过两倍。",
@@ -1340,9 +1145,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 402640,
-      "endMs": 408319,
+      "id": 77,
+      "startMs": 402460,
+      "endMs": 408420,
       "en": "We'll not even talk about anything larger. Atoms, dust and pebbles are dangerous enough.",
       "zh": "再大的东西就不说了。原子、尘埃和小石子已经够危险的了。",
       "note": "enough 放形容词后，意思是无需再举更严重的例子。",
@@ -1355,12 +1160,12 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 409120,
-      "endMs": 412959,
-      "en": "We might have reached our natural speed limit here. Besides the fact that we don't have",
-      "zh": "我们可能已经碰到了实际速度上限。除了我们根本",
-      "note": "natural 指由环境和飞船所受限制形成，不是指光速等绝对上限。",
+      "id": 78,
+      "startMs": 408620,
+      "endMs": 417200,
+      "en": "We might have reached our natural speed limit here. Besides the fact that we don't have a good idea how we could possibly fly any faster, all of the damaging effects of hitting",
+      "zh": "我们可能已经碰到了实际速度上限。除了我们根本没想清楚还能怎么飞得更快之外，一旦撞到",
+      "note": "natural 指由环境和飞船所受限制形成，不是指光速等绝对上限。 any 在疑问或否定语境中加强任何程度上的进一步提高。",
       "vocabs": [
         {
           "word": "natural speed limit",
@@ -1370,24 +1175,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 412959,
-      "endMs": 417199,
-      "en": "a good idea how we could possibly fly any faster, all of the damaging effects of hitting",
-      "zh": "没想清楚还能怎么飞得更快之外，一旦撞到",
-      "note": "any 在疑问或否定语境中加强任何程度上的进一步提高。",
-      "vocabs": [
-        {
-          "word": "fly any faster",
-          "meaning": "飞得再快一点",
-          "example": "The small aircraft can't fly any faster in this wind."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 417280,
-      "endMs": 422560,
+      "id": 79,
+      "startMs": 417200,
+      "endMs": 422420,
       "en": "stuff floating around in the void get much worse fast. Having said all that,",
       "zh": "虚空里漂浮的东西，损害还会迅速加剧。话虽如此，",
       "note": "用于承认前面讲的困难，再引出相对乐观的判断。",
@@ -1400,9 +1190,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 422560,
-      "endMs": 426879,
+      "id": 80,
+      "startMs": 422740,
+      "endMs": 426960,
       "en": "it's probably fair to assume that with enough shielding, our spaceship should be able to",
       "zh": "如果防护够好，倒也可以合理假设，飞船能",
       "note": "with 表所具备的条件，shielding 泛指防护材料或措施。",
@@ -1415,9 +1205,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 426879,
-      "endMs": 431920,
+      "id": 81,
+      "startMs": 426960,
+      "endMs": 432020,
       "en": "survive traveling through space at roughly 20% the speed of light long enough to get to at",
       "zh": "用大约光速百分之二十的速度在太空飞行，并撑到至少能抵达",
       "note": "roughly 表估算，不保证精确。",
@@ -1430,9 +1220,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 431920,
-      "endMs": 437760,
+      "id": 82,
+      "startMs": 432020,
+      "endMs": 437720,
       "en": "least nearby stars in a reasonable amount of time. Only one more issue to overcome.",
       "zh": "邻近恒星，而且不至于花太久。不过还剩一个难题。",
       "note": "reasonable 根据这次旅程的目标和假设来判断，不是固定时间。",
@@ -1445,9 +1235,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 438719,
-      "endMs": 445439,
+      "id": 83,
+      "startMs": 438540,
+      "endMs": 445460,
       "en": "Almost everything in space that's close is super lame. The first proper target outside",
       "zh": "太空里离我们近的东西，几乎都没什么看头。太阳系之外第一个像样的",
       "note": "super 加强口语形容词 lame，语气带玩笑。",
@@ -1460,9 +1250,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 445439,
-      "endMs": 450719,
+      "id": 84,
+      "startMs": 445460,
+      "endMs": 450700,
       "en": "the solar system is the Alpha Centauri system, which is roughly 10,000 years with our original",
       "zh": "目标是半人马座阿尔法星系统。坐我们最初的那艘",
       "note": "指一个恒星系统；句子随后对比两类飞船耗时。",
@@ -1475,9 +1265,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 450719,
-      "endMs": 456560,
+      "id": 85,
+      "startMs": 450700,
+      "endMs": 456700,
       "en": "slow, more realistic ship, but only 20 years with our super fast fictional ship. So let's",
       "zh": "速度慢但较现实的飞船，大概要一万年；坐那艘虚构的超高速飞船，只需二十年。那就",
       "note": "more realistic 修饰 ship，与 fictional ship 形成对比。",
@@ -1490,12 +1280,12 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 456560,
-      "endMs": 461599,
-      "en": "cram a few unlucky humans into a tiny box for 20 years and send them on their way and assume",
-      "zh": "把几个倒霉的人塞进一个小盒子，在里面待上二十年，打发他们上路，再假定",
-      "note": "on their way 表已踏上行程；cram 强调处境拥挤。",
+      "id": 86,
+      "startMs": 456700,
+      "endMs": 464980,
+      "en": "cram a few unlucky humans into a tiny box for 20 years and send them on their way and assume they somehow make it without murdering each other. Four years",
+      "zh": "把几个倒霉的人塞进一个小盒子，在里面待上二十年，打发他们上路，再假定假设他们一路相安无事，终于顺利到达。四年……",
+      "note": "on their way 表已踏上行程；cram 强调处境拥挤。 前半句是黑色幽默；four years 接下一条，指抵达后信号还得走四年才能传回地球。",
       "vocabs": [
         {
           "word": "send them on their way",
@@ -1505,27 +1295,12 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 461599,
-      "endMs": 464879,
-      "en": "they somehow make it without murdering each other. Four years",
-      "zh": "假设他们一路相安无事，终于顺利到达。四年……",
-      "note": "前半句是黑色幽默；four years 接下一条，指抵达后信号还得走四年才能传回地球。",
-      "vocabs": [
-        {
-          "word": "make it",
-          "meaning": "撑过去；成功到达",
-          "example": "They left late but still managed to make it before dark."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 465000,
-      "endMs": 470299,
-      "en": "after their arrival, their message reaches Earth. People around the globe gather together",
-      "zh": "抵达后，他们的消息传到了地球。世界各地的人聚在一起，",
-      "note": "reach 是及物动词，不需要加 to；这里的主语是消息。",
+      "id": 87,
+      "startMs": 464980,
+      "endMs": 473480,
+      "en": "after their arrival, their message reaches Earth. People around the globe gather together and hold their breath, eager to listen to it.",
+      "zh": "抵达后，他们的消息传到了地球。世界各地的人聚在一起，屏住呼吸，迫不及待想听他们说了什么。",
+      "note": "reach 是及物动词，不需要加 to；这里的主语是消息。 既可以指真的暂停呼吸，也表示紧张地等待结果。",
       "vocabs": [
         {
           "word": "reaches Earth",
@@ -1535,24 +1310,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 470299,
-      "endMs": 474460,
-      "en": "and hold their breath, eager to listen to it.",
-      "zh": "屏住呼吸，迫不及待想听他们说了什么。",
-      "note": "既可以指真的暂停呼吸，也表示紧张地等待结果。",
-      "vocabs": [
-        {
-          "word": "hold their breath",
-          "meaning": "屏住呼吸",
-          "example": "The students hold their breath while the results load."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 474460,
-      "endMs": 479900,
+      "id": 88,
+      "startMs": 473860,
+      "endMs": 479960,
       "en": "We arrived! Alpha Centauri and its planets are very pretty up close. Unfortunately, they're",
       "zh": "我们到了！近看半人马座阿尔法星和那里的行星，真的很漂亮。可惜，",
       "note": "常用于对比近看和远观；这里是虚构的航行回信。",
@@ -1565,9 +1325,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 479900,
-      "endMs": 485059,
+      "id": 89,
+      "startMs": 479960,
+      "endMs": 485100,
       "en": "all super deadly and uninhabitable. But we're doing extremely cool astrophysics and are",
       "zh": "它们都极其危险，根本不适合居住。不过我们正在开展很酷的天体物理研究，",
       "note": "un- 表否定，inhabitable 指可居住的；是片中假想场景。",
@@ -1580,9 +1340,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 485059,
-      "endMs": 489580,
+      "id": 90,
+      "startMs": 485100,
+      "endMs": 489600,
       "en": "learning a lot, which is pretty exciting. We're getting kind of tired of freeze-dried",
       "zh": "也学到了很多，挺令人兴奋的。不过我们开始有点吃腻了冻干",
       "note": "这里的 tired of 是厌烦，不是身体疲劳；kind of 缓和语气。",
@@ -1595,12 +1355,12 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 489580,
-      "endMs": 494260,
-      "en": "food and desperately need new shows to watch, though. Not sure what we were thinking",
-      "zh": "食品，也急需找点新节目看。真不知道我们当时怎么想的，",
-      "note": "用来加强 need 的程度；此处用夸张表达幽默。",
+      "id": 91,
+      "startMs": 489600,
+      "endMs": 494900,
+      "en": "food and desperately need new shows to watch, though. Not sure what we were thinking coming here.",
+      "zh": "食品，也急需找点新节目看。真不知道我们当时怎么想的，居然跑到这里来。",
+      "note": "用来加强 need 的程度；此处用夸张表达幽默。 单独成条但接上句，说明他们回头质疑自己的来访决定。",
       "vocabs": [
         {
           "word": "desperately need",
@@ -1610,24 +1370,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 494260,
-      "endMs": 496500,
-      "en": "coming here.",
-      "zh": "居然跑到这里来。",
-      "note": "单独成条但接上句，说明他们回头质疑自己的来访决定。",
-      "vocabs": [
-        {
-          "word": "coming here",
-          "meaning": "来到这里",
-          "example": "We thought twice about coming here in the rain."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 496500,
-      "endMs": 502179,
+      "id": 92,
+      "startMs": 495920,
+      "endMs": 502120,
       "en": "The thing about space is that almost all close destinations, if close means something different",
       "zh": "太空的问题在于，几乎所有算得上近的目的地，如果把“近”定义得和日常用法不同，",
       "note": "旁白把星际尺度上的“近”和日常距离进行对照。",
@@ -1640,9 +1385,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 502179,
-      "endMs": 507859,
+      "id": 93,
+      "startMs": 502120,
+      "endMs": 507340,
       "en": "from what it usually means, are pretty lame. Not from a scientific perspective, of course.",
       "zh": "其实都挺没劲的。当然，从科学角度看不是这样。",
       "note": "perspective 是看问题的角度，这里把科研价值与宜居、好玩区分开。",
@@ -1655,12 +1400,12 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 507859,
-      "endMs": 511500,
-      "en": "It would be an absolute dream to have the privilege to set foot on foreign planets",
-      "zh": "如果有幸踏上别的行星，",
-      "note": "着重首次或终于到达某地。",
+      "id": 94,
+      "startMs": 507800,
+      "endMs": 515960,
+      "en": "It would be an absolute dream to have the privilege to set foot on foreign planets and marvel at the wonders of our universe. But if 20% of the speed of light might be",
+      "zh": "如果有幸踏上别的行星，亲眼惊叹于宇宙的奇观，那简直是梦想成真。但如果速度最多约是光速的 20%，",
+      "note": "着重首次或终于到达某地。 at 后接引起赞叹的事物。",
       "vocabs": [
         {
           "word": "set foot on",
@@ -1670,27 +1415,12 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 511500,
-      "endMs": 515900,
-      "en": "and marvel at the wonders of our universe. But if 20% of the speed of light might be",
-      "zh": "亲眼惊叹于宇宙的奇观，那简直是梦想成真。但如果速度最多约是光速的 20%，",
-      "note": "at 后接引起赞叹的事物。",
-      "vocabs": [
-        {
-          "word": "marvel at",
-          "meaning": "对……惊叹",
-          "example": "Visitors stop to marvel at the ceiling."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 515900,
-      "endMs": 520420,
-      "en": "our speed limit and we give humans a realistic travel time of, say, 40 years, we could",
-      "zh": "而人类比较现实的航行时间，比如说是四十年，那我们就能",
-      "note": "say 插在数字前表示举例；这是设定，不是已达成的性能。",
+      "id": 95,
+      "startMs": 515960,
+      "endMs": 524860,
+      "en": "our speed limit and we give humans a realistic travel time of, say, 40 years, we could reach things that are up to 8 light-years away. None of the targets remotely within",
+      "zh": "而人类比较现实的航行时间，比如说是四十年，那我们就能抵达最远约八光年之外的地方。在这个范围内，",
+      "note": "say 插在数字前表示举例；这是设定，不是已达成的性能。 表示上限；按片中的简化估算，未细算加减速等因素。",
       "vocabs": [
         {
           "word": "realistic travel time",
@@ -1700,27 +1430,12 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 520420,
-      "endMs": 524900,
-      "en": "reach things that are up to 8 light-years away. None of the targets remotely within",
-      "zh": "抵达最远约八光年之外的地方。在这个范围内，",
-      "note": "表示上限；按片中的简化估算，未细算加减速等因素。",
-      "vocabs": [
-        {
-          "word": "up to",
-          "meaning": "多达；最远可到",
-          "example": "The hall can hold up to two hundred people."
-        }
-      ]
-    },
-    {
-      "id": 115,
-      "startMs": 524900,
-      "endMs": 529180,
-      "en": "this range, within a human lifetime, may be worth travelling dozens of years in a tiny",
-      "zh": "也就是一生之内能到的地方，也许没有一个值得让人花几十年待在一个小盒子里，",
-      "note": "within 给出时间界限，不是说旅行者能保证活多久。",
+      "id": 96,
+      "startMs": 524860,
+      "endMs": 532020,
+      "en": "this range, within a human lifetime, may be worth travelling dozens of years in a tiny box through one of the deadliest environments imaginable.",
+      "zh": "也就是一生之内能到的地方，也许没有一个值得让人花几十年待在一个小盒子里，穿过难以想象的极端危险环境去看看。",
+      "note": "within 给出时间界限，不是说旅行者能保证活多久。 one of 加最高级再接复数名词，用来从一类事物中举出一项。",
       "vocabs": [
         {
           "word": "within a human lifetime",
@@ -1730,27 +1445,12 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 529180,
-      "endMs": 532740,
-      "en": "box through one of the deadliest environments imaginable.",
-      "zh": "穿过难以想象的极端危险环境去看看。",
-      "note": "one of 加最高级再接复数名词，用来从一类事物中举出一项。",
-      "vocabs": [
-        {
-          "word": "one of the deadliest environments",
-          "meaning": "最危险的环境之一",
-          "example": "The article calls the desert one of the deadliest environments for unprepared hikers."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 532740,
-      "endMs": 536500,
-      "en": "Our solar system is a bit unlucky in that regard. We're in a relatively empty",
-      "zh": "我们的太阳系在这方面有点不走运。我们所在的",
-      "note": "that 回指附近适宜目的地可能不多，而非说太阳系各方面都不走运。",
+      "id": 97,
+      "startMs": 532340,
+      "endMs": 540660,
+      "en": "Our solar system is a bit unlucky in that regard. We're in a relatively empty pocket of the galaxy. This might change in a few billion years as we move through",
+      "zh": "我们的太阳系在这方面有点不走运。我们所在的是银河系里一块相对空旷的区域。几十亿年后，随着我们在银河系中移动，",
+      "note": "that 回指附近适宜目的地可能不多，而非说太阳系各方面都不走运。 pocket 指范围不大的区域。 数量级提示：原作者英文字幕写 million，独立整段也写 million，但用户原版整段以及原速局部、0.75倍慢速的双模型均识别为 billion。此处保留更充分受原音识别支持的 billion，原字幕存在差异，不将时间尺度视为确定科学预测。",
       "vocabs": [
         {
           "word": "in that regard",
@@ -1760,24 +1460,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 536500,
-      "endMs": 540659,
-      "en": "pocket of the galaxy. This might change in a few billion years as we move through",
-      "zh": "是银河系里一块相对空旷的区域。几十亿年后，随着我们在银河系中移动，",
-      "note": "pocket 指范围不大的区域。",
-      "vocabs": [
-        {
-          "word": "pocket of the galaxy",
-          "meaning": "银河系的一小块区域",
-          "example": "We found a relatively empty train carriage."
-        }
-      ]
-    },
-    {
-      "id": 119,
-      "startMs": 540659,
-      "endMs": 545180,
+      "id": 98,
+      "startMs": 540660,
+      "endMs": 542420,
       "en": "the galaxy and there might be small, localised, star-spanning civilisations.",
       "zh": "情况也许会改变。那时或许会有规模不大、在局部空间跨越多个恒星系的文明。",
       "note": "spanning 表跨越范围；civilisations 使用英式拼写，整句是设想。",
@@ -1790,9 +1475,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 545180,
-      "endMs": 547620,
+      "id": 99,
+      "startMs": 545140,
+      "endMs": 546680,
       "en": "We discussed this in another video.",
       "zh": "我们在另一支视频里谈过这件事。",
       "note": "another 指不同的另一个，而不是这支视频的另一段。",
@@ -1805,9 +1490,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 547620,
-      "endMs": 551540,
+      "id": 100,
+      "startMs": 547180,
+      "endMs": 551220,
       "en": "Let's say that we could go much further, to any of the stars within our stellar neighbourhood,",
       "zh": "假设我们能走得远得多，前往太阳附近恒星区里的任何一颗恒星。",
       "note": "neighbourhood 在这里是天文学上的邻近，不是地面街区。",
@@ -1820,9 +1505,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 551540,
-      "endMs": 558460,
+      "id": 101,
+      "startMs": 551580,
+      "endMs": 557520,
       "en": "a sphere about 25 light-years in diameter. 0.02% of the Milky Way, by the way.",
       "zh": "这是一个直径约二十五光年的球形区域。顺带一提，只占银河系的 0.02%。",
       "note": "diameter 是穿过球心或圆心的两端距离，不是半径；比例是片中口径。",
@@ -1835,9 +1520,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 558460,
-      "endMs": 564060,
+      "id": 102,
+      "startMs": 557960,
+      "endMs": 564080,
       "en": "This tiny bubble is currently inhabited by 34 stars and six brown dwarfs. Only",
       "zh": "这个小小的球形空间内，有三十四颗恒星和六颗褐矮星。",
       "note": "这里把褐矮星与恒星分开计数；数量按片中范围表述。",
@@ -1850,12 +1535,12 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 564060,
-      "endMs": 568460,
-      "en": "three stars in our neighbourhood are similar to the Sun. But one of them is actually",
-      "zh": "我们附近只有三颗恒星与太阳相似，但其中一颗就是",
-      "note": "similar 通常搭配 to，而不是 with。",
+      "id": 103,
+      "startMs": 564080,
+      "endMs": 571480,
+      "en": "three stars in our neighbourhood are similar to the Sun. But one of them is actually the Sun and another one is Alpha Centauri A.",
+      "zh": "我们附近只有三颗恒星与太阳相似，但其中一颗就是太阳本身；另一颗是半人马座阿尔法星 A。",
+      "note": "similar 通常搭配 to，而不是 with。 one 替代上文的 star；旁白没在这里点出第三颗。",
       "vocabs": [
         {
           "word": "similar to",
@@ -1865,27 +1550,12 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 568460,
-      "endMs": 572380,
-      "en": "the Sun and another one is Alpha Centauri A.",
-      "zh": "太阳本身；另一颗是半人马座阿尔法星 A。",
-      "note": "one 替代上文的 star；旁白没在这里点出第三颗。",
-      "vocabs": [
-        {
-          "word": "another one",
-          "meaning": "另一颗；另一个",
-          "example": "One room faces the garden and another one faces the street."
-        }
-      ]
-    },
-    {
-      "id": 126,
-      "startMs": 572380,
-      "endMs": 575859,
-      "en": "The other stars close to us are mostly red dwarfs with planets that vary from",
-      "zh": "其他近邻恒星大多是红矮星，它们的行星各不相同，从",
-      "note": "和下文的 to 搭配，介绍两端；此处是旁白的幽默概括。",
+      "id": 104,
+      "startMs": 571840,
+      "endMs": 580540,
+      "en": "The other stars close to us are mostly red dwarfs with planets that vary from deadly to super-deadly. There are a few planets in the habitable zones of their",
+      "zh": "其他近邻恒星大多是红矮星，它们的行星各不相同，从致命到超级致命。不过也有少数行星位于各自恒星的宜居带，",
+      "note": "和下文的 to 搭配，介绍两端；此处是旁白的幽默概括。 宜居带一般与在适当条件下可能存在液态水有关，不保证宜居。",
       "vocabs": [
         {
           "word": "vary from",
@@ -1895,24 +1565,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 575859,
-      "endMs": 580539,
-      "en": "deadly to super-deadly. There are a few planets in the habitable zones of their",
-      "zh": "致命到超级致命。不过也有少数行星位于各自恒星的宜居带，",
-      "note": "宜居带一般与在适当条件下可能存在液态水有关，不保证宜居。",
-      "vocabs": [
-        {
-          "word": "habitable zones",
-          "meaning": "宜居带",
-          "example": "The map shades the habitable zones around two stars."
-        }
-      ]
-    },
-    {
-      "id": 128,
-      "startMs": 580539,
-      "endMs": 585579,
+      "id": 105,
+      "startMs": 580540,
+      "endMs": 585580,
       "en": "stars where water can be liquid, but Mars is also in the habitable zone of",
       "zh": "在那样的范围内，水有可能是液态。但火星也在",
       "note": "can 表示有可能满足条件，不是说已经观测到水。",
@@ -1925,9 +1580,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 585579,
-      "endMs": 590260,
+      "id": 106,
+      "startMs": 585580,
+      "endMs": 590340,
       "en": "the Sun and it's really bad. Even the planets that we think look most like",
       "zh": "太阳的宜居带内，环境却非常糟糕。即使是那些我们觉得最像",
       "note": "like 引出比较对象，接到下一条；不是说已经确认环境近似。",
@@ -1940,8 +1595,8 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 590260,
+      "id": 107,
+      "startMs": 590340,
       "endMs": 596060,
       "en": "Earth, like GJ 1061-D, come with no guarantees. Imagine travelling your",
       "zh": "地球的行星，比如 GJ 1061 d，也没有任何保证。想象一下，",
@@ -1955,9 +1610,9 @@
       ]
     },
     {
-      "id": 131,
+      "id": 108,
       "startMs": 596060,
-      "endMs": 600699,
+      "endMs": 600680,
       "en": "entire life and then arriving at a Mars. What a brutal letdown that",
       "zh": "花一辈子赶路，最后却到了一个跟火星差不多的地方。那该有多失望，",
       "note": "brutal 在这里强化心理落差，而非指暴力行为。",
@@ -1970,12 +1625,12 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 600699,
-      "endMs": 605180,
-      "en": "would be. There are a few stars that would be interesting targets and may",
-      "zh": "可想而知。不过确实有几颗恒星值得考虑，也许",
-      "note": "target 在此指研究或造访的对象。",
+      "id": 109,
+      "startMs": 600680,
+      "endMs": 609480,
+      "en": "would be. There are a few stars that would be interesting targets and may have actual habitable planets. Planets with oceans and atmospheres that are",
+      "zh": "可想而知。不过确实有几颗恒星值得考虑，也许还真有宜居行星。也就是有海洋、有大气，",
+      "note": "target 在此指研究或造访的对象。 actual 强调与仅在宜居带内的行星不同；这仍是设想。",
       "vocabs": [
         {
           "word": "interesting targets",
@@ -1985,27 +1640,12 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 605180,
-      "endMs": 609500,
-      "en": "have actual habitable planets. Planets with oceans and atmospheres that are",
-      "zh": "还真有宜居行星。也就是有海洋、有大气，",
-      "note": "actual 强调与仅在宜居带内的行星不同；这仍是设想。",
-      "vocabs": [
-        {
-          "word": "actual habitable planets",
-          "meaning": "真正能够居住的行星",
-          "example": "The researchers distinguish actual habitable planets from candidates."
-        }
-      ]
-    },
-    {
-      "id": 134,
-      "startMs": 609500,
-      "endMs": 613060,
-      "en": "breathable, which probably would mean that they have some form of microbial",
-      "zh": "而且大气能呼吸的行星。旁白猜测，这可能意味着那里至少有某种微生物",
-      "note": "具体指微生物生命，接下一条；存在可呼吸大气本身不是生命证据。",
+      "id": 110,
+      "startMs": 609480,
+      "endMs": 617200,
+      "en": "breathable, which probably would mean that they have some form of microbial life, if not more. It would be extremely interesting and definitely",
+      "zh": "而且大气能呼吸的行星。旁白猜测，这可能意味着那里至少有某种微生物生命，甚至可能更多。那一定非常有意思，也绝对",
+      "note": "具体指微生物生命，接下一条；存在可呼吸大气本身不是生命证据。 这里不是否定前一项，而是补充一种程度更强的可能。",
       "vocabs": [
         {
           "word": "some form of",
@@ -2015,27 +1655,12 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 613060,
-      "endMs": 617300,
-      "en": "life, if not more. It would be extremely interesting and definitely",
-      "zh": "生命，甚至可能更多。那一定非常有意思，也绝对",
-      "note": "这里不是否定前一项，而是补充一种程度更强的可能。",
-      "vocabs": [
-        {
-          "word": "if not more",
-          "meaning": "甚至可能还不止",
-          "example": "The repairs will take three weeks, if not more."
-        }
-      ]
-    },
-    {
-      "id": 136,
-      "startMs": 617300,
-      "endMs": 620000,
-      "en": "worth it to check them out. But they could be dozens,",
-      "zh": "值得去看看。不过它们可能远在几十……",
-      "note": "口语短语，them 指候选行星；末尾断在距离说法中。",
+      "id": 111,
+      "startMs": 617200,
+      "endMs": 625060,
+      "en": "worth it to check them out. But they could be dozens, if not thousands of light years away. Which means journeys of hundreds or thousands of years,",
+      "zh": "值得去看看。不过它们可能远在几十……就算不是数千光年，也有数百光年之远。这意味着旅程会长达数百年甚至数千年，",
+      "note": "口语短语，them 指候选行星；末尾断在距离说法中。 if not 在这里引出可能更大的估计，不是在排除它。",
       "vocabs": [
         {
           "word": "check them out",
@@ -2045,24 +1670,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 620000,
-      "endMs": 625280,
-      "en": "if not thousands of light years away. Which means journeys of hundreds or thousands of years,",
-      "zh": "就算不是数千光年，也有数百光年之远。这意味着旅程会长达数百年甚至数千年，",
-      "note": "if not 在这里引出可能更大的估计，不是在排除它。",
-      "vocabs": [
-        {
-          "word": "if not thousands",
-          "meaning": "说不定多达数千",
-          "example": "Hundreds, if not thousands, may attend."
-        }
-      ]
-    },
-    {
-      "id": 138,
-      "startMs": 625280,
-      "endMs": 630800,
+      "id": 112,
+      "startMs": 625460,
+      "endMs": 630860,
       "en": "even at a large fraction of the speed of light. Of course, it is maybe feasible that a future",
       "zh": "就算能以光速的相当大一部分飞行，也是如此。当然，未来的",
       "note": "这里以光速为参照，强调虽未到光速，速度已很高。",
@@ -2075,9 +1685,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 630800,
-      "endMs": 635280,
+      "id": 113,
+      "startMs": 630860,
+      "endMs": 635300,
       "en": "humanity that is technologically way more advanced than us and very motivated could",
       "zh": "人类如果技术远比现在先进，又有很强的动力，或许",
       "note": "way 在口语中加强比较级，相当于 much。",
@@ -2090,9 +1700,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 635280,
-      "endMs": 640879,
+      "id": 114,
+      "startMs": 635300,
+      "endMs": 640680,
       "en": "find solutions. Maybe they've solved biological aging and a travel time of a few hundred years",
       "zh": "能找到办法。也许那时的人类已经解决了生理衰老问题，几百年的航程",
       "note": "这里是假想的技术前提，不是现实中的抗衰老结论。",
@@ -2105,9 +1715,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 640879,
-      "endMs": 645600,
+      "id": 115,
+      "startMs": 640680,
+      "endMs": 645680,
       "en": "doesn't seem that bad to them. Maybe they could send AI spaceships with embryos or",
       "zh": "在他们看来也没那么糟。也许他们能把载有胚胎的 AI 飞船，",
       "note": "that 是程度副词，相当于 so。",
@@ -2120,9 +1730,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 645679,
-      "endMs": 650800,
+      "id": 116,
+      "startMs": 645680,
+      "endMs": 650840,
       "en": "some version of that into space. They'd probably have way more advanced telescopes to make sure",
       "zh": "或类似的东西，送进太空。他们应该也会有先进得多的望远镜，以确保",
       "note": "后接省略 that 的从句，说明望远镜在设想中的用途。",
@@ -2135,9 +1745,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 650800,
-      "endMs": 655520,
+      "id": 117,
+      "startMs": 650840,
+      "endMs": 655480,
       "en": "they don't choose star systems that are deadly and empty. But it's still hard to imagine without",
       "zh": "不会挑中危险又空无一物的恒星系。可如果没有",
       "note": "通常包括一颗或多颗恒星及其相关天体。",
@@ -2150,9 +1760,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 655520,
-      "endMs": 660800,
+      "id": 118,
+      "startMs": 655480,
+      "endMs": 660760,
       "en": "real science fiction technology how they could build and sustain a connected civilization.",
       "zh": "真正堪比科幻的技术，还是很难想象他们怎么建立并维持一个彼此相连的文明。",
       "note": "sustain 强调长期维系，不只是把它建起来。",
@@ -2165,9 +1775,9 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 662079,
-      "endMs": 665439,
+      "id": 119,
+      "startMs": 662140,
+      "endMs": 665320,
       "en": "Conclusion The longer you think about deep space,",
       "zh": "结语。你越是琢磨深空，",
       "note": "和下一句 the less 呼应，形成“越……越……”结构。",
@@ -2180,9 +1790,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 665439,
-      "endMs": 671200,
+      "id": 120,
+      "startMs": 665660,
+      "endMs": 671240,
       "en": "the less it makes sense. The distances are too vast. There's a deadly speed limit and",
       "zh": "就越觉得不现实。空间距离太过遥远，提速又受致命风险限制，",
       "note": "这里是作者对星际旅行可行性的判断。",
@@ -2195,9 +1805,9 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 671200,
-      "endMs": 675680,
+      "id": 121,
+      "startMs": 671240,
+      "endMs": 675440,
       "en": "even if we could solve these issues, almost all destinations even remotely reachable",
       "zh": "即便这些问题都能解决，几乎所有勉强有望到达的目的地，",
       "note": "remotely 在这里是“哪怕有一点可能”，不是“远程地”。",
@@ -2210,9 +1820,9 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 675680,
-      "endMs": 681040,
+      "id": 122,
+      "startMs": 675800,
+      "endMs": 681120,
       "en": "may not be worth the trip. Space is the greatest challenge humanity will ever face.",
       "zh": "也可能不值得去。太空是人类将面临的最大挑战。",
       "note": "worth 后面可直接接名词短语。",
@@ -2225,9 +1835,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 681680,
-      "endMs": 686799,
+      "id": 123,
+      "startMs": 681780,
+      "endMs": 686860,
       "en": "Right now, we're just not equipped or able to solve it. Rockets, computers and even",
       "zh": "眼下我们既没条件，也没能力解决这个难题。火箭、计算机，甚至",
       "note": "equipped 可比喻具备资源或能力，不限于配备器材。",
@@ -2240,9 +1850,9 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 686799,
-      "endMs": 691760,
+      "id": 124,
+      "startMs": 686860,
+      "endMs": 691880,
       "en": "nuclear fusion reactors are hopelessly underpowered. We need technology that's",
       "zh": "核聚变反应堆，都远远达不到所需的能力。我们需要",
       "note": "underpowered 可形容动力或性能不够；这里是面向星际任务的相对判断。",
@@ -2255,9 +1865,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 691760,
-      "endMs": 697040,
+      "id": 125,
+      "startMs": 691880,
+      "endMs": 697140,
       "en": "overwhelmingly transformative. Something as wild to us as flying to the moon would have",
       "zh": "能彻底改变现状的技术。某种在我们看来不可思议的东西，就像飞往月球",
       "note": "transformative 强调从根本上改变，而非渐进改善。",
@@ -2270,9 +1880,9 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 697040,
-      "endMs": 703040,
+      "id": 126,
+      "startMs": 697140,
+      "endMs": 703140,
       "en": "been to a hunter-gatherer. Will we ever get there? We genuinely don't know. But it is good to",
       "zh": "对狩猎采集者来说不可思议一样。我们终究能做到吗？我们真的不知道。不过，值得",
       "note": "genuinely 强调不是客套，而是没有把握。",
@@ -2285,9 +1895,9 @@
       ]
     },
     {
-      "id": 153,
-      "startMs": 703040,
-      "endMs": 707840,
+      "id": 127,
+      "startMs": 703140,
+      "endMs": 707800,
       "en": "remind yourself of something. There are few things that make you look dumber than predicting",
       "zh": "提醒自己：没几件事比预测",
       "note": "look 后接形容词，句子以自嘲语气提醒人别太笃定。",
@@ -2300,9 +1910,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 707840,
-      "endMs": 714160,
+      "id": 128,
+      "startMs": 707800,
+      "endMs": 714060,
       "en": "the future of technology. In 1903, the New York Times published an editorial, Flying Machines",
       "zh": "技术的未来更容易让你显得愚蠢。1903 年，《纽约时报》发表社论《飞不起来的",
       "note": "editorial 指表达报纸立场或评论观点的文章。",
@@ -2315,9 +1925,9 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 714160,
-      "endMs": 719440,
+      "id": 129,
+      "startMs": 714060,
+      "endMs": 719220,
       "en": "Which Do Not Fly, that confidently predicted it would take humans 1 to 10 million years",
       "zh": "飞行机器》，笃定地预测，人类需要一百万到一千万年",
       "note": "confidently 描述说话者的把握，不保证预测准确。",
@@ -2330,9 +1940,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 719440,
-      "endMs": 725519,
+      "id": 130,
+      "startMs": 719220,
+      "endMs": 725160,
       "en": "to achieve powered flight. 69 days later, the first successful flight happened.",
       "zh": "才能实现动力飞行。69 天之后，首次成功的载人、受控动力飞行就发生了。",
       "note": "这里特指莱特兄弟在 1903 年 12 月 17 日的载人可控动力飞行，不包括此前的滑翔。",
@@ -2345,8 +1955,8 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 725519,
+      "id": 131,
+      "startMs": 725560,
       "endMs": 732000,
       "en": "66 years later, humans landed on the moon. So, we really hope this video will seem as",
       "zh": "66 年后，人类登上了月球。所以我们真心希望，再过一百年，这个视频也会显得",
@@ -2360,9 +1970,9 @@
       ]
     },
     {
-      "id": 158,
+      "id": 132,
       "startMs": 732000,
-      "endMs": 737280,
+      "endMs": 737320,
       "en": "dumb as this article in a hundred years. And there's another option entirely. Maybe our",
       "zh": "和那篇社论一样傻。还有另一种完全不同的可能：也许我们",
       "note": "entirely 放句尾，用来强调并非前一设想的变体。",
@@ -2375,9 +1985,9 @@
       ]
     },
     {
-      "id": 159,
-      "startMs": 737280,
-      "endMs": 743120,
+      "id": 133,
+      "startMs": 737320,
+      "endMs": 742860,
       "en": "thinking about all of this is just completely wrong. Maybe the future is not out there,",
       "zh": "对这一切的想法从根上就是错的。也许未来不在遥远的外面，",
       "note": "这里用外部远方与下一句的深处形成对比。",
@@ -2390,9 +2000,9 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 743120,
-      "endMs": 746799,
+      "id": 134,
+      "startMs": 743280,
+      "endMs": 746840,
       "en": "but deep down. But we'll explore that in another video.",
       "zh": "而在更深处。不过，那要留到另一支视频再讲。",
       "note": "字面和比喻均可指深层；此处承接影片留下的悬念。",
@@ -2405,9 +2015,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 748879,
-      "endMs": 752960,
+      "id": 135,
+      "startMs": 748620,
+      "endMs": 752620,
       "en": "You want to listen to the beautiful soundtrack without my annoying voice?",
       "zh": "想听这么好听的配乐，又不想听我烦人的声音吗？",
       "note": "这里指去掉旁白后可单独欣赏的音乐。",
@@ -2420,32 +2030,17 @@
       ]
     },
     {
-      "id": 162,
-      "startMs": 753040,
-      "endMs": 756240,
-      "en": "Well, it's up to you. Just select the audio track interlingua down here",
-      "zh": "你自己选。只要在下方选 Interlingua 这条音轨，",
-      "note": "up to 在这个固定句式中表示决定权归对方。",
+      "id": 136,
+      "startMs": 752880,
+      "endMs": 758820,
+      "en": "Hmm, well, it's up to you. Just select the audio track Interlingua down here and watch the video again as a music video.",
+      "zh": "嗯，这由你自己选。只要在下方选 Interlingua 这条音轨，就能把这个视频当音乐短片再看一遍。",
+      "note": "up to 在这个固定句式中表示决定权归对方。 as 在这里引出观看方式或角色。",
       "vocabs": [
         {
           "word": "it's up to you",
           "meaning": "由你决定",
           "example": "We can eat here or walk downtown; it's up to you."
-        }
-      ]
-    },
-    {
-      "id": 163,
-      "startMs": 756240,
-      "endMs": 758800,
-      "en": "and watch the video again as a music video.",
-      "zh": "就能把这个视频当音乐短片再看一遍。",
-      "note": "as 在这里引出观看方式或角色。",
-      "vocabs": [
-        {
-          "word": "as a music video",
-          "meaning": "当作音乐短片",
-          "example": "The artist released the animation as a music video."
         }
       ]
     }
