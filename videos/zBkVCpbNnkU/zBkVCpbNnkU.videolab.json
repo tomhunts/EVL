@@ -6,1591 +6,1996 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 10000,
-      "en": "Vaccines help prevent many diseases, but some people worry about their safety.",
-      "zh": "疫苗有助于预防多种疾病，但有些人担心它的安全性。",
-      "note": "worry about 后接所担心的对象；their 回指疫苗。",
+      "startMs": 1040,
+      "endMs": 4380,
+      "en": "Vaccines are celebrated for their part in fighting disease.",
+      "zh": "疫苗因其在抗击疾病方面的作用而广受赞誉。",
+      "note": "be celebrated for 表因某事受到赞誉。",
       "vocabs": [
         {
-          "word": "worry about their safety",
-          "meaning": "担心它们的安全性",
-          "example": "Some passengers worry about their safety on unfamiliar routes."
+          "word": "their part in",
+          "meaning": "它们在……方面的作用",
+          "example": "The volunteers were thanked for their part in the project."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 10000,
-      "endMs": 18000,
-      "en": "An illness or other event can happen after vaccination without having been caused by it. Reports like these can be investigated.",
-      "zh": "接种疫苗后出现疾病或其他情况，并不一定是疫苗造成的。此类报告可以开展调查。",
-      "note": "having been caused 是完成式被动；after 只表示时间先后，不能单独证明因果。",
+      "startMs": 5020,
+      "endMs": 10400,
+      "en": "But a growing group of people seem to believe that they endanger our health instead of protecting it.",
+      "zh": "但似乎有越来越多的人认为，疫苗并没有保护健康，反而危害健康。",
+      "note": "seem to 表似乎；instead of 对比两种行为。",
       "vocabs": [
         {
-          "word": "without having been caused by it",
-          "meaning": "却并非由它引起",
-          "example": "The noise began after the door closed without having been caused by it."
+          "word": "instead of",
+          "meaning": "而不是",
+          "example": "Try walking instead of driving."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 18000,
-      "endMs": 26000,
-      "en": "Vaccines can have side effects. Let’s look at how protection works and how researchers assess those risks.",
-      "zh": "疫苗可能有副作用。我们来看看保护作用是怎样产生的，以及研究人员如何评估这些风险。",
-      "note": "how 从句使用陈述语序；assess 指有依据地评估，而不是简单猜测。",
+      "startMs": 10740,
+      "endMs": 15240,
+      "en": "The Internet is full of stories about allergic reactions, the onset of disabilities,",
+      "zh": "网上充斥着关于过敏反应、残疾发生的故事，",
+      "note": "be full of 表充满；这是对网上报告的描述，发生在接种后不自动等于疫苗致因。",
       "vocabs": [
         {
-          "word": "how researchers assess those risks",
-          "meaning": "研究人员如何评估这些风险",
-          "example": "The report explains how researchers assess those risks."
+          "word": "the onset of",
+          "meaning": "……的开始、发作",
+          "example": "The forecast warns of the onset of winter."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 30000,
-      "endMs": 45000,
-      "en": "Your immune system is a network of many kinds of cells and molecules that work together.",
-      "zh": "你的免疫系统是一张由多种细胞和分子组成的网络，它们共同发挥作用。",
-      "note": "that 从句修饰并列的 cells and molecules；work together 不只是同时存在。",
+      "startMs": 15240,
+      "endMs": 18040,
+      "en": "and even death following vaccination appointments.",
+      "zh": "甚至有人在接种后死亡的故事。",
+      "note": "following 表时间先后，不代表因果。",
       "vocabs": [
         {
-          "word": "cells and molecules that work together",
-          "meaning": "共同发挥作用的细胞和分子",
-          "example": "The diagram shows cells and molecules that work together."
+          "word": "following",
+          "meaning": "在……之后",
+          "example": "The team met following the ceremony."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 45000,
-      "endMs": 53000,
-      "en": "It handles many encounters with microbes without you noticing.",
-      "zh": "在你没察觉的情况下，它就处理了许多次与微生物的接触。",
-      "note": "without 后接动作执行者和 -ing 形式，表示某事发生时没有伴随另一动作。",
+      "startMs": 18920,
+      "endMs": 21860,
+      "en": "And it's true, vaccines can have side effects.",
+      "zh": "的确，疫苗可能产生副作用。",
+      "note": "can 表存在可能性，不表示必然。",
       "vocabs": [
         {
-          "word": "without you noticing",
-          "meaning": "在你没察觉的情况下",
-          "example": "The clock can stop without you noticing."
+          "word": "side effects",
+          "meaning": "副作用",
+          "example": "The leaflet explains possible side effects."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 53000,
-      "endMs": 61000,
-      "en": "When an immune response develops, some cells help identify a target and activate other cells.",
-      "zh": "免疫反应形成时，有些细胞会帮助识别目标，并激活其他细胞。",
-      "note": "help 后可以直接接动词原形；some 限定这不是所有细胞共同承担的作用。",
+      "startMs": 22760,
+      "endMs": 26340,
+      "en": "Let's look at how they work and how dangerous they really are.",
+      "zh": "我们来看看它们如何起作用，以及实际风险有多大。",
+      "note": "how 引导两个宾语从句。",
       "vocabs": [
         {
-          "word": "help identify a target",
-          "meaning": "帮助识别目标",
-          "example": "The markers help identify a target on the map."
+          "word": "look at",
+          "meaning": "看看；了解",
+          "example": "Let's look at the figures again."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 61000,
-      "endMs": 69000,
-      "en": "Antibodies are proteins that recognise particular targets and can help block or clear them.",
-      "zh": "抗体是能识别特定目标的蛋白质，可以帮助阻拦或清除这些目标。",
-      "note": "particular 表特定而非任意；recognise 是英式拼写，美式常写 recognize。",
+      "startMs": 36840,
+      "endMs": 40840,
+      "en": "Your immune system is a complex army of billions of cells.",
+      "zh": "你的免疫系统像是由数十亿个细胞组成的复杂军队。",
+      "note": "army 是免疫细胞协作的比喻。",
       "vocabs": [
         {
-          "word": "recognise particular targets",
-          "meaning": "识别特定目标",
-          "example": "The software can recognise particular targets in the training images."
+          "word": "billions of",
+          "meaning": "数十亿的",
+          "example": "The telescope can detect billions of stars."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 69000,
-      "endMs": 77000,
-      "en": "A first targeted immune response can take time to develop.",
-      "zh": "第一次形成针对某个目标的免疫反应，可能需要一段时间。",
-      "note": "take time to do 说明逐渐完成所需的时间，不给出固定时长。",
+      "startMs": 41040,
+      "endMs": 44980,
+      "en": "Soldiers, intelligence cells, and weapons factories.",
+      "zh": "有士兵、情报细胞和武器工厂。",
+      "note": "原片以军事组织类比免疫功能，并非真正武器。",
       "vocabs": [
         {
-          "word": "take time to develop",
-          "meaning": "需要时间才能形成",
-          "example": "Good working relationships take time to develop."
+          "word": "intelligence cells",
+          "meaning": "收集免疫信息的细胞（比喻）",
+          "example": "The diagram describes intelligence cells in the immune response."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 78000,
-      "endMs": 82000,
-      "en": "Having an infection can leave immune memory, but it can also cause serious harm.",
-      "zh": "感染可能留下免疫记忆，但也可能造成严重伤害。",
-      "note": "leave 在这里表示某一过程结束后仍留下影响；can 不表示每次都发生。",
+      "startMs": 46000,
+      "endMs": 51300,
+      "en": "Every day you're attacked countless times, but your immune soldiers alone usually deal with that,",
+      "zh": "每天你都受到无数次侵袭，但通常仅凭免疫士兵就能应付，",
+      "note": "countless 为夸张说法，alone 表仅凭。",
       "vocabs": [
         {
-          "word": "leave immune memory",
-          "meaning": "留下免疫记忆",
-          "example": "The chapter explains how some encounters can leave immune memory."
+          "word": "deal with",
+          "meaning": "处理；应付",
+          "example": "She learned to deal with unexpected changes."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 82000,
-      "endMs": 92000,
-      "en": "One useful feature of the immune system is that it can remember certain encounters.",
-      "zh": "免疫系统的一个有用特点是，它能记住某些接触。",
-      "note": "certain 在这里表示某些特定的；remember 是对免疫记忆的通俗说法。",
+      "startMs": 51680,
+      "endMs": 53020,
+      "en": "so you don't even notice.",
+      "zh": "所以你甚至察觉不到。",
+      "note": "even 强调程度。",
       "vocabs": [
         {
-          "word": "remember certain encounters",
-          "meaning": "记住某些接触",
-          "example": "Characters in the novel remember certain encounters very clearly."
+          "word": "don't even notice",
+          "meaning": "甚至没有察觉",
+          "example": "The sound is so faint that I don't even notice it."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 92000,
-      "endMs": 100000,
-      "en": "After some infections or vaccinations, memory cells can remain.",
-      "zh": "在某些感染或接种之后，记忆细胞可以保留下来。",
-      "note": "remain 表继续存在；can 和前面的 some 都限定了适用范围。",
+      "startMs": 53440,
+      "endMs": 59000,
+      "en": "If an infection becomes serious though, our intelligence cells gather intel about the attackers",
+      "zh": "但如果感染变得严重，情报细胞就会收集有关入侵者的信息，",
+      "note": "though 表转折，intel 是 information/intelligence 的口语说法。",
       "vocabs": [
         {
-          "word": "memory cells can remain",
-          "meaning": "记忆细胞可能保留下来",
-          "example": "The lesson shows that memory cells can remain after an immune response."
+          "word": "gather intel",
+          "meaning": "收集情报",
+          "example": "The fictional detectives gather intel about the case."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 100000,
-      "endMs": 108000,
-      "en": "Some memory cells persist for years, though the length of protection varies.",
-      "zh": "有些记忆细胞可存留多年，不过保护能持续多久并不固定。",
-      "note": "length 在此指时长；varies 强调不能从某个例子推出统一期限。",
+      "startMs": 59000,
+      "endMs": 61240,
+      "en": "and activate our weapons factories.",
+      "zh": "并启动我们的“武器工厂”。",
+      "note": "比喻激活参与抗体产生的免疫细胞。",
       "vocabs": [
         {
-          "word": "the length of protection varies",
-          "meaning": "保护持续时间各不相同",
-          "example": "The note explains why the length of protection varies."
+          "word": "activate",
+          "meaning": "激活；启动",
+          "example": "Press the button to activate the display."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 108000,
-      "endMs": 116000,
-      "en": "On a later encounter, these cells can help the body respond faster, including by making antibodies.",
-      "zh": "日后再次接触时，这些细胞可以帮助身体更快作出反应，其中一种方式是帮助产生抗体。",
-      "note": "help + 宾语 + 动词原形；faster 描述速度，并没有给定具体反应时间。",
+      "startMs": 62080,
+      "endMs": 63640,
+      "en": "You know the weapon: antibodies.",
+      "zh": "你知道这种“武器”：抗体。",
+      "note": "抗体是免疫系统产生的蛋白质，此为比喻。",
       "vocabs": [
         {
-          "word": "help the body respond faster",
-          "meaning": "帮助身体更快作出反应",
-          "example": "The diagram shows how these cells can help the body respond faster."
+          "word": "antibodies",
+          "meaning": "抗体",
+          "example": "The textbook explains antibodies."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 116000,
-      "endMs": 123000,
-      "en": "This can reduce the chance or severity of illness from some infections in the future.",
-      "zh": "这可以降低日后因某些感染而生病的可能性，或减轻病情。",
-      "note": "chance 说发生概率，severity 说严重程度；两者有关但不是同一个结果。",
+      "startMs": 65020,
+      "endMs": 69200,
+      "en": "They're like targeted missiles produced specifically to combat the invader.",
+      "zh": "它们就像专门用来对付入侵者的定向导弹。",
+      "note": "like 引出抗体特异性的比喻，并非真实导弹。",
       "vocabs": [
         {
-          "word": "reduce the chance or severity of illness",
-          "meaning": "降低患病概率或减轻病情",
-          "example": "The report describes measures that may reduce the chance or severity of illness."
+          "word": "specifically",
+          "meaning": "专门地；特定地",
+          "example": "The course was designed specifically for beginners."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 123000,
-      "endMs": 129000,
-      "en": "Protection may last a long time for some diseases, but it varies.",
-      "zh": "对某些疾病而言，保护可能持续很久，但持续时间各不相同。",
-      "note": "last 作动词表示持续；may 保留不确定性，不承诺固定保护期。",
+      "startMs": 70160,
+      "endMs": 73540,
+      "en": "Unfortunately, this process takes several days to complete.",
+      "zh": "遗憾的是，这个过程需要数天才能完成。",
+      "note": "take time to do 表所需时间；免疫反应速度因情形而异。",
       "vocabs": [
         {
-          "word": "may last a long time",
-          "meaning": "可能持续很久",
-          "example": "The repairs may last a long time if the surface stays dry."
+          "word": "takes several days",
+          "meaning": "需要数天",
+          "example": "Preparing the exhibition takes several days."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 129000,
-      "endMs": 132000,
-      "en": "Children are still building immunity to many of the infections they encounter.",
-      "zh": "儿童对所接触到的许多感染，仍在逐步建立免疫力。",
-      "note": "现在进行时和 still 一起强调过程仍在继续，不代表完全没有免疫反应。",
+      "startMs": 74440,
+      "endMs": 77120,
+      "en": "That gives intruders a lot of time to do damage.",
+      "zh": "这就给入侵者留下了大量造成损伤的时间。",
+      "note": "give A time to do B 给A时间做B。",
       "vocabs": [
         {
-          "word": "are still building immunity",
-          "meaning": "仍在逐步建立免疫力",
-          "example": "The narrator explains why children are still building immunity."
+          "word": "do damage",
+          "meaning": "造成损伤",
+          "example": "Heavy rain can do damage to old buildings."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 132000,
-      "endMs": 137000,
-      "en": "Vaccination makes use of this ability to develop immune memory.",
-      "zh": "接种疫苗，正是利用免疫系统能够形成免疫记忆的能力。",
-      "note": "make use of 后接可利用的资源或能力；makes 的主语为单数 Vaccination。",
+      "startMs": 78220,
+      "endMs": 82180,
+      "en": "Contrary to popular wisdom, what doesn't kill you doesn't make you stronger.",
+      "zh": "与流行说法相反，没能杀死你的东西不一定使你更强大。",
+      "note": "contrary to 表与……相反；这里改用格言进行语言反转。",
       "vocabs": [
         {
-          "word": "makes use of",
-          "meaning": "利用；借助",
-          "example": "The design makes use of natural light."
+          "word": "contrary to",
+          "meaning": "与……相反",
+          "example": "Contrary to expectations, the trip was quiet."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 142000,
-      "endMs": 149000,
-      "en": "Getting that memory through infection can carry serious risks.",
-      "zh": "通过感染来获得这种记忆，可能伴随严重风险。",
-      "note": "carry risks 是常见搭配，指某事伴随风险；can 不表示每次都会造成同样结果。",
+      "startMs": 82860,
+      "endMs": 86320,
+      "en": "Our bodies really don't want to fight serious wars over and over,",
+      "zh": "我们的身体实在不愿一遍又一遍经历严重的战斗，",
+      "note": "over and over 表反复发生；war 是免疫反应比喻。",
       "vocabs": [
         {
-          "word": "can carry serious risks",
-          "meaning": "可能伴随严重风险",
-          "example": "Ignoring a damaged roof can carry serious risks."
+          "word": "over and over",
+          "meaning": "反复地",
+          "example": "Listen to the recording over and over."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 149000,
-      "endMs": 154000,
-      "en": "Vaccines train the immune system to recognise a target and prepare a response without the risks of the disease itself.",
-      "zh": "疫苗能训练免疫系统识别目标并做好应对准备，而不必承担疾病本身带来的风险。",
-      "note": "prepare 在此是为反应提前做好准备；免去疾病本身的风险，不等于接种没有副作用。",
+      "startMs": 86780,
+      "endMs": 91640,
+      "en": "so our immune system came up with an ingenious way to get stronger and stronger over time.",
+      "zh": "所以免疫系统发展出一种巧妙方法，随时间变得越来越强。",
+      "note": "come up with 指想出；此处拟人化免疫适应机制。",
       "vocabs": [
         {
-          "word": "prepare a response",
-          "meaning": "做好应对准备",
-          "example": "The team met to prepare a response to the new request."
+          "word": "came up with",
+          "meaning": "想出了；提出了",
+          "example": "They came up with a creative solution."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 155000,
-      "endMs": 160919,
-      "en": "Different types of vaccines present that target to the immune system in different ways.",
-      "zh": "不同类型的疫苗，会以不同方式把这个识别目标呈现给免疫系统。",
-      "note": "in 加 way 表示做某事的方式；that target 承接上文所说的免疫识别对象。",
+      "startMs": 92620,
+      "endMs": 96100,
+      "en": "If we fight an enemy that is dangerous enough to trigger our heavy weapons,",
+      "zh": "如果我们对抗的入侵者危险到足以触发“重型武器”，",
+      "note": "enough to 表达到足以做某事的程度；这仍是免疫比喻。",
       "vocabs": [
         {
-          "word": "in different ways",
-          "meaning": "以不同方式",
-          "example": "The two diagrams explain the same idea in different ways."
+          "word": "dangerous enough to",
+          "meaning": "危险到足以……",
+          "example": "The road was dangerous enough to close."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 161480,
-      "endMs": 167160,
-      "en": "Some contain inactivated material or selected components of a microbe.",
-      "zh": "有些含有经过灭活的材料，或只含微生物的特定成分。",
-      "note": "selected 修饰 components，表示只涉及其中一部分；这里是类型区分，不涉及制作工艺。",
+      "startMs": 96600,
+      "endMs": 99480,
+      "en": "our immune system automatically creates memory cells.",
+      "zh": "免疫系统便会自动产生记忆细胞。",
+      "note": "memory cells 指适应性免疫中具有记忆能力的细胞。",
       "vocabs": [
         {
-          "word": "selected components of a microbe",
-          "meaning": "微生物的特定成分",
-          "example": "The illustration highlights selected components of a microbe."
+          "word": "memory cells",
+          "meaning": "记忆细胞",
+          "example": "The lesson introduces immune memory cells."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 167160,
-      "endMs": 173160,
-      "en": "Others use a live attenuated form, which means a weakened form.",
-      "zh": "另一些使用活的减毒形式，也就是活性被削弱的形式。",
-      "note": "live 在此是形容词“活的”；attenuated 表示被削弱，和灭活不是同一概念。",
+      "startMs": 100420,
+      "endMs": 104140,
+      "en": "Memory cells remain in our body for years, in a deep sleep.",
+      "zh": "记忆细胞可以留在体内数年，仿佛处于沉睡中。",
+      "note": "deep sleep 是相对静息的比喻，持续时间因抗原和个体而异。",
       "vocabs": [
         {
-          "word": "a live attenuated form",
-          "meaning": "一种活的减毒形式",
-          "example": "The textbook defines a live attenuated form in its glossary."
+          "word": "remain",
+          "meaning": "仍然存在；停留",
+          "example": "Some questions remain unanswered."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 173160,
-      "endMs": 180519,
-      "en": "Approved live attenuated vaccines are intended to produce a protective response in people for whom they are recommended.",
-      "zh": "获批的减毒活疫苗，旨在为其推荐使用的人群引发保护性免疫反应。",
-      "note": "be intended to 说明设计目的，不是保证每个个体都有同样结果。",
+      "startMs": 104960,
+      "endMs": 106760,
+      "en": "They do nothing but remember.",
+      "zh": "它们别的什么也不做，只负责记忆。",
+      "note": "nothing but 表只有、仅仅；此为原片简化描述。",
       "vocabs": [
         {
-          "word": "are intended to produce",
-          "meaning": "旨在产生……",
-          "example": "These changes are intended to produce a clearer layout."
+          "word": "nothing but",
+          "meaning": "除了……什么也不",
+          "example": "There was nothing but silence."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 180519,
-      "endMs": 186199,
-      "en": "They are not suitable for everyone.",
-      "zh": "这类疫苗并不适合所有人。",
-      "note": "not everyone 属于部分否定，不是说没有任何人适用。",
+      "startMs": 108240,
+      "endMs": 112220,
+      "en": "When an enemy attacks for a second time, the slumbering memory cells awaken,",
+      "zh": "当入侵者第二次袭来，沉睡的记忆细胞苏醒，",
+      "note": "slumbering 是睡眠状态的文学表达。",
       "vocabs": [
         {
-          "word": "not suitable for everyone",
-          "meaning": "并非适合所有人",
-          "example": "The steep route is not suitable for everyone."
+          "word": "for a second time",
+          "meaning": "第二次",
+          "example": "She watched the film for a second time."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 186920,
-      "endMs": 192920,
-      "en": "Whether a particular vaccine is appropriate can depend on factors such as a person’s immune status.",
-      "zh": "某种疫苗是不是适用，要看不同因素，比如个人的免疫状态。",
-      "note": "status 表示当下的状况；such as 引出例子，并未列出所有考虑因素。",
+      "startMs": 112220,
+      "endMs": 115840,
+      "en": "and order coordinated attacks and the production of antibodies.",
+      "zh": "并指挥协同反应和抗体的产生。",
+      "note": "coordinated 强调相互配合；细胞并非有意识地发号施令。",
       "vocabs": [
         {
-          "word": "a person’s immune status",
-          "meaning": "一个人的免疫状态",
-          "example": "The case study mentions a person’s immune status as one factor."
+          "word": "coordinated attacks",
+          "meaning": "协同攻击（免疫比喻）",
+          "example": "The animation uses coordinated attacks to illustrate an immune response."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 194280,
-      "endMs": 198519,
-      "en": "All of these approaches aim to build immune protection against disease.",
-      "zh": "这些做法的共同目标，都是让免疫系统建立对疾病的保护。",
-      "note": "aim to 加动词原形表示目标，不等于说每种方式都能达到同等保护。",
+      "startMs": 116840,
+      "endMs": 122540,
+      "en": "This is so fast and effective that many infections you beat once will never make you sick again.",
+      "zh": "这种反应非常快速高效，所以很多你曾战胜过的感染再也不会让你生病。",
+      "note": "so...that... 引出结果；保护并不总是完全或终身。",
       "vocabs": [
         {
-          "word": "aim to build",
-          "meaning": "旨在建立……",
-          "example": "The organizers aim to build a stronger volunteer network."
+          "word": "fast and effective",
+          "meaning": "快速而有效",
+          "example": "The new process is fast and effective."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 199879,
-      "endMs": 205879,
-      "en": "Vaccination can trigger protective responses",
-      "zh": "接种疫苗可以引发保护性免疫反应，",
-      "note": "trigger 是使过程开始；can 表明有这种能力，不保证每次结果相同。",
+      "startMs": 123240,
+      "endMs": 125280,
+      "en": "You might even be immune against them forever.",
+      "zh": "你甚至可能对它们终身免疫。",
+      "note": "might 表可能，不代表保证；保护持续时间因疾病而异。",
       "vocabs": [
         {
-          "word": "trigger protective responses",
-          "meaning": "触发保护性反应",
-          "example": "The course reviews how vaccines trigger protective responses."
+          "word": "be immune against",
+          "meaning": "对……免疫",
+          "example": "Some people may be immune against certain infections."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 205960,
-      "endMs": 210040,
-      "en": "that may reduce the chance of infection, severe illness or both, depending on the vaccine.",
-      "zh": "有些可以降低感染风险，有些可以降低重症风险，也有些两方面都有作用，具体取决于疫苗。",
-      "note": "depending on 限定适用条件；感染与重症是不同的统计结局。",
+      "startMs": 126020,
+      "endMs": 131140,
+      "en": "Which is also why little kids are constantly ill; they don't have enough memory cells yet.",
+      "zh": "这也是小孩子常常生病的原因之一：他们还没有足够的免疫记忆细胞。",
+      "note": "which 承接前面的机理；儿童患病还受暴露等因素影响。",
       "vocabs": [
         {
-          "word": "depending on the vaccine",
-          "meaning": "取决于具体是哪种疫苗",
-          "example": "The outcome may differ depending on the vaccine."
+          "word": "constantly",
+          "meaning": "经常；不断地",
+          "example": "The weather is constantly changing."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 210679,
-      "endMs": 216920,
-      "en": "Influenza vaccines are updated regularly. How long protection lasts",
-      "zh": "流感疫苗会定期更新。保护能持续多久，",
-      "note": "被动格式强调更新这一过程；regularly 表示定期，不给出具体日期。",
+      "startMs": 132440,
+      "endMs": 137080,
+      "en": "And this beautiful natural mechanism is what we build on when we use vaccines.",
+      "zh": "而使用疫苗时，我们依赖的正是这种美妙的自然机制。",
+      "note": "build on 表以某事为基础。",
       "vocabs": [
         {
-          "word": "are updated regularly",
-          "meaning": "会定期更新",
-          "example": "The noticeboards are updated regularly."
+          "word": "build on",
+          "meaning": "以……为基础",
+          "example": "The course will build on your existing knowledge."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 216920,
-      "endMs": 224520,
-      "en": "varies across vaccines and people. And like any medicine,",
-      "zh": "会因疫苗和人而异。和其他药物一样，",
-      "note": "across 引出变化涉及哪些群体或类型；varies 的主语承接上句的保护时长。",
+      "startMs": 138400,
+      "endMs": 140140,
+      "en": "How vaccines work.",
+      "zh": "疫苗的作用原理。",
+      "note": "how 引出方式或原理；旁白念出的章节名。",
       "vocabs": [
         {
-          "word": "varies across vaccines and people",
-          "meaning": "因疫苗和人而异",
-          "example": "The chapter notes that the duration of protection varies across vaccines and people."
+          "word": "work",
+          "meaning": "起作用",
+          "example": "The book explains how engines work."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 224520,
-      "endMs": 231320,
-      "en": "vaccines can have side effects. So how should we assess them?",
-      "zh": "疫苗也可能有副作用。那么，该怎么看待这些风险？",
-      "note": "can 表可能，不表示一定会发生；side effects 指主要目标之外的反应。",
+      "startMs": 141360,
+      "endMs": 148200,
+      "en": "As great as memory cells are, obtaining them through an infection is unpleasant and sometimes dangerous.",
+      "zh": "记忆细胞虽然很棒，但通过感染获得它们令人难受，有时还很危险。",
+      "note": "as...as...are 表让步；感染本身可能产生严重后果。",
       "vocabs": [
         {
-          "word": "can have side effects",
-          "meaning": "可能有副作用",
-          "example": "The article explains why medicines can have side effects."
+          "word": "obtaining",
+          "meaning": "获得",
+          "example": "Obtaining permission took longer than expected."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 231320,
-      "endMs": 238280,
-      "en": "We need to distinguish the risks after a vaccine dose from the risks after infection.",
-      "zh": "我们要区分接种一剂疫苗后的风险，和感染后的风险。",
-      "note": "完整结构是 distinguish A from B；after 表示时间先后，不能单靠这一点判定因果。",
+      "startMs": 149120,
+      "endMs": 154180,
+      "en": "Vaccines are a way of tricking our bodies into making memory cells and becoming immune to a disease.",
+      "zh": "疫苗是一种让身体产生记忆细胞并对疾病形成免疫的方法，仿佛是在欺骗身体。",
+      "note": "trick A into doing B 表诱导A做B；属于原片拟人。",
       "vocabs": [
         {
-          "word": "distinguish the risks after a vaccine dose",
-          "meaning": "区分接种一剂疫苗后的风险",
-          "example": "The report asks readers to distinguish the risks after a vaccine dose from those after infection."
+          "word": "a way of",
+          "meaning": "一种……的方法",
+          "example": "Reading aloud is a way of practising pronunciation."
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 238280,
-      "endMs": 244120,
-      "en": "The comparison also depends on how common a disease is",
-      "zh": "怎么算这个对比，还要看疾病在",
-      "note": "how common 引出间接问句，其中 a disease is 不倒装。",
+      "startMs": 154840,
+      "endMs": 156640,
+      "en": "They pretend to be a dangerous infection.",
+      "zh": "它们假装是一场危险的感染。",
+      "note": "pretend to be 表假装是；疫苗提供免疫识别信号。",
       "vocabs": [
         {
-          "word": "how common a disease is",
-          "meaning": "一种疾病有多常见",
-          "example": "The map shows how common a disease is in different regions."
+          "word": "pretend to be",
+          "meaning": "假装是",
+          "example": "The children pretend to be explorers."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 244120,
-      "endMs": 250360,
-      "en": "in the population and over what period the risks are measured.",
-      "zh": "人群中有多常见，以及用多长时间来衡量这些风险。",
-      "note": "over 表示统计覆盖的时段；不同观察期的风险不能直接当成同一数值。",
+      "startMs": 157700,
+      "endMs": 161100,
+      "en": "One way of doing this is to inject invaders that can't do harm.",
+      "zh": "一种做法是注入不会造成伤害的入侵者。",
+      "note": "原片简化表述；不同疫苗适用范围与风险不同，不能据此操作。",
       "vocabs": [
         {
-          "word": "over what period the risks are measured",
-          "meaning": "这些风险按多长时间衡量",
-          "example": "The reviewer asked over what period the risks are measured."
+          "word": "one way of",
+          "meaning": "……的一种方法",
+          "example": "One way of learning is to ask questions."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 251160,
-      "endMs": 256439,
-      "en": "When a disease has become uncommon, the harms it previously caused can be less visible.",
-      "zh": "当一种病变得少见之后，它过去造成的伤害也不那么容易被看到。",
-      "note": "现在完成时连接过去的变化与眼下的状态；uncommon 指较少见，不等于已经消失。",
+      "startMs": 161640,
+      "endMs": 164560,
+      "en": "For example, by killing them or by ripping them into pieces.",
+      "zh": "例如，使用灭活的或部分病原体成分。",
+      "note": "by doing 表方式；此处描述疫苗类型，不是制备指南。",
       "vocabs": [
         {
-          "word": "has become uncommon",
-          "meaning": "已经变得少见",
-          "example": "That spelling has become uncommon."
+          "word": "for example",
+          "meaning": "例如",
+          "example": "Many animals migrate, for example some birds."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 256439,
-      "endMs": 261959,
-      "en": "That can make vaccine side effects easier to notice than the disease risks that vaccination helps reduce.",
-      "zh": "这就可能让人更容易注意到疫苗的副作用，却不容易看到疫苗帮助降低的疾病风险。",
-      "note": "比较的是显眼程度，而不是说更容易看到的那一方风险一定更大。",
+      "startMs": 165560,
+      "endMs": 168980,
+      "en": "Our immune systems deal with these kinds of vaccines pretty easily.",
+      "zh": "我们的免疫系统通常较容易应对这些类型的疫苗。",
+      "note": "pretty 作程度副词；原片概括，实际免疫反应存在差异。",
       "vocabs": [
         {
-          "word": "easier to notice",
-          "meaning": "更容易注意到",
-          "example": "The bright label is easier to notice."
+          "word": "these kinds of",
+          "meaning": "这些类型的",
+          "example": "These kinds of questions are useful."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 261959,
-      "endMs": 267959,
-      "en": "Before measles vaccines became widely available, childhood measles was very common.",
-      "zh": "麻疹疫苗普及之前，儿童得麻疹很常见。",
-      "note": "widely 修饰 available，表示很多地方或人群能够获得，并非每个人都已接种。",
+      "startMs": 169780,
+      "endMs": 175980,
+      "en": "Sometimes it's necessary to make our immune system work harder though, to produce even more memory cells.",
+      "zh": "但有时需要让免疫系统更努力地工作，以产生更多记忆细胞。",
+      "note": "it's necessary to 表必要；原片描述一般原理。",
       "vocabs": [
         {
-          "word": "became widely available",
-          "meaning": "逐渐普及；变得广泛可及",
-          "example": "The recordings became widely available after digitization."
+          "word": "work harder",
+          "meaning": "更加努力地工作",
+          "example": "We have to work harder this week."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 268840,
-      "endMs": 277879,
-      "en": "But the fact that measles was widespread is not, by itself, a measure of its severity.",
-      "zh": "不过，麻疹曾经流行，单凭这一点并不能衡量这种病的严重程度。",
-      "note": "by itself 强调仅凭一项信息不够；流行程度与患病后的严重程度是两回事。",
+      "startMs": 177100,
+      "endMs": 179140,
+      "en": "Live vaccines are the real deal.",
+      "zh": "减毒活疫苗就像是真正的挑战。",
+      "note": "the real deal 是口语，指货真价实；活疫苗并非适合所有人。",
       "vocabs": [
         {
-          "word": "a measure of its severity",
-          "meaning": "衡量其严重程度的指标",
-          "example": "The review explains why visibility is not a measure of its severity."
+          "word": "the real deal",
+          "meaning": "货真价实的东西",
+          "example": "His performance showed he was the real deal."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 277879,
-      "endMs": 283800,
-      "en": "Good medical care can help, but does not eliminate the chance of serious complications.",
-      "zh": "良好的医疗照护能有所帮助，但不能完全消除出现严重并发症的可能。",
-      "note": "eliminate 指完全排除；否定它不是说前面的帮助没有意义。",
+      "startMs": 179740,
+      "endMs": 183180,
+      "en": "An enemy that can punch back is a bigger challenge than a dead one.",
+      "zh": "能反击的敌人比死去的敌人更具挑战性。",
+      "note": "punch back 是免疫刺激的比喻。",
       "vocabs": [
         {
-          "word": "does not eliminate the chance",
-          "meaning": "不能完全消除可能性",
-          "example": "A backup copy does not eliminate the chance of every problem."
+          "word": "a bigger challenge",
+          "meaning": "更大的挑战",
+          "example": "Speaking naturally is a bigger challenge."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 283800,
-      "endMs": 290200,
-      "en": "We can illustrate the contrast by keeping the denominators explicit.",
-      "zh": "要讲清这个对比，可以把两个风险的分母明确写出来。",
-      "note": "denominator 是用来比较的基数；此处尤其要分清哪些是感染者，哪些是接种剂次。",
+      "startMs": 183320,
+      "endMs": 186220,
+      "en": "But this also sounds like a sort of horrible idea.",
+      "zh": "不过这听起来似乎也是个可怕的主意。",
+      "note": "a sort of 表一种；sounds like 表听起来像。",
       "vocabs": [
         {
-          "word": "keeping the denominators explicit",
-          "meaning": "明确说明各自的分母",
-          "example": "The chart makes the groups easier to compare by keeping the denominators explicit."
+          "word": "sounds like",
+          "meaning": "听起来像",
+          "example": "That sounds like a good plan."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 291000,
-      "endMs": 296280,
-      "en": "Imagine a large group of children who have caught measles,",
-      "zh": "想象一大群得了麻疹的孩子，",
-      "note": "catch 加病名可指染病；who 从句限定这一组是感染者，不是全部儿童。",
+      "startMs": 187040,
+      "endMs": 188260,
+      "en": "What if the germs win?",
+      "zh": "要是病原体获胜怎么办？",
+      "note": "what if 引出假设担忧。",
       "vocabs": [
         {
-          "word": "children who have caught measles",
-          "meaning": "已经感染麻疹的孩子",
-          "example": "The table has a row for children who have caught measles."
+          "word": "what if",
+          "meaning": "假如……怎么办",
+          "example": "What if the class is cancelled?"
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 296280,
-      "endMs": 301720,
-      "en": "and separately a large group of children who received a vaccine dose.",
-      "zh": "然后另看一大群接种过一剂疫苗的孩子。",
-      "note": "dose 指一次剂量；这是另一组的纳入条件，不能把它当作感染人数。",
+      "startMs": 188900,
+      "endMs": 193020,
+      "en": "To avoid that, we breed a sort of weak cousin of the real germ in the lab.",
+      "zh": "为避免这种情况，我们在实验室培育真正病原体的弱化“近亲”。",
+      "note": "weak cousin 是减毒的通俗比喻；不是培养或制备指导。",
       "vocabs": [
         {
-          "word": "received a vaccine dose",
-          "meaning": "接种过一剂疫苗",
-          "example": "The survey asked whether participants had received a vaccine dose."
+          "word": "to avoid that",
+          "meaning": "为了避免那种情况",
+          "example": "To avoid that, check the timetable first."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 302439,
-      "endMs": 309880,
-      "en": "Measles commonly causes a high fever and a rash, even before considering its possible complications.",
-      "zh": "先不说可能的并发症，麻疹本身就常引起发高烧和出疹子。",
-      "note": "fever 和 rash 并列的是两种常见表现；commonly 并不表示人人如此，也不是诊断标准。",
+      "startMs": 194120,
+      "endMs": 198540,
+      "en": "Just powerful enough to annoy the immune system and create enough memory cells.",
+      "zh": "其作用足以刺激免疫系统，产生足够的记忆细胞。",
+      "note": "just...enough to 表刚好达到某种程度；原片概述。",
       "vocabs": [
         {
-          "word": "a high fever and a rash",
-          "meaning": "高烧和皮疹",
-          "example": "The glossary lists a high fever and a rash as examples of symptoms."
+          "word": "enough to",
+          "meaning": "足以……",
+          "example": "The room is large enough to seat twenty people."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 310000,
-      "endMs": 316000,
-      "en": "Diarrhoea and ear infections are among the possible complications.",
-      "zh": "腹泻和耳部感染都在可能出现的并发症之列。",
-      "note": "among 强调属于其中一部分，而不是列全；complication 指原有疾病之外出现的相关健康问题。",
+      "startMs": 199580,
+      "endMs": 203440,
+      "en": "Okay, so these are the basic principles of vaccine use.",
+      "zh": "好了，这些就是使用疫苗的基本原理。",
+      "note": "principles 指基本原理或原则。",
       "vocabs": [
         {
-          "word": "among the possible complications",
-          "meaning": "在可能的并发症之列",
-          "example": "The report lists a delayed opening among the possible complications."
+          "word": "basic principles",
+          "meaning": "基本原理",
+          "example": "The book introduces the basic principles of design."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 316000,
-      "endMs": 323000,
-      "en": "Some complications can be serious.",
-      "zh": "有些并发症可能很严重。",
-      "note": "can 这里表示可能性，不是说所有并发症都严重。",
+      "startMs": 203520,
+      "endMs": 210100,
+      "en": "They provoke a natural reaction in our bodies that makes us become immune against very dangerous diseases.",
+      "zh": "它们引发体内自然反应，使我们对非常危险的疾病形成免疫。",
+      "note": "provoke 表引发；接种不是所有人都获得完全保护。",
       "vocabs": [
         {
-          "word": "can be serious",
-          "meaning": "可能很严重",
-          "example": "Small delays can be serious when the window is short."
+          "word": "a natural reaction",
+          "meaning": "一种自然反应",
+          "example": "Fear is a natural reaction to uncertainty."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 323000,
-      "endMs": 330000,
-      "en": "Pneumonia can occur in as many as one in twenty children with measles, according to the US CDC.",
-      "zh": "据美国疾病控制与预防中心（CDC）估计，每 20 名患麻疹的儿童中，肺炎可多至 1 例。",
-      "note": "as many as 强调估计上限；分母是患麻疹的儿童，不是所有儿童。",
+      "startMs": 210800,
+      "endMs": 215580,
+      "en": "Some, like the flu virus, mutate so often that we need a new vaccine every year,",
+      "zh": "有些病毒，比如流感病毒，变异得非常频繁，因此每年需要新的疫苗，",
+      "note": "so...that... 引出结果；流感疫苗定期更新。",
       "vocabs": [
         {
-          "word": "one in twenty children with measles",
-          "meaning": "每二十名麻疹患儿中有一名",
-          "example": "The chart labels the estimate “one in twenty children with measles.”"
+          "word": "mutate",
+          "meaning": "发生变异",
+          "example": "Viruses can mutate over time."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 330000,
-      "endMs": 333000,
-      "en": "It is a leading cause of measles-related deaths in young children.",
-      "zh": "在年幼儿童中，肺炎是麻疹相关死亡的一个主要原因。",
-      "note": "a leading cause 是“主要原因之一”，不是唯一原因；It 回指前一条的肺炎。",
+      "startMs": 216020,
+      "endMs": 219680,
+      "en": "but most vaccines protect us for years or even a lifetime.",
+      "zh": "但许多疫苗能保护我们多年，甚至终身。",
+      "note": "原片说 most；保护持续期因疫苗和人群而异，需参考适用接种建议。",
       "vocabs": [
         {
-          "word": "a leading cause of",
-          "meaning": "……的一个主要原因",
-          "example": "Equipment failure was a leading cause of delays in the exercise."
+          "word": "a lifetime",
+          "meaning": "一生",
+          "example": "The experience may stay with you for a lifetime."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 333000,
-      "endMs": 338000,
-      "en": "About one in a thousand measles cases develops acute encephalitis, an inflammation of the brain.",
-      "zh": "每约 1000 例麻疹病例中，有 1 例会出现急性脑炎，也就是脑部发生炎症。",
-      "note": "这里分母是麻疹病例，原句未限定为儿童；acute encephalitis 是“急性脑炎”。",
+      "startMs": 220860,
+      "endMs": 222400,
+      "en": "But there's a catch.",
+      "zh": "不过这里有个问题。",
+      "note": "a catch 指隐藏的条件或不利之处。",
       "vocabs": [
         {
-          "word": "one in a thousand measles cases",
-          "meaning": "每一千例麻疹病例中约一例",
-          "example": "The lecture cites one in a thousand measles cases in its comparison."
+          "word": "there's a catch",
+          "meaning": "有个问题；有个隐藏条件",
+          "example": "The ticket is free, but there's a catch."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 338000,
-      "endMs": 349000,
-      "en": "A separate, very rare complication called SSPE can appear years after recovery and is fatal.",
-      "zh": "还有一种独立的、非常罕见的致死性并发症，叫亚急性硬化性全脑炎（SSPE），可在康复多年后出现。",
-      "note": "after 后接名词 recovery；can appear 表示这种罕见并发症可能出现，不表示所有患者都会出现。",
+      "startMs": 223280,
+      "endMs": 227740,
+      "en": "Like everything in life, vaccines have another side: side effects.",
+      "zh": "和生活中的许多事物一样，疫苗也有另一面：副作用。",
+      "note": "side 与 side effects 形成文字呼应。",
       "vocabs": [
         {
-          "word": "years after recovery",
-          "meaning": "康复多年后",
-          "example": "The documentary follows the athlete years after recovery."
+          "word": "another side",
+          "meaning": "另一面",
+          "example": "There is another side to the story."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 349000,
-      "endMs": 357000,
-      "en": "Complications can overlap, so these estimates should not be added together as though they were separate groups.",
-      "zh": "不同并发症可能出现在同一个人身上，不能把这些估算当作彼此独立的组直接相加。",
-      "note": "should not 加 be 和过去分词构成被动；这里不能相加是因为各组可能重叠。",
+      "startMs": 228540,
+      "endMs": 232080,
+      "en": "What are they, and what happens if your child develops one?",
+      "zh": "它们是什么，如果孩子出现其中一种又会怎样？",
+      "note": "develop 在医学语境可指出现症状或疾病。",
       "vocabs": [
         {
-          "word": "should not be added together",
-          "meaning": "不应该加在一起",
-          "example": "The two totals should not be added together because they overlap."
+          "word": "develops",
+          "meaning": "出现；产生",
+          "example": "The character develops a new habit."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 357000,
-      "endMs": 361000,
-      "en": "The CDC estimates that about one to three per thousand infected children die from respiratory or neurological complications; risk can vary by setting.",
-      "zh": "美国 CDC 估计，每 1000 名感染麻疹的儿童中，约有 1 至 3 名死于呼吸系统或神经系统并发症；风险因情境而异。",
-      "note": "per 引出分母；是感染麻疹的儿童，不是所有儿童或接种过疫苗的儿童。",
+      "startMs": 232800,
+      "endMs": 234740,
+      "en": "The risks of vaccines.",
+      "zh": "疫苗的风险。",
+      "note": "risk 指风险；这是旁白念出的章节名称。",
       "vocabs": [
         {
-          "word": "one to three per thousand infected children",
-          "meaning": "每千名感染儿童中一至三名",
-          "example": "The summary quotes a range of one to three per thousand infected children."
+          "word": "risks",
+          "meaning": "风险",
+          "example": "The report considers potential risks."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 361000,
-      "endMs": 363000,
-      "en": "Measles can have other effects after the acute illness, too.",
-      "zh": "急性期过后，麻疹还可能带来其他影响。",
-      "note": "acute 指急性期，不等于患者之后一定没有其他影响。",
+      "startMs": 235680,
+      "endMs": 240720,
+      "en": "It's complicated to directly compare the side effects of vaccines with the effects of diseases.",
+      "zh": "要直接比较疫苗副作用和疾病本身的影响，情况很复杂。",
+      "note": "compare A with B；需区别分母、时间窗及因果。",
       "vocabs": [
         {
-          "word": "after the acute illness",
-          "meaning": "在急性期之后",
-          "example": "The story follows her daily life after the acute illness."
+          "word": "directly compare",
+          "meaning": "直接比较",
+          "example": "It's hard to directly compare the two surveys."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 363000,
-      "endMs": 370000,
-      "en": "It can reduce some of the immune memory a person had from previous encounters with other infections.",
-      "zh": "它可能削弱人们此前接触其他感染后形成的部分免疫记忆。",
-      "note": "memory 在此指免疫系统已有的识别记忆，不是人的认知记忆；some 表示一部分。",
+      "startMs": 241460,
+      "endMs": 245900,
+      "en": "For example, hundreds of millions of people are vaccinated against measles in the West,",
+      "zh": "例如，在西方数以亿计的人接种了麻疹疫苗，",
+      "note": "hundreds of millions 为大致数量；这是2019年原片的历史表述。",
       "vocabs": [
         {
-          "word": "immune memory",
-          "meaning": "免疫记忆",
-          "example": "The textbook includes a short chapter on immune memory."
+          "word": "vaccinated against",
+          "meaning": "接种疫苗以预防……",
+          "example": "The report studied people vaccinated against measles."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 370000,
-      "endMs": 373000,
-      "en": "This can leave a person more vulnerable to some illnesses after recovering from measles.",
-      "zh": "因此，康复后的一段时间里，患者可能更容易受到某些疾病的影响。",
-      "note": "vulnerable to 后接风险来源；some illnesses 并非所有疾病，can 也说明只是可能。",
+      "startMs": 246400,
+      "endMs": 250260,
+      "en": "but there were only 83,000 cases in Europe in 2018.",
+      "zh": "可是2018年欧洲只有八万三千例麻疹病例。",
+      "note": "原片所引2018年统计，不代表现在。",
       "vocabs": [
         {
-          "word": "more vulnerable to",
-          "meaning": "更易受到……影响；对……更脆弱",
-          "example": "Young trees are more vulnerable to strong wind."
+          "word": "cases",
+          "meaning": "病例；案例",
+          "example": "The article studies several cases."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 373000,
-      "endMs": 380000,
-      "en": "Even without those complications, measles can make children very ill.",
-      "zh": "即使没有这些并发症，麻疹也可能使孩子病得很重。",
-      "note": "even 强调原有疾病本身就可能很严重，不必出现前面所列并发症才严重。",
+      "startMs": 251320,
+      "endMs": 255220,
+      "en": "So with numbers that different, even mild side effects can seem scary",
+      "zh": "所以在数量差距这么大的情况下，即便轻微的副作用也可能显得可怕，",
+      "note": "with 表伴随条件；mild 是程度较轻。",
       "vocabs": [
         {
-          "word": "Even without those complications",
-          "meaning": "即使没有那些并发症",
-          "example": "Even without those complications, the repairs still took a week."
+          "word": "mild side effects",
+          "meaning": "轻微副作用",
+          "example": "The leaflet lists mild side effects."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 380000,
-      "endMs": 383000,
-      "en": "What about vaccine side effects?",
-      "zh": "那么，疫苗的副作用呢？",
-      "note": "What about 用于转到另一个问题；下一段要区分不同时点发生的事件和确证由疫苗引起的副作用。",
+      "startMs": 255220,
+      "endMs": 259380,
+      "en": "compared to the bad effects of a disease that we don't see as much anymore.",
+      "zh": "尤其是与一种我们如今不太常见的疾病所带来的严重影响相比。",
+      "note": "compared to 引出比较对象；少见不等于已消失。",
       "vocabs": [
         {
-          "word": "vaccine side effects",
-          "meaning": "疫苗的副作用",
-          "example": "The lesson discusses how studies measure vaccine side effects."
+          "word": "compared to",
+          "meaning": "与……相比",
+          "example": "The room is quiet compared to the street."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 383000,
-      "endMs": 386000,
-      "en": "To compare fairly, keep the type of event and the group it refers to clear.",
-      "zh": "为了公平比较，要弄清发生的是什么事，以及这个数字说的是哪一组人。",
-      "note": "it refers to 是修饰 group 的从句；比较前要分别明确事件定义和计算所用的分母。",
+      "startMs": 259380,
+      "endMs": 263420,
+      "en": "Before the measles vaccine became available in 1963,",
+      "zh": "在1963年麻疹疫苗问世之前，",
+      "note": "became available 表开始可获得。",
       "vocabs": [
         {
-          "word": "the group it refers to",
-          "meaning": "它所指的那一组人",
-          "example": "Check the label for the group it refers to."
+          "word": "became available",
+          "meaning": "开始可获得",
+          "example": "The new edition became available in May."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 386000,
-      "endMs": 393000,
-      "en": "Let’s use the combined measles, mumps and rubella vaccine, or MMR, as an example.",
-      "zh": "以麻疹、腮腺炎和风疹的联合疫苗为例，也就是麻腮风三联疫苗（MMR）。",
-      "note": "as 交代用途或角色；MMR 指麻疹、腮腺炎与风疹，不是只防麻疹的名称。",
+      "startMs": 264060,
+      "endMs": 268080,
+      "en": "virtually every single child on Earth contracted measles at some point.",
+      "zh": "地球上几乎每个孩子都曾在某个时候感染麻疹。",
+      "note": "virtually 表几乎；contract 在此指感染，历史概括。",
       "vocabs": [
         {
-          "word": "as an example",
-          "meaning": "作为例子；举个例子",
-          "example": "Let's use the old bridge as an example."
+          "word": "at some point",
+          "meaning": "在某个时候",
+          "example": "Everyone needs help at some point."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 393000,
-      "endMs": 396000,
-      "en": "The relevant group now is children who received a vaccine dose, not children infected with measles.",
-      "zh": "现在所说的这组人，是接种了一剂疫苗的儿童，而不是感染麻疹的儿童。",
-      "note": "dose 指一次剂量；not 区分了这里比较用的接种组与前文的感染组。",
+      "startMs": 269080,
+      "endMs": 275280,
+      "en": "An estimated 135 million cases in the 1950s. Every single year.",
+      "zh": "20世纪50年代估计有一亿三千五百万例感染，每年都是如此。",
+      "note": "estimated 表估计，原片历史数据，非现时统计。",
       "vocabs": [
         {
-          "word": "received a vaccine dose",
-          "meaning": "接种了一剂疫苗",
-          "example": "The reading exercise asks which children received a vaccine dose in the study."
+          "word": "an estimated",
+          "meaning": "据估计的",
+          "example": "An estimated thousand people attended."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 396000,
-      "endMs": 401000,
-      "en": "A fever can occur after MMR vaccination.",
-      "zh": "接种麻腮风三联疫苗后，可能出现发热。",
-      "note": "occur 说事件“发生”，不是每个接种者都会出现；after 先标明时间顺序。",
+      "startMs": 276500,
+      "endMs": 279520,
+      "en": "But are measles really that dangerous in the year 2019?",
+      "zh": "但在2019年，麻疹真的有那么危险吗？",
+      "note": "that 修饰 dangerous，表示程度；保留原片年份。",
       "vocabs": [
         {
-          "word": "A fever can occur",
-          "meaning": "可能会发热",
-          "example": "The leaflet says that a fever can occur."
+          "word": "that dangerous",
+          "meaning": "那么危险",
+          "example": "Is the route really that dangerous?"
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 401000,
-      "endMs": 405000,
-      "en": "A mild rash can also occur and usually passes on its own.",
-      "zh": "也可能出现轻微皮疹，通常会自行消退。",
-      "note": "on its own 表示没有额外作用就发生；usually 是通常情形，非对个体的保证。",
+      "startMs": 280120,
+      "endMs": 286340,
+      "en": "With our advanced healthcare and new technologies, are they worth the risk of vaccine side effects?",
+      "zh": "在有先进医疗与新技术的情况下，为预防麻疹而承担疫苗副作用风险仍然值得吗？",
+      "note": "worth the risk 指权衡风险与收益。",
       "vocabs": [
         {
-          "word": "passes on its own",
-          "meaning": "自行消退；自己过去",
-          "example": "The brief shower usually passes on its own."
+          "word": "worth the risk",
+          "meaning": "值得承担风险",
+          "example": "The team asked whether it was worth the risk."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 405000,
-      "endMs": 413000,
-      "en": "A severe allergic reaction can occur, but it is rare.",
-      "zh": "严重过敏反应也可能发生，但很少见。",
-      "note": "severe 修饰反应的严重程度，rare 指发生频率低，两个概念不同。",
+      "startMs": 287240,
+      "endMs": 290300,
+      "en": "Let's do a thought experiment based on real numbers.",
+      "zh": "我们根据实际数据做一个思想实验。",
+      "note": "thought experiment 指用设想分析问题，并非实际试验。",
       "vocabs": [
         {
-          "word": "A severe allergic reaction",
-          "meaning": "严重过敏反应",
-          "example": "The glossary defines a severe allergic reaction."
+          "word": "thought experiment",
+          "meaning": "思想实验",
+          "example": "The lecturer proposed a thought experiment."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 413000,
-      "endMs": 420000,
-      "en": "A small increased risk of a febrile seizure has been found after MMR vaccination in young children.",
-      "zh": "研究发现，年幼儿童接种麻腮风三联疫苗后，热性惊厥风险有小幅上升。",
-      "note": "febrile 指与发热有关，seizure 在这里指惊厥；a small increased risk 说明比较基线以上的风险有小幅变动。",
+      "startMs": 291140,
+      "endMs": 293780,
+      "en": "Imagine a developed country in a parallel world.",
+      "zh": "想象平行世界里的一个发达国家。",
+      "note": "parallel world 是假想情境。",
       "vocabs": [
         {
-          "word": "a febrile seizure",
-          "meaning": "一次热性惊厥",
-          "example": "The chart lists a febrile seizure separately from other reported events."
+          "word": "parallel world",
+          "meaning": "平行世界",
+          "example": "The novel takes place in a parallel world."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 420000,
-      "endMs": 429000,
-      "en": "A febrile seizure is not the same condition as encephalitis.",
-      "zh": "热性惊厥并不是脑炎。",
-      "note": "not the same as 用来明确两个概念有别；这里明确不要把热性惊厥和脑炎混为一谈。",
+      "startMs": 294340,
+      "endMs": 297320,
+      "en": "It has good healthcare, but people stop vaccinating.",
+      "zh": "那里有良好的医疗条件，但人们停止接种疫苗。",
+      "note": "stop doing 指停止正在进行的行为。",
       "vocabs": [
         {
-          "word": "not the same condition as",
-          "meaning": "不是同一种病症；与……并非同一情况",
-          "example": "The reviewer explains why one diagnosis is not the same condition as the other."
+          "word": "stop vaccinating",
+          "meaning": "停止接种疫苗",
+          "example": "The hypothetical scenario assumes people stop vaccinating."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 429000,
-      "endMs": 432000,
-      "en": "Reports of medical events after vaccination help safety monitoring.",
-      "zh": "报告接种后发生的医学事件，有助于监测疫苗安全。",
-      "note": "help 在此接名词短语；报告用于监测和发现信号，并不是把所有报告都认定为疫苗所致。",
+      "startMs": 298300,
+      "endMs": 301760,
+      "en": "In this scenario, let's say ten million children caught measles.",
+      "zh": "在这个设想中，假定有一千万儿童感染麻疹。",
+      "note": "scenario 是假设场景，分母为感染儿童。",
       "vocabs": [
         {
-          "word": "help safety monitoring",
-          "meaning": "有助于安全监测",
-          "example": "Quick reports can help safety monitoring at the theater."
+          "word": "in this scenario",
+          "meaning": "在这种情况下",
+          "example": "In this scenario, the train arrives late."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 432000,
-      "endMs": 437000,
-      "en": "A report does not show by itself that the vaccine caused the event.",
-      "zh": "一份报告本身并不能证明，事件是由疫苗引起的。",
-      "note": "by itself 强调只有这一项信息，未结合其他证据；有先后顺序不等于有因果关系。",
+      "startMs": 302560,
+      "endMs": 309940,
+      "en": "What happens? Nine million eight hundred thousand, or 98%, will get a high fever and a very unpleasant rash.",
+      "zh": "会发生什么？九百八十万儿童，也就是98%，会发高烧，出现很难受的皮疹。",
+      "note": "原片2019年思想实验的估算，不是个人风险预测。",
       "vocabs": [
         {
-          "word": "does not show by itself",
-          "meaning": "单凭它并不能证明",
-          "example": "One mismatched date does not show by itself that the letter is unreliable."
+          "word": "a high fever",
+          "meaning": "高烧",
+          "example": "The nurse asked about a high fever."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 437000,
-      "endMs": 442000,
-      "en": "Studies compare rates with what would be expected without vaccination and consider other possible causes.",
-      "zh": "研究会比较实际发生率与未接种情况下的预期发生率，并考虑其他可能原因。",
-      "note": "possible 表示候选解释；compare … with … 把观测发生率与比较情境的预期发生率对照。",
+      "startMs": 310640,
+      "endMs": 315560,
+      "en": "Up to 800,000 of them, or 8%, will suffer from dangerous diarrhea.",
+      "zh": "其中最多八十万，即8%，会发生危险的腹泻。",
+      "note": "up to 表上限；这是原片历史假设比例。",
       "vocabs": [
         {
-          "word": "other possible causes",
-          "meaning": "其他可能的原因",
-          "example": "The mechanic considered other possible causes before replacing the part."
+          "word": "suffer from",
+          "meaning": "遭受；患有",
+          "example": "The plants suffer from a lack of water."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 442000,
-      "endMs": 444000,
-      "en": "What about autism?",
-      "zh": "那么，自闭症呢？",
-      "note": "What about 可用来转入新问题；此处提出要检验的疑问，并不暗示存在因果。",
+      "startMs": 316320,
+      "endMs": 322560,
+      "en": "700,000, or 7%, will suffer from an ear infection, which can lead to permanent hearing loss.",
+      "zh": "七十万，即7%，会患中耳等耳部感染，这可能导致永久性听力损失。",
+      "note": "can lead to 表可能导致；历史模型中的比例不适用于所有人群。",
       "vocabs": [
         {
-          "word": "What about autism",
-          "meaning": "那么，自闭症怎么说",
-          "example": "“What about autism?” is the heading of the next section."
+          "word": "permanent hearing loss",
+          "meaning": "永久性听力损失",
+          "example": "The article discusses permanent hearing loss."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 444000,
-      "endMs": 452000,
-      "en": "The suggested link has been examined in many studies.",
-      "zh": "这种被提出的关联，已经经过许多研究检验。",
-      "note": "suggested 只表示有人提出，不是已经得到证明；后面的完成时被动说明已有研究考察过。",
+      "startMs": 323260,
+      "endMs": 329200,
+      "en": "600,000 kids, or 6%, will suffer from pneumonia, the most dangerous effect of measles.",
+      "zh": "六十万名儿童，即6%，会患上肺炎，这是麻疹最危险的影响。",
+      "note": "这些是原片2019年模型值；风险随地点、人群与医疗条件而异。",
       "vocabs": [
         {
-          "word": "The suggested link",
-          "meaning": "被提出的关联；所声称的联系",
-          "example": "The suggested link did not explain all the observations."
+          "word": "pneumonia",
+          "meaning": "肺炎",
+          "example": "The term pneumonia describes an infection of the lungs."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 452000,
-      "endMs": 455000,
-      "en": "WHO’s 2026 evidence review reaffirmed that the best available research",
-      "zh": "世界卫生组织在 2026 年的证据审查中重申，现有最可靠的研究",
-      "note": "available 限定目前能获得的证据；reaffirmed 表示重申已有结论，结论内容在下一条。",
+      "startMs": 329940,
+      "endMs": 332340,
+      "en": "It alone will kill 12,000 children.",
+      "zh": "仅肺炎就会造成一万两千名儿童死亡。",
+      "note": "alone 强调仅此一项；属于假想统计，不是实际计数。",
       "vocabs": [
         {
-          "word": "the best available research",
-          "meaning": "现有最可靠的研究；当前可获得的最佳研究",
-          "example": "The panel based its summary on the best available research."
+          "word": "alone",
+          "meaning": "仅仅；单独",
+          "example": "This room alone can seat fifty people."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 455000,
-      "endMs": 461000,
-      "en": "does not support a causal link between vaccines and autism.",
-      "zh": "并不支持疫苗与自闭症有因果关系。",
-      "note": "causal 明确指一个因素导致另一个，而非单纯时间先后；审查结论是现有最佳证据不支持这种因果关系。",
+      "startMs": 332880,
+      "endMs": 337700,
+      "en": "Up to 10,000 children, or 0.1%, will get encephalitis.",
+      "zh": "最多一万名儿童，即0.1%，会患脑炎。",
+      "note": "encephalitis 指脑部炎症；原片历史思想实验。",
       "vocabs": [
         {
-          "word": "a causal link between vaccines and autism",
-          "meaning": "疫苗与自闭症之间的因果关系",
-          "example": "The heading asks whether a causal link between vaccines and autism is supported."
+          "word": "encephalitis",
+          "meaning": "脑炎",
+          "example": "The medical glossary defines encephalitis."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 461000,
-      "endMs": 464000,
-      "en": "What about a death that happens after vaccination?",
-      "zh": "如果有人在接种后死亡，又该怎么理解呢？",
-      "note": "after 仅标记时间顺序，不自带“由接种造成”的因果意思。",
+      "startMs": 338200,
+      "endMs": 344140,
+      "en": "2,500 kids, or 0.025%, will contract SSPE,",
+      "zh": "两千五百名儿童，即0.025%，会患亚急性硬化性全脑炎（SSPE），",
+      "note": "contract 这里表示患病；比例为原片模型估算。",
       "vocabs": [
         {
-          "word": "after vaccination",
-          "meaning": "接种之后",
-          "example": "The form records which events occurred after vaccination."
+          "word": "contract",
+          "meaning": "感染；患上",
+          "example": "The report uses contract to mean become infected."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 464000,
-      "endMs": 466000,
-      "en": "Timing alone cannot identify the cause.",
-      "zh": "仅靠发生时间，不能确定死因。",
-      "note": "alone 在名词后表示仅靠单项信息；identify 强调确认原因，要看时间以外的证据。",
+      "startMs": 344540,
+      "endMs": 349480,
+      "en": "a disease where the measles virus lingers in their brain and kills them a few years later.",
+      "zh": "这种疾病中，麻疹病毒在脑内持续存在，并在多年后导致死亡。",
+      "note": "linger 指持续存在；SSPE 是罕见、严重的迟发并发症。",
       "vocabs": [
         {
-          "word": "Timing alone",
-          "meaning": "仅凭发生时间；只有时间先后",
-          "example": "Timing alone cannot tell us why the lights went out."
+          "word": "lingers",
+          "meaning": "持续存在；逗留",
+          "example": "The smell lingers in the kitchen."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 466000,
-      "endMs": 468760,
-      "en": "Investigators review clinical records and other evidence to assess it.",
-      "zh": "研究人员会审查临床记录和其他证据，以作出评估。",
-      "note": "review 在这里是系统查阅并评估，不是重温；it 指前文所讨论的事件。",
+      "startMs": 350120,
+      "endMs": 356700,
+      "en": "Taken together, around 2.5 million children will suffer from somewhat serious effects from measles.",
+      "zh": "综合起来，约二百五十万名儿童会受到程度较严重的麻疹影响。",
+      "note": "taken together 表综合考虑；并发症可能重叠，不能把各项机械相加。",
       "vocabs": [
         {
-          "word": "review clinical records",
-          "meaning": "审查临床记录",
-          "example": "The course explains why investigators review clinical records."
+          "word": "taken together",
+          "meaning": "合起来；综合而言",
+          "example": "Taken together, the results suggest a trend."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 470440,
-      "endMs": 473640,
-      "en": "When very few events occur, estimating a rate is especially difficult.",
-      "zh": "事件很少发生时，估计其发生率尤其困难。",
-      "note": "rate 在这里指事件出现的频率；用动名词短语作主语。",
+      "startMs": 356860,
+      "endMs": 360740,
+      "en": "And about 20,000 children will be killed by measles.",
+      "zh": "而且按该假设，大约两万名儿童将因麻疹死亡。",
+      "note": "about 表近似；原片设想，不是实际统计。",
       "vocabs": [
         {
-          "word": "estimating a rate",
-          "meaning": "估计发生率",
-          "example": "Estimating a rate from a very small sample is difficult."
+          "word": "about",
+          "meaning": "大约",
+          "example": "The walk takes about twenty minutes."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 474200,
-      "endMs": 479720,
-      "en": "Safety studies distinguish events reported after vaccination from events shown to have been caused by it.",
-      "zh": "安全性研究区分接种后报告的事件，与有证据表明是接种引起的事件。",
-      "note": "after 只表示时间先后，不表示前者造成后者；distinguish A from B 把两类事件分开。",
+      "startMs": 361560,
+      "endMs": 362960,
+      "en": "It doesn't stop here though.",
+      "zh": "不过事情还没结束。",
+      "note": "though 位于句末表转折。",
       "vocabs": [
         {
-          "word": "events reported after vaccination",
-          "meaning": "接种后报告的事件",
-          "example": "The report lists events reported after vaccination in one column."
+          "word": "doesn't stop here",
+          "meaning": "还没结束",
+          "example": "The story doesn't stop here."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 479720,
-      "endMs": 484920,
-      "en": "Monitoring continues after vaccines have been authorised and used widely.",
-      "zh": "疫苗获批并广泛使用后，监测还会继续。",
-      "note": "两个过去分词共用 have been；authorised 是英式拼法，美式常为 authorized。",
+      "startMs": 363540,
+      "endMs": 369520,
+      "en": "The kids who beat measles are left with a severely damaged immune system that needs a lot of time to regenerate.",
+      "zh": "战胜麻疹的孩子可能留下严重受损的免疫系统，需要很长时间恢复。",
+      "note": "be left with 表残留状态；麻疹可影响既有免疫记忆，程度因人而异。",
       "vocabs": [
         {
-          "word": "have been authorised and used widely",
-          "meaning": "已获批并被广泛使用",
-          "example": "The archive lists products that have been authorised and used widely."
+          "word": "to regenerate",
+          "meaning": "重新恢复；再生",
+          "example": "The forest takes time to regenerate."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 486519,
-      "endMs": 491080,
-      "en": "Measles can cause serious illness and death.",
-      "zh": "麻疹可能导致重病和死亡。",
-      "note": "can 表示可能出现这种后果，而不是每个病例都会如此。",
+      "startMs": 370260,
+      "endMs": 372820,
+      "en": "Time for other diseases to do further damage.",
+      "zh": "这段时间内，其他疾病可能造成进一步损伤。",
+      "note": "省略句，承接前句的恢复时间。",
       "vocabs": [
         {
-          "word": "cause serious illness and death",
-          "meaning": "导致重病和死亡",
-          "example": "The handout explains that some infections can cause serious illness and death."
+          "word": "further damage",
+          "meaning": "进一步损害",
+          "example": "The roof was repaired to prevent further damage."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 491160,
-      "endMs": 494920,
-      "en": "Serious adverse reactions to MMR are rare.",
-      "zh": "麻腮风联合疫苗（MMR）的严重不良反应很少见。",
-      "note": "adverse 指不利或有害；rare 表示少见，不等于风险为零。",
+      "startMs": 373480,
+      "endMs": 379820,
+      "en": "Aside from that, what's almost guaranteed is that your kids will have a really bad time for about two weeks.",
+      "zh": "除此之外，几乎可以肯定的是，孩子们会经历大约两周很难受的日子。",
+      "note": "aside from 表除……之外；时长和严重程度有个体差异。",
       "vocabs": [
         {
-          "word": "Serious adverse reactions",
-          "meaning": "严重不良反应",
-          "example": "Serious adverse reactions are discussed separately in the report."
+          "word": "aside from",
+          "meaning": "除了……之外",
+          "example": "Aside from the rent, there are other costs."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 495960,
-      "endMs": 500600,
-      "en": "The relevant comparison is between the risks of the vaccine",
-      "zh": "需要比较的是：一方面是疫苗的风险，",
-      "note": "relevant 表示与正在讨论的问题直接相关；between 引出的两个对象跨到下一条。",
+      "startMs": 380520,
+      "endMs": 382920,
+      "en": "Okay, but what about vaccines?",
+      "zh": "好了，那么疫苗呢？",
+      "note": "what about 用于转换话题。",
       "vocabs": [
         {
-          "word": "The relevant comparison",
-          "meaning": "需要作的对比",
-          "example": "The relevant comparison uses the same time period for both groups."
+          "word": "what about",
+          "meaning": "那么……呢",
+          "example": "What about the other option?"
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 500600,
-      "endMs": 507240,
-      "en": "and the risk of the disease it helps prevent.",
-      "zh": "另一方面是它所帮助预防的疾病的风险。",
-      "note": "disease 后是省略了 that 的定语从句；help prevent 不表示杜绝每一例。",
+      "startMs": 383620,
+      "endMs": 385800,
+      "en": "It's only fair to look at these risks too.",
+      "zh": "同样看看这些风险，才算公平。",
+      "note": "it's only fair to 表这么做才公平。",
       "vocabs": [
         {
-          "word": "the disease it helps prevent",
-          "meaning": "它帮助预防的疾病",
-          "example": "The overview describes the disease it helps prevent."
+          "word": "only fair",
+          "meaning": "才算公平",
+          "example": "It's only fair to hear both sides."
         }
       ]
     },
     {
       "id": 82,
-      "startMs": 507240,
-      "endMs": 514359,
-      "en": "[Data update] WHO estimated about 95,000 measles deaths worldwide in 2024.",
-      "zh": "【数据更新】世界卫生组织估计，2024 年全球约有 9.5 万人死于麻疹。",
-      "note": "worldwide 指全球范围；estimated 和 about 提示这是估计值，而非逐一核实的精确计数。",
+      "startMs": 386600,
+      "endMs": 388420,
+      "en": "So let's repeat our thought experiment.",
+      "zh": "那么让我们重复一下思想实验。",
+      "note": "repeat 指再次进行。",
       "vocabs": [
         {
-          "word": "deaths worldwide in 2024",
-          "meaning": "2024 年全球死亡人数",
-          "example": "The chart displays estimated deaths worldwide in 2024."
+          "word": "thought experiment",
+          "meaning": "思想实验",
+          "example": "A thought experiment helps test an idea."
         }
       ]
     },
     {
       "id": 83,
-      "startMs": 514920,
-      "endMs": 521000,
-      "en": "Most were among unvaccinated or undervaccinated children younger than five.",
-      "zh": "其中多数是未接种或未充分接种麻疹疫苗的五岁以下儿童。",
-      "note": "un- 表示“未”，under- 表示“未达到充分水平”；Most 指上一条的死亡病例中多数，不表示这组儿童大多会死亡。",
+      "startMs": 388900,
+      "endMs": 392400,
+      "en": "But this time we vaccinate ten million children with MMR.",
+      "zh": "但这一次，我们给一千万儿童接种麻腮风联合疫苗（MMR）。",
+      "note": "MMR 指麻疹、流行性腮腺炎、风疹联合疫苗。分母为接种儿童。",
       "vocabs": [
         {
-          "word": "unvaccinated or undervaccinated children",
-          "meaning": "未接种或未充分接种的儿童",
-          "example": "The report distinguishes unvaccinated or undervaccinated children from other groups."
+          "word": "this time",
+          "meaning": "这一次",
+          "example": "This time the sample is larger."
         }
       ]
     },
     {
       "id": 84,
-      "startMs": 522200,
-      "endMs": 527399,
-      "en": "Vaccines are sometimes compared to seat belts:",
-      "zh": "疫苗有时被比作安全带：",
-      "note": "be compared to 在这里用于打比方，不是在说两者保护机制相同。",
+      "startMs": 392840,
+      "endMs": 394760,
+      "en": "What would theoretically happen here?",
+      "zh": "理论上这会发生什么？",
+      "note": "would 与假想场景配合；theoretically 表理论上。",
       "vocabs": [
         {
-          "word": "compared to seat belts",
-          "meaning": "被比作安全带",
-          "example": "Several safeguards are compared to seat belts in the article."
+          "word": "theoretically",
+          "meaning": "理论上",
+          "example": "Theoretically, the journey could be shorter."
         }
       ]
     },
     {
       "id": 85,
-      "startMs": 527399,
-      "endMs": 532920,
-      "en": "the aim is to reduce a larger risk, even when the protection is not risk-free.",
-      "zh": "即便保护措施并非毫无风险，目标仍是降低更大的风险。",
-      "note": "reduce 意为降低而非消除；even when 引出仍然存在的限制。",
+      "startMs": 395540,
+      "endMs": 400460,
+      "en": "After being vaccinated, of our ten million kids, around 10% get a fever.",
+      "zh": "在这一千万名儿童接种后，约10%会出现发热。",
+      "note": "原片2019年模型估算；after 只表示时间先后。",
       "vocabs": [
         {
-          "word": "reduce a larger risk",
-          "meaning": "降低一个更大的风险",
-          "example": "A small repair now may reduce a larger risk later."
+          "word": "get a fever",
+          "meaning": "发烧",
+          "example": "People with infections may get a fever."
         }
       ]
     },
     {
       "id": 86,
-      "startMs": 532920,
-      "endMs": 538280,
-      "en": "But people can have different medical circumstances.",
-      "zh": "不过，每个人的健康状况可能不同。",
-      "note": "circumstances 指与判断有关的实际情况；different 提醒这里要区分个体条件。",
+      "startMs": 400460,
+      "endMs": 404520,
+      "en": "500,000, or 5%, will get a mild rash.",
+      "zh": "五十万，即5%，会出现轻微皮疹。",
+      "note": "原片历史估算，并非每个人的预测。",
       "vocabs": [
         {
-          "word": "different medical circumstances",
-          "meaning": "不同的健康状况",
-          "example": "The guide notes that patients may have different medical circumstances."
+          "word": "a mild rash",
+          "meaning": "轻微皮疹",
+          "example": "The leaflet mentions a mild rash."
         }
       ]
     },
     {
       "id": 87,
-      "startMs": 539079,
-      "endMs": 542599,
-      "en": "A severe allergy to a vaccine dose or component is one example that needs individual assessment.",
-      "zh": "例如，若对一剂疫苗或其中某种成分有严重过敏反应，就需要个别评估。",
-      "note": "individual 指针对具体个人的；这里给出例子，并不代替评估或给出个人结论。",
+      "startMs": 405300,
+      "endMs": 412160,
+      "en": "Up to 100, or 0.001%, might have a serious allergic reaction and will have to be treated.",
+      "zh": "最多一百人，即0.001%，可能出现严重过敏反应，需要治疗。",
+      "note": "might 表可能；这不是当前精确发生率，严重过敏需及时就医。",
       "vocabs": [
         {
-          "word": "needs individual assessment",
-          "meaning": "需要个别评估",
-          "example": "Each unusual case needs individual assessment."
+          "word": "allergic reaction",
+          "meaning": "过敏反应",
+          "example": "The label warns of an allergic reaction."
         }
       ]
     },
     {
       "id": 88,
-      "startMs": 543560,
-      "endMs": 548120,
-      "en": "A qualified health professional can check whether a specific vaccine is appropriate.",
-      "zh": "合格的医护专业人员可以判断，某种疫苗是否适合具体个人。",
-      "note": "whether 引出间接疑问；specific 强调某一种，而 appropriate 指适合具体情况。",
+      "startMs": 412760,
+      "endMs": 419300,
+      "en": "Up to ten boys, or 0.0001%, might get inflammation of the genitalia.",
+      "zh": "最多十名男孩，即0.0001%，可能出现生殖器官炎症。",
+      "note": "历史口播估算；不能将接种之后的每个病例视为已证实由疫苗造成。",
       "vocabs": [
         {
-          "word": "whether a specific vaccine is appropriate",
-          "meaning": "某种疫苗是否合适",
-          "example": "The appointment can address whether a specific vaccine is appropriate."
+          "word": "inflammation",
+          "meaning": "炎症",
+          "example": "The glossary explains inflammation."
         }
       ]
     },
     {
       "id": 89,
-      "startMs": 548760,
-      "endMs": 553560,
-      "en": "People who cannot receive certain vaccines can benefit when transmission in their community is lower.",
-      "zh": "无法接种某些疫苗的人，也可能在社区传播较少时得到保护。",
-      "note": "transmission 指传播；lower 是相对比较，不意味着当地不再有传播。",
+      "startMs": 419740,
+      "endMs": 427720,
+      "en": "And up to ten kids in total, or 0.0001%, might get the most serious side effect: encephalitis.",
+      "zh": "总计最多十名孩子，即0.0001%，可能出现最严重的副作用：脑炎。",
+      "note": "保留2019年原话，不代表现代因果认定；接种后脑炎报告与疫苗所致脑炎不可混同，亦与热性惊厥不同。 CDC《Pink Book》将有明确免疫缺陷人群的麻疹包涵体脑炎与普通接种人群分开讨论；另有很小的热性惊厥风险。参考 https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-13-measles.html 。",
       "vocabs": [
         {
-          "word": "transmission in their community is lower",
-          "meaning": "所在社区传播较少",
-          "example": "The study asks whether transmission in their community is lower during school holidays."
+          "word": "in total",
+          "meaning": "总共",
+          "example": "There are ten chapters in total."
         }
       ]
     },
     {
       "id": 90,
-      "startMs": 554280,
-      "endMs": 559560,
-      "en": "This indirect protection is known as herd immunity.",
-      "zh": "这种间接保护称为群体免疫。",
-      "note": "be known as 用来引出概念名称；indirect 指降低传播带来的保护，不是每个人本身都已有免疫。",
+      "startMs": 428500,
+      "endMs": 431060,
+      "en": "So we vaccinated ten million kids.",
+      "zh": "这样我们就给一千万儿童接种了疫苗。",
+      "note": "一般过去时描述思想实验。",
       "vocabs": [
         {
-          "word": "known as herd immunity",
-          "meaning": "称为群体免疫",
-          "example": "The next chapter introduces the concept known as herd immunity."
+          "word": "vaccinated",
+          "meaning": "接种了疫苗",
+          "example": "The study followed vaccinated participants."
         }
       ]
     },
     {
       "id": 91,
-      "startMs": 560520,
-      "endMs": 563720,
-      "en": "When enough people are immune,",
-      "zh": "当有足够多的人具备免疫力时，",
-      "note": "enough 放在 people 前；When 引出条件，下条才说明对传播的影响。",
+      "startMs": 431700,
+      "endMs": 435920,
+      "en": "In total, around 120 had side effects that were somewhat serious.",
+      "zh": "总计约一百二十人出现了某种程度上较严重的副作用。",
+      "note": "历史模型估计，不是实际统计，不应把所有接种后报告等同于疫苗所致。",
       "vocabs": [
         {
-          "word": "When enough people are immune",
-          "meaning": "当足够多的人有免疫力时",
-          "example": "The diagram shows what changes when enough people are immune."
+          "word": "somewhat",
+          "meaning": "有点；在某种程度上",
+          "example": "The answer was somewhat surprising."
         }
       ]
     },
     {
       "id": 92,
-      "startMs": 563720,
-      "endMs": 567080,
-      "en": "it is harder for an infection to spread; this does not guarantee that nobody will be exposed.",
-      "zh": "感染就较难传播，但这并不保证无人接触到病原体。",
-      "note": "harder for A to do 表示 A 做某事更难；并不是完全不会发生。",
+      "startMs": 437000,
+      "endMs": 441260,
+      "en": "Thanks to good medical treatment in developed regions, almost all of them will be fine.",
+      "zh": "多亏发达地区良好的医疗条件，几乎所有人都会没事。",
+      "note": "thanks to 表归因；不能保证任何个人结局。",
       "vocabs": [
         {
-          "word": "harder for an infection to spread",
-          "meaning": "感染更难传播",
-          "example": "The model asks what makes it harder for an infection to spread."
+          "word": "thanks to",
+          "meaning": "多亏；由于",
+          "example": "We arrived safely thanks to the driver."
         }
       ]
     },
     {
       "id": 93,
-      "startMs": 567879,
-      "endMs": 573640,
-      "en": "For measles, WHO describes a target of about 95 percent two-dose coverage to prevent outbreaks.",
-      "zh": "对于麻疹，世卫组织提出约 95% 的两剂次接种覆盖率目标，用以预防暴发。",
-      "note": "two-dose 作定语，指接种两剂的覆盖率；target 是公共卫生目标，不是绝不会暴发的保证。",
+      "startMs": 442540,
+      "endMs": 443440,
+      "en": "What about autism?",
+      "zh": "那么自闭症呢？",
+      "note": "what about 引出议题。",
       "vocabs": [
         {
-          "word": "about 95 percent two-dose coverage",
-          "meaning": "约 95% 的两剂次接种覆盖率",
-          "example": "The chart uses about 95 percent two-dose coverage as its target."
+          "word": "autism",
+          "meaning": "自闭症／孤独症",
+          "example": "The lecture discusses autism."
         }
       ]
     },
     {
       "id": 94,
-      "startMs": 577400,
-      "endMs": 582039,
-      "en": "Discussions about vaccine safety involve both evidence and understandable fears.",
-      "zh": "讨论疫苗安全性，既要看证据，也要体谅人们的担忧。",
-      "note": "understandable 表示可以理解这种感受，并不预判它对应的结论。",
+      "startMs": 444520,
+      "endMs": 451220,
+      "en": "The connection of autism and vaccines stems from one source that has been disproven countless times.",
+      "zh": "关于自闭症与疫苗有关的说法源于一个已经被无数次证伪的来源。",
+      "note": "stem from 表源于；广泛研究不支持疫苗导致自闭症的因果关系。",
       "vocabs": [
         {
-          "word": "evidence and understandable fears",
-          "meaning": "证据与可以理解的担忧",
-          "example": "The conversation held space for evidence and understandable fears."
+          "word": "stems from",
+          "meaning": "源于",
+          "example": "The confusion stems from a misunderstanding."
         }
       ]
     },
     {
       "id": 95,
-      "startMs": 583000,
-      "endMs": 587799,
-      "en": "Studies and safety monitoring help tell us how often an event happens",
-      "zh": "研究与安全性监测能帮助我们了解，一种事件多久发生一次，",
-      "note": "how often 引出频率问题；间接问句用 an event happens 的陈述语序。",
+      "startMs": 451980,
+      "endMs": 454680,
+      "en": "We'll link to further reading and videos in the description.",
+      "zh": "我们会在视频简介里提供延伸阅读和视频链接。",
+      "note": "further 表额外、进一步；description 指原片简介。 参考 CDC MMR 安全性资料：https://www.cdc.gov/vaccine-safety/vaccines/mmr.html 。",
       "vocabs": [
         {
-          "word": "how often an event happens",
-          "meaning": "事件发生得有多频繁",
-          "example": "The log records how often an event happens."
+          "word": "further reading",
+          "meaning": "延伸阅读",
+          "example": "The chapter includes suggestions for further reading."
         }
       ]
     },
     {
       "id": 96,
-      "startMs": 587799,
-      "endMs": 592039,
-      "en": "and whether it is more likely than it would have been otherwise.",
-      "zh": "以及与没有这一因素时相比，它是否更容易发生。",
-      "note": "whether 引出的从句与前条 how often 并列；otherwise 提示反事实比较。",
+      "startMs": 454680,
+      "endMs": 460540,
+      "en": "But in 2019, it's fair to say that vaccines do not cause autism.",
+      "zh": "但在2019年，可以合理地说，疫苗不会导致自闭症。",
+      "note": "保留原片年份；现有大量研究也不支持疫苗与自闭症的因果关联。",
       "vocabs": [
         {
-          "word": "whether it is more likely",
-          "meaning": "它是否更有可能发生",
-          "example": "The engineers tested whether it is more likely under load."
+          "word": "it's fair to say",
+          "meaning": "可以合理地说",
+          "example": "It's fair to say that the team improved."
         }
       ]
     },
     {
       "id": 97,
-      "startMs": 592680,
-      "endMs": 595560,
-      "en": "A personal story matters, but it cannot determine that rate or show causation by itself.",
-      "zh": "个人经历值得重视，但仅靠一个故事，无法确定发生率或证明因果关系。",
-      "note": "by itself 强调单凭该证据；causation 指一件事造成另一件事，不同于二者先后发生。",
+      "startMs": 461620,
+      "endMs": 463520,
+      "en": "All right, but what about deaths?",
+      "zh": "那么死亡情况呢？",
+      "note": "all right 用于口语中的转折和推进。",
       "vocabs": [
         {
-          "word": "show causation by itself",
-          "meaning": "单独证明因果关系",
-          "example": "A single example cannot show causation by itself."
+          "word": "all right",
+          "meaning": "好的；那么",
+          "example": "All right, let's move on."
         }
       ]
     },
     {
       "id": 98,
-      "startMs": 597080,
-      "endMs": 599400,
-      "en": "Questions can be addressed more constructively by listening and looking at the evidence",
-      "zh": "耐心听取意见、一起看证据，更有助于建设性地回应问题，",
-      "note": "address 在这里是回应或处理问题；more constructively 指有助于继续交流或解决问题。",
+      "startMs": 464300,
+      "endMs": 468780,
+      "en": "It's really hard to say if even a single one of our ten million vaccinated kids would die.",
+      "zh": "很难说在假想的一千万接种儿童中，是否甚至有一人会因此死亡。",
+      "note": "would 表假设；不能将接种后的死亡与疫苗因果关系直接等同，也非零风险承诺。",
       "vocabs": [
         {
-          "word": "addressed more constructively",
-          "meaning": "以更具建设性的方式回应",
-          "example": "The concerns can be addressed more constructively in a calm discussion."
+          "word": "a single one",
+          "meaning": "哪怕一个",
+          "example": "Not a single one of the pages was missing."
         }
       ]
     },
     {
       "id": 99,
-      "startMs": 599400,
-      "endMs": 603480,
-      "en": "than by dismissing people’s concerns.",
-      "zh": "而不是不把人们的担心当回事。",
-      "note": "dismiss 可指不予理会，并非把人叫走；than 与上条的 more 组成比较。",
+      "startMs": 470180,
+      "endMs": 473660,
+      "en": "We really did look hard and talked to a lot of different experts.",
+      "zh": "我们确实认真查找过，也与许多不同的专家交流过。",
+      "note": "did 强调 look；转述原片当时的调研说法。",
       "vocabs": [
         {
-          "word": "dismissing people’s concerns",
-          "meaning": "轻视人们的担忧",
-          "example": "The facilitator listened carefully instead of dismissing people’s concerns."
+          "word": "look hard",
+          "meaning": "认真查找",
+          "example": "You have to look hard to find the answer."
         }
       ]
     },
     {
       "id": 100,
-      "startMs": 604760,
-      "endMs": 607400,
-      "en": "When coverage falls, outbreaks can reach babies who are too young for routine vaccination",
-      "zh": "接种覆盖率下滑时，疫情暴发可能波及还没到常规接种年龄的婴儿，",
-      "note": "too young for 表示年龄还不符合某项常规安排；这里没有给出个体接种时间。",
+      "startMs": 474360,
+      "endMs": 479420,
+      "en": "If we ignore self-reporting, we could only come up with a tiny handful of documented cases",
+      "zh": "如果不计自我报告，我们只找到极少数有记录的案例，",
+      "note": "自我报告可提供监测信号，但不等于已确认因果；此为原片描述。",
       "vocabs": [
         {
-          "word": "too young for routine vaccination",
-          "meaning": "未到常规接种年龄",
-          "example": "The course discusses why outbreaks can affect babies too young for routine vaccination."
+          "word": "a tiny handful of",
+          "meaning": "极少数",
+          "example": "A tiny handful of records survived."
         }
       ]
     },
     {
       "id": 101,
-      "startMs": 608120,
-      "endMs": 610840,
-      "en": "and others with limited protection, including otherwise healthy children.",
-      "zh": "以及其他保护有限的人，包括原本健康的儿童。",
-      "note": "otherwise 表示除此以外；otherwise healthy 并不等于对某种感染自然有足够保护。",
+      "startMs": 479420,
+      "endMs": 484240,
+      "en": "for all the hundreds of millions of children who received the MMR vaccine since 1971.",
+      "zh": "其背景是自1971年以来接种麻腮风疫苗的数以亿计儿童。",
+      "note": "since 指自某时起；原片使用当时掌握的范围，不是现时全面统计。",
       "vocabs": [
         {
-          "word": "including otherwise healthy children",
-          "meaning": "包括原本健康的儿童",
-          "example": "The study included several groups, including otherwise healthy children."
+          "word": "hundreds of millions of",
+          "meaning": "数以亿计的",
+          "example": "Hundreds of millions of people use the service."
         }
       ]
     },
     {
       "id": 102,
-      "startMs": 611880,
-      "endMs": 615320,
-      "en": "Diseases that had become uncommon can return where immunity is too low.",
-      "zh": "在免疫水平过低的地方，原先已少见的疾病可能重新出现。",
-      "note": "had become 是过去完成时，表示减少发生在可能重新出现之前。",
+      "startMs": 486280,
+      "endMs": 490880,
+      "en": "Measles are many, many thousands of times more dangerous for your child",
+      "zh": "麻疹对孩子的危险程度要高出成千上万倍，",
+      "note": "这里的倍数是2019年原片对比的概括，不能当作个人精确风险比。",
       "vocabs": [
         {
-          "word": "Diseases that had become uncommon",
-          "meaning": "曾经变得少见的疾病",
-          "example": "The exhibition describes diseases that had become uncommon in the region."
+          "word": "many thousands of times",
+          "meaning": "成千上万倍",
+          "example": "The image was enlarged many thousands of times."
         }
       ]
     },
     {
       "id": 103,
-      "startMs": 616040,
-      "endMs": 619960,
-      "en": "The major benefit of vaccination is that it prevents illness and deaths.",
-      "zh": "接种疫苗的一大益处，是预防疾病和死亡。",
-      "note": "major 强调重要性；此处是群体层面的概括，不意味着每个人都得到同等保护。",
+      "startMs": 490880,
+      "endMs": 494940,
+      "en": "than even the absolute worst case of vaccine side effects.",
+      "zh": "甚至与疫苗副作用中最糟糕的情形相比也是如此。",
+      "note": "worst case 表最坏情形；比较须统一人群、分母和结局。",
       "vocabs": [
         {
-          "word": "The major benefit of vaccination",
-          "meaning": "接种疫苗的主要益处",
-          "example": "The major benefit of vaccination is the topic of the next module."
+          "word": "worst case",
+          "meaning": "最坏情况",
+          "example": "We prepared for the worst case."
         }
       ]
     },
     {
       "id": 104,
-      "startMs": 621000,
-      "endMs": 624280,
-      "en": "Vaccination is one of the tools that has reduced the burden of many infectious diseases.",
-      "zh": "在减轻多种传染病负担的手段中，疫苗接种是其中之一。",
-      "note": "burden 在公共卫生语境泛指疾病造成的影响；one of 指还有其他手段。",
+      "startMs": 495420,
+      "endMs": 500260,
+      "en": "You have to search for lethal vaccine side effects with a huge magnifying glass,",
+      "zh": "你得拿着一副巨大的放大镜寻找致死性疫苗副作用，",
+      "note": "magnifying glass 是夸张比喻，强调罕见。",
       "vocabs": [
         {
-          "word": "reduced the burden",
-          "meaning": "减轻了负担",
-          "example": "The new service reduced the burden on families."
+          "word": "magnifying glass",
+          "meaning": "放大镜",
+          "example": "She examined the stamp with a magnifying glass."
         }
       ]
     },
     {
       "id": 105,
-      "startMs": 624280,
-      "endMs": 627800,
-      "en": "The film closes by emphasising that these gains can be maintained",
-      "zh": "影片在结尾强调，这些成果可以通过",
-      "note": "gains 指此前获得的成果；can be maintained 是被动，具体方式接下一条。",
+      "startMs": 500800,
+      "endMs": 503980,
+      "en": "and even then, it's very hard to find confirmed cases.",
+      "zh": "即便如此，也很难找到得到确认的案例。",
+      "note": "confirmed 指经核实；个案报告不等于因果已证实。",
       "vocabs": [
         {
-          "word": "these gains can be maintained",
-          "meaning": "这些成果可以维持",
-          "example": "The report asks whether these gains can be maintained."
+          "word": "confirmed cases",
+          "meaning": "确认的案例",
+          "example": "The study counted confirmed cases separately."
         }
       ]
     },
     {
       "id": 106,
-      "startMs": 628439,
-      "endMs": 640439,
-      "en": "through vaccination and continuing safety monitoring.",
-      "zh": "接种疫苗和持续开展安全性监测来维持。",
-      "note": "continuing 作定语，强调监测不是一次性工作；本句承接影片的群体防护总结。",
+      "startMs": 504380,
+      "endMs": 508100,
+      "en": "While deaths from measles are real and easy to find.",
+      "zh": "而麻疹造成的死亡则确实存在，也很容易找到相关记录。",
+      "note": "while 表对比。",
       "vocabs": [
         {
-          "word": "continuing safety monitoring",
-          "meaning": "持续开展安全性监测",
-          "example": "The programme sets aside resources for continuing safety monitoring."
+          "word": "easy to find",
+          "meaning": "容易找到",
+          "example": "The information is easy to find."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "startMs": 509000,
+      "endMs": 513940,
+      "en": "In 2017 alone, 110,000 people died from measles worldwide.",
+      "zh": "仅2017年，全球就有十一万人死于麻疹。",
+      "note": "这是原片引用的2017年历史估计值。",
+      "vocabs": [
+        {
+          "word": "worldwide",
+          "meaning": "全球范围内",
+          "example": "The film was released worldwide."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "startMs": 515040,
+      "endMs": 518700,
+      "en": "Statistically, today, 300 children will die of measles.",
+      "zh": "从统计上来说，今天将有三百名儿童死于麻疹。",
+      "note": "statistically 引出基于统计的推算；today 指原片发布时期，并非今天的实时数。 最近的WHO事实清单为2025年约72,000例死亡（见 https://www.who.int/en/news-room/fact-sheets/detail/measles ），不要把原片历史平均数当作今天实时统计。",
+      "vocabs": [
+        {
+          "word": "statistically",
+          "meaning": "从统计上看",
+          "example": "Statistically, the two samples differ."
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "startMs": 519360,
+      "endMs": 521000,
+      "en": "One since this video started.",
+      "zh": "其中一人，就在这段视频开始播放以来。",
+      "note": "省略句；原片用历史平均数表达紧迫感，不是实时观测。",
+      "vocabs": [
+        {
+          "word": "since",
+          "meaning": "自从",
+          "example": "A lot has changed since the project started."
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "startMs": 522380,
+      "endMs": 524560,
+      "en": "You can compare vaccines to seatbelts.",
+      "zh": "你可以把疫苗比作安全带。",
+      "note": "compare A to B 用于类比。",
+      "vocabs": [
+        {
+          "word": "compare",
+          "meaning": "比较；比作",
+          "example": "We can compare the process to a relay race."
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "startMs": 525240,
+      "endMs": 528840,
+      "en": "Are there weird freak accidents where someone gets killed by their seatbelt?",
+      "zh": "有没有极端离奇的事故，导致有人因安全带而死亡呢？",
+      "note": "freak accident 指极罕见、意外的事故。",
+      "vocabs": [
+        {
+          "word": "freak accidents",
+          "meaning": "极罕见的意外事故",
+          "example": "The story describes a series of freak accidents."
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "startMs": 529380,
+      "endMs": 534520,
+      "en": "Well, yes. But do you personally think it's safer to not put a seatbelt on your kid?",
+      "zh": "嗯，有。但你自己觉得不给孩子系安全带会更安全吗？",
+      "note": "personally 强调个人判断；这是风险收益类比。",
+      "vocabs": [
+        {
+          "word": "personally",
+          "meaning": "就个人而言",
+          "example": "Personally, I prefer the later train."
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "startMs": 535260,
+      "endMs": 538320,
+      "en": "Wait a second! What if your kid is actually allergic?",
+      "zh": "等等！但如果孩子确实存在过敏情况呢？",
+      "note": "actually 指实际情况；严重过敏或其他禁忌需个体评估。",
+      "vocabs": [
+        {
+          "word": "wait a second",
+          "meaning": "等一下",
+          "example": "Wait a second, I forgot my bag."
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "startMs": 538820,
+      "endMs": 542580,
+      "en": "What if none of the things we've said applies to your specific situation?",
+      "zh": "如果我们刚才说的内容都不适用于你的具体情况呢？",
+      "note": "apply to 表适用；个人接种问题应请合格医务人员评估。",
+      "vocabs": [
+        {
+          "word": "applies to",
+          "meaning": "适用于",
+          "example": "This rule applies to the whole team."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "startMs": 543320,
+      "endMs": 548480,
+      "en": "In this case, you need to become the greatest vaccination promoter of all.",
+      "zh": "在这种情况下，你需要成为最积极的疫苗倡导者。",
+      "note": "in this case 表在这一情况下；原片观点。",
+      "vocabs": [
+        {
+          "word": "in this case",
+          "meaning": "在这种情况下",
+          "example": "In this case, the date is flexible."
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "startMs": 548960,
+      "endMs": 553700,
+      "en": "Because if your children can't be vaccinated, only the collective can protect them.",
+      "zh": "因为如果你的孩子不能接种疫苗，只有群体才能保护他们。",
+      "note": "collective 表群体；减少传播能间接保护易感者，但并非唯一或绝对保护。",
+      "vocabs": [
+        {
+          "word": "the collective",
+          "meaning": "群体；集体",
+          "example": "The collective made the decision together."
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "startMs": 554380,
+      "endMs": 559740,
+      "en": "This is called herd immunity, and it's the only thing that can protect your unvaccinated child.",
+      "zh": "这叫群体免疫，也是保护你尚未接种疫苗的孩子的唯一办法。",
+      "note": "only 是原片强调，不能理解为其他预防措施无效。",
+      "vocabs": [
+        {
+          "word": "herd immunity",
+          "meaning": "群体免疫",
+          "example": "The lesson explains herd immunity."
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "startMs": 560760,
+      "endMs": 563580,
+      "en": "Herd immunity means that enough people are immune to a disease,",
+      "zh": "群体免疫指对某种疾病有免疫力的人达到足够数量，",
+      "note": "enough 修饰人数；免疫来源和传播条件均影响群体保护。",
+      "vocabs": [
+        {
+          "word": "are immune to",
+          "meaning": "对……有免疫力",
+          "example": "Some people are immune to certain infections."
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "startMs": 564020,
+      "endMs": 567200,
+      "en": "that it can't spread, and dies before it reaches its victims.",
+      "zh": "从而使疾病难以传播，在到达易感者之前就被阻断。",
+      "note": "原片用 dies 作拟人；传播风险降低并不意味着绝不会传播。",
+      "vocabs": [
+        {
+          "word": "before it reaches",
+          "meaning": "在它到达……之前",
+          "example": "Turn off the light before it reaches full brightness."
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "startMs": 568000,
+      "endMs": 574120,
+      "en": "But to accomplish this for measles alone, 95% of the people around you need to be vaccinated.",
+      "zh": "但仅就麻疹而言，要达到这一效果，周围95%的人需要接种疫苗。",
+      "note": "95% 是麻疹高接种覆盖目标的常见近似；现实中通常强调两剂和均衡覆盖。 参考 WHO 麻疹专题：https://www.who.int/teams/immunization-vaccines-and-biologicals/diseases/measles 。",
+      "vocabs": [
+        {
+          "word": "to accomplish this",
+          "meaning": "为了实现这一点",
+          "example": "To accomplish this, the team worked together."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "startMs": 575940,
+      "endMs": 576580,
+      "en": "Conclusion.",
+      "zh": "结论。",
+      "note": "conclusion 指总结或结论；这是章节名。",
+      "vocabs": [
+        {
+          "word": "Conclusion",
+          "meaning": "结论",
+          "example": "The essay ends with a conclusion."
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "startMs": 578080,
+      "endMs": 582620,
+      "en": "The problem with the debate about vaccines is that it's not fought on a level playing field.",
+      "zh": "疫苗争论的问题在于，双方并非在公平的条件下展开讨论。",
+      "note": "level playing field 是习语，指公平竞争环境。",
+      "vocabs": [
+        {
+          "word": "a level playing field",
+          "meaning": "公平的竞争环境",
+          "example": "The new rules aim to create a level playing field."
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "startMs": 583680,
+      "endMs": 586640,
+      "en": "While the pro-vaccine side argues with studies and statistics,",
+      "zh": "支持疫苗的一方用研究和统计数据进行论证，",
+      "note": "while 引出对照；pro- 表支持。",
+      "vocabs": [
+        {
+          "word": "studies and statistics",
+          "meaning": "研究和统计数据",
+          "example": "The report draws on studies and statistics."
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "startMs": 587180,
+      "endMs": 592340,
+      "en": "the arguments against them are usually a wild mixture of gut feeling, anecdotes, and misinformation.",
+      "zh": "反对意见则往往是直觉、个人轶事与错误信息的混杂。",
+      "note": "gut feeling 指直觉；这是原片评价，并非将每个有疑虑的人一概而论。",
+      "vocabs": [
+        {
+          "word": "gut feeling",
+          "meaning": "直觉",
+          "example": "My gut feeling tells me to wait."
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "startMs": 593500,
+      "endMs": 595920,
+      "en": "And feelings are often immune to facts.",
+      "zh": "而感受往往对事实“免疫”。",
+      "note": "immune to 在此借用医学含义作比喻，表示不受事实影响。",
+      "vocabs": [
+        {
+          "word": "immune to facts",
+          "meaning": "不受事实影响",
+          "example": "The phrase immune to facts criticises stubborn thinking."
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "startMs": 596700,
+      "endMs": 599200,
+      "en": "We'll not convince anybody by screaming at them.",
+      "zh": "靠对别人大吼，我们说服不了任何人。",
+      "note": "by doing 表手段；convince 表说服。",
+      "vocabs": [
+        {
+          "word": "convince anybody",
+          "meaning": "说服任何人",
+          "example": "That argument will not convince anybody."
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "startMs": 599600,
+      "endMs": 603620,
+      "en": "But we can't hide from the reality of what anti-vaccine conspiracies do.",
+      "zh": "但我们不能回避反疫苗阴谋论带来的现实后果。",
+      "note": "hide from 指回避面对；这里批评错误信息。",
+      "vocabs": [
+        {
+          "word": "hide from",
+          "meaning": "躲避；回避",
+          "example": "We cannot hide from the consequences."
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "startMs": 604940,
+      "endMs": 607300,
+      "en": "They kill babies too young to be vaccinated.",
+      "zh": "它们会导致尚未达到接种年龄的婴儿死亡。",
+      "note": "too...to... 表太……而不能；这里强调传播和低覆盖的间接危害。",
+      "vocabs": [
+        {
+          "word": "too young to",
+          "meaning": "年龄太小而不能……",
+          "example": "He was too young to join the club."
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "startMs": 608300,
+      "endMs": 610780,
+      "en": "They kill healthy children that are just unlucky.",
+      "zh": "也会导致仅仅因不幸而感染的健康儿童死亡。",
+      "note": "healthy children 这里指原本健康的儿童。",
+      "vocabs": [
+        {
+          "word": "just unlucky",
+          "meaning": "仅仅是不走运",
+          "example": "Sometimes you're just unlucky."
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "startMs": 611500,
+      "endMs": 615280,
+      "en": "They bring serious diseases back from the verge of extinction.",
+      "zh": "它们使原本接近消失的严重疾病卷土重来。",
+      "note": "on/from the verge of 表处于……边缘。",
+      "vocabs": [
+        {
+          "word": "verge of extinction",
+          "meaning": "濒临灭绝",
+          "example": "The species was saved from the verge of extinction."
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "startMs": 616260,
+      "endMs": 619960,
+      "en": "And the biggest side effect of vaccines is fewer dead children.",
+      "zh": "而疫苗最大的“副作用”，就是儿童死亡人数减少。",
+      "note": "side effect 在这里反讽地用为公共卫生益处。",
+      "vocabs": [
+        {
+          "word": "fewer",
+          "meaning": "更少的（可数）",
+          "example": "There are fewer cars on the road."
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "startMs": 621060,
+      "endMs": 627820,
+      "en": "Vaccines are one of the most powerful tools we have to eradicate the monsters that most of us have already forgotten.",
+      "zh": "疫苗是我们消除那些多数人早已忘却的“怪物”的最有力工具之一。",
+      "note": "monsters 比喻传染病；eradicate 是根除，全球根除条件严格。",
+      "vocabs": [
+        {
+          "word": "one of the most powerful tools",
+          "meaning": "最强有力的工具之一",
+          "example": "Language is one of the most powerful tools for communication."
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "startMs": 628220,
+      "endMs": 630300,
+      "en": "Let's not bring the beasts back!",
+      "zh": "别让这些猛兽重新回来！",
+      "note": "beasts 继续承接前文的传染病比喻。",
+      "vocabs": [
+        {
+          "word": "bring the beasts back",
+          "meaning": "让猛兽回来",
+          "example": "The story asks how to bring the beasts back."
         }
       ]
     }
