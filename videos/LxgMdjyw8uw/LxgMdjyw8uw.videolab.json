@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 7020,
+      "startMs": 660,
+      "endMs": 7040,
       "en": "Our home is burning. Rapid climate change is destabilizing our world. It seems our",
       "zh": "影片开场说，我们的家园仿佛正在燃烧，迅速的气候变化正在扰动我们赖以生活的世界。看上去，我们的",
       "note": "rapid 表变化速度快；家园“燃烧”是旁白的紧迫感比喻，下条接着铺陈一种悲观视角。",
@@ -21,11 +21,11 @@
     },
     {
       "id": 2,
-      "startMs": 7020,
-      "endMs": 10960,
-      "en": "emissions will not fall quickly enough to avoid runaway warming and we may soon",
-      "zh": "排放下降得似乎不够快，难以避免失控升温，我们也许很快就会",
-      "note": "runaway 在这里表示难以控制；seems、may 表示旁白在呈现一种担忧，而非确定预测。",
+      "startMs": 7040,
+      "endMs": 14820,
+      "en": "emissions will not fall quickly enough to avoid runaway warming and we may soon hit tipping points that will lead to the collapse of ecosystems and our",
+      "zh": "排放下降得似乎不够快，难以避免失控升温，我们也许很快就会触及一些临界点，导致生态系统和人类",
+      "note": "runaway 在这里表示难以控制；seems、may 表示旁白在呈现一种担忧，而非确定预测。 tipping point 是系统反应可能显著改变的阈值；不能据此认定所有系统会一起、立即崩溃。",
       "vocabs": [
         {
           "word": "avoid runaway warming",
@@ -36,23 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 10960,
-      "endMs": 14759,
-      "en": "hit tipping points that will lead to the collapse of ecosystems and our",
-      "zh": "触及一些临界点，导致生态系统和人类",
-      "note": "tipping point 是系统反应可能显著改变的阈值；不能据此认定所有系统会一起、立即崩溃。",
-      "vocabs": [
-        {
-          "word": "hit tipping points",
-          "meaning": "触及临界点",
-          "example": "The research team discussed when different systems might hit tipping points."
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "startMs": 14759,
-      "endMs": 20240,
+      "startMs": 14820,
+      "endMs": 20300,
       "en": "civilization. While scientists, activists and much of the younger generation urge",
       "zh": "文明崩溃。科学家、行动人士和许多年轻人都在呼吁",
       "note": "urge 常接名词或 urge someone to do；这里的宾语 action 留在后一条。",
@@ -65,12 +50,12 @@
       ]
     },
     {
-      "id": 5,
-      "startMs": 20240,
-      "endMs": 23960,
-      "en": "action, it appears most politicians are not committed to doing anything",
-      "zh": "行动，可按旁白的说法，多数政治人物似乎没下决心采取任何",
-      "note": "committed to 中的 to 是介词，后面接名词或 -ing；这是原片开场的政治观点，并非对所有人的查证。",
+      "id": 4,
+      "startMs": 20300,
+      "endMs": 28140,
+      "en": "action, it appears most politicians are not committed to doing anything meaningful, while the fossil fuel industry still works actively against",
+      "zh": "行动，可按旁白的说法，多数政治人物似乎没下决心采取任何有实质意义的措施；同时，旁白认为化石燃料行业仍在积极阻挠",
+      "note": "committed to 中的 to 是介词，后面接名词或 -ing；这是原片开场的政治观点，并非对所有人的查证。 work against 表起到对抗作用，actively 强调主动性；这里是旁白对某些社会力量的评价。",
       "vocabs": [
         {
           "word": "are not committed to",
@@ -80,24 +65,9 @@
       ]
     },
     {
-      "id": 6,
-      "startMs": 23960,
-      "endMs": 28160,
-      "en": "meaningful, while the fossil fuel industry still works actively against",
-      "zh": "有实质意义的措施；同时，旁白认为化石燃料行业仍在积极阻挠",
-      "note": "work against 表起到对抗作用，actively 强调主动性；这里是旁白对某些社会力量的评价。",
-      "vocabs": [
-        {
-          "word": "works actively against",
-          "meaning": "积极反对；努力阻挠",
-          "example": "The new layout works actively against the intended flow of visitors."
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "startMs": 28160,
-      "endMs": 33320,
+      "id": 5,
+      "startMs": 28140,
+      "endMs": 33360,
       "en": "change. It seems humanity can't overcome its greed and obsession with short-term",
       "zh": "改变。看起来，人类似乎无法克服自己的贪婪，也放不下对短期",
       "note": "obsession 搭配 with 引出放不下的对象，代入原片对短期思维的批评，不是临床描述。",
@@ -110,9 +80,9 @@
       ]
     },
     {
-      "id": 8,
-      "startMs": 33320,
-      "endMs": 39039,
+      "id": 6,
+      "startMs": 33360,
+      "endMs": 39080,
       "en": "profit and personal gain to save itself. And so for many the future looks grim",
       "zh": "利润和个人利益的执念，从而挽救自己。于是很多人眼里的未来一片黯淡，",
       "note": "gain 可指所得的好处；for many 限定接下来的判断是许多人的感受。",
@@ -125,9 +95,9 @@
       ]
     },
     {
-      "id": 9,
-      "startMs": 39039,
-      "endMs": 43560,
+      "id": 7,
+      "startMs": 39080,
+      "endMs": 43640,
       "en": "and hopeless. Young people feel particularly anxious and depressed.",
       "zh": "毫无希望。旁白说，年轻人尤其容易感到焦虑和低落。",
       "note": "particularly 强调相对程度；feel 表主观体验，不等同于临床诊断或每个年轻人的状态。",
@@ -140,12 +110,12 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 43560,
-      "endMs": 47679,
-      "en": "Instead of looking ahead to a lifetime of opportunity, they wonder if they",
-      "zh": "他们不再期待充满机会的一生，反而开始怀疑自己",
-      "note": "look ahead to 表向前看，to 后接名词或 -ing；Instead of 用来对比接下来的忧虑。",
+      "id": 8,
+      "startMs": 44300,
+      "endMs": 51320,
+      "en": "Instead of looking ahead to a lifetime of opportunity, they wonder if they will even have a future or if they should bring kids into this world.",
+      "zh": "他们不再期待充满机会的一生，反而开始怀疑自己到底还有没有未来，或者该不该让孩子来到这样的世界。",
+      "note": "look ahead to 表向前看，to 后接名词或 -ing；Instead of 用来对比接下来的忧虑。 这是一种谈是否生育的口语说法；whether 类的疑虑在此由 if 引导，原片不替读者作决定。",
       "vocabs": [
         {
           "word": "looking ahead to",
@@ -155,24 +125,9 @@
       ]
     },
     {
-      "id": 11,
-      "startMs": 47679,
-      "endMs": 51359,
-      "en": "will even have a future or if they should bring kids into this world.",
-      "zh": "到底还有没有未来，或者该不该让孩子来到这样的世界。",
-      "note": "这是一种谈是否生育的口语说法；whether 类的疑虑在此由 if 引导，原片不替读者作决定。",
-      "vocabs": [
-        {
-          "word": "bring kids into this world",
-          "meaning": "让孩子来到这个世界；在这样的环境下生养孩子",
-          "example": "The novel asks what it means to bring kids into this world during uncertain times."
-        }
-      ]
-    },
-    {
-      "id": 12,
-      "startMs": 51359,
-      "endMs": 57240,
+      "id": 9,
+      "startMs": 51800,
+      "endMs": 57140,
       "en": "It's an age of doom and hopelessness and giving up seems the only sensible",
       "zh": "在这样的末日叙事和绝望感里，放弃似乎成了唯一说得通的",
       "note": "sensible 表理智合理；seems 提醒这是当下的感受，而且下一条会直接反驳。",
@@ -185,9 +140,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 57240,
-      "endMs": 66200,
+      "id": 10,
+      "startMs": 57140,
+      "endMs": 64400,
       "en": "thing to do. But that's not true. You are not doomed. Humanity is not doomed.",
       "zh": "选择。可事实并非如此。你并非注定没有出路，人类也不是。",
       "note": "be doomed 表似乎注定走向坏结局；这句用短促否定打破影片刚铺陈的末日感。",
@@ -200,12 +155,12 @@
       ]
     },
     {
-      "id": 14,
-      "startMs": 73000,
-      "endMs": 77480,
-      "en": "Despite the seriousness of the situation, for years positive trends",
-      "zh": "局势固然严峻，但多年来，一些积极的趋势",
-      "note": "despite 后接名词或 -ing，不直接接完整的陈述句；此处开启让步转折。",
+      "id": 11,
+      "startMs": 73240,
+      "endMs": 81980,
+      "en": "Despite the seriousness of the situation, for years positive trends have accumulated and there is finally some good news and a clear path",
+      "zh": "局势固然严峻，但多年来，一些积极的趋势正在累积。现在终于有了好消息，也出现了一条较清晰的路径，",
+      "note": "despite 后接名词或 -ing，不直接接完整的陈述句；此处开启让步转折。 path 比喻可行的做法或前进方向，而不仅是实物道路；指出方向不等于已经达到目标。",
       "vocabs": [
         {
           "word": "Despite the seriousness",
@@ -215,27 +170,12 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 77480,
-      "endMs": 81879,
-      "en": "have accumulated and there is finally some good news and a clear path",
-      "zh": "正在累积。现在终于有了好消息，也出现了一条较清晰的路径，",
-      "note": "path 比喻可行的做法或前进方向，而不仅是实物道路；指出方向不等于已经达到目标。",
-      "vocabs": [
-        {
-          "word": "a clear path",
-          "meaning": "一条明确的路径",
-          "example": "The new agreement offers a clear path to resolving the dispute."
-        }
-      ]
-    },
-    {
-      "id": 16,
-      "startMs": 81879,
-      "endMs": 86359,
-      "en": "towards our collective climate goals. Welcome to our TED talk. Please watch",
-      "zh": "通往我们共同的气候目标。欢迎收看我们的“TED 演讲”。旁白接着请观众",
-      "note": "collective 强调共同的目标；TED talk 是创作者的俏皮说法，后半是对当时观众的邀请。",
+      "id": 12,
+      "startMs": 81980,
+      "endMs": 90680,
+      "en": "towards our collective climate goals. Welcome to our TED talk. Please watch this video to the end. Check out our detailed sources afterwards to learn more.",
+      "zh": "通往我们共同的气候目标。欢迎收看我们的“TED 演讲”。旁白接着请观众看到最后，并在看完后参考他们列出的详细资料。",
+      "note": "collective 强调共同的目标；TED talk 是创作者的俏皮说法，后半是对当时观众的邀请。 afterwards 表在前一件事结束之后；不定式说明目的。这里转述片中邀约，不是新的操作要求。",
       "vocabs": [
         {
           "word": "our collective climate goals",
@@ -245,24 +185,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 86359,
-      "endMs": 90120,
-      "en": "this video to the end. Check out our detailed sources afterwards to learn more.",
-      "zh": "看到最后，并在看完后参考他们列出的详细资料。",
-      "note": "afterwards 表在前一件事结束之后；不定式说明目的。这里转述片中邀约，不是新的操作要求。",
-      "vocabs": [
-        {
-          "word": "afterwards to learn more",
-          "meaning": "事后再进一步了解",
-          "example": "You can read the notes afterwards to learn more."
-        }
-      ]
-    },
-    {
-      "id": 18,
-      "startMs": 90120,
-      "endMs": 97560,
+      "id": 13,
+      "startMs": 91320,
+      "endMs": 96740,
       "en": "Okay, let's start with the scariest things. Cancelling the Apocalypse.",
       "zh": "好，我们先谈最吓人的部分：把末日预言从议程上划掉。",
       "note": "这是分节标题，用反讽呼应开篇；不表示可以“取消”气候风险或否定科学证据。",
@@ -275,12 +200,12 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 97560,
-      "endMs": 102480,
-      "en": "Some of the most widely shared stories about climate change are that it is an",
-      "zh": "关于气候变化，流传最广的一些说法是：它是一个",
-      "note": "widely 指传播范围，最高级不等于真实性或主流科学认同；that 从句延续到下一条。",
+      "id": 14,
+      "startMs": 98400,
+      "endMs": 107000,
+      "en": "Some of the most widely shared stories about climate change are that it is an existential threat, the end of human civilization and maybe even our own",
+      "zh": "关于气候变化，流传最广的一些说法是：它是一个危及生存的威胁，会终结人类文明，甚至可能导致人类",
+      "note": "widely 指传播范围，最高级不等于真实性或主流科学认同；that 从句延续到下一条。 existential threat 可指威胁某人或某事物继续存在；此处是旁白复述流传中的说法。",
       "vocabs": [
         {
           "word": "the most widely shared stories",
@@ -290,24 +215,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 102480,
-      "endMs": 106879,
-      "en": "existential threat, the end of human civilization and maybe even our own",
-      "zh": "危及生存的威胁，会终结人类文明，甚至可能导致人类",
-      "note": "existential threat 可指威胁某人或某事物继续存在；此处是旁白复述流传中的说法。",
-      "vocabs": [
-        {
-          "word": "existential threat",
-          "meaning": "生存性威胁；关系到存亡的威胁",
-          "example": "The essay asks what would count as an existential threat to the small institution."
-        }
-      ]
-    },
-    {
-      "id": 21,
-      "startMs": 106879,
-      "endMs": 111359,
+      "id": 15,
+      "startMs": 107000,
+      "endMs": 111380,
       "en": "extinction event, and that it's basically unavoidable now. But what does",
       "zh": "灭绝，而且这些事如今基本避不开了。可是，",
       "note": "basically 表大致或实质上；这些词仍属于前面的末日说法，But 开始反问科学证据。",
@@ -320,12 +230,12 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 111359,
-      "endMs": 116359,
+      "id": 16,
+      "startMs": 111380,
+      "endMs": 116260,
       "en": "science actually say? As of 2022, the global average temperature has risen",
       "zh": "科学究竟怎么说？按影片 2022 年的口径，全球平均气温上升了",
-      "note": "As of 为数据划定参考时点；不应把紧随其后的数字当作今天的增温测量值。",
+      "note": "As of 为数据划定参考时点；不应把紧随其后的数字当作今天的增温测量值。 这条课程制作于2022年，后文的统计与预测均按当时数据与口径理解。",
       "vocabs": [
         {
           "word": "As of 2022",
@@ -335,9 +245,9 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 116359,
-      "endMs": 121239,
+      "id": 17,
+      "startMs": 116260,
+      "endMs": 121160,
       "en": "1.2 degrees Celsius compared to pre-industrial times. Limiting warming",
       "zh": "约 1.2 摄氏度，以工业化之前为参照。把升温幅度限制在",
       "note": "compared to 指定比较基准；这个约数来自影片发布时口径，工业化前基线在相关评估中通常用 1850—1900 年代表。",
@@ -350,9 +260,9 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 121239,
-      "endMs": 125519,
+      "id": 18,
+      "startMs": 121160,
+      "endMs": 125520,
       "en": "to 1.5 degrees was the most ambitious goal of the Paris Agreement, but we are",
       "zh": "1.5 摄氏度，是《巴黎协定》里最有雄心的目标，但旁白判断，我们",
       "note": "协定表述是将升温控制在远低于 2 摄氏度，并努力限制在 1.5 摄氏度；这里只是简化转述后一层目标。",
@@ -365,12 +275,12 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 125519,
-      "endMs": 130240,
-      "en": "not likely to meet it. Already with the warming we have today, hot places",
-      "zh": "不太可能达到这个目标。按当时已有的升温趋势来看，原本炎热的地方",
-      "note": "meet a goal 指实现目标；it 回指 1.5 摄氏度目标，而 today 仍是影片当时。热地更热也是总体简写，地方趋势并不完全相同。",
+      "id": 19,
+      "startMs": 125520,
+      "endMs": 134360,
+      "en": "not likely to meet it. Already with the warming we have today, hot places will get hotter, wet places wetter and the risk and strength of extreme",
+      "zh": "不太可能达到这个目标。按当时已有的升温趋势来看，原本炎热的地方会更热，湿润地区可能更湿，极端",
+      "note": "meet a goal 指实现目标；it 回指 1.5 摄氏度目标，而 today 仍是影片当时。热地更热也是总体简写，地方趋势并不完全相同。 此处省略了与前项共享的 will get；这是区域变化的概括，不代表所有湿润地区和季节都更湿。",
       "vocabs": [
         {
           "word": "not likely to meet it",
@@ -380,24 +290,9 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 130240,
-      "endMs": 134400,
-      "en": "will get hotter, wet places wetter and the risk and strength of extreme",
-      "zh": "会更热，湿润地区可能更湿，极端",
-      "note": "此处省略了与前项共享的 will get；这是区域变化的概括，不代表所有湿润地区和季节都更湿。",
-      "vocabs": [
-        {
-          "word": "wet places wetter",
-          "meaning": "湿润的地方更湿",
-          "example": "The teacher used wet places wetter as shorthand, then discussed the exceptions."
-        }
-      ]
-    },
-    {
-      "id": 27,
-      "startMs": 134400,
-      "endMs": 139759,
+      "id": 20,
+      "startMs": 134360,
+      "endMs": 139780,
       "en": "weather events increase significantly. Warming beyond 2 degrees makes all",
       "zh": "天气事件的风险和强度也会显著上升。升温如果超过 2 摄氏度，这些",
       "note": "significantly 强调变化程度；风险总体随进一步升温增加，但不同极端类型和地点的表现有差异。",
@@ -410,12 +305,12 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 139759,
-      "endMs": 144479,
-      "en": "of these extremes more extreme. Extreme weather events more common with more",
-      "zh": "极端情况总体会更严重；极端天气也会更频繁，更多",
-      "note": "此处频率增加是影片概括；不同类事件和地区的频率、强度及影响不会同步等量变化。",
+      "id": 21,
+      "startMs": 139780,
+      "endMs": 146380,
+      "en": "of these extremes more extreme. Extreme weather events more common with more ecosystems under major pressure.",
+      "zh": "极端情况总体会更严重；极端天气也会更频繁，更多生态系统会承受重压。",
+      "note": "此处频率增加是影片概括；不同类事件和地区的频率、强度及影响不会同步等量变化。 under pressure 把负担比作压力；这里说影响风险总体上升，不表示所有生态系统会以同样方式反应。",
       "vocabs": [
         {
           "word": "Extreme weather events",
@@ -425,24 +320,9 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 144479,
-      "endMs": 148280,
-      "en": "ecosystems under major pressure.",
-      "zh": "生态系统会承受重压。",
-      "note": "under pressure 把负担比作压力；这里说影响风险总体上升，不表示所有生态系统会以同样方式反应。",
-      "vocabs": [
-        {
-          "word": "under major pressure",
-          "meaning": "承受巨大压力",
-          "example": "The repair team was under major pressure to finish before opening day."
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "startMs": 146618,
-      "endMs": 149618,
+      "id": 22,
+      "startMs": 147300,
+      "endMs": 148700,
       "en": "Some will not survive.",
       "zh": "有些生态系统将无法维持。",
       "note": "will 在这里叙述影片设定的情景，some 承接上一条的生态系统，并非指某个具体人群。",
@@ -455,12 +335,12 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 149618,
-      "endMs": 153618,
-      "en": "At three degrees, significant parts of Earth, especially in developing countries,",
-      "zh": "如果全球升温达到3摄氏度，世界上相当一部分地区，尤其是发展中国家的一些地区，",
-      "note": "significant 在此表示范围相当大，并未给出固定比例。",
+      "id": 23,
+      "startMs": 149740,
+      "endMs": 156300,
+      "en": "At three degrees, significant parts of Earth, especially in developing countries, might become unable to feed their populations.",
+      "zh": "如果全球升温达到3摄氏度，世界上相当一部分地区，尤其是发展中国家的一些地区，可能再也无法养活当地人口。",
+      "note": "significant 在此表示范围相当大，并未给出固定比例。 might 和 become 分别表示可能性与状态转变，而不是说这种情形已经存在。",
       "vocabs": [
         {
           "word": "significant parts of Earth",
@@ -470,24 +350,9 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 153618,
-      "endMs": 156618,
-      "en": "might become unable to feed their populations.",
-      "zh": "可能再也无法养活当地人口。",
-      "note": "might 和 become 分别表示可能性与状态转变，而不是说这种情形已经存在。",
-      "vocabs": [
-        {
-          "word": "might become unable to feed",
-          "meaning": "可能变得无力养活",
-          "example": "The shelter might become unable to feed all its animals if donations dry up."
-        }
-      ]
-    },
-    {
-      "id": 33,
-      "startMs": 156618,
-      "endMs": 159618,
+      "id": 24,
+      "startMs": 157060,
+      "endMs": 159040,
       "en": "Heat waves will become a major global issue.",
       "zh": "热浪将成为严重的全球性问题。",
       "note": "major 强调重要性或严重程度，不表示各地受到的影响相同。",
@@ -500,9 +365,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 159618,
-      "endMs": 162618,
+      "id": 25,
+      "startMs": 159680,
+      "endMs": 161900,
       "en": "Large-scale natural systems will break down.",
       "zh": "一些大尺度的自然系统也可能失去原有的功能。",
       "note": "不仅可指机器坏掉，也可指系统的运作中断；这里是影片的情景描述。",
@@ -515,12 +380,12 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 162618,
-      "endMs": 166618,
-      "en": "The scale and frequency of hurricanes, fires and droughts will further increase",
-      "zh": "按影片的说法，飓风、野火和干旱可能进一步加剧，也可能更频繁，",
-      "note": "scale 和 frequency 是不同概念。热带气旋频率变化因区域与类型而异，强度和降水变化的证据相对更稳健。",
+      "id": 26,
+      "startMs": 162460,
+      "endMs": 168560,
+      "en": "The scale and frequency of hurricanes, fires and droughts will further increase and cause trillions in damage.",
+      "zh": "按影片的说法，飓风、野火和干旱可能进一步加剧，也可能更频繁，造成数万亿量级的损失。",
+      "note": "scale 和 frequency 是不同概念。热带气旋频率变化因区域与类型而异，强度和降水变化的证据相对更稳健。 in damage 说明数字对应损失金额；本条没说币种，金额也不是已发生损失。",
       "vocabs": [
         {
           "word": "The scale and frequency",
@@ -530,24 +395,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 166618,
-      "endMs": 169618,
-      "en": "and cause trillions in damage.",
-      "zh": "造成数万亿量级的损失。",
-      "note": "in damage 说明数字对应损失金额；本条没说币种，金额也不是已发生损失。",
-      "vocabs": [
-        {
-          "word": "trillions in damage",
-          "meaning": "数万亿量级的损失",
-          "example": "The scenario included trillions in damage over several decades."
-        }
-      ]
-    },
-    {
-      "id": 37,
-      "startMs": 169618,
-      "endMs": 172618,
+      "id": 27,
+      "startMs": 169240,
+      "endMs": 172460,
       "en": "Poor regions and subsistence farmers will be hit the hardest.",
       "zh": "贫困地区和以自给为主的农户可能受冲击最重。",
       "note": "subsistence 指维持基本生计；不等于这些农户完全不从事市场交易。",
@@ -560,9 +410,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 172618,
-      "endMs": 176618,
+      "id": 28,
+      "startMs": 173140,
+      "endMs": 176060,
       "en": "Hundreds of millions of people will need to leave their homes.",
       "zh": "数以亿计的人可能被迫离开家园。",
       "note": "在灾害语境里可指被迫迁离；这里的数量是情景估计，不是确定将发生的人口统计。",
@@ -575,12 +425,12 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 176618,
-      "endMs": 179618,
+      "id": 29,
+      "startMs": 176860,
+      "endMs": 179720,
       "en": "In the 4 to 8 degree range, the apocalypse begins.",
       "zh": "升温如果来到4到8摄氏度，影片把这称为末日般的情景。",
-      "note": "apocalypse 是强烈修辞，并不是科学界确定的单一门槛。",
+      "note": "apocalypse 是强烈修辞，并不是科学界确定的单一门槛。 不存在仅凭一个具体增温数值就必然发生全球文明终结的判断；风险会随变暖增加并因地区和适应能力而异。",
       "vocabs": [
         {
           "word": "the apocalypse begins",
@@ -590,12 +440,12 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 179618,
-      "endMs": 182618,
-      "en": "The Hothouse Earth, where things change so quickly",
-      "zh": "也就是所谓的“温室地球”：世界会变得太快，",
-      "note": "so quickly 与下一条的 that 连用，描述变化速度及假想后果；“温室地球”是影片所引用的情景表述。",
+      "id": 30,
+      "startMs": 180220,
+      "endMs": 186600,
+      "en": "The Hothouse Earth, where things change so quickly that it may become unable to support our large human population",
+      "zh": "也就是所谓的“温室地球”：世界会变得太快，地球可能不再能支撑如今这样庞大的人口，",
+      "note": "so quickly 与下一条的 that 连用，描述变化速度及假想后果；“温室地球”是影片所引用的情景表述。 support 在这里指维持大量人口生存所需的条件，不是表达赞同。",
       "vocabs": [
         {
           "word": "things change so quickly",
@@ -605,24 +455,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 182618,
-      "endMs": 186618,
-      "en": "that it may become unable to support our large human population",
-      "zh": "地球可能不再能支撑如今这样庞大的人口，",
-      "note": "support 在这里指维持大量人口生存所需的条件，不是表达赞同。",
-      "vocabs": [
-        {
-          "word": "support our large human population",
-          "meaning": "支撑庞大的人口",
-          "example": "The article asks what resources can support our large human population."
-        }
-      ]
-    },
-    {
-      "id": 42,
-      "startMs": 186618,
-      "endMs": 191618,
+      "id": 31,
+      "startMs": 186600,
+      "endMs": 191220,
       "en": "and billions may perish, leaving the rest on a hostile alien planet.",
       "zh": "可能有数十亿人丧生，余下的人则面对一个陌生又恶劣的地球。",
       "note": "alien 在这里是陌生、仿佛不再熟悉；影片用夸张比喻讲极端情景，不是预测确定死亡数。",
@@ -635,12 +470,12 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 191618,
-      "endMs": 194618,
-      "en": "A decade ago, for lack of action and perspective,",
-      "zh": "大约十年前，由于行动不足，且认识也有局限，",
-      "note": "for lack of 用来给出原因；十年前是以影片录制年代为参照。",
+      "id": 32,
+      "startMs": 191780,
+      "endMs": 198500,
+      "en": "A decade ago, for lack of action and perspective, many scientists assumed a 4-plus degree world was our future",
+      "zh": "大约十年前，由于行动不足，且认识也有局限，许多科学家曾假设，全球升温超过4摄氏度可能是我们的未来。",
+      "note": "for lack of 用来给出原因；十年前是以影片录制年代为参照。 过去式引出当时对将来的判断，并不表示叙述者如今仍认定它会发生。",
       "vocabs": [
         {
           "word": "for lack of action",
@@ -650,24 +485,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 194618,
-      "endMs": 198618,
-      "en": "many scientists assumed a 4-plus degree world was our future",
-      "zh": "许多科学家曾假设，全球升温超过4摄氏度可能是我们的未来。",
-      "note": "过去式引出当时对将来的判断，并不表示叙述者如今仍认定它会发生。",
-      "vocabs": [
-        {
-          "word": "was our future",
-          "meaning": "会是我们的未来",
-          "example": "Years ago, some thought a cashless city was our future."
-        }
-      ]
-    },
-    {
-      "id": 45,
-      "startMs": 198618,
-      "endMs": 203618,
+      "id": 33,
+      "startMs": 199000,
+      "endMs": 202660,
       "en": "and a lot of public communication focused on exactly this future path.",
       "zh": "不少面向公众的传播也集中在这条发展路径上。",
       "note": "focused on 后接关注对象；exactly 强调就是上一条所说的情景。",
@@ -680,9 +500,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 203618,
-      "endMs": 208618,
+      "id": 34,
+      "startMs": 203300,
+      "endMs": 208080,
       "en": "Luckily, it's much less likely that this version of the apocalypse will come to pass.",
       "zh": "幸运的是，按影片的判断，这种末日般的情景成真的可能性已经小了很多。",
       "note": "come to pass 是较书面的“发生”；这里嵌在 much less likely 的判断内，并非断言会发生。",
@@ -695,12 +515,12 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 208618,
-      "endMs": 211618,
-      "en": "If current climate policies stagnate,",
-      "zh": "按照影片在2022年讨论的假设，如果当时的气候政策停滞不前，",
-      "note": "stagnate 表示不再推进；current 特指影片叙述当时，勿当成今天的政策情况。",
+      "id": 35,
+      "startMs": 208900,
+      "endMs": 216260,
+      "en": "If current climate policies stagnate, we're likely to end up with warming of around 3 degrees Celsius by 2100,",
+      "zh": "按照影片在2022年讨论的假设，如果当时的气候政策停滞不前，到2100年，全球可能升温约3摄氏度。",
+      "note": "stagnate 表示不再推进；current 特指影片叙述当时，勿当成今天的政策情况。 around 表示约数。3摄氏度是影片的2022年情景；联合国环境规划署《[2026年排放差距报告](https://www.unep.org/en/publications/report/emissions-gap-report-2026)》估算，如果当时的现行政策延续，本世纪全球可能升温约2.8摄氏度。这也不是确定结果。",
       "vocabs": [
         {
           "word": "climate policies stagnate",
@@ -710,24 +530,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 211618,
-      "endMs": 216618,
-      "en": "we're likely to end up with warming of around 3 degrees Celsius by 2100,",
-      "zh": "到2100年，全球可能升温约3摄氏度。",
-      "note": "around 表示约数。3摄氏度是影片的2022年情景；联合国环境规划署《[2026年排放差距报告](https://www.unep.org/en/publications/report/emissions-gap-report-2026)》估算，如果当时的现行政策延续，本世纪全球可能升温约2.8摄氏度。这也不是确定结果。",
-      "vocabs": [
-        {
-          "word": "warming of around 3 degrees Celsius",
-          "meaning": "约3摄氏度的升温",
-          "example": "The model illustrates the potential effects of warming of around 3 degrees Celsius."
-        }
-      ]
-    },
-    {
-      "id": 49,
-      "startMs": 216618,
-      "endMs": 220618,
+      "id": 36,
+      "startMs": 216260,
+      "endMs": 220280,
       "en": "which is scary and tragic and far from acceptable.",
       "zh": "这让人害怕，也令人痛心，远远不能接受。",
       "note": "far from 加形容词表示离达标还很远，语气比 not 更强。",
@@ -740,9 +545,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 220618,
-      "endMs": 223618,
+      "id": 37,
+      "startMs": 221040,
+      "endMs": 223660,
       "en": "But this is actually good news. How?",
       "zh": "但这其实也有好的一面。怎么说？",
       "note": "actually 在这里用来纠正听者可能的预期；好的一面是相对于此前更严峻的情景。",
@@ -755,12 +560,12 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 223618,
-      "endMs": 226618,
-      "en": "In the last decade, we've seen enough progress",
-      "zh": "影片认为，在此前十年里，我们已经看到足够多的进展，",
-      "note": "现在完成时用来回顾截至说话时的累积变化；此前十年从影片制作时往前算。",
+      "id": 38,
+      "startMs": 224080,
+      "endMs": 231060,
+      "en": "In the last decade, we've seen enough progress that most scientists now think that we have likely avoided apocalyptic climate change.",
+      "zh": "影片认为，在此前十年里，我们已经看到足够多的进展，让多数科学家当时认为，我们有望避开最极端的气候变化情景。",
+      "note": "现在完成时用来回顾截至说话时的累积变化；此前十年从影片制作时往前算。 likely 修饰现在完成时，体现可能性；这是影片对当时科研判断的概括，并非已保证避开。",
       "vocabs": [
         {
           "word": "we've seen enough progress",
@@ -770,27 +575,12 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 226618,
-      "endMs": 231618,
-      "en": "that most scientists now think that we have likely avoided apocalyptic climate change.",
-      "zh": "让多数科学家当时认为，我们有望避开最极端的气候变化情景。",
-      "note": "likely 修饰现在完成时，体现可能性；这是影片对当时科研判断的概括，并非已保证避开。",
-      "vocabs": [
-        {
-          "word": "have likely avoided",
-          "meaning": "很可能已经避开",
-          "example": "By leaving early, we have likely avoided the worst of the traffic."
-        }
-      ]
-    },
-    {
-      "id": 53,
-      "startMs": 231618,
-      "endMs": 234618,
-      "en": "Although substantial risk still remains,",
-      "zh": "即使重大风险依然存在，",
-      "note": "substantial 强调风险不可忽视，still 和 remains 都表达尚未消失。",
+      "id": 39,
+      "startMs": 231060,
+      "endMs": 237600,
+      "en": "Although substantial risk still remains, we can pretty confidently say that humanity isn't going anywhere.",
+      "zh": "即使重大风险依然存在，影片仍相当有把握地认为，人类不会就此消失。",
+      "note": "substantial 强调风险不可忽视，still 和 remains 都表达尚未消失。 口语习语，这里不是说人类没有迁移，而是表达作者对存续的信心。",
       "vocabs": [
         {
           "word": "substantial risk still remains",
@@ -800,24 +590,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 234618,
-      "endMs": 238618,
-      "en": "we can pretty confidently say that humanity isn't going anywhere.",
-      "zh": "影片仍相当有把握地认为，人类不会就此消失。",
-      "note": "口语习语，这里不是说人类没有迁移，而是表达作者对存续的信心。",
-      "vocabs": [
-        {
-          "word": "isn't going anywhere",
-          "meaning": "不会消失；还会继续存在",
-          "example": "The neighborhood library isn't going anywhere."
-        }
-      ]
-    },
-    {
-      "id": 55,
-      "startMs": 238618,
-      "endMs": 242618,
+      "id": 40,
+      "startMs": 238500,
+      "endMs": 241760,
       "en": "Civilization might have to change, but it will endure.",
       "zh": "文明也许必须改变，但会延续下去。",
       "note": "endure 在这里不带宾语，表示持续；是作者表达信心，并非给出确定预测。",
@@ -830,12 +605,12 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 242618,
-      "endMs": 246618,
-      "en": "Which begs the question, what has changed over the last 10 years",
-      "zh": "于是问题来了：过去十年，到底发生了什么改变？",
-      "note": "口语里常指引出疑问；在逻辑学语境中这个词组还有“预设结论”的专门含义。",
+      "id": 41,
+      "startMs": 242400,
+      "endMs": 248420,
+      "en": "Which begs the question, what has changed over the last 10 years and is this really good news?",
+      "zh": "于是问题来了：过去十年，到底发生了什么改变？这真的算好消息吗？",
+      "note": "口语里常指引出疑问；在逻辑学语境中这个词组还有“预设结论”的专门含义。 really 加强语气；在问句中可带怀疑或要求重新审视的意味。",
       "vocabs": [
         {
           "word": "begs the question",
@@ -845,24 +620,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 246618,
-      "endMs": 249618,
-      "en": "and is this really good news?",
-      "zh": "这真的算好消息吗？",
-      "note": "really 加强语气；在问句中可带怀疑或要求重新审视的意味。",
-      "vocabs": [
-        {
-          "word": "really good news",
-          "meaning": "真正的好消息",
-          "example": "The museum reopening after a long renovation is really good news."
-        }
-      ]
-    },
-    {
-      "id": 58,
-      "startMs": 249618,
-      "endMs": 251618,
+      "id": 42,
+      "startMs": 249140,
+      "endMs": 250740,
       "en": "The invisible shift.",
       "zh": "不易察觉的转变。",
       "note": "此处的 invisible 不必直译为肉眼不可见，指变化没有立即进入公众视野。",
@@ -875,9 +635,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 251618,
-      "endMs": 253618,
+      "id": 43,
+      "startMs": 250740,
+      "endMs": 253200,
       "en": "You probably know this story.",
       "zh": "这个说法，你大概听过。",
       "note": "probably 表示说话者对听者熟悉程度的推测；story 在这里不是指虚构故事。",
@@ -890,9 +650,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 253618,
-      "endMs": 257618,
+      "id": 44,
+      "startMs": 253720,
+      "endMs": 257340,
       "en": "The last decade has been an immense failure for climate policies around the world.",
       "zh": "按这个说法，此前十年，各地的气候政策遭遇了巨大失败。",
       "note": "immense 用来加强评价；这是影片先复述的一种看法，不代表对每个国家和每项政策的判断。",
@@ -905,12 +665,12 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 257618,
-      "endMs": 261618,
-      "en": "Instead of passing comprehensive, binding bills that would meaningfully reduce emissions,",
-      "zh": "我们本可以通过全面、有约束力、真能减少排放的法案，",
-      "note": "binding 指有约束力，bills 指拟议法案；pass a bill 是通过法案。",
+      "id": 45,
+      "startMs": 257580,
+      "endMs": 263840,
+      "en": "Instead of passing comprehensive, binding bills that would meaningfully reduce emissions, we mostly did nothing.",
+      "zh": "我们本可以通过全面、有约束力、真能减少排放的法案，但大体上，我们什么也没做。",
+      "note": "binding 指有约束力，bills 指拟议法案；pass a bill 是通过法案。 mostly 留出例外；这里是影片为说明一种公众叙事而用的概括。",
       "vocabs": [
         {
           "word": "comprehensive, binding bills",
@@ -920,24 +680,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 261618,
-      "endMs": 263618,
-      "en": "we mostly did nothing.",
-      "zh": "但大体上，我们什么也没做。",
-      "note": "mostly 留出例外；这里是影片为说明一种公众叙事而用的概括。",
-      "vocabs": [
-        {
-          "word": "we mostly did nothing",
-          "meaning": "我们基本没做什么",
-          "example": "During the unexpected break, we mostly did nothing."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 263618,
-      "endMs": 267618,
+      "id": 46,
+      "startMs": 264540,
+      "endMs": 267380,
       "en": "A lost decade with one negative record after another.",
       "zh": "这是失落的十年，坏纪录一个接一个。",
       "note": "one…after another 强调接连不断；negative 描述纪录的性质，并非数学上的负数。",
@@ -950,9 +695,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 267618,
-      "endMs": 272618,
+      "id": 47,
+      "startMs": 268140,
+      "endMs": 272280,
       "en": "And this story is true and it's one reason why so many people are giving up.",
       "zh": "这样的说法并非空穴来风，也难怪很多人逐渐灰心。",
       "note": "give up 可以不带宾语，表示停止尝试或失去希望；这里是作者解释一种感受。",
@@ -965,9 +710,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 272618,
-      "endMs": 274618,
+      "id": 48,
+      "startMs": 272760,
+      "endMs": 274280,
       "en": "But it is not the whole picture.",
       "zh": "但这并不是全貌。",
       "note": "picture 是整体情况的比喻，暗示还要纳入其他证据或角度。",
@@ -980,12 +725,12 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 274618,
-      "endMs": 277618,
-      "en": "Despite the lack of climate policies and ongoing lobbying",
-      "zh": "尽管气候政策不足，",
-      "note": "despite 后接名词或动名词，不再加 although；lack of 这里是叙述者对行动力度的评估。",
+      "id": 49,
+      "startMs": 274880,
+      "endMs": 282840,
+      "en": "Despite the lack of climate policies and ongoing lobbying and misinformation campaigns from the fossil fuel industries, there was a lot of progress.",
+      "zh": "尽管气候政策不足，化石燃料产业也在持续游说并进行误导宣传，事情其实取得了不少进展。",
+      "note": "despite 后接名词或动名词，不再加 although；lack of 这里是叙述者对行动力度的评估。 campaign 表示组织起来的连续活动；此处是影片对当时部分产业行为的描述。 there was 引出过去出现的情况，progress 是不可数名词。",
       "vocabs": [
         {
           "word": "Despite the lack of climate policies",
@@ -995,39 +740,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 277618,
-      "endMs": 280618,
-      "en": "and misinformation campaigns from the fossil fuel industries,",
-      "zh": "化石燃料产业也在持续游说并进行误导宣传，",
-      "note": "campaign 表示组织起来的连续活动；此处是影片对当时部分产业行为的描述。",
-      "vocabs": [
-        {
-          "word": "misinformation campaigns",
-          "meaning": "误导宣传活动",
-          "example": "The class discussed how to recognize misinformation campaigns."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 280618,
-      "endMs": 282618,
-      "en": "there was a lot of progress.",
-      "zh": "事情其实取得了不少进展。",
-      "note": "there was 引出过去出现的情况，progress 是不可数名词。",
-      "vocabs": [
-        {
-          "word": "there was a lot of progress",
-          "meaning": "取得了不少进展",
-          "example": "There was a lot of progress once the volunteers divided up the work."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 282618,
-      "endMs": 286618,
+      "id": 50,
+      "startMs": 283140,
+      "endMs": 287000,
       "en": "Let's go back 20 years to see why today is so different.",
       "zh": "让我们把时间拨回二十年前，看看影片所说的今天为何如此不同。",
       "note": "go back 在这里是回顾历史，不是实际返回地点；相对时间以影片的“今天”为基准。",
@@ -1040,12 +755,12 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 287618,
-      "endMs": 293618,
-      "en": "Between 2000 and 2010, greenhouse gas emissions had grown by 24%,",
-      "zh": "按影片引用的历史数据，2000年至2010年间，温室气体排放量增长了24%，",
-      "note": "grow by 指增量，区别于 grow to 达到的总量；这里沿用片中的历史统计范围和数值。",
+      "id": 51,
+      "startMs": 287940,
+      "endMs": 296780,
+      "en": "Between 2000 and 2010, greenhouse gas emissions had grown by 24%, three times as much as the increase in the previous decade.",
+      "zh": "按影片引用的历史数据，2000年至2010年间，温室气体排放量增长了24%，增幅是前一个十年的三倍。",
+      "note": "grow by 指增量，区别于 grow to 达到的总量；这里沿用片中的历史统计范围和数值。 倍数加 as much as 比较数量；这里比的是两个时期的增幅，不是排放总量。",
       "vocabs": [
         {
           "word": "had grown by 24%",
@@ -1055,24 +770,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 293618,
-      "endMs": 296618,
-      "en": "three times as much as the increase in the previous decade.",
-      "zh": "增幅是前一个十年的三倍。",
-      "note": "倍数加 as much as 比较数量；这里比的是两个时期的增幅，不是排放总量。",
-      "vocabs": [
-        {
-          "word": "three times as much as",
-          "meaning": "是……的三倍",
-          "example": "The second bag held three times as much as the first."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 296618,
-      "endMs": 301618,
+      "id": 52,
+      "startMs": 297560,
+      "endMs": 301700,
       "en": "Subsidies for fossil fuels aimed at promoting economic growth caused",
       "zh": "为促进经济增长而设的化石燃料补贴，导致了",
       "note": "aimed at 加动名词，修饰前面的补贴；字幕在指出后果前截断，不能先补出因果结论。",
@@ -1085,9 +785,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 301618,
-      "endMs": 306738,
+      "id": 53,
+      "startMs": 301700,
+      "endMs": 306720,
       "en": "a colossal increase in their consumption. For developing countries like China and India,",
       "zh": "这些燃料的消费量剧增。对中国、印度等发展中国家来说，",
       "note": "colossal 比 large 语气更强；这个名词短语接上条 caused，表示节目所述补贴带来的结果。",
@@ -1100,9 +800,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 306738,
-      "endMs": 311457,
+      "id": 54,
+      "startMs": 306860,
+      "endMs": 311480,
       "en": "coal was the cheapest fuel for growth, while rich countries showed little interest in changing their",
       "zh": "煤炭曾是支撑经济增长最便宜的燃料，而富裕国家对改变自己的",
       "note": "little 没有 a 时接近“几乎没有”；show interest in 后可接动名词，如这里的 changing。",
@@ -1115,9 +815,9 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 311457,
-      "endMs": 317457,
+      "id": 55,
+      "startMs": 311480,
+      "endMs": 317500,
       "en": "ways. In 2010, many people expected these trends to continue. Instead of decreasing fossil fuel",
       "zh": "用能方式兴趣不大。2010 年，很多人预计这些趋势会继续。化石燃料的",
       "note": "expect + 宾语 + to do 表示预期某事延续；这里是在回顾 2010 年时的看法。",
@@ -1130,9 +830,9 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 317457,
-      "endMs": 322657,
+      "id": 56,
+      "startMs": 317500,
+      "endMs": 322720,
       "en": "use, its consumption would rise. The next decade turned out to be very different, though.",
       "zh": "使用量不但不会下降，反而会上升。但随后十年的实际情况很不一样。",
       "note": "turn out to be 常用来说明实际情况与先前估计不同；though 置于句尾加强转折。",
@@ -1145,9 +845,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 323858,
-      "endMs": 327778,
+      "id": 57,
+      "startMs": 324040,
+      "endMs": 327680,
       "en": "First of all, coal burning in developing countries like India has slowed down,",
       "zh": "首先，印度等发展中国家的煤炭使用增长放缓了，",
       "note": "slow down 描述速度下降，增长放缓不等于总量下降；这里是影片所回顾时段中的趋势。",
@@ -1160,9 +860,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 327778,
-      "endMs": 333218,
+      "id": 58,
+      "startMs": 327680,
+      "endMs": 333340,
       "en": "or leveled off, like in China. And it's plummeted in rich countries like the UK and US.",
       "zh": "在中国等地则趋于平稳。在英国、美国等富裕国家，煤炭使用量大幅下滑。",
       "note": "level off 指曲线逐渐变平，区别于后面的 plummet（骤降）；各国情况不能由这几个例子概括。",
@@ -1175,9 +875,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 334178,
-      "endMs": 339458,
+      "id": 59,
+      "startMs": 334180,
+      "endMs": 339500,
       "en": "Since 2015, three-quarters of planned coal plants have been cancelled, and 44 countries have",
       "zh": "据片中回顾，2015 年以来，原计划的燃煤电厂项目有四分之三被取消，44 个国家已经",
       "note": "planned 修饰 coal plants，分母是计划中的项目，不是把现有电厂计入后算出的四分之三。",
@@ -1190,9 +890,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 339458,
-      "endMs": 344258,
+      "id": 60,
+      "startMs": 339500,
+      "endMs": 344120,
       "en": "committed to stop building them. Ten years ago, that would have seemed like wishful thinking.",
       "zh": "承诺停止新建。十年前，这看起来还像是一厢情愿。",
       "note": "wishful thinking 指因为希望某事发生而轻易相信它会发生；承诺也不同于已经实施。",
@@ -1205,9 +905,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 344258,
-      "endMs": 350337,
+      "id": 61,
+      "startMs": 344440,
+      "endMs": 349860,
       "en": "But today, we can say with confidence, coal is dying. It's just not competitive anymore.",
       "zh": "但按当时旁白的说法，可以有把握地讲：煤炭正在走向没落，已经不具备竞争力了。",
       "note": "with confidence 描述说话人的确信程度。这里是 2022 年视频的修辞判断，不代表各地都没有竞争力，也不等于全球用量持续下降；按国际能源署《2026 年年中煤炭更新》，2025 年全球需求反而小幅增长 0.3%，达创纪录的 88.4 亿吨。",
@@ -1220,9 +920,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 350337,
-      "endMs": 354818,
+      "id": 62,
+      "startMs": 350560,
+      "endMs": 354920,
       "en": "Because technologies we thought would remain expensive matured rapidly instead.",
       "zh": "因为那些我们以为会一直很贵的技术，反而迅速成熟了。",
       "note": "would 在这里是过去视角里的将来；instead 提醒听者实际发展与原先预测相反。",
@@ -1235,9 +935,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 355778,
-      "endMs": 361538,
+      "id": 63,
+      "startMs": 356140,
+      "endMs": 361700,
       "en": "Renewable electricity has shown explosive progress. In a mere decade, wind energy got",
       "zh": "可再生能源发电取得了飞跃式进展。短短十年，风力发电的成本就",
       "note": "mere 强调“仅仅”；十年是以视频当时为参照的回顾区间。",
@@ -1250,9 +950,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 361538,
-      "endMs": 367777,
+      "id": 64,
+      "startMs": 361700,
+      "endMs": 367940,
       "en": "three times cheaper. Solar electricity is now ten times cheaper. Cheaper than coal or any",
       "zh": "降到原来的约三分之一，太阳能发电则降到约十分之一。按当时的比较，这比煤电或任何",
       "note": "times cheaper 容易误读；片中此处用 3 倍和 10 倍来表成本分别约为原来的 1/3 和 1/10。成本会随地区、年份和技术条件而变。",
@@ -1265,9 +965,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 367777,
-      "endMs": 373057,
+      "id": 65,
+      "startMs": 367940,
+      "endMs": 373100,
       "en": "other fossil fuel burning power plant, despite the massive subsidies and global infrastructure",
       "zh": "其他燃烧化石燃料的电厂都便宜，哪怕化石燃料享有巨额补贴，并有遍布全球的基础设施",
       "note": "despite 是介词，后接名词短语；这里是影片按当时口径作的成本比较，并非每个地方、每座电厂都如此。",
@@ -1280,9 +980,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 373057,
-      "endMs": 379138,
+      "id": 66,
+      "startMs": 373100,
+      "endMs": 379300,
       "en": "propping up fossil fuels. Twenty-five times more solar and nearly five times more wind",
       "zh": "作为支撑。与十年前相比，当时的太阳能发电量约为 25 倍，风力发电量接近 5 倍。",
       "note": "prop up 可指用物件撑住，也可转指维持一个行业；这里修饰前文的补贴和基础设施。",
@@ -1295,9 +995,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 379138,
-      "endMs": 383777,
+      "id": 67,
+      "startMs": 379300,
+      "endMs": 383900,
       "en": "electricity is produced today, compared with ten years ago, which is of course not nearly",
       "zh": "当然，这还远远不够。",
       "note": "compared with 引出比较基准，逻辑上承接上一条发电量；这里的 today 是视频发布时，并非现时数据。",
@@ -1310,9 +1010,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 383857,
-      "endMs": 388497,
+      "id": 68,
+      "startMs": 383900,
+      "endMs": 388580,
       "en": "enough. One of the biggest obstacles is the variability of their power output.",
       "zh": "最大的障碍之一，是这些发电方式的输出会波动。",
       "note": "variability 强调输出并非恒定；one of 后接复数，表示这只是若干障碍中的一个。",
@@ -1325,9 +1025,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 389137,
-      "endMs": 394337,
+      "id": 69,
+      "startMs": 389260,
+      "endMs": 394420,
       "en": "Renewables need a lot of energy storage to be a reliable power source, like expensive batteries.",
       "zh": "按影片的解释，要让可再生电力供应更可靠，需要配套大量储能，例如当时成本较高的电池。",
       "note": "reliable 强调供应可预期；储能是提升可靠性的方式之一，需求因系统而异，也可结合电网互联、需求调节等手段。",
@@ -1340,9 +1040,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 394977,
-      "endMs": 400337,
+      "id": 70,
+      "startMs": 395160,
+      "endMs": 400040,
       "en": "Amazingly, battery prices have decreased by 97 percent in the past 30 years,",
       "zh": "令人惊讶的是，片中数据显示，此前三十年电池价格下降了 97%，",
       "note": "decrease by 指降幅，decrease to 才指定降到什么数值；97% 是节目引用的历史数据。",
@@ -1355,9 +1055,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 400337,
-      "endMs": 405057,
+      "id": 71,
+      "startMs": 400540,
+      "endMs": 405120,
       "en": "60 percent in the last decade alone, which will serve all kinds of green technology like",
       "zh": "仅此前十年就下降了 60%。这对电动汽车等各类绿色技术",
       "note": "alone 放在时间短语后强调“单单这段时间”；百分比承接上一条的电池价格，不是说所有产品零售价等幅变化。",
@@ -1370,9 +1070,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 405057,
-      "endMs": 410417,
+      "id": 72,
+      "startMs": 405120,
+      "endMs": 410480,
       "en": "electric cars. You might say, well, that's great, but didn't Kurzgesagt's last climate",
       "zh": "都有帮助。你也许会问：这当然不错，但 Kurzgesagt 上一部关于气候的",
       "note": "旁白用这个短语预先提出观众可能的反问；might 让措辞不武断。",
@@ -1385,9 +1085,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 410497,
-      "endMs": 415697,
+      "id": 73,
+      "startMs": 410480,
+      "endMs": 415700,
       "en": "video say that while wind and solar are nice, we need nothing less than a fundamental transition",
       "zh": "视频不是说过，风能和太阳能虽好，我们却需要一场彻底转型吗？那场转型涉及",
       "note": "nothing less than 强调必要转型的程度，不是简单的数量比较；下一条补出所涉对象。",
@@ -1400,9 +1100,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 415697,
-      "endMs": 421137,
+      "id": 74,
+      "startMs": 415700,
+      "endMs": 421120,
       "en": "of our global industrial system? Yes, but luckily the shift goes beyond just the energy",
       "zh": "全球工业体系。没错，不过好在这场变化不止发生在能源",
       "note": "go beyond 后接原本以为是边界的范围；sector 在下一条补全 the energy sector。",
@@ -1415,9 +1115,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 421137,
-      "endMs": 425857,
+      "id": 75,
+      "startMs": 421120,
+      "endMs": 425900,
       "en": "sector. Throughout the economy, people are working on improving current technology to",
       "zh": "行业。整个经济体系里，都有人在改进现有技术，以",
       "note": "throughout 强调分布广，不表示每个行业中的每家企业都采取了同样措施。",
@@ -1430,9 +1130,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 425857,
-      "endMs": 432097,
+      "id": 76,
+      "startMs": 425900,
+      "endMs": 432020,
       "en": "lower emissions. We're rapidly replacing old incandescent light bulbs with LEDs that are",
       "zh": "减少排放。我们正在快速把老式白炽灯换成 LED 灯，后者的",
       "note": "replace A with B 是用 B 替换 A；incandescent 指靠加热灯丝发光。",
@@ -1445,9 +1145,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 432097,
-      "endMs": 438337,
+      "id": 77,
+      "startMs": 432020,
+      "endMs": 438300,
       "en": "ten times more efficient. In 2020, about seven out of ten new cars in Norway were electric",
       "zh": "效率约为白炽灯的十倍。2020 年，挪威每十辆新登记汽车中约有七辆是纯电动",
       "note": "out of 表示分母；此处讲的是节目引用的 2020 年挪威新车登记构成，不是全国在用车辆占比。",
@@ -1460,9 +1160,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 438337,
-      "endMs": 444898,
+      "id": 78,
+      "startMs": 438300,
+      "endMs": 444900,
       "en": "or hybrid. In 2021, it was already eight out of ten. And the list goes on from electric",
       "zh": "或混合动力汽车。到 2021 年，已是每十辆八辆。类似例子还有从电力",
       "note": "这里没有明列完整清单，强调还可以继续举例；八成同样指当年挪威新登记新车中两类合计的比例。",
@@ -1475,9 +1175,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 444898,
-      "endMs": 449138,
+      "id": 79,
+      "startMs": 444900,
+      "endMs": 449160,
       "en": "heating and better insulation to ships traveling at half speed to save fuel.",
       "zh": "供暖、更好的保温，到船舶减半速航行以节省燃料。",
       "note": "insulation 指减慢热量传递的隔热保温；from … to … 展示例子横跨不同部门，不是各船都要采取同一种速度。",
@@ -1490,12 +1190,12 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 449937,
-      "endMs": 453298,
-      "en": "Wherever you look, you find scientists, engineers and entrepreneurs",
-      "zh": "放眼各处，你都会看到科学家、工程师和创业者",
-      "note": "wherever 带“无论在哪儿”的让步含义；这里是修辞性地强调行动分布很广。",
+      "id": 80,
+      "startMs": 450080,
+      "endMs": 455720,
+      "en": "Wherever you look, you find scientists, engineers and entrepreneurs trying to solve some aspect of climate change.",
+      "zh": "放眼各处，你都会看到科学家、工程师和创业者在努力解决气候变化某一方面的问题。",
+      "note": "wherever 带“无论在哪儿”的让步含义；这里是修辞性地强调行动分布很广。 some aspect of 表示众多方面中的某一面；trying to 强调努力过程，非保证问题已解决。",
       "vocabs": [
         {
           "word": "Wherever you look",
@@ -1505,27 +1205,12 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 453298,
-      "endMs": 455618,
-      "en": "trying to solve some aspect of climate change.",
-      "zh": "在努力解决气候变化某一方面的问题。",
-      "note": "some aspect of 表示众多方面中的某一面；trying to 强调努力过程，非保证问题已解决。",
-      "vocabs": [
-        {
-          "word": "some aspect of climate change",
-          "meaning": "气候变化的某个方面",
-          "example": "Each chapter examines some aspect of climate change."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 456618,
-      "endMs": 460618,
-      "en": "Enormous amounts of human ingenuity are being brought to bear on this problem,",
-      "zh": "人们正把大量的智慧和创造力投入这一问题，",
-      "note": "bring something to bear on a problem 指把资源或能力用在问题上；are being 加过去分词表示正在发生的被动动作。",
+      "id": 81,
+      "startMs": 456480,
+      "endMs": 464920,
+      "en": "Enormous amounts of human ingenuity are being brought to bear on this problem, with more and more people deciding to prioritize preventing rapid climate change.",
+      "zh": "人们正把大量的智慧和创造力投入这一问题，越来越多人决定把遏制气候快速变化放在优先位置。",
+      "note": "bring something to bear on a problem 指把资源或能力用在问题上；are being 加过去分词表示正在发生的被动动作。 prioritize 后可直接接动名词短语，表示把某事项排在更优先的位置。",
       "vocabs": [
         {
           "word": "being brought to bear on this problem",
@@ -1535,27 +1220,12 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 460618,
-      "endMs": 465618,
-      "en": "with more and more people deciding to prioritize preventing rapid climate change.",
-      "zh": "越来越多人决定把遏制气候快速变化放在优先位置。",
-      "note": "prioritize 后可直接接动名词短语，表示把某事项排在更优先的位置。",
-      "vocabs": [
-        {
-          "word": "prioritize preventing rapid climate change",
-          "meaning": "优先遏制气候快速变化",
-          "example": "The speakers agree that the plan should prioritize preventing rapid climate change."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 465618,
-      "endMs": 470618,
-      "en": "Solutions for low-carbon production of cement, electronics and steel,",
-      "zh": "水泥、电子产品和钢铁的低碳生产方案，",
-      "note": "low-carbon 是带连字符的定语，表示生产环节排放相对较低，并不自动等于零排放。",
+      "id": 82,
+      "startMs": 465980,
+      "endMs": 474100,
+      "en": "Solutions for low-carbon production of cement, electronics and steel, and innovations like artificial meat and carbon capture are in the works.",
+      "zh": "水泥、电子产品和钢铁的低碳生产方案，以及人造肉、碳捕集之类的创新，都在研发之中。",
+      "note": "low-carbon 是带连字符的定语，表示生产环节排放相对较低，并不自动等于零排放。 in the works 是口语习语，表示已经在推进，未必已经成熟或上市。",
       "vocabs": [
         {
           "word": "low-carbon production",
@@ -1565,24 +1235,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 470618,
-      "endMs": 474618,
-      "en": "and innovations like artificial meat and carbon capture are in the works.",
-      "zh": "以及人造肉、碳捕集之类的创新，都在研发之中。",
-      "note": "in the works 是口语习语，表示已经在推进，未必已经成熟或上市。",
-      "vocabs": [
-        {
-          "word": "in the works",
-          "meaning": "正在开发或筹备中",
-          "example": "A new edition of the guide is in the works."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 474618,
-      "endMs": 479618,
+      "id": 83,
+      "startMs": 474880,
+      "endMs": 479220,
       "en": "The more of these technologies we deploy, the cheaper new and better technology gets.",
       "zh": "这些技术部署得越多，更新、更好的技术就越便宜。",
       "note": "the more 与后面的 the cheaper 构成“越……越……”；deploy 指投入使用，片中概括的是一种可能的规模效应。",
@@ -1595,9 +1250,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 479618,
-      "endMs": 483618,
+      "id": 84,
+      "startMs": 479560,
+      "endMs": 483100,
       "en": "The cheaper they get, the more people use them, and so on.",
       "zh": "技术越便宜，用的人就越多，如此循环。",
       "note": "and so on 可省略后续重复模式；这里承接降成本与普及之间的正向循环。",
@@ -1610,9 +1265,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 483618,
-      "endMs": 485618,
+      "id": 85,
+      "startMs": 483360,
+      "endMs": 484920,
       "en": "We can see the impact already.",
       "zh": "我们已经能看到影响。",
       "note": "already 指预计较晚出现的效果已经显现；紧接着列的是 2022 年影片选用的数据例子。",
@@ -1625,9 +1280,9 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 485618,
-      "endMs": 489618,
+      "id": 86,
+      "startMs": 485480,
+      "endMs": 489360,
       "en": "The domestic CO2 output of rich countries is falling without a major recession.",
       "zh": "按 2022 年片中的比较，一些富裕国家没有经历大幅经济衰退，境内二氧化碳排放却在下降。",
       "note": "domestic output 此处按境内或领土口径计，不等于将进口商品的隐含排放计入的消费口径，也不是所有富裕国家或排放类别。",
@@ -1640,9 +1295,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 489618,
-      "endMs": 494618,
+      "id": 87,
+      "startMs": 489700,
+      "endMs": 494320,
       "en": "Since the year 2000, the EU as a whole shows a 21% decrease,",
       "zh": "从 2000 年算起，片中统计的欧盟整体排放下降 21%，",
       "note": "since 提供起点，统计终点要按 2022 年原片所用数据理解，不随观看时间延长。",
@@ -1655,9 +1310,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 494618,
-      "endMs": 499618,
+      "id": 88,
+      "startMs": 494680,
+      "endMs": 499820,
       "en": "Italy 28%, the UK 35%, Denmark 43%.",
       "zh": "意大利下降 28%，英国下降 35%，丹麦下降 43%。",
       "note": "列举中省略 decrease 和动词；百分比沿用上条的境内二氧化碳比较口径和影片取值。",
@@ -1670,9 +1325,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 499618,
-      "endMs": 505618,
+      "id": 89,
+      "startMs": 499820,
+      "endMs": 504720,
       "en": "But the best news may be that emissions are no longer necessarily coupled with the economic growth.",
       "zh": "不过，最好的消息也许是，经济增长未必再伴随排放增长。",
       "note": "no longer necessarily 并未把关系全盘否定；这里说经济和排放可能脱钩，不是各地各类排放都已脱钩。",
@@ -1685,9 +1340,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 505618,
-      "endMs": 508618,
+      "id": 90,
+      "startMs": 505340,
+      "endMs": 508260,
       "en": "In the past, this was an inconvenient truth.",
       "zh": "过去，这是个令人不安的事实。",
       "note": "inconvenient 这里不是普通的“不方便”，而是某事实不符合人们希望或让决策更难。",
@@ -1700,12 +1355,12 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 508618,
-      "endMs": 510618,
-      "en": "To get richer, you had to emit more,",
-      "zh": "要变富，就得排放更多。",
-      "note": "had to 说的是旁白眼中的过去发展约束；emit 在上下文中省略了温室气体或二氧化碳作宾语。",
+      "id": 91,
+      "startMs": 508580,
+      "endMs": 513880,
+      "en": "To get richer, you had to emit more, which led to fierce arguments between developing and developed countries",
+      "zh": "要变富，就得排放更多。这令发展中国家与发达国家之间爆发激烈争论，",
+      "note": "had to 说的是旁白眼中的过去发展约束；emit 在上下文中省略了温室气体或二氧化碳作宾语。 lead to 后接结果；fierce 在这里表示争论的激烈程度。",
       "vocabs": [
         {
           "word": "you had to emit more",
@@ -1715,24 +1370,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 510618,
-      "endMs": 513618,
-      "en": "which led to fierce arguments between developing and developed countries",
-      "zh": "这令发展中国家与发达国家之间爆发激烈争论，",
-      "note": "lead to 后接结果；fierce 在这里表示争论的激烈程度。",
-      "vocabs": [
-        {
-          "word": "led to fierce arguments",
-          "meaning": "引发激烈争论",
-          "example": "The revised schedule led to fierce arguments in the committee."
-        }
-      ]
-    },
-    {
-      "id": 116,
-      "startMs": 513618,
-      "endMs": 517618,
+      "id": 92,
+      "startMs": 513880,
+      "endMs": 517920,
       "en": "about the fairness of reducing emissions while their populations were still poor.",
       "zh": "争论的是：在本国居民仍然贫困的情况下，要求减排是否公平。",
       "note": "the fairness of 后接动名词短语；while 表示两个条件在同一时期并存。",
@@ -1745,9 +1385,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 517618,
-      "endMs": 522618,
+      "id": 93,
+      "startMs": 517920,
+      "endMs": 523200,
       "en": "But in the last decade we've seen that it is possible to increase prosperity without increasing emissions.",
       "zh": "但在影片所说的此前十年里，我们看到，繁荣程度有可能提高，而排放并不增加。",
       "note": "without 后接动名词，说明某事可以在不伴随另一结果的情况下发生；此前十年指 2022 年影片所述时段。",
@@ -1760,9 +1400,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 522618,
-      "endMs": 528618,
+      "id": 94,
+      "startMs": 523800,
+      "endMs": 529360,
       "en": "Emissions in the Czech Republic dropped 13% while their GDP grew by 27%.",
       "zh": "按这份比较，捷克排放下降了 13%，GDP 却增长了 27%。",
       "note": "drop 后可直接接下降幅度；这里的百分比是 2022 年影片对所选年份和口径的比较。",
@@ -1775,9 +1415,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 528618,
-      "endMs": 535618,
+      "id": 95,
+      "startMs": 529360,
+      "endMs": 536340,
       "en": "France reduced their CO2 emissions by 14% while increasing GDP by 15%.",
       "zh": "法国二氧化碳排放减少了 14%，GDP 则增长了 15%。",
       "note": "while 加分词说明两项变化并行，因为主语相同而省略主语；GDP 和排放不是同一个指标。",
@@ -1790,9 +1430,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 535618,
-      "endMs": 540618,
+      "id": 96,
+      "startMs": 536340,
+      "endMs": 540300,
       "en": "Romania saw an 8% decrease and 35% growth.",
       "zh": "罗马尼亚的排放下降 8%，GDP 增长 35%。",
       "note": "数字分别修饰 decrease 和 growth，依上下文恢复指标；这两项都是原片比较值。",
@@ -1805,9 +1445,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 540618,
-      "endMs": 549618,
+      "id": 97,
+      "startMs": 540720,
+      "endMs": 549600,
       "en": "And even the largest economy on Earth, the USA, decreased emissions by 4% while growing their GDP by 26%.",
       "zh": "就连全球最大经济体美国，在这份比较中也做到排放下降 4%，GDP 增长 26%。",
       "note": "grow 用作及物动词时可谈经济增长；此处 26% 是影片针对所选区间引用的数据，不是当前增幅。",
@@ -1820,12 +1460,12 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 549618,
-      "endMs": 551618,
-      "en": "Some of you may call this a numbers trick,",
-      "zh": "你们可能会说，这是数字游戏：",
-      "note": "trick 此处暗示数字表面亮眼却可能掩盖口径问题；后文解释这一质疑。",
+      "id": 98,
+      "startMs": 549600,
+      "endMs": 558180,
+      "en": "Some of you may call this a numbers trick, that rich countries are just exporting emissions to poorer nations by moving the dirty parts of their economies like manufacturing.",
+      "zh": "你们可能会说，这是数字游戏：富裕国家只是把制造业这类高排放环节迁出去，把排放转嫁给了较贫穷的国家。",
+      "note": "trick 此处暗示数字表面亮眼却可能掩盖口径问题；后文解释这一质疑。 exporting emissions 并非字面运送排放物，而是生产活动转移使排放计在别处；原片把这作为一种质疑。",
       "vocabs": [
         {
           "word": "a numbers trick",
@@ -1835,24 +1475,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 551618,
-      "endMs": 558618,
-      "en": "that rich countries are just exporting emissions to poorer nations by moving the dirty parts of their economies like manufacturing.",
-      "zh": "富裕国家只是把制造业这类高排放环节迁出去，把排放转嫁给了较贫穷的国家。",
-      "note": "exporting emissions 并非字面运送排放物，而是生产活动转移使排放计在别处；原片把这作为一种质疑。",
-      "vocabs": [
-        {
-          "word": "exporting emissions to poorer nations",
-          "meaning": "把排放转嫁到较贫穷的国家",
-          "example": "The students examined whether shifting production amounts to exporting emissions to poorer nations."
-        }
-      ]
-    },
-    {
-      "id": 124,
-      "startMs": 558618,
-      "endMs": 563618,
+      "id": 99,
+      "startMs": 558880,
+      "endMs": 563260,
       "en": "But even when we account for all of our imported goods, the numbers still look positive.",
       "zh": "但按原片引用的比较，即使把进口商品对应的排放也算进来，数据仍呈现积极趋势。",
       "note": "account for 在这里是纳入计算；这转向消费口径，结果取决于进口隐含排放估算和原片所选数据。",
@@ -1865,9 +1490,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 563618,
-      "endMs": 569618,
+      "id": 100,
+      "startMs": 563760,
+      "endMs": 569480,
       "en": "It's no longer a matter of having to choose between prosperity and the climate, as it seemed to be a decade ago.",
       "zh": "我们不必像影片所说的十年前那样，似乎只能在经济繁荣和应对气候变化之间二选一。",
       "note": "choose between A and B 表示二选一；the climate 这里简指气候保护，句子表达影片的论点。",
@@ -1880,12 +1505,12 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 569618,
-      "endMs": 576618,
-      "en": "Developing countries will profit from that because as rich countries pay for the expensive development of green technologies,",
-      "zh": "按旁白的设想，发展中国家能从中受益：富裕国家支付了绿色技术高昂的研发成本，",
-      "note": "profit from 可指一般受益，不局限于赚取利润；will 在这里属于作者对可能发展路径的判断。",
+      "id": 101,
+      "startMs": 570200,
+      "endMs": 578360,
+      "en": "Developing countries will profit from that because as rich countries pay for the expensive development of green technologies, they can adopt them more cheaply.",
+      "zh": "按旁白的设想，发展中国家能从中受益：富裕国家支付了绿色技术高昂的研发成本，发展中国家就能以更低的成本采用这些技术。",
+      "note": "profit from 可指一般受益，不局限于赚取利润；will 在这里属于作者对可能发展路径的判断。 adopt 是采纳、开始使用，them 回指绿色技术；这是设想中的扩散路径，不保证各国成本相同。",
       "vocabs": [
         {
           "word": "profit from that",
@@ -1895,24 +1520,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 576618,
-      "endMs": 578618,
-      "en": "they can adopt them more cheaply.",
-      "zh": "发展中国家就能以更低的成本采用这些技术。",
-      "note": "adopt 是采纳、开始使用，them 回指绿色技术；这是设想中的扩散路径，不保证各国成本相同。",
-      "vocabs": [
-        {
-          "word": "adopt them more cheaply",
-          "meaning": "以更低成本采用它们",
-          "example": "Once the tools are widely available, smaller schools may adopt them more cheaply."
-        }
-      ]
-    },
-    {
-      "id": 128,
-      "startMs": 578618,
-      "endMs": 582618,
+      "id": 102,
+      "startMs": 578880,
+      "endMs": 582380,
       "en": "They can skip most of the high emission phase that today's rich countries went through.",
       "zh": "它们或许能跨过当今富裕国家曾经历的大部分高排放阶段。",
       "note": "skip 强调绕过某些阶段；这里是作者设想的可能性，不是所有经济体都能照搬的路径。",
@@ -1925,9 +1535,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 582618,
-      "endMs": 588618,
+      "id": 103,
+      "startMs": 582760,
+      "endMs": 587520,
       "en": "We are at the point where not decarbonizing is a bad business decision.",
       "zh": "旁白认为，到了这个阶段，不去做脱碳转型反而是个糟糕的商业决定。",
       "note": "bad 是旁白基于趋势作出的价值判断，这里不是针对某家公司、市场或投资的建议。",
@@ -1940,9 +1550,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 588618,
-      "endMs": 592618,
+      "id": 104,
+      "startMs": 588220,
+      "endMs": 591920,
       "en": "And we haven't even really talked about solutions like carbon capture.",
       "zh": "而且，像碳捕集这样的解决方案，我们甚至还没怎么谈到。",
       "note": "carbon capture 是宽泛用语；要区分在电厂等排放源截获二氧化碳，与直接从空气移除二氧化碳。",
@@ -1955,9 +1565,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 592618,
-      "endMs": 594618,
+      "id": 105,
+      "startMs": 592780,
+      "endMs": 594640,
       "en": "In 2000 it didn't really exist.",
       "zh": "旁白的意思是，2000 年时，直接从空气中去除二氧化碳还谈不上实际应用。",
       "note": "really 在这里缓和字面否定。应结合下一句理解为直接空气移除的商业可用性，不是说 2000 年之前从未有点源碳捕集。",
@@ -1970,9 +1580,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 594618,
-      "endMs": 601618,
+      "id": 106,
+      "startMs": 595280,
+      "endMs": 601940,
       "en": "In 2022 that technology does exist and costs around $600 to remove one ton of CO2 from the atmosphere.",
       "zh": "按片中 2022 年的说法，从大气中去除一吨二氧化碳的技术已有应用，成本约为 600 美元。",
       "note": "from the atmosphere 明确是直接空气移除。约 600 美元是 2022 年原片引用的估算，不是点源捕集成本、统一定价或现时报价。",
@@ -1985,12 +1595,12 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 601618,
-      "endMs": 605618,
-      "en": "As investment pours in and the technology matures and begins to scale,",
-      "zh": "随着投资流入、技术成熟并开始扩大规模，",
-      "note": "scale 作动词指扩大使用或生产规模；as 引出后续成本下降预测的条件。",
+      "id": 107,
+      "startMs": 602460,
+      "endMs": 609900,
+      "en": "As investment pours in and the technology matures and begins to scale, it's likely that these costs will plummet over the next few decades.",
+      "zh": "随着投资流入、技术成熟并开始扩大规模，这些成本在未来几十年里很可能大幅下降。",
+      "note": "scale 作动词指扩大使用或生产规模；as 引出后续成本下降预测的条件。 plummet 指骤降；原句有 it's likely，故仍是 2022 年原片的有条件预测，不能当现时事实。",
       "vocabs": [
         {
           "word": "the technology matures and begins to scale",
@@ -2000,27 +1610,12 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 605618,
-      "endMs": 609618,
-      "en": "it's likely that these costs will plummet over the next few decades.",
-      "zh": "这些成本在未来几十年里很可能大幅下降。",
-      "note": "plummet 指骤降；原句有 it's likely，故仍是 2022 年原片的有条件预测，不能当现时事实。",
-      "vocabs": [
-        {
-          "word": "these costs will plummet",
-          "meaning": "这些成本将大幅下降",
-          "example": "The business plan assumes these costs will plummet, but the reviewers requested evidence."
-        }
-      ]
-    },
-    {
-      "id": 135,
-      "startMs": 609618,
-      "endMs": 611618,
-      "en": "So everything's...",
-      "zh": "那么，一切都……",
-      "note": "everything's 是 everything is 的缩写；So 引入前文推论，此处故意在下条前截断，不预先补全意思。",
+      "id": 108,
+      "startMs": 610580,
+      "endMs": 612300,
+      "en": "So everything's fine then?",
+      "zh": "那么，一切都没事了，对吧？",
+      "note": "everything’s 是 everything is 的缩写，整句用反问把话题转向仍需解决的问题。",
       "vocabs": [
         {
           "word": "So everything's",
@@ -2030,11 +1625,11 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 611618,
-      "endMs": 617297,
-      "en": "Fine then. Well, let's not get carried away. All of these processes are great, but not nearly fast",
-      "zh": "没事了，对吧？先别太兴奋。这些进展都很好，但速度远远不",
+      "id": 109,
+      "startMs": 613020,
+      "endMs": 617360,
+      "en": "Well, let's not get carried away. All of these processes are great, but not nearly fast",
+      "zh": "先别太兴奋。这些进展都很好，但速度远远不",
       "note": "get carried away 指一时兴奋过头；开头接上一条的反问。",
       "vocabs": [
         {
@@ -2045,9 +1640,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 617297,
-      "endMs": 622738,
+      "id": 110,
+      "startMs": 617360,
+      "endMs": 622440,
       "en": "enough. We're still doing way too little and technology will not magically solve everything.",
       "zh": "够。我们做的仍然太少，技术也不会神奇地解决所有问题。",
       "note": "way 是口语加强语，修饰 too little。",
@@ -2060,9 +1655,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 622738,
-      "endMs": 627778,
+      "id": 111,
+      "startMs": 622640,
+      "endMs": 627720,
       "en": "We need to use fewer resources and use them longer, design consumer goods that are repairable",
       "zh": "我们需要少用资源、用得更久，也要把消费品设计得可维修、",
       "note": "通常指个人或家庭购买使用的商品。",
@@ -2075,9 +1670,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 627778,
-      "endMs": 633378,
+      "id": 112,
+      "startMs": 627720,
+      "endMs": 633080,
       "en": "and durable, and decrease our energy requirements. We need much better infrastructure,",
       "zh": "耐用，并减少能源需求。基础设施也需要大幅改善，",
       "note": "requirements 指运行所需的条件或资源。",
@@ -2090,9 +1685,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 633378,
-      "endMs": 638258,
+      "id": 113,
+      "startMs": 633520,
+      "endMs": 638200,
       "en": "agriculture and cities. It will still be hard work, especially to get the right policies",
       "zh": "农业和城市也一样。这仍需艰苦努力，尤其要让合适的政策",
       "note": "work 在这里不可数；尤其强调推动政策的过程。",
@@ -2105,9 +1700,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 638258,
-      "endMs": 643618,
+      "id": 114,
+      "startMs": 638200,
+      "endMs": 643560,
       "en": "passed and enacted. But for the first time ever, there are a few trend lines pointing",
       "zh": "获通过并落实。不过，按原片的说法，这一次终于有一些趋势",
       "note": "get 后接宾语和过去分词，表示促成政策通过和生效。",
@@ -2120,9 +1715,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 643618,
-      "endMs": 649218,
+      "id": 115,
+      "startMs": 643560,
+      "endMs": 649200,
       "en": "solidly in the right direction. And now imagine if all of this was achieved without proper",
       "zh": "明显朝正确的方向走。试想，如果这些成果是在缺少适当的",
       "note": "用方向比喻进展；这里是旁白对趋势的评价。",
@@ -2135,9 +1730,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 649218,
-      "endMs": 654818,
+      "id": 116,
+      "startMs": 649200,
+      "endMs": 654720,
       "en": "financial and political support, and despite fossil fuel lobbying, just think what humanity",
       "zh": "资金和政治支持、还面对化石燃料行业游说的情况下实现的，想想人类",
       "note": "despite 引出不利条件；这是创作者对当时政策环境的概括。",
@@ -2150,9 +1745,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 654818,
-      "endMs": 659858,
+      "id": 117,
+      "startMs": 654720,
+      "endMs": 659420,
       "en": "can do when climate change finally gets the political attention and funding it needs.",
       "zh": "在气候变化真正得到所需的政治关注与资金之后，又能做到什么。",
       "note": "attention 在这里指决策者的关注；整句承接上文的假设。",
@@ -2165,12 +1760,12 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 659858,
-      "endMs": 664818,
-      "en": "So is it okay to feel hopeful again? The situation is still dire and serious,",
-      "zh": "那么，我们可以重新抱有希望了吗？形势依然严峻，",
-      "note": "hopeful 和 hopeless 相对；again 表示重拾此前减弱的希望。",
+      "id": 118,
+      "startMs": 659680,
+      "endMs": 667620,
+      "en": "So is it okay to feel hopeful again? The situation is still dire and serious, so what's the point of focusing on this side of the story?",
+      "zh": "那么，我们可以重新抱有希望了吗？形势依然严峻，关注事情的这一面又有什么意义？",
+      "note": "hopeful 和 hopeless 相对；again 表示重拾此前减弱的希望。 常接动名词，询问做某事的理由或价值。",
       "vocabs": [
         {
           "word": "feel hopeful again",
@@ -2180,24 +1775,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 664818,
-      "endMs": 667618,
-      "en": "so what's the point of focusing on this side of the story?",
-      "zh": "关注事情的这一面又有什么意义？",
-      "note": "常接动名词，询问做某事的理由或价值。",
-      "vocabs": [
-        {
-          "word": "what's the point of",
-          "meaning": "……有什么意义",
-          "example": "What's the point of printing a map nobody can read?"
-        }
-      ]
-    },
-    {
-      "id": 147,
-      "startMs": 669858,
-      "endMs": 675938,
+      "id": 119,
+      "startMs": 670040,
+      "endMs": 676000,
       "en": "The trap of hopelessness. Climate change can feel overwhelming and make your future seem bleak.",
       "zh": "绝望的陷阱。气候变化可能让人觉得难以承受，仿佛未来一片灰暗。",
       "note": "make 加宾语和动词原形；seem 说的是感受，并非预言。",
@@ -2210,9 +1790,9 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 676658,
-      "endMs": 681458,
+      "id": 120,
+      "startMs": 676860,
+      "endMs": 681120,
       "en": "The sadness and hopelessness that many people feel is real and very destructive,",
       "zh": "许多人感到悲伤和绝望，这种感受是真实的，也可能产生很大的负面影响，",
       "note": "两个抽象名词并列；这是影片对感受及后果的描述。",
@@ -2225,9 +1805,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 681458,
-      "endMs": 686258,
+      "id": 121,
+      "startMs": 681120,
+      "endMs": 685960,
       "en": "because it causes apathy. Apathy that is only serving the fossil fuel industry,",
       "zh": "因为它可能让人不再关心、不再行动。旁白批评说，这种冷漠只会让化石燃料行业",
       "note": "serve 在这里表示让某方获益；这是作者的批评，不是对所有人的动机判断。",
@@ -2240,9 +1820,9 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 686258,
-      "endMs": 692178,
+      "id": 122,
+      "startMs": 685960,
+      "endMs": 692240,
       "en": "that is still delaying change however it can. In a sense, they have weaponized hopelessness.",
       "zh": "受益，因为该行业仍在尽可能拖延变革。用旁白的比喻说，他们把绝望当成了工具。",
       "note": "weaponized 在此纯属修辞，指利用情绪阻碍行动，不涉及实际武器。",
@@ -2255,9 +1835,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 692977,
-      "endMs": 697137,
+      "id": 123,
+      "startMs": 692620,
+      "endMs": 697620,
       "en": "We are now in phase four in the public debate about rapid climate change action.",
       "zh": "在作者划分的框架里，有关迅速应对气候变化的公共讨论已进入第四阶段。",
       "note": "phase four 是影片归纳的阶段，不是公认的统一划分。",
@@ -2270,9 +1850,9 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 697858,
-      "endMs": 703858,
+      "id": 124,
+      "startMs": 698000,
+      "endMs": 703600,
       "en": "Phase one was, climate change is not real. Phase two was, climate change is real,",
       "zh": "第一阶段的说法是：“气候变化并不真实。”第二阶段的说法是：“气候变化确实存在，",
       "note": "was 引出作者总结的旧说法；这些引号里的说法并非影片在此主张。",
@@ -2285,9 +1865,9 @@
       ]
     },
     {
-      "id": 153,
-      "startMs": 703858,
-      "endMs": 708898,
+      "id": 125,
+      "startMs": 704000,
+      "endMs": 708700,
       "en": "but not caused by humans. Phase three was, climate change may be caused by humans,",
       "zh": "但不是人类造成的。”第三阶段则是：“气候变化也许是人类造成的，",
       "note": "过去分词构成被动；本句列举的是作者归纳的论调。",
@@ -2300,9 +1880,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 708898,
-      "endMs": 714337,
+      "id": 126,
+      "startMs": 709180,
+      "endMs": 713860,
       "en": "but it's not that bad. Phase four is, climate change is no longer avoidable.",
       "zh": "但没那么严重。”第四阶段的说法是：“气候变化已经无法避免，",
       "note": "no longer 表示此前的状态已改变；这是旁白转述的第四种论调。",
@@ -2315,9 +1895,9 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 714337,
-      "endMs": 716818,
+      "id": 127,
+      "startMs": 714480,
+      "endMs": 716880,
       "en": "We are doomed, and it doesn't matter what we do.",
       "zh": "我们完了，不管做什么都没用。”",
       "note": "what 引导让步意味的内容；这是被旁白质疑的绝望论调。",
@@ -2330,9 +1910,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 717697,
-      "endMs": 722258,
+      "id": 128,
+      "startMs": 717440,
+      "endMs": 721880,
       "en": "If we want the world to change, we first need to believe that change is possible,",
       "zh": "如果想改变世界，首先要相信改变是可能的，",
       "note": "believe 后接 that 从句，表达信念而不是保证。",
@@ -2345,9 +1925,9 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 722258,
-      "endMs": 727378,
+      "id": 129,
+      "startMs": 722420,
+      "endMs": 727440,
       "en": "and we have an abundance of evidence that it is. Changes to our industrial system are gaining",
       "zh": "而已有大量证据表明，情况可以改变。工业体系的变革正逐渐积累",
       "note": "an abundance of 表示数量丰富；下一条补完 gaining momentum。",
@@ -2360,9 +1940,9 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 727378,
-      "endMs": 732337,
+      "id": 130,
+      "startMs": 727440,
+      "endMs": 732380,
       "en": "momentum. Technology gets better and cheaper. Climate change has become a key issue in most",
       "zh": "势头。技术越来越好，也越来越便宜。按原片当时的说法，气候变化已成为多数",
       "note": "key 用作形容词表示重要；这里是影片对 2022 年前后形势的概括。",
@@ -2375,9 +1955,9 @@
       ]
     },
     {
-      "id": 159,
-      "startMs": 732337,
-      "endMs": 736658,
+      "id": 131,
+      "startMs": 732380,
+      "endMs": 736520,
       "en": "free elections. As more and more younger people move into influential positions,",
       "zh": "自由选举中的关键议题。随着越来越多年轻人进入有影响力的岗位，",
       "note": "influential 指能影响决定或讨论，不必然是最高职位。",
@@ -2390,9 +1970,9 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 736658,
-      "endMs": 743057,
+      "id": 132,
+      "startMs": 736840,
+      "endMs": 743080,
       "en": "they prioritize climate change and work on new solutions. In 2022, most governments not only",
       "zh": "按旁白的观察，他们更优先考虑气候问题，也在寻找新解法。影片称，2022 年，多数政府不仅",
       "note": "prioritize 表示把某问题放在更重要的位置；此处转述原片的时点判断。",
@@ -2405,9 +1985,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 743057,
-      "endMs": 748738,
+      "id": 133,
+      "startMs": 743080,
+      "endMs": 748760,
       "en": "acknowledge it, but set their own net zero goals in democratic and autocratic countries.",
       "zh": "承认这个问题，也设立了自己的净零目标，民主国家和威权国家都有。",
       "note": "set goals 是设立目标；承诺不等于已经减排或达到净零。",
@@ -2420,9 +2000,9 @@
       ]
     },
     {
-      "id": 162,
-      "startMs": 749458,
-      "endMs": 754497,
+      "id": 134,
+      "startMs": 749280,
+      "endMs": 753980,
       "en": "The results of years of fighting a steep uphill battle are now clearly visible.",
       "zh": "按旁白的说法，多年来艰难努力的成果，现在已经看得见。",
       "note": "用陡坡和战斗比喻长期困难；now 指原片的叙述时点。",
@@ -2435,9 +2015,9 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 754497,
-      "endMs": 759458,
+      "id": 135,
+      "startMs": 753980,
+      "endMs": 759440,
       "en": "The pressure needs to keep increasing to make sure that the promises made today are actually",
       "zh": "旁白认为，压力还得持续增加，才能确保今天作出的承诺真正",
       "note": "过去分词短语 made today 修饰 promises；today 以影片为参照。",
@@ -2450,12 +2030,12 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 759458,
-      "endMs": 764898,
-      "en": "kept. Climate doomerism is the equivalent of giving up, even though you can still",
-      "zh": "得到兑现。气候末日论就等于放弃，尽管人们仍能够",
-      "note": "equivalent of 表示在效果或意义上相同；这是作者对末日论的评价。",
+      "id": 136,
+      "startMs": 759440,
+      "endMs": 766600,
+      "en": "kept. Climate doomerism is the equivalent of giving up, even though you can still prevent not just the worst case,",
+      "zh": "得到兑现。气候末日论就等于放弃，尽管人们仍能够避免最坏的情形，",
+      "note": "equivalent of 表示在效果或意义上相同；这是作者对末日论的评价。 not just 表示“不仅仅”，此处可能衔接后续论述；仍为旁白观点。",
       "vocabs": [
         {
           "word": "the equivalent of giving up",
@@ -2465,27 +2045,12 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 764898,
-      "endMs": 766418,
-      "en": "prevent not just the worst case,",
-      "zh": "避免最坏的情形，",
-      "note": "not just 表示“不仅仅”，此处可能衔接后续论述；仍为旁白观点。",
-      "vocabs": [
-        {
-          "word": "the worst case",
-          "meaning": "最坏的情形",
-          "example": "We planned what to do in the worst case."
-        }
-      ]
-    },
-    {
-      "id": 166,
-      "startMs": 766618,
-      "endMs": 769017,
-      "en": "but also mitigate most of the bad things,",
-      "zh": "还可以减轻大多数不利影响，",
-      "note": "mitigate 不等于彻底阻止；but also 承接上一条的 not just，把缓解影响列为另一项目标。",
+      "id": 137,
+      "startMs": 767020,
+      "endMs": 772940,
+      "en": "but also mitigate most of the bad things, make changes in time to adapt better, and prevent the poorest from suffering.",
+      "zh": "还可以减轻大多数不利影响，及时作出调整，更好地适应变化，也让最贫困的人免受苦难。",
+      "note": "mitigate 不等于彻底阻止；but also 承接上一条的 not just，把缓解影响列为另一项目标。 in time 强调来得及，不同于 on time 所说的按预定时间。 prevent A from doing 表示防止 A 发生某事；the poorest 是形容词名词化，指最贫困的人。",
       "vocabs": [
         {
           "word": "mitigate",
@@ -2495,39 +2060,9 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 769017,
-      "endMs": 771018,
-      "en": "make changes in time to adapt better,",
-      "zh": "及时作出调整，更好地适应变化，",
-      "note": "in time 强调来得及，不同于 on time 所说的按预定时间。",
-      "vocabs": [
-        {
-          "word": "in time",
-          "meaning": "及时、赶得上",
-          "example": "We changed the room booking in time to avoid a conflict."
-        }
-      ]
-    },
-    {
-      "id": 168,
-      "startMs": 771018,
-      "endMs": 773417,
-      "en": "and prevent the poorest from suffering.",
-      "zh": "也让最贫困的人免受苦难。",
-      "note": "prevent A from doing 表示防止 A 发生某事；the poorest 是形容词名词化，指最贫困的人。",
-      "vocabs": [
-        {
-          "word": "prevent the poorest from suffering",
-          "meaning": "避免最贫困的人遭受苦难",
-          "example": "The grant was designed to prevent the poorest households from losing access to heating."
-        }
-      ]
-    },
-    {
-      "id": 169,
-      "startMs": 773417,
-      "endMs": 778018,
+      "id": 138,
+      "startMs": 773400,
+      "endMs": 777480,
       "en": "That is why hopelessness and apathy are so dangerous.",
       "zh": "这就是为什么绝望和冷漠如此危险。",
       "note": "hopelessness 是看不到希望，apathy 则是缺乏关心或行动意愿；这是旁白的判断。",
@@ -2540,12 +2075,12 @@
       ]
     },
     {
-      "id": 170,
-      "startMs": 778018,
-      "endMs": 781618,
-      "en": "If the last in many ways wasted decade has shown anything,",
-      "zh": "过去十年在很多方面被白白浪费；如果这段时间说明了什么，",
-      "note": "in many ways 限定旁白的评价；整条以 If 开始，结论到下一条才说。",
+      "id": 139,
+      "startMs": 778140,
+      "endMs": 787060,
+      "en": "If the last in many ways wasted decade has shown anything, then it's that progress is being made, and that dire scenarios are just predictions,",
+      "zh": "过去十年在很多方面被白白浪费；如果这段时间说明了什么，……那就是：进展确实在发生，严峻的情景只是预测，",
+      "note": "in many ways 限定旁白的评价；整条以 If 开始，结论到下一条才说。 is being made 是现在进行时的被动语态，强调过程仍在进行。 dire 比 bad 语气强；scenario 指一种可能情景，不表示已经成为事实。",
       "vocabs": [
         {
           "word": "in many ways",
@@ -2555,39 +2090,9 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 781618,
-      "endMs": 784418,
-      "en": "then it's that progress is being made,",
-      "zh": "……那就是：进展确实在发生，",
-      "note": "is being made 是现在进行时的被动语态，强调过程仍在进行。",
-      "vocabs": [
-        {
-          "word": "progress is being made",
-          "meaning": "正在取得进展",
-          "example": "The updated schedule shows that progress is being made."
-        }
-      ]
-    },
-    {
-      "id": 172,
-      "startMs": 784418,
-      "endMs": 787218,
-      "en": "and that dire scenarios are just predictions,",
-      "zh": "严峻的情景只是预测，",
-      "note": "dire 比 bad 语气强；scenario 指一种可能情景，不表示已经成为事实。",
-      "vocabs": [
-        {
-          "word": "dire scenarios",
-          "meaning": "严峻的情景、很糟糕的可能局面",
-          "example": "The planning team considered several dire scenarios before choosing a backup site."
-        }
-      ]
-    },
-    {
-      "id": 173,
-      "startMs": 787218,
-      "endMs": 789418,
+      "id": 140,
+      "startMs": 787660,
+      "endMs": 789260,
       "en": "not our sealed fate.",
       "zh": "……并非我们注定的命运。",
       "note": "sealed 把无法更改比作封住；not 否定的是结果注定，不是否定风险本身。",
@@ -2600,12 +2105,12 @@
       ]
     },
     {
-      "id": 174,
-      "startMs": 789418,
-      "endMs": 792817,
-      "en": "As of 2022, based on current global policies,",
-      "zh": "以 2022 年为时间点，如果当时的全球政策延续，",
-      "note": "as of 标定信息时点；current 指当年的政策，不是观看时的最新状态。",
+      "id": 141,
+      "startMs": 789680,
+      "endMs": 795060,
+      "en": "As of 2022, based on current global policies, we will end up in a three degrees world.",
+      "zh": "以 2022 年为时间点，如果当时的全球政策延续，按片中的情景估算，全球可能走向约 3 摄氏度的升温。",
+      "note": "as of 标定信息时点；current 指当年的政策，不是观看时的最新状态。 end up 强调结果；three degrees 在这里说的是升温幅度，而非气温本身，且是当时政策前提下的情景。",
       "vocabs": [
         {
           "word": "as of 2022",
@@ -2615,27 +2120,12 @@
       ]
     },
     {
-      "id": 175,
-      "startMs": 792817,
-      "endMs": 795817,
-      "en": "we will end up in a three degrees world.",
-      "zh": "按片中的情景估算，全球可能走向约 3 摄氏度的升温。",
-      "note": "end up 强调结果；three degrees 在这里说的是升温幅度，而非气温本身，且是当时政策前提下的情景。",
-      "vocabs": [
-        {
-          "word": "end up",
-          "meaning": "最终落到某种处境",
-          "example": "If we miss the last train, we may end up staying near the station."
-        }
-      ]
-    },
-    {
-      "id": 176,
-      "startMs": 795817,
-      "endMs": 799218,
-      "en": "Now it's our job to yet again prove the predictions wrong,",
-      "zh": "而我们的任务，就是再一次用行动证明预测并非定局。",
-      "note": "yet 加强 again；prove the predictions wrong 在这里指改变结果，不是说所有模型都没用。",
+      "id": 142,
+      "startMs": 795740,
+      "endMs": 804380,
+      "en": "Now it's our job to yet again prove the predictions wrong, despite how serious and urgent things are, to turn that three degrees into a two degrees,",
+      "zh": "而我们的任务，就是再一次用行动证明预测并非定局。即便事态既严峻又紧迫，也要努力把大约 3 摄氏度的升温压到大约 2 摄氏度，",
+      "note": "yet 加强 again；prove the predictions wrong 在这里指改变结果，不是说所有模型都没用。 despite 后接 how 引出的程度表达，强调面临困难仍要行动。 承接 turn A into B；这里是摄氏温升情景的对比，不是气温读数、确切期限或确定结果。",
       "vocabs": [
         {
           "word": "yet again",
@@ -2645,39 +2135,9 @@
       ]
     },
     {
-      "id": 177,
-      "startMs": 799218,
-      "endMs": 801818,
-      "en": "despite how serious and urgent things are,",
-      "zh": "即便事态既严峻又紧迫，",
-      "note": "despite 后接 how 引出的程度表达，强调面临困难仍要行动。",
-      "vocabs": [
-        {
-          "word": "how serious and urgent",
-          "meaning": "多么严峻而紧迫",
-          "example": "The message made clear how serious and urgent the repairs were."
-        }
-      ]
-    },
-    {
-      "id": 178,
-      "startMs": 801818,
-      "endMs": 804618,
-      "en": "to turn that three degrees into a two degrees,",
-      "zh": "也要努力把大约 3 摄氏度的升温压到大约 2 摄氏度，",
-      "note": "承接 turn A into B；这里是摄氏温升情景的对比，不是气温读数、确切期限或确定结果。",
-      "vocabs": [
-        {
-          "word": "into a two degrees",
-          "meaning": "转为两度的情形",
-          "example": "The librarian turned a noisy corner into a quiet reading space."
-        }
-      ]
-    },
-    {
-      "id": 179,
-      "startMs": 804618,
-      "endMs": 806818,
+      "id": 143,
+      "startMs": 804380,
+      "endMs": 806480,
       "en": "and then see where we can go from there.",
       "zh": "……然后再看还能走多远。",
       "note": "where 不一定问地点；from there 把下一步发展比作继续前行。",
@@ -2690,9 +2150,9 @@
       ]
     },
     {
-      "id": 180,
-      "startMs": 806818,
-      "endMs": 809218,
+      "id": 144,
+      "startMs": 807020,
+      "endMs": 808420,
       "en": "For that, we need hope.",
       "zh": "为此，我们需要希望。",
       "note": "for that 指前面想要改变的结果；hope 在这里作不可数名词。",
@@ -2705,9 +2165,9 @@
       ]
     },
     {
-      "id": 181,
-      "startMs": 809218,
-      "endMs": 812818,
+      "id": 145,
+      "startMs": 809200,
+      "endMs": 812440,
       "en": "And we hope we gave you that today, at least a little.",
       "zh": "我们也希望今天能给你一点希望，哪怕只是一点点。",
       "note": "a little 省略了前一句已提到的 hope；at least 给出最低期望。",
@@ -2720,12 +2180,12 @@
       ]
     },
     {
-      "id": 182,
-      "startMs": 812818,
-      "endMs": 815218,
-      "en": "That you feel that things are serious,",
-      "zh": "希望你感受到事态的严峻，",
-      "note": "things 指当前局面而不是具体物品；That 引出的内容是前句希望的一部分。",
+      "id": 146,
+      "startMs": 813240,
+      "endMs": 816540,
+      "en": "That you feel that things are serious, but also that you have a future.",
+      "zh": "希望你感受到事态的严峻，……也感受到自己仍有未来。",
+      "note": "things 指当前局面而不是具体物品；That 引出的内容是前句希望的一部分。 that 和上一条的 that 构成并列：既承认严峻，也保留希望。",
       "vocabs": [
         {
           "word": "things are serious",
@@ -2735,24 +2195,9 @@
       ]
     },
     {
-      "id": 183,
-      "startMs": 815218,
-      "endMs": 817017,
-      "en": "but also that you have a future.",
-      "zh": "……也感受到自己仍有未来。",
-      "note": "that 和上一条的 that 构成并列：既承认严峻，也保留希望。",
-      "vocabs": [
-        {
-          "word": "that you have a future",
-          "meaning": "你仍然有未来",
-          "example": "A difficult week doesn't mean you've forgotten that you have a future."
-        }
-      ]
-    },
-    {
-      "id": 184,
-      "startMs": 817017,
-      "endMs": 820417,
+      "id": 147,
+      "startMs": 817300,
+      "endMs": 819960,
       "en": "That you could have kids without dooming them or the world.",
       "zh": "也希望你知道，生育并不等于让子女或世界注定走向厄运。",
       "note": "without 接动名词；doom 表示注定走向坏结果，them 指子女，这是旁白回应一种担忧。",
@@ -2765,9 +2210,9 @@
       ]
     },
     {
-      "id": 185,
-      "startMs": 820417,
-      "endMs": 823218,
+      "id": 148,
+      "startMs": 820760,
+      "endMs": 822800,
       "en": "That taking action today is worth it.",
       "zh": "希望你知道，今天采取行动是值得的。",
       "note": "动名词短语作主语；worth it 表示值得付出，而不是指定某一种行动。",
@@ -2780,12 +2225,12 @@
       ]
     },
     {
-      "id": 186,
-      "startMs": 823218,
-      "endMs": 827017,
-      "en": "And that despite powerful industries doing everything to delay it,",
-      "zh": "也希望你看到，即便按旁白的说法，有影响力的行业竭力拖延这一进程，",
-      "note": "doing 是补充描述，it 回指所谈的社会转变；这是作者的立场，不是对所有企业的定性。",
+      "id": 149,
+      "startMs": 823540,
+      "endMs": 828540,
+      "en": "And that despite powerful industries doing everything to delay it, society is changing.",
+      "zh": "也希望你看到，即便按旁白的说法，有影响力的行业竭力拖延这一进程，……社会还是在发生变化。",
+      "note": "doing 是补充描述，it 回指所谈的社会转变；这是作者的立场，不是对所有企业的定性。 现在进行时强调变化仍在发生；句子的让步条件在上一条。",
       "vocabs": [
         {
           "word": "doing everything to delay it",
@@ -2795,27 +2240,12 @@
       ]
     },
     {
-      "id": 187,
-      "startMs": 827017,
-      "endMs": 829218,
-      "en": "society is changing.",
-      "zh": "……社会还是在发生变化。",
-      "note": "现在进行时强调变化仍在发生；句子的让步条件在上一条。",
-      "vocabs": [
-        {
-          "word": "society is changing",
-          "meaning": "社会正在变化",
-          "example": "The exhibition shows how society is changing through everyday objects."
-        }
-      ]
-    },
-    {
-      "id": 188,
-      "startMs": 829218,
-      "endMs": 832618,
-      "en": "If you need a more concrete roadmap of what you can do personally,",
-      "zh": "如果你想更具体地了解个人可以怎么做，",
-      "note": "roadmap 是计划的比喻；concrete 强调具体，而非用混凝土做的地图。",
+      "id": 150,
+      "startMs": 829340,
+      "endMs": 835880,
+      "en": "If you need a more concrete roadmap of what you can do personally, we're working on a follow-up video to talk about that in greater detail.",
+      "zh": "如果你想更具体地了解个人可以怎么做，创作者说，他们当时正在制作后续视频，会更详细地谈这个问题。",
+      "note": "roadmap 是计划的比喻；concrete 强调具体，而非用混凝土做的地图。 detail 在这个惯用短语里用单数；greater 表示相较于本集讲得更细。",
       "vocabs": [
         {
           "word": "a more concrete roadmap",
@@ -2825,27 +2255,12 @@
       ]
     },
     {
-      "id": 189,
-      "startMs": 832618,
-      "endMs": 837018,
-      "en": "we're working on a follow-up video to talk about that in greater detail.",
-      "zh": "创作者说，他们当时正在制作后续视频，会更详细地谈这个问题。",
-      "note": "detail 在这个惯用短语里用单数；greater 表示相较于本集讲得更细。",
-      "vocabs": [
-        {
-          "word": "in greater detail",
-          "meaning": "更详细地",
-          "example": "The second page explains the schedule in greater detail."
-        }
-      ]
-    },
-    {
-      "id": 190,
-      "startMs": 837018,
-      "endMs": 840818,
-      "en": "Doomerism, inactivity and weaponized hopelessness",
-      "zh": "在旁白看来，认定一切无可挽回、无所作为，以及利用绝望打击行动意愿，",
-      "note": "weaponized 用作比喻，不涉及实际武器；doomerism 是认定坏结局无法避免的态度。",
+      "id": 151,
+      "startMs": 837020,
+      "endMs": 844660,
+      "en": "Doomerism, inactivity and weaponized hopelessness are the only trump cards left for the powers that don't want change.",
+      "zh": "在旁白看来，认定一切无可挽回、无所作为，以及利用绝望打击行动意愿，是阻挠改变的势力仅剩的几张王牌。",
+      "note": "weaponized 用作比喻，不涉及实际武器；doomerism 是认定坏结局无法避免的态度。 trump card 借牌戏形容有利手段，和人名无关；这是作者的修辞判断。",
       "vocabs": [
         {
           "word": "weaponized hopelessness",
@@ -2855,24 +2270,9 @@
       ]
     },
     {
-      "id": 191,
-      "startMs": 840818,
-      "endMs": 845217,
-      "en": "are the only trump cards left for the powers that don't want change.",
-      "zh": "是阻挠改变的势力仅剩的几张王牌。",
-      "note": "trump card 借牌戏形容有利手段，和人名无关；这是作者的修辞判断。",
-      "vocabs": [
-        {
-          "word": "the only trump cards left",
-          "meaning": "仅剩的几张王牌",
-          "example": "The lower price and flexible hours were the only trump cards left in the negotiation."
-        }
-      ]
-    },
-    {
-      "id": 192,
-      "startMs": 845217,
-      "endMs": 847217,
+      "id": 152,
+      "startMs": 844900,
+      "endMs": 846440,
       "en": "Don't let them win.",
       "zh": "用旁白的话说：别让他们赢。",
       "note": "let 后接宾语与不带 to 的动词；win 延续竞争比喻，是原片的呼吁。",
