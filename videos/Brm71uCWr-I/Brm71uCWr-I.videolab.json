@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5000,
+      "startMs": 860,
+      "endMs": 5240,
       "en": "Weed is a serious drug that can have devastating consequences for your life.",
       "zh": "大麻并不是无害的，它可能给生活带来严重后果。",
       "note": "weed 是大麻的口语说法；can 表示可能性，不是说每个人结局相同。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 8000,
+      "startMs": 5820,
+      "endMs": 8440,
       "en": "This is an unpopular thing to say, but it's true.",
       "zh": "这话可能不讨人喜欢，但我们认为它说的是事实。",
       "note": "unpopular 在这里指说法不易被人接受，而不是说内容仅仅冷门。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 8000,
-      "endMs": 15000,
+      "startMs": 9240,
+      "endMs": 15580,
       "en": "We don't think it should be illegal because for most people using weed isn't problematic or has only mild negative consequences.",
       "zh": "我们不觉得应该把大麻列为非法，因为在我们看来，多数使用者不会因此遇到问题，或者只会受到轻微影响。",
       "note": "mild 描述程度；是否应当合法是创作者的观点，而非法律说明。",
@@ -51,11 +51,11 @@
     },
     {
       "id": 4,
-      "startMs": 15000,
-      "endMs": 22000,
+      "startMs": 16080,
+      "endMs": 22460,
       "en": "But about 20% of people who've ever tried it develop cannabis use disorder, and some of them become severely addicted.",
       "zh": "但按影片所引估算，尝试过大麻的人里约有 20% 出现大麻使用障碍，其中一些人会形成严重依赖。",
-      "note": "这是临床概念，严重程度有别；该数字必须按原研究的样本、诊断定义和观察时段理解。",
+      "note": "这是临床概念，严重程度有别；该数字必须按原研究的样本、诊断定义和观察时段理解。 CDC 的其他调查估计约每 10 名使用者中有 3 名符合大麻使用障碍标准；与本片尝试过者的估算不可直接比较。参考：https://www.cdc.gov/cannabis/health-effects/cannabis-use-disorder.html",
       "vocabs": [
         {
           "word": "cannabis use disorder",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 22000,
-      "endMs": 28000,
+      "startMs": 22900,
+      "endMs": 28340,
       "en": "That's actually a stunning amount of people, and many who start using weed don't know what they're in for.",
       "zh": "这人数其实多得惊人，而且很多人在开始使用时，并不知道自己可能要面对什么。",
       "note": "be in for 指将要经历，多带不好应付的意味。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 29000,
-      "endMs": 34000,
+      "startMs": 28340,
+      "endMs": 34160,
       "en": "In the US, daily or near daily weed use has skyrocketed since way before legalization,",
       "zh": "在美国，从大麻合法化之前很久开始，每天或几乎每天使用大麻的人数就急剧上升了……",
       "note": "这是按使用频率分组；研究常根据受访者自报的过去 30 天使用天数来定义，不等于所有使用者。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 34000,
-      "endMs": 38000,
+      "startMs": 34160,
+      "endMs": 37460,
       "en": "and there are now more daily users of weed than drinkers of alcohol.",
       "zh": "按影片采用的数据口径，这类大麻使用者人数已超过每天或几乎每天喝酒的人。",
       "note": "比较的是两个行为在相同高频口径下的人数，不是和所有喝酒的人比较。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 38000,
-      "endMs": 41000,
+      "startMs": 37980,
+      "endMs": 40680,
       "en": "And most daily users consume very high amounts.",
       "zh": "旁白称，多数每天使用的人，用量非常高。",
       "note": "本条是影片的概括，频率和用量是不同指标；没有给出每次用量或统一界线。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 41000,
-      "endMs": 47000,
+      "startMs": 41360,
+      "endMs": 46540,
       "en": "In 2023, 1 in 15 adult Americans were suffering from some form of cannabis addiction.",
       "zh": "按片中采用的统计，2023 年约每 15 名美国成年人中，就有 1 人出现某种形式的大麻依赖问题。",
       "note": "这是用全体成年人作分母的患病比例说法，不是个人未来风险；addiction 的口语用法也不等同于统一诊断。",
@@ -142,7 +142,7 @@
     {
       "id": 10,
       "startMs": 47000,
-      "endMs": 51000,
+      "endMs": 50740,
       "en": "In England, cannabis is by far the top drug teenagers seek help for.",
       "zh": "在英格兰，青少年因药物使用寻求帮助时，涉及最多的远远是大麻。",
       "note": "限定的是寻求帮助的群体，不等于所有青少年中药物使用的比例。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 51000,
-      "endMs": 56000,
+      "startMs": 51180,
+      "endMs": 55740,
       "en": "Today, we'll ignore medical use, casual users, and people with mild problems,",
       "zh": "今天我们先不讨论医用情况、偶尔使用的人，以及遇到轻微问题的人……",
       "note": "用 people with 把人和问题区分开；这只是选题范围，不代表其他问题不重要。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 56000,
-      "endMs": 63000,
+      "startMs": 55740,
+      "endMs": 63160,
       "en": "and instead we focus on the people who have a serious addiction or are in danger of developing one, even if they're not aware of it.",
       "zh": "而是关注已有严重依赖、或可能发展成严重依赖的人，即使他们还没意识到这一点。",
       "note": "of 是介词，后接动名词；one 代指前面的严重依赖。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 63000,
-      "endMs": 72000,
+      "startMs": 63720,
+      "endMs": 72140,
       "en": "Weed is usually discussed in the context of teenagers because using any drug while your brain is melting and rebuilding itself is a bad idea.",
       "zh": "谈大麻时，人们通常会说到青少年，因为大脑还在大幅调整和发育时，使用这类物质并不是好主意。",
       "note": "melting and rebuilding 是夸张的发育比喻，不是说大脑真的熔化。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 72000,
-      "endMs": 77000,
+      "startMs": 72700,
+      "endMs": 77240,
       "en": "Instead, we'll have a frank conversation about how it affects you in your 20s and 30s.",
       "zh": "这次我们换个角度，坦率聊聊它对二三十岁的人可能有什么影响。",
       "note": "frank 强调直说、不回避；in your 20s and 30s 指年龄区间。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 77000,
-      "endMs": 81000,
+      "startMs": 77580,
+      "endMs": 81020,
       "en": "We'll combine research with our own personal experience of weed addiction.",
       "zh": "我们会结合研究，以及我们自己经历大麻依赖的感受。",
       "note": "combine A with B 并列两类素材；个人经历不能替代研究证据。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 81000,
-      "endMs": 84000,
+      "startMs": 81380,
+      "endMs": 83600,
       "en": "Unfortunately, we do have plenty of both.",
       "zh": "可惜，两样我们都有不少。",
       "note": "both 回指研究和个人经历；unfortunately 主要呼应有不少依赖经历带来的遗憾。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 84000,
-      "endMs": 91000,
+      "startMs": 83600,
+      "endMs": 91380,
       "en": "Please check out our sources, but also know this script is written by someone who used weed daily for 15 years before quitting.",
       "zh": "可以看看我们的资料来源；也请记住，写这份脚本的人曾每天使用大麻，持续了十五年，之后才停止使用。",
       "note": "before 后接动名词；十五年是创作者自述，不代表典型经历。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 91000,
-      "endMs": 94000,
+      "startMs": 92140,
+      "endMs": 94320,
       "en": "Okay, so let's get into it.",
       "zh": "好，那我们开始讲。",
       "note": "get into it 在此是转入正题的口语表达，不是字面进入。",
@@ -276,8 +276,23 @@
     },
     {
       "id": 19,
-      "startMs": 98000,
-      "endMs": 101000,
+      "startMs": 95180,
+      "endMs": 97140,
+      "en": "Becoming Addicted by Accident.",
+      "zh": "不知不觉产生依赖。",
+      "note": "章节标题；by accident 可指无意中、并非刻意发生。",
+      "vocabs": [
+        {
+          "word": "by accident",
+          "meaning": "无意中；偶然地",
+          "example": "They found the old photo by accident."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "startMs": 98120,
+      "endMs": 100820,
       "en": "Most people slip into addiction gradually and slowly.",
       "zh": "按旁白的说法，很多人在不知不觉中逐渐陷入依赖。",
       "note": "比 enter 更突出过程不易察觉；gradually 和 slowly 叠加用于强调。",
@@ -290,9 +305,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 101000,
-      "endMs": 109000,
+      "id": 21,
+      "startMs": 101420,
+      "endMs": 108960,
       "en": "They start using weed for a variety of reasons, to experiment, to cope or unwind from stress, because it's fun and easily available.",
       "zh": "人们开始使用大麻的原因各不相同：有人出于好奇想尝试，有人为应对或缓解压力，也有人觉得有意思、容易获得。",
       "note": "to experiment 等短语列举动机，不是在推荐这些做法。",
@@ -305,9 +320,9 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 109000,
-      "endMs": 112000,
+      "id": 22,
+      "startMs": 109520,
+      "endMs": 112380,
       "en": "Weed can make you feel more alive and things more exciting.",
       "zh": "旁白描述的是，有些人主观上会觉得自己更有活力，事情也变得更有意思。",
       "note": "feel 指主观体验，can 不代表人人都会有这种体验；这里是解释依赖为何可能形成。",
@@ -320,9 +335,9 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 112000,
-      "endMs": 116000,
+      "id": 23,
+      "startMs": 112380,
+      "endMs": 116020,
       "en": "Music sounds better, movies are funnier, food is a delight.",
       "zh": "用旁白的例子说，音乐听起来更好听，电影更好笑，食物也好像更好吃。",
       "note": "本条转述部分人主观感受，不是效果承诺或推荐。",
@@ -335,9 +350,9 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 116000,
-      "endMs": 119000,
+      "id": 24,
+      "startMs": 116580,
+      "endMs": 119380,
       "en": "It can be great fun with friends and a major source of comfort.",
       "zh": "还有人会把它和朋友间的乐趣联系起来，或觉得它是重要的慰藉来源。",
       "note": "source of 说明感受的来源；叙述主观动机，不等于认可它是应对压力的办法。",
@@ -350,9 +365,9 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 119000,
-      "endMs": 124000,
+      "id": 25,
+      "startMs": 119920,
+      "endMs": 124060,
       "en": "The frequency with which you're consuming weed is the most obvious thing to look out for.",
       "zh": "旁白认为，最容易留意到的信号，是使用的频率。",
       "note": "with which 是较书面的关系结构；frequency 是次数多少，不是每次用量。",
@@ -365,9 +380,9 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 124000,
-      "endMs": 129000,
+      "id": 26,
+      "startMs": 124700,
+      "endMs": 129120,
       "en": "If you're using daily or almost daily, this is a clear sign you're developing a problem.",
       "zh": "在旁白看来，每天或几乎每天使用，是问题可能正在形成的明显警讯。",
       "note": "sign 不是诊断结论；较高频率和较高风险有关，但单凭次数不能诊断使用障碍。",
@@ -380,12 +395,12 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 129000,
-      "endMs": 133000,
+      "id": 27,
+      "startMs": 129860,
+      "endMs": 133340,
       "en": "As a daily user, your risk of cannabis use disorder is up to 30%,",
       "zh": "片中提到，每天使用的人出现大麻使用障碍的风险可高达 30%……",
-      "note": "不要把该片中风险数字与 CDC 常引的使用者中约三成患病比例混用。前者是风险说法，后者是基于调查估计、依赖样本与疾病定义的患病比例，不能代入个人。",
+      "note": "不要把该片中风险数字与 CDC 常引的使用者中约三成患病比例混用。前者是风险说法，后者是基于调查估计、依赖样本与疾病定义的患病比例，不能代入个人。 参考：https://www.cdc.gov/cannabis/health-effects/cannabis-use-disorder.html",
       "vocabs": [
         {
           "word": "up to 30%",
@@ -395,9 +410,9 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 133000,
-      "endMs": 139000,
+      "id": 28,
+      "startMs": 133740,
+      "endMs": 138920,
       "en": "and certainly a pretty relevant risk since it might take years before you realize the full weight of it.",
       "zh": "这项风险不容忽视，因为可能过了几年，你才意识到影响有多大。",
       "note": "weight 是严重程度的比喻，不是实际重量；might 表所述时间并非固定。",
@@ -410,9 +425,9 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 139000,
-      "endMs": 145000,
+      "id": 29,
+      "startMs": 139280,
+      "endMs": 145500,
       "en": "So if you're not careful about it, what started out as an occasional high becomes more and more normalized.",
       "zh": "所以，一开始只是偶尔体验一次药物影响，后来却可能越来越被当成日常。",
       "note": "normalize 在这里是习惯化，不代表安全或应当提倡；high 指受到药物影响的状态。",
@@ -425,9 +440,9 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 145000,
-      "endMs": 151000,
+      "id": 30,
+      "startMs": 146060,
+      "endMs": 151460,
       "en": "Bit by bit, your weekends revolve around weed or shift to activities that you can do stoned.",
       "zh": "慢慢地，周末可能开始围着大麻转，或偏向那些在受药物影响时也照样能做的活动。",
       "note": "revolve around 表以某事为中心；stoned 是受大麻作用的口语说法，译文用中性措辞。",
@@ -440,9 +455,9 @@
       ]
     },
     {
-      "id": 30,
-      "startMs": 151000,
-      "endMs": 155000,
+      "id": 31,
+      "startMs": 151860,
+      "endMs": 154800,
       "en": "Often other hobbies or obligations become less of a priority.",
       "zh": "其他爱好或应尽的责任，往往就不那么优先了。",
       "note": "less of a 使分类变成程度比较，表示关注下降，不是必然全部放弃。",
@@ -455,9 +470,9 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 155000,
-      "endMs": 160560,
+      "id": 32,
+      "startMs": 155360,
+      "endMs": 160260,
       "en": "Then, it creeps into most weekdays, and finally, it's an established ritual every day.",
       "zh": "后来，大多数工作日也慢慢有了这一项，最后成了每天固定的习惯。",
       "note": "creep 强调变化很慢、不容易察觉；it 指使用大麻。",
@@ -470,9 +485,9 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 160560,
-      "endMs": 163519,
+      "id": 33,
+      "startMs": 160980,
+      "endMs": 162880,
       "en": "Over time, weed's nature changes.",
       "zh": "久而久之，大麻带来的感受开始变了。",
       "note": "不是某个具体时点，强调逐渐变化。",
@@ -485,9 +500,9 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 163519,
-      "endMs": 168080,
+      "id": 34,
+      "startMs": 163560,
+      "endMs": 167300,
       "en": "The joy-enhancing effects dissipate while a comfortable numbness takes over.",
       "zh": "快乐加倍的感觉逐渐减弱，取而代之的是一种舒服的麻木。",
       "note": "主语是麻木感；while 将两种体验的此消彼长并置。",
@@ -500,12 +515,12 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 168080,
-      "endMs": 172160,
-      "en": "Weed can become your primary method of coping with life, but it doesn't make you stronger,",
-      "zh": "你可能渐渐把大麻当成应付生活的主要办法，但它并不会使你更坚强、",
-      "note": "cope with 表设法应付，而非彻底解决问题。",
+      "id": 35,
+      "startMs": 167860,
+      "endMs": 173440,
+      "en": "Weed can become your primary method of coping with life, but it doesn't make you stronger, better or more resilient.",
+      "zh": "你可能渐渐把大麻当成应付生活的主要办法，但它并不会使你更坚强、让你变得更好，或者更能从挫折中恢复。",
+      "note": "cope with 表设法应付，而非彻底解决问题。 resilient 强调受冲击后恢复的能力，不是说完全不受影响。",
       "vocabs": [
         {
           "word": "coping with life",
@@ -515,27 +530,12 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 172160,
-      "endMs": 173879,
-      "en": "better or more resilient.",
-      "zh": "让你变得更好，或者更能从挫折中恢复。",
-      "note": "resilient 强调受冲击后恢复的能力，不是说完全不受影响。",
-      "vocabs": [
-        {
-          "word": "more resilient",
-          "meaning": "更有韧性；更能从挫折中恢复",
-          "example": "Local businesses became more resilient by working together."
-        }
-      ]
-    },
-    {
       "id": 36,
-      "startMs": 173879,
-      "endMs": 178879,
-      "en": "Instead, it covers up negative emotions by building a snail shell that you can retreat",
-      "zh": "相反，它更像给你搭了个蜗牛壳，好让你躲进去，把负面情绪……",
-      "note": "cover up 表遮掩，不等于解决这些情绪；蜗牛壳是庇护感的比喻。",
+      "startMs": 173940,
+      "endMs": 179140,
+      "en": "Instead, it covers up negative emotions by building a snail shell that you can retreat into.",
+      "zh": "相反，它更像给你搭了个蜗牛壳，好让你躲进去，把负面情绪……挡在外面。",
+      "note": "cover up 表遮掩，不等于解决这些情绪；蜗牛壳是庇护感的比喻。 接上条 retreat 构成 retreat into；所进入的是比喻性的蜗牛壳。",
       "vocabs": [
         {
           "word": "covers up negative emotions",
@@ -546,23 +546,8 @@
     },
     {
       "id": 37,
-      "startMs": 178879,
-      "endMs": 179879,
-      "en": "into.",
-      "zh": "挡在外面。",
-      "note": "接上条 retreat 构成 retreat into；所进入的是比喻性的蜗牛壳。",
-      "vocabs": [
-        {
-          "word": "into",
-          "meaning": "进入……里面",
-          "example": "She stepped into the empty hallway."
-        }
-      ]
-    },
-    {
-      "id": 38,
-      "startMs": 179879,
-      "endMs": 182400,
+      "startMs": 179680,
+      "endMs": 181560,
       "en": "Do you have a problem with weed?",
       "zh": "你使用大麻的方式，会不会已经给你带来问题？",
       "note": "在这里指使用方式可能造成困扰，不给当事人贴标签。",
@@ -575,12 +560,27 @@
       ]
     },
     {
+      "id": 38,
+      "startMs": 182160,
+      "endMs": 183060,
+      "en": "Super easy test.",
+      "zh": "一个很简单的测试。",
+      "note": "这是原片口语说法，并不是临床诊断测试。",
+      "vocabs": [
+        {
+          "word": "easy test",
+          "meaning": "简单的测试",
+          "example": "The teacher began with an easy test."
+        }
+      ]
+    },
+    {
       "id": 39,
-      "startMs": 183320,
-      "endMs": 188840,
-      "en": "Stop doing it for four weeks, starting today, not tomorrow, today, no matter what you have",
-      "zh": "旁白提出这样一个自我观察的做法：从今天开始停四周，不是明天，是今天，不管你接下来有……",
-      "note": "for 后接时长；这是节目提出的反思练习，不是经过验证的诊断测试或医疗建议。",
+      "startMs": 183360,
+      "endMs": 189440,
+      "en": "Stop doing it for four weeks, starting today, not tomorrow, today, no matter what you have coming up.",
+      "zh": "旁白提出这样一个自我观察的做法：从今天开始停四周，不是明天，是今天，不管你接下来有……什么安排。",
+      "note": "for 后接时长；这是节目提出的反思练习，不是经过验证的诊断测试或医疗建议。 如有持续使用困扰、反复无法停止或使用影响生活，可寻求专业医疗或成瘾服务，而非仅靠自测。 have something coming up 表近期有安排；这里和上一条连读。",
       "vocabs": [
         {
           "word": "for four weeks",
@@ -591,23 +591,8 @@
     },
     {
       "id": 40,
-      "startMs": 188840,
-      "endMs": 189840,
-      "en": "coming up.",
-      "zh": "什么安排。",
-      "note": "have something coming up 表近期有安排；这里和上一条连读。",
-      "vocabs": [
-        {
-          "word": "coming up",
-          "meaning": "即将到来；接下来要发生",
-          "example": "We have two presentations coming up next week."
-        }
-      ]
-    },
-    {
-      "id": 41,
-      "startMs": 189840,
-      "endMs": 195160,
+      "startMs": 189920,
+      "endMs": 194180,
       "en": "If that feels challenging or you can't make it, this should give you food for thought.",
       "zh": "旁白认为，如果这让你觉得吃力，或者没能坚持下来，就值得想一想。",
       "note": "固定习语，不涉及食物；遇到困难本身不能用来作个人诊断。",
@@ -620,12 +605,12 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 195160,
-      "endMs": 199560,
-      "en": "Once weed has become a daily or near-daily habit, the cumulative damage to your life",
-      "zh": "一旦使用大麻成了每天或几乎每天的习惯，它对生活的累积影响……",
-      "note": "near-daily 指频率接近每天，不意味着有一个单独明确的诊断门槛。",
+      "id": 41,
+      "startMs": 195040,
+      "endMs": 200500,
+      "en": "Once weed has become a daily or near-daily habit, the cumulative damage to your life can be profound.",
+      "zh": "一旦使用大麻成了每天或几乎每天的习惯，它对生活的累积影响……可能会相当深远。",
+      "note": "near-daily 指频率接近每天，不意味着有一个单独明确的诊断门槛。 can 表可能性，不表示每个人都会遇到同样的结果。",
       "vocabs": [
         {
           "word": "a daily or near-daily habit",
@@ -635,27 +620,12 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 199560,
-      "endMs": 200560,
-      "en": "can be profound.",
-      "zh": "可能会相当深远。",
-      "note": "can 表可能性，不表示每个人都会遇到同样的结果。",
-      "vocabs": [
-        {
-          "word": "can be profound",
-          "meaning": "可能影响深远",
-          "example": "The effect of a good teacher can be profound."
-        }
-      ]
-    },
-    {
-      "id": 44,
-      "startMs": 200560,
-      "endMs": 205640,
-      "en": "But first, let's talk about another thing that can become harmful without you noticing",
-      "zh": "不过，先讲另一件也可能在你没留意时带来伤害的事，",
-      "note": "without 后接 you noticing，指出风险与察觉程度并不是一回事。",
+      "id": 42,
+      "startMs": 200900,
+      "endMs": 205780,
+      "en": "But first, let's talk about another thing that can become harmful without you noticing it.",
+      "zh": "不过，先讲另一件也可能在你没留意时带来伤害的事，你甚至没意识到它。",
+      "note": "without 后接 you noticing，指出风险与察觉程度并不是一回事。 代词在此收束上条 noticing，实际指的是没注意到这件事正在变得有害。",
       "vocabs": [
         {
           "word": "without you noticing",
@@ -665,24 +635,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 205640,
-      "endMs": 206640,
-      "en": "it.",
-      "zh": "你甚至没意识到它。",
-      "note": "代词在此收束上条 noticing，实际指的是没注意到这件事正在变得有害。",
-      "vocabs": [
-        {
-          "word": "it",
-          "meaning": "它；这件事",
-          "example": "The stain was so faint that I never noticed it."
-        }
-      ]
-    },
-    {
-      "id": 46,
-      "startMs": 206640,
-      "endMs": 207640,
+      "id": 43,
+      "startMs": 206160,
+      "endMs": 207360,
       "en": "No data security.",
       "zh": "那就是数据缺乏保护。",
       "note": "这是独立短语，以省略式转进节目赞助段。",
@@ -695,9 +650,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 207880,
-      "endMs": 213759,
+      "id": 44,
+      "startMs": 208060,
+      "endMs": 213040,
       "en": "Today's sponsor, Incogni, helps you reduce your risk of scam, harassment and more.",
       "zh": "按本期赞助口播的说法，Incogni 可以帮你降低遇到诈骗、骚扰等问题的风险。",
       "note": "reduce 不是消除；这里只转述广告主张，不验证当时或现在的服务效果。",
@@ -710,12 +665,12 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 213759,
-      "endMs": 217640,
-      "en": "Data brokers constantly collect your valuable personal data, which can quickly fall into",
-      "zh": "数据经纪商不断收集有价值的个人数据，而这些数据很快就可能……",
-      "note": "指从事数据收集、整理或销售等业务的机构；which 回指个人数据。",
+      "id": 45,
+      "startMs": 213560,
+      "endMs": 218420,
+      "en": "Data brokers constantly collect your valuable personal data, which can quickly fall into the wrong hands.",
+      "zh": "数据经纪商不断收集有价值的个人数据，而这些数据很快就可能……落到不该拿到的人手里。",
+      "note": "指从事数据收集、整理或销售等业务的机构；which 回指个人数据。 hands 以部分代指持有者，与上条 fall into 组成惯用搭配。",
       "vocabs": [
         {
           "word": "data brokers",
@@ -725,24 +680,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 217640,
-      "endMs": 219000,
-      "en": "the wrong hands.",
-      "zh": "落到不该拿到的人手里。",
-      "note": "hands 以部分代指持有者，与上条 fall into 组成惯用搭配。",
-      "vocabs": [
-        {
-          "word": "the wrong hands",
-          "meaning": "不应掌握它的人；不法之手",
-          "example": "The team worried that the list might end up in the wrong hands."
-        }
-      ]
-    },
-    {
-      "id": 50,
-      "startMs": 219000,
-      "endMs": 224039,
+      "id": 46,
+      "startMs": 218940,
+      "endMs": 223900,
       "en": "The result is lots of spam at best, or a stolen identity at worst.",
       "zh": "往好处想，也会收到大量垃圾信息；最坏则是身份被盗用。",
       "note": "与 at worst 并列，给出旁白所说的风险两端。",
@@ -755,12 +695,12 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 224039,
-      "endMs": 227560,
-      "en": "But you often don't even know that your data has been sold, and it's really",
-      "zh": "可你往往连自己的数据是否已被卖掉都不知道，而且要……",
-      "note": "现在完成时被动强调结果，不交代由谁出售。",
+      "id": 47,
+      "startMs": 224400,
+      "endMs": 228760,
+      "en": "But you often don't even know that your data has been sold, and it's really hard to get it removed.",
+      "zh": "可你往往连自己的数据是否已被卖掉都不知道，而且要……把它删掉也很难。",
+      "note": "现在完成时被动强调结果，不交代由谁出售。 get 加宾语和过去分词，表示促成移除；it 指涉及的数据。",
       "vocabs": [
         {
           "word": "your data has been sold",
@@ -770,24 +710,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 227560,
-      "endMs": 229159,
-      "en": "hard to get it removed.",
-      "zh": "把它删掉也很难。",
-      "note": "get 加宾语和过去分词，表示促成移除；it 指涉及的数据。",
-      "vocabs": [
-        {
-          "word": "get it removed",
-          "meaning": "让它被移除",
-          "example": "The sign was out of date, but it took a week to get it removed."
-        }
-      ]
-    },
-    {
-      "id": 53,
-      "startMs": 229159,
-      "endMs": 233519,
+      "id": 48,
+      "startMs": 229140,
+      "endMs": 233000,
       "en": "Besides, other brokers will continue right away, so it starts all over again.",
       "zh": "此外，别的数据经纪商又会继续收集，一切就从头再来。",
       "note": "all over again 表示整个过程重来，不只是下一步。",
@@ -800,9 +725,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 233519,
-      "endMs": 235799,
+      "id": 49,
+      "startMs": 233560,
+      "endMs": 235340,
       "en": "Incogni helps you break the loop.",
       "zh": "赞助商称，Incogni 能帮你打破这个循环。",
       "note": "指中断反复收集、出售和删除的过程；这是广告的概括。",
@@ -815,12 +740,12 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 235959,
-      "endMs": 239399,
-      "en": "Simply give Incogni permission to work on your behalf, and your data will be deleted",
-      "zh": "按广告的说法，只要授权 Incogni 代表你处理，相关数据就会自动……",
-      "note": "on your behalf 表示经许可替人行动，这里不是建议给任何服务授权。",
+      "id": 50,
+      "startMs": 235900,
+      "endMs": 241920,
+      "en": "Simply give Incogni permission to work on your behalf, and your data will be deleted automatically and is no longer offered for sale.",
+      "zh": "按广告的说法，只要授权 Incogni 代表你处理，相关数据就会自动……删除、不再挂牌出售。这是广告里的承诺。",
+      "note": "on your behalf 表示经许可替人行动，这里不是建议给任何服务授权。 不是说所有来源、所有副本都会消失；字幕仅转述口播。",
       "vocabs": [
         {
           "word": "work on your behalf",
@@ -830,27 +755,12 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 239399,
-      "endMs": 242519,
-      "en": "automatically and is no longer offered for sale.",
-      "zh": "删除、不再挂牌出售。这是广告里的承诺。",
-      "note": "不是说所有来源、所有副本都会消失；字幕仅转述口播。",
-      "vocabs": [
-        {
-          "word": "offered for sale",
-          "meaning": "被拿出来出售",
-          "example": "The painting was offered for sale at the exhibition."
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "startMs": 242519,
-      "endMs": 247000,
-      "en": "You can also use the custom removal service to delete your data from specific sites that",
-      "zh": "广告还提到，可用定制移除服务从特定网站删除数据，",
-      "note": "custom 指针对具体对象，不等于保证任意网站都可删除。",
+      "id": 51,
+      "startMs": 242260,
+      "endMs": 248460,
+      "en": "You can also use the custom removal service to delete your data from specific sites that have exposed it without permission.",
+      "zh": "广告还提到，可用定制移除服务从特定网站删除数据，指的是那些未经许可就公开了数据的网站。",
+      "note": "custom 指针对具体对象，不等于保证任意网站都可删除。 without 表缺少许可；it 指要删除的数据。",
       "vocabs": [
         {
           "word": "custom removal service",
@@ -860,24 +770,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 247000,
-      "endMs": 249280,
-      "en": "have exposed it without permission.",
-      "zh": "指的是那些未经许可就公开了数据的网站。",
-      "note": "without 表缺少许可；it 指要删除的数据。",
-      "vocabs": [
-        {
-          "word": "without permission",
-          "meaning": "未经许可",
-          "example": "The photo appeared in the newsletter without permission."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 249280,
-      "endMs": 254120,
+      "id": 52,
+      "startMs": 248940,
+      "endMs": 253260,
       "en": "Incogni is the first and only data removal service that's been verified by Deloitte.",
       "zh": "广告还称，Incogni 是第一个、也是唯一一个通过德勤验证的数据移除服务。",
       "note": "verified 是广告所用措辞，不等于无条件背书；此处不核验其当前说法。",
@@ -890,12 +785,12 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 254120,
-      "endMs": 259359,
-      "en": "Use the code Kurzgesagt to protect your peace of mind, and get 60% off annual",
-      "zh": "节目当时的推广还说，用优惠码 Kurzgesagt 可以安心一些，并减免 60% 的费用，",
-      "note": "off 表从原价扣除，与 60% of 所指的支付比例不同。",
+      "id": 53,
+      "startMs": 253720,
+      "endMs": 259840,
+      "en": "Use the code Kurzgesagt to protect your peace of mind, and get 60% off annual plans.",
+      "zh": "节目当时的推广还说，用优惠码 Kurzgesagt 可以安心一些，并减免 60% 的费用，优惠适用于年度套餐。",
+      "note": "off 表从原价扣除，与 60% of 所指的支付比例不同。 与上一条末尾 annual 连读；不确认现时仍有此活动。",
       "vocabs": [
         {
           "word": "get 60% off",
@@ -905,24 +800,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 259359,
-      "endMs": 260359,
-      "en": "plans.",
-      "zh": "优惠适用于年度套餐。",
-      "note": "与上一条末尾 annual 连读；不确认现时仍有此活动。",
-      "vocabs": [
-        {
-          "word": "plans",
-          "meaning": "套餐；订阅方案",
-          "example": "The museum introduced new plans for annual membership."
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "startMs": 260359,
-      "endMs": 262560,
+      "id": 54,
+      "startMs": 260480,
+      "endMs": 262000,
       "en": "And now, back to weed.",
       "zh": "现在，回到大麻这个话题。",
       "note": "back to 表切回原来的主题，此处是赞助段的结束。",
@@ -935,9 +815,24 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 266560,
-      "endMs": 271679,
+      "id": 55,
+      "startMs": 264240,
+      "endMs": 265900,
+      "en": "Forever Tomorrow.",
+      "zh": "总想着明天。",
+      "note": "章节标题，讽刺不断将改变推迟到以后。",
+      "vocabs": [
+        {
+          "word": "Forever Tomorrow",
+          "meaning": "永远停留在明天",
+          "example": "The essay uses Forever Tomorrow as a metaphor for procrastination."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 267240,
+      "endMs": 271160,
       "en": "For problematic weed users, life can sometimes progress in slow motion.",
       "zh": "对于使用大麻已出现困扰的人，生活有时仿佛在慢动作里前进。",
       "note": "slow motion 本是视频效果，此处比喻进展变慢，不是给人贴标签。",
@@ -950,9 +845,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 271679,
-      "endMs": 276840,
+      "id": 57,
+      "startMs": 271700,
+      "endMs": 276120,
       "en": "The addiction keeps you where you are, while your body ages and your friends move forward.",
       "zh": "依赖可能让你停在原地，身体却在长大变老，朋友也在继续向前。",
       "note": "where you are 是人生处境的比喻，不是说人真的不能出门。",
@@ -965,9 +860,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 276840,
-      "endMs": 278719,
+      "id": 58,
+      "startMs": 276760,
+      "endMs": 278700,
       "en": "But youth masks stagnation.",
       "zh": "但年轻会掩盖停滞。",
       "note": "mask 在此是动词；并非说年轻本身导致停滞。",
@@ -980,12 +875,12 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 278719,
-      "endMs": 282840,
-      "en": "For years, you don't notice how much weed might be holding you back, because",
-      "zh": "你也许过了好几年都没发现，大麻可能在多大程度上拖住了你。因为……",
-      "note": "hold someone back 可指限制发展，不必是动手拉住。",
+      "id": 59,
+      "startMs": 279220,
+      "endMs": 285040,
+      "en": "For years, you don't notice how much weed might be holding you back, because if you're young, life changes by itself.",
+      "zh": "你也许过了好几年都没发现，大麻可能在多大程度上拖住了你。因为……年轻的时候，生活哪怕不加规划也会自然变化。",
+      "note": "hold someone back 可指限制发展，不必是动手拉住。 指学校、工作等外部生活轨迹会变化，不意味年轻人无需作出任何选择。",
       "vocabs": [
         {
           "word": "holding you back",
@@ -995,24 +890,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 282840,
-      "endMs": 285879,
-      "en": "if you're young, life changes by itself.",
-      "zh": "年轻的时候，生活哪怕不加规划也会自然变化。",
-      "note": "指学校、工作等外部生活轨迹会变化，不意味年轻人无需作出任何选择。",
-      "vocabs": [
-        {
-          "word": "by itself",
-          "meaning": "自行；自然地",
-          "example": "The conversation changed direction by itself."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 285879,
-      "endMs": 289879,
+      "id": 60,
+      "startMs": 285640,
+      "endMs": 289360,
       "en": "The outside world takes on the initiative and provides a lot of support for you.",
       "zh": "外部环境常常主动推动你，也给你不少支持。",
       "note": "语境接近更常用的 take the initiative「主动采取行动」。",
@@ -1025,12 +905,12 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 289879,
-      "endMs": 293639,
-      "en": "You're surrounded by peers, may still have childhood friends, progress through",
-      "zh": "你身边有同龄人，也许还留着儿时的朋友；你继续……",
-      "note": "peers 可指同龄人，也可指同辈或同水平的人。",
+      "id": 61,
+      "startMs": 289700,
+      "endMs": 297700,
+      "en": "You're surrounded by peers, may still have childhood friends, progress through school, start work or university, and find new places and friendships.",
+      "zh": "你身边有同龄人，也许还留着儿时的朋友；你继续……上学、开始工作或读大学，也会发现新地方，交到新朋友。",
+      "note": "peers 可指同龄人，也可指同辈或同水平的人。 find 在这里既可指发现地点，也指建立新的人际关系。",
       "vocabs": [
         {
           "word": "surrounded by peers",
@@ -1040,27 +920,12 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 293640,
-      "endMs": 298280,
-      "en": "school, start work or university, and find new places and friendships.",
-      "zh": "上学、开始工作或读大学，也会发现新地方，交到新朋友。",
-      "note": "find 在这里既可指发现地点，也指建立新的人际关系。",
-      "vocabs": [
-        {
-          "word": "find new places and friendships",
-          "meaning": "找到新去处、结交新朋友",
-          "example": "Moving gave him a chance to find new places and friendships."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 298280,
-      "endMs": 303520,
-      "en": "Moving slowly is kind of okay in your 20s, as life naturally throws experiences and challenges",
-      "zh": "二十来岁时，脚步慢一点似乎也没事，因为生活自然会把种种经历和挑战……",
-      "note": "在这段指人生步调，而不是身体移动速度。",
+      "id": 62,
+      "startMs": 298340,
+      "endMs": 303880,
+      "en": "Moving slowly is kind of okay in your 20s, as life naturally throws experiences and challenges at you.",
+      "zh": "二十来岁时，脚步慢一点似乎也没事，因为生活自然会把种种经历和挑战……送到你面前。",
+      "note": "在这段指人生步调，而不是身体移动速度。 与上条 throws 连用，把生活带来的经历比作扔到面前的东西。",
       "vocabs": [
         {
           "word": "moving slowly",
@@ -1070,24 +935,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 303520,
-      "endMs": 304520,
-      "en": "at you.",
-      "zh": "送到你面前。",
-      "note": "与上条 throws 连用，把生活带来的经历比作扔到面前的东西。",
-      "vocabs": [
-        {
-          "word": "at you",
-          "meaning": "朝你；向你而来",
-          "example": "Sometimes the world seems to throw several changes at you all at once."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 304520,
-      "endMs": 306360,
+      "id": 63,
+      "startMs": 304420,
+      "endMs": 305760,
       "en": "But it's still not great for you.",
       "zh": "不过旁白认为，这依然不算理想。",
       "note": "not great 是委婉的负面评价，不是对某个人作医学判断。",
@@ -1100,12 +950,12 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 306360,
-      "endMs": 309560,
-      "en": "This is the time when your body is probably at its peak, and you can use it for",
-      "zh": "这时你的身体状态很可能正当巅峰，可以趁这个机会尝试……",
-      "note": "probably 缓和判断，不表示所有身体能力都在同一年龄达到峰值。",
+      "id": 64,
+      "startMs": 305900,
+      "endMs": 310080,
+      "en": "This is the time when your body is probably at its peak, and you can use it for things you'll",
+      "zh": "这时你的身体状态很可能正当巅峰，可以趁这个机会尝试……去做一些……",
+      "note": "probably 缓和判断，不表示所有身体能力都在同一年龄达到峰值。 这里 you'll 是 you will 的缩写，后接下一条中的 not be able to。",
       "vocabs": [
         {
           "word": "at its peak",
@@ -1115,27 +965,12 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 309560,
-      "endMs": 310000,
-      "en": "things you will",
-      "zh": "去做一些……",
-      "note": "这里 things 后省略了关系代词 that。will 的否定和后半句接在下一条字幕。",
-      "vocabs": [
-        {
-          "word": "things you will",
-          "meaning": "你将会……的事情",
-          "example": "Make room for things you will want to revisit later."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 310000,
-      "endMs": 315560,
-      "en": "not be able to do later, from sports to dating and staying out late, travelling and experiencing",
-      "zh": "以后未必还有机会做的事，比如运动、约会、晚归，或是旅行、亲身看看",
-      "note": "与运动和约会并列，是视频列举的年轻时的经历，不表示以后都不能做。",
+      "id": 65,
+      "startMs": 310080,
+      "endMs": 316000,
+      "en": "not be able to do later, from sports to dating and staying out late, travelling and experiencing the world.",
+      "zh": "以后未必还有机会做的事，比如运动、约会、晚归，或是旅行、亲身看看这个世界。",
+      "note": "与运动和约会并列，是视频列举的年轻时的经历，不表示以后都不能做。 连上条的 experiencing，强调真实接触不同地方和生活。",
       "vocabs": [
         {
           "word": "staying out late",
@@ -1145,27 +980,12 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 315560,
-      "endMs": 316560,
-      "en": "the world.",
-      "zh": "这个世界。",
-      "note": "连上条的 experiencing，强调真实接触不同地方和生活。",
-      "vocabs": [
-        {
-          "word": "the world",
-          "meaning": "这个世界",
-          "example": "The exchange program lets students see more of the world."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 316560,
-      "endMs": 320839,
-      "en": "It's the easiest time to build a healthy social life, the greatest predictor of how",
-      "zh": "视频认为，这段时期相对容易建立健康的社交生活，而社交生活又是预测",
-      "note": "healthy 在这里指有支持、令人满足的人际联系；不是看朋友数量。",
+      "id": 66,
+      "startMs": 316240,
+      "endMs": 323020,
+      "en": "It's the easiest time to build a healthy social life, the greatest predictor of how happy you'll be over the next few decades.",
+      "zh": "视频认为，这段时期相对容易建立健康的社交生活，而社交生活又是预测往后几十年幸福感的一项重要指标。",
+      "note": "healthy 在这里指有支持、令人满足的人际联系；不是看朋友数量。 over 强调跨越一段时间；predictor 是统计上的预测因素，不等于单一因果。",
       "vocabs": [
         {
           "word": "a healthy social life",
@@ -1175,24 +995,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 320839,
-      "endMs": 323679,
-      "en": "happy you'll be over the next few decades.",
-      "zh": "往后几十年幸福感的一项重要指标。",
-      "note": "over 强调跨越一段时间；predictor 是统计上的预测因素，不等于单一因果。",
-      "vocabs": [
-        {
-          "word": "over the next few decades",
-          "meaning": "在接下来的几十年里",
-          "example": "The town may change significantly over the next few decades."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 323679,
-      "endMs": 329440,
+      "id": 67,
+      "startMs": 323660,
+      "endMs": 328400,
       "en": "You'll likely never have fewer responsibilities again, so you can explore and take risks.",
       "zh": "以后你未必还有负担这么少的时候，所以现在可能更有空间去探索、尝试不确定的事。",
       "note": "take risks 在此广指冒险尝试，不是鼓励做危险或违法的事；不同人的责任并不相同。",
@@ -1205,12 +1010,12 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 329440,
-      "endMs": 333600,
-      "en": "Spending this time stoned with passive activities like scrolling over reposts on",
-      "zh": "如果这段时间常在大麻影响下，被动地做些事，比如在",
-      "note": "passive 强调缺少主动参与，不表示休闲本身不好。",
+      "id": 68,
+      "startMs": 328920,
+      "endMs": 336220,
+      "en": "Spending this time stoned with passive activities like scrolling over reposts on Reddit is something you might regret later.",
+      "zh": "如果这段时间常在大麻影响下，被动地做些事，比如在Reddit 上刷转帖，以后你可能会后悔。",
+      "note": "passive 强调缺少主动参与，不表示休闲本身不好。 might 只说明可能性，不对个人生活下定论。",
       "vocabs": [
         {
           "word": "passive activities",
@@ -1220,24 +1025,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 333600,
-      "endMs": 336879,
-      "en": "Reddit is something you might regret later.",
-      "zh": "Reddit 上刷转帖，以后你可能会后悔。",
-      "note": "might 只说明可能性，不对个人生活下定论。",
-      "vocabs": [
-        {
-          "word": "might regret later",
-          "meaning": "日后可能会后悔",
-          "example": "I might regret later how quickly I chose the flat."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 336879,
-      "endMs": 339640,
+      "id": 69,
+      "startMs": 336800,
+      "endMs": 338800,
       "en": "You'll never get this period of your life back.",
       "zh": "人生这段时间一旦过去，就不会再回来。",
       "note": "get ... back 通常指重新得到东西，此处拿时光作宾语。",
@@ -1250,9 +1040,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 339640,
-      "endMs": 343439,
+      "id": 70,
+      "startMs": 339560,
+      "endMs": 342780,
       "en": "As you age out of your 20s, things change massively.",
       "zh": "逐渐走出二十多岁这个阶段时，生活会发生很大变化。",
       "note": "也可指年龄超过资格上限；此处形容跨过二十多岁。",
@@ -1265,9 +1055,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 343439,
-      "endMs": 348039,
+      "id": 71,
+      "startMs": 343260,
+      "endMs": 347560,
       "en": "Around this time most people naturally tone down their weed consumption or quit entirely.",
       "zh": "按视频的概括，不少人在这段时期会自然减少大麻使用，或者完全停止。",
       "note": "不一定骤然停下；这是一般趋势的概括，不是每个人都会经历的过程。",
@@ -1280,9 +1070,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 348039,
-      "endMs": 354159,
+      "id": 72,
+      "startMs": 347800,
+      "endMs": 352860,
       "en": "You're entering one of life's great inflection points, and you risk getting left behind.",
       "zh": "你走到人生的一处重要转折，可能会感觉跟不上身边人的变化。",
       "note": "来自数学和图形用语，这里比喻生活方向变化，不是给年龄划硬界线。",
@@ -1295,9 +1085,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 354159,
-      "endMs": 357560,
+      "id": 73,
+      "startMs": 354140,
+      "endMs": 356500,
       "en": "Your social life is different after 30.",
       "zh": "三十岁之后，社交生活可能会变得不一样。",
       "note": "以年龄大致分段，不是说满三十时社交立刻改变。",
@@ -1310,12 +1100,12 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 357560,
-      "endMs": 362400,
-      "en": "Friendships need care, attention and active time investment to survive, and weed addiction",
-      "zh": "友谊需要关心、关注，也需要主动花时间维系；而大麻依赖",
-      "note": "investment 在这里是人际投入，不是钱；addiction 指依赖问题，不等同于出现过使用行为。",
+      "id": 74,
+      "startMs": 357280,
+      "endMs": 364540,
+      "en": "Friendships need care, attention and active time investment to survive, and weed addiction works against you on multiple levels.",
+      "zh": "友谊需要关心、关注，也需要主动花时间维系；而大麻依赖可能从好几个方面让这件事更难。",
+      "note": "investment 在这里是人际投入，不是钱；addiction 指依赖问题，不等同于出现过使用行为。 work against 在这里不是某人刻意作对，而是妨碍前述目标。",
       "vocabs": [
         {
           "word": "active time investment",
@@ -1325,27 +1115,12 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 362400,
-      "endMs": 365280,
-      "en": "works against you on multiple levels.",
-      "zh": "可能从好几个方面让这件事更难。",
-      "note": "work against 在这里不是某人刻意作对，而是妨碍前述目标。",
-      "vocabs": [
-        {
-          "word": "works against you",
-          "meaning": "对你不利；给你带来阻力",
-          "example": "A tight deadline sometimes works against you."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 365320,
-      "endMs": 370240,
-      "en": "Studies show that for some people, weed can worsen social anxiety, especially if you start",
-      "zh": "视频援引研究指出，对部分人而言，大麻可能加剧社交焦虑，尤其在使用",
-      "note": "for some people 和 can 都限定义域，不代表研究证明所有人的因果关系。",
+      "id": 75,
+      "startMs": 365280,
+      "endMs": 371240,
+      "en": "Studies show that for some people, weed can worsen social anxiety, especially if you start using more and more.",
+      "zh": "视频援引研究指出，对部分人而言，大麻可能加剧社交焦虑，尤其在使用越来越多时。",
+      "note": "for some people 和 can 都限定义域，不代表研究证明所有人的因果关系。 重复比较词强调程度逐渐变化；没有指向某个具体用量。",
       "vocabs": [
         {
           "word": "worsen social anxiety",
@@ -1355,27 +1130,12 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 370240,
-      "endMs": 372079,
-      "en": "using more and more.",
-      "zh": "越来越多时。",
-      "note": "重复比较词强调程度逐渐变化；没有指向某个具体用量。",
-      "vocabs": [
-        {
-          "word": "more and more",
-          "meaning": "越来越多",
-          "example": "With each visit, she learned more and more about the town."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 372079,
-      "endMs": 376879,
-      "en": "And once you feel anxious about socialising, it becomes pretty tempting to just stay home",
-      "zh": "一旦开始因社交而焦虑，就很容易想干脆待在家里，",
-      "note": "pretty 作程度副词，并非「漂亮的」。",
+      "id": 76,
+      "startMs": 371960,
+      "endMs": 378800,
+      "en": "And once you feel anxious about socialising, it becomes pretty tempting to just stay home and avoid events or new experiences.",
+      "zh": "一旦开始因社交而焦虑，就很容易想干脆待在家里，避开聚会或新的体验。",
+      "note": "pretty 作程度副词，并非「漂亮的」。 avoid 直接接名词，也可接 putting 等动名词，不接 to do。",
       "vocabs": [
         {
           "word": "pretty tempting",
@@ -1385,27 +1145,12 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 376879,
-      "endMs": 379640,
-      "en": "and avoid events or new experiences.",
-      "zh": "避开聚会或新的体验。",
-      "note": "avoid 直接接名词，也可接 putting 等动名词，不接 to do。",
-      "vocabs": [
-        {
-          "word": "avoid events",
-          "meaning": "避免参加活动",
-          "example": "Some people avoid events with very large crowds."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 379640,
-      "endMs": 384480,
-      "en": "Since weed numbs feelings, it's easy to push away FOMO or guilt about cancelling",
-      "zh": "视频说，大麻可能让有些人对情绪没那么敏感，也更容易先撇开错失机会的焦虑，或者临时",
-      "note": "FOMO 是 fear of missing out 的缩写。push away 在此不是把物品推开，而是暂时不去想。",
+      "id": 77,
+      "startMs": 379700,
+      "endMs": 385200,
+      "en": "Since weed numbs feelings, it's easy to push away FOMO or guilt about cancelling last minute.",
+      "zh": "视频说，大麻可能让有些人对情绪没那么敏感，也更容易先撇开错失机会的焦虑，或者临时取消约定带来的愧疚。",
+      "note": "FOMO 是 fear of missing out 的缩写。push away 在此不是把物品推开，而是暂时不去想。 与 cancel 连用，往往指离约定时间已经很近。",
       "vocabs": [
         {
           "word": "push away FOMO",
@@ -1415,24 +1160,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 384480,
-      "endMs": 385480,
-      "en": "last minute.",
-      "zh": "取消约定带来的愧疚。",
-      "note": "与 cancel 连用，往往指离约定时间已经很近。",
-      "vocabs": [
-        {
-          "word": "last minute",
-          "meaning": "到了最后一刻；临时",
-          "example": "The plan changed at the last minute."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 385480,
-      "endMs": 388799,
+      "id": 78,
+      "startMs": 385740,
+      "endMs": 387960,
       "en": "You'll go next time, but will you?",
       "zh": "你心想下次会去，可真的会去吗？",
       "note": "反问承接未来计划，挑战拖到下一次的习惯，而非给人贴标签。",
@@ -1445,12 +1175,12 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 388799,
-      "endMs": 393439,
-      "en": "Speaking from personal experience, you may turn into a friend that's unreliable,",
-      "zh": "按讲述者自己的经历，你可能变成那个别人不太敢指望、",
-      "note": "前置短语明确这是个人体会，不是所有人都会有的结果。",
+      "id": 79,
+      "startMs": 388860,
+      "endMs": 395600,
+      "en": "Speaking from personal experience, you may turn into a friend that's unreliable, flaky or rarely shows up anymore.",
+      "zh": "按讲述者自己的经历，你可能变成那个别人不太敢指望、容易临时变卦，或很少再露面的朋友。",
+      "note": "前置短语明确这是个人体会，不是所有人都会有的结果。 show up 在社交场景指按约出现；这里描述行为，不是说人本质不好。",
       "vocabs": [
         {
           "word": "Speaking from personal experience",
@@ -1460,27 +1190,12 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 393439,
-      "endMs": 396399,
-      "en": "flaky or rarely shows up anymore.",
-      "zh": "容易临时变卦，或很少再露面的朋友。",
-      "note": "show up 在社交场景指按约出现；这里描述行为，不是说人本质不好。",
-      "vocabs": [
-        {
-          "word": "rarely shows up",
-          "meaning": "很少露面；很少到场",
-          "example": "He rarely shows up before the meeting begins."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 396399,
-      "endMs": 400039,
-      "en": "But the more opportunities to hang out with friends you skip, the fewer will be there",
-      "zh": "不过，和朋友相聚的机会错过越多，将来这样的机会就可能越",
-      "note": "hang out 是非正式表达；the more ..., the fewer ... 表两种变化相随。",
+      "id": 80,
+      "startMs": 396340,
+      "endMs": 400680,
+      "en": "But the more opportunities to hang out with friends you skip, the fewer will be there in the future.",
+      "zh": "不过，和朋友相聚的机会错过越多，将来这样的机会就可能越少。",
+      "note": "hang out 是非正式表达；the more ..., the fewer ... 表两种变化相随。 接着上一条的 fewer，说明机会可能随时间减少。",
       "vocabs": [
         {
           "word": "hang out with friends",
@@ -1490,24 +1205,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 400039,
-      "endMs": 401959,
-      "en": "in the future.",
-      "zh": "少。",
-      "note": "接着上一条的 fewer，说明机会可能随时间减少。",
-      "vocabs": [
-        {
-          "word": "in the future",
-          "meaning": "将来",
-          "example": "We may need a larger room in the future."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 401959,
-      "endMs": 406719,
+      "id": 81,
+      "startMs": 401540,
+      "endMs": 405720,
       "en": "Especially if you do weed alone, it can become the central focal point in your life.",
       "zh": "视频提醒，如果常一个人使用大麻，它就可能逐渐占据生活的中心。",
       "note": "central 和 focal 意义有重叠，口语叠加是为了强调它占据了过多注意力。",
@@ -1520,12 +1220,12 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 406719,
-      "endMs": 410159,
-      "en": "Reports show that many people with addictions gradually reduce the activities or hobbies",
-      "zh": "有报告指出，部分有成瘾困扰的人会逐渐减少曾经喜欢的",
-      "note": "gradually 说明变化不是突然发生；原片概括的是一种可能模式。",
+      "id": 82,
+      "startMs": 406260,
+      "endMs": 412220,
+      "en": "Reports show that many people with addictions gradually reduce the activities or hobbies they once enjoyed in favour of consuming.",
+      "zh": "有报告指出，部分有成瘾困扰的人会逐渐减少曾经喜欢的活动或爱好，把更多心思放到继续使用上。",
+      "note": "gradually 说明变化不是突然发生；原片概括的是一种可能模式。 此处表示把一种行为放在另一种前面，不是表达赞成某一政策。",
       "vocabs": [
         {
           "word": "gradually reduce",
@@ -1535,24 +1235,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 410159,
-      "endMs": 412759,
-      "en": "they once enjoyed in favour of consuming.",
-      "zh": "活动或爱好，把更多心思放到继续使用上。",
-      "note": "此处表示把一种行为放在另一种前面，不是表达赞成某一政策。",
-      "vocabs": [
-        {
-          "word": "in favour of",
-          "meaning": "转而选择……；为……放弃别的",
-          "example": "She gave up the later train in favour of an earlier one."
-        }
-      ]
-    },
-    {
-      "id": 104,
-      "startMs": 412759,
-      "endMs": 416920,
+      "id": 83,
+      "startMs": 412660,
+      "endMs": 415980,
       "en": "Bit by bit, this can make you withdraw from the people in your life.",
       "zh": "一点一点地，你可能和身边的人拉开距离。",
       "note": "社会语境中的 withdraw 不是从账户取钱。",
@@ -1565,12 +1250,12 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 416920,
-      "endMs": 421079,
-      "en": "While this can be pretty bad for your social life in your 20s, it may be catastrophic",
-      "zh": "这种变化在二十多岁就可能损害社交生活，",
-      "note": "pretty 加强语气；while 铺垫不同年龄阶段的对比。",
+      "id": 84,
+      "startMs": 416820,
+      "endMs": 422360,
+      "en": "While this can be pretty bad for your social life in your 20s, it may be catastrophic by the time you turn 30.",
+      "zh": "这种变化在二十多岁就可能损害社交生活，到了三十岁左右，影响还可能更大。",
+      "note": "pretty 加强语气；while 铺垫不同年龄阶段的对比。 by the time 表到该时间点为止；catastrophic 是原片的重话，不是普遍预言。",
       "vocabs": [
         {
           "word": "pretty bad",
@@ -1580,24 +1265,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 421079,
-      "endMs": 423159,
-      "en": "by the time you turn 30.",
-      "zh": "到了三十岁左右，影响还可能更大。",
-      "note": "by the time 表到该时间点为止；catastrophic 是原片的重话，不是普遍预言。",
-      "vocabs": [
-        {
-          "word": "by the time you turn 30",
-          "meaning": "到你三十岁左右的时候",
-          "example": "The character hopes to finish the book by the time you turn 30."
-        }
-      ]
-    },
-    {
-      "id": 107,
-      "startMs": 423159,
-      "endMs": 426280,
+      "id": 85,
+      "startMs": 422960,
+      "endMs": 425880,
       "en": "Because in their 30s, most people are plenty busy.",
       "zh": "因为许多人到了三十多岁，已经忙得不太有空。",
       "note": "plenty 在这个非正式用法中修饰 busy，表达程度。",
@@ -1610,9 +1280,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 426280,
-      "endMs": 431959,
+      "id": 86,
+      "startMs": 426300,
+      "endMs": 431380,
       "en": "Careers, partners, travel, children and their closest friends are now priorities.",
       "zh": "事业、伴侣、旅行、孩子以及最亲近的朋友，往往成了优先事项。",
       "note": "priorities 指优先分配时间和精力的事情；列举不代表人人都追求这些。",
@@ -1625,12 +1295,12 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 431959,
-      "endMs": 436640,
-      "en": "Free time becomes super valuable and casual hangouts turn into two adults comparing",
-      "zh": "空闲时间变得很宝贵，原来随意的聚会，可能变成两个成年人相互对照",
-      "note": "hangout 在这里是聚会，不是常去的地点；turn into 表性质发生改变。",
+      "id": 87,
+      "startMs": 431860,
+      "endMs": 437340,
+      "en": "Free time becomes super valuable and casual hangouts turn into two adults comparing their calendars.",
+      "zh": "空闲时间变得很宝贵，原来随意的聚会，可能变成两个成年人相互对照各自的日程表。",
+      "note": "hangout 在这里是聚会，不是常去的地点；turn into 表性质发生改变。 接上条的 comparing，不是互相比较纸质日历的款式。",
       "vocabs": [
         {
           "word": "casual hangouts",
@@ -1640,27 +1310,12 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 436640,
-      "endMs": 437959,
-      "en": "their calendars.",
-      "zh": "各自的日程表。",
-      "note": "接上条的 comparing，不是互相比较纸质日历的款式。",
-      "vocabs": [
-        {
-          "word": "their calendars",
-          "meaning": "他们各自的日程表",
-          "example": "The two delegates checked their calendars before confirming the visit."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 437959,
-      "endMs": 442120,
-      "en": "So people in their 30s are way more selective about what and who they spend their time",
-      "zh": "所以，许多人到了三十多岁，会更仔细地选时间花在哪些事、哪些人",
-      "note": "way 是口语程度词，修饰比较级 more。",
+      "id": 88,
+      "startMs": 437560,
+      "endMs": 442260,
+      "en": "So people in their 30s are way more selective about what and who they spend their time with.",
+      "zh": "所以，许多人到了三十多岁，会更仔细地选时间花在哪些事、哪些人身上。",
+      "note": "way 是口语程度词，修饰比较级 more。 这里跟上条 spend their time 连起来，构成 spend time with someone。",
       "vocabs": [
         {
           "word": "way more selective",
@@ -1670,24 +1325,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 442120,
-      "endMs": 443120,
-      "en": "with.",
-      "zh": "身上。",
-      "note": "这里跟上条 spend their time 连起来，构成 spend time with someone。",
-      "vocabs": [
-        {
-          "word": "with",
-          "meaning": "和；与",
-          "example": "Who do you usually spend time with after class?"
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 443120,
-      "endMs": 446519,
+      "id": 89,
+      "startMs": 442800,
+      "endMs": 445600,
       "en": "Smoking a joint drops way down their priority list.",
       "zh": "对很多人来说，吸食大麻就排得没那么靠前了。",
       "note": "和 priority list 连用，表示不再优先安排；不提供使用细节。",
@@ -1700,12 +1340,12 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 446519,
-      "endMs": 450639,
-      "en": "Even without falling out, you may simply become incompatible if your identity",
-      "zh": "就算没有闹翻，如果你的自我认同",
-      "note": "fall out 是非正式的人际表达，此处不是「掉出来」。",
+      "id": 90,
+      "startMs": 446320,
+      "endMs": 454680,
+      "en": "Even without falling out, you may simply become incompatible if your identity becomes tied up with weed or when your friends have a lot going on and you don't.",
+      "zh": "就算没有闹翻，如果你的自我认同越来越和大麻绑在一起，或彼此的生活节奏越来越不一样，你们也可能不再那么合得来。",
+      "note": "fall out 是非正式的人际表达，此处不是「掉出来」。 这里说的是身份认同与习惯相互捆绑，并非两人价值高低的比较。",
       "vocabs": [
         {
           "word": "without falling out",
@@ -1715,24 +1355,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 450680,
-      "endMs": 455320,
-      "en": "becomes tied up with weed or when your friends have a lot going on and you don't.",
-      "zh": "越来越和大麻绑在一起，或彼此的生活节奏越来越不一样，你们也可能不再那么合得来。",
-      "note": "这里说的是身份认同与习惯相互捆绑，并非两人价值高低的比较。",
-      "vocabs": [
-        {
-          "word": "tied up with",
-          "meaning": "和……牢牢联系在一起",
-          "example": "Her memories of the town are tied up with the old station."
-        }
-      ]
-    },
-    {
-      "id": 116,
-      "startMs": 455320,
-      "endMs": 459320,
+      "id": 91,
+      "startMs": 455080,
+      "endMs": 458620,
       "en": "This happens a lot without weed, but weed can supercharge it.",
       "zh": "即使与大麻无关，朋友渐行渐远也很常见；视频的观点是，大麻相关问题可能加剧这一过程。",
       "note": "supercharge 带夸张语气，it 指人际疏远，不表示普遍因果。",
@@ -1745,12 +1370,12 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 459320,
-      "endMs": 463680,
-      "en": "So many problematic weed users focus on a small circle of friends and acquaintances",
-      "zh": "于是，有些因大麻使用而遇到困难的人，会把往来集中在一小圈朋友或熟人中，",
-      "note": "circle 比喻社交范围；acquaintances 指认识但未必亲近的人。",
+      "id": 92,
+      "startMs": 459300,
+      "endMs": 464920,
+      "en": "So many problematic weed users focus on a small circle of friends and acquaintances who are also using weed.",
+      "zh": "于是，有些因大麻使用而遇到困难的人，会把往来集中在一小圈朋友或熟人中，而这些人也在使用大麻。",
+      "note": "circle 比喻社交范围；acquaintances 指认识但未必亲近的人。 who 回指前面的朋友和熟人，also 说明共同习惯；这是可能出现的社交模式。",
       "vocabs": [
         {
           "word": "a small circle of friends and acquaintances",
@@ -1760,24 +1385,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 463680,
-      "endMs": 465000,
-      "en": "who are also using weed.",
-      "zh": "而这些人也在使用大麻。",
-      "note": "who 回指前面的朋友和熟人，also 说明共同习惯；这是可能出现的社交模式。",
-      "vocabs": [
-        {
-          "word": "who are also using weed",
-          "meaning": "也在使用大麻的人",
-          "example": "The researcher interviewed adults who are also using weed."
-        }
-      ]
-    },
-    {
-      "id": 119,
-      "startMs": 465000,
-      "endMs": 467000,
+      "id": 93,
+      "startMs": 465260,
+      "endMs": 467160,
       "en": "This can create an isolation trap.",
       "zh": "这可能让人掉进一个越来越孤立的陷阱。",
       "note": "trap 在此指不容易摆脱的社会处境。",
@@ -1790,12 +1400,12 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 467000,
-      "endMs": 470000,
-      "en": "If your friends quit or they withdraw to use it alone,",
-      "zh": "如果朋友停止使用大麻，或退出社交、改成独自使用，",
-      "note": "这里指不再和朋友一起活动，不是医学上的戒断。",
+      "id": 94,
+      "startMs": 467160,
+      "endMs": 473000,
+      "en": "If your friends quit or they withdraw to use it alone, you can face sudden isolation and loneliness.",
+      "zh": "如果朋友停止使用大麻，或退出社交、改成独自使用，你可能突然发现自己形单影只，还很寂寞。",
+      "note": "这里指不再和朋友一起活动，不是医学上的戒断。 前者侧重客观联系少，后者侧重主观感受。",
       "vocabs": [
         {
           "word": "withdraw",
@@ -1805,24 +1415,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 470000,
-      "endMs": 473000,
-      "en": "you can face sudden isolation and loneliness.",
-      "zh": "你可能突然发现自己形单影只，还很寂寞。",
-      "note": "前者侧重客观联系少，后者侧重主观感受。",
-      "vocabs": [
-        {
-          "word": "isolation and loneliness",
-          "meaning": "与人隔绝和孤独感",
-          "example": "The group helps newcomers cope with isolation and loneliness."
-        }
-      ]
-    },
-    {
-      "id": 122,
-      "startMs": 473000,
-      "endMs": 478000,
+      "id": 95,
+      "startMs": 473720,
+      "endMs": 477980,
       "en": "Or you may feel pressure to keep using it because you're scared of losing your friends.",
       "zh": "也可能为了不失去朋友，感到不得不继续使用。",
       "note": "to 后接动作；这里说的是可能出现的同伴压力。",
@@ -1835,12 +1430,12 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 478000,
-      "endMs": 482000,
-      "en": "It's harder and takes longer to make new friends in your 30s than in your 20s,",
-      "zh": "旁白说，和二十多岁相比，三十多岁时结交新朋友可能更难、也更慢。",
-      "note": "make 在此指建立关系；年龄对比是片中的概括，因人而异。",
+      "id": 96,
+      "startMs": 478440,
+      "endMs": 486480,
+      "en": "It's harder and takes longer to make new friends in your 30s than in your 20s, so to change your situation you need courage, energy and motivation.",
+      "zh": "旁白说，和二十多岁相比，三十多岁时结交新朋友可能更难、也更慢。所以，要改变处境，需要勇气、精力和动力。",
+      "note": "make 在此指建立关系；年龄对比是片中的概括，因人而异。 situation 指当下处境，不只是一时的情绪。",
       "vocabs": [
         {
           "word": "make new friends",
@@ -1850,42 +1445,27 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 482000,
-      "endMs": 486000,
-      "en": "so to change your situation you need courage, energy and motivation.",
-      "zh": "所以，要改变处境，需要勇气、精力和动力。",
-      "note": "situation 指当下处境，不只是一时的情绪。",
-      "vocabs": [
-        {
-          "word": "change your situation",
-          "meaning": "改变自己的处境",
-          "example": "One decision may not change your situation overnight."
-        }
-      ]
-    },
-    {
-      "id": 125,
-      "startMs": 486000,
-      "endMs": 490000,
-      "en": "Things weed addiction makes much harder to master.",
+      "id": 97,
+      "startMs": 486900,
+      "endMs": 489580,
+      "en": "Things weed addiction makes much harder to muster.",
       "zh": "而对大麻产生依赖，可能让这些事更难做到。",
-      "note": "much 强化比较级；master 本指熟练掌握，片中泛指做到或调动这些能力。",
+      "note": "muster 指设法聚集、唤起（勇气、力量等），承接前条的 courage, energy and motivation。",
       "vocabs": [
         {
-          "word": "much harder to master",
-          "meaning": "更难掌握得多",
-          "example": "The new rhythm was much harder to master."
+          "word": "harder to muster",
+          "meaning": "更难鼓起或调动",
+          "example": "When she was exhausted, courage was harder to muster."
         }
       ]
     },
     {
-      "id": 126,
-      "startMs": 490000,
-      "endMs": 494000,
-      "en": "Worse still, people who feel lonely tend to use more weed to cope,",
-      "zh": "更糟的是，有孤独感的人可能会用更多大麻来应对，",
-      "note": "用比较级引出进一步的坏处；tend to 描述倾向，不是每个人都这样。",
+      "id": 98,
+      "startMs": 490140,
+      "endMs": 496400,
+      "en": "Worse still, people who feel lonely tend to use more weed to cope, which is linked to even more social isolation.",
+      "zh": "更糟的是，有孤独感的人可能会用更多大麻来应对，而这种情况又与更严重的社交孤立有关。",
+      "note": "用比较级引出进一步的坏处；tend to 描述倾向，不是每个人都这样。 表示发现关联，不等于证明单向因果。",
       "vocabs": [
         {
           "word": "worse still",
@@ -1895,24 +1475,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 494000,
-      "endMs": 497000,
-      "en": "which is linked to even more social isolation.",
-      "zh": "而这种情况又与更严重的社交孤立有关。",
-      "note": "表示发现关联，不等于证明单向因果。",
-      "vocabs": [
-        {
-          "word": "is linked to",
-          "meaning": "与……有关联",
-          "example": "Poor lighting is linked to lower satisfaction in the survey."
-        }
-      ]
-    },
-    {
-      "id": 128,
-      "startMs": 497000,
-      "endMs": 499000,
+      "id": 99,
+      "startMs": 496940,
+      "endMs": 499420,
       "en": "Weed can fill the role of your best friend.",
       "zh": "大麻甚至可能代替你最好的朋友。",
       "note": "role 在此为比喻，指使用大麻可能暂时代替社交陪伴。",
@@ -1925,9 +1490,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 499000,
-      "endMs": 503000,
+      "id": 100,
+      "startMs": 499760,
+      "endMs": 502840,
       "en": "It's there when you're lonely, it makes you feel okay in the moment.",
       "zh": "孤单时有它陪着，当下也会好受一点。",
       "note": "强调短暂体验，不代表长期作用。",
@@ -1940,9 +1505,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 503000,
-      "endMs": 505000,
+      "id": 101,
+      "startMs": 503600,
+      "endMs": 505160,
       "en": "Your love life can also suffer.",
       "zh": "感情生活也可能受影响。",
       "note": "love life 泛指恋爱和亲密关系；can 表可能性。",
@@ -1955,12 +1520,12 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 505000,
-      "endMs": 509000,
-      "en": "Social anxiety and complacency is a great motivator to put off dating",
-      "zh": "社交焦虑，加上安于现状，很容易让人一再推迟约会，",
-      "note": "put off 可接动名词，表示延后做某事。",
+      "id": 102,
+      "startMs": 505780,
+      "endMs": 514120,
+      "en": "Social anxiety and complacency is a great motivator to put off dating and having sexual experiences in your 20s, and it doesn't get much easier as time passes.",
+      "zh": "社交焦虑，加上安于现状，很容易让人一再推迟约会，也推迟二十多岁时可能发生的亲密经历。而时间过去了，这些事也未必就会变容易。",
+      "note": "put off 可接动名词，表示延后做某事。 20s 这里指年龄段；是否建立亲密关系没有统一时间表。 as 表示两个过程随时间并行，不等于必然有某种结果。",
       "vocabs": [
         {
           "word": "put off dating",
@@ -1970,39 +1535,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 509000,
-      "endMs": 512000,
-      "en": "and having sexual experiences in your 20s,",
-      "zh": "也推迟二十多岁时可能发生的亲密经历。",
-      "note": "20s 这里指年龄段；是否建立亲密关系没有统一时间表。",
-      "vocabs": [
-        {
-          "word": "in your 20s",
-          "meaning": "在你二十多岁时",
-          "example": "People often change plans several times in their 20s."
-        }
-      ]
-    },
-    {
-      "id": 133,
-      "startMs": 512000,
-      "endMs": 514000,
-      "en": "and it doesn't get much easier as time passes.",
-      "zh": "而时间过去了，这些事也未必就会变容易。",
-      "note": "as 表示两个过程随时间并行，不等于必然有某种结果。",
-      "vocabs": [
-        {
-          "word": "as time passes",
-          "meaning": "随着时间推移",
-          "example": "The writing on the wall may fade as time passes."
-        }
-      ]
-    },
-    {
-      "id": 134,
-      "startMs": 514000,
-      "endMs": 518000,
+      "id": 103,
+      "startMs": 514820,
+      "endMs": 518180,
       "en": "In relationships, weed addiction can be extremely disruptive.",
       "zh": "在亲密关系中，对大麻的依赖也可能带来很大干扰。",
       "note": "extremely 加强语气；can 保留个体差异。",
@@ -2015,12 +1550,12 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 518000,
-      "endMs": 522000,
-      "en": "Reports show that partners of daily users can feel neglected,",
-      "zh": "有报告指出，每天使用大麻的人，其伴侣可能会觉得被冷落。",
-      "note": "neglected 描述感受；是报告中的可能体验，不是关系必然走向。",
+      "id": 104,
+      "startMs": 518900,
+      "endMs": 525640,
+      "en": "Reports show that partners of daily users can feel neglected, that couple communication can break down and that trust evaporates.",
+      "zh": "有报告指出，每天使用大麻的人，其伴侣可能会觉得被冷落。两个人可能沟通不畅，信任也会一点点消散。",
+      "note": "neglected 描述感受；是报告中的可能体验，不是关系必然走向。 evaporate 原指蒸发，这里比喻信任消失。",
       "vocabs": [
         {
           "word": "feel neglected",
@@ -2030,27 +1565,12 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 522000,
-      "endMs": 526000,
-      "en": "that couple communication can break down and that trust evaporates.",
-      "zh": "两个人可能沟通不畅，信任也会一点点消散。",
-      "note": "evaporate 原指蒸发，这里比喻信任消失。",
-      "vocabs": [
-        {
-          "word": "trust evaporates",
-          "meaning": "信任逐渐消散",
-          "example": "When promises are repeatedly broken, trust evaporates."
-        }
-      ]
-    },
-    {
-      "id": 137,
-      "startMs": 526000,
-      "endMs": 528000,
-      "en": "The addicted partner usually doesn't realize",
-      "zh": "片中说，对大麻形成依赖的那一方有时并未意识到",
-      "note": "realize 表认识到某个事实，不是实现目标；注意是片中概括。",
+      "id": 105,
+      "startMs": 525640,
+      "endMs": 533060,
+      "en": "The addicted partner usually doesn't realize how poorly they're handling relationship issues and can be blindsided when their love leaves them.",
+      "zh": "片中说，对大麻形成依赖的那一方有时并未意识到自己应对感情问题的方式有多不妥，等伴侣离开时，才觉得猝不及防。",
+      "note": "realize 表认识到某个事实，不是实现目标；注意是片中概括。 handle 在抽象语境中是应付或处理，不是用手拿。 blindside 比喻从看不见的方向而来的意外打击。",
       "vocabs": [
         {
           "word": "doesn't realize",
@@ -2060,42 +1580,12 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 528000,
-      "endMs": 530000,
-      "en": "how poorly they're handling relationship issues",
-      "zh": "自己应对感情问题的方式有多不妥，",
-      "note": "handle 在抽象语境中是应付或处理，不是用手拿。",
-      "vocabs": [
-        {
-          "word": "handling relationship issues",
-          "meaning": "处理感情关系中的问题",
-          "example": "The characters have very different ways of handling relationship issues."
-        }
-      ]
-    },
-    {
-      "id": 139,
-      "startMs": 530000,
-      "endMs": 533000,
-      "en": "and can be blindsided when their love leaves them.",
-      "zh": "等伴侣离开时，才觉得猝不及防。",
-      "note": "blindside 比喻从看不见的方向而来的意外打击。",
-      "vocabs": [
-        {
-          "word": "can be blindsided",
-          "meaning": "可能会措手不及",
-          "example": "People can be blindsided by an unexpected change of plans."
-        }
-      ]
-    },
-    {
-      "id": 140,
-      "startMs": 533000,
-      "endMs": 536000,
-      "en": "And to be frank, in their 30s people want a partner",
-      "zh": "坦白说，在旁白看来，到了三十多岁，有些人会希望另一半",
-      "note": "表示接下来要直说个人看法，不把看法当作普遍规则。",
+      "id": 106,
+      "startMs": 533560,
+      "endMs": 540980,
+      "en": "And to be frank, in their 30s people want a partner who's ready to share the growing responsibilities of adulthood and wants to build a life together.",
+      "zh": "坦白说，在旁白看来，到了三十多岁，有些人会希望另一半愿意和自己一起承担越来越多的成年生活责任，也愿意一起建立共同的生活。",
+      "note": "表示接下来要直说个人看法，不把看法当作普遍规则。 share 这里指分担，而不只是共享信息。 build 是渐进过程的比喻，不是一次性完成。",
       "vocabs": [
         {
           "word": "to be frank",
@@ -2105,39 +1595,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 536000,
-      "endMs": 539000,
-      "en": "who's ready to share the growing responsibilities of adulthood",
-      "zh": "愿意和自己一起承担越来越多的成年生活责任，",
-      "note": "share 这里指分担，而不只是共享信息。",
-      "vocabs": [
-        {
-          "word": "share the growing responsibilities",
-          "meaning": "共同承担不断增加的责任",
-          "example": "The neighbors agreed to share the growing responsibilities of the garden."
-        }
-      ]
-    },
-    {
-      "id": 142,
-      "startMs": 539000,
-      "endMs": 541000,
-      "en": "and wants to build a life together.",
-      "zh": "也愿意一起建立共同的生活。",
-      "note": "build 是渐进过程的比喻，不是一次性完成。",
-      "vocabs": [
-        {
-          "word": "build a life together",
-          "meaning": "一起经营生活",
-          "example": "They moved closer to family to build a life together."
-        }
-      ]
-    },
-    {
-      "id": 143,
-      "startMs": 541000,
-      "endMs": 545000,
+      "id": 107,
+      "startMs": 541440,
+      "endMs": 544960,
       "en": "The older you get, the more unattractive your weed addiction makes you.",
       "zh": "在旁白看来，随着年纪增长，大麻依赖造成的困难也可能影响亲密关系。",
       "note": "the + 比较级接下半句构成变化对照；片中的吸引力评价不代表人的价值。",
@@ -2150,9 +1610,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 545000,
-      "endMs": 549000,
+      "id": 108,
+      "startMs": 545720,
+      "endMs": 549080,
       "en": "Okay, but who needs friends or love if you have a career, right?",
       "zh": "好吧，可只要有事业，谁还需要朋友或爱情呢，对吧？",
       "note": "这是带反讽的反问，用来转到职业话题。",
@@ -2165,9 +1625,9 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 549000,
-      "endMs": 553000,
+      "id": 109,
+      "startMs": 549660,
+      "endMs": 552680,
       "en": "Well, the achievement delay machine.",
       "zh": "那么，就来说说这台“成就拖延机”。",
       "note": "是小节标题，用机器比喻机会和进展被一次次拖后。",
@@ -2180,12 +1640,12 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 553000,
-      "endMs": 556000,
-      "en": "Long-term studies show that heavy weed users are more likely",
-      "zh": "一些长期研究发现，大量使用大麻的人更可能",
-      "note": "后接 to do 表比较概率，不等于确定结果或唯一因果。",
+      "id": 110,
+      "startMs": 552680,
+      "endMs": 559840,
+      "en": "Long-term studies show that heavy weed users are more likely to end up with reduced academic performance, a worse education,",
+      "zh": "一些长期研究发现，大量使用大麻的人更可能后来遇到学习成绩下滑、受教育机会或成果较少的情况，",
+      "note": "后接 to do 表比较概率，不等于确定结果或唯一因果。 academic performance 指学习表现，不能单凭成绩断定原因。",
       "vocabs": [
         {
           "word": "are more likely",
@@ -2195,27 +1655,12 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 556000,
-      "endMs": 560000,
-      "en": "to end up with reduced academic performance, a worse education,",
-      "zh": "后来遇到学习成绩下滑、受教育机会或成果较少的情况，",
-      "note": "academic performance 指学习表现，不能单凭成绩断定原因。",
-      "vocabs": [
-        {
-          "word": "reduced academic performance",
-          "meaning": "学习成绩下降；学业表现较差",
-          "example": "The study tracked reduced academic performance after long absences."
-        }
-      ]
-    },
-    {
-      "id": 148,
-      "startMs": 560000,
-      "endMs": 564000,
-      "en": "lower income, less savings and less stable employment,",
-      "zh": "也更可能收入和储蓄较少、工作较不稳定。",
-      "note": "less stable 修饰 employment，说的是稳定程度，不是是否工作。",
+      "id": 111,
+      "startMs": 560260,
+      "endMs": 567760,
+      "en": "lower income, less savings and less stable employment, even when compared to people from similar family backgrounds and social class.",
+      "zh": "也更可能收入和储蓄较少、工作较不稳定。即使与家庭背景和社会阶层相近的人相比，研究中也看到了这种差异。",
+      "note": "less stable 修饰 employment，说的是稳定程度，不是是否工作。 比较相似人群可减少部分混杂影响，但仍不能由这句话推断唯一因果。",
       "vocabs": [
         {
           "word": "less stable employment",
@@ -2225,24 +1670,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 564000,
-      "endMs": 568000,
-      "en": "even when compared to people from similar family backgrounds and social class.",
-      "zh": "即使与家庭背景和社会阶层相近的人相比，研究中也看到了这种差异。",
-      "note": "比较相似人群可减少部分混杂影响，但仍不能由这句话推断唯一因果。",
-      "vocabs": [
-        {
-          "word": "similar family backgrounds",
-          "meaning": "相近的家庭背景",
-          "example": "The two classmates came from similar family backgrounds."
-        }
-      ]
-    },
-    {
-      "id": 150,
-      "startMs": 568000,
-      "endMs": 571000,
+      "id": 112,
+      "startMs": 568480,
+      "endMs": 571100,
       "en": "Many people with weed addiction struggle to show up for work.",
       "zh": "片中称，一些大麻依赖者连按时到岗都可能很吃力。",
       "note": "show up 是口语，表示到场。",
@@ -2255,12 +1685,12 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 571000,
-      "endMs": 573000,
-      "en": "They're not productive, they procrastinate",
-      "zh": "他们可能效率下降、拖延任务，",
-      "note": "procrastinate 指该做的事一再推后，并非一般性的休息。",
+      "id": 113,
+      "startMs": 571420,
+      "endMs": 575260,
+      "en": "They're not productive, they procrastinate and they fail to meet their responsibilities.",
+      "zh": "他们可能效率下降、拖延任务，也难以履行工作职责。",
+      "note": "procrastinate 指该做的事一再推后，并非一般性的休息。 meet 在这里指做到某种要求，不是与人见面。",
       "vocabs": [
         {
           "word": "they procrastinate",
@@ -2270,24 +1700,9 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 573000,
-      "endMs": 576000,
-      "en": "and they fail to meet their responsibilities.",
-      "zh": "也难以履行工作职责。",
-      "note": "meet 在这里指做到某种要求，不是与人见面。",
-      "vocabs": [
-        {
-          "word": "meet their responsibilities",
-          "meaning": "履行职责",
-          "example": "The volunteers need clear instructions to meet their responsibilities."
-        }
-      ]
-    },
-    {
-      "id": 153,
-      "startMs": 576000,
-      "endMs": 580000,
+      "id": 114,
+      "startMs": 576100,
+      "endMs": 580080,
       "en": "The consequences of missed opportunities and bad decisions slowly accumulate.",
       "zh": "错过的机会和欠妥的决定，其后果会慢慢累积。",
       "note": "accumulate 表示小量随时间逐步增加。",
@@ -2300,12 +1715,12 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 580000,
-      "endMs": 583000,
-      "en": "Maybe you skipped networking events, had no ambition",
-      "zh": "比如，你可能错过拓展人脉的活动，也失去了一些上进的动力，",
-      "note": "networking 在这里指建立职业联系，不是连接计算机。",
+      "id": 115,
+      "startMs": 580080,
+      "endMs": 586800,
+      "en": "Maybe you skipped networking events, had no ambition and didn't get promoted or hopped between entry-level jobs.",
+      "zh": "比如，你可能错过拓展人脉的活动，也失去了一些上进的动力，没有得到晋升，或者一直在不同的入门岗位之间跳来跳去。",
+      "note": "networking 在这里指建立职业联系，不是连接计算机。 entry-level 是复合形容词，指经验要求较少的岗位。",
       "vocabs": [
         {
           "word": "networking events",
@@ -2315,27 +1730,12 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 583000,
-      "endMs": 587000,
-      "en": "and didn't get promoted or hopped between entry-level jobs.",
-      "zh": "没有得到晋升，或者一直在不同的入门岗位之间跳来跳去。",
-      "note": "entry-level 是复合形容词，指经验要求较少的岗位。",
-      "vocabs": [
-        {
-          "word": "entry-level jobs",
-          "meaning": "入门岗位",
-          "example": "The fair featured several entry-level jobs."
-        }
-      ]
-    },
-    {
-      "id": 156,
-      "startMs": 587000,
-      "endMs": 589000,
-      "en": "It's also much harder to build up savings",
-      "zh": "存钱也可能变得更难，",
-      "note": "build up 强调一点点增加，而不是一下获得。",
+      "id": 116,
+      "startMs": 587300,
+      "endMs": 591880,
+      "en": "It's also much harder to build up savings since the addiction can cost you thousands each year.",
+      "zh": "存钱也可能变得更难，因为依赖带来的开销，按片中举例，一年可能就要花好几千。",
+      "note": "build up 强调一点点增加，而不是一下获得。 thousands 泛指几千；具体花费因币种、地区和个人情况而异。",
       "vocabs": [
         {
           "word": "build up savings",
@@ -2345,24 +1745,9 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 589000,
-      "endMs": 592000,
-      "en": "since the addiction can cost you thousands each year.",
-      "zh": "因为依赖带来的开销，按片中举例，一年可能就要花好几千。",
-      "note": "thousands 泛指几千；具体花费因币种、地区和个人情况而异。",
-      "vocabs": [
-        {
-          "word": "cost you thousands",
-          "meaning": "花掉你好几千",
-          "example": "Ignoring a leak can cost you thousands in repairs."
-        }
-      ]
-    },
-    {
-      "id": 158,
-      "startMs": 592000,
-      "endMs": 596000,
+      "id": 117,
+      "startMs": 592440,
+      "endMs": 596440,
       "en": "In your 20s, you transition from being useless to being good at something.",
       "zh": "在二十多岁，人往往会从缺少经验，慢慢练出一技之长。",
       "note": "be good at 后接名词或动名词；原片用尖锐措辞做对比，这里把重点放在技能成长。",
@@ -2375,9 +1760,9 @@
       ]
     },
     {
-      "id": 159,
-      "startMs": 596000,
-      "endMs": 601000,
+      "id": 118,
+      "startMs": 596920,
+      "endMs": 601260,
       "en": "And so in your 30s, expectations from others and yourself change sharply.",
       "zh": "所以到了三十多岁，别人对你的期待，以及你对自己的期待，都可能明显变化。",
       "note": "sharply 强调幅度大或来得快；并非所有人的年龄轨迹都相同。",
@@ -2390,12 +1775,12 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 601000,
-      "endMs": 604000,
-      "en": "People tend to cut you a lot of slack when you're young,",
-      "zh": "年轻时，人们往往比较愿意谅解你，",
-      "note": "cut someone slack 是口语，意思是给对方留余地。",
+      "id": 119,
+      "startMs": 601860,
+      "endMs": 605860,
+      "en": "People tend to cut you a lot of slack when you're young, but this has an expiration date.",
+      "zh": "年轻时，人们往往比较愿意谅解你，不过，这种宽容也有个期限。",
+      "note": "cut someone slack 是口语，意思是给对方留余地。 把别人给的宽容比作会到期的东西；不是指存在某个固定年龄。",
       "vocabs": [
         {
           "word": "cut you a lot of slack",
@@ -2405,27 +1790,12 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 604000,
-      "endMs": 606000,
-      "en": "but this has an expiration date.",
-      "zh": "不过，这种宽容也有个期限。",
-      "note": "把别人给的宽容比作会到期的东西；不是指存在某个固定年龄。",
-      "vocabs": [
-        {
-          "word": "an expiration date",
-          "meaning": "到期日；时限",
-          "example": "The author jokes that every excuse has an expiration date."
-        }
-      ]
-    },
-    {
-      "id": 162,
-      "startMs": 606000,
-      "endMs": 609000,
-      "en": "The older you get, the worse it feels to compare yourself to peers",
-      "zh": "年纪渐长，拿自己和同龄人相比时，可能会更不好受，",
-      "note": "peers 可指同龄人或同阶段的人，不等于能用同一标准衡量每个人。",
+      "id": 120,
+      "startMs": 606300,
+      "endMs": 611880,
+      "en": "The older you get, the worse it feels to compare yourself to peers that are moving on in life and start achieving things.",
+      "zh": "年纪渐长，拿自己和同龄人相比时，可能会更不好受，特别是看到他们不断向前、开始取得一些成果。",
+      "note": "peers 可指同龄人或同阶段的人，不等于能用同一标准衡量每个人。 moving on 在这里不是搬家，而是进入新阶段。",
       "vocabs": [
         {
           "word": "compare yourself to peers",
@@ -2435,24 +1805,9 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 609000,
-      "endMs": 612000,
-      "en": "that are moving on in life and start achieving things.",
-      "zh": "特别是看到他们不断向前、开始取得一些成果。",
-      "note": "moving on 在这里不是搬家，而是进入新阶段。",
-      "vocabs": [
-        {
-          "word": "moving on in life",
-          "meaning": "在生活里继续向前走",
-          "example": "The novel follows siblings moving on in life at different speeds."
-        }
-      ]
-    },
-    {
-      "id": 164,
-      "startMs": 612000,
-      "endMs": 614000,
+      "id": 121,
+      "startMs": 612680,
+      "endMs": 613960,
       "en": "And it's not just career goals.",
       "zh": "而且，这还不只是职业目标的问题。",
       "note": "not just 暗示后面还要谈工作以外的生活。",
@@ -2465,12 +1820,12 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 614000,
-      "endMs": 617000,
-      "en": "If you spend a decade or two using weed all the time,",
-      "zh": "旁白认为，如果一二十年里一直在用大麻，",
-      "note": "a decade 是十年；a decade or two 是约数，不是风险界线。",
+      "id": 122,
+      "startMs": 614640,
+      "endMs": 618600,
+      "en": "If you spend a decade or two using weed all the time, you grow less as a person.",
+      "zh": "旁白认为，如果一二十年里一直在用大麻，个人成长也可能受到影响。",
+      "note": "a decade 是十年；a decade or two 是约数，不是风险界线。 grow 在此指经验或技能成长；不是人作为个体的价值变低。",
       "vocabs": [
         {
           "word": "a decade or two",
@@ -2480,24 +1835,9 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 617000,
-      "endMs": 619000,
-      "en": "you grow less as a person.",
-      "zh": "个人成长也可能受到影响。",
-      "note": "grow 在此指经验或技能成长；不是人作为个体的价值变低。",
-      "vocabs": [
-        {
-          "word": "grow less as a person",
-          "meaning": "个人成长可能较少",
-          "example": "The essay asks whether we grow less as a person when we avoid every challenge."
-        }
-      ]
-    },
-    {
-      "id": 167,
-      "startMs": 619000,
-      "endMs": 620000,
+      "id": 123,
+      "startMs": 619020,
+      "endMs": 620220,
       "en": "You probably traveled less.",
       "zh": "比如可能少了些旅行的经历。",
       "note": "probably 保留不确定性；这是影片举例，不预设每个人都想旅行。",
@@ -2510,9 +1850,9 @@
       ]
     },
     {
-      "id": 168,
-      "startMs": 620000,
-      "endMs": 625259,
+      "id": 124,
+      "startMs": 620440,
+      "endMs": 625060,
       "en": "went out less, met fewer people, had fewer interesting experiences, and in a way",
       "zh": "出门少了，认识的人少了，有趣的经历也少了，从某种意义上说，",
       "note": "people 是可数复数，用 fewer；went out less 中 less 修饰频率。",
@@ -2525,9 +1865,9 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 625259,
-      "endMs": 630460,
+      "id": 125,
+      "startMs": 625060,
+      "endMs": 629720,
       "en": "lived less than your peers, which also really becomes noticeable in your thirties.",
       "zh": "你的生活体验比同龄人少，这种差别到了三十多岁可能更明显。",
       "note": "这里是旁白对生活体验减少的比喻，不是指寿命缩短。",
@@ -2540,9 +1880,9 @@
       ]
     },
     {
-      "id": 170,
-      "startMs": 630460,
-      "endMs": 635560,
+      "id": 126,
+      "startMs": 630360,
+      "endMs": 635160,
       "en": "In some studies, long-term chronic weed users had significantly lower life satisfaction,",
       "zh": "有些研究发现，长期频繁使用大麻的人，生活满意度显著更低，",
       "note": "这是研究中的群体关联，不能断定个体原因；心理状态和使用行为也可能相互影响。",
@@ -2555,12 +1895,12 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 635560,
-      "endMs": 640080,
-      "en": "from their motivation and pursuit of personal goals, social and love life, to careers",
-      "zh": "涉及动力、个人目标的追求、社交和感情生活，也涉及职业",
-      "note": "pursuit of 表示主动追求某物；这里列出多个生活领域。",
+      "id": 127,
+      "startMs": 635540,
+      "endMs": 640640,
+      "en": "from their motivation and pursuit of personal goals, social and love life, to careers and options.",
+      "zh": "涉及动力、个人目标的追求、社交和感情生活，也涉及职业发展和可选机会。",
+      "note": "pursuit of 表示主动追求某物；这里列出多个生活领域。 承接前一句 careers，概括可走的职业或生活道路。",
       "vocabs": [
         {
           "word": "pursuit of personal goals",
@@ -2570,24 +1910,9 @@
       ]
     },
     {
-      "id": 172,
-      "startMs": 640080,
-      "endMs": 641240,
-      "en": "and options.",
-      "zh": "发展和可选机会。",
-      "note": "承接前一句 careers，概括可走的职业或生活道路。",
-      "vocabs": [
-        {
-          "word": "options",
-          "meaning": "可选机会；选择",
-          "example": "Additional training gave her more options."
-        }
-      ]
-    },
-    {
-      "id": 173,
-      "startMs": 641240,
-      "endMs": 646060,
+      "id": 128,
+      "startMs": 641140,
+      "endMs": 645400,
       "en": "Your life may just overall be much less fun and fulfilling than it could have been.",
       "zh": "整体而言，你的生活可能比原本能过上的没那么有趣，也没那么充实。",
       "note": "fulfilling 指让人感觉充实；may 表示可能，不是确定结果。",
@@ -2600,9 +1925,9 @@
       ]
     },
     {
-      "id": 174,
-      "startMs": 646060,
-      "endMs": 651300,
+      "id": 129,
+      "startMs": 645640,
+      "endMs": 650220,
       "en": "On top of all this, your mental health is the final thing that you may erode over time.",
       "zh": "除此之外，你的心理健康也可能随时间受到影响。",
       "note": "用来在已列出的事项之外再加一项；erode 比喻逐渐受损。",
@@ -2615,9 +1940,9 @@
       ]
     },
     {
-      "id": 175,
-      "startMs": 651300,
-      "endMs": 653700,
+      "id": 130,
+      "startMs": 650720,
+      "endMs": 652460,
       "en": "The prison of weed.",
       "zh": "大麻依赖的牢笼。",
       "note": "prison 是片中比喻，形容依赖让人感到被困，不是评价人的品格。",
@@ -2630,12 +1955,12 @@
       ]
     },
     {
-      "id": 176,
-      "startMs": 653700,
-      "endMs": 658660,
-      "en": "What makes weed addiction so devious is how at first it can seem to improve your mental",
-      "zh": "大麻依赖难以察觉的一点是，刚开始它似乎能改善你的心理",
-      "note": "seem to 强调主观感受或表象，不能等同于临床获益。",
+      "id": 131,
+      "startMs": 653080,
+      "endMs": 659020,
+      "en": "What makes weed addiction so devious is how at first it can seem to improve your mental health.",
+      "zh": "大麻依赖难以察觉的一点是，刚开始它似乎能改善你的心理状态。",
+      "note": "seem to 强调主观感受或表象，不能等同于临床获益。 与上一条末尾 mental 连读，合成 mental health。",
       "vocabs": [
         {
           "word": "at first",
@@ -2645,24 +1970,9 @@
       ]
     },
     {
-      "id": 177,
-      "startMs": 658660,
-      "endMs": 659660,
-      "en": "health.",
-      "zh": "状态。",
-      "note": "与上一条末尾 mental 连读，合成 mental health。",
-      "vocabs": [
-        {
-          "word": "health",
-          "meaning": "健康；健康状态",
-          "example": "The report considers both physical and mental health."
-        }
-      ]
-    },
-    {
-      "id": 178,
-      "startMs": 659660,
-      "endMs": 664980,
+      "id": 132,
+      "startMs": 659500,
+      "endMs": 664260,
       "en": "It can calm anxiety or depressive feelings, make you more relaxed and feel less lonely.",
       "zh": "它可能暂时缓和焦虑或低落，让人放松些，也没那么孤单。",
       "note": "less 修饰形容词 lonely；这里转述短期主观体验，不是治疗建议。",
@@ -2675,9 +1985,9 @@
       ]
     },
     {
-      "id": 179,
-      "startMs": 664980,
-      "endMs": 670859,
+      "id": 133,
+      "startMs": 664640,
+      "endMs": 670020,
       "en": "But weed acts on your brain's reward system, and the effects can flip without you noticing.",
       "zh": "但大麻会影响大脑的奖赏系统，最初的感受可能不知不觉就反过来了。",
       "note": "指与学习、动机和奖赏有关的脑内过程；flip 比喻出现反转。",
@@ -2690,12 +2000,12 @@
       ]
     },
     {
-      "id": 180,
-      "startMs": 670859,
-      "endMs": 675160,
+      "id": 134,
+      "startMs": 670460,
+      "endMs": 675180,
       "en": "Weed can damage your ability to regulate your emotions, and can worsen anxiety or",
       "zh": "它可能影响你调节情绪的能力，加重焦虑或",
-      "note": "can 表示风险；心理困扰与大麻使用的关系可能双向，并受其他因素影响。",
+      "note": "can 表示风险；心理困扰与大麻使用的关系可能双向，并受其他因素影响。 CDC 也指出大麻使用与焦虑、抑郁等存在关联，但不能把相关性一律推成单向因果。参考：https://www.cdc.gov/cannabis/health-effects/mental-health.html",
       "vocabs": [
         {
           "word": "regulate your emotions",
@@ -2705,12 +2015,12 @@
       ]
     },
     {
-      "id": 181,
-      "startMs": 675160,
-      "endMs": 679800,
-      "en": "depressive feelings, and can escalate into serious mental disorders, which you might",
-      "zh": "低落情绪，严重时还可能伴随更重的精神健康问题。你也许会",
-      "note": "说明严重程度上升；本句是旁白描述的风险，不意味着个体一定如此发展。",
+      "id": 135,
+      "startMs": 675180,
+      "endMs": 683440,
+      "en": "depressive feelings, and can escalate into serious mental disorders, which you might think that you can self-medicate against by doing even more weed.",
+      "zh": "低落情绪，严重时还可能伴随更重的精神健康问题。你也许会以为再多用一些大麻就能自行缓解那些症状。",
+      "note": "说明严重程度上升；本句是旁白描述的风险，不意味着个体一定如此发展。 这里描述一种应对行为，并不认可它的效果或安全性。",
       "vocabs": [
         {
           "word": "escalate into",
@@ -2720,24 +2030,9 @@
       ]
     },
     {
-      "id": 182,
-      "startMs": 679800,
-      "endMs": 684480,
-      "en": "think that you can self-medicate against by doing even more weed.",
-      "zh": "以为再多用一些大麻就能自行缓解那些症状。",
-      "note": "这里描述一种应对行为，并不认可它的效果或安全性。",
-      "vocabs": [
-        {
-          "word": "self-medicate",
-          "meaning": "自行用药或借某种物质缓解症状",
-          "example": "The documentary explains why some people try to self-medicate."
-        }
-      ]
-    },
-    {
-      "id": 183,
-      "startMs": 684480,
-      "endMs": 689200,
+      "id": 136,
+      "startMs": 683960,
+      "endMs": 689140,
       "en": "This can impair your coping skills, making you fragile and easily overwhelmed, unable",
       "zh": "这种做法可能削弱你的应对能力，让你更容易感到吃不消，",
       "note": "coping 修饰 skills，指处理困难与压力的能力，不是人格标签。",
@@ -2750,12 +2045,12 @@
       ]
     },
     {
-      "id": 184,
-      "startMs": 689200,
-      "endMs": 694120,
-      "en": "to deal with stress, increase anxiety or depressive symptoms, worsen your mood,",
-      "zh": "更难应付压力，焦虑或低落症状可能加重，情绪也可能更糟，",
-      "note": "deal with 泛指处理；列举的是可能的体验，不构成诊断。",
+      "id": 137,
+      "startMs": 689140,
+      "endMs": 696140,
+      "en": "to deal with stress, increase anxiety or depressive symptoms, worsen your mood, cause mood swings and irritability.",
+      "zh": "更难应付压力，焦虑或低落症状可能加重，情绪也可能更糟，出现情绪起伏和容易烦躁的情况。",
+      "note": "deal with 泛指处理；列举的是可能的体验，不构成诊断。 通常指较明显的情绪变化，而非普通的短暂心情起伏。",
       "vocabs": [
         {
           "word": "deal with stress",
@@ -2765,27 +2060,12 @@
       ]
     },
     {
-      "id": 185,
-      "startMs": 694120,
-      "endMs": 696879,
-      "en": "cause mood swings and irritability.",
-      "zh": "出现情绪起伏和容易烦躁的情况。",
-      "note": "通常指较明显的情绪变化，而非普通的短暂心情起伏。",
-      "vocabs": [
-        {
-          "word": "mood swings",
-          "meaning": "情绪波动",
-          "example": "The survey asked whether participants noticed mood swings."
-        }
-      ]
-    },
-    {
-      "id": 186,
-      "startMs": 696879,
-      "endMs": 700960,
-      "en": "The addiction can hold back a dam of bottled up negative feelings that's ready to crash",
-      "zh": "依赖就像一座坝，暂时挡着积压的负面情绪，而这些情绪随时可能",
-      "note": "bottle up 比喻把感受闷在心里，是另一层容器意象。",
+      "id": 138,
+      "startMs": 696140,
+      "endMs": 703300,
+      "en": "The addiction can hold back a dam of bottled up negative feelings that's ready to crash into you and the people around you at any time.",
+      "zh": "依赖就像一座坝，暂时挡着积压的负面情绪，而这些情绪随时可能突然冲向你和你身边的人。",
+      "note": "bottle up 比喻把感受闷在心里，是另一层容器意象。 around you 既可以指附近的人，也可指生活圈中的人。",
       "vocabs": [
         {
           "word": "bottled up negative feelings",
@@ -2795,24 +2075,9 @@
       ]
     },
     {
-      "id": 187,
-      "startMs": 700960,
-      "endMs": 703960,
-      "en": "into you and the people around you at any time.",
-      "zh": "突然冲向你和你身边的人。",
-      "note": "around you 既可以指附近的人，也可指生活圈中的人。",
-      "vocabs": [
-        {
-          "word": "the people around you",
-          "meaning": "你身边的人",
-          "example": "The people around you may notice the change first."
-        }
-      ]
-    },
-    {
-      "id": 188,
+      "id": 139,
       "startMs": 703960,
-      "endMs": 706800,
+      "endMs": 706020,
       "en": "Until eventually, it doesn't work anymore.",
       "zh": "到最后，这种缓解办法也不再管用了。",
       "note": "anymore 强调先前与现在不同；it 指上文所说的暂时缓解。",
@@ -2825,9 +2090,9 @@
       ]
     },
     {
-      "id": 189,
-      "startMs": 706800,
-      "endMs": 711280,
+      "id": 140,
+      "startMs": 706820,
+      "endMs": 710520,
       "en": "Especially during a mental health crisis, weed can make things much worse for you.",
       "zh": "尤其在经历心理危机时，使用大麻可能让情况严重得多。",
       "note": "during 后接名词短语；这里转述视频的风险提示，不诊断个体。",
@@ -2840,12 +2105,12 @@
       ]
     },
     {
-      "id": 190,
-      "startMs": 711280,
-      "endMs": 714920,
-      "en": "On the flip side, there's research that shows that addicted people who give up weed",
-      "zh": "另一方面，有研究发现，停止使用大麻的依赖者可能会",
-      "note": "比喻翻到另一面，用来转折；群体研究不能保证个体结果。",
+      "id": 141,
+      "startMs": 711220,
+      "endMs": 717820,
+      "en": "On the flip side, there's research that shows that addicted people who give up weed experience a noticeable improvement in their mental health.",
+      "zh": "另一方面，有研究发现，停止使用大麻的依赖者可能会感到心理健康明显改善。",
+      "note": "比喻翻到另一面，用来转折；群体研究不能保证个体结果。 noticeable 指能觉察到；改善程度因人和研究条件而异。",
       "vocabs": [
         {
           "word": "On the flip side",
@@ -2855,24 +2120,9 @@
       ]
     },
     {
-      "id": 191,
-      "startMs": 714920,
-      "endMs": 718320,
-      "en": "experience a noticeable improvement in their mental health.",
-      "zh": "感到心理健康明显改善。",
-      "note": "noticeable 指能觉察到；改善程度因人和研究条件而异。",
-      "vocabs": [
-        {
-          "word": "a noticeable improvement",
-          "meaning": "明显的改善",
-          "example": "The teacher saw a noticeable improvement in attendance."
-        }
-      ]
-    },
-    {
-      "id": 192,
-      "startMs": 718320,
-      "endMs": 720040,
+      "id": 142,
+      "startMs": 718580,
+      "endMs": 719480,
       "en": "Here's the thing.",
       "zh": "重点是这样的。",
       "note": "常用来提醒听者接下来是说话人的关键判断。",
@@ -2885,12 +2135,12 @@
       ]
     },
     {
-      "id": 193,
-      "startMs": 720040,
-      "endMs": 724400,
-      "en": "All the negatives we talked about, missing your life as it flies by, social isolation",
-      "zh": "我们谈到的种种影响，比如眼看生活飞逝却错过它、与人隔绝，",
-      "note": "fly by 比喻时间过得快；it 指生活。",
+      "id": 143,
+      "startMs": 720000,
+      "endMs": 728240,
+      "en": "All the negatives we talked about, missing your life as it flies by, social isolation and not even getting close to living up to your potential, are not happening sometime",
+      "zh": "我们谈到的种种影响，比如眼看生活飞逝却错过它、与人隔绝，还有远没发挥出自己的潜力，并不是等到未来某一天",
+      "note": "fly by 比喻时间过得快；it 指生活。 live up to 常接潜力、期待或标准，表示达到相应水平。",
       "vocabs": [
         {
           "word": "as it flies by",
@@ -2900,24 +2150,9 @@
       ]
     },
     {
-      "id": 194,
-      "startMs": 724400,
-      "endMs": 728320,
-      "en": "and not even getting close to living up to your potential, are not happening sometime",
-      "zh": "还有远没发挥出自己的潜力，并不是等到未来某一天",
-      "note": "live up to 常接潜力、期待或标准，表示达到相应水平。",
-      "vocabs": [
-        {
-          "word": "living up to your potential",
-          "meaning": "充分发挥自己的潜力",
-          "example": "The mentor encouraged her to think about living up to her potential."
-        }
-      ]
-    },
-    {
-      "id": 195,
-      "startMs": 728320,
-      "endMs": 730400,
+      "id": 144,
+      "startMs": 728240,
+      "endMs": 729760,
       "en": "in the future, but today.",
       "zh": "才会发生，而是今天就可能发生。",
       "note": "和 but today 对比，强调作者谈的是眼下的影响。",
@@ -2930,12 +2165,12 @@
       ]
     },
     {
-      "id": 196,
-      "startMs": 730440,
-      "endMs": 735080,
-      "en": "No matter your age, if you find yourself addicted or in danger of becoming addicted,",
-      "zh": "不论多大年纪，如果你发现自己已经产生了依赖，或担心有这种风险，",
-      "note": "后面接名词或动名词，表示一种可能，不是确诊。",
+      "id": 145,
+      "startMs": 730360,
+      "endMs": 736120,
+      "en": "No matter your age, if you find yourself addicted or in danger of becoming addicted, there is a way out.",
+      "zh": "不论多大年纪，如果你发现自己已经产生了依赖，或担心有这种风险，都不是没有出路。",
+      "note": "后面接名词或动名词，表示一种可能，不是确诊。 在这里是安慰性的比喻，不暗示某一种办法适用于所有人。",
       "vocabs": [
         {
           "word": "in danger of",
@@ -2945,24 +2180,9 @@
       ]
     },
     {
-      "id": 197,
-      "startMs": 735080,
-      "endMs": 736960,
-      "en": "there is a way out.",
-      "zh": "都不是没有出路。",
-      "note": "在这里是安慰性的比喻，不暗示某一种办法适用于所有人。",
-      "vocabs": [
-        {
-          "word": "a way out",
-          "meaning": "出路；摆脱困境的办法",
-          "example": "The group found a way out of the scheduling problem."
-        }
-      ]
-    },
-    {
-      "id": 198,
-      "startMs": 736960,
-      "endMs": 739280,
+      "id": 146,
+      "startMs": 736680,
+      "endMs": 738680,
       "en": "It's not fun, and it will be hard.",
       "zh": "这个过程不好受，也会很难。",
       "note": "it 指改变原有使用模式的过程；承认困难不等同于预测个人经历。",
@@ -2975,9 +2195,9 @@
       ]
     },
     {
-      "id": 199,
-      "startMs": 739280,
-      "endMs": 740800,
+      "id": 147,
+      "startMs": 738980,
+      "endMs": 739920,
       "en": "You need to quit.",
       "zh": "旁白在这里直接主张停止使用大麻。",
       "note": "quit 的宾语按上下文省略；这里注明是原片的号召，不是个体治疗方案。",
@@ -2990,9 +2210,9 @@
       ]
     },
     {
-      "id": 200,
-      "startMs": 740800,
-      "endMs": 743920,
+      "id": 148,
+      "startMs": 740620,
+      "endMs": 743800,
       "en": "And the earlier you do, the better your life will be.",
       "zh": "旁白认为，越早行动，生活就越有机会好转。",
       "note": "与 the better 构成“越……越……”；do 指上文 quit，原片的鼓励不是个人结果保证。",
