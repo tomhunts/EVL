@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6080,
+      "startMs": 1020,
+      "endMs": 5060,
       "en": "Let's save your life today, not long term, today.",
       "zh": "今天就来谈怎么救你一命。不是长远规划，就是今天。",
       "note": "用重复 today 强调紧迫感；这是影片的开场设想，不保证某个观众的结局。",
@@ -21,11 +21,11 @@
     },
     {
       "id": 2,
-      "startMs": 6080,
-      "endMs": 11240,
-      "en": "By specifically finding out what's most likely to kill you next week so you can actually",
-      "zh": "办法是看看，按这个模型，下周哪些事最可能造成致命后果，好让你……",
-      "note": "这里的 likely 比较的是影片假设人群内的风险，不是个体预言。",
+      "startMs": 6040,
+      "endMs": 11900,
+      "en": "By specifically finding out what's most likely to kill you next week so you can actually avoid it.",
+      "zh": "办法是看看，按这个模型，下周哪些事最可能造成致命后果，好让你……有机会避开这类风险。",
+      "note": "这里的 likely 比较的是影片假设人群内的风险，不是个体预言。 it 指前条讨论的危险；avoid 是规避，不代表所有风险都能彻底排除。",
       "vocabs": [
         {
           "word": "most likely",
@@ -36,26 +36,11 @@
     },
     {
       "id": 3,
-      "startMs": 11240,
-      "endMs": 12240,
-      "en": "avoid it.",
-      "zh": "有机会避开这类风险。",
-      "note": "it 指前条讨论的危险；avoid 是规避，不代表所有风险都能彻底排除。",
-      "vocabs": [
-        {
-          "word": "avoid it",
-          "meaning": "避开它",
-          "example": "If the road is flooded, we can avoid it."
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "startMs": 12240,
-      "endMs": 16780,
-      "en": "First, let's assume that 3 million people will watch this video and that you're all",
-      "zh": "先假设有三百万人会看这支视频，而且你们都……",
-      "note": "assume 明确提出建模前提；观众数量不是实时观看统计。",
+      "startMs": 12560,
+      "endMs": 18240,
+      "en": "First, let's assume that 3 million people will watch this video and that you're all among our typical viewers.",
+      "zh": "先假设有三百万人会看这支视频，而且你们都……属于我们所说的典型观众。",
+      "note": "assume 明确提出建模前提；观众数量不是实时观看统计。 typical 描述模型里的代表性人群，不是说每位观众都符合。",
       "vocabs": [
         {
           "word": "let's assume",
@@ -65,24 +50,9 @@
       ]
     },
     {
-      "id": 5,
-      "startMs": 16780,
-      "endMs": 18940,
-      "en": "among our typical viewers.",
-      "zh": "属于我们所说的典型观众。",
-      "note": "typical 描述模型里的代表性人群，不是说每位观众都符合。",
-      "vocabs": [
-        {
-          "word": "typical viewers",
-          "meaning": "典型观众",
-          "example": "The team asked typical viewers how they used the subtitles."
-        }
-      ]
-    },
-    {
-      "id": 6,
-      "startMs": 18940,
-      "endMs": 23780,
+      "id": 4,
+      "startMs": 18840,
+      "endMs": 23000,
       "en": "You're between the ages of 15 and 35 and you're living in western countries.",
       "zh": "你们年龄在十五到三十五岁之间，住在西方国家。",
       "note": "继续补充假设范围；这一人群设定不能外推到所有年龄和地区。",
@@ -95,9 +65,9 @@
       ]
     },
     {
-      "id": 7,
-      "startMs": 23780,
-      "endMs": 28580,
+      "id": 5,
+      "startMs": 23520,
+      "endMs": 28220,
       "en": "We based this video on statistics specifically for your demographic and our own estimates.",
       "zh": "这期视频用了针对这类人群的统计，也加入了团队自己的估算。",
       "note": "estimate 是基于假设和数据的近似，不是观测到的未来人数。",
@@ -110,9 +80,9 @@
       ]
     },
     {
-      "id": 8,
-      "startMs": 29140,
-      "endMs": 31700,
+      "id": 6,
+      "startMs": 28220,
+      "endMs": 30820,
       "en": "They're not perfect, but roughly correct.",
       "zh": "它们并不精确，影片只把它们当作粗略近似。",
       "note": "roughly 表允许误差；they 回指前句的数据和估算。",
@@ -125,9 +95,9 @@
       ]
     },
     {
-      "id": 9,
-      "startMs": 31700,
-      "endMs": 35859,
+      "id": 7,
+      "startMs": 31560,
+      "endMs": 35460,
       "en": "Don't worry, we might also save your life if you're older or live somewhere else.",
       "zh": "别担心，如果你年龄更大，或者住在别的地方，这些内容也可能让你受用。",
       "note": "if 追加两个可能条件；不能因此把前述数字直接用于其他人群。",
@@ -140,9 +110,9 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 35859,
-      "endMs": 41340,
+      "id": 8,
+      "startMs": 36140,
+      "endMs": 40620,
       "en": "Ok, now let's gather all 3 million of you in 40 packed football stadiums.",
       "zh": "现在想象一下，把你们这三百万人装进四十座坐得满满的足球场。",
       "note": "packed 描述挤满的状态；球场是帮助理解人数的假想图景。",
@@ -155,9 +125,9 @@
       ]
     },
     {
-      "id": 11,
-      "startMs": 41340,
-      "endMs": 42760,
+      "id": 9,
+      "startMs": 41220,
+      "endMs": 41780,
       "en": "Look around.",
       "zh": "看看四周。",
       "note": "祈使句引导观众进入上条虚构视角，不是让人实际到球场。",
@@ -170,9 +140,9 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 42760,
-      "endMs": 44980,
+      "id": 10,
+      "startMs": 42540,
+      "endMs": 44360,
       "en": "Most of you are teens and young adults.",
       "zh": "你们中的大多数是青少年和年轻人。",
       "note": "teen 一般指十三至十九岁；本句仍按影片前面假设的观众构成。",
@@ -185,9 +155,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 44980,
-      "endMs": 46660,
+      "id": 11,
+      "startMs": 45000,
+      "endMs": 45900,
       "en": "So much potential.",
       "zh": "还有那么多尚未展开的可能。",
       "note": "省略主谓的感叹，承接对年轻观众的描述；不是统计分类。",
@@ -200,12 +170,12 @@
       ]
     },
     {
-      "id": 14,
-      "startMs": 46660,
-      "endMs": 52000,
-      "en": "Unfortunately, by the end of next week, 58 of you watching right now will not be",
-      "zh": "可按这个虚构人群的模型，到下周结束时，眼下正在看视频的人里，大约有五十八人将……",
-      "note": "by 说明统计截至时间；「下周」是影片叙事窗口，人数是群体估算，不能识别任何个体。",
+      "id": 12,
+      "startMs": 46980,
+      "endMs": 52780,
+      "en": "Unfortunately, by the end of next week, 58 of you watching right now will not be alive anymore.",
+      "zh": "可按这个虚构人群的模型，到下周结束时，眼下正在看视频的人里，大约有五十八人将……不再活着。",
+      "note": "by 说明统计截至时间；「下周」是影片叙事窗口，人数是群体估算，不能识别任何个体。 接前句 will not；中文保留停顿，不把上下文的统计说成对个人的确定预言。",
       "vocabs": [
         {
           "word": "by the end of next week",
@@ -215,24 +185,9 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 52000,
-      "endMs": 53480,
-      "en": "alive anymore.",
-      "zh": "不再活着。",
-      "note": "接前句 will not；中文保留停顿，不把上下文的统计说成对个人的确定预言。",
-      "vocabs": [
-        {
-          "word": "alive anymore",
-          "meaning": "还活着；再活着",
-          "example": "In the story, the narrator learns that the animal isn't alive anymore."
-        }
-      ]
-    },
-    {
-      "id": 16,
-      "startMs": 53480,
-      "endMs": 57579,
+      "id": 13,
+      "startMs": 53540,
+      "endMs": 56400,
       "en": "3,000 of you will sadly have passed in a year.",
       "zh": "把时段拉长到一年，片中估算约有三千人会去世。",
       "note": "将来完成时站在未来节点回看；pass 是 pass away 的委婉表达，此处数字是估算。",
@@ -245,9 +200,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 57579,
-      "endMs": 61379,
+      "id": 14,
+      "startMs": 56400,
+      "endMs": 59820,
       "en": "That's 1 in 1,000, or not.",
       "zh": "相当于千分之一。也未必真会如此。",
       "note": "in 用来表示比例；or not 打断前面看似确定的预测口吻。",
@@ -260,12 +215,12 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 61379,
-      "endMs": 67799,
-      "en": "Today we will save your, yes, your life by looking at the avoidable ways you might",
-      "zh": "今天我们讲讲可以避免的危险，也许能帮你，是的，就是你，避开某种……",
-      "note": "avoidable 强调存在预防空间，不意味着每次都能控制结果；yes, your 直接对观众说话。",
+      "id": 15,
+      "startMs": 60800,
+      "endMs": 68140,
+      "en": "Today we will save your, yes, your life by looking at the avoidable ways you might die.",
+      "zh": "今天我们讲讲可以避免的危险，也许能帮你，是的，就是你，避开某种……致命的后果。",
+      "note": "avoidable 强调存在预防空间，不意味着每次都能控制结果；yes, your 直接对观众说话。 和前条 might 连读，表示可能，不是对某个观众的事实陈述。",
       "vocabs": [
         {
           "word": "avoidable ways",
@@ -275,27 +230,12 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 67799,
-      "endMs": 68799,
-      "en": "die.",
-      "zh": "致命的后果。",
-      "note": "和前条 might 连读，表示可能，不是对某个观众的事实陈述。",
-      "vocabs": [
-        {
-          "word": "die",
-          "meaning": "死亡；丧生",
-          "example": "The seedlings may die if the soil dries out completely."
-        }
-      ]
-    },
-    {
-      "id": 20,
-      "startMs": 68799,
-      "endMs": 73379,
-      "en": "We'll not cover long term things like diseases because we want to prevent your death",
-      "zh": "我们先不谈疾病等长期因素，因为影片聚焦的是能不能减少……",
-      "note": "long term 作复合定语常写 long-term；句子把不同时间尺度的议题分开。",
+      "id": 16,
+      "startMs": 68720,
+      "endMs": 74080,
+      "en": "We'll not cover long term things like diseases because we want to prevent your death next week.",
+      "zh": "我们先不谈疾病等长期因素，因为影片聚焦的是能不能减少……下一周的死亡风险。",
+      "note": "long term 作复合定语常写 long-term；句子把不同时间尺度的议题分开。 与前条 prevent your death 连读；指影片假设框架里的短期风险窗口。",
       "vocabs": [
         {
           "word": "long term things",
@@ -305,27 +245,12 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 73379,
-      "endMs": 75299,
-      "en": "next week.",
-      "zh": "下一周的死亡风险。",
-      "note": "与前条 prevent your death 连读；指影片假设框架里的短期风险窗口。",
-      "vocabs": [
-        {
-          "word": "next week",
-          "meaning": "下周",
-          "example": "The workshop starts next week."
-        }
-      ]
-    },
-    {
-      "id": 22,
-      "startMs": 75299,
-      "endMs": 79980,
-      "en": "Your life consists of millions of micro decisions and some of you are on a path that",
-      "zh": "生活由无数细小决定构成。按旁白的比喻，你们中有人可能正走在一条……",
-      "note": "micro- 强调做起来不起眼；path 比喻长期行为及所处情境，不是某个人有注定的路线。",
+      "id": 17,
+      "startMs": 74660,
+      "endMs": 80980,
+      "en": "Your life consists of millions of micro decisions and some of you are on a path that will end soon.",
+      "zh": "生活由无数细小决定构成。按旁白的比喻，你们中有人可能正走在一条……不久便会断掉的路上。",
+      "note": "micro- 强调做起来不起眼；path 比喻长期行为及所处情境，不是某个人有注定的路线。 原句承接路径比喻；不把叙述的将来式当作对观众的确定预告。",
       "vocabs": [
         {
           "word": "micro decisions",
@@ -335,24 +260,9 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 79980,
-      "endMs": 81939,
-      "en": "will end soon.",
-      "zh": "不久便会断掉的路上。",
-      "note": "原句承接路径比喻；不把叙述的将来式当作对观众的确定预告。",
-      "vocabs": [
-        {
-          "word": "will end soon",
-          "meaning": "很快就会结束",
-          "example": "The exhibition will end soon."
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "startMs": 81939,
-      "endMs": 85299,
+      "id": 18,
+      "startMs": 81300,
+      "endMs": 83860,
       "en": "Can we guide you down a different path?",
       "zh": "我们能不能指给你另一条路？",
       "note": "在本片语境中指减少风险的替代选择，不是字面导航。",
@@ -365,9 +275,9 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 85299,
-      "endMs": 89420,
+      "id": 19,
+      "startMs": 84660,
+      "endMs": 88640,
       "en": "Humans are incredibly bad at judging the real risks of life.",
       "zh": "判断生活中的实际风险，我们往往并不擅长。",
       "note": "judging 接在 at 后是动名词；旁白引出的是风险感知可能失真，并非否定专业风险评估。",
@@ -380,9 +290,9 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 89420,
-      "endMs": 92819,
+      "id": 20,
+      "startMs": 89300,
+      "endMs": 92320,
       "en": "Bad things happen to people all the time because there are so many of us.",
       "zh": "人实在太多了，所以不好的事一直有人遇到。",
       "note": "这里说大人群里事件持续出现，不意味着任何个人都不断遭遇危险。",
@@ -395,12 +305,12 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 92819,
-      "endMs": 97179,
-      "en": "And since the news focuses so much on freak accidents, we have a completely distorted",
-      "zh": "又因为新闻特别关注罕见离奇的事故，我们很容易形成一幅严重失真的……",
-      "note": "freak 作修饰语指异常少见；不是侮辱遭遇事故的人。",
+      "id": 21,
+      "startMs": 92740,
+      "endMs": 99740,
+      "en": "And since the news focuses so much on freak accidents, we have a completely distorted picture of what actually poses a danger to us.",
+      "zh": "又因为新闻特别关注罕见离奇的事故，我们很容易形成一幅严重失真的……风险图景，误判真正有哪些事会危及我们。",
+      "note": "freak 作修饰语指异常少见；不是侮辱遭遇事故的人。 pose 在这里指造成或呈现风险；what 引导的名词从句作 of 的宾语。",
       "vocabs": [
         {
           "word": "freak accidents",
@@ -410,27 +320,12 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 97179,
-      "endMs": 100179,
-      "en": "picture of what actually poses a danger to us.",
-      "zh": "风险图景，误判真正有哪些事会危及我们。",
-      "note": "pose 在这里指造成或呈现风险；what 引导的名词从句作 of 的宾语。",
-      "vocabs": [
-        {
-          "word": "poses a danger to",
-          "meaning": "对……构成危险",
-          "example": "Loose wiring poses a danger to anyone using the room."
-        }
-      ]
-    },
-    {
-      "id": 29,
-      "startMs": 100179,
-      "endMs": 104060,
-      "en": "For example, the chance any of you are going to die in a terror attack is below",
-      "zh": "例如，在这个假设人群模型里，观众因恐怖袭击而死亡的概率低于……",
-      "note": "这里比较的是聚合风险，不是对具体袭击或某个人的预测。",
+      "id": 22,
+      "startMs": 99820,
+      "endMs": 106900,
+      "en": "For example, the chance any of you are going to die in a terror attack is below 0.0002%.",
+      "zh": "例如，在这个假设人群模型里，观众因恐怖袭击而死亡的概率低于……百分之零点零零零二（0.0002%）。",
+      "note": "这里比较的是聚合风险，不是对具体袭击或某个人的预测。 与上一条 below 连读；保留影片的 2024 年示例估算，不当作普遍或实时概率。",
       "vocabs": [
         {
           "word": "the chance",
@@ -440,27 +335,12 @@
       ]
     },
     {
-      "id": 30,
-      "startMs": 104060,
-      "endMs": 107640,
-      "en": "0.0002%.",
-      "zh": "百分之零点零零零二（0.0002%）。",
-      "note": "与上一条 below 连读；保留影片的 2024 年示例估算，不当作普遍或实时概率。",
-      "vocabs": [
-        {
-          "word": "0.0002%",
-          "meaning": "百分之零点零零零二",
-          "example": "The worksheet uses 0.0002% as an example of a very small percentage."
-        }
-      ]
-    },
-    {
-      "id": 31,
-      "startMs": 107640,
-      "endMs": 112140,
-      "en": "There are super risky activities that are clearly insanely dangerous like wingsuit",
-      "zh": "也有一些显然风险很高的活动，比如……",
-      "note": "super 在此是非正式程度副词；旁白列举风险类别，不是提供操作建议。",
+      "id": 23,
+      "startMs": 106900,
+      "endMs": 112340,
+      "en": "There are super risky activities that are clearly insanely dangerous like wingsuit flying.",
+      "zh": "也有一些显然风险很高的活动，比如……翼装飞行。",
+      "note": "super 在此是非正式程度副词；旁白列举风险类别，不是提供操作建议。 接前条 wingsuit 组成项目名称；独立的短字幕并不意味着普通飞行也属所描述的风险。",
       "vocabs": [
         {
           "word": "super risky activities",
@@ -470,27 +350,12 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 112140,
-      "endMs": 113340,
-      "en": "flying.",
-      "zh": "翼装飞行。",
-      "note": "接前条 wingsuit 组成项目名称；独立的短字幕并不意味着普通飞行也属所描述的风险。",
-      "vocabs": [
-        {
-          "word": "flying",
-          "meaning": "飞行",
-          "example": "The birds were flying low over the river."
-        }
-      ]
-    },
-    {
-      "id": 33,
-      "startMs": 113340,
-      "endMs": 117900,
-      "en": "If all 3 million of you were to practice this sport, about 285 of you would",
-      "zh": "按影片做的假设，如果三百万人都参与这项运动，大约有二百八十五人……",
-      "note": "were to 比普通条件句更强调假设，数字不代表每个参与者都有同样风险。",
+      "id": 24,
+      "startMs": 112900,
+      "endMs": 119260,
+      "en": "If all 3 million of you were to practice this sport, about 285 of you would die just next week.",
+      "zh": "按影片做的假设，如果三百万人都参与这项运动，大约有二百八十五人……会在下周遇到致命后果。",
+      "note": "were to 比普通条件句更强调假设，数字不代表每个参与者都有同样风险。 just 强调短窗口；实际风险随暴露频次、人群及条件变化，估算不指向任何个体。",
       "vocabs": [
         {
           "word": "were to practice this sport",
@@ -500,24 +365,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 117900,
-      "endMs": 119939,
-      "en": "die just next week.",
-      "zh": "会在下周遇到致命后果。",
-      "note": "just 强调短窗口；实际风险随暴露频次、人群及条件变化，估算不指向任何个体。",
-      "vocabs": [
-        {
-          "word": "just next week",
-          "meaning": "光是下周；仅下周",
-          "example": "The team could receive dozens of applications just next week."
-        }
-      ]
-    },
-    {
-      "id": 35,
-      "startMs": 119939,
-      "endMs": 122340,
+      "id": 25,
+      "startMs": 119500,
+      "endMs": 121720,
       "en": "Then there are things that are pretty dangerous.",
       "zh": "还有些项目，风险也相当高。",
       "note": "pretty 用作程度副词，不表示漂亮；是影片在不同风险例子之间的过渡。",
@@ -530,9 +380,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 122340,
-      "endMs": 127260,
+      "id": 26,
+      "startMs": 121940,
+      "endMs": 126240,
       "en": "If all of you rode a motorcycle, 35 of you would not survive next week.",
       "zh": "在片中的另一个假设里，如果所有人都骑摩托车，估算下周约有三十五人会死亡。",
       "note": "would 表条件推算；该数字与影片选定的参与方式和人群假设有关。",
@@ -545,9 +395,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 127260,
-      "endMs": 132060,
+      "id": 27,
+      "startMs": 126840,
+      "endMs": 131260,
       "en": "If you don't want this kind of risk in your life, well, don't do these things.",
       "zh": "旁白的意思是，如果不想承担这类风险，可以不参加这些活动。",
       "note": "kind of 在名词内部指类别，不是用来缓和语气的 kind of 副词。",
@@ -560,9 +410,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 132060,
-      "endMs": 136699,
+      "id": 28,
+      "startMs": 131600,
+      "endMs": 136680,
       "en": "It turns out what's most likely to kill you next week are things that feel safe.",
       "zh": "影片指出，反而是那些感觉很安全的日常活动，在这个示例里最可能带来致命后果。",
       "note": "feel 只表示主观感受；经常接触的活动可能有较高累计风险，不意味每次都很危险。",
@@ -575,9 +425,9 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 136699,
-      "endMs": 140199,
+      "id": 29,
+      "startMs": 136900,
+      "endMs": 139580,
       "en": "That you do all the time and are routine.",
       "zh": "也就是那些你经常做、早已习以为常的事。",
       "note": "that 引导修饰上一条 things 的从句；routine 强调习惯性。",
@@ -590,9 +440,9 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 140199,
-      "endMs": 142759,
+      "id": 30,
+      "startMs": 139940,
+      "endMs": 141820,
       "en": "Things you may even be really good at.",
       "zh": "有些事，你可能甚至还很擅长。",
       "note": "at 后的对象承接 things 省略；熟练不等于没有风险。",
@@ -605,9 +455,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 142759,
-      "endMs": 144679,
+      "id": 31,
+      "startMs": 142340,
+      "endMs": 144040,
       "en": "This is what we'll prevent.",
       "zh": "这才是影片想重点说的可预防风险。",
       "note": "what 指前述例子中的后果；will 是叙述口吻，不保证一定预防成功。",
@@ -620,9 +470,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 144679,
-      "endMs": 148959,
+      "id": 32,
+      "startMs": 144640,
+      "endMs": 148040,
       "en": "By far the most dangerous thing you're currently doing is driving.",
       "zh": "在这期影片比较的日常活动里，驾驶的总体风险高出其他项目不少。",
       "note": "常加强最高级；这里的排序取决于所比较活动、地区和接触频率。",
@@ -635,9 +485,9 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 148959,
-      "endMs": 152399,
+      "id": 33,
+      "startMs": 148580,
+      "endMs": 151900,
       "en": "8 of you will die in a car crash just next week.",
       "zh": "按片中的三百万人假设，单是下周，估计会有八人死于车祸。",
       "note": "crash 指与汽车有关的碰撞；数字是群体层面的示例，不是对现实某周的预报。",
@@ -650,9 +500,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 152399,
-      "endMs": 154959,
+      "id": 34,
+      "startMs": 152840,
+      "endMs": 154920,
       "en": "416 of you over the next year.",
       "zh": "若把区间拉到未来一年，影片估计则是四百一十六人。",
       "note": "over 覆盖整个时间窗；仍是影片假设人群中的估算，并非当前伤亡统计。",
@@ -665,9 +515,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 155000,
-      "endMs": 159500,
+      "id": 35,
+      "startMs": 155380,
+      "endMs": 159300,
       "en": "Mostly because most of you are not aware what driving really is.",
       "zh": "主要是因为，旁白认为，很多人没意识到开车实际上意味着什么。",
       "note": "aware 描写认知，不把事故归咎于特定当事人；句首 Mostly because 承接上句。",
@@ -680,9 +530,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 159500,
-      "endMs": 164500,
+      "id": 36,
+      "startMs": 159740,
+      "endMs": 164520,
       "en": "You're zooming through the world in a metal torpedo at the speed of a cheetah or faster.",
       "zh": "你坐在一枚「金属鱼雷」里疾驰，速度能赶上猎豹，甚至更快。",
       "note": "借猎豹和鱼雷制造速度感，并非说汽车是武器。",
@@ -695,9 +545,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 164500,
-      "endMs": 170500,
+      "id": 37,
+      "startMs": 164780,
+      "endMs": 170580,
       "en": "In an average car that weighs one and a half tons at roughly 60 kilometers an hour or 40 miles an hour,",
       "zh": "假设一辆普通轿车重约一吨半，以每小时约六十千米、也就是约四十英里行驶，",
       "note": "one and a half 是一又二分之一；车重和速度是算例，不是什么安全阈值。",
@@ -710,9 +560,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 170500,
-      "endMs": 175000,
+      "id": 38,
+      "startMs": 170580,
+      "endMs": 174840,
       "en": "you have the mechanical energy of a piano dropped from the top of the Statue of Liberty.",
       "zh": "它具有的机械能，就相当于一台从自由女神像顶部落下的钢琴。",
       "note": "用车辆行驶和重物下落作能量量级比较，不代表碰撞过程相同。",
@@ -725,9 +575,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 175000,
-      "endMs": 181000,
+      "id": 39,
+      "startMs": 175320,
+      "endMs": 180680,
       "en": "If you crash, this energy is released into your car and, more importantly, your body.",
       "zh": "发生碰撞时，这些能量会传给车，更重要的是，还会作用到你的身体上。",
       "note": "if 表条件，不是说某人必将遇到事故；旁白简化了碰撞中的能量分配。",
@@ -740,9 +590,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 181000,
-      "endMs": 184500,
+      "id": 40,
+      "startMs": 181580,
+      "endMs": 184600,
       "en": "30% of deadly car accidents are caused by speeding.",
       "zh": "按节目引用的估计，超速与约三成致命车祸有关。",
       "note": "deadly 描写结果严重；不是所有道路、时段或统计体系都有相同占比。",
@@ -755,9 +605,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 184500,
-      "endMs": 187000,
+      "id": 41,
+      "startMs": 184940,
+      "endMs": 186800,
       "en": "Mostly because you overestimate yourself.",
       "zh": "旁白指出，原因之一是人可能高估自己的能力。",
       "note": "overestimate 表估计过高；不能据此推断每起事故的个别成因。",
@@ -770,9 +620,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 187000,
-      "endMs": 190000,
+      "id": 42,
+      "startMs": 187460,
+      "endMs": 189280,
       "en": "But that will kill two of you next week.",
       "zh": "按视频的假想统计，这相当于观众中下周可能有两人因此遇难。",
       "note": "旁白用紧迫的时间讲估算，并非预知一周内会发生的个案。",
@@ -785,9 +635,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 190000,
-      "endMs": 197000,
+      "id": 43,
+      "startMs": 190020,
+      "endMs": 196440,
       "en": "It's very straightforward. If you go fast, you have less time to react and only notice the danger when it's too late.",
       "zh": "道理很直接：速度越快，可反应的时间就越少，也越可能在为时已晚时才察觉危险。",
       "note": "比较的是发生意外时可用的反应时间，不给出普遍的安全速度。",
@@ -800,9 +650,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 197000,
-      "endMs": 202500,
+      "id": 44,
+      "startMs": 197160,
+      "endMs": 202340,
       "en": "A lot of you watching tend to go over the speed limit regularly, which saves very little time.",
       "zh": "不少观众平时容易超速，可这样其实省不了多少时间。",
       "note": "go over 是超出；限速随道路与规定变化，本句不说明法律阈值。",
@@ -815,9 +665,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 202500,
-      "endMs": 207500,
+      "id": 45,
+      "startMs": 202960,
+      "endMs": 207660,
       "en": "If your destination is 20 minutes away at 100 kilometers an hour or 60 miles an hour,",
       "zh": "按片中的算例：若以每小时一百千米、约六十英里行驶，到目的地需要二十分钟，",
       "note": "destination 指计划抵达的地点；数字只是同一段路程的假设。",
@@ -830,9 +680,9 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 207500,
-      "endMs": 213500,
+      "id": 46,
+      "startMs": 207980,
+      "endMs": 213020,
       "en": "driving 15 kilometers an hour or 10 miles an hour faster will save less than three minutes.",
       "zh": "即使每小时再快十五千米、约十英里，也只省下不到三分钟。",
       "note": "less than 排除整三分钟；这是片中模型的时间差，不是驾驶建议。",
@@ -845,9 +695,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 214000,
-      "endMs": 219000,
+      "id": 47,
+      "startMs": 213620,
+      "endMs": 218360,
       "en": "But your probability of a deadly crash increases by 60%.",
       "zh": "但按视频的风险模型，致命撞车的概率会相对增加 60%。",
       "note": "增加 60% 是相对变化，不等于增加六十个百分点，也不是适用所有道路的预测。",
@@ -860,9 +710,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 219000,
-      "endMs": 224000,
+      "id": 48,
+      "startMs": 218360,
+      "endMs": 223020,
       "en": "So two of you may survive next week if you just tone down your speeding.",
       "zh": "因此，按节目的假设，如果减少超速行为，观众中下周或许就能有两个人免于这样的事故。",
       "note": "may 表可能性；「两人」是原片用来传达预防意义的群体估算。",
@@ -875,9 +725,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 224000,
-      "endMs": 228000,
+      "id": 49,
+      "startMs": 223520,
+      "endMs": 227360,
       "en": "This alone would eliminate the most dangerous activity in your life.",
       "zh": "按旁白强调的说法，光这一点就能消除日常生活中一项重大的危险。",
       "note": "alone 放在被强调成分后；最危险是旁白的强调，并非个人风险排名。",
@@ -890,9 +740,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 228000,
-      "endMs": 230000,
+      "id": 50,
+      "startMs": 227780,
+      "endMs": 229020,
       "en": "Isn't this wild?",
       "zh": "是不是很惊人？",
       "note": "wild 是表达惊讶的口语，不是说事物荒野或失控。",
@@ -905,9 +755,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 230000,
-      "endMs": 236000,
+      "id": 51,
+      "startMs": 229640,
+      "endMs": 235260,
       "en": "Close second is drinking alcohol and driving, causing 25% of deadly crashes.",
       "zh": "紧随其后的是酒后驾驶。影片估计，它与约四分之一的致命碰撞有关。",
       "note": "排序和 25% 都是节目采用的统计口径，不独立推及其他地区。",
@@ -920,9 +770,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 236000,
-      "endMs": 239500,
+      "id": 52,
+      "startMs": 235920,
+      "endMs": 238480,
       "en": "In the next week, this will also kill two of you.",
       "zh": "按节目对下周作的同一套假想估算，观众中也可能有两人因此遇难。",
       "note": "范围是一周；旁白赋予估计紧迫感，并非预言。",
@@ -935,9 +785,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 239500,
-      "endMs": 245000,
+      "id": 53,
+      "startMs": 239100,
+      "endMs": 244440,
       "en": "You don't even need to feel drunk. You just have to have consumed enough to slow your reaction time.",
       "zh": "你甚至不用感觉到醉，饮酒就可能已经拖慢了你的反应速度。",
       "note": "reaction time 指反应所需时间；自我感觉不等于客观反应，也不是饮酒阈值。",
@@ -950,9 +800,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 245000,
-      "endMs": 250000,
+      "id": 54,
+      "startMs": 244840,
+      "endMs": 249440,
       "en": "Even if you still feel completely in control, chances are high that you're not.",
       "zh": "即使自觉一切尽在掌握，你的实际反应能力也可能没那么好。",
       "note": "Even if 引出让步；feel 表的是主观感受。",
@@ -965,9 +815,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 250000,
-      "endMs": 257000,
+      "id": 55,
+      "startMs": 249980,
+      "endMs": 256300,
       "en": "Aside from being extremely illegal, it's one of the most reckless and dangerous things too many people do regularly.",
       "zh": "旁白强调，酒后驾驶可能违法，也是一种很冒险的行为，却仍有人经常这么做。",
       "note": "reckless 强调不顾风险；这里转述警示，不界定各地法规或法定标准。",
@@ -980,9 +830,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 257000,
-      "endMs": 261000,
+      "id": 56,
+      "startMs": 256840,
+      "endMs": 260080,
       "en": "And it's easy to avoid. Just don't do it. Ever.",
       "zh": "而这种风险可以避免。旁白的提醒是：不要酒后驾车。任何时候都不要。",
       "note": "avoid 指避免这一行为，不能推导为个别事故都可由伤者预防。",
@@ -995,9 +845,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 261000,
-      "endMs": 268000,
+      "id": 57,
+      "startMs": 260940,
+      "endMs": 266580,
       "en": "Taking a cab after that work event next week, even if you only had two drinks, might save your life.",
       "zh": "节目举例说，下周参加完工作聚会，即便觉得自己喝得不多，改打车也可能避免严重后果。",
       "note": "taking 引出替代做法；原片的饮酒数量只是叙事例子，不是安全或法律界线。",
@@ -1010,9 +860,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 268000,
-      "endMs": 272500,
+      "id": 58,
+      "startMs": 268200,
+      "endMs": 272120,
       "en": "Just because you were distracted while driving, one of you will die next week.",
       "zh": "按影片的假想估算，下周观众中可能有一人因开车时分心而遇难。",
       "note": "while 后省略 you were；人数是观众层面估算，不对应具体个人。",
@@ -1025,9 +875,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 272500,
-      "endMs": 279500,
+      "id": 59,
+      "startMs": 272840,
+      "endMs": 279160,
       "en": "Maybe because you were eating or fumbling with the radio, but let's be real, probably because you were looking at your phone.",
       "zh": "也许是因为吃东西、摸索着调收音机，但说实在的，更可能是因为看手机。",
       "note": "fumble with 描写一时找不准或不熟练地摆弄按钮。",
@@ -1040,12 +890,12 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 279500,
-      "endMs": 284500,
-      "en": "If you drive at 60 kilometers an hour or 40 miles an hour and check your phone for just a moment,",
-      "zh": "在片中的例子里，如果车以每小时约六十千米、约四十英里行驶，你只低头看一会儿手机，",
-      "note": "just 强调时间看似短；这是配合下一条的距离比方，不是允许分神的时长。",
+      "id": 60,
+      "startMs": 279640,
+      "endMs": 288460,
+      "en": "If you drive at 60 kilometers an hour or 40 miles an hour and check your phone for just a moment, you've now crossed an entire football field, completely blind.",
+      "zh": "在片中的例子里，如果车以每小时约六十千米、约四十英里行驶，你只低头看一会儿手机，车就可能在你没看路时开过一整座球场的长度。",
+      "note": "just 强调时间看似短；这是配合下一条的距离比方，不是允许分神的时长。 entire 强调完整长度；completely blind 是没看路的夸张说法，实际距离取决于目光离路多久。",
       "vocabs": [
         {
           "word": "for just a moment",
@@ -1055,24 +905,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 284500,
-      "endMs": 288500,
-      "en": "you've now crossed an entire football field, completely blind.",
-      "zh": "车就可能在你没看路时开过一整座球场的长度。",
-      "note": "entire 强调完整长度；completely blind 是没看路的夸张说法，实际距离取决于目光离路多久。",
-      "vocabs": [
-        {
-          "word": "an entire football field",
-          "meaning": "一整座球场",
-          "example": "The banner stretched across an entire football field."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 288500,
-      "endMs": 292500,
+      "id": 61,
+      "startMs": 289160,
+      "endMs": 292140,
       "en": "Stop doing this and you might survive next week.",
       "zh": "旁白说，不再这么做，或许就能少一次事故风险。",
       "note": "stop 加动名词表示停止正在说的行为；this 指开车时分心看手机。",
@@ -1085,9 +920,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 293000,
-      "endMs": 298000,
+      "id": 62,
+      "startMs": 292900,
+      "endMs": 297980,
       "en": "Lastly, we want to have an especially frank word with the three of you that will die because you didn't wear a seatbelt.",
       "zh": "最后，旁白想格外直白地提醒大家：按片中估算，不系安全带可能使观众中约三人遇难。",
       "note": "frank 指坦率、不客套；人数是用来强调风险的估算，不是预言。",
@@ -1100,9 +935,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 298000,
-      "endMs": 301000,
+      "id": 63,
+      "startMs": 298440,
+      "endMs": 300500,
       "en": "What an incredibly stupid way to die young.",
       "zh": "旁白用很重的话说：这样的年轻生命本不该白白失去。",
       "note": "原句语气尖锐，是节目的警示修辞，不用于责骂当事人。",
@@ -1115,9 +950,9 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 301000,
-      "endMs": 306000,
+      "id": 64,
+      "startMs": 301100,
+      "endMs": 305400,
       "en": "Way more of you will get into a car crash and be injured for all the same reasons.",
       "zh": "按节目的估计，还会有更多观众因相同因素卷入撞车事故并受伤。",
       "note": "回指前文提到的风险因素；这里说更常见的非致死伤害。",
@@ -1130,9 +965,9 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 306000,
-      "endMs": 310000,
+      "id": 65,
+      "startMs": 305960,
+      "endMs": 309240,
       "en": "And of course, often the victims of crashes are not to blame at all.",
       "zh": "当然，很多时候，事故中的受害者根本没有过错。",
       "note": "at all 加强否定；明确区分风险描述与对受害者的归责。",
@@ -1145,12 +980,12 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 310000,
-      "endMs": 313839,
-      "en": "Many of you watching right now will end up hurting someone else, but you now know how",
-      "zh": "影片把群体统计说成对观众的提醒：有人可能会伤害到别人，不过前面已经讲到，怎样",
-      "note": "end up doing 表一种最终结果；原片用 will 制造警示，不是能预知谁会遇到事故。",
+      "id": 66,
+      "startMs": 309760,
+      "endMs": 316020,
+      "en": "And many of you watching right now will end up hurting someone else, but you now know how to reduce the chances of this happening massively.",
+      "zh": "影片把群体统计说成对观众的提醒：有人可能会伤害到别人，不过前面已经讲到，怎样大幅减少这种事发生的可能。",
+      "note": "end up doing 表一种最终结果；原片用 will 制造警示，不是能预知谁会遇到事故。 reduce 表降低，不表示风险归零；this 回指前一条。",
       "vocabs": [
         {
           "word": "will end up hurting someone else",
@@ -1160,24 +995,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 313839,
-      "endMs": 316839,
-      "en": "to reduce the chances of this happening massively.",
-      "zh": "大幅减少这种事发生的可能。",
-      "note": "reduce 表降低，不表示风险归零；this 回指前一条。",
-      "vocabs": [
-        {
-          "word": "reduce the chances",
-          "meaning": "降低发生的可能性",
-          "example": "Book early to reduce the chances of missing a seat."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 316839,
-      "endMs": 320200,
+      "id": 67,
+      "startMs": 316760,
+      "endMs": 319640,
       "en": "Let's move on to other deadly things that you can easily avoid.",
       "zh": "接下来，聊聊其他可能很危险、但不少可以预防的情况。",
       "note": "话题转换的常用短语，并非实际搬动。",
@@ -1190,9 +1010,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 320200,
-      "endMs": 325960,
+      "id": 68,
+      "startMs": 320620,
+      "endMs": 325340,
       "en": "26 of you will die by falling, or more precisely by hitting the ground in the next year.",
       "zh": "按影片二〇二四年的示意模型，在接下来一年里，这批假想观众中或有二十六人死于跌落或撞地造成的损伤。",
       "note": "用于修正前面的说法；数字是模型估计，不是对实际观众的预言。",
@@ -1205,9 +1025,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 325960,
-      "endMs": 329780,
+      "id": 69,
+      "startMs": 325880,
+      "endMs": 328560,
       "en": "Which means one of you will die every two weeks.",
       "zh": "换算成平均值，大约每两周一例。",
       "note": "在这里把年度估算折成频率，不意味着事件会按固定间隔发生。",
@@ -1220,9 +1040,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 329780,
-      "endMs": 333240,
+      "id": 70,
+      "startMs": 329460,
+      "endMs": 332760,
       "en": "You'd think the danger of height was not as big of a deal, but it is.",
       "zh": "你可能以为高处的风险没那么值得在意，可影片恰恰想提醒这一点。",
       "note": "as 在这里构成程度比较，是较口语的写法。",
@@ -1235,12 +1055,12 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 333240,
-      "endMs": 337400,
-      "en": "Going up ladders, working on scaffolding or on a roof, and going hiking in nature",
-      "zh": "影片举了爬梯子、在脚手架或屋顶工作，以及到户外徒步这些例子：",
-      "note": "scaffolding 通常作不可数名词，指临时搭建的作业平台。",
+      "id": 71,
+      "startMs": 333100,
+      "endMs": 337960,
+      "en": "Going up ladders, working on scaffolding or on a roof, and going hiking in nature is normal.",
+      "zh": "影片举了爬梯子、在脚手架或屋顶工作，以及到户外徒步这些例子：都是常见的活动。",
+      "note": "scaffolding 通常作不可数名词，指临时搭建的作业平台。 承接上条列举；常见不等于完全没有风险。",
       "vocabs": [
         {
           "word": "working on scaffolding",
@@ -1250,27 +1070,12 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 337400,
-      "endMs": 339160,
-      "en": "is normal.",
-      "zh": "都是常见的活动。",
-      "note": "承接上条列举；常见不等于完全没有风险。",
-      "vocabs": [
-        {
-          "word": "is normal",
-          "meaning": "很平常；很常见",
-          "example": "A brief delay is normal during the morning rush."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 339199,
-      "endMs": 343399,
-      "en": "Falling from a height of just 2 meters has about the same mechanical energy as a bowling",
-      "zh": "影片用一个粗略的机械能类比：从两米高处跌落，其机械能约相当于一个保龄",
-      "note": "about 表近似；这是机械能类比，不是推算实际伤情或安全高度的方法。",
+      "id": 72,
+      "startMs": 339180,
+      "endMs": 345440,
+      "en": "But falling from a height of just 2 meters has about the same mechanical energy as a bowling ball dropped from a 7-storey building.",
+      "zh": "影片用一个粗略的机械能类比：从两米高处跌落，其机械能约相当于一个保龄球从七层楼的高度落下。",
+      "note": "about 表近似；这是机械能类比，不是推算实际伤情或安全高度的方法。 数字加 storey 作复合修饰语，storey 用单数；英式 storey 对应美式 story。",
       "vocabs": [
         {
           "word": "about the same mechanical energy",
@@ -1280,24 +1085,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 343399,
-      "endMs": 346079,
-      "en": "ball dropped from a 7-storey building.",
-      "zh": "球从七层楼的高度落下。",
-      "note": "数字加 storey 作复合修饰语，storey 用单数；英式 storey 对应美式 story。",
-      "vocabs": [
-        {
-          "word": "a 7-storey building",
-          "meaning": "一座七层楼的建筑",
-          "example": "A 7-storey building stood across from the station."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 346079,
-      "endMs": 351679,
+      "id": 73,
+      "startMs": 345720,
+      "endMs": 350660,
       "en": "You probably wouldn't want to be hit by it, and it only gets worse the higher you go.",
       "zh": "你大概不想挨这么一下；影片接着提醒，高度越大，后果可能越严重。",
       "note": "比较级结构表示程度随高度变化；并非给个人风险画精确边界。",
@@ -1310,12 +1100,12 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 351679,
-      "endMs": 355600,
-      "en": "For a fall from 5 meters, the height of a large ladder, the equivalent would be",
-      "zh": "按影片的类比，从五米、约一把大梯子的高度跌落，",
-      "note": "插入语用熟悉物体作尺度对照；只是原片举例，不表示某高度之下无风险。",
+      "id": 74,
+      "startMs": 351280,
+      "endMs": 358400,
+      "en": "For a fall from 5 meters, the height of a large ladder, the equivalent would be the energy of a bowling ball dropped from a 19-storey building.",
+      "zh": "按影片的类比，从五米、约一把大梯子的高度跌落，能量则相当于一个保龄球从十九层楼的高度落下。",
+      "note": "插入语用熟悉物体作尺度对照；只是原片举例，不表示某高度之下无风险。 这只是承接上文能量对照；实际损伤还受多种条件影响。",
       "vocabs": [
         {
           "word": "the height of a large ladder",
@@ -1325,27 +1115,12 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 355600,
-      "endMs": 359200,
-      "en": "the energy of a bowling ball dropped from a 19-storey building.",
-      "zh": "能量则相当于一个保龄球从十九层楼的高度落下。",
-      "note": "这只是承接上文能量对照；实际损伤还受多种条件影响。",
-      "vocabs": [
-        {
-          "word": "a 19-storey building",
-          "meaning": "一座十九层楼的建筑",
-          "example": "A 19-storey building appears in the background of the painting."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 359200,
-      "endMs": 363679,
-      "en": "But even just falling over can easily be fatal because your head is all the way",
-      "zh": "影片也提醒，即使只是平地摔倒，都可能有严重后果，因为头部在身体很高的位置，",
-      "note": "just 强调看似普通；can 指有可能，不能推断某次跌倒的后果。",
+      "id": 75,
+      "startMs": 358700,
+      "endMs": 364740,
+      "en": "But even just falling over can easily be fatal because your head is all the way at the top of your body.",
+      "zh": "影片也提醒，即使只是平地摔倒，都可能有严重后果，因为头部在身体很高的位置，也就是身体的最上方。",
+      "note": "just 强调看似普通；can 指有可能，不能推断某次跌倒的后果。 承接 all the way，强调位置处于最高端。",
       "vocabs": [
         {
           "word": "just falling over",
@@ -1355,24 +1130,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 363679,
-      "endMs": 366039,
-      "en": "at the top of your body.",
-      "zh": "也就是身体的最上方。",
-      "note": "承接 all the way，强调位置处于最高端。",
-      "vocabs": [
-        {
-          "word": "at the top of",
-          "meaning": "在……的最上方",
-          "example": "Write your name at the top of the page."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 366039,
-      "endMs": 369960,
+      "id": 76,
+      "startMs": 365840,
+      "endMs": 368980,
       "en": "Another surprisingly dangerous thing is water.",
       "zh": "另一个容易被低估的风险来自水域。",
       "note": "surprisingly 标记危险感与先前直觉有落差。",
@@ -1385,9 +1145,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 369960,
-      "endMs": 373119,
+      "id": 77,
+      "startMs": 369460,
+      "endMs": 371440,
       "en": "One of you will drown next week.",
       "zh": "按影片的示意模型，这批假想观众中，下周大约可能出现一例溺水死亡。",
       "note": "指视频设定的统计窗口，不是对哪位真实观众的预测。",
@@ -1400,12 +1160,12 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 373119,
-      "endMs": 378200,
-      "en": "Being in and around water is fun and doesn't seem to be a big deal, mainly for three",
-      "zh": "在水里或水边玩很有趣，看起来也没什么大不了；影片接着列出三种容易低估风险的情形。",
-      "note": "seem 强调表面感觉，不等于环境安全。",
+      "id": 78,
+      "startMs": 373060,
+      "endMs": 378620,
+      "en": "Being in and around water is fun and doesn't seem to be a big deal, mainly for three reasons.",
+      "zh": "在水里或水边玩很有趣，看起来也没什么大不了；影片接着列出三种容易低估风险的情形。主要是下面三个原因。",
+      "note": "seem 强调表面感觉，不等于环境安全。 接上条 mainly for three，引出接下来的列举。",
       "vocabs": [
         {
           "word": "doesn't seem to be a big deal",
@@ -1415,27 +1175,12 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 378200,
-      "endMs": 379200,
-      "en": "reasons.",
-      "zh": "主要是下面三个原因。",
-      "note": "接上条 mainly for three，引出接下来的列举。",
-      "vocabs": [
-        {
-          "word": "reasons",
-          "meaning": "原因；理由",
-          "example": "The teacher asked for two reasons."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 379200,
-      "endMs": 383680,
-      "en": "You'll underestimate how dangerous a body of water is and be taken by strong currents",
-      "zh": "你可能低估一片水域的危险，被湍急的水流",
-      "note": "指估计值低于实际程度；影片是在提醒可能出现的判断误差。",
+      "id": 79,
+      "startMs": 379480,
+      "endMs": 384480,
+      "en": "You'll underestimate how dangerous a body of water is and be taken by strong currents or riptides.",
+      "zh": "你可能低估一片水域的危险，被湍急的水流或离岸流冲走。",
+      "note": "指估计值低于实际程度；影片是在提醒可能出现的判断误差。 接上一条 strong currents，都是原片列举的水流风险，不给出具体水域判断。",
       "vocabs": [
         {
           "word": "underestimate",
@@ -1445,27 +1190,12 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 383680,
-      "endMs": 384680,
-      "en": "or riptides.",
-      "zh": "或离岸流冲走。",
-      "note": "接上一条 strong currents，都是原片列举的水流风险，不给出具体水域判断。",
-      "vocabs": [
-        {
-          "word": "riptides",
-          "meaning": "离岸流；危险回流",
-          "example": "The old notice warned swimmers about riptides."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 384680,
-      "endMs": 389000,
-      "en": "You'll overestimate your swimming abilities, you're most likely a much worse swimmer",
-      "zh": "也可能高估自己的泳技，以为自己",
-      "note": "overestimate 与 underestimate 相反，指估计过高；不应理解成所有观众泳技差。",
+      "id": 80,
+      "startMs": 384780,
+      "endMs": 389680,
+      "en": "You'll overestimate your swimming abilities, you're most likely a much worse swimmer than you think.",
+      "zh": "也可能高估自己的泳技，以为自己游得比实际更好。",
+      "note": "overestimate 与 underestimate 相反，指估计过高；不应理解成所有观众泳技差。 接上一条比较级，比较实际情况和自我估计。",
       "vocabs": [
         {
           "word": "overestimate your swimming abilities",
@@ -1475,27 +1205,12 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 389000,
-      "endMs": 390239,
-      "en": "than you think.",
-      "zh": "游得比实际更好。",
-      "note": "接上一条比较级，比较实际情况和自我估计。",
-      "vocabs": [
-        {
-          "word": "than you think",
-          "meaning": "比你想象的……",
-          "example": "The walk is shorter than you think."
-        }
-      ]
-    },
-    {
-      "id": 100,
-      "startMs": 390239,
-      "endMs": 395239,
-      "en": "Or, also sadly common, you'll go into the water drunk, especially dangerous",
-      "zh": "另一种情况是饮酒后下水；影片说，这样风险尤其值得注意，",
-      "note": "especially 把某一情形从并列风险中突出。",
+      "id": 81,
+      "startMs": 390300,
+      "endMs": 399100,
+      "en": "Or, also sadly common, you'll go into the water drunk, especially dangerous because you're more reckless and even more likely to be overwhelmed by a cold",
+      "zh": "另一种情况是饮酒后下水；影片说，这样风险尤其值得注意，因为判断可能变得更冒进，也可能更难应对冷水引起的",
+      "note": "especially 把某一情形从并列风险中突出。 overwhelmed 可指身体或心理难以应付；本句承接视频列举的风险。",
       "vocabs": [
         {
           "word": "especially dangerous",
@@ -1505,24 +1220,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 395239,
-      "endMs": 399079,
-      "en": "because you're more reckless and even more likely to be overwhelmed by a cold",
-      "zh": "因为判断可能变得更冒进，也可能更难应对冷水引起的",
-      "note": "overwhelmed 可指身体或心理难以应付；本句承接视频列举的风险。",
-      "vocabs": [
-        {
-          "word": "be overwhelmed by",
-          "meaning": "被……压倒；难以应付……",
-          "example": "We can be overwhelmed by too many choices."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 399079,
-      "endMs": 401199,
+      "id": 82,
+      "startMs": 399100,
+      "endMs": 400220,
       "en": "shock or hypothermia.",
       "zh": "冷休克或低体温。",
       "note": "两个概念并不相同；只准确转述，不给个人状态下的处置建议。",
@@ -1535,9 +1235,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 401199,
-      "endMs": 406000,
+      "id": 83,
+      "startMs": 400960,
+      "endMs": 406040,
       "en": "Harmless situations around water turn deadly so quickly that in the U.S. drowning is",
       "zh": "水边看似无害的情况也可能迅速变得致命。按影片引用的美国统计，溺水是",
       "note": "上文的无害是叙述反差，译为「看似」以避免误读。",
@@ -1550,12 +1250,12 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 406000,
-      "endMs": 410079,
-      "en": "the second most common cause of death by accident for kids, after, you may have",
-      "zh": "儿童意外死亡的第二常见原因。排在它前面的，你或许已经",
-      "note": "影片按原时点的统计口径排名，不是针对所有年龄段或时期。",
+      "id": 84,
+      "startMs": 406040,
+      "endMs": 411420,
+      "en": "the second most common cause of death by accident for kids, after, you may have guessed it, car crashes.",
+      "zh": "儿童意外死亡的第二常见原因。排在它前面的，你或许已经猜到了，是车祸。",
+      "note": "影片按原时点的统计口径排名，不是针对所有年龄段或时期。 与上一条的 you may have 连读；是拉近距离的口语插入。",
       "vocabs": [
         {
           "word": "the second most common cause",
@@ -1565,24 +1265,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 410079,
-      "endMs": 412199,
-      "en": "guessed it, car crashes.",
-      "zh": "猜到了，是车祸。",
-      "note": "与上一条的 you may have 连读；是拉近距离的口语插入。",
-      "vocabs": [
-        {
-          "word": "guessed it",
-          "meaning": "猜到了",
-          "example": "You may have guessed it from the first clue."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 412199,
-      "endMs": 415560,
+      "id": 85,
+      "startMs": 412140,
+      "endMs": 414880,
       "en": "So if you're going for a swim next week, keep this in mind.",
       "zh": "所以，如果你下周打算游泳，影片想提醒你记住这些风险。",
       "note": "this 指前文的安全风险，而非下面某种保证。",
@@ -1595,39 +1280,39 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 415560,
-      "endMs": 419599,
-      "en": "[Safety summary] Check local water safety guidance and be realistic about your swimming ability.",
-      "zh": "【安全概述】查看当地水域安全指引，实事求是地评估自己的游泳能力。",
-      "note": "安全概述：about 引出评估对象；只保留原则性提醒。",
+      "id": 86,
+      "startMs": 415440,
+      "endMs": 416820,
+      "en": "Make sure that the water is safe.",
+      "zh": "一定要先确认水域安全。",
+      "note": "make sure 指确认；现实中水域风险可能随天气、水流等变化。CDC 建议了解当地风险及天气、避免酒后游泳、结伴并适当使用救生衣。https://www.cdc.gov/drowning/prevention/index.html",
       "vocabs": [
         {
-          "word": "be realistic about",
-          "meaning": "对……有切合实际的判断",
-          "example": "Be realistic about how much time the move will take."
+          "word": "make sure",
+          "meaning": "确保；确认",
+          "example": "Make sure you understand the route."
         }
       ]
     },
     {
-      "id": 108,
-      "startMs": 419599,
-      "endMs": 420599,
-      "en": "[Safety summary] Precautions reduce risk; they do not make swimming risk-free.",
-      "zh": "【安全概述】防护措施可以降低风险，却不能让游泳变得毫无风险。",
-      "note": "安全概述：risk-free 是无风险；降低风险和消除风险不同。",
+      "id": 87,
+      "startMs": 417180,
+      "endMs": 420200,
+      "en": "Assume you are at best a mediocre swimmer and you won't die.",
+      "zh": "旁白夸张地说，假定自己最多只是个普通泳者，就不会出人命。",
+      "note": "at best 指最好的情况也不过如此；谨慎可降低风险，但绝不能由此保证游泳安全。参考：https://www.cdc.gov/drowning/prevention/index.html",
       "vocabs": [
         {
-          "word": "do not make swimming risk-free",
-          "meaning": "并不能让游泳毫无风险",
-          "example": "The exhibit explains why the signs do not make swimming risk-free."
+          "word": "at best",
+          "meaning": "充其量；至多",
+          "example": "The estimate is rough at best."
         }
       ]
     },
     {
-      "id": 109,
-      "startMs": 420599,
-      "endMs": 424399,
+      "id": 88,
+      "startMs": 420800,
+      "endMs": 423820,
       "en": "Also, for the love of God, be careful on cruise ships.",
       "zh": "还有，影片也特别提醒，在邮轮上要留意落水风险。",
       "note": "很强的口语感叹，这里不必直译宗教用语。",
@@ -1640,9 +1325,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 424400,
-      "endMs": 429160,
+      "id": 89,
+      "startMs": 424300,
+      "endMs": 428000,
       "en": "If you go overboard, you have a 60% chance of dying.",
       "zh": "原片给出的示意统计称，坠海后死亡风险可能很高。",
       "note": "本义是落入船外的水中，也可比喻做得过头；真实风险随情况而异。",
@@ -1655,9 +1340,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 429160,
-      "endMs": 432880,
+      "id": 90,
+      "startMs": 428660,
+      "endMs": 432260,
       "en": "Let's move on to the thing that will kill the most people watching this video.",
       "zh": "接下来，影片转向估算中影响人数最多、也最需要谨慎讨论的话题。",
       "note": "用于过渡；原句对实际观众使用确定语气，译文标明这是模型估算。",
@@ -1670,12 +1355,12 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 432880,
-      "endMs": 437719,
-      "en": "This one is extremely sad and very delicate because sensationalist public discussion can",
-      "zh": "这是一件令人难过、很敏感的事，因为耸动的公开讨论",
-      "note": "sensationalist 指追求刺激和关注，可能忽略影响与准确性。",
+      "id": 91,
+      "startMs": 432760,
+      "endMs": 438520,
+      "en": "This one is extremely sad and very delicate because sensationalist public discussion can make it worse.",
+      "zh": "这是一件令人难过、很敏感的事，因为耸动的公开讨论可能使情况变得更糟。",
+      "note": "sensationalist 指追求刺激和关注，可能忽略影响与准确性。 it 回指上条讨论的处境，而不是某个特定的人。",
       "vocabs": [
         {
           "word": "sensationalist public discussion",
@@ -1685,24 +1370,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 437719,
-      "endMs": 439140,
-      "en": "make it worse.",
-      "zh": "可能使情况变得更糟。",
-      "note": "it 回指上条讨论的处境，而不是某个特定的人。",
-      "vocabs": [
-        {
-          "word": "make it worse",
-          "meaning": "让情况更糟",
-          "example": "Rushing the repair might make it worse."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 439140,
-      "endMs": 440680,
+      "id": 92,
+      "startMs": 439020,
+      "endMs": 440160,
       "en": "It's harming yourself.",
       "zh": "说的是伤害自己。",
       "note": "It's 是 it is 的缩写，此处用极短一句点明话题；自我伤害与自杀并不等同。",
@@ -1715,9 +1385,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 440680,
-      "endMs": 445319,
+      "id": 93,
+      "startMs": 440720,
+      "endMs": 443920,
       "en": "Statistically, about 10 of you could die this way next week.",
       "zh": "按照影片的群体模型，这批假想观众中，下周约有十人可能因此死亡。",
       "note": "强调群体模型；could 不预言任何人或任何具体日期。",
@@ -1730,9 +1400,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 445319,
-      "endMs": 449200,
+      "id": 94,
+      "startMs": 444840,
+      "endMs": 448480,
       "en": "There's something that you might not be aware of that might save your life.",
       "zh": "还有一个你可能没听说过的要点，影片认为它可能对预防有所帮助。",
       "note": "aware of 后跟对象；might 不是针对任何听众作判断。",
@@ -1745,9 +1415,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 449200,
-      "endMs": 453920,
+      "id": 95,
+      "startMs": 448960,
+      "endMs": 453800,
       "en": "The majority of these deaths happen in crisis situations, usually triggered by traumatic",
       "zh": "片中指出，这类死亡多与危机处境有关，常在创伤性的",
       "note": "in 表所处环境；这是公共卫生概括，不意味着所有人的经历相同。",
@@ -1760,12 +1430,12 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 453920,
-      "endMs": 458960,
-      "en": "events and extraordinary circumstances that overwhelm people and undermine their coping",
-      "zh": "事件或非常艰难的情况下发生。人们可能不堪重负，原本的应对",
-      "note": "overwhelm 强调超出当下能承受的程度，不归咎于个人意志。",
+      "id": 96,
+      "startMs": 453800,
+      "endMs": 459560,
+      "en": "events and extraordinary circumstances that overwhelm people and undermine their coping strategies.",
+      "zh": "事件或非常艰难的情况下发生。人们可能不堪重负，原本的应对方式也可能难以奏效。",
+      "note": "overwhelm 强调超出当下能承受的程度，不归咎于个人意志。 承接 coping，指应对压力与困境的方式，不是评价个人能力。",
       "vocabs": [
         {
           "word": "overwhelm people",
@@ -1775,24 +1445,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 458960,
-      "endMs": 460760,
-      "en": "strategies.",
-      "zh": "方式也可能难以奏效。",
-      "note": "承接 coping，指应对压力与困境的方式，不是评价个人能力。",
-      "vocabs": [
-        {
-          "word": "strategies",
-          "meaning": "策略；办法",
-          "example": "The group tried different strategies for organizing the files."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 460760,
-      "endMs": 464800,
+      "id": 97,
+      "startMs": 460460,
+      "endMs": 463580,
       "en": "Studies show that suicide rarely occurs out of the blue.",
       "zh": "视频援引研究说，自杀很少是毫无来由地发生。",
       "note": "习语强调看起来突然；旁人没觉察求助或压力不等于当事人没有经历危机。",
@@ -1805,12 +1460,12 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 465000,
-      "endMs": 468020,
-      "en": "There are warning signs, and often suicidal thoughts and feelings",
-      "zh": "往往会有一些预警迹象。自杀念头和相关感受",
-      "note": "signs 指提示状况的迹象，不是诊断；这条接下句的求助。",
+      "id": 98,
+      "startMs": 464560,
+      "endMs": 472060,
+      "en": "There are warning signs, and often suicidal thoughts and feelings can be mastered by getting professional help, for example, from a crisis intervention center.",
+      "zh": "往往会有一些预警迹象。自杀念头和相关感受也常能在专业人员的帮助下得到缓解，比如向危机干预中心求助。",
+      "note": "signs 指提示状况的迹象，不是诊断；这条接下句的求助。 by 加动名词说明途径；这里说有支持可寻，不保证结果或时间。 引出可寻求的支持之一，不是说只有这一个途径。 遇到危机时可寻求专业帮助；美国可联系 988，其他地区联系当地危机热线或紧急服务。参考：https://988lifeline.org/help-someone-else/",
       "vocabs": [
         {
           "word": "warning signs",
@@ -1820,72 +1475,27 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 468020,
-      "endMs": 470360,
-      "en": "can be mastered by getting professional help,",
-      "zh": "也常能在专业人员的帮助下得到缓解，",
-      "note": "by 加动名词说明途径；这里说有支持可寻，不保证结果或时间。",
+      "id": 99,
+      "startMs": 473200,
+      "endMs": 478540,
+      "en": "Most people who survive an attempt don't try again and end up being very glad that they did survive.",
+      "zh": "原片鼓励说，大多数在自杀未遂后活下来的人没有再次尝试，最终也为自己活下来而庆幸。",
+      "note": "survive 表幸存；end up doing 表最终达到的状态。这里重在希望与寻求支持，不保证每人的经历相同。危机后持续的专业照护和社会支持都重要。如果自己或身边人有风险，可寻求当地危机热线与紧急医疗协助（美国 988）。https://988lifeline.org/help-someone-else/",
       "vocabs": [
         {
-          "word": "getting professional help",
-          "meaning": "寻求专业帮助",
-          "example": "They saved the old painting by getting professional help."
+          "word": "end up being",
+          "meaning": "最终处于……状态",
+          "example": "They ended up being close friends."
         }
       ]
     },
     {
-      "id": 123,
-      "startMs": 470360,
-      "endMs": 473220,
-      "en": "for example, from a crisis intervention center.",
-      "zh": "比如向危机干预中心求助。",
-      "note": "引出可寻求的支持之一，不是说只有这一个途径。",
-      "vocabs": [
-        {
-          "word": "for example",
-          "meaning": "例如；举个例子",
-          "example": "You could travel by train, for example."
-        }
-      ]
-    },
-    {
-      "id": 124,
-      "startMs": 473220,
-      "endMs": 475900,
-      "en": "[Safety summary] Recovery after a suicide attempt is possible.",
-      "zh": "【安全概述】经历自杀未遂后，仍有康复的可能。",
-      "note": "possible 表还有希望，不保证每个人的过程或结果一样。",
-      "vocabs": [
-        {
-          "word": "is possible",
-          "meaning": "是有可能的",
-          "example": "A quiet afternoon outside is possible if the rain stops."
-        }
-      ]
-    },
-    {
-      "id": 125,
-      "startMs": 475900,
-      "endMs": 479300,
-      "en": "[Safety summary] Ongoing care and support matter after a crisis.",
-      "zh": "【安全概述】危机过后，持续的照护与支持很重要。",
-      "note": "ongoing 强调危机过后的持续性，而不只是一时的帮助。",
-      "vocabs": [
-        {
-          "word": "ongoing care and support",
-          "meaning": "持续的照护与支持",
-          "example": "The museum arranged ongoing care and support for the collection."
-        }
-      ]
-    },
-    {
-      "id": 126,
-      "startMs": 479300,
-      "endMs": 481059,
-      "en": "It was just way too much for them",
-      "zh": "对他们来说，那一刻的痛苦实在太沉重了，",
-      "note": "way 是加强语气的口语副词；for 说明谁感到难以承受。",
+      "id": 100,
+      "startMs": 478820,
+      "endMs": 483580,
+      "en": "It was just way too much for them and they felt desperate and as if there was no way out.",
+      "zh": "对他们来说，那一刻的痛苦实在太沉重了，以至于他们感到绝望，仿佛已经没有出路。",
+      "note": "way 是加强语气的口语副词；for 说明谁感到难以承受。 as if 引导主观感受或看起来的情形，不等于实际上没有出路。",
       "vocabs": [
         {
           "word": "way too much for them",
@@ -1895,27 +1505,12 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 481059,
-      "endMs": 484379,
-      "en": "and they felt desperate and as if there was no way out.",
-      "zh": "以至于他们感到绝望，仿佛已经没有出路。",
-      "note": "as if 引导主观感受或看起来的情形，不等于实际上没有出路。",
-      "vocabs": [
-        {
-          "word": "as if there was no way out",
-          "meaning": "仿佛找不到任何出路",
-          "example": "The maze felt as if there was no way out."
-        }
-      ]
-    },
-    {
-      "id": 128,
-      "startMs": 484379,
-      "endMs": 486900,
-      "en": "It would be so, so nice if someone watching this",
-      "zh": "如果正在看这支视频的人里，有人",
-      "note": "watching 是分词，修饰 someone；this 回指眼前的视频。",
+      "id": 101,
+      "startMs": 484240,
+      "endMs": 489380,
+      "en": "It would be so, so nice if someone watching this who's in a bad spot decides to get help.",
+      "zh": "如果正在看这支视频的人里，有人正处在困境，而这能让他们决定寻求帮助，那就太好了。",
+      "note": "watching 是分词，修饰 someone；this 回指眼前的视频。 spot 指境况，不一定真是一个地点；是较温和的口语。",
       "vocabs": [
         {
           "word": "someone watching this",
@@ -1925,27 +1520,12 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 486900,
-      "endMs": 489940,
-      "en": "who's in a bad spot decides to get help.",
-      "zh": "正处在困境，而这能让他们决定寻求帮助，那就太好了。",
-      "note": "spot 指境况，不一定真是一个地点；是较温和的口语。",
-      "vocabs": [
-        {
-          "word": "in a bad spot",
-          "meaning": "处在不容易的境况中",
-          "example": "A missed train left us in a bad spot."
-        }
-      ]
-    },
-    {
-      "id": 130,
-      "startMs": 489940,
-      "endMs": 491699,
-      "en": "You matter, you really do",
-      "zh": "你很重要，真的。",
-      "note": "助动词 do 强调并替代前面说过的动作，这里代替 matter 并加强语气。",
+      "id": 102,
+      "startMs": 489920,
+      "endMs": 493500,
+      "en": "You matter, you really do and the world is better with you in it.",
+      "zh": "你很重要，真的。有你在，这个世界就更好。",
+      "note": "助动词 do 强调并替代前面说过的动作，这里代替 matter 并加强语气。 with 加名词或代词再加补充成分，说明伴随的状态。",
       "vocabs": [
         {
           "word": "you really do",
@@ -1955,24 +1535,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 491699,
-      "endMs": 494140,
-      "en": "and the world is better with you in it.",
-      "zh": "有你在，这个世界就更好。",
-      "note": "with 加名词或代词再加补充成分，说明伴随的状态。",
-      "vocabs": [
-        {
-          "word": "with you in it",
-          "meaning": "因为你在其中；有你在",
-          "example": "I remembered the photo with you in it."
-        }
-      ]
-    },
-    {
-      "id": 132,
-      "startMs": 494140,
-      "endMs": 495660,
+      "id": 103,
+      "startMs": 494100,
+      "endMs": 495020,
       "en": "Please stay with us.",
       "zh": "请留下来，和我们在一起。",
       "note": "这里是直接而温和的挽留；其他语境也可指暂住或继续关注。",
@@ -1985,12 +1550,12 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 495660,
-      "endMs": 498060,
-      "en": "If you currently feel overwhelmed by life,",
-      "zh": "如果此刻生活压得你快喘不过气，",
-      "note": "overwhelmed 表事情多或压力强到很难处理，不是在下诊断。",
+      "id": 104,
+      "startMs": 495620,
+      "endMs": 500680,
+      "en": "If you currently feel overwhelmed by life, seeking help is not weakness, it's strength.",
+      "zh": "如果此刻生活压得你快喘不过气，求助不是软弱，而是一种力量。",
+      "note": "overwhelmed 表事情多或压力强到很难处理，不是在下诊断。 动名词短语作主语；not … 对照后句的正面解释。 原片鼓励求助；如有立即安全风险，应联系当地紧急医疗服务。",
       "vocabs": [
         {
           "word": "feel overwhelmed",
@@ -2000,24 +1565,9 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 498060,
-      "endMs": 501299,
-      "en": "seeking help is not weakness, it's strength.",
-      "zh": "求助不是软弱，而是一种力量。",
-      "note": "动名词短语作主语；not … 对照后句的正面解释。",
-      "vocabs": [
-        {
-          "word": "seeking help is not weakness",
-          "meaning": "寻求帮助不是软弱",
-          "example": "The teacher reminded the class that seeking help is not weakness."
-        }
-      ]
-    },
-    {
-      "id": 135,
-      "startMs": 501299,
-      "endMs": 504700,
+      "id": 105,
+      "startMs": 501000,
+      "endMs": 503760,
       "en": "We've put some resources for you in the video description.",
       "zh": "我们在原视频简介里放了一些可供参考的资源。",
       "note": "description 是原视频随附的文字说明；这里仅说明原片提供过资源。",
@@ -2030,9 +1580,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 504700,
-      "endMs": 506460,
+      "id": 106,
+      "startMs": 504340,
+      "endMs": 506040,
       "en": "This also means another thing.",
       "zh": "这也意味着另外一件事：",
       "note": "also 引出除了为自己求助之外的另一层意思。",
@@ -2045,12 +1595,12 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 506460,
-      "endMs": 508899,
-      "en": "If you have someone in your life going through a crisis,",
-      "zh": "如果你身边有人正在经历危机，",
-      "note": "go through 表经历；分词短语修饰 someone。",
+      "id": 107,
+      "startMs": 506480,
+      "endMs": 514700,
+      "en": "If you have someone in your life going through a crisis, withdrawing, expressing hopelessness or talking about this topic, even jokingly take it seriously.",
+      "zh": "如果你身边有人正在经历危机，开始疏远别人、流露出绝望，或者谈到这个话题，即便像是在开玩笑，也要认真对待。",
+      "note": "go through 表经历；分词短语修饰 someone。 expressing 可以指直接说出来，也可以指让这种感受显露出来。 this 回指本段谈到的自杀危机；和前面的几个分词并列。 seriously 描述态度，it 回指上文的言语或表现。",
       "vocabs": [
         {
           "word": "going through a crisis",
@@ -2060,54 +1610,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 508899,
-      "endMs": 511060,
-      "en": "withdrawing, expressing hopelessness",
-      "zh": "开始疏远别人、流露出绝望，",
-      "note": "expressing 可以指直接说出来，也可以指让这种感受显露出来。",
-      "vocabs": [
-        {
-          "word": "expressing hopelessness",
-          "meaning": "表达绝望；流露出看不到希望的感受",
-          "example": "The play opens with a character expressing hopelessness about the harvest."
-        }
-      ]
-    },
-    {
-      "id": 139,
-      "startMs": 511060,
-      "endMs": 512560,
-      "en": "or talking about this topic,",
-      "zh": "或者谈到这个话题，",
-      "note": "this 回指本段谈到的自杀危机；和前面的几个分词并列。",
-      "vocabs": [
-        {
-          "word": "talking about this topic",
-          "meaning": "谈论这个话题",
-          "example": "The authors kept talking about this topic after the meeting."
-        }
-      ]
-    },
-    {
-      "id": 140,
-      "startMs": 512560,
-      "endMs": 515320,
-      "en": "even jokingly take it seriously.",
-      "zh": "即便像是在开玩笑，也要认真对待。",
-      "note": "seriously 描述态度，it 回指上文的言语或表现。",
-      "vocabs": [
-        {
-          "word": "take it seriously",
-          "meaning": "认真对待这件事",
-          "example": "The railing looks fine, but we should take it seriously if it feels loose."
-        }
-      ]
-    },
-    {
-      "id": 141,
-      "startMs": 515320,
-      "endMs": 518219,
+      "id": 108,
+      "startMs": 515480,
+      "endMs": 517340,
       "en": "Show them that they're loved and important.",
       "zh": "让对方知道，有人爱着他们，他们很重要。",
       "note": "两项并列：一项是被关怀，一项是对他人有意义。",
@@ -2120,9 +1625,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 518219,
-      "endMs": 522659,
+      "id": 109,
+      "startMs": 518300,
+      "endMs": 521980,
       "en": "You personally could save a life maybe next week already.",
       "zh": "你也许真的能帮到一个人，甚至可能在下周就救下一条生命。",
       "note": "could 与 maybe 表可能，不把结果保证给任何个人。",
@@ -2135,12 +1640,12 @@
       ]
     },
     {
-      "id": 143,
+      "id": 110,
       "startMs": 522660,
-      "endMs": 524740,
-      "en": "You might never know, but worst case,",
-      "zh": "你或许永远不会知道自己帮了多大的忙。但即使没有别的结果，",
-      "note": "might 保留不确定性；这里说帮助的影响未必会被看见。",
+      "endMs": 525860,
+      "en": "You might never know, but worst case, you've been a true friend.",
+      "zh": "你或许永远不会知道自己帮了多大的忙。但即使没有别的结果，你至少也做了一个真心关怀对方的朋友。",
+      "note": "might 保留不确定性；这里说帮助的影响未必会被看见。 true 在这里强调真心，而不是朋友身份真假。",
       "vocabs": [
         {
           "word": "you might never know",
@@ -2150,27 +1655,12 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 524740,
-      "endMs": 526820,
-      "en": "you've been a true friend.",
-      "zh": "你至少也做了一个真心关怀对方的朋友。",
-      "note": "true 在这里强调真心，而不是朋友身份真假。",
-      "vocabs": [
-        {
-          "word": "a true friend",
-          "meaning": "真正的朋友",
-          "example": "A true friend will listen before offering an opinion."
-        }
-      ]
-    },
-    {
-      "id": 145,
-      "startMs": 526820,
-      "endMs": 529780,
-      "en": "Now for the final thing and to be honest,",
-      "zh": "最后再说一件事。说实话，",
-      "note": "作插入语，提示说话者接下来会更直接。",
+      "id": 111,
+      "startMs": 526620,
+      "endMs": 533440,
+      "en": "Now for the final thing and to be honest, this will not save your life next week, but maybe this year.",
+      "zh": "最后再说一件事。说实话，这不太可能在下周救你一命，但也许在今年就能。",
+      "note": "作插入语，提示说话者接下来会更直接。 save 在这里指避免死亡，不是节省或保存。 省略前句的动作；this year 以影片的叙述时点为准。",
       "vocabs": [
         {
           "word": "to be honest",
@@ -2180,42 +1670,12 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 529780,
-      "endMs": 532260,
-      "en": "this will not save your life next week,",
-      "zh": "这不太可能在下周救你一命，",
-      "note": "save 在这里指避免死亡，不是节省或保存。",
-      "vocabs": [
-        {
-          "word": "save your life",
-          "meaning": "救你一命",
-          "example": "The story shows how a quick decision can save your life."
-        }
-      ]
-    },
-    {
-      "id": 147,
-      "startMs": 532260,
-      "endMs": 534260,
-      "en": "but maybe this year.",
-      "zh": "但也许在今年就能。",
-      "note": "省略前句的动作；this year 以影片的叙述时点为准。",
-      "vocabs": [
-        {
-          "word": "maybe this year",
-          "meaning": "也许就在今年",
-          "example": "The bridge may reopen, maybe this year."
-        }
-      ]
-    },
-    {
-      "id": 148,
-      "startMs": 534260,
-      "endMs": 537500,
-      "en": "Cancer is sadly a real risk even for your age group",
-      "zh": "遗憾的是，即使在你这个年龄段，患癌症也是实实在在的风险。",
-      "note": "even 强调年轻并不意味着完全没有风险。",
+      "id": 112,
+      "startMs": 534280,
+      "endMs": 539100,
+      "en": "Cancer is sadly a real risk even for your age group and will kill five of you next week.",
+      "zh": "遗憾的是，即使在你这个年龄段，患癌症也是实实在在的风险。按原片模型估算，下周约有五名观众可能因此去世。",
+      "note": "even 强调年轻并不意味着完全没有风险。 这些是假想群体统计，不能预测具体哪个人会遇到疾病或死亡。 数字来自原片对观众群体的推算，不是对个人的预测。",
       "vocabs": [
         {
           "word": "even for your age group",
@@ -2225,27 +1685,12 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 537500,
-      "endMs": 540240,
-      "en": "and will kill five of you next week.",
-      "zh": "按原片模型估算，下周约有五名观众可能因此去世。",
-      "note": "数字来自原片对观众群体的推算，不是对个人的预测。",
-      "vocabs": [
-        {
-          "word": "five of you",
-          "meaning": "你们中的五个人",
-          "example": "The room only has space for five of you."
-        }
-      ]
-    },
-    {
-      "id": 150,
-      "startMs": 540240,
-      "endMs": 541900,
-      "en": "The most common being thyroid,",
-      "zh": "按视频的说法，较常见的包括甲状腺癌、",
-      "note": "the most common 后省略 cancers，具体类型在两条字幕中列完。",
+      "id": 113,
+      "startMs": 539720,
+      "endMs": 543560,
+      "en": "The most common being thyroid, breast and testicular cancer.",
+      "zh": "按视频的说法，较常见的包括甲状腺癌、乳腺癌和睾丸癌。",
+      "note": "the most common 后省略 cancers，具体类型在两条字幕中列完。 两个形容性质的词共用 cancer；这里继续原片的列举。",
       "vocabs": [
         {
           "word": "The most common",
@@ -2255,24 +1700,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 541900,
-      "endMs": 544439,
-      "en": "breast and testicular cancer.",
-      "zh": "乳腺癌和睾丸癌。",
-      "note": "两个形容性质的词共用 cancer；这里继续原片的列举。",
-      "vocabs": [
-        {
-          "word": "breast and testicular cancer",
-          "meaning": "乳腺癌和睾丸癌",
-          "example": "The index has entries for breast and testicular cancer."
-        }
-      ]
-    },
-    {
-      "id": 152,
-      "startMs": 544439,
-      "endMs": 547780,
+      "id": 114,
+      "startMs": 544460,
+      "endMs": 547160,
       "en": "The author of this video had cancer at the age of 32.",
       "zh": "这支视频的作者在 32 岁时得过癌症。",
       "note": "at the age of 后接年龄；这里是作者的个人经历。",
@@ -2285,12 +1715,12 @@
       ]
     },
     {
-      "id": 153,
+      "id": 115,
       "startMs": 547780,
-      "endMs": 549219,
-      "en": "If he'd been aware of this risk",
-      "zh": "如果他当时意识到这个风险，",
-      "note": "be aware of 后面接所知的情况；本句开始回顾假设。",
+      "endMs": 552440,
+      "en": "If he'd been aware of this risk and went to regular checkups, this could have been entirely avoided.",
+      "zh": "如果他当时意识到这个风险，并且定期体检，按作者的个人看法，原本也许能完全避免事情发展到这样。",
+      "note": "be aware of 后面接所知的情况；本句开始回顾假设。 regular 表示按一定间隔进行；这是个人反思，不说明某项检查对所有人适用。 could have been 表对过去不同结果的假设。筛查可能帮助早期发现部分癌症，并非普遍预防保证；检查应依据年龄、风险和专业建议。参考：https://www.cancer.gov/about-cancer/screening/screening-tests",
       "vocabs": [
         {
           "word": "been aware of",
@@ -2300,39 +1730,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 549219,
-      "endMs": 550659,
-      "en": "and went to regular checkups,",
-      "zh": "并且定期体检，",
-      "note": "regular 表示按一定间隔进行；这是个人反思，不说明某项检查对所有人适用。",
-      "vocabs": [
-        {
-          "word": "regular checkups",
-          "meaning": "定期检查；定期体检",
-          "example": "The caretaker scheduled regular checkups for the building's lift."
-        }
-      ]
-    },
-    {
-      "id": 155,
-      "startMs": 550659,
-      "endMs": 553259,
-      "en": "[Safety summary] Screening may help detect some cancers earlier, but is not a guarantee of prevention.",
-      "zh": "【安全概述】筛查可能帮助更早发现某些癌症，但不能保证预防癌症。",
-      "note": "some 与 may 都限定范围；早发现不等于防止发生。",
-      "vocabs": [
-        {
-          "word": "detect some cancers earlier",
-          "meaning": "更早发现某些癌症",
-          "example": "The textbook distinguishes efforts to detect some cancers earlier from prevention."
-        }
-      ]
-    },
-    {
-      "id": 156,
-      "startMs": 553259,
-      "endMs": 556979,
+      "id": 116,
+      "startMs": 553320,
+      "endMs": 556200,
       "en": "So this is also a personal heartfelt recommendation.",
       "zh": "所以，这也是作者发自内心的个人建议。",
       "note": "heartfelt 表示真挚，不能用来证明建议适合每个人。",
@@ -2345,12 +1745,12 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 556979,
-      "endMs": 559340,
-      "en": "We collected a few resources about screenings",
-      "zh": "我们在参考资料里整理了一些关于筛查",
-      "note": "a few 表示数量不多但确实有；resources 在此指可供查阅的内容。",
+      "id": 117,
+      "startMs": 556940,
+      "endMs": 561220,
+      "en": "We collected a few resources about screenings and self-checkups in our sources for you.",
+      "zh": "我们在参考资料里整理了一些关于筛查和自查的资料，供观众参考。",
+      "note": "a few 表示数量不多但确实有；resources 在此指可供查阅的内容。 self- 表示由本人进行；原片在介绍资料，不是提供个体诊断。",
       "vocabs": [
         {
           "word": "a few resources",
@@ -2360,24 +1760,9 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 559340,
-      "endMs": 561659,
-      "en": "and self-checkups in our sources for you.",
-      "zh": "和自查的资料，供观众参考。",
-      "note": "self- 表示由本人进行；原片在介绍资料，不是提供个体诊断。",
-      "vocabs": [
-        {
-          "word": "self-checkups",
-          "meaning": "自我检查；自查",
-          "example": "The driving course includes a handout on vehicle self-checkups."
-        }
-      ]
-    },
-    {
-      "id": 159,
-      "startMs": 561659,
-      "endMs": 562859,
+      "id": 118,
+      "startMs": 561660,
+      "endMs": 562220,
       "en": "Check them out.",
       "zh": "原片也请观众去看看那些资料。",
       "note": "check out 为口语短语，them 指之前提到的参考资料。",
@@ -2390,42 +1775,42 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 562859,
-      "endMs": 566939,
-      "en": "[Safety summary] Some skin cancer risk can be reduced.",
-      "zh": "【安全概述】某些皮肤癌的风险可以降低。",
-      "note": "can be 加过去分词构成情态被动；降低风险不表示风险归零。",
+      "id": 119,
+      "startMs": 562820,
+      "endMs": 566340,
+      "en": "At least one type of cancer is almost entirely avoidable.",
+      "zh": "旁白声称，至少有一种癌症几乎可以完全避免。",
+      "note": "avoidable 指可避免；这里是原片的过强表述，降低风险并不是完全预防，不能据此判断个人病因。参考：https://www.cdc.gov/skin-cancer/prevention/",
       "vocabs": [
         {
-          "word": "risk can be reduced",
-          "meaning": "风险可以降低",
-          "example": "The report shows how flood risk can be reduced."
+          "word": "almost entirely avoidable",
+          "meaning": "几乎完全可避免",
+          "example": "The report notes that the risk is not almost entirely avoidable."
         }
       ]
     },
     {
-      "id": 161,
-      "startMs": 566939,
-      "endMs": 569780,
-      "en": "[Safety summary] Melanoma is a type of skin cancer, and not all cases can be prevented.",
-      "zh": "【安全概述】黑色素瘤是一种皮肤癌，并非所有病例都可以预防。",
-      "note": "not all 是部分否定，不等于 none。",
+      "id": 120,
+      "startMs": 566940,
+      "endMs": 569020,
+      "en": "Melanoma, or skin cancer.",
+      "zh": "黑色素瘤，旁白把它称作皮肤癌。",
+      "note": "黑色素瘤是皮肤癌的一种，并非皮肤癌的同义词；并非所有病例都可预防。",
       "vocabs": [
         {
-          "word": "not all cases",
-          "meaning": "并非所有病例",
-          "example": "Not all cases require the same paperwork."
+          "word": "Melanoma",
+          "meaning": "黑色素瘤",
+          "example": "Melanoma is a type of skin cancer."
         }
       ]
     },
     {
-      "id": 162,
-      "startMs": 569780,
-      "endMs": 571959,
-      "en": "You might be surprised how deadly this is,",
-      "zh": "它可能有多致命，你也许会意外。",
-      "note": "how 引导间接疑问，使用陈述句语序；this 承接上文。",
+      "id": 121,
+      "startMs": 569640,
+      "endMs": 575760,
+      "en": "You might be surprised how deadly this is, but as a great philosopher said, the sun is a deadly laser.",
+      "zh": "它可能有多致命，你也许会意外。不过，借用一位“伟大哲学家”的话，太阳是道“致命激光”。",
+      "note": "how 引导间接疑问，使用陈述句语序；this 承接上文。 as 引出转述；这里用一本正经的语气铺垫下一句的笑话。 这是网络梗和夸张比喻；太阳光不是字面上的激光束。",
       "vocabs": [
         {
           "word": "how deadly this is",
@@ -2435,42 +1820,12 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 571959,
-      "endMs": 573739,
-      "en": "but as a great philosopher said,",
-      "zh": "不过，借用一位“伟大哲学家”的话，",
-      "note": "as 引出转述；这里用一本正经的语气铺垫下一句的笑话。",
-      "vocabs": [
-        {
-          "word": "as a great philosopher said",
-          "meaning": "正如一位伟大哲学家说过的",
-          "example": "As a great philosopher said, the first step is often a good question."
-        }
-      ]
-    },
-    {
-      "id": 164,
-      "startMs": 573739,
-      "endMs": 576459,
-      "en": "the sun is a deadly laser.",
-      "zh": "太阳是道“致命激光”。",
-      "note": "这是网络梗和夸张比喻；太阳光不是字面上的激光束。",
-      "vocabs": [
-        {
-          "word": "a deadly laser",
-          "meaning": "一道致命激光",
-          "example": "The game describes the red beam as a deadly laser."
-        }
-      ]
-    },
-    {
-      "id": 165,
-      "startMs": 576459,
-      "endMs": 578699,
-      "en": "It's burning your skin with the energy released",
-      "zh": "照到皮肤上的能量可能造成晒伤；这些能量来自",
-      "note": "released 是过去分词，后置修饰 energy；皮肤风险与紫外线暴露有关。",
+      "id": 122,
+      "startMs": 575760,
+      "endMs": 580460,
+      "en": "It's burning your skin with the energy released from trillions of tons of plasma.",
+      "zh": "照到皮肤上的能量可能造成晒伤；这些能量来自数万亿吨等离子体。",
+      "note": "released 是过去分词，后置修饰 energy；皮肤风险与紫外线暴露有关。 trillions of 强调巨大数量；这里是影片用来表现太阳尺度的说法。",
       "vocabs": [
         {
           "word": "the energy released",
@@ -2480,69 +1835,39 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 578820,
-      "endMs": 581060,
-      "en": "from trillions of tons of plasma.",
-      "zh": "数万亿吨等离子体。",
-      "note": "trillions of 强调巨大数量；这里是影片用来表现太阳尺度的说法。",
+      "id": 123,
+      "startMs": 580460,
+      "endMs": 583480,
+      "en": "The solution couldn't be simpler. Use sunscreen.",
+      "zh": "旁白说，办法再简单不过了：使用防晒霜。",
+      "note": "couldn’t be simpler 是强调简单的固定句式；防晒霜需配合遮阳和防护衣物等，不能保证完全防止皮肤癌。参考：https://www.cdc.gov/skin-cancer/sun-safety/",
       "vocabs": [
         {
-          "word": "trillions of tons",
-          "meaning": "数万亿吨",
-          "example": "The documentary discusses glaciers holding trillions of tons of ice."
+          "word": "couldn't be simpler",
+          "meaning": "再简单不过了",
+          "example": "The application process couldn’t be simpler."
         }
       ]
     },
     {
-      "id": 167,
-      "startMs": 581060,
-      "endMs": 584200,
-      "en": "[Safety summary] Sunscreen is one part of sun protection.",
-      "zh": "【安全概述】防晒霜只是防晒措施的一部分。",
-      "note": "one 强调还有其他组成部分，不表示单独使用可完全消除风险。",
-      "vocabs": [
-        {
-          "word": "one part of",
-          "meaning": "……的一部分",
-          "example": "A map is one part of a good travel plan."
-        }
-      ]
-    },
-    {
-      "id": 168,
-      "startMs": 584200,
-      "endMs": 586460,
-      "en": "It's been a while or you've been in the water.",
-      "zh": "原片接下来提到，已经过了一段时间，或者刚下过水。",
-      "note": "现在完成时表示先前的经历与眼下有关，不给出具体时间界限。",
-      "vocabs": [
-        {
-          "word": "you've been in the water",
-          "meaning": "你曾在水里；你刚下过水",
-          "example": "You might want a towel if you've been in the water."
-        }
-      ]
-    },
-    {
-      "id": 169,
-      "startMs": 586460,
-      "endMs": 588260,
-      "en": "Cool, apply it again.",
-      "zh": "旁白说，这时可以再补涂防晒霜。",
-      "note": "apply 在这里是涂抹，it 指防晒霜；此处仅转述原片，不提供个人补涂方案。",
+      "id": 124,
+      "startMs": 583480,
+      "endMs": 587780,
+      "en": "It's been a while or you've been in the water? Cool, apply it again.",
+      "zh": "过了一阵子，或是刚下过水？那就再次补涂。",
+      "note": "apply 指涂抹。防晒是一般性建议；具体补涂遵循产品说明及专业指引。",
       "vocabs": [
         {
           "word": "apply it again",
-          "meaning": "再涂一次",
-          "example": "If the first coat looks uneven, apply it again."
+          "meaning": "再次涂抹",
+          "example": "If the label says to, apply it again."
         }
       ]
     },
     {
-      "id": 170,
-      "startMs": 588260,
-      "endMs": 591219,
+      "id": 125,
+      "startMs": 587780,
+      "endMs": 590860,
       "en": "About nine of you will die of melanoma in the next year.",
       "zh": "按原片模型估算，接下来一年里约有九名观众可能死于黑色素瘤。",
       "note": "时间基准是原片；数字并非对特定观众的预言。",
@@ -2555,9 +1880,9 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 591219,
-      "endMs": 594060,
+      "id": 126,
+      "startMs": 590860,
+      "endMs": 593380,
       "en": "So sunscreen might save your life.",
       "zh": "所以旁白说，防晒霜也许有救命的作用。",
       "note": "might 表示可能性，而不是防病或避免死亡的保证。",
@@ -2570,9 +1895,9 @@
       ]
     },
     {
-      "id": 172,
-      "startMs": 594060,
-      "endMs": 595800,
+      "id": 127,
+      "startMs": 593380,
+      "endMs": 595500,
       "en": "Okay, let's wrap up.",
       "zh": "好，做个总结。",
       "note": "wrap up 是结束讨论的常用口语。",
@@ -2585,12 +1910,12 @@
       ]
     },
     {
-      "id": 173,
-      "startMs": 595800,
-      "endMs": 597539,
-      "en": "Just by being more aware",
-      "zh": "影片的意思是，只要多留心一点，",
-      "note": "与下一句 modifying 并列，都是介词 by 后面的动名词短语。",
+      "id": 128,
+      "startMs": 595500,
+      "endMs": 602960,
+      "en": "Just by being more aware and modifying your behavior a little bit, you personally could survive next week.",
+      "zh": "影片的意思是，只要多留心一点，再稍微改变一点做法，你就可能躲过下周某个本来会致命的意外。",
+      "note": "与下一句 modifying 并列，都是介词 by 后面的动名词短语。 modify 指有所调整；a little bit 限定改变幅度。 could 表示风险可能改变，并不能从影片推算个人命运。",
       "vocabs": [
         {
           "word": "being more aware",
@@ -2600,42 +1925,12 @@
       ]
     },
     {
-      "id": 174,
-      "startMs": 597539,
-      "endMs": 600020,
-      "en": "and modifying your behavior a little bit,",
-      "zh": "再稍微改变一点做法，",
-      "note": "modify 指有所调整；a little bit 限定改变幅度。",
-      "vocabs": [
-        {
-          "word": "modifying your behavior",
-          "meaning": "改变自己的做法",
-          "example": "The coach discussed modifying your behavior in stressful meetings."
-        }
-      ]
-    },
-    {
-      "id": 175,
-      "startMs": 600020,
-      "endMs": 603219,
-      "en": "you personally could survive next week.",
-      "zh": "你就可能躲过下周某个本来会致命的意外。",
-      "note": "could 表示风险可能改变，并不能从影片推算个人命运。",
-      "vocabs": [
-        {
-          "word": "survive next week",
-          "meaning": "活过下周",
-          "example": "The character wonders whether the crew can survive next week."
-        }
-      ]
-    },
-    {
-      "id": 176,
-      "startMs": 603219,
-      "endMs": 606020,
-      "en": "Dozens of all of you watching right now,",
-      "zh": "按原片的推算，现在这些观众中，下周可能有几十人因此躲过一劫，",
-      "note": "现在分词修饰观众；right now 是观看当下。",
+      "id": 129,
+      "startMs": 603260,
+      "endMs": 607520,
+      "en": "Dozens of all of you watching right now, hundreds of you this year.",
+      "zh": "按原片的推算，现在这些观众中，下周可能有几十人因此躲过一劫，放到当年全年，则可能有数百人。",
+      "note": "现在分词修饰观众；right now 是观看当下。 承接上条；人数是影片的群体估算，不是已观测的结果。",
       "vocabs": [
         {
           "word": "watching right now",
@@ -2645,27 +1940,12 @@
       ]
     },
     {
-      "id": 177,
-      "startMs": 606020,
-      "endMs": 608099,
-      "en": "hundreds of you this year.",
-      "zh": "放到当年全年，则可能有数百人。",
-      "note": "承接上条；人数是影片的群体估算，不是已观测的结果。",
-      "vocabs": [
-        {
-          "word": "hundreds of you",
-          "meaning": "你们中的数百人",
-          "example": "Hundreds of you replied to the questionnaire."
-        }
-      ]
-    },
-    {
-      "id": 178,
-      "startMs": 608099,
-      "endMs": 610219,
-      "en": "Hopefully you'll be able to tell us stories",
-      "zh": "希望以后你们也能把自己的经历讲给我们听，",
-      "note": "tell 可同时接听众和所讲的内容。",
+      "id": 130,
+      "startMs": 608140,
+      "endMs": 616340,
+      "en": "Hopefully you'll be able to tell us stories in the next few years of situations that almost turned really bad, but didn't because you behave differently.",
+      "zh": "希望以后你们也能把自己的经历讲给我们听，也许就在未来几年里，讲讲有些事差点闹到很严重，但因为你换了个做法，最后没有。",
+      "note": "tell 可同时接听众和所讲的内容。 a few 表示大致几年的范围；以说话时点为准。 almost 说明坏结果接近发生但最终没有发生。 but didn't 省略上句的动词，字幕按语境译为过去的情景。",
       "vocabs": [
         {
           "word": "tell us stories",
@@ -2675,57 +1955,12 @@
       ]
     },
     {
-      "id": 179,
-      "startMs": 610219,
-      "endMs": 611739,
-      "en": "in the next few years",
-      "zh": "也许就在未来几年里，",
-      "note": "a few 表示大致几年的范围；以说话时点为准。",
-      "vocabs": [
-        {
-          "word": "in the next few years",
-          "meaning": "在接下来的几年里",
-          "example": "The town hopes to restore the pier in the next few years."
-        }
-      ]
-    },
-    {
-      "id": 180,
-      "startMs": 611739,
-      "endMs": 614419,
-      "en": "of situations that almost turned really bad,",
-      "zh": "讲讲有些事差点闹到很严重，",
-      "note": "almost 说明坏结果接近发生但最终没有发生。",
-      "vocabs": [
-        {
-          "word": "almost turned really bad",
-          "meaning": "差一点变得十分糟糕",
-          "example": "The afternoon almost turned really bad when we lost our way."
-        }
-      ]
-    },
-    {
-      "id": 181,
-      "startMs": 614419,
-      "endMs": 617180,
-      "en": "but didn't because you behave differently.",
-      "zh": "但因为你换了个做法，最后没有。",
-      "note": "but didn't 省略上句的动词，字幕按语境译为过去的情景。",
-      "vocabs": [
-        {
-          "word": "you behave differently",
-          "meaning": "你用了不同的做法",
-          "example": "You'll notice that you behave differently when the rules are clear."
-        }
-      ]
-    },
-    {
-      "id": 182,
-      "startMs": 617180,
-      "endMs": 618539,
-      "en": "And if you have people in your life",
-      "zh": "如果你身边也有一些人，",
-      "note": "指亲友或其他有往来的人，不只指同住者。",
+      "id": 131,
+      "startMs": 617200,
+      "endMs": 622360,
+      "en": "And if you have people in your life that do or don't do the things we talked about today, please send them this video.",
+      "zh": "如果你身边也有一些人，他们也许会做，或者没做我们今天谈到的事，原片希望你把这支视频分享给他们。",
+      "note": "指亲友或其他有往来的人，不只指同住者。 省略关系代词 that；we talked about today 修饰 things。 send 可接双宾语；them 是收件人，this video 是要发的内容。",
       "vocabs": [
         {
           "word": "people in your life",
@@ -2735,39 +1970,9 @@
       ]
     },
     {
-      "id": 183,
-      "startMs": 618539,
-      "endMs": 621180,
-      "en": "that do or don't do the things we talked about today,",
-      "zh": "他们也许会做，或者没做我们今天谈到的事，",
-      "note": "省略关系代词 that；we talked about today 修饰 things。",
-      "vocabs": [
-        {
-          "word": "the things we talked about today",
-          "meaning": "我们今天谈到的事",
-          "example": "The notes cover the things we talked about today."
-        }
-      ]
-    },
-    {
-      "id": 184,
-      "startMs": 621180,
-      "endMs": 622780,
-      "en": "please send them this video.",
-      "zh": "原片希望你把这支视频分享给他们。",
-      "note": "send 可接双宾语；them 是收件人，this video 是要发的内容。",
-      "vocabs": [
-        {
-          "word": "send them this video",
-          "meaning": "把这支视频发给他们",
-          "example": "If the class missed the demonstration, send them this video."
-        }
-      ]
-    },
-    {
-      "id": 185,
-      "startMs": 622780,
-      "endMs": 625060,
+      "id": 132,
+      "startMs": 622800,
+      "endMs": 624360,
       "en": "It might save their lives too.",
       "zh": "旁白说，这也许也能救他们一命。",
       "note": "lives 是 life 的复数；might 标明只是一种可能。",
@@ -2780,12 +1985,12 @@
       ]
     },
     {
-      "id": 186,
-      "startMs": 625060,
-      "endMs": 627060,
-      "en": "Life is just the best thing",
-      "zh": "活着真是最美好的事，",
-      "note": "best 是 good 的最高级；这里是旁白的感叹。",
+      "id": 133,
+      "startMs": 625100,
+      "endMs": 630220,
+      "en": "Life is just the best thing and we hope to celebrate it together for as long as possible.",
+      "zh": "活着真是最美好的事，我们希望能与你们一起为生命庆祝，能庆祝多久，就庆祝多久。",
+      "note": "best 是 good 的最高级；这里是旁白的感叹。 it 指上一条的 life，不是单指某个庆典。 as long as possible 在这里强调时长尽可能长，不表示条件。",
       "vocabs": [
         {
           "word": "the best thing",
@@ -2795,39 +2000,9 @@
       ]
     },
     {
-      "id": 187,
-      "startMs": 627060,
-      "endMs": 629139,
-      "en": "and we hope to celebrate it together",
-      "zh": "我们希望能与你们一起为生命庆祝，",
-      "note": "it 指上一条的 life，不是单指某个庆典。",
-      "vocabs": [
-        {
-          "word": "celebrate it together",
-          "meaning": "一起庆祝它",
-          "example": "When the project is finished, we can celebrate it together."
-        }
-      ]
-    },
-    {
-      "id": 188,
-      "startMs": 629139,
-      "endMs": 630539,
-      "en": "for as long as possible.",
-      "zh": "能庆祝多久，就庆祝多久。",
-      "note": "as long as possible 在这里强调时长尽可能长，不表示条件。",
-      "vocabs": [
-        {
-          "word": "for as long as possible",
-          "meaning": "尽可能久地；能持续多久就多久",
-          "example": "The caretaker kept the garden open for as long as possible."
-        }
-      ]
-    },
-    {
-      "id": 189,
-      "startMs": 632401,
-      "endMs": 636401,
+      "id": 134,
+      "startMs": 632440,
+      "endMs": 636580,
       "en": "If you needed a nudge to seize the day, this is it.",
       "zh": "要是你需要有人推你一把，好好把握今天，那就把这段话当成提醒吧。",
       "note": "nudge 本指轻推；seize the day 指趁现在行动，不把想做的事往后拖。",
@@ -2840,9 +2015,9 @@
       ]
     },
     {
-      "id": 190,
-      "startMs": 636401,
-      "endMs": 640401,
+      "id": 135,
+      "startMs": 637100,
+      "endMs": 639840,
       "en": "Start doing the things you want to do today.",
       "zh": "从今天开始，去做你想做的那些事。",
       "note": "start 后接动名词时强调着手行动；today 把时间落到当下。",
@@ -2855,9 +2030,9 @@
       ]
     },
     {
-      "id": 191,
-      "startMs": 640401,
-      "endMs": 644401,
+      "id": 136,
+      "startMs": 640540,
+      "endMs": 644380,
       "en": "Run that marathon, write that novel, or become the smartest version of yourself.",
       "zh": "去跑那场马拉松，写那本小说，或是让自己的头脑变得更敏锐。",
       "note": "version 原可指版本，在这里把人的不同成长状态比作不同版本。",
@@ -2870,12 +2045,12 @@
       ]
     },
     {
-      "id": 192,
-      "startMs": 644401,
-      "endMs": 647401,
-      "en": "And while long-distance running and literature may take some time,",
-      "zh": "长跑和写作可能都需要时间，",
-      "note": "while 在这里引出让步；take 的宾语是所需时间。",
+      "id": 137,
+      "startMs": 645140,
+      "endMs": 652680,
+      "en": "And while long-distance running and literature may take some time, you can start sharpening your mind right now in minutes a day with our friends at Brilliant.",
+      "zh": "长跑和写作可能都需要时间，不过赞助方 Brilliant 说，从现在开始每天拿出几分钟，就能锻炼思维。",
+      "note": "while 在这里引出让步；take 的宾语是所需时间。 sharpen 从“磨利”引申为提高思维敏捷度；minutes a day 指每天花几分钟。",
       "vocabs": [
         {
           "word": "may take some time",
@@ -2885,27 +2060,12 @@
       ]
     },
     {
-      "id": 193,
-      "startMs": 647401,
-      "endMs": 652401,
-      "en": "you can start sharpening your mind right now in minutes a day with our friends at Brilliant.",
-      "zh": "不过赞助方 Brilliant 说，从现在开始每天拿出几分钟，就能锻炼思维。",
-      "note": "sharpen 从“磨利”引申为提高思维敏捷度；minutes a day 指每天花几分钟。",
-      "vocabs": [
-        {
-          "word": "sharpening your mind",
-          "meaning": "锻炼思维、让头脑更敏锐",
-          "example": "Solving a crossword is one way of sharpening your mind."
-        }
-      ]
-    },
-    {
-      "id": 194,
-      "startMs": 652401,
-      "endMs": 655401,
-      "en": "Brilliant will make you a better thinker and problem solver",
-      "zh": "按广告说法，Brilliant 能让你更善于思考和解决问题，",
-      "note": "better 同时修饰两个并列身份，并非说学习者要做两份不同工作。",
+      "id": 138,
+      "startMs": 653020,
+      "endMs": 660920,
+      "en": "Brilliant will make you a better thinker and problem solver with thousands of interactive bite-sized lessons on just about anything you may be curious about",
+      "zh": "按广告说法，Brilliant 能让你更善于思考和解决问题，它提供数千节互动式短课，几乎涵盖你感兴趣的任何主题，",
+      "note": "better 同时修饰两个并列身份，并非说学习者要做两份不同工作。 bite-sized 本指一口大小；用在课程上强调单节内容短。",
       "vocabs": [
         {
           "word": "a better thinker and problem solver",
@@ -2915,24 +2075,9 @@
       ]
     },
     {
-      "id": 195,
-      "startMs": 655401,
-      "endMs": 660401,
-      "en": "with thousands of interactive bite-sized lessons on just about anything you may be curious about",
-      "zh": "它提供数千节互动式短课，几乎涵盖你感兴趣的任何主题，",
-      "note": "bite-sized 本指一口大小；用在课程上强调单节内容短。",
-      "vocabs": [
-        {
-          "word": "bite-sized lessons",
-          "meaning": "短小、易吸收的课程",
-          "example": "I like bite-sized lessons that fit into my lunch break."
-        }
-      ]
-    },
-    {
-      "id": 196,
-      "startMs": 660401,
-      "endMs": 664401,
+      "id": 139,
+      "startMs": 661360,
+      "endMs": 664660,
       "en": "from data analysis and maths to technology, physics and beyond.",
       "zh": "……从数据分析、数学，到技术、物理等等。",
       "note": "from … to … 给出范围，and beyond 说明所列例子并不是上限。",
@@ -2945,9 +2090,9 @@
       ]
     },
     {
-      "id": 197,
-      "startMs": 664401,
-      "endMs": 670401,
+      "id": 140,
+      "startMs": 665320,
+      "endMs": 670840,
       "en": "All it takes is solving a few problems a day, leaving you plenty of time to pursue your other life goals.",
       "zh": "每天只需解几道题，就还有充足的时间追求生活中的其他目标。",
       "note": "逗号后的 leaving 是结果补语；plenty of 表示数量充足。",
@@ -2960,9 +2105,9 @@
       ]
     },
     {
-      "id": 198,
-      "startMs": 670401,
-      "endMs": 675401,
+      "id": 141,
+      "startMs": 671460,
+      "endMs": 675320,
       "en": "On Brilliant, you'll learn through discovery by trying things yourself.",
       "zh": "在 Brilliant 上，广告说你能亲自尝试，在探索中学习。",
       "note": "through 表示途径，后面的 by trying 解释这种学习如何发生。",
@@ -2975,9 +2120,9 @@
       ]
     },
     {
-      "id": 199,
-      "startMs": 675401,
-      "endMs": 681401,
+      "id": 142,
+      "startMs": 675860,
+      "endMs": 681560,
       "en": "Their course on predicting with probability, for example, gets you hands-on with the concepts explored in this video.",
       "zh": "比如，他们的概率预测课可以让你亲自实践这支视频里讲过的概念。",
       "note": "hands-on 强调动手实践，不只看演示；with 引出接触的对象。",
@@ -2990,9 +2135,9 @@
       ]
     },
     {
-      "id": 200,
-      "startMs": 681401,
-      "endMs": 688401,
+      "id": 143,
+      "startMs": 682060,
+      "endMs": 688120,
       "en": "Harnessing the power of real data, you'll learn how to assess possible outcomes and make better decisions.",
       "zh": "借助真实数据，你会学习评估可能的结果，从而做出更好的判断。",
       "note": "assess 表示根据已有信息作评估；outcomes 指不同选择可能带来的结果。",
@@ -3005,9 +2150,9 @@
       ]
     },
     {
-      "id": 201,
-      "startMs": 688401,
-      "endMs": 694401,
+      "id": 144,
+      "startMs": 688120,
+      "endMs": 694260,
       "en": "Kurzgesagt has also partnered with Brilliant to create a series of lessons to take your scientific knowledge to the next level.",
       "zh": "Kurzgesagt 也和 Brilliant 合作设计了一系列课程，帮助你进一步提升科学知识。",
       "note": "partner 用作动词；to create 说明合作的目的。",
@@ -3020,9 +2165,9 @@
       ]
     },
     {
-      "id": 202,
-      "startMs": 694401,
-      "endMs": 697401,
+      "id": 145,
+      "startMs": 694960,
+      "endMs": 697680,
       "en": "Each one is like a one-on-one version of a Kurzgesagt video,",
       "zh": "每节课就像是一支一对一讲给你听的 Kurzgesagt 视频，",
       "note": "one-on-one 表示一人对一人；在这里是对课程体验的比喻。",
@@ -3035,9 +2180,9 @@
       ]
     },
     {
-      "id": 203,
-      "startMs": 697401,
-      "endMs": 704401,
+      "id": 146,
+      "startMs": 698020,
+      "endMs": 704520,
       "en": "letting you further explore the topics of popular videos like rabies, mammalian metabolism, or climate science and supernovae.",
       "zh": "让你进一步探索热门视频讲过的主题，比如狂犬病、哺乳动物代谢、气候科学和超新星。",
       "note": "further 作副词，只表示在原有了解上往深处学；后面是视频主题举例。",
@@ -3050,9 +2195,9 @@
       ]
     },
     {
-      "id": 204,
-      "startMs": 704401,
-      "endMs": 709401,
+      "id": 147,
+      "startMs": 704620,
+      "endMs": 709540,
       "en": "And you can get started whenever, wherever, right from whatever device you'd like.",
       "zh": "片中说，不论何时何地，用你想用的设备都可以开始。",
       "note": "whatever 不限定设备；whenever 和 wherever 分别对应时间与地点。",
@@ -3065,12 +2210,12 @@
       ]
     },
     {
-      "id": 205,
-      "startMs": 709401,
-      "endMs": 714401,
-      "en": "To get hands-on with Kurzgesagt lessons and explore everything Brilliant has to offer,",
-      "zh": "如想亲自体验 Kurzgesagt 的课程，看看 Brilliant 还有哪些内容，",
-      "note": "常见框架 what … has to offer，泛指某个服务、地点或人能提供什么。",
+      "id": 148,
+      "startMs": 709840,
+      "endMs": 718100,
+      "en": "To get hands-on with Kurzgesagt lessons and explore everything Brilliant has to offer, start your free 30-day trial by signing up at brilliant.org slash nutshell.",
+      "zh": "如想亲自体验 Kurzgesagt 的课程，看看 Brilliant 还有哪些内容，片中提到，当时通过其指定页面注册，可享 30 天免费试用。",
+      "note": "常见框架 what … has to offer，泛指某个服务、地点或人能提供什么。 数字加单位作复合定语时用 30-day，不用 30-days；这是 2024 年视频发布时的口播。",
       "vocabs": [
         {
           "word": "has to offer",
@@ -3080,24 +2225,9 @@
       ]
     },
     {
-      "id": 206,
-      "startMs": 714401,
-      "endMs": 719401,
-      "en": "start your free 30-day trial by signing up at brilliant.org slash nutshell.",
-      "zh": "片中提到，当时通过其指定页面注册，可享 30 天免费试用。",
-      "note": "数字加单位作复合定语时用 30-day，不用 30-days；这是 2024 年视频发布时的口播。",
-      "vocabs": [
-        {
-          "word": "free 30-day trial",
-          "meaning": "30 天免费试用",
-          "example": "The library tested the app during a free 30-day trial."
-        }
-      ]
-    },
-    {
-      "id": 207,
-      "startMs": 719401,
-      "endMs": 722401,
+      "id": 149,
+      "startMs": 719060,
+      "endMs": 721600,
       "en": "There's even an extra perk for Kurzgesagt viewers.",
       "zh": "广告还提到，Kurzgesagt 的观众当时另有一项福利。",
       "note": "perk 是非正式词，常指某个身份或服务带来的附加好处。",
@@ -3110,9 +2240,9 @@
       ]
     },
     {
-      "id": 208,
-      "startMs": 722401,
-      "endMs": 727401,
+      "id": 150,
+      "startMs": 722100,
+      "endMs": 727120,
       "en": "Anyone signing up through our link will get 20% off an annual membership once their trial ends.",
       "zh": "按当时的说法，通过片中渠道注册，试用结束后购买年度会员可减免两成。",
       "note": "off 表示从原价扣减；once 在这里表示试用结束之后，不代表优惠仍有效。",
@@ -3125,9 +2255,9 @@
       ]
     },
     {
-      "id": 209,
-      "startMs": 729401,
-      "endMs": 733401,
+      "id": 151,
+      "startMs": 729280,
+      "endMs": 732740,
       "en": "It's time to reveal our darkest secret.",
       "zh": "现在该揭晓我们最见不得光的秘密了。",
       "note": "darkest 在这里用于夸张，给下一句玩笑制造悬念。",
@@ -3140,9 +2270,9 @@
       ]
     },
     {
-      "id": 210,
-      "startMs": 733401,
-      "endMs": 740401,
+      "id": 152,
+      "startMs": 733560,
+      "endMs": 739960,
       "en": "This may come as a surprise to you, but Kurzgesagt is not actually run by birbs, but by humans.",
       "zh": "说出来你可能会吃惊，但 Kurzgesagt 其实不是小鸟在运营，而是人。",
       "note": "surprise 在这里是名词；not … but … 用对照纠正前一种印象，birbs 指频道里的卡通小鸟。",
@@ -3155,9 +2285,9 @@
       ]
     },
     {
-      "id": 211,
-      "startMs": 740401,
-      "endMs": 743401,
+      "id": 153,
+      "startMs": 740960,
+      "endMs": 743120,
       "en": "Now you might wonder, how's this possible?",
       "zh": "你可能会想：这怎么可能呢？",
       "note": "how's 是 how is 的缩写；用提问过渡到幕后工作如何获得支持。",
@@ -3170,9 +2300,9 @@
       ]
     },
     {
-      "id": 212,
-      "startMs": 743401,
-      "endMs": 751401,
+      "id": 154,
+      "startMs": 743740,
+      "endMs": 751660,
       "en": "So many people spending hundreds of hours on research, writing and animating the Kurzgesagt videos that are then released for free.",
       "zh": "这么多人花数百个小时做研究、写稿、制作动画，而 Kurzgesagt 视频最后还免费发布。",
       "note": "that 引出修饰 videos 的关系从句；released 是被动语态，强调观众无需为观看付费。",
@@ -3185,9 +2315,9 @@
       ]
     },
     {
-      "id": 213,
-      "startMs": 751401,
-      "endMs": 756401,
+      "id": 155,
+      "startMs": 752480,
+      "endMs": 756180,
       "en": "Well, the answer is simple. It's possible because of our shop.",
       "zh": "答案很简单：我们的商店让这一切成为可能。",
       "note": "because of 后接名词短语，区别于 because 后接完整从句；这是创作者对资金来源的说明。",
@@ -3200,9 +2330,9 @@
       ]
     },
     {
-      "id": 214,
-      "startMs": 756401,
-      "endMs": 761401,
+      "id": 156,
+      "startMs": 756940,
+      "endMs": 761880,
       "en": "Our products are a piece of Kurzgesagt that you can touch, read, and have around you.",
       "zh": "我们的商品让你能摸到、读到，也能在身边留下一点 Kurzgesagt。",
       "note": "touch、read 和 have around you 并列；a piece 在这里是一小份品牌创作，不是切下的物理碎片。",
@@ -3215,9 +2345,9 @@
       ]
     },
     {
-      "id": 215,
-      "startMs": 761401,
-      "endMs": 767401,
+      "id": 157,
+      "startMs": 762540,
+      "endMs": 767480,
       "en": "Just like our videos, they're a vital part of our dream to inspire people all around the world.",
       "zh": "和视频一样，它们也是我们实现梦想不可或缺的一部分：给世界各地的人带来启发。",
       "note": "vital 比 useful 更强，表示非常重要；to inspire 进一步说明梦想内容。",
@@ -3230,9 +2360,9 @@
       ]
     },
     {
-      "id": 216,
-      "startMs": 767401,
-      "endMs": 776401,
+      "id": 158,
+      "startMs": 768220,
+      "endMs": 776320,
       "en": "Our carefully researched infographic posters are now part of so many people's homes teaching them about evolution, black holes, and the night sky.",
       "zh": "我们细心查证后制作的信息图海报，已走进许多人的家，讲的是演化、黑洞和夜空。",
       "note": "过去分词 researched 与副词 carefully 合起来修饰 posters；teaching 补充海报的用途。",
@@ -3245,9 +2375,9 @@
       ]
     },
     {
-      "id": 217,
-      "startMs": 776401,
-      "endMs": 780401,
+      "id": 159,
+      "startMs": 776320,
+      "endMs": 780620,
       "en": "While our gratitude journal helps improve lives every day.",
       "zh": "至于感恩日记，创作者说，它能让日常生活变得更好。",
       "note": "gratitude 表感激之情；此处是创作者对商品用途的描述。",
@@ -3260,9 +2390,9 @@
       ]
     },
     {
-      "id": 218,
-      "startMs": 780401,
-      "endMs": 785401,
+      "id": 160,
+      "startMs": 781320,
+      "endMs": 785540,
       "en": "A special thanks goes out to everyone who appreciates our weirder product ideas.",
       "zh": "特别感谢愿意欣赏我们那些比较古怪的商品点子的人。",
       "note": "goes out to 指把谢意送给某人，不是实际外出；weirder 带有自嘲的语气。",
@@ -3275,9 +2405,9 @@
       ]
     },
     {
-      "id": 219,
-      "startMs": 785401,
-      "endMs": 791401,
+      "id": 161,
+      "startMs": 785980,
+      "endMs": 791760,
       "en": "Every Kurzgesagt product you buy directly funds another moment we get to spend working on our videos.",
       "zh": "创作者说，每买一件 Kurzgesagt 商品，都能直接资助他们多花些时间制作视频。",
       "note": "get to 表示获得做某事的机会；spend 时间 doing 说明时间花在哪里。",
@@ -3290,9 +2420,9 @@
       ]
     },
     {
-      "id": 220,
-      "startMs": 791401,
-      "endMs": 795401,
+      "id": 162,
+      "startMs": 792300,
+      "endMs": 795420,
       "en": "And you get a special piece of Kurzgesagt in return.",
       "zh": "作为回馈，你也能拥有一件特别的 Kurzgesagt 小物。",
       "note": "置于句末，说明对上一条支持的回馈。",
@@ -3305,9 +2435,9 @@
       ]
     },
     {
-      "id": 221,
-      "startMs": 795401,
-      "endMs": 800401,
+      "id": 163,
+      "startMs": 796140,
+      "endMs": 800920,
       "en": "Thank you so much for being a part of our story and for making this channel possible.",
       "zh": "非常感谢你成为我们故事的一部分，也感谢你让这个频道得以继续。",
       "note": "make 加宾语和形容词表示使事物达到某状态；第二个 for 引出另一项感谢理由。",
@@ -3320,9 +2450,9 @@
       ]
     },
     {
-      "id": 222,
-      "startMs": 800401,
-      "endMs": 805401,
+      "id": 164,
+      "startMs": 801300,
+      "endMs": 805380,
       "en": "The birb humans of Kurzgesagt are eternally grateful.",
       "zh": "Kurzgesagt 的小鸟人会一直心存感激。",
       "note": "eternally 是夸张的致谢用语；birb humans 把频道卡通小鸟和幕后真人合在一起开玩笑。",
