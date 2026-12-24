@@ -6,11 +6,11 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5480,
-      "en": "In the last few years, Ozempic or Mounjaro managed to make millions of people lose massive",
-      "zh": "过去几年，按影片的说法，Ozempic 和 Mounjaro 之类的药物让数以百万计的人明显减重……",
-      "note": "manage to 加动词原形，强调做到某事；数量是旁白说法。",
+      "startMs": 440,
+      "endMs": 8560,
+      "en": "In the last few years, Ozempic or Mounjaro managed to make millions of people lose massive amounts of weight with seemingly only mild side effects.",
+      "zh": "过去几年，按影片的说法，Ozempic 和 Mounjaro 之类的药物让数以百万计的人明显减重……减掉了不少体重，而副作用看来似乎只有轻微的一些。",
+      "note": "manage to 加动词原形，强调做到某事；数量是旁白说法。 seemingly 为旁白说法保留不确定性；不能理解为这些药只有轻微风险，实际不良反应因人和药物而异。 WHO要求此类处方药按获批适应证、由合格医务人员监督使用，不可依据网络视频自行服药。https://www.who.int/news/item/30-07-2026-statement-from-the-joint-meeting-of-the-advisory-committee-on-safety-of-medicinal-products-%28acsomp%29-and-the-global-advisory-committee-on-vaccine-safety-%28gacvs%29-on-the-safe-and-appropriate-use-of-glp-1-receptor-agonists",
       "vocabs": [
         {
           "word": "managed to",
@@ -21,26 +21,11 @@
     },
     {
       "id": 2,
-      "startMs": 5480,
-      "endMs": 9200,
-      "en": "amounts of weight with seemingly only mild side effects.",
-      "zh": "减掉了不少体重，而副作用看来似乎只有轻微的一些。",
-      "note": "seemingly 为旁白说法保留不确定性；不能理解为这些药只有轻微风险，实际不良反应因人和药物而异。",
-      "vocabs": [
-        {
-          "word": "seemingly",
-          "meaning": "看起来；似乎",
-          "example": "The seemingly simple question took a long time to answer."
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "startMs": 9200,
-      "endMs": 12820,
-      "en": "More than one in eight U.S. adults have tried the drugs and for the first time in history,",
-      "zh": "影片称，美国超过八分之一的成年人试过这类药，而且美国历史上头一回……",
-      "note": "one in eight 是比例说法；数字和下条的历史判断均为旁白转述。",
+      "startMs": 9080,
+      "endMs": 14900,
+      "en": "More than one in eight U.S. adults have tried the drugs and for the first time in history, the country's obesity rate actually fell.",
+      "zh": "影片称，美国超过八分之一的成年人试过这类药，而且美国历史上头一回……肥胖率居然下降了。",
+      "note": "one in eight 是比例说法；数字和下条的历史判断均为旁白转述。 actually 加强意外感；把两个现象并列本身不能证明其因果关系。",
       "vocabs": [
         {
           "word": "more than one in eight",
@@ -50,24 +35,9 @@
       ]
     },
     {
-      "id": 4,
-      "startMs": 12820,
-      "endMs": 15700,
-      "en": "the country's obesity rate actually fell.",
-      "zh": "肥胖率居然下降了。",
-      "note": "actually 加强意外感；把两个现象并列本身不能证明其因果关系。",
-      "vocabs": [
-        {
-          "word": "obesity rate",
-          "meaning": "肥胖率",
-          "example": "The survey tracks the obesity rate over several years."
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "startMs": 15700,
-      "endMs": 21199,
+      "id": 3,
+      "startMs": 15600,
+      "endMs": 21260,
       "en": "At the end of 2025, the WHO added GLP-1 drugs to its essential medicines list for",
       "zh": "片中提到，2025 年，世卫组织把部分 GLP-1 类药物纳入基本药物目录，用于糖尿病……",
       "note": "此处指世卫组织的目录；目录更新与下句的肥胖治疗指南是两项举措，不等于给所有人用药。",
@@ -80,12 +50,12 @@
       ]
     },
     {
-      "id": 6,
-      "startMs": 21199,
-      "endMs": 25539,
+      "id": 4,
+      "startMs": 21260,
+      "endMs": 24720,
       "en": "diabetics and released guidelines on how to use it for obesity.",
       "zh": "治疗，并发布了将此类药物用于成人肥胖症治疗的指南。",
-      "note": "guidelines 指专业建议文件，不等于这段字幕向个人提供治疗方案。",
+      "note": "guidelines 指专业建议文件，不等于这段字幕向个人提供治疗方案。 WHO 2025指南为有条件建议，成人肥胖（不包括孕期）长期治疗可在综合照护下考虑，并非面向所有人的用药推荐。https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity",
       "vocabs": [
         {
           "word": "released guidelines",
@@ -95,12 +65,12 @@
       ]
     },
     {
-      "id": 7,
-      "startMs": 25539,
-      "endMs": 30500,
-      "en": "For the first time ever, we have a medication that reliably, quickly and seemingly safely",
-      "zh": "按旁白的说法，这回终于有药能比较可靠、较快地帮人减重，而且看起来还算安全……",
-      "note": "seemingly 修饰安全性判断；「第一次」和整体评价是影片立场，不代表适用于所有人。",
+      "id": 5,
+      "startMs": 25440,
+      "endMs": 34140,
+      "en": "For the first time ever, we have a medication that reliably, quickly and seemingly safely can make people lose weight, sometimes massive amounts of weight.",
+      "zh": "按旁白的说法，这回终于有药能比较可靠、较快地帮人减重，而且看起来还算安全……有些人甚至能减掉很多体重。",
+      "note": "seemingly 修饰安全性判断；「第一次」和整体评价是影片立场，不代表适用于所有人。 massive 强调幅度；sometimes 不表示每个人都会同样减重。",
       "vocabs": [
         {
           "word": "seemingly safely",
@@ -110,27 +80,12 @@
       ]
     },
     {
-      "id": 8,
-      "startMs": 30500,
-      "endMs": 35119,
-      "en": "can make people lose weight, sometimes massive amounts of weight.",
-      "zh": "有些人甚至能减掉很多体重。",
-      "note": "massive 强调幅度；sometimes 不表示每个人都会同样减重。",
-      "vocabs": [
-        {
-          "word": "massive amounts of",
-          "meaning": "大量的；很大的量",
-          "example": "The archive contains massive amounts of handwritten material."
-        }
-      ]
-    },
-    {
-      "id": 9,
-      "startMs": 35119,
-      "endMs": 39700,
-      "en": "But as with most things related to nutrition, health and weight loss, these medications",
-      "zh": "不过，和多数涉及营养、健康和减重的事一样，这些药物……",
-      "note": "as with 引出类比背景；后面的 related to 限定比较领域。",
+      "id": 6,
+      "startMs": 34920,
+      "endMs": 40440,
+      "en": "But as with most things related to nutrition, health and weight loss, these medications are controversial.",
+      "zh": "不过，和多数涉及营养、健康和减重的事一样，这些药物……也存在争议。",
+      "note": "as with 引出类比背景；后面的 related to 限定比较领域。 描述看法不一，不等于已经证实有害或无效。",
       "vocabs": [
         {
           "word": "as with most things",
@@ -140,24 +95,9 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 39700,
-      "endMs": 41320,
-      "en": "are controversial.",
-      "zh": "也存在争议。",
-      "note": "描述看法不一，不等于已经证实有害或无效。",
-      "vocabs": [
-        {
-          "word": "controversial",
-          "meaning": "有争议的",
-          "example": "The decision remains controversial among residents."
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "startMs": 41320,
-      "endMs": 45939,
+      "id": 7,
+      "startMs": 41060,
+      "endMs": 45880,
       "en": "There are many aspects to GLP-1s, but we'll focus on one today, the potential",
       "zh": "GLP-1 类药物有很多方面值得谈，今天我们只聚焦其中之一：它们可能带来的……",
       "note": "focus on 后接讨论对象；one 回指众多话题中的一个。",
@@ -170,12 +110,12 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 45939,
-      "endMs": 50120,
-      "en": "medical revolution these drugs could mean for obesity, one of the most deadly chronic",
-      "zh": "肥胖症治疗变革。旁白将肥胖症形容为当代最致命的慢性疾病之一……",
-      "note": "chronic 描述长期性，不等于 acute 所指的急性；严重性表述来自影片。",
+      "id": 8,
+      "startMs": 45880,
+      "endMs": 54740,
+      "en": "medical revolution these drugs could mean for obesity, one of the most deadly chronic diseases of our time that over one billion people suffer from and that remains largely",
+      "zh": "肥胖症治疗变革。旁白将肥胖症形容为当代最致命的慢性疾病之一……有超过十亿人正受其影响，而这个问题仍很大程度上……",
+      "note": "chronic 描述长期性，不等于 acute 所指的急性；严重性表述来自影片。 这里使用以人作主语的结构；后面的 and that 再描述这个公共卫生问题。",
       "vocabs": [
         {
           "word": "chronic",
@@ -185,24 +125,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 50120,
-      "endMs": 54739,
-      "en": "diseases of our time that over one billion people suffer from and that remains largely",
-      "zh": "有超过十亿人正受其影响，而这个问题仍很大程度上……",
-      "note": "这里使用以人作主语的结构；后面的 and that 再描述这个公共卫生问题。",
-      "vocabs": [
-        {
-          "word": "suffer from",
-          "meaning": "受……困扰；患有",
-          "example": "Many commuters suffer from long delays in winter."
-        }
-      ]
-    },
-    {
-      "id": 14,
+      "id": 9,
       "startMs": 54740,
-      "endMs": 57420,
+      "endMs": 56720,
       "en": "unsolved and underfunded.",
       "zh": "没有得到解决，投入的资金也不足。",
       "note": "under- 表低于所需水平；并列的 unsolved 指问题尚未解决。",
@@ -215,12 +140,12 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 57420,
-      "endMs": 62320,
-      "en": "It turns out, GLP-1 drugs are the first effective medical treatment for obesity in",
-      "zh": "影片认为，GLP-1 类药物是第一批真正有效的肥胖症药物治疗……",
-      "note": "这是影片对突破意义的评价，不应理解为过去不存在有效治疗手段。",
+      "id": 10,
+      "startMs": 57340,
+      "endMs": 63160,
+      "en": "It turns out, GLP-1 drugs are the first effective medical treatment for obesity in medical history.",
+      "zh": "影片认为，GLP-1 类药物是第一批真正有效的肥胖症药物治疗……在医学史上有开创性意义。",
+      "note": "这是影片对突破意义的评价，不应理解为过去不存在有效治疗手段。 这是创作者的修辞，不意味着没有其他已证实有效的治疗方式。 在 in medical history 里是医学发展史，不是某个人的病史。",
       "vocabs": [
         {
           "word": "effective medical treatment",
@@ -230,24 +155,9 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 62320,
-      "endMs": 64019,
-      "en": "medical history.",
-      "zh": "在医学史上有开创性意义。",
-      "note": "在 in medical history 里是医学发展史，不是某个人的病史。",
-      "vocabs": [
-        {
-          "word": "medical history",
-          "meaning": "医学史",
-          "example": "The exhibit traces several turning points in medical history."
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "startMs": 64019,
-      "endMs": 65740,
+      "id": 11,
+      "startMs": 63960,
+      "endMs": 64900,
       "en": "The obesity trap",
       "zh": "肥胖陷阱。",
       "note": "这是章节名，把难以摆脱的处境比作陷阱，并非诊断术语。",
@@ -260,12 +170,12 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 65740,
-      "endMs": 70780,
-      "en": "In 2025, more than half of Europeans were either overweight or obese, plus one in",
-      "zh": "按旁白给出的 2025 年数据，超过一半的欧洲人属于超重或肥胖；儿童中也有三分之一……",
-      "note": "either ... or 列出两项分类；数字按片中说法呈现，不外推到各国或年龄层。",
+      "id": 12,
+      "startMs": 65720,
+      "endMs": 71420,
+      "en": "In 2025, more than a half of Europeans were either overweight or obese, plus one in three children.",
+      "zh": "按旁白给出的 2025 年数据，超过一半的欧洲人属于超重或肥胖；儿童中也有三分之一……属于这两种情况之一。",
+      "note": "either ... or 列出两项分类；数字按片中说法呈现，不外推到各国或年龄层。 和前条的 one in 连读成 one in three children，意思是每三个儿童约有一个，并非一共三个。",
       "vocabs": [
         {
           "word": "either overweight or obese",
@@ -275,27 +185,12 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 70780,
-      "endMs": 72060,
-      "en": "three children.",
-      "zh": "属于这两种情况之一。",
-      "note": "和前条的 one in 连读成 one in three children，意思是每三个儿童约有一个，并非一共三个。",
-      "vocabs": [
-        {
-          "word": "three children",
-          "meaning": "三个孩子",
-          "example": "Three children helped carry the books to the classroom."
-        }
-      ]
-    },
-    {
-      "id": 20,
-      "startMs": 72060,
-      "endMs": 76320,
-      "en": "And in many countries like the U.S., Mexico, Chile or Saudi Arabia, the numbers are",
-      "zh": "而在美国、墨西哥、智利、沙特阿拉伯等许多国家，片中的数字……",
-      "note": "like 引出例子，不是完整列表；numbers 在这里指统计数字。",
+      "id": 13,
+      "startMs": 71880,
+      "endMs": 77020,
+      "en": "And in many countries like the U.S., Mexico, Chile or Saudi Arabia, the numbers are even worse.",
+      "zh": "而在美国、墨西哥、智利、沙特阿拉伯等许多国家，片中的数字……还要更高。",
+      "note": "like 引出例子，不是完整列表；numbers 在这里指统计数字。 even 加强比较级；前条谈比例，此处中文落在数值更高。",
       "vocabs": [
         {
           "word": "in many countries",
@@ -305,24 +200,9 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 76320,
-      "endMs": 77460,
-      "en": "even worse.",
-      "zh": "还要更高。",
-      "note": "even 加强比较级；前条谈比例，此处中文落在数值更高。",
-      "vocabs": [
-        {
-          "word": "even worse",
-          "meaning": "更加严重",
-          "example": "Without repairs, the delays could get even worse."
-        }
-      ]
-    },
-    {
-      "id": 22,
-      "startMs": 77460,
-      "endMs": 82260,
+      "id": 14,
+      "startMs": 77500,
+      "endMs": 81900,
       "en": "Today, this kills almost four million people each year and if trends continue,",
       "zh": "据影片估算，如今相关因素每年造成近四百万人死亡；如果趋势持续……",
       "note": "if 引出预测成立的条件；相关死亡负担是估算，不是所有病例的直接单一死因。",
@@ -335,9 +215,9 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 82700,
-      "endMs": 88780,
+      "id": 15,
+      "startMs": 81900,
+      "endMs": 87860,
       "en": "by 2050, one in three adults on Earth will be obese and half of humanity will be overweight.",
       "zh": "到 2050 年，全球约三分之一的成年人将患有肥胖症，而约半数人口将超重。",
       "note": "这里是按前条条件推演，不是确定的未来结果；两项比例的分母按原话保留。",
@@ -350,12 +230,12 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 88780,
-      "endMs": 92500,
-      "en": "When hearing the word obese, most people think of the extreme ends of the spectrum,",
-      "zh": "听见「肥胖」这个词，大多数人会想到体型分布中非常极端的情况……",
-      "note": "spectrum 比喻连续分布；说话人想纠正只想到极端例子的直觉。",
+      "id": 16,
+      "startMs": 88660,
+      "endMs": 93920,
+      "en": "When hearing the word obese, most people think of the extreme ends of the spectrum, but this is not correct.",
+      "zh": "听见「肥胖」这个词，大多数人会想到体型分布中非常极端的情况……但这样理解并不准确。",
+      "note": "spectrum 比喻连续分布；说话人想纠正只想到极端例子的直觉。 this 回指只把肥胖理解成极端情况，不是在否认所有体型差异。",
       "vocabs": [
         {
           "word": "the extreme ends of the spectrum",
@@ -365,27 +245,12 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 92500,
-      "endMs": 94580,
-      "en": "but this is not correct.",
-      "zh": "但这样理解并不准确。",
-      "note": "this 回指只把肥胖理解成极端情况，不是在否认所有体型差异。",
-      "vocabs": [
-        {
-          "word": "this is not correct",
-          "meaning": "这样理解不准确",
-          "example": "This is not correct if the two columns use different units."
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "startMs": 94580,
-      "endMs": 98500,
-      "en": "It's not very helpful that the definition of obese is a bit vague because bodies",
-      "zh": "人和人的身体差异很大，「肥胖」的界定也有些模糊，这不太好理解。",
-      "note": "a bit 缓和 vague 的程度；because 后说明身体差异是原因。",
+      "id": 17,
+      "startMs": 94180,
+      "endMs": 99460,
+      "en": "It's not very helpful that the definition of obese is a bit vague because bodies are pretty different.",
+      "zh": "人和人的身体差异很大，「肥胖」的界定也有些模糊，这不太好理解。毕竟身体情况确实各不相同。",
+      "note": "a bit 缓和 vague 的程度；because 后说明身体差异是原因。 pretty 在此是程度副词，不表示好看。",
       "vocabs": [
         {
           "word": "a bit vague",
@@ -395,27 +260,12 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 98500,
-      "endMs": 100100,
-      "en": "are pretty different.",
-      "zh": "毕竟身体情况确实各不相同。",
-      "note": "pretty 在此是程度副词，不表示好看。",
-      "vocabs": [
-        {
-          "word": "pretty different",
-          "meaning": "很不相同；差别很大",
-          "example": "The two samples looked pretty different under the light."
-        }
-      ]
-    },
-    {
-      "id": 28,
-      "startMs": 100100,
-      "endMs": 105060,
-      "en": "So it can be a BMI of over 30, your waist to hip ratio, or a body fat percentage",
-      "zh": "所以片中举出的衡量方式包括 BMI 高于 30、腰臀比，或体脂率……",
-      "note": "腰围与臀围的比值；这些指标应用场景不同，旁白列举不等于用来给个人诊断。",
+      "id": 18,
+      "startMs": 99860,
+      "endMs": 108580,
+      "en": "So it can be a BMI of over 30, your waist to hip ratio, or a body fat percentage of over 25% for men and over 32% for women.",
+      "zh": "所以片中举出的衡量方式包括 BMI 高于 30、腰臀比，或体脂率……比如影片所举的男性高于 25%、女性高于 32%。",
+      "note": "腰围与臀围的比值；这些指标应用场景不同，旁白列举不等于用来给个人诊断。 数字是旁白举出的体脂率例子，不是通用诊断阈值；理解时应和前条连读。",
       "vocabs": [
         {
           "word": "waist to hip ratio",
@@ -425,27 +275,12 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 105060,
-      "endMs": 109200,
-      "en": "of over 25% for men and over 32% for women.",
-      "zh": "比如影片所举的男性高于 25%、女性高于 32%。",
-      "note": "数字是旁白举出的体脂率例子，不是通用诊断阈值；理解时应和前条连读。",
-      "vocabs": [
-        {
-          "word": "for men",
-          "meaning": "对男性而言；用于男性",
-          "example": "The report lists separate figures for men and women."
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "startMs": 109240,
-      "endMs": 113760,
-      "en": "In the end, obese is a medical term that doesn't judge how you look, but if you have",
-      "zh": "说到底，肥胖是个医学术语，不是在评判你长什么样，而是看你是否……",
-      "note": "not ... but ... 转换评估对象；原文后半句较口语，可按 whether 理解。",
+      "id": 19,
+      "startMs": 108940,
+      "endMs": 115360,
+      "en": "In the end, obese is a medical term that doesn't judge how you look, but if you have an unhealthy amount of body fat.",
+      "zh": "说到底，肥胖是个医学术语，不是在评判你长什么样，而是看你是否……有多到可能危害健康的体脂。",
+      "note": "not ... but ... 转换评估对象；原文后半句较口语，可按 whether 理解。 amount 强调量；健康影响不等同于对外貌的评价。",
       "vocabs": [
         {
           "word": "doesn't judge",
@@ -455,24 +290,9 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 113760,
-      "endMs": 116400,
-      "en": "an unhealthy amount of body fat.",
-      "zh": "有多到可能危害健康的体脂。",
-      "note": "amount 强调量；健康影响不等同于对外貌的评价。",
-      "vocabs": [
-        {
-          "word": "an unhealthy amount",
-          "meaning": "对健康不利的量",
-          "example": "The test detected an unhealthy amount of smoke indoors."
-        }
-      ]
-    },
-    {
-      "id": 32,
-      "startMs": 116400,
-      "endMs": 118000,
+      "id": 20,
+      "startMs": 115380,
+      "endMs": 117260,
       "en": "How did we get here?",
       "zh": "我们是怎么走到这一步的？",
       "note": "here 指当前处境，比喻并非问交通路线；下文开始讲食物环境的变化。",
@@ -485,9 +305,9 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 118000,
-      "endMs": 120620,
+      "id": 21,
+      "startMs": 117940,
+      "endMs": 120080,
       "en": "For most of our history, food was scarce.",
       "zh": "在人类历史的大部分时间里，食物都很匮乏。",
       "note": "scarce 描述不够而且难获得；for most of 限定时段，不是所有地方所有时刻。",
@@ -500,9 +320,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 120620,
-      "endMs": 125820,
+      "id": 22,
+      "startMs": 120600,
+      "endMs": 125200,
       "en": "So when our ancestors found a calorie bomb, binging on it was the best of ideas.",
       "zh": "所以祖先找到高热量的东西时，放开吃在当时倒是个好主意。",
       "note": "bomb 夸张形容热量多；binging on 指短时间内大量吃，这里是演化叙事而非建议。",
@@ -515,9 +335,9 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 125820,
-      "endMs": 128599,
+      "id": 23,
+      "startMs": 125800,
+      "endMs": 127700,
       "en": "The more sugar, fat and salt, the better.",
       "zh": "糖、脂肪和盐越多越好。",
       "note": "the more ... the better 是关联比较句；只承接上一条所叙述的历史环境。",
@@ -530,9 +350,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 128599,
-      "endMs": 131280,
+      "id": 24,
+      "startMs": 128200,
+      "endMs": 130740,
       "en": "Our brains are wired to love these foods.",
       "zh": "我们的大脑天生就容易喜欢这些食物。",
       "note": "wired 把神经系统比作电路；并不表示每个人偏好相同、也不是不可改变。",
@@ -545,9 +365,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 131280,
-      "endMs": 134439,
+      "id": 25,
+      "startMs": 131300,
+      "endMs": 133960,
       "en": "They bring pleasure, enjoyment and mental release.",
       "zh": "它们给我们带来快感、享受和精神上的放松。",
       "note": "release 表压力得到释放；三个并列名词都在描述体验。",
@@ -560,12 +380,12 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 134439,
-      "endMs": 138000,
-      "en": "This helped us survive in a world where food was the most important thing to worry",
-      "zh": "以前每天最需要操心的是食物，这种偏好帮我们在那样的世界里活下来。",
-      "note": "这是旁白对长期演化环境的概括；to worry 接下一条 about。",
+      "id": 26,
+      "startMs": 134360,
+      "endMs": 138780,
+      "en": "This helped us survive in a world where food was the most important thing to worry about each day.",
+      "zh": "以前每天最需要操心的是食物，这种偏好帮我们在那样的世界里活下来。那是每天都得操心的事情。",
+      "note": "这是旁白对长期演化环境的概括；to worry 接下一条 about。 时间短语补足上一条；worry about 是「为……操心」。",
       "vocabs": [
         {
           "word": "the most important thing",
@@ -575,27 +395,12 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 138000,
-      "endMs": 139240,
-      "en": "about each day.",
-      "zh": "那是每天都得操心的事情。",
-      "note": "时间短语补足上一条；worry about 是「为……操心」。",
-      "vocabs": [
-        {
-          "word": "each day",
-          "meaning": "每天",
-          "example": "We checked the weather each day before leaving."
-        }
-      ]
-    },
-    {
-      "id": 40,
-      "startMs": 139240,
-      "endMs": 143159,
-      "en": "And then the world changed overnight, and suddenly our modern food environment",
-      "zh": "后来世界仿佛一夜之间变了，突然间，现代食物环境……",
-      "note": "overnight 是和演化时钟相比较的说法，不是说事情真的只发生一晚。",
+      "id": 27,
+      "startMs": 139280,
+      "endMs": 144320,
+      "en": "And then the world changed overnight, and suddenly our modern food environment hijacked our biology.",
+      "zh": "后来世界仿佛一夜之间变了，突然间，现代食物环境……接管了我们的生理反应。",
+      "note": "overnight 是和演化时钟相比较的说法，不是说事情真的只发生一晚。 hijack 是强烈的比喻，描述旧有偏好和新环境相互作用。",
       "vocabs": [
         {
           "word": "changed overnight",
@@ -605,24 +410,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 143159,
-      "endMs": 144800,
-      "en": "hijacked our biology.",
-      "zh": "接管了我们的生理反应。",
-      "note": "hijack 是强烈的比喻，描述旧有偏好和新环境相互作用。",
-      "vocabs": [
-        {
-          "word": "hijacked our biology",
-          "meaning": "劫持了我们的生理机制",
-          "example": "The narrator says the new environment hijacked our biology."
-        }
-      ]
-    },
-    {
-      "id": 42,
-      "startMs": 144800,
-      "endMs": 149560,
+      "id": 28,
+      "startMs": 144320,
+      "endMs": 149320,
       "en": "Food is a product now and has become cheap, calorie dense and hyper palatable,",
       "zh": "食物如今成了商品，价格便宜、热量密度高，而且格外可口……",
       "note": "指单位重量或体积提供的热量较多；作前置形容词也常写成 calorie-dense。",
@@ -635,12 +425,12 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 149560,
-      "endMs": 153759,
-      "en": "which means it's been engineered with addictive levels of sugar, fat and salt,",
-      "zh": "影片的意思是，有些食物被设计得糖、脂肪和盐含量高到容易让人欲罢不能……",
-      "note": "是创作者的形容，不足以单独认定某种食物会造成临床意义上的成瘾。",
+      "id": 29,
+      "startMs": 149680,
+      "endMs": 155260,
+      "en": "which means it's been engineered with addictive levels of sugar, fat and salt, making our reward centers",
+      "zh": "影片的意思是，有些食物被设计得糖、脂肪和盐含量高到容易让人欲罢不能……让我们大脑的奖赏中心",
+      "note": "是创作者的形容，不足以单独认定某种食物会造成临床意义上的成瘾。 reward centers 是对大脑奖赏网络的通俗概括。",
       "vocabs": [
         {
           "word": "addictive levels",
@@ -650,27 +440,12 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 153759,
-      "endMs": 154960,
-      "en": "making our rewards...",
-      "zh": "让我们的奖赏……",
-      "note": "句子在此截断；语境在讲食物带来的奖赏体验，不能单靠这一条补出完整机制。",
-      "vocabs": [
-        {
-          "word": "our rewards",
-          "meaning": "我们的奖赏；与奖赏有关的反应",
-          "example": "The game keeps changing our rewards as we progress."
-        }
-      ]
-    },
-    {
-      "id": 45,
-      "startMs": 155000,
-      "endMs": 160339,
-      "en": "go ballistic with joy. About half of the products in a US grocery store are ultra",
-      "zh": "高兴得不得了。按视频给出的估计，美国杂货店约有一半商品属于超……",
-      "note": "go ballistic 单用常指大发雷霆；这里用 with joy 把夸张语气转成狂喜。",
+      "id": 30,
+      "startMs": 155260,
+      "endMs": 164100,
+      "en": "go ballistic with joy. About half of the products in a US grocery store are ultra processed and many are labeled in ways that are deeply misleading like the",
+      "zh": "高兴得不得了。按视频给出的估计，美国杂货店约有一半商品属于超……加工食品，不少商品的标示很容易误导人，比如……",
+      "note": "go ballistic 单用常指大发雷霆；这里用 with joy 把夸张语气转成狂喜。 deeply 强化 misleading；下句才给出标示误导的例子。",
       "vocabs": [
         {
           "word": "go ballistic with joy",
@@ -680,24 +455,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 160339,
-      "endMs": 164060,
-      "en": "processed and many are labeled in ways that are deeply misleading like the",
-      "zh": "加工食品，不少商品的标示很容易误导人，比如……",
-      "note": "deeply 强化 misleading；下句才给出标示误导的例子。",
-      "vocabs": [
-        {
-          "word": "deeply misleading",
-          "meaning": "极具误导性的",
-          "example": "That graph is deeply misleading because the scale starts at ninety."
-        }
-      ]
-    },
-    {
-      "id": 47,
-      "startMs": 164060,
-      "endMs": 168580,
+      "id": 31,
+      "startMs": 164100,
+      "endMs": 168540,
       "en": "serving sizes on packs of chips. Marketing strategies like value pricing",
       "zh": "薯片袋上写的建议份量。像用优惠定价促销这类营销手法，",
       "note": "一袋可能包含多份；serving size 是标签计量单位，不等于实际吃多少。",
@@ -710,9 +470,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 168580,
-      "endMs": 173539,
+      "id": 32,
+      "startMs": 168540,
+      "endMs": 173640,
       "en": "and constant food ads stimulate us to eat more. So most people overeat",
       "zh": "再加上无处不在的食品广告，都在刺激我们多吃。于是很多人会吃过量，",
       "note": "stimulate 接人和不定式，说明外界刺激对行为可能有影响。",
@@ -725,12 +485,12 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 173539,
-      "endMs": 178400,
-      "en": "regularly sometimes without even noticing and this is very subtle. Most",
-      "zh": "而且经常这样，有时甚至没有察觉，过程十分不明显。",
-      "note": "without 后接动名词，even 强调连意识到也没有。",
+      "id": 33,
+      "startMs": 173640,
+      "endMs": 182020,
+      "en": "regularly sometimes without even noticing and this is very subtle. Most people don't get overweight because they massively lack self-control they",
+      "zh": "而且经常这样，有时甚至没有察觉，过程十分不明显。按旁白的说法，多数人体重超出健康范围，并不是因为极度缺乏自制力，",
+      "note": "without 后接动名词，even 强调连意识到也没有。 旁白把长期环境与行为因素和「意志力不足」的解释作对照。",
       "vocabs": [
         {
           "word": "without even noticing",
@@ -740,27 +500,12 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 178400,
-      "endMs": 182000,
-      "en": "people don't get overweight because they massively lack self-control they",
-      "zh": "按旁白的说法，多数人体重超出健康范围，并不是因为极度缺乏自制力，",
-      "note": "旁白把长期环境与行为因素和「意志力不足」的解释作对照。",
-      "vocabs": [
-        {
-          "word": "lack self-control",
-          "meaning": "缺乏自制力",
-          "example": "It would be unfair to assume that tired people lack self-control."
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "startMs": 182000,
-      "endMs": 186560,
-      "en": "just eat a little bit too much over a long period of time. Just a small excess",
-      "zh": "而是长期每天多吃了一点点。就算只多出少量热量……",
-      "note": "over 强调情况跨越一段时期，而非一个单独时点。",
+      "id": 34,
+      "startMs": 182020,
+      "endMs": 190180,
+      "en": "just eat a little bit too much over a long period of time. Just a small excess like the equivalent of half a Snickers over your maintenance calories per day",
+      "zh": "而是长期每天多吃了一点点。就算只多出少量热量……比如每天比维持体重所需的热量多出半根士力架的量，",
+      "note": "over 强调情况跨越一段时期，而非一个单独时点。 是维持相对稳定体重所需能量的概念，不是适用于所有人的固定数值。",
       "vocabs": [
         {
           "word": "over a long period of time",
@@ -770,24 +515,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 186560,
-      "endMs": 190100,
-      "en": "like the equivalent of half a Snickers over your maintenance calories per day",
-      "zh": "比如每天比维持体重所需的热量多出半根士力架的量，",
-      "note": "是维持相对稳定体重所需能量的概念，不是适用于所有人的固定数值。",
-      "vocabs": [
-        {
-          "word": "maintenance calories",
-          "meaning": "维持体重所需的热量",
-          "example": "The textbook defines maintenance calories before discussing its example."
-        }
-      ]
-    },
-    {
-      "id": 53,
-      "startMs": 190100,
-      "endMs": 195759,
+      "id": 35,
+      "startMs": 190620,
+      "endMs": 195780,
       "en": "compounds to almost five kilograms or ten pounds of fat after a year. This is",
       "zh": "照视频的粗略算法，一年下来可能积累近五千克、约十磅的脂肪。",
       "note": "compound 强调小量累积；本例不是对个人体重变化的预测。",
@@ -800,9 +530,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 195759,
-      "endMs": 201079,
+      "id": 36,
+      "startMs": 195780,
+      "endMs": 201040,
       "en": "how most people get obese slowly bit by bit. Since being overweight is also",
       "zh": "旁白认为，很多人体重逐步增加并达到肥胖范围，就是这样一点点发生的。体重超出健康范围……",
       "note": "bit by bit 强调变化渐进；按旁白概述处理，不归因为单一机制。",
@@ -815,12 +545,12 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 201079,
-      "endMs": 205019,
-      "en": "shamed on top of being unhealthy we try to fix our overeating behavior",
-      "zh": "不止涉及健康，还常受到污名化，于是我们会尝试改变自己吃过量的行为，",
-      "note": "把社会压力叠加在健康议题上；原句被动说的是被他人羞辱。",
+      "id": 37,
+      "startMs": 201040,
+      "endMs": 209160,
+      "en": "shamed on top of being unhealthy we try to fix our overeating behavior with all sorts of well behavioral methods. The world is filled with",
+      "zh": "不止涉及健康，还常受到污名化，于是我们会尝试改变自己吃过量的行为，用各种，嗯，从行为入手的办法。到处都有……",
+      "note": "把社会压力叠加在健康议题上；原句被动说的是被他人羞辱。 well 是说话人找词时的停顿；behavioral 指着眼于行为。",
       "vocabs": [
         {
           "word": "on top of",
@@ -830,27 +560,12 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 205019,
-      "endMs": 209039,
-      "en": "with all sorts of well behavioral methods. The world is filled with",
-      "zh": "用各种，嗯，从行为入手的办法。到处都有……",
-      "note": "well 是说话人找词时的停顿；behavioral 指着眼于行为。",
-      "vocabs": [
-        {
-          "word": "behavioral methods",
-          "meaning": "行为层面的方法",
-          "example": "The team compared several behavioral methods for building a new habit."
-        }
-      ]
-    },
-    {
-      "id": 57,
-      "startMs": 209039,
-      "endMs": 212960,
-      "en": "diets and healthy habits campaigns but if we look at the results just telling",
-      "zh": "饮食方案和健康习惯宣传，可若看实际结果，仅仅告诉……",
-      "note": "if 引出观察角度，不是先假定宣传一定有效。",
+      "id": 38,
+      "startMs": 209160,
+      "endMs": 216760,
+      "en": "diets and healthy habits campaigns but if we look at the results just telling people to eat healthier foods and to move more does very little in the real",
+      "zh": "饮食方案和健康习惯宣传，可若看实际结果，仅仅告诉……人们吃得更健康、多动一动，在真实生活中其实很难起到多大作用。",
+      "note": "if 引出观察角度，不是先假定宣传一定有效。 主语是上一句的 just telling people，而不是更健康的饮食或运动本身。",
       "vocabs": [
         {
           "word": "if we look at the results",
@@ -860,27 +575,12 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 212960,
-      "endMs": 216719,
-      "en": "people to eat healthier foods and to move more does very little in the real",
-      "zh": "人们吃得更健康、多动一动，在真实生活中其实很难起到多大作用。",
-      "note": "主语是上一句的 just telling people，而不是更健康的饮食或运动本身。",
-      "vocabs": [
-        {
-          "word": "does very little",
-          "meaning": "作用很小；没产生多少效果",
-          "example": "A warning on its own does very little if no one can see it."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 216719,
-      "endMs": 221280,
-      "en": "world. Most people gain back most weight they lose during a diet within a year",
-      "zh": "按视频的说法，多数人会在节食后的一年……",
-      "note": "gain back 与 lose 形成对照，说的是回升的那部分体重。",
+      "id": 39,
+      "startMs": 216760,
+      "endMs": 224900,
+      "en": "world. Most people gain back most weight they lose during a diet within a year or two and often gain more afterwards. Often through little fault of",
+      "zh": "按视频的说法，多数人会在节食后的一年……到两年内重新长回减掉的大部分体重，随后还常继续增加。这在很大程度上并不是……",
+      "note": "gain back 与 lose 形成对照，说的是回升的那部分体重。 跨到下一句才接 their own；fault 用于责任归属。",
       "vocabs": [
         {
           "word": "gain back",
@@ -890,27 +590,12 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 221280,
-      "endMs": 224920,
-      "en": "or two and often gain more afterwards. Often through little fault of",
-      "zh": "到两年内重新长回减掉的大部分体重，随后还常继续增加。这在很大程度上并不是……",
-      "note": "跨到下一句才接 their own；fault 用于责任归属。",
-      "vocabs": [
-        {
-          "word": "through little fault of",
-          "meaning": "很少是由于……自身的过错",
-          "example": "The helpers arrived late through little fault of their own."
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "startMs": 224920,
-      "endMs": 228159,
-      "en": "their own because once you do lose weight your body's also working",
-      "zh": "他们本人的过错，因为体重降下来时，身体也会……",
-      "note": "do 强调体重确实比之前低了，once 引出随后发生的事。",
+      "id": 40,
+      "startMs": 224900,
+      "endMs": 231620,
+      "en": "their own because once you do lose weight your body's also working against you by trying to bring you back to the fat baseline it was used",
+      "zh": "他们本人的过错，因为体重降下来时，身体也会……跟你唱反调，试着回到原先习惯的脂肪水平。",
+      "note": "do 强调体重确实比之前低了，once 引出随后发生的事。 是对生理调节的拟人化概括，不代表存在一成不变的「脂肪基线」。",
       "vocabs": [
         {
           "word": "once you do lose weight",
@@ -920,27 +605,12 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 228159,
-      "endMs": 231640,
-      "en": "against you by trying to bring you back to the fat baseline it was used",
-      "zh": "跟你唱反调，试着回到原先习惯的脂肪水平。",
-      "note": "是对生理调节的拟人化概括，不代表存在一成不变的「脂肪基线」。",
-      "vocabs": [
-        {
-          "word": "bring you back",
-          "meaning": "把你带回原状或原处",
-          "example": "An old song can bring you back to a particular summer."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 231640,
-      "endMs": 235680,
-      "en": "to. Really the only reliable way to do it is a lifestyle change not a",
-      "zh": "旁白认为，真正靠得住的是改变生活方式，而不只是短期……",
-      "note": "这是视频对长期饮食行为的概括，不是排除其他临床干预的医疗判断。",
+      "id": 41,
+      "startMs": 231620,
+      "endMs": 239020,
+      "en": "to. Really the only reliable way to do it is a lifestyle change not a break from calorie dense food but a lifestyle where you eat it only",
+      "zh": "旁白认为，真正靠得住的是改变生活方式，而不只是短期……不吃热量密度高的食物，而是平时只……",
+      "note": "这是视频对长期饮食行为的概括，不是排除其他临床干预的医疗判断。 指单位重量或份量所含能量较高，不是单凭口感判断。",
       "vocabs": [
         {
           "word": "a lifestyle change",
@@ -950,24 +620,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 235680,
-      "endMs": 238920,
-      "en": "break from calorie dense food but a lifestyle where you eat it only",
-      "zh": "不吃热量密度高的食物，而是平时只……",
-      "note": "指单位重量或份量所含能量较高，不是单凭口感判断。",
-      "vocabs": [
-        {
-          "word": "calorie dense food",
-          "meaning": "热量密度高的食物",
-          "example": "The article defines calorie dense food by energy per unit of weight."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 238920,
-      "endMs": 243240,
+      "id": 42,
+      "startMs": 239020,
+      "endMs": 243300,
       "en": "occasionally or not at all. Which is not just very hard but also feels like",
       "zh": "偶尔吃，或完全不吃。这不仅很难，而且常让人感觉像是在……",
       "note": "at all 强化否定；这里是旁白举的生活方式对比，不是饮食指示。",
@@ -980,9 +635,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 243240,
-      "endMs": 248360,
+      "id": 43,
+      "startMs": 243300,
+      "endMs": 248340,
       "en": "saying no to some of the best things in life. Finally there's simply hunger",
       "zh": "对生活中某些最美好的事说不。最后，还有一个最直接的因素：饥饿。",
       "note": "to 后接所拒绝的事物；后半句转到生理感受。",
@@ -995,12 +650,12 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 248360,
-      "endMs": 252960,
-      "en": "a really strong and hard to ignore signal from your body. How hungry you",
-      "zh": "这是身体发出的强烈信号，很难忽视。你会觉得有多饿……",
-      "note": "hard to 加动词说明信号的强烈程度。",
+      "id": 44,
+      "startMs": 248700,
+      "endMs": 256720,
+      "en": "a really strong and hard to ignore signal from your body. How hungry you are is genetic so just through bad luck you may experience a lot of",
+      "zh": "这是身体发出的强烈信号，很难忽视。你会觉得有多饿……会受遗传影响，所以有些人只是先天条件不利，就可能经常有很强的……",
+      "note": "hard to 加动词说明信号的强烈程度。 原话强调遗传，译文保留影响而非决定论；饥饿感并非只有单一因素。",
       "vocabs": [
         {
           "word": "hard to ignore",
@@ -1010,27 +665,12 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 252960,
-      "endMs": 256920,
-      "en": "are is genetic so just through bad luck you may experience a lot of",
-      "zh": "会受遗传影响，所以有些人只是先天条件不利，就可能经常有很强的……",
-      "note": "原话强调遗传，译文保留影响而非决定论；饥饿感并非只有单一因素。",
-      "vocabs": [
-        {
-          "word": "through bad luck",
-          "meaning": "由于运气不好；并非出于自身选择",
-          "example": "The villagers lost power through bad luck rather than poor planning."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 256920,
-      "endMs": 261040,
-      "en": "food noise and think about eating a lot and to make things worse in many",
-      "zh": "「食物噪音」，老想着吃东西。更麻烦的是，不少……",
-      "note": "口语化比喻，不是实际听到声音，也不是一个诊断名称。",
+      "id": 45,
+      "startMs": 256940,
+      "endMs": 264220,
+      "en": "food noise and think about eating a lot and to make things worse in many people who get overweight or obese their hunger signal becomes",
+      "zh": "「食物噪音」，老想着吃东西。更麻烦的是，不少……体重超出健康范围或达到肥胖范围的人，饥饿信号会变得……",
+      "note": "口语化比喻，不是实际听到声音，也不是一个诊断名称。 signal 比喻传递饥饿感的多种身体反馈；这里不把人等同于其体重。",
       "vocabs": [
         {
           "word": "food noise",
@@ -1040,27 +680,12 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 261040,
-      "endMs": 264120,
-      "en": "people who get overweight or obese their hunger signal becomes",
-      "zh": "体重超出健康范围或达到肥胖范围的人，饥饿信号会变得……",
-      "note": "signal 比喻传递饥饿感的多种身体反馈；这里不把人等同于其体重。",
-      "vocabs": [
-        {
-          "word": "their hunger signal",
-          "meaning": "他们的饥饿信号",
-          "example": "The animation uses a dial to represent their hunger signal."
-        }
-      ]
-    },
-    {
-      "id": 71,
-      "startMs": 264320,
-      "endMs": 268680,
-      "en": "dysregulated not necessarily permanently but even after losing weight it can",
-      "zh": "不太稳定。这并非一定是永久性的，但就算减重之后，也可能……",
-      "note": "not necessarily 表不必然，不是断言一定能很快恢复。",
+      "id": 46,
+      "startMs": 264220,
+      "endMs": 273000,
+      "en": "dysregulated not necessarily permanently but even after losing weight it can take a long time before your hunger adjusts downwards again and this is",
+      "zh": "不太稳定。这并非一定是永久性的，但就算减重之后，也可能……要很长时间，饥饿感才会慢慢降下来。而这恰好是……",
+      "note": "not necessarily 表不必然，不是断言一定能很快恢复。 downwards 说的是感受强度降低，不是身体某部位下移。",
       "vocabs": [
         {
           "word": "not necessarily permanently",
@@ -1070,24 +695,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 268680,
-      "endMs": 272840,
-      "en": "take a long time before your hunger adjusts downwards again and this is",
-      "zh": "要很长时间，饥饿感才会慢慢降下来。而这恰好是……",
-      "note": "downwards 说的是感受强度降低，不是身体某部位下移。",
-      "vocabs": [
-        {
-          "word": "adjusts downwards",
-          "meaning": "向下调整；逐渐减弱",
-          "example": "The indicator adjusts downwards as the room cools."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 272840,
-      "endMs": 278600,
+      "id": 47,
+      "startMs": 273000,
+      "endMs": 278620,
       "en": "exactly where GLP-1 drugs interact with our biology. Before we get there",
       "zh": "GLP-1 类药物与人体生理机制相互作用的地方。讲这个之前……",
       "note": "这是药物机制的过渡句，不讨论个人是否适合用药。",
@@ -1100,9 +710,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 278600,
-      "endMs": 283000,
+      "id": 48,
+      "startMs": 278920,
+      "endMs": 283120,
       "en": "let's fix something easier first. How we engage with the news every day.",
       "zh": "我们先说个容易解决的问题：每天怎么接触新闻。",
       "note": "engage with 强调主动接触和思考；这里是节目转入推广的衔接。",
@@ -1115,12 +725,12 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 283000,
-      "endMs": 287120,
-      "en": "Our partner Ground News is a website and app built to help you think",
-      "zh": "节目合作方 Ground News 是一个网站和应用，宣传称能帮助你……",
-      "note": "built to 表设计目的，并不保证达到所宣传的效果。",
+      "id": 49,
+      "startMs": 283680,
+      "endMs": 291960,
+      "en": "Our partner Ground News is a website and app built to help you think critically about the information you consume. A mission we fully support. They",
+      "zh": "节目合作方 Ground News 是一个网站和应用，宣传称能帮助你……批判性地看待所接触的信息。这也是节目团队完全支持的目标。它们……",
+      "note": "built to 表设计目的，并不保证达到所宣传的效果。 consume 在媒体语境是阅读、观看或接收信息，不是吃喝。",
       "vocabs": [
         {
           "word": "built to help you think",
@@ -1130,27 +740,12 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 287120,
-      "endMs": 291920,
-      "en": "critically about the information you consume. A mission we fully support. They",
-      "zh": "批判性地看待所接触的信息。这也是节目团队完全支持的目标。它们……",
-      "note": "consume 在媒体语境是阅读、观看或接收信息，不是吃喝。",
-      "vocabs": [
-        {
-          "word": "the information you consume",
-          "meaning": "你接触和吸收的信息",
-          "example": "Consider who benefits from the information you consume."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 291920,
-      "endMs": 295840,
-      "en": "curate news articles from across the globe adding context on political bias",
-      "zh": "从全球各地筛选新闻报道，加上有关政治倾向……",
-      "note": "curate 强调按一定标准挑选和编辑，不等于亲自撰写报道。",
+      "id": 50,
+      "startMs": 291960,
+      "endMs": 299740,
+      "en": "curate news articles from across the globe adding context on political bias reliability ownership and summaries that highlight what each side is",
+      "zh": "从全球各地筛选新闻报道，加上有关政治倾向……可靠性和媒体所有权的背景信息，并用摘要指出各方没有……",
+      "note": "curate 强调按一定标准挑选和编辑，不等于亲自撰写报道。 与下条 leaving out 连读；这是赞助商口播里的功能描述。",
       "vocabs": [
         {
           "word": "curate news articles",
@@ -1160,27 +755,12 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 295840,
-      "endMs": 299720,
-      "en": "reliability ownership and summaries that highlight what each side is",
-      "zh": "可靠性和媒体所有权的背景信息，并用摘要指出各方没有……",
-      "note": "与下条 leaving out 连读；这是赞助商口播里的功能描述。",
-      "vocabs": [
-        {
-          "word": "highlight what each side is",
-          "meaning": "突出各方正在……的内容",
-          "example": "The timeline can highlight what each side is saying about the dispute."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 299720,
-      "endMs": 303800,
-      "en": "leaving out. You can even compare headlines to see how bias shapes the",
-      "zh": "提到什么。你也可以比较不同标题，看看偏向如何塑造……",
-      "note": "compare 把不同媒体呈现同一事件的方式放在一起。",
+      "id": 51,
+      "startMs": 299740,
+      "endMs": 307260,
+      "en": "leaving out. You can even compare headlines to see how bias shapes the narrative. The same weight loss drug story might be framed as a miracle",
+      "zh": "提到什么。你也可以比较不同标题，看看偏向如何塑造……叙事。同一则减重药新闻，可能被一些媒体包装成奇迹，",
+      "note": "compare 把不同媒体呈现同一事件的方式放在一起。 frame as 表用特定角度呈现；这是媒体报道框架的例子，不是疗效评价。",
       "vocabs": [
         {
           "word": "compare headlines",
@@ -1190,24 +770,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 303800,
-      "endMs": 307320,
-      "en": "narrative. The same weight loss drug story might be framed as a miracle",
-      "zh": "叙事。同一则减重药新闻，可能被一些媒体包装成奇迹，",
-      "note": "frame as 表用特定角度呈现；这是媒体报道框架的例子，不是疗效评价。",
-      "vocabs": [
-        {
-          "word": "framed as a miracle",
-          "meaning": "被描绘成奇迹",
-          "example": "The win was framed as a miracle in the local paper."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 307320,
-      "endMs": 310000,
+      "id": 52,
+      "startMs": 307260,
+      "endMs": 310140,
       "en": "by some outlets while others warn about harmful trends.",
       "zh": "而另一些媒体则会提醒读者注意令人担忧的趋势。",
       "note": "while 在这里用于对照两种报道角度，不是断定哪一家正确。",
@@ -1220,9 +785,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 310000,
-      "endMs": 318000,
+      "id": 53,
+      "startMs": 310140,
+      "endMs": 317680,
       "en": "Ground News also reveals blind spots, stories that only one side is covering, showing you what your usual news feed is hiding.",
       "zh": "Ground News 也会指出报道盲点，也就是只有一方在报道的消息，让你看到平时的新闻推送漏掉了什么。",
       "note": "blind spot 从视觉上的盲区引申为习惯上看不到的信息。",
@@ -1235,9 +800,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 318000,
-      "endMs": 323000,
+      "id": 54,
+      "startMs": 318200,
+      "endMs": 323220,
       "en": "As information bubbles are becoming the norm, thinking critically about the news is no longer optional.",
       "zh": "信息茧房日趋普遍，以批判眼光看待新闻已经不是可有可无的事了。",
       "note": "进行时表示变化仍在发生；norm 指常见状态或做法。",
@@ -1250,9 +815,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 323000,
-      "endMs": 326000,
+      "id": 55,
+      "startMs": 323540,
+      "endMs": 326320,
       "en": "And Ground News makes it easier to do just that.",
       "zh": "而 Ground News 能让你更容易做到这一点。",
       "note": "that 回指主动审视新闻；just 强调恰好是这件事。",
@@ -1265,9 +830,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 326000,
-      "endMs": 332000,
+      "id": 56,
+      "startMs": 326440,
+      "endMs": 331720,
       "en": "If you'd like to give them a try, go to ground.news slash nutshell or scan the QR code on the screen.",
       "zh": "如果你想试试，可以访问 ground.news/nutshell，也可以扫描屏幕上的二维码。",
       "note": "give something a try 比 try it 更口语；此处代词指服务方。",
@@ -1280,9 +845,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 332000,
-      "endMs": 338000,
+      "id": 57,
+      "startMs": 332020,
+      "endMs": 338260,
       "en": "Using this link gives you 40% off an unlimited access subscription and directly supports our channel.",
       "zh": "按视频里的活动说明，用这个链接订阅无限访问方案可享六折，同时也支持这个频道。",
       "note": "off 是减少的比例；这是原片优惠口播，并非当前价格。",
@@ -1295,9 +860,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 338000,
-      "endMs": 340000,
+      "id": 58,
+      "startMs": 338520,
+      "endMs": 340080,
       "en": "And now back to losing weight.",
       "zh": "现在回到减重的话题。",
       "note": "省略主语和谓语的口语转场，从赞助回到正题。",
@@ -1310,9 +875,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 340000,
-      "endMs": 343000,
+      "id": 59,
+      "startMs": 340860,
+      "endMs": 342920,
       "en": "Your hunger is hormones.",
       "zh": "饥饿感背后，有激素在起作用。",
       "note": "标题把激素作用说得很绝对；这里不应理解为饥饿只由激素决定。",
@@ -1325,9 +890,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 343000,
-      "endMs": 352000,
+      "id": 60,
+      "startMs": 343760,
+      "endMs": 352140,
       "en": "Many eating behaviors, eat now or later, chocolate or vegetables, are actually governed by an orchestra of hormones that are not within your control.",
       "zh": "现在吃还是晚点吃，选巧克力还是蔬菜，许多进食行为都受到一整套激素调节，而这并不完全由人自主控制。",
       "note": "orchestra 把多种激素的共同作用比作合奏，不是说人完全无法自主选择。",
@@ -1340,9 +905,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 352000,
-      "endMs": 360000,
+      "id": 61,
+      "startMs": 352540,
+      "endMs": 360040,
       "en": "You're not hungry in the evening because you decide to be or because this is when your body needs energy, but because your body releases certain hormones.",
       "zh": "晚上感到饿，不一定是你决定要饿，也不一定是身体那时正好缺能量；身体释放的某些激素也会起作用。",
       "note": "原片用 not because ... but because ... 强调激素，并非排除所有其他因素。",
@@ -1355,9 +920,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 360000,
-      "endMs": 364000,
+      "id": 62,
+      "startMs": 360560,
+      "endMs": 364240,
       "en": "And it turns out your fat is one of the major regulators of this orchestra.",
       "zh": "而脂肪组织原来是这支「乐队」的重要调节者之一。",
       "note": "one of 后的名词用复数；不是唯一因素。",
@@ -1370,9 +935,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 364000,
-      "endMs": 369000,
+      "id": 63,
+      "startMs": 364600,
+      "endMs": 369640,
       "en": "If you're overweight or obese, the excess fat is throwing your hormonal orchestra out of tune.",
       "zh": "视频把超重或肥胖时脂肪组织对激素调节的影响，比成让整支乐队走了调。",
       "note": "字面指音准不对；此处是生理调节的比喻，不是对人的评价。",
@@ -1385,9 +950,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 369000,
-      "endMs": 377000,
+      "id": 64,
+      "startMs": 370140,
+      "endMs": 377140,
       "en": "This may make you more hungry or push you to overeat more, creating insulin resistance that causes type two diabetes and so on.",
       "zh": "视频概括说，这可能让人更容易饿或吃得更多，并涉及胰岛素抵抗与二型糖尿病的风险。",
       "note": "指组织对胰岛素的反应降低；原句简化了一条可能路径，不是单一必然病因。",
@@ -1400,9 +965,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 377000,
-      "endMs": 379000,
+      "id": 65,
+      "startMs": 377460,
+      "endMs": 379100,
       "en": "We made a video if you want details.",
       "zh": "想看细节的话，我们还做过一支视频。",
       "note": "if 引出读者可能感兴趣的条件，不是承诺详述就在此处。",
@@ -1415,10 +980,10 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 379000,
-      "endMs": 389000,
-      "en": "But there's one specific hormone that plays its tune quietly in the background, even in obese people, the glucagon like peptide one or GLP one.",
+      "id": 66,
+      "startMs": 379380,
+      "endMs": 389360,
+      "en": "But there's one specific hormone that plays its tune quietly in the background, even in obese people, the glucagon-like peptide-1, or GLP-1.",
       "zh": "不过，有一种激素会在背景里轻轻奏响自己的旋律，即便在肥胖人群中也一样。它就是胰高血糖素样肽-1，简称 GLP-1。",
       "note": "继续用乐队比喻激素信号；这里不是形容声音，而是生理作用。",
       "vocabs": [
@@ -1430,9 +995,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 389000,
-      "endMs": 392000,
+      "id": 67,
+      "startMs": 389540,
+      "endMs": 392440,
       "en": "It's one of the hormones your body releases after a meal.",
       "zh": "它是进食后人体会释放的激素之一。",
       "note": "one of 表其中一种；after 标明释放与进餐的时间关系。",
@@ -1445,9 +1010,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 392000,
-      "endMs": 399000,
+      "id": 68,
+      "startMs": 392740,
+      "endMs": 399380,
       "en": "It tells your pancreas to release more insulin to keep blood sugar in check and slows down your digestion to keep food in your stomach.",
       "zh": "它会向胰腺发出信号，帮助释放胰岛素来调节血糖，并延缓食物离开胃。",
       "note": "keep ... in check 表限制波动或上升；原片的 slows down your digestion 是对延迟胃排空的简化。",
@@ -1460,9 +1025,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 399000,
-      "endMs": 406000,
+      "id": 69,
+      "startMs": 399380,
+      "endMs": 405720,
       "en": "And in your brain, it increases your feeling of fullness and being satisfied, curbing your appetite.",
       "zh": "在大脑中，它还能增强吃饱和满足的感觉，从而抑制食欲。",
       "note": "curbing 是分词，说明前面饱腹感带来的结果。",
@@ -1475,9 +1040,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 406000,
-      "endMs": 408000,
+      "id": 70,
+      "startMs": 406560,
+      "endMs": 408020,
       "en": "These effects are usually modest.",
       "zh": "这些作用通常不算强烈。",
       "note": "modest 在这里说程度，不是个性谦虚；usually 不代表无例外。",
@@ -1490,10 +1055,10 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 408000,
-      "endMs": 412000,
-      "en": "Once in your bloodstream, GLP one disappears in barely two minutes.",
+      "id": 71,
+      "startMs": 408480,
+      "endMs": 412120,
+      "en": "Once in your bloodstream, GLP-1 disappears in barely two minutes.",
       "zh": "进入血液后，天然 GLP-1 很快被分解，视频用短短两分钟来形容。",
       "note": "原片的 disappears 是对短暂作用的简化，不是说所有分子到点同时消失。",
       "vocabs": [
@@ -1505,9 +1070,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 412000,
-      "endMs": 414000,
+      "id": 72,
+      "startMs": 412480,
+      "endMs": 414440,
       "en": "Its song quickly fading away.",
       "zh": "就像它的歌声很快消散了。",
       "note": "这里继续用声音比喻激素信号，its 应用所有格。",
@@ -1520,9 +1085,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 414000,
-      "endMs": 418000,
+      "id": 73,
+      "startMs": 415040,
+      "endMs": 417720,
       "en": "So one day scientists had an idea.",
       "zh": "后来，科学家有了个主意。",
       "note": "one day 把研究故事压缩成一个转折点，并非准确日期。",
@@ -1535,10 +1100,10 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 418000,
-      "endMs": 425000,
-      "en": "What if we made artificial copies of GLP one that play the same song, but louder and much longer?",
+      "id": 74,
+      "startMs": 418380,
+      "endMs": 424500,
+      "en": "What if we made artificial copies of GLP-1 that play the same song, but louder and much longer?",
       "zh": "如果做出人工的 GLP-1 类似物，让它奏同一首曲子，但响得多、也持久得多，会怎样？",
       "note": "是对信号强度和时长的类比，不是声量；artificial copies 并非指制造完全相同的分子。",
       "vocabs": [
@@ -1550,10 +1115,10 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 425000,
-      "endMs": 431000,
-      "en": "A GLP one signal that stays in your body would boost insulin and silence appetite.",
+      "id": 75,
+      "startMs": 424500,
+      "endMs": 430520,
+      "en": "A GLP-1 signal that stays in your body would boost insulin and silence appetite.",
       "zh": "如果 GLP-1 信号在体内持续更久，就能帮助促进胰岛素释放并降低食欲。",
       "note": "would 表设想中的效果；silence 是夸张说法，不代表食欲彻底消失。",
       "vocabs": [
@@ -1565,10 +1130,10 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 431000,
-      "endMs": 437000,
-      "en": "The first artificial GLP one was approved in 2005 for diabetes and in 2014 for obesity.",
+      "id": 76,
+      "startMs": 431240,
+      "endMs": 437160,
+      "en": "The first artificial GLP-1 was approved in 2005 for diabetes and in 2014 for obesity.",
       "zh": "按视频给出的时间线，二〇〇五年已有这类药物获批用于糖尿病，二〇一四年又有药物获批用于肥胖症。",
       "note": "视频一句带过不同适应证的时间，不应理解为同一种药在两年分别获批，也不代表各地批准时间一致。",
       "vocabs": [
@@ -1580,9 +1145,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 437000,
-      "endMs": 443000,
+      "id": 77,
+      "startMs": 437540,
+      "endMs": 442480,
       "en": "But the revolution came with semaglutide and tirzepatide, Ozempic and Mounjaro.",
       "zh": "但视频所说的重大变化，是司美格鲁肽和替尔泊肽的出现，熟悉的品牌名是 Ozempic 和 Mounjaro。",
       "note": "revolution 是形容变化大，不是政治革命；药品成分名和商品名需要区分。",
@@ -1595,10 +1160,10 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 443000,
-      "endMs": 449000,
-      "en": "Really powerful GLP one agonists that play their songs in your bloodstream for up to a week.",
+      "id": 78,
+      "startMs": 443040,
+      "endMs": 448460,
+      "en": "Really powerful GLP-1 agonists that play their songs in your bloodstream for up to a week.",
       "zh": "这些药物都作用于 GLP-1 受体，视频把它们的持久作用比作能在血液中唱上长达一周。",
       "note": "up to 表上限；替尔泊肽并不只作用于 GLP-1 受体。这一比喻不是服药说明。",
       "vocabs": [
@@ -1610,10 +1175,10 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 449000,
-      "endMs": 454000,
-      "en": "They send out a loud and steady signal that dials down your appetite 24 7.",
+      "id": 79,
+      "startMs": 448580,
+      "endMs": 453960,
+      "en": "They send out a loud and steady signal that dials down your appetite 24/7.",
       "zh": "它们持续发出稳定而明显的信号，像是一天到晚把食欲旋钮往下调。",
       "note": "dial down 来自调低旋钮的比喻；声音越低，指食欲减弱，实际反应因人而异。",
       "vocabs": [
@@ -1625,9 +1190,9 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 454000,
-      "endMs": 460000,
+      "id": 80,
+      "startMs": 454500,
+      "endMs": 460160,
       "en": "You still enjoy food, but you feel full and satisfied much sooner, making it easy to not overeat.",
       "zh": "你仍然可以享受食物，却可能更早感到饱足，这样就比较不容易吃过量。",
       "note": "两个形容词分别强调饱腹感和主观满足；不是保证人人都有同样体验。",
@@ -1640,9 +1205,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 460000,
-      "endMs": 465000,
+      "id": 81,
+      "startMs": 460800,
+      "endMs": 465140,
       "en": "And since the song never really switches off, you feel less hungry throughout your day.",
       "zh": "由于这首「歌」没有很快停下来，你也可能一整天都没那么容易饿。",
       "note": "throughout 强调跨越这一时间段；这里是原片形容可能的效果。",
@@ -1655,9 +1220,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 465000,
-      "endMs": 471080,
+      "id": 82,
+      "startMs": 465440,
+      "endMs": 471100,
       "en": "making you eat less often. How intensely you feel hunger is largely genetic, so",
       "zh": "让你吃东西的次数变少。饥饿感有多强，很大程度上受遗传影响，因此，",
       "note": "how 加副词引出程度；遗传是影响因素，不是唯一原因。",
@@ -1670,9 +1235,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 471080,
-      "endMs": 475560,
+      "id": 83,
+      "startMs": 471100,
+      "endMs": 475700,
       "en": "especially people who suffer from food noise, a constant urge to eat, feel a",
       "zh": "特别是那些总被吃东西的念头打扰、一直有进食冲动的人，能从药物中感到",
       "note": "urge 作名词时常接 to do；food noise 是通俗表达，并非独立诊断。",
@@ -1685,9 +1250,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 475560,
-      "endMs": 480419,
+      "id": 84,
+      "startMs": 475700,
+      "endMs": 480440,
       "en": "huge psychological relief from the drug. Finally, their body stopped screaming at",
       "zh": "心理上松了一大口气。身体终于不再扯着嗓子催促",
       "note": "relief 表压力减轻；后面把身体拟人化。",
@@ -1700,9 +1265,9 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 480419,
-      "endMs": 484800,
+      "id": 85,
+      "startMs": 480440,
+      "endMs": 484780,
       "en": "them. Suddenly you're dieting without expending willpower, without really",
       "zh": "他们了。你忽然发现，饮食控制不用再费那么多意志力，也不用刻意",
       "note": "expend 指消耗资源，比 use 更正式。",
@@ -1715,9 +1280,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 484800,
-      "endMs": 490480,
+      "id": 86,
+      "startMs": 484780,
+      "endMs": 490700,
       "en": "thinking about it. It feels magically effortless. By changing your biology, a",
       "zh": "想着这件事，感觉轻松得像变魔术一样。通过改变生理过程，",
       "note": "magically 形容体验，并不是药物能保证每个人毫不费力。",
@@ -1730,9 +1295,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 490480,
-      "endMs": 496399,
+      "id": 87,
+      "startMs": 490700,
+      "endMs": 495660,
       "en": "drug changed your behavior. But hmm, is this a good thing?",
       "zh": "药物改变了你的行为。不过，嗯，这一定是好事吗？",
       "note": "这里由身体变化转到行为变化，末尾反问为下文铺垫。",
@@ -1745,9 +1310,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 496399,
-      "endMs": 502240,
+      "id": 88,
+      "startMs": 497000,
+      "endMs": 502700,
       "en": "Miracle drugs. On the weight loss side, these drugs are incredibly effective. In",
       "zh": "神奇的药物？在减重方面，旁白认为这类药的效果很显著。",
       "note": "把讨论限于一方面，尚未涵盖各类药品、研究人群和不良反应。",
@@ -1760,9 +1325,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 502240,
-      "endMs": 507519,
+      "id": 89,
+      "startMs": 502700,
+      "endMs": 507460,
       "en": "three months you can lose 10% of your initial weight. Three months later, over",
       "zh": "片中举例说，三个月可能减掉初始体重的 10%，再过三个月可能超过",
       "note": "指作为比较基准的体重；这些是视频汇总的数字，不是个人预期。",
@@ -1775,9 +1340,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 507519,
-      "endMs": 512539,
+      "id": 90,
+      "startMs": 507460,
+      "endMs": 512580,
       "en": "15. And after a year, you may reach more than 20%, a level of weight loss",
       "zh": "15%。一年之后，也许会超过 20%。这样的减重幅度，",
       "note": "may 保留可能性；不同产品、研究人群和研究时间的结果不宜混用。",
@@ -1790,9 +1355,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 512539,
-      "endMs": 517120,
+      "id": 91,
+      "startMs": 512580,
+      "endMs": 517140,
       "en": "that used to only really be achievable through bariatric surgery. In other",
       "zh": "从前往往只有做减重手术才有可能达到。换句话说，",
       "note": "bariatric 是形容词；这里是旁白对不同治疗方式的历史性比较。",
@@ -1805,9 +1370,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 517120,
-      "endMs": 523100,
+      "id": 92,
+      "startMs": 517140,
+      "endMs": 523140,
       "en": "words, GLP-1 drugs make excess weight melt away like nothing before. We can't",
       "zh": "GLP-1 类药物能带来旁白所说的前所未有的减重效果。我们再怎么",
       "note": "比喻迅速或明显减少，不是脂肪在体内真的融化。",
@@ -1820,12 +1385,12 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 523100,
-      "endMs": 527560,
-      "en": "stress enough how unhealthy obesity is, causing everything from diabetes to",
-      "zh": "强调肥胖相关的健康风险也不为过，从糖尿病到",
-      "note": "can't stress enough 是“再怎么强调也不过分”，不是“无法说明清楚”。",
+      "id": 93,
+      "startMs": 523140,
+      "endMs": 531780,
+      "en": "stress enough how unhealthy obesity is, causing everything from diabetes to heart attacks and cancer. So the consequences for health are stunning.",
+      "zh": "强调肥胖相关的健康风险也不为过，从糖尿病到心脏病发作和癌症等，均与肥胖相关。因此，潜在的健康影响非常显著。",
+      "note": "can't stress enough 是“再怎么强调也不过分”，不是“无法说明清楚”。 这类关联不是说肥胖者一定会患某种疾病。",
       "vocabs": [
         {
           "word": "stress enough",
@@ -1835,27 +1400,12 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 527560,
-      "endMs": 531960,
-      "en": "heart attacks and cancer. So the consequences for health are stunning.",
-      "zh": "心脏病发作和癌症等，均与肥胖相关。因此，潜在的健康影响非常显著。",
-      "note": "这类关联不是说肥胖者一定会患某种疾病。",
-      "vocabs": [
-        {
-          "word": "the consequences for health",
-          "meaning": "对健康的影响",
-          "example": "The panel examined the consequences for health of poor air quality."
-        }
-      ]
-    },
-    {
-      "id": 124,
-      "startMs": 531960,
-      "endMs": 537159,
+      "id": 94,
+      "startMs": 532320,
+      "endMs": 537060,
       "en": "Treatment with semaglutide cuts your risk of stroke or heart attack by 20%.",
       "zh": "片中称，司美格鲁肽治疗使心脑血管事件风险降低 20%。",
-      "note": "[SELECT 随机试验](https://www.nejm.org/doi/full/10.1056/NEJMoa2307563)针对已有心血管疾病且超重或肥胖、无糖尿病的参与者；20% 指复合终点相对风险的降低，非任一事件或个人风险。",
+      "note": "[SELECT 随机试验](https://www.nejm.org/doi/full/10.1056/NEJMoa2307563)针对已有心血管疾病且超重或肥胖、无糖尿病的参与者；20% 指复合终点相对风险的降低，非任一事件或个人风险。 FDA所示特定研究：复合心血管事件为6.5%对8%，相对下降约20%，绝对差约1.5个百分点，并非所有人群和任一终点。https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-reduce-risk-serious-heart-problems-specifically-adults-obesity-or",
       "vocabs": [
         {
           "word": "cuts your risk",
@@ -1865,9 +1415,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 537159,
-      "endMs": 541920,
+      "id": 95,
+      "startMs": 537060,
+      "endMs": 541980,
       "en": "17 months of tirzepatide crashes your chances of developing diabetes by",
       "zh": "片中还称，替尔泊肽治疗十七个月可使糖尿病发生风险降低",
       "note": "原片数字承接下条；研究人群、用药条件和终点限定解读，不能当作个人收益。",
@@ -1880,12 +1430,12 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 541920,
-      "endMs": 547439,
+      "id": 96,
+      "startMs": 541980,
+      "endMs": 547460,
       "en": "66%. They also reduce sleep apnea, improve kidney and liver function,",
       "zh": "66%。旁白还提到，它们可减轻睡眠呼吸暂停，并可能改善肾脏和肝脏功能。",
-      "note": "原片的“66%／17 个月”未能与这里查到的[替尔泊肽随机试验](https://www.nejm.org/doi/10.1056/NEJMoa2410819)直接对应；后面的结论也不能视为全类药物的统一效果。",
+      "note": "原片的“66%／17 个月”未能与这里查到的[替尔泊肽随机试验](https://www.nejm.org/doi/10.1056/NEJMoa2410819)直接对应；后面的结论也不能视为全类药物的统一效果。 FDA已批准替尔泊肽针对肥胖成人的部分阻塞性睡眠呼吸暂停适应证，但不是每类GLP-1药物的统一作用。https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea",
       "vocabs": [
         {
           "word": "sleep apnea",
@@ -1895,9 +1445,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 547439,
-      "endMs": 553079,
+      "id": 97,
+      "startMs": 547840,
+      "endMs": 553100,
       "en": "lower inflammation, cut cancer risk, and may potentially slow Alzheimer's. They",
       "zh": "还有可能减轻炎症、降低癌症风险，或延缓阿尔茨海默病进展。",
       "note": "may 和 potentially 都表不确定；这些不同终点的证据强度不同，不能当作已证实疗效。",
@@ -1910,12 +1460,12 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 553079,
-      "endMs": 557840,
+      "id": 98,
+      "startMs": 553100,
+      "endMs": 557780,
       "en": "might even boost fertility, as obesity often disrupts hormones and increases",
       "zh": "甚至可能有助于生育，因为肥胖常会扰乱激素水平，也会增加",
-      "note": "表示更进一步的推测；片中说法不是生育治疗建议。",
+      "note": "表示更进一步的推测；片中说法不是生育治疗建议。 不能把尚在研究的生育相关结果视为治疗或怀孕期间用药建议；妊娠及备孕需向合格医生咨询。",
       "vocabs": [
         {
           "word": "might even",
@@ -1925,9 +1475,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 557840,
-      "endMs": 562159,
+      "id": 99,
+      "startMs": 557780,
+      "endMs": 562220,
       "en": "complications during pregnancy. And there may be more positive long-term",
       "zh": "孕期并发症的风险。也许还有更多有益的长期",
       "note": "during 给出情况发生的时段；这里是旁白给出的背景。",
@@ -1940,12 +1490,12 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 562159,
-      "endMs": 566760,
-      "en": "effects. Some of these benefits are a direct result of weight loss, but",
-      "zh": "影响。其中有些好处是减重直接带来的，",
-      "note": "of 引出原因，后文将与不完全取决于减重的现象作对比。",
+      "id": 100,
+      "startMs": 562220,
+      "endMs": 570220,
+      "en": "effects. Some of these benefits are a direct result of weight loss, but intriguingly, they sometimes occur regardless of how much weight has",
+      "zh": "影响。其中有些好处是减重直接带来的，但有意思的是，有时这些好处是否出现，并不取决于",
+      "note": "of 引出原因，后文将与不完全取决于减重的现象作对比。 of 后接名词或从句；这里接 how much 引出的程度。",
       "vocabs": [
         {
           "word": "a direct result of",
@@ -1955,27 +1505,12 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 566760,
-      "endMs": 570200,
-      "en": "intriguingly, they sometimes occur regardless of how much weight has",
-      "zh": "但有意思的是，有时这些好处是否出现，并不取决于",
-      "note": "of 后接名词或从句；这里接 how much 引出的程度。",
-      "vocabs": [
-        {
-          "word": "regardless of",
-          "meaning": "不管；无论",
-          "example": "The price is the same regardless of the color."
-        }
-      ]
-    },
-    {
-      "id": 132,
-      "startMs": 570200,
-      "endMs": 573680,
-      "en": "been lost, and some have been seen in patients who weren't obese to begin",
-      "zh": "减了多少体重。有些好处甚至在原本并不肥胖的人身上也观察到了。",
-      "note": "与下一条的 with 合成 to begin with，表示起初状态。",
+      "id": 101,
+      "startMs": 570220,
+      "endMs": 578280,
+      "en": "been lost, and some have been seen in patients who weren't obese to begin with. We don't know why yet, but it seems like turning up the GLP-1 signal",
+      "zh": "减了多少体重。有些好处甚至在原本并不肥胖的人身上也观察到了。我们还不清楚原因，但看起来，增强 GLP-1 信号",
+      "note": "与下一条的 with 合成 to begin with，表示起初状态。 像调音量一样描述信号增强；seems like 是旁白的假设。",
       "vocabs": [
         {
           "word": "to begin",
@@ -1985,24 +1520,9 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 573680,
-      "endMs": 578340,
-      "en": "with. We don't know why yet, but it seems like turning up the GLP-1 signal",
-      "zh": "我们还不清楚原因，但看起来，增强 GLP-1 信号",
-      "note": "像调音量一样描述信号增强；seems like 是旁白的假设。",
-      "vocabs": [
-        {
-          "word": "turning up",
-          "meaning": "调高；增强",
-          "example": "Turning up the brightness helped me see the diagram."
-        }
-      ]
-    },
-    {
-      "id": 134,
-      "startMs": 578340,
-      "endMs": 582320,
+      "id": 102,
+      "startMs": 578280,
+      "endMs": 582500,
       "en": "is synchronizing the whole metabolic orchestra, restoring a balance between",
       "zh": "就像让整支代谢乐团合上节拍，重新协调",
       "note": "orchestra 是比喻，不是公认的诊断术语。",
@@ -2015,9 +1535,9 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 582320,
-      "endMs": 588000,
+      "id": 103,
+      "startMs": 582500,
+      "endMs": 588160,
       "en": "brain, gut, and body. And as if that weren't enough, GLP-1 drugs may also",
       "zh": "大脑、肠道和身体。仿佛这还不够，GLP-1 类药物也可能",
       "note": "固定式口语衔接，强化接下来还有令人意外的事。",
@@ -2030,9 +1550,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 588000,
-      "endMs": 592400,
+      "id": 104,
+      "startMs": 588160,
+      "endMs": 592440,
       "en": "quiet other cravings. They seem to reduce the use of alcohol, nicotine,",
       "zh": "让其他渴求减弱。它们似乎能减少酒精、尼古丁、",
       "note": "quiet 在此作动词，表示让冲动减弱；seem 不等于结论已成立。",
@@ -2045,12 +1565,12 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 592400,
-      "endMs": 597920,
+      "id": 105,
+      "startMs": 592760,
+      "endMs": 598100,
       "en": "cannabis, and opioids. Large trials are underway to confirm these effects. If",
       "zh": "大麻和阿片类物质的使用。已有大型试验在验证这些效果。如果",
-      "note": "underway 表示已经启动但尚未结束；是片中叙述时点的状态。",
+      "note": "underway 表示已经启动但尚未结束；是片中叙述时点的状态。 抗成瘾属于研究方向，不能把这些处方药用作已证实的成瘾治疗或自行替代治疗。",
       "vocabs": [
         {
           "word": "trials are underway",
@@ -2060,9 +1580,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 597960,
-      "endMs": 603240,
+      "id": 106,
+      "startMs": 598100,
+      "endMs": 603160,
       "en": "the results hold, they could become something unprecedented. Real anti-addiction",
       "zh": "结果得到后续验证，这类药也许会成为前所未有的东西：真正的抗成瘾",
       "note": "hold 在此表示结果在后续检验中仍成立。",
@@ -2075,9 +1595,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 603240,
-      "endMs": 609080,
+      "id": 107,
+      "startMs": 603160,
+      "endMs": 608940,
       "en": "drugs. But of course, there are side effects. Most commonly nausea, vomiting,",
       "zh": "药物。当然，药物也有不良反应，最常见的包括恶心、呕吐、",
       "note": "most commonly 引出常见项目；出现频率和严重度并非同一个概念。",
@@ -2090,9 +1610,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 609080,
-      "endMs": 613880,
+      "id": 108,
+      "startMs": 609320,
+      "endMs": 613860,
       "en": "diarrhea, and constipation. Not fun, but usually harmless and fleeting for",
       "zh": "腹泻和便秘。虽说不好受，但旁白称，对大多数患者来说，通常短暂且不严重。",
       "note": "描述持续时间；“通常短暂”不等于持续或严重的不良反应可忽视。",
@@ -2105,12 +1625,12 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 613880,
-      "endMs": 618440,
-      "en": "the vast majority of patients. More serious stuff like pancreatitis, kidney",
-      "zh": "更严重的情况包括胰腺炎、肾脏",
-      "note": "承接上条的 for；本条后半句转向较严重的不良反应。",
+      "id": 109,
+      "startMs": 613860,
+      "endMs": 620220,
+      "en": "the vast majority of patients. More serious stuff like pancreatitis, kidney problems, or gallbladder disease.",
+      "zh": "更严重的情况包括胰腺炎、肾脏问题或胆囊疾病。",
+      "note": "承接上条的 for；本条后半句转向较严重的不良反应。 是一个疾病类别，并未指某一种诊断；这里是在列举可能的严重不良反应。",
       "vocabs": [
         {
           "word": "the vast majority",
@@ -2120,27 +1640,12 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 618440,
-      "endMs": 620000,
-      "en": "problems, or gallbladder disease.",
-      "zh": "问题或胆囊疾病。",
-      "note": "是一个疾病类别，并未指某一种诊断；这里是在列举可能的严重不良反应。",
-      "vocabs": [
-        {
-          "word": "gallbladder disease",
-          "meaning": "胆囊疾病",
-          "example": "The review discusses how studies report gallbladder disease."
-        }
-      ]
-    },
-    {
-      "id": 143,
-      "startMs": 620000,
+      "id": 110,
+      "startMs": 620220,
       "endMs": 625280,
       "en": "do happen but for well under 5% of people. So it's pretty risky to take",
       "zh": "这些情况确实会发生，但视频称涉及的人远不到 5%。所以，在没有",
-      "note": "强调明显低于该数值；这里的数字不能套用于所有药物、人群或不良反应。",
+      "note": "强调明显低于该数值；这里的数字不能套用于所有药物、人群或不良反应。 WHO强调治疗应在医师监督下进行，严重或持续不适需要专业评估。",
       "vocabs": [
         {
           "word": "well under",
@@ -2150,12 +1655,12 @@
       ]
     },
     {
-      "id": 144,
+      "id": 111,
       "startMs": 625280,
-      "endMs": 629359,
-      "en": "these drugs without medical supervision and in extreme cases they can land you",
-      "zh": "医疗监督的情况下使用这些药物，风险不小。严重时甚至会让你进",
-      "note": "land 作及物动词，后面常接 in 和不利处境。",
+      "endMs": 632980,
+      "en": "these drugs without medical supervision and in extreme cases they can land you in the emergency room. While these drugs are not really that new since",
+      "zh": "医疗监督的情况下使用这些药物，风险不小。严重时甚至会让你进急诊室。这类药也不算新，",
+      "note": "land 作及物动词，后面常接 in 和不利处境。 美式说法，常缩写为 ER；英式常见 A&E。",
       "vocabs": [
         {
           "word": "land you",
@@ -2165,27 +1670,12 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 629359,
-      "endMs": 632960,
-      "en": "in the emergency room. While these drugs are not really that new since",
-      "zh": "急诊室。这类药也不算新，",
-      "note": "美式说法，常缩写为 ER；英式常见 A&E。",
-      "vocabs": [
-        {
-          "word": "emergency room",
-          "meaning": "急诊室",
-          "example": "The hospital opened a new emergency room."
-        }
-      ]
-    },
-    {
-      "id": 146,
-      "startMs": 632960,
-      "endMs": 637000,
-      "en": "diabetics have been using them for decades, because now millions of people",
-      "zh": "糖尿病患者已经用了几十年。不过，如今有数百万人",
-      "note": "for 引出持续时间；这里指 GLP-1 药物类别的使用历史，不是每种新药都上市了几十年。",
+      "id": 112,
+      "startMs": 632980,
+      "endMs": 640400,
+      "en": "diabetics have been using them for decades, because now millions of people are using them we might discover new side effects in the coming years.",
+      "zh": "糖尿病患者已经用了几十年。不过，如今有数百万人正在用，未来几年也许还会发现新的不良反应。",
+      "note": "for 引出持续时间；这里指 GLP-1 药物类别的使用历史，不是每种新药都上市了几十年。 coming 修饰 years，表示接下来的时间，而非精确期限。",
       "vocabs": [
         {
           "word": "for decades",
@@ -2195,27 +1685,12 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 637000,
-      "endMs": 640480,
-      "en": "are using them we might discover new side effects in the coming years.",
-      "zh": "正在用，未来几年也许还会发现新的不良反应。",
-      "note": "coming 修饰 years，表示接下来的时间，而非精确期限。",
-      "vocabs": [
-        {
-          "word": "in the coming years",
-          "meaning": "未来几年里",
-          "example": "The city may expand the service in the coming years."
-        }
-      ]
-    },
-    {
-      "id": 148,
-      "startMs": 640480,
-      "endMs": 644600,
-      "en": "Apart from this the main downside of GLP-1 drugs may come from their",
-      "zh": "除此之外，GLP-1 类药物的主要缺点，可能正来自它们",
-      "note": "downside 与下一条 strength 形成对照。",
+      "id": 113,
+      "startMs": 641100,
+      "endMs": 648780,
+      "en": "Apart from this the main downside of GLP-1 drugs may come from their greatest strength, rapid weight loss. If you don't actively check what you eat",
+      "zh": "除此之外，GLP-1 类药物的主要缺点，可能正来自它们最大的优势：快速减重。如果你不留意自己吃了什么，",
+      "note": "downside 与下一条 strength 形成对照。 这里是旁白为什么担心营养不足和肌肉流失的铺垫。",
       "vocabs": [
         {
           "word": "main downside",
@@ -2225,27 +1700,12 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 644600,
-      "endMs": 648740,
-      "en": "greatest strength, rapid weight loss. If you don't actively check what you eat",
-      "zh": "最大的优势：快速减重。如果你不留意自己吃了什么，",
-      "note": "这里是旁白为什么担心营养不足和肌肉流失的铺垫。",
-      "vocabs": [
-        {
-          "word": "rapid weight loss",
-          "meaning": "快速减重",
-          "example": "The study tracked rapid weight loss and changes in strength."
-        }
-      ]
-    },
-    {
-      "id": 150,
-      "startMs": 648740,
-      "endMs": 653500,
-      "en": "taking these drugs is just an unhealthy crash diet. Any steep calorie deficit",
-      "zh": "旁白认为，用药就可能变成不健康的速成节食。遇到很大的热量缺口时，",
-      "note": "crash 强调短期激进做法；此处是警示性类比，不是正式定义。",
+      "id": 114,
+      "startMs": 649040,
+      "endMs": 657640,
+      "en": "taking these drugs is just an unhealthy crash diet. Any steep calorie deficit requires resistance training and plenty of protein or else you'll lose a lot of",
+      "zh": "旁白认为，用药就可能变成不健康的速成节食。遇到很大的热量缺口时，按视频的说法，需要注意抗阻训练和蛋白质摄入，否则除了脂肪，还可能掉很多",
+      "note": "crash 强调短期激进做法；此处是警示性类比，不是正式定义。 保留影片的夸张表达；需要营养或运动计划时，应依实际健康状况由专业人员评估，不能用片中描述自行实施激进节食。 这是视频的一般论述，不是适用于每个人的运动或饮食处方。",
       "vocabs": [
         {
           "word": "crash diet",
@@ -2255,24 +1715,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 653500,
-      "endMs": 657500,
-      "en": "requires resistance training and plenty of protein or else you'll lose a lot of",
-      "zh": "按视频的说法，需要注意抗阻训练和蛋白质摄入，否则除了脂肪，还可能掉很多",
-      "note": "这是视频的一般论述，不是适用于每个人的运动或饮食处方。",
-      "vocabs": [
-        {
-          "word": "resistance training",
-          "meaning": "抗阻训练；力量训练",
-          "example": "The class included basic resistance training."
-        }
-      ]
-    },
-    {
-      "id": 152,
-      "startMs": 657500,
-      "endMs": 662380,
+      "id": 115,
+      "startMs": 657640,
+      "endMs": 662160,
       "en": "muscle along with the fat. That's harmful at any age but especially after 40",
       "zh": "肌肉。旁白说，这在任何年龄都不利，40 岁以后尤其值得注意，",
       "note": "这里表示减脂时也可能损失肌肉。",
@@ -2285,8 +1730,8 @@
       ]
     },
     {
-      "id": 153,
-      "startMs": 662380,
+      "id": 116,
+      "startMs": 662180,
       "endMs": 667260,
       "en": "when building muscle gets harder and the risk of falls starts to rise. So",
       "zh": "因为那时增肌更难，跌倒风险也开始升高。",
@@ -2300,8 +1745,8 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 667260,
+      "id": 117,
+      "startMs": 667860,
       "endMs": 671500,
       "en": "while these drugs change your biology they don't do all the work for you.",
       "zh": "所以，尽管这些药物会改变身体的生理反应，却不能替你做完所有事情。",
@@ -2315,12 +1760,12 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 671500,
-      "endMs": 676620,
-      "en": "Staying healthy still requires you to adopt healthy habits. In the end the",
-      "zh": "要维持健康，还是需要养成健康习惯。说到底，",
-      "note": "adopt 在这里是开始采纳，不是收养。",
+      "id": 118,
+      "startMs": 671920,
+      "endMs": 680420,
+      "en": "Staying healthy still requires you to adopt healthy habits. In the end the same is true for these drugs as is for any other diet. Without a lifestyle",
+      "zh": "要维持健康，还是需要养成健康习惯。说到底，旁白认为，这类药和任何减重饮食方案有个共同点：如果生活方式",
+      "note": "adopt 在这里是开始采纳，不是收养。 as is for 是口语中承接比较；意思是前面的判断也适用于另一类方案。",
       "vocabs": [
         {
           "word": "adopt healthy habits",
@@ -2330,27 +1775,12 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 676620,
-      "endMs": 680500,
-      "en": "same is true for these drugs as is for any other diet. Without a lifestyle",
-      "zh": "旁白认为，这类药和任何减重饮食方案有个共同点：如果生活方式",
-      "note": "as is for 是口语中承接比较；意思是前面的判断也适用于另一类方案。",
-      "vocabs": [
-        {
-          "word": "same is true",
-          "meaning": "同样的道理也适用",
-          "example": "The trail closes in winter, and the same is true of the campsite."
-        }
-      ]
-    },
-    {
-      "id": 157,
-      "startMs": 680500,
-      "endMs": 684219,
-      "en": "change you either have to use the drugs forever or you'll probably gain",
-      "zh": "没有改变，要么长期用药，要么体重很可能",
-      "note": "与后面的 or 构成选择；forever 属影片的概括，不构成停药或续药方案。",
+      "id": 119,
+      "startMs": 680420,
+      "endMs": 688160,
+      "en": "change you either have to use the drugs forever or you'll probably gain the weight back. After about a year the weight loss slows down and",
+      "zh": "没有改变，要么长期用药，要么体重很可能反弹。减重约一年后，速度会放慢，",
+      "note": "与后面的 or 构成选择；forever 属影片的概括，不构成停药或续药方案。 与前一句 gain 连读，表示体重回升。",
       "vocabs": [
         {
           "word": "either have to",
@@ -2360,27 +1790,12 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 684219,
-      "endMs": 688020,
-      "en": "the weight back. After about a year the weight loss slows down and",
-      "zh": "反弹。减重约一年后，速度会放慢，",
-      "note": "与前一句 gain 连读，表示体重回升。",
-      "vocabs": [
-        {
-          "word": "the weight back",
-          "meaning": "把减掉的体重重新长回来",
-          "example": "Some participants gained the weight back."
-        }
-      ]
-    },
-    {
-      "id": 159,
-      "startMs": 688020,
-      "endMs": 692219,
-      "en": "eventually stops in most people. At this point you usually stop using the",
-      "zh": "而且多数人最终会进入平台期。旁白说，这时往往就会停用",
-      "note": "指体重趋于稳定的时点；此处转述旁白，不表示平台期应停药。",
+      "id": 120,
+      "startMs": 688160,
+      "endMs": 695940,
+      "en": "eventually stops in most people. At this point you usually stop using the medication. If you use that time to change your eating habits you have a",
+      "zh": "而且多数人最终会进入平台期。旁白说，这时往往就会停用这种药。如果趁用药那段时间调整饮食习惯，旁白认为就",
+      "note": "指体重趋于稳定的时点；此处转述旁白，不表示平台期应停药。 WHO指南强调长期治疗及维持/停药等证据仍有限，不能自行停药或更改治疗。https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity if 引出条件；不能从这个泛称推出个人停药决定。",
       "vocabs": [
         {
           "word": "At this point",
@@ -2390,24 +1805,9 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 692219,
-      "endMs": 695860,
-      "en": "medication. If you use that time to change your eating habits you have a",
-      "zh": "这种药。如果趁用药那段时间调整饮食习惯，旁白认为就",
-      "note": "if 引出条件；不能从这个泛称推出个人停药决定。",
-      "vocabs": [
-        {
-          "word": "change your eating habits",
-          "meaning": "改变饮食习惯",
-          "example": "Keeping a journal helped him change his eating habits."
-        }
-      ]
-    },
-    {
-      "id": 161,
-      "startMs": 695860,
-      "endMs": 700500,
+      "id": 121,
+      "startMs": 695940,
+      "endMs": 700740,
       "en": "really good chance of keeping the lost weight off but about 25% regain a",
       "zh": "有很大机会维持减重效果。不过，视频称约四分之一的人会重新长回",
       "note": "keep weight off 是常见表达；百分比来源和适用人群未在这句说明。",
@@ -2420,9 +1820,9 @@
       ]
     },
     {
-      "id": 162,
-      "startMs": 700500,
-      "endMs": 705659,
+      "id": 122,
+      "startMs": 700740,
+      "endMs": 705680,
       "en": "significant chunk and some 20% put back on all of it. So for many",
       "zh": "相当一部分体重，约五分之一的人则把减掉的体重都长了回来。所以对许多人而言，",
       "note": "put on weight 指增重，back 表示回到先前状况。",
@@ -2435,9 +1835,9 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 705659,
-      "endMs": 711099,
+      "id": 123,
+      "startMs": 706300,
+      "endMs": 711140,
       "en": "maintaining the results may mean staying on the drug forever. Is this a bad idea?",
       "zh": "维持效果可能意味着得持续用药。这是不是个坏主意？",
       "note": "动名词短语作主语；forever 是旁白用来引出长期证据问题的说法。",
@@ -2450,9 +1850,9 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 711099,
-      "endMs": 716219,
+      "id": 124,
+      "startMs": 711740,
+      "endMs": 716220,
       "en": "Well we don't know. The newest generation of drugs is just too new so",
       "zh": "我们不知道。旁白认为，最新一代药物问世时间太短，",
       "note": "too 表示超出能满足某一条件的程度，这里指随访不够久。",
@@ -2465,9 +1865,9 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 716219,
-      "endMs": 721379,
+      "id": 125,
+      "startMs": 716220,
+      "endMs": 721460,
       "en": "there's no long-term data. The first GLP ones from 2005 haven't shown major",
       "zh": "所以还缺很长期的数据。最早一批 GLP-1 类药物在 2005 年问世，旁白说迄今没显示出",
       "note": "这里概括视频观点，不能理解为完全没有长期研究或风险证据。",
@@ -2480,12 +1880,12 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 721379,
-      "endMs": 725259,
-      "en": "issues. Based on what we know today it seems pretty clear that living with",
-      "zh": "重大问题。按视频所说，根据目前所知，伴随",
-      "note": "以现有证据限定判断；原话没有否认药品已知风险。",
+      "id": 126,
+      "startMs": 721460,
+      "endMs": 729440,
+      "en": "issues. Based on what we know today it seems pretty clear that living with obesity is much unhealthier than living with drugs and to be crystal",
+      "zh": "重大问题。按视频所说，根据目前所知，伴随肥胖生活的健康风险，比长期用药更高。旁白特别",
+      "note": "以现有证据限定判断；原话没有否认药品已知风险。 这是总体风险判断；具体收益与风险因药物、病情和个人而异。",
       "vocabs": [
         {
           "word": "Based on what we know today",
@@ -2495,27 +1895,12 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 725259,
-      "endMs": 729500,
-      "en": "obesity is much unhealthier than living with drugs and to be crystal",
-      "zh": "肥胖生活的健康风险，比长期用药更高。旁白特别",
-      "note": "这是总体风险判断；具体收益与风险因药物、病情和个人而异。",
-      "vocabs": [
-        {
-          "word": "much unhealthier than",
-          "meaning": "比……更不利于健康",
-          "example": "The survey asked whether one pattern was much unhealthier than another."
-        }
-      ]
-    },
-    {
-      "id": 168,
-      "startMs": 729500,
-      "endMs": 732579,
-      "en": "clear this doesn't mean that these drugs are for everyone. If you want",
-      "zh": "强调，这不代表药物适合每个人。假如你只想",
-      "note": "承接跨句的 to be crystal clear，强调不能把结论推广到所有人。",
+      "id": 127,
+      "startMs": 729440,
+      "endMs": 735940,
+      "en": "clear this doesn't mean that these drugs are for everyone. If you want to lose a couple of pounds but are otherwise healthy and have no chronic",
+      "zh": "强调，这不代表药物适合每个人。假如你只想减掉几磅，除此之外身体健康，也没有慢性",
+      "note": "承接跨句的 to be crystal clear，强调不能把结论推广到所有人。 otherwise 把前面提及的体重目标与整体健康分开。",
       "vocabs": [
         {
           "word": "doesn't mean",
@@ -2525,27 +1910,12 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 732579,
-      "endMs": 735980,
-      "en": "to lose a couple of pounds but are otherwise healthy and have no chronic",
-      "zh": "减掉几磅，除此之外身体健康，也没有慢性",
-      "note": "otherwise 把前面提及的体重目标与整体健康分开。",
-      "vocabs": [
-        {
-          "word": "otherwise healthy",
-          "meaning": "其他方面健康；除此之外健康",
-          "example": "The dog was tired but otherwise healthy."
-        }
-      ]
-    },
-    {
-      "id": 170,
-      "startMs": 735980,
-      "endMs": 739739,
-      "en": "disease these drugs were not made for you. You really should go the",
-      "zh": "病，按旁白的说法，这些药并不是为你这种情况设计的。旁白主张先尝试",
-      "note": "是旁白对适用人群的概括，并非药品完整的适应证说明。",
+      "id": 128,
+      "startMs": 735940,
+      "endMs": 744260,
+      "en": "disease these drugs were not made for you. You really should go the traditional route first before you start injecting drugs. Using it to get to",
+      "zh": "病，按旁白的说法，这些药并不是为你这种情况设计的。旁白主张先尝试传统的做法，再考虑注射药物。为了把体脂降到",
+      "note": "是旁白对适用人群的概括，并非药品完整的适应证说明。 go the route 是“采取某条做法”的比喻；这里转述旁白，并非给出个人治疗步骤。",
       "vocabs": [
         {
           "word": "were not made for you",
@@ -2555,27 +1925,12 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 739739,
-      "endMs": 744299,
-      "en": "traditional route first before you start injecting drugs. Using it to get to",
-      "zh": "传统的做法，再考虑注射药物。为了把体脂降到",
-      "note": "go the route 是“采取某条做法”的比喻；这里转述旁白，并非给出个人治疗步骤。",
-      "vocabs": [
-        {
-          "word": "traditional route",
-          "meaning": "传统做法；常规途径",
-          "example": "The school chose the traditional route and held an in-person meeting."
-        }
-      ]
-    },
-    {
-      "id": 172,
-      "startMs": 744299,
-      "endMs": 749199,
-      "en": "unhealthy amounts of low body fat is definitely not a great idea. In a",
-      "zh": "不健康的低水平而用药，旁白明确认为并不妥当。",
-      "note": "字面语气稍缓和；definitely 让反对态度更明确。",
+      "id": 129,
+      "startMs": 744260,
+      "endMs": 752720,
+      "en": "unhealthy amounts of low body fat is definitely not a great idea. In a nutshell the best thing these drugs do is to remove the pressure of",
+      "zh": "不健康的低水平而用药，旁白明确认为并不妥当。简而言之，按旁白的看法，这些药物最大的好处，是可以减轻",
+      "note": "字面语气稍缓和；definitely 让反对态度更明确。 与下一句连读，指强烈饥饿和反复想到食物造成的负担。",
       "vocabs": [
         {
           "word": "not a great idea",
@@ -2585,27 +1940,12 @@
       ]
     },
     {
-      "id": 173,
-      "startMs": 749199,
-      "endMs": 752699,
-      "en": "nutshell the best thing these drugs do is to remove the pressure of",
-      "zh": "简而言之，按旁白的看法，这些药物最大的好处，是可以减轻",
-      "note": "与下一句连读，指强烈饥饿和反复想到食物造成的负担。",
-      "vocabs": [
-        {
-          "word": "the pressure of",
-          "meaning": "……带来的压力",
-          "example": "The team struggled with the pressure of the deadline."
-        }
-      ]
-    },
-    {
-      "id": 174,
-      "startMs": 752699,
-      "endMs": 756180,
-      "en": "intense hunger and food noise to give you a time window where you can",
-      "zh": "强烈饥饿感和反复想着食物的困扰，留出一段时间来",
-      "note": "是通俗说法，不是正式诊断。",
+      "id": 130,
+      "startMs": 752720,
+      "endMs": 760680,
+      "en": "intense hunger and food noise to give you a time window where you can change your habits. You still need to change your habits though no drug can",
+      "zh": "强烈饥饿感和反复想着食物的困扰，留出一段时间来调整习惯。不过，习惯还是得自己改，没有药物能",
+      "note": "是通俗说法，不是正式诊断。 though 在此带转折；下一条说明药物无法替人完成。",
       "vocabs": [
         {
           "word": "food noise",
@@ -2615,24 +1955,9 @@
       ]
     },
     {
-      "id": 175,
-      "startMs": 756180,
-      "endMs": 760699,
-      "en": "change your habits. You still need to change your habits though no drug can",
-      "zh": "调整习惯。不过，习惯还是得自己改，没有药物能",
-      "note": "though 在此带转折；下一条说明药物无法替人完成。",
-      "vocabs": [
-        {
-          "word": "change your habits",
-          "meaning": "改变你的习惯",
-          "example": "A reminder can help you change your habits."
-        }
-      ]
-    },
-    {
-      "id": 176,
-      "startMs": 760700,
-      "endMs": 766860,
+      "id": 131,
+      "startMs": 760680,
+      "endMs": 766840,
       "en": "fix that for you. Conclusion and opinion. A recent study modeled what",
       "zh": "替你完成这件事。结论和看法。一项近期研究用模型估算了",
       "note": "建模不等于观察到的试验结果。",
@@ -2645,12 +1970,12 @@
       ]
     },
     {
-      "id": 177,
-      "startMs": 766860,
-      "endMs": 771820,
-      "en": "would happen if millions of US adults who are obese or overweight got GLP-1",
-      "zh": "如果数百万名肥胖或超重的美国成年人终身使用 GLP-1",
-      "note": "if 引出研究的假设情景，不是建议所有属于这两类的人用药。",
+      "id": 132,
+      "startMs": 766840,
+      "endMs": 775040,
+      "en": "would happen if millions of US adults who are obese or overweight got GLP-1 drugs for life. In just two years about",
+      "zh": "如果数百万名肥胖或超重的美国成年人终身使用 GLP-1类药物，会有什么结果。仅仅两年，大约……",
+      "note": "if 引出研究的假设情景，不是建议所有属于这两类的人用药。 指模型设定的持续用药时间，与随后“两年内”的观察窗口不同。",
       "vocabs": [
         {
           "word": "obese or overweight",
@@ -2660,24 +1985,9 @@
       ]
     },
     {
-      "id": 178,
-      "startMs": 771820,
-      "endMs": 775000,
-      "en": "drugs for life. In just two years about",
-      "zh": "类药物，会有什么结果。仅仅两年，大约……",
-      "note": "指模型设定的持续用药时间，与随后“两年内”的观察窗口不同。",
-      "vocabs": [
-        {
-          "word": "for life",
-          "meaning": "终身；一辈子",
-          "example": "Some trees keep their leaves for life."
-        }
-      ]
-    },
-    {
-      "id": 179,
-      "startMs": 775000,
-      "endMs": 781640,
+      "id": 133,
+      "startMs": 775040,
+      "endMs": 781580,
       "en": "50% of all obesity in the country would vanish. Over the years, it would prevent 26 million cases",
       "zh": "……按视频的推算，该国的肥胖病例会减少一半。多年下来，预计还能避免 2,600 万例……",
       "note": "would 承接前文的假设，后面的数字是推算，不是已经观察到的效果。",
@@ -2690,9 +2000,9 @@
       ]
     },
     {
-      "id": 180,
-      "startMs": 781640,
-      "endMs": 788839,
+      "id": 134,
+      "startMs": 781580,
+      "endMs": 788920,
       "en": "of diabetes, 13 million cases of heart disease and 5.5 million premature deaths, which seems",
       "zh": "……糖尿病、1,300 万例心脏病和 550 万例过早死亡，这听起来……",
       "note": "premature 指早于预期；cases of 用于统计疾病病例，deaths 则直接按人数计。",
@@ -2705,9 +2015,9 @@
       ]
     },
     {
-      "id": 181,
-      "startMs": 788839,
-      "endMs": 794600,
+      "id": 135,
+      "startMs": 788920,
+      "endMs": 794780,
       "en": "like a pretty good thing. And new drugs that are in final trials promise to work even better.",
       "zh": "……是件好事。处于最后阶段试验的新药，也显现出效果可能更好的前景。",
       "note": "promise to 在这里说前景而非保证；even 修饰比较级 better。",
@@ -2720,9 +2030,9 @@
       ]
     },
     {
-      "id": 182,
-      "startMs": 795320,
-      "endMs": 801000,
+      "id": 136,
+      "startMs": 795460,
+      "endMs": 801040,
       "en": "Defeating obesity suddenly feels within reach. Right now, the biggest obstacles are actually",
       "zh": "控制肥胖，似乎一下子变得有望实现了。眼下最大的障碍其实是……",
       "note": "reach 从手能伸到的范围引申为目标可以实现；feels 保留讲者的判断语气。",
@@ -2735,8 +2045,8 @@
       ]
     },
     {
-      "id": 183,
-      "startMs": 801000,
+      "id": 137,
+      "startMs": 801040,
       "endMs": 805960,
       "en": "supply shortages and high prices, which make these drugs inaccessible for many who actually",
       "zh": "……供应短缺和价格高，很多确实需要这些药的人因此……",
@@ -2750,9 +2060,9 @@
       ]
     },
     {
-      "id": 184,
+      "id": 138,
       "startMs": 805960,
-      "endMs": 810759,
+      "endMs": 810620,
       "en": "need them. Patents for semaglutide and tirzepatide will expire soon in many countries,",
       "zh": "……却用不上。旁白预计，司美格鲁肽和替尔泊肽的相关专利不久后会在许多国家到期，",
       "note": "expire 指某项权利有效期届满；具体时间取决于地区和专利类型，字幕保留为旁白的预测。",
@@ -2765,9 +2075,9 @@
       ]
     },
     {
-      "id": 185,
-      "startMs": 810759,
-      "endMs": 816039,
+      "id": 139,
+      "startMs": 810620,
+      "endMs": 816080,
       "en": "and prices for them will collapse as a result. In the long run, increased production and",
       "zh": "……价格也会因此大幅下跌。从长远看，提高产量和……",
       "note": "承接上一条的专利到期；价格结果是受访内容里的预测，不是已核实的当前价格。",
@@ -2780,9 +2090,9 @@
       ]
     },
     {
-      "id": 186,
-      "startMs": 816039,
-      "endMs": 824039,
+      "id": 140,
+      "startMs": 816080,
+      "endMs": 823800,
       "en": "plummeting costs seem almost guaranteed. So, should we just inject obesity away? Well,",
       "zh": "……成本骤降，在旁白看来几乎是一定会发生的。那么，靠打针就能让肥胖消失吗？嗯，",
       "note": "plummet 强调下降迅速；inject obesity away 是用动词加 away 造出简洁、夸张的反问。",
@@ -2795,12 +2105,12 @@
       ]
     },
     {
-      "id": 187,
-      "startMs": 824039,
-      "endMs": 828600,
-      "en": "for now at least, it seems that there are few downsides, although please don't listen",
-      "zh": "……至少就目前而言，旁白认为缺点看来不多。不过，请不要只听……",
-      "note": "few 不等于没有；这是旁白的概括，药物仍可能有副作用，也并非适合所有人。",
+      "id": 141,
+      "startMs": 824280,
+      "endMs": 833180,
+      "en": "for now at least, it seems that there are few downsides, although please don't listen to internet videos and talk to your doctor before you make any decisions for yourself.",
+      "zh": "……至少就目前而言，旁白认为缺点看来不多。不过，请不要只听…………网上的视频就给自己做决定。做决定之前，要和医生聊聊。",
+      "note": "few 不等于没有；这是旁白的概括，药物仍可能有副作用，也并非适合所有人。 此处是作者的总体看法。药物既有已证实获益也有不良反应，未经批准的制剂与自行用药存在额外风险。 although 引出的提醒跨字幕；for yourself 在这里指自己作医疗决定。",
       "vocabs": [
         {
           "word": "few downsides",
@@ -2810,24 +2120,9 @@
       ]
     },
     {
-      "id": 188,
-      "startMs": 828600,
-      "endMs": 834120,
-      "en": "to internet videos and talk to your doctor before you make any decisions for yourself.",
-      "zh": "……网上的视频就给自己做决定。做决定之前，要和医生聊聊。",
-      "note": "although 引出的提醒跨字幕；for yourself 在这里指自己作医疗决定。",
-      "vocabs": [
-        {
-          "word": "before you make any decisions",
-          "meaning": "在做任何决定之前",
-          "example": "Review both estimates before you make any decisions."
-        }
-      ]
-    },
-    {
-      "id": 189,
-      "startMs": 834120,
-      "endMs": 837960,
+      "id": 142,
+      "startMs": 833900,
+      "endMs": 837720,
       "en": "It's also important to remember that while these drugs are immensely helpful,",
       "zh": "还有一点很重要：这些药物虽然能提供很大帮助，",
       "note": "immensely 加强 helpful；while 在这段引出让步，对应下一条的局限。",
@@ -2840,9 +2135,9 @@
       ]
     },
     {
-      "id": 190,
-      "startMs": 837960,
-      "endMs": 843240,
+      "id": 143,
+      "startMs": 838160,
+      "endMs": 843280,
       "en": "they are not magic. They make a hard thing easier, but it still requires you to change",
       "zh": "……却不是魔法。它们让难事变得容易些，但还是需要你改变……",
       "note": "make ＋宾语＋形容词说明使某事达到一种状态；不是说困难已完全消除。",
@@ -2855,9 +2150,9 @@
       ]
     },
     {
-      "id": 191,
-      "startMs": 843240,
-      "endMs": 848439,
+      "id": 144,
+      "startMs": 843280,
+      "endMs": 848420,
       "en": "your habits and put in some effort. They can gain us the time we need to fix the root",
       "zh": "……习惯，也要付出一点努力。它们或许能为我们争取时间，去解决……",
       "note": "put in 可接时间或精力；后半句从个人习惯转到人群层面的根源问题。",
@@ -2870,9 +2165,9 @@
       ]
     },
     {
-      "id": 192,
-      "startMs": 848439,
-      "endMs": 852760,
+      "id": 145,
+      "startMs": 848420,
+      "endMs": 852740,
       "en": "causes of obesity, but it does seem the future just got a whole lot healthier.",
       "zh": "……导致肥胖的根本原因。不过，未来的健康前景看起来确实一下子明朗了许多。",
       "note": "a whole lot 加强比较级；does seem 表示强调，仍然是讲者对未来的判断。",
@@ -2885,9 +2180,9 @@
       ]
     },
     {
-      "id": 193,
-      "startMs": 852760,
-      "endMs": 860760,
+      "id": 146,
+      "startMs": 855860,
+      "endMs": 860740,
       "en": "Our latest limited edition pin is here, kicking off the new Cosmic Time Collection.",
       "zh": "我们的最新限量徽章来了，为新的“宇宙时间系列”开了个头。",
       "note": "kick off 本指开球，也可指启动活动或系列；现在分词说明新品发售的作用。",
@@ -2900,24 +2195,24 @@
       ]
     },
     {
-      "id": 194,
-      "startMs": 861480,
-      "endMs": 865719,
-      "en": "It's a homage to Halley's Comet, the cosmic traveller that's been visiting Earth for",
+      "id": 147,
+      "startMs": 861320,
+      "endMs": 865820,
+      "en": "It's an homage to Halley's Comet, the cosmic traveller that's been visiting Earth for",
       "zh": "它向哈雷彗星致敬：这位宇宙旅客造访地球附近已有……",
       "note": "homage 指表达敬意的作品；the cosmic traveller 是对彗星的拟人化称呼。",
       "vocabs": [
         {
-          "word": "a homage to",
+          "word": "an homage to",
           "meaning": "向……致敬",
           "example": "The short film is a homage to early silent comedy."
         }
       ]
     },
     {
-      "id": 195,
-      "startMs": 865719,
-      "endMs": 871240,
+      "id": 148,
+      "startMs": 865820,
+      "endMs": 871180,
       "en": "millennia. It only returns around every 75 years, but we captured it in a super",
       "zh": "……几千年。它大约每 75 年才回来一次，但我们用一枚闪闪发亮的……",
       "note": "around 修饰周期，说明只是约数；captured 是把外观做成徽章，不是捕获天体。",
@@ -2930,9 +2225,9 @@
       ]
     },
     {
-      "id": 196,
-      "startMs": 871240,
-      "endMs": 878200,
+      "id": 149,
+      "startMs": 871180,
+      "endMs": 878320,
       "en": "sparkly rotating pin. Only 10,000 exist and each one is individually numbered. Wear it",
       "zh": "……旋转徽章把它留了下来。限量 10,000 枚，每枚都有单独的编号。可以戴上它，",
       "note": "each one 与 individually 同时强调每枚独立；数量是商品口播的说法。",
@@ -2945,12 +2240,12 @@
       ]
     },
     {
-      "id": 197,
-      "startMs": 878200,
-      "endMs": 881960,
-      "en": "to complete your outfit, add it to your collection, or make it the first piece of",
-      "zh": "……给穿搭画龙点睛，放进你的收藏，或者把它当成一套……",
-      "note": "complete 这里是让搭配完整；三个动词短语并列，列出徽章的不同用法。",
+      "id": 150,
+      "startMs": 878320,
+      "endMs": 886600,
+      "en": "to complete your outfit, add it to your collection, or make it the first piece of a brand new one. Over the years, we've created quite a tradition of these tiny sculptures,",
+      "zh": "……给穿搭画龙点睛，放进你的收藏，或者把它当成一套…………新收藏的头一件。多年来，我们做这种小摆件，已经做成了自己的传统，",
+      "note": "complete 这里是让搭配完整；三个动词短语并列，列出徽章的不同用法。 quite a 强调程度；one 指前面的 collection。",
       "vocabs": [
         {
           "word": "complete your outfit",
@@ -2960,24 +2255,9 @@
       ]
     },
     {
-      "id": 198,
-      "startMs": 881960,
-      "endMs": 886840,
-      "en": "a brand new one. Over the years, we've created quite a tradition of these tiny sculptures,",
-      "zh": "……新收藏的头一件。多年来，我们做这种小摆件，已经做成了自己的传统，",
-      "note": "quite a 强调程度；one 指前面的 collection。",
-      "vocabs": [
-        {
-          "word": "created quite a tradition",
-          "meaning": "已经形成一项相当有特色的传统",
-          "example": "The neighbors have created quite a tradition around the annual picnic."
-        }
-      ]
-    },
-    {
-      "id": 199,
-      "startMs": 886840,
-      "endMs": 891480,
+      "id": 151,
+      "startMs": 887080,
+      "endMs": 891520,
       "en": "and you've loved collecting them, so we decided to take it one step further.",
       "zh": "你们也很爱收藏它们，所以我们决定再往前迈一步。",
       "note": "这里说在徽章收藏传统上推出新产品，不是朝某个方向实际走一步。",
@@ -2990,9 +2270,9 @@
       ]
     },
     {
-      "id": 200,
-      "startMs": 892120,
-      "endMs": 898200,
+      "id": 152,
+      "startMs": 891520,
+      "endMs": 898180,
       "en": "Meet the first ever Kurzgesagt figurines, small collectible scenes from the Kurzgesagt",
       "zh": "来认识 Kurzgesagt 首批小摆件吧：可收藏的微缩场景，来自 Kurzgesagt……",
       "note": "ever 强调此前没有；figurines 指小型立体摆件，不是平面插画。",
@@ -3005,9 +2285,9 @@
       ]
     },
     {
-      "id": 201,
-      "startMs": 898200,
-      "endMs": 902280,
+      "id": 153,
+      "startMs": 898180,
+      "endMs": 902300,
       "en": "universe. If you've been around the channel for a while, these might look a little",
       "zh": "……宇宙。关注我们频道有一阵子的话，这些场景可能有点……",
       "note": "been around 在社区语境指已经参与或关注一段时间，而非在附近走动。",
@@ -3020,9 +2300,9 @@
       ]
     },
     {
-      "id": 202,
-      "startMs": 902280,
-      "endMs": 908360,
+      "id": 154,
+      "startMs": 902300,
+      "endMs": 908420,
       "en": "familiar. Mission Control, meet Duck, always ready for another trip through space. Never",
       "zh": "……眼熟。任务控制中心，认识一下鸭子：它随时准备再飞一趟太空。但千万别……",
       "note": "Mission Control, meet Duck 把任务控制中心当作被介绍的一方；Never 跨条引出一个道具场景的玩笑。",
@@ -3035,9 +2315,9 @@
       ]
     },
     {
-      "id": 203,
-      "startMs": 908360,
-      "endMs": 914199,
+      "id": 155,
+      "startMs": 908420,
+      "endMs": 914220,
       "en": "stare directly into a deadly ray from space. This birb learned the hard way, and whatever you",
       "zh": "……直视太空来的致命光束。这只小鸟可是吃了亏才明白的。还有，无论你……",
       "note": "固定说法，指因不愉快的经历得知教训；这里描述摆件的虚构场景。",
@@ -3050,9 +2330,9 @@
       ]
     },
     {
-      "id": 204,
-      "startMs": 914199,
-      "endMs": 920840,
+      "id": 156,
+      "startMs": 914220,
+      "endMs": 920600,
       "en": "do, never press the big red button. Get one or all of them for your desk, bookshelf, or",
       "zh": "……干什么，都别按那个大红按钮。挑一个，或者全都要，放在桌上、书架上，或者……",
       "note": "whatever you do, never … 是加强提醒的句式；这里是摆件的虚构情节。",
@@ -3065,9 +2345,9 @@
       ]
     },
     {
-      "id": 205,
-      "startMs": 920840,
-      "endMs": 927000,
+      "id": 157,
+      "startMs": 920600,
+      "endMs": 926960,
       "en": "honestly, your life in general. We had a blast designing them, packing each one with love",
       "zh": "……说真的，放在生活里的任何地方都行。设计它们时，我们玩得特别开心，每一件都做得很用心，",
       "note": "blast 在这个非正式惯用语中与爆炸无关；后面的分词结构补充他们如何设计。",
@@ -3080,9 +2360,9 @@
       ]
     },
     {
-      "id": 206,
-      "startMs": 927000,
-      "endMs": 931960,
+      "id": 158,
+      "startMs": 926960,
+      "endMs": 931720,
       "en": "and tiny details. Head over to our shop, we've put together a few deals for you.",
       "zh": "……还藏了许多小细节。来我们商店看看吧，我们准备了几项优惠。",
       "note": "put together 这里指策划和整理组合；deals 指促销优惠。",
@@ -3095,9 +2375,9 @@
       ]
     },
     {
-      "id": 207,
-      "startMs": 931960,
-      "endMs": 936280,
+      "id": 159,
+      "startMs": 932120,
+      "endMs": 934780,
       "en": "Get your special piece of Kurzgesagt now.",
       "zh": "把属于你的这件 Kurzgesagt 小物带回家吧。",
       "note": "piece of 指代表品牌的一件小物，并非物理上从品牌切下一块。",
