@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6000,
+      "startMs": 1620,
+      "endMs": 5280,
       "en": "The universe is pretty big and very strange.",
       "zh": "宇宙相当大，也非常奇妙。",
       "note": "pretty 在这里是程度副词，不是形容词“漂亮”；语气比 very 更随意。",
@@ -22,10 +22,10 @@
     {
       "id": 2,
       "startMs": 6000,
-      "endMs": 10000,
-      "en": "Hundreds of billions of galaxies with sextillions of stars and planets,",
-      "zh": "数千亿个星系，其中有数以十垓计的恒星和行星，",
-      "note": "hundreds of billions 表数量级而非准确计数；sextillion 在英语短制中是 10 的 21 次方。",
+      "endMs": 14240,
+      "en": "Hundreds of billions of galaxies with sextillions of stars and planets, and in the middle of it all there's Earth with you and us.",
+      "zh": "数千亿个星系，其中有数以十垓计的恒星和行星，在这庞大的世界里，有一个地球，你和我们都在这里。",
+      "note": "hundreds of billions 表数量级而非准确计数；sextillion 在英语短制中是 10 的 21 次方。 middle 在此是叙事视角，不是在断言地球位于宇宙的中心。",
       "vocabs": [
         {
           "word": "Hundreds of billions of galaxies",
@@ -36,26 +36,11 @@
     },
     {
       "id": 3,
-      "startMs": 10000,
-      "endMs": 15000,
-      "en": "and in the middle of it all there's Earth with you and us.",
-      "zh": "在这庞大的世界里，有一个地球，你和我们都在这里。",
-      "note": "middle 在此是叙事视角，不是在断言地球位于宇宙的中心。",
-      "vocabs": [
-        {
-          "word": "in the middle of it all",
-          "meaning": "在这一切之中",
-          "example": "In the middle of it all, someone stopped to offer us a seat."
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "startMs": 15000,
-      "endMs": 18000,
-      "en": "But as enormous as the universe seems looking up,",
-      "zh": "抬头仰望时，宇宙看上去已经大得惊人，",
-      "note": "这个倒装结构带让步意味；looking up 指把视线投向宇宙大尺度。",
+      "startMs": 14960,
+      "endMs": 20620,
+      "en": "But as enormous as the universe seems looking up, it seems to get even larger when you start looking down.",
+      "zh": "抬头仰望时，宇宙看上去已经大得惊人，但当你开始往下看，它仿佛还要广阔。",
+      "note": "这个倒装结构带让步意味；looking up 指把视线投向宇宙大尺度。 look down 在这里是转向更微小的尺度，不是 look down on 那种“看不起”。",
       "vocabs": [
         {
           "word": "as enormous as the universe seems",
@@ -65,27 +50,12 @@
       ]
     },
     {
-      "id": 5,
-      "startMs": 18000,
-      "endMs": 21000,
-      "en": "it seems to get even larger when you start looking down.",
-      "zh": "但当你开始往下看，它仿佛还要广阔。",
-      "note": "look down 在这里是转向更微小的尺度，不是 look down on 那种“看不起”。",
-      "vocabs": [
-        {
-          "word": "when you start looking down",
-          "meaning": "当你开始往下看时",
-          "example": "The patterns are easier to see when you start looking down from the balcony."
-        }
-      ]
-    },
-    {
-      "id": 6,
-      "startMs": 21000,
-      "endMs": 26000,
-      "en": "You are towering over worlds within worlds within worlds,",
-      "zh": "你俯瞰着一层又一层彼此嵌套的世界，",
-      "note": "反复用 within 表示嵌套；这里是形容多层次的尺度，不表示有许多个物理宇宙。",
+      "id": 4,
+      "startMs": 21080,
+      "endMs": 29500,
+      "en": "You are towering over worlds within worlds within worlds, each in plain sight, and yet hidden from your experience.",
+      "zh": "你俯瞰着一层又一层彼此嵌套的世界，每一个都明明就在眼前，却又隐藏在你平常的体验之外。",
+      "note": "反复用 within 表示嵌套；这里是形容多层次的尺度，不表示有许多个物理宇宙。 hidden from 指从某个视角察觉不到，不表示这些东西被谁特意藏起来。 in plain sight 指就在明处。",
       "vocabs": [
         {
           "word": "worlds within worlds",
@@ -95,24 +65,9 @@
       ]
     },
     {
-      "id": 7,
-      "startMs": 27000,
-      "endMs": 30000,
-      "en": "and yet hidden from your experience.",
-      "zh": "平时却体验不到它们。",
-      "note": "hidden from 指从某个视角察觉不到，不表示这些东西被谁特意藏起来。",
-      "vocabs": [
-        {
-          "word": "hidden from your experience",
-          "meaning": "藏在你的日常体验之外",
-          "example": "Many small changes remain hidden from your experience unless you stop to look."
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "startMs": 30000,
-      "endMs": 32000,
+      "id": 5,
+      "startMs": 30280,
+      "endMs": 31480,
       "en": "Let's go on a journey.",
       "zh": "我们一起踏上这趟旅程吧。",
       "note": "go on 与 journey 常搭配；这里的旅程是想象中的尺度探索。",
@@ -125,12 +80,12 @@
       ]
     },
     {
-      "id": 9,
-      "startMs": 32000,
-      "endMs": 35000,
-      "en": "We'll start in a park about a thousand meters long,",
-      "zh": "我们从一座长约一千米的公园出发，",
-      "note": "“数值＋单位＋long”描述长度；about 标明是近似值。",
+      "id": 6,
+      "startMs": 31900,
+      "endMs": 36300,
+      "en": "We'll start in a park about a thousand meters long, enough for a 15-minute walk.",
+      "zh": "我们从一座长约一千米的公园出发，走完大约需要十五分钟。",
+      "note": "“数值＋单位＋long”描述长度；about 标明是近似值。 表时间的复合形容词放在名词前，用连字符，minute 不用复数。",
       "vocabs": [
         {
           "word": "about a thousand meters long",
@@ -140,24 +95,9 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 35000,
-      "endMs": 37000,
-      "en": "enough for a 15-minute walk.",
-      "zh": "走完大约需要十五分钟。",
-      "note": "表时间的复合形容词放在名词前，用连字符，minute 不用复数。",
-      "vocabs": [
-        {
-          "word": "a 15-minute walk",
-          "meaning": "约十五分钟的步行路程",
-          "example": "The station is a 15-minute walk from our hotel."
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "startMs": 37000,
-      "endMs": 41000,
+      "id": 7,
+      "startMs": 37080,
+      "endMs": 40740,
       "en": "Every time we click this magic button, we'll become a thousand times smaller.",
       "zh": "每按一次这个神奇按钮，我们的身高就会缩到原来的一千分之一。",
       "note": "times smaller 是口语倍率说法；这里说想象中的线性尺寸缩小，不是公园本身在变。",
@@ -170,9 +110,9 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 41000,
-      "endMs": 46000,
+      "id": 8,
+      "startMs": 41440,
+      "endMs": 45940,
       "en": "Please slip into this magic science suit so you don't die and can still see.",
       "zh": "请穿上这套神奇科学服，让你在想象中既能活下来，也能看见东西。",
       "note": "slip into 在衣物语境中指迅速或轻松穿上；“科学服”是动画设定。",
@@ -185,9 +125,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 46000,
-      "endMs": 49000,
+      "id": 9,
+      "startMs": 46840,
+      "endMs": 48460,
       "en": "Ready? Let's go!",
       "zh": "准备好了吗？出发！",
       "note": "口语省略 Are you；独立问句能让旁白节奏更快。",
@@ -200,9 +140,9 @@
       ]
     },
     {
-      "id": 14,
-      "startMs": 57000,
-      "endMs": 59000,
+      "id": 10,
+      "startMs": 57080,
+      "endMs": 58380,
       "en": "The miniature realm.",
       "zh": "微小世界。",
       "note": "miniature 指尺寸很小或缩小版，realm 让标题有进入新天地的感觉。",
@@ -215,12 +155,12 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 59000,
-      "endMs": 63000,
-      "en": "You are the size of a grain of sand just two millimeters high,",
-      "zh": "你现在只有一粒沙那么大，身高仅两毫米，",
-      "note": "the size of 引出作为参照的物体；两毫米是动画这次缩小后的示例。",
+      "id": 11,
+      "startMs": 59380,
+      "endMs": 67160,
+      "en": "You are the size of a grain of sand just two millimeters high, standing on a blade of grass that seems as tall as an eight-story building to you.",
+      "zh": "你现在只有一粒沙那么大，身高仅两毫米，站在一片草叶上，而这片草在你眼里足有八层楼高。",
+      "note": "the size of 引出作为参照的物体；两毫米是动画这次缩小后的示例。 blade 在此不是刀片，而是一片窄长的草叶；八层楼是变小后的观察者所感到的相对尺度。",
       "vocabs": [
         {
           "word": "the size of a grain of sand",
@@ -230,27 +170,12 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 63000,
-      "endMs": 67000,
-      "en": "standing on a blade of grass that seems as tall as an eight-story building to you.",
-      "zh": "站在一片草叶上，而这片草在你眼里足有八层楼高。",
-      "note": "blade 在此不是刀片，而是一片窄长的草叶；八层楼是变小后的观察者所感到的相对尺度。",
-      "vocabs": [
-        {
-          "word": "a blade of grass",
-          "meaning": "一片草叶",
-          "example": "A blade of grass was stuck to my wet shoe."
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "startMs": 67000,
-      "endMs": 71000,
-      "en": "A square meter of lawn is now a dense metropolitan area",
-      "zh": "一平方米的草地，现在在你看来像一片密集的都市区，",
-      "note": "dense 强调事物分布密集；这里是草叶密度和城市楼群的比喻。",
+      "id": 12,
+      "startMs": 67380,
+      "endMs": 75160,
+      "en": "A square meter of lawn is now a dense metropolitan area with 100,000 blades or two Manhattans' worth of grass towers.",
+      "zh": "一平方米的草地，现在在你看来像一片密集的都市区，有大约十万根草叶，仿佛是两个曼哈顿那么多的草塔。",
+      "note": "dense 强调事物分布密集；这里是草叶密度和城市楼群的比喻。 worth of 表与某个参照量相当；这里是楼群和草塔的示意对比，不是实际城市面积或建筑统计。",
       "vocabs": [
         {
           "word": "a dense metropolitan area",
@@ -260,27 +185,12 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 71000,
-      "endMs": 75000,
-      "en": "with 100,000 blades or two Manhattans' worth of grass towers.",
-      "zh": "有大约十万根草叶，仿佛是两个曼哈顿那么多的草塔。",
-      "note": "worth of 表与某个参照量相当；这里是楼群和草塔的示意对比，不是实际城市面积或建筑统计。",
-      "vocabs": [
-        {
-          "word": "two Manhattans' worth of grass towers",
-          "meaning": "相当于两个曼哈顿那么多的草塔",
-          "example": "The map shows how the artist imagines two Manhattans' worth of grass towers."
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "startMs": 75000,
-      "endMs": 77000,
-      "en": "From your new tiny perspective,",
-      "zh": "从缩小后的新视角来看，",
-      "note": "from a perspective 可指观点，也可指具体观察位置；此处是想象中的相对尺度。",
+      "id": 13,
+      "startMs": 75920,
+      "endMs": 81500,
+      "en": "From your new tiny perspective, the park that you could quickly stroll through before is now the size of France.",
+      "zh": "从缩小后的新视角来看，之前一下就能逛过去的公园，现在仿佛有法国那么大。",
+      "note": "from a perspective 可指观点，也可指具体观察位置；此处是想象中的相对尺度。 size 在 the size of 结构中是名词；说的是缩小后感受到的距离尺度，不是公园实际变大。",
       "vocabs": [
         {
           "word": "From your new tiny perspective",
@@ -290,24 +200,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 77000,
-      "endMs": 81000,
-      "en": "the park that you could quickly stroll through before is now the size of France.",
-      "zh": "之前一下就能逛过去的公园，现在仿佛有法国那么大。",
-      "note": "size 在 the size of 结构中是名词；说的是缩小后感受到的距离尺度，不是公园实际变大。",
-      "vocabs": [
-        {
-          "word": "the size of France",
-          "meaning": "法国那么大",
-          "example": "In the game, the island appears to be the size of France."
-        }
-      ]
-    },
-    {
-      "id": 21,
-      "startMs": 81000,
-      "endMs": 84000,
+      "id": 14,
+      "startMs": 81980,
+      "endMs": 83880,
       "en": "Crossing it would take at least a week.",
       "zh": "要徒步走过它，起码得花一周。",
       "note": "would 表这是假想体验；at least 给下限，并非公园现实路线的时间。",
@@ -320,12 +215,12 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 84000,
-      "endMs": 87000,
-      "en": "Human-sized humans loom over you,",
-      "zh": "正常大小的人类在你头顶显得无比高大，",
-      "note": "loom 常写庞然大物逼近或在眼前显得巨大；这里是缩小后的视角。",
+      "id": 15,
+      "startMs": 84740,
+      "endMs": 93220,
+      "en": "Human-sized humans loom over you, four times taller than the Empire State Building, their steps falling from horizon to horizon.",
+      "zh": "正常大小的人类在你头顶显得无比高大，看上去足有帝国大厦的四倍高，他们的脚步仿佛从这边的地平线跨到那边。",
+      "note": "loom 常写庞然大物逼近或在眼前显得巨大；这里是缩小后的视角。 英语里的 times taller than 有时含混，精确比较高度可用 four times as tall as；这里是影片的尺度比喻。 from…to… 勾勒横跨整个视野的范围，并不是在测量实际步幅。",
       "vocabs": [
         {
           "word": "loom over you",
@@ -335,42 +230,12 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 87000,
-      "endMs": 90000,
-      "en": "four times taller than the Empire State Building,",
-      "zh": "看上去足有帝国大厦的四倍高，",
-      "note": "英语里的 times taller than 有时含混，精确比较高度可用 four times as tall as；这里是影片的尺度比喻。",
-      "vocabs": [
-        {
-          "word": "four times taller than",
-          "meaning": "高度约为……的四倍",
-          "example": "The model tower looked four times taller than the figures beside it."
-        }
-      ]
-    },
-    {
-      "id": 24,
-      "startMs": 90000,
-      "endMs": 93000,
-      "en": "their steps falling from horizon to horizon.",
-      "zh": "他们的脚步仿佛从这边的地平线跨到那边。",
-      "note": "from…to… 勾勒横跨整个视野的范围，并不是在测量实际步幅。",
-      "vocabs": [
-        {
-          "word": "from horizon to horizon",
-          "meaning": "从一边的地平线到另一边",
-          "example": "Clouds stretched from horizon to horizon."
-        }
-      ]
-    },
-    {
-      "id": 25,
-      "startMs": 93000,
-      "endMs": 96000,
-      "en": "A bee the size of a helicopter lands near you,",
-      "zh": "一只在你眼里大如直升机的蜜蜂落在附近，",
-      "note": "the size of 可直接跟在名词后表示大小相当；这里蜜蜂并没有真的变大。",
+      "id": 16,
+      "startMs": 94140,
+      "endMs": 101380,
+      "en": "A bee the size of a helicopter lands near you, making the ground shake as its hairy carapace vibrates with each wing beat.",
+      "zh": "一只在你眼里大如直升机的蜜蜂落在附近，它那毛茸茸的外壳随着每一次振翅颤动，震得地面仿佛都在摇晃。",
+      "note": "the size of 可直接跟在名词后表示大小相当；这里蜜蜂并没有真的变大。 with each 加名词短语表示同步发生，each 强调每一次动作。",
       "vocabs": [
         {
           "word": "the size of a helicopter",
@@ -380,24 +245,9 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 96000,
-      "endMs": 101000,
-      "en": "making the ground shake as its hairy carapace vibrates with each wing beat.",
-      "zh": "它那毛茸茸的外壳随着每一次振翅颤动，震得地面仿佛都在摇晃。",
-      "note": "with each 加名词短语表示同步发生，each 强调每一次动作。",
-      "vocabs": [
-        {
-          "word": "with each wing beat",
-          "meaning": "每振一次翅膀；随着每次振翅",
-          "example": "The recording captured a soft hum with each wing beat."
-        }
-      ]
-    },
-    {
-      "id": 27,
-      "startMs": 101000,
-      "endMs": 107000,
+      "id": 17,
+      "startMs": 101720,
+      "endMs": 107040,
       "en": "You try to escape, but are barely able to move because the air is so gooey.",
       "zh": "你想逃开，却几乎动弹不得，因为空气仿佛像黏胶一样稠。",
       "note": "barely 表示勉强能做到一点；gooey 的黏稠感是思想实验的类比。",
@@ -410,12 +260,12 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 107000,
-      "endMs": 111000,
-      "en": "Before you clicked the button, air resistance was barely noticeable,",
-      "zh": "按下按钮之前，你几乎感觉不到空气阻力，",
-      "note": "resistance 是对运动的阻碍，不等于空气密度；此处对比的是不同尺度下的感受。",
+      "id": 18,
+      "startMs": 107760,
+      "endMs": 116560,
+      "en": "Before you clicked the button, air resistance was barely noticeable, but as you're now a thousand times smaller, it's as if the air has become a thousand times denser.",
+      "zh": "按下按钮之前，你几乎感觉不到空气阻力，但现在你只有原来大小的千分之一，空气感觉上简直像是稠密了一千倍。",
+      "note": "resistance 是对运动的阻碍，不等于空气密度；此处对比的是不同尺度下的感受。 times smaller 是常见但不够严谨的倍数说法；要明确比例可说 one thousandth as large。 as if 强调感受上的相似；空气本身没有变密，一千倍只是影片的简化类比。",
       "vocabs": [
         {
           "word": "air resistance",
@@ -425,39 +275,9 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 111000,
-      "endMs": 113000,
-      "en": "but as you're now a thousand times smaller,",
-      "zh": "但现在你只有原来大小的千分之一，",
-      "note": "times smaller 是常见但不够严谨的倍数说法；要明确比例可说 one thousandth as large。",
-      "vocabs": [
-        {
-          "word": "a thousand times smaller",
-          "meaning": "缩小为原来的千分之一",
-          "example": "The miniature was described as a thousand times smaller than the original."
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "startMs": 113000,
-      "endMs": 117000,
-      "en": "it's as if the air has become a thousand times denser.",
-      "zh": "空气感觉上简直像是稠密了一千倍。",
-      "note": "as if 强调感受上的相似；空气本身没有变密，一千倍只是影片的简化类比。",
-      "vocabs": [
-        {
-          "word": "as if the air has become",
-          "meaning": "仿佛空气变得……",
-          "example": "By the coast it feels as if the air has become heavier."
-        }
-      ]
-    },
-    {
-      "id": 31,
-      "startMs": 117000,
-      "endMs": 120000,
+      "id": 19,
+      "startMs": 117200,
+      "endMs": 119020,
       "en": "It feels like you're moving through honey.",
       "zh": "感觉就像在蜂蜜里移动。",
       "note": "through 指在某种介质中穿行；蜂蜜只是夸张表达空气阻碍的体感。",
@@ -470,9 +290,9 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 120000,
-      "endMs": 123000,
+      "id": 20,
+      "startMs": 120340,
+      "endMs": 122860,
       "en": "Flying insects like bees use this to their advantage.",
       "zh": "蜜蜂这类会飞的昆虫恰好可以利用这一点。",
       "note": "to one's advantage 表示产生对某人有利的效果；this 回指它们尺度下的空气作用。",
@@ -485,9 +305,9 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 123000,
-      "endMs": 127000,
+      "id": 21,
+      "startMs": 123520,
+      "endMs": 126980,
       "en": "Their wings are not made for gliding, but like paddles that row through the air.",
       "zh": "它们的翅膀不是用来滑翔的，倒像一对桨，在空气中划动。",
       "note": "be made for 后可接动名词说明用途；翅膀比作桨是帮助理解，不是说空气真成了液体。",
@@ -500,12 +320,12 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 127000,
-      "endMs": 131000,
-      "en": "Scaled up to human size, the bee would outrun a Concorde jet,",
-      "zh": "假如按比例放大到人的大小来算，蜜蜂的速度甚至会超过协和式客机。",
-      "note": "过去分词短语表假设；这里比较的是换算出的速度，不是说那么大的蜜蜂真能飞。",
+      "id": 22,
+      "startMs": 127680,
+      "endMs": 134920,
+      "en": "Scaled up to human size, the bee would outrun a Concorde jet, except it couldn't even take off because it would be too heavy for its wings.",
+      "zh": "假如按比例放大到人的大小来算，蜜蜂的速度甚至会超过协和式客机。可它根本起飞不了，因为对那对翅膀来说，身体实在太重了。",
+      "note": "过去分词短语表假设；这里比较的是换算出的速度，不是说那么大的蜜蜂真能飞。 take off 指离地起飞，even 把语气推进到连最起码的一步都做不到。",
       "vocabs": [
         {
           "word": "Scaled up to human size",
@@ -515,24 +335,9 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 131000,
-      "endMs": 135000,
-      "en": "except it couldn't even take off because it would be too heavy for its wings.",
-      "zh": "可它根本起飞不了，因为对那对翅膀来说，身体实在太重了。",
-      "note": "take off 指离地起飞，even 把语气推进到连最起码的一步都做不到。",
-      "vocabs": [
-        {
-          "word": "couldn't even take off",
-          "meaning": "甚至无法起飞",
-          "example": "In the paper-airplane contest, mine couldn't even take off."
-        }
-      ]
-    },
-    {
-      "id": 36,
-      "startMs": 138000,
-      "endMs": 140000,
+      "id": 23,
+      "startMs": 138500,
+      "endMs": 139780,
       "en": "The microscopic realm.",
       "zh": "微观世界。",
       "note": "realm 指某个领域或世界；microscopic 表示小到通常需要放大才能看清。",
@@ -545,12 +350,12 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 140000,
-      "endMs": 144000,
-      "en": "You've entered the microscopic realm and are now less than two micrometers tall,",
-      "zh": "你进入了微观世界，身高已经不到两微米，",
-      "note": "less than 表示不到某个上限；数值加长度单位再加 tall 用来表示高度。",
+      "id": 24,
+      "startMs": 140300,
+      "endMs": 146920,
+      "en": "You've entered the microscopic realm and are now less than two micrometers tall, about the size of an E. coli bacteria.",
+      "zh": "你进入了微观世界，身高已经不到两微米，大约跟一个大肠杆菌细胞一样大。",
+      "note": "less than 表示不到某个上限；数值加长度单位再加 tall 用来表示高度。 about 表示近似，the size of 用于直观对比；这里仅用大肠杆菌来比大小。",
       "vocabs": [
         {
           "word": "less than two micrometers tall",
@@ -560,27 +365,12 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 144000,
-      "endMs": 147000,
-      "en": "about the size of an E. coli bacteria.",
-      "zh": "大约跟一个大肠杆菌细胞一样大。",
-      "note": "about 表示近似，the size of 用于直观对比；这里仅用大肠杆菌来比大小。",
-      "vocabs": [
-        {
-          "word": "about the size of",
-          "meaning": "和……差不多大",
-          "example": "The stone was about the size of a button."
-        }
-      ]
-    },
-    {
-      "id": 39,
-      "startMs": 147000,
-      "endMs": 149000,
-      "en": "From your new tiny perspective,",
-      "zh": "从你现在这个微小的视角看，",
-      "note": "from 加 perspective 用来标明观察角度；tiny 实际上形容视角变化源于观察者变小。",
+      "id": 25,
+      "startMs": 147980,
+      "endMs": 152960,
+      "en": "From your new tiny perspective, the park you started in is now a million kilometers wide to you.",
+      "zh": "从你现在这个微小的视角看，你出发的那个公园，现在感觉足有一百万公里宽。",
+      "note": "from 加 perspective 用来标明观察角度；tiny 实际上形容视角变化源于观察者变小。 wide 放在长度单位之后；to you 限定这是按新尺度换算的体感，公园没真的扩大。",
       "vocabs": [
         {
           "word": "From your new tiny perspective",
@@ -590,27 +380,12 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 149000,
-      "endMs": 153000,
-      "en": "the park you started in is now a million kilometers wide to you.",
-      "zh": "你出发的那个公园，现在感觉足有一百万公里宽。",
-      "note": "wide 放在长度单位之后；to you 限定这是按新尺度换算的体感，公园没真的扩大。",
-      "vocabs": [
-        {
-          "word": "a million kilometers wide",
-          "meaning": "一百万公里宽",
-          "example": "In the comic, the imaginary sea is a million kilometers wide."
-        }
-      ]
-    },
-    {
-      "id": 41,
-      "startMs": 153000,
-      "endMs": 155000,
-      "en": "If you walked non-stop,",
-      "zh": "如果你一刻不停地走，",
-      "note": "过去式 walked 表示设想而非回忆；non-stop 指中途不停顿，结果接在下一条。",
+      "id": 26,
+      "startMs": 153620,
+      "endMs": 157180,
+      "en": "If you walked non-stop, it would take some 25 years to cross it.",
+      "zh": "如果你一刻不停地走，走到另一边大约得花 25 年。",
+      "note": "过去式 walked 表示设想而非回忆；non-stop 指中途不停顿，结果接在下一条。 some 放在数字前表示“大约”，不是“一些年份”；数字是影片换算尺度后的情境示意。",
       "vocabs": [
         {
           "word": "If you walked non-stop",
@@ -620,24 +395,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 155000,
-      "endMs": 157399,
-      "en": "it would take some 25 years to cross it.",
-      "zh": "走到另一边大约得花 25 年。",
-      "note": "some 放在数字前表示“大约”，不是“一些年份”；数字是影片换算尺度后的情境示意。",
-      "vocabs": [
-        {
-          "word": "some 25 years",
-          "meaning": "大约 25 年",
-          "example": "The library opened some 25 years ago."
-        }
-      ]
-    },
-    {
-      "id": 43,
-      "startMs": 158000,
-      "endMs": 162400,
+      "id": 27,
+      "startMs": 157700,
+      "endMs": 162220,
       "en": "It's hard to grasp just how huge the microscopic world is to its tiny inhabitants.",
       "zh": "很难想象，对那些微小的居民来说，微观世界有多么辽阔。",
       "note": "grasp 此处不是手上抓住，而是脑中理解；just how huge 特别强调范围之大。",
@@ -650,12 +410,12 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 163000,
-      "endMs": 165200,
-      "en": "The giant bee that was close a moment ago",
-      "zh": "刚才还在近处的那只巨型蜜蜂，",
-      "note": "ago 以说话时刻为起点向过去数；句子的谓语 is 接在下一条。",
+      "id": 28,
+      "startMs": 162680,
+      "endMs": 171540,
+      "en": "The giant bee that was close a moment ago is now the size of Mount Everest, towering high into the sky, but alive, humming and vibrating.",
+      "zh": "刚才还在近处的那只巨型蜜蜂，现在仿佛有珠穆朗玛峰那么大，高耸入云。可它还是活的，嗡嗡作响，身体也在振动。",
+      "note": "ago 以说话时刻为起点向过去数；句子的谓语 is 接在下一条。 tower 在此用作动词，“耸立”；珠穆朗玛峰是换视角后的相对观感，不是蜜蜂实际变大。 humming 着重声音，vibrating 着重来回运动；两者并列，使画面同时有声有动。",
       "vocabs": [
         {
           "word": "a moment ago",
@@ -665,39 +425,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 165200,
-      "endMs": 168800,
-      "en": "is now the size of Mount Everest, towering high into the sky,",
-      "zh": "现在仿佛有珠穆朗玛峰那么大，高耸入云。",
-      "note": "tower 在此用作动词，“耸立”；珠穆朗玛峰是换视角后的相对观感，不是蜜蜂实际变大。",
-      "vocabs": [
-        {
-          "word": "towering high into the sky",
-          "meaning": "高高耸入天空",
-          "example": "The mural shows a tree towering high into the sky."
-        }
-      ]
-    },
-    {
-      "id": 46,
-      "startMs": 169000,
-      "endMs": 171800,
-      "en": "but alive, humming and vibrating.",
-      "zh": "可它还是活的，嗡嗡作响，身体也在振动。",
-      "note": "humming 着重声音，vibrating 着重来回运动；两者并列，使画面同时有声有动。",
-      "vocabs": [
-        {
-          "word": "humming and vibrating",
-          "meaning": "嗡嗡响并振动",
-          "example": "The old fan started humming and vibrating when we switched it on."
-        }
-      ]
-    },
-    {
-      "id": 47,
-      "startMs": 172600,
-      "endMs": 175199,
+      "id": 29,
+      "startMs": 172380,
+      "endMs": 175100,
       "en": "The air here feels almost solid to you.",
       "zh": "在这个尺度上，空气在你感觉中几乎像固体。",
       "note": "feel 加形容词表达主观体感；almost 表示“近乎”，不等于空气真的转变成固体。",
@@ -710,12 +440,12 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 175400,
-      "endMs": 178000,
-      "en": "On the human scale it would be as viscous as lava,",
-      "zh": "换算到人的尺度，空气就仿佛熔岩一样黏稠，",
-      "note": "as 加形容词原级再加 as 构成同级比较；熔岩是形容小尺度下空气阻力的体感，不是说空气实际黏度提高。",
+      "id": 30,
+      "startMs": 175500,
+      "endMs": 179900,
+      "en": "On the human scale it would be as viscous as lava, extremely hard to push through.",
+      "zh": "换算到人的尺度，空气就仿佛熔岩一样黏稠，想从中挤过去都异常费力。",
+      "note": "as 加形容词原级再加 as 构成同级比较；熔岩是形容小尺度下空气阻力的体感，不是说空气实际黏度提高。 through 强调从内部穿过；在此承接上一条的黏稠感比喻。",
       "vocabs": [
         {
           "word": "as viscous as",
@@ -725,23 +455,8 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 178199,
-      "endMs": 180000,
-      "en": "extremely hard to push through.",
-      "zh": "想从中挤过去都异常费力。",
-      "note": "through 强调从内部穿过；在此承接上一条的黏稠感比喻。",
-      "vocabs": [
-        {
-          "word": "push through",
-          "meaning": "挤过去；费力通过",
-          "example": "We had to push through a crowd to reach the exit."
-        }
-      ]
-    },
-    {
-      "id": 50,
-      "startMs": 181000,
+      "id": 31,
+      "startMs": 180760,
       "endMs": 184800,
       "en": "The blade of grass now expands so far you can't see its edges.",
       "zh": "眼前这片草叶宽广得已经看不到边缘。",
@@ -755,9 +470,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 185000,
-      "endMs": 187799,
+      "id": 32,
+      "startMs": 185180,
+      "endMs": 187840,
       "en": "Stretching as wide as Paris would to a regular-sized human.",
       "zh": "就像一个正常体形的人面前铺开了整座巴黎。",
       "note": "regular-sized 是复合形容词，表示通常的大小；前面的 Paris 是让人直观体会尺寸差异的参照。",
@@ -770,12 +485,12 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 188600,
-      "endMs": 191000,
-      "en": "You see valleys that look like dried-up riverbeds,",
-      "zh": "你看到山谷，像是干涸的河床；",
-      "note": "dried-up 加连字符后在名词之前作形容词；look like 表明这里是在作视觉类比。",
+      "id": 33,
+      "startMs": 188560,
+      "endMs": 195740,
+      "en": "You see valleys that look like dried-up riverbeds, dead patches like deserts, and giant craters left behind by voracious aphids.",
+      "zh": "你看到山谷，像是干涸的河床；也看到一片片毫无生气的区域，像沙漠；还有贪吃的蚜虫留下的巨大坑洞。",
+      "note": "dried-up 加连字符后在名词之前作形容词；look like 表明这里是在作视觉类比。 patch 指相对周围容易辨认的一小片或一块；dead 描述这一片的外观，未必是整片草叶都死了。 过去分词短语作后置定语，修饰 craters；giant 和“坑洞”都从影片的缩小视角出发。",
       "vocabs": [
         {
           "word": "dried-up riverbeds",
@@ -785,39 +500,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 191200,
-      "endMs": 192600,
-      "en": "dead patches like deserts,",
-      "zh": "也看到一片片毫无生气的区域，像沙漠；",
-      "note": "patch 指相对周围容易辨认的一小片或一块；dead 描述这一片的外观，未必是整片草叶都死了。",
-      "vocabs": [
-        {
-          "word": "dead patches",
-          "meaning": "失去生气的斑块；枯斑",
-          "example": "The groundskeeper noticed dead patches in the lawn after the dry summer."
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "startMs": 192799,
-      "endMs": 195799,
-      "en": "and giant craters left behind by voracious aphids.",
-      "zh": "还有贪吃的蚜虫留下的巨大坑洞。",
-      "note": "过去分词短语作后置定语，修饰 craters；giant 和“坑洞”都从影片的缩小视角出发。",
-      "vocabs": [
-        {
-          "word": "left behind by",
-          "meaning": "由……留下的",
-          "example": "The chalk marks were left behind by the children after the fair."
-        }
-      ]
-    },
-    {
-      "id": 55,
-      "startMs": 196399,
-      "endMs": 198600,
+      "id": 34,
+      "startMs": 196240,
+      "endMs": 198540,
       "en": "But if you look closely, this is not terrain.",
       "zh": "可仔细一看，这并不是什么地形。",
       "note": "closely 在 look 后表示观察得仔细，并非必须靠得很近；下一句揭示这些结构是什么。",
@@ -830,12 +515,12 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 199000,
-      "endMs": 201200,
-      "en": "These are rows of individual cells,",
-      "zh": "那是一排排单独的细胞，",
-      "note": "row 指排成一线的一组东西；individual 强调每个结构单元是一个独立的细胞。",
+      "id": 35,
+      "startMs": 199140,
+      "endMs": 205220,
+      "en": "These are rows of individual cells, each the size of a house with hard exteriors like glass shells.",
+      "zh": "那是一排排单独的细胞，每个看上去都有房子那么大，外层坚硬，像玻璃壳。",
+      "note": "row 指排成一线的一组东西；individual 强调每个结构单元是一个独立的细胞。 exterior 着重外部或外层；玻璃壳比喻植物细胞壁的支撑作用和外观，不表示由玻璃构成。",
       "vocabs": [
         {
           "word": "rows of",
@@ -845,27 +530,12 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 201399,
-      "endMs": 205200,
-      "en": "each the size of a house with hard exteriors like glass shells.",
-      "zh": "每个看上去都有房子那么大，外层坚硬，像玻璃壳。",
-      "note": "exterior 着重外部或外层；玻璃壳比喻植物细胞壁的支撑作用和外观，不表示由玻璃构成。",
-      "vocabs": [
-        {
-          "word": "hard exteriors",
-          "meaning": "坚硬的外层",
-          "example": "The cases have hard exteriors and soft linings."
-        }
-      ]
-    },
-    {
-      "id": 58,
-      "startMs": 206000,
-      "endMs": 209000,
-      "en": "Every few cells there are huge openings called stomata,",
-      "zh": "每隔几个细胞，就能看到一个巨大的开口，叫作气孔，",
-      "note": "called stomata 是后置分词短语，相当于 that are called stomata；stomata 是 stoma 的复数。",
+      "id": 36,
+      "startMs": 206100,
+      "endMs": 212500,
+      "en": "Every few cells there are huge openings called stomata, like mouths sucking in air and blowing out oxygen.",
+      "zh": "每隔几个细胞，就能看到一个巨大的开口，叫作气孔，像一张张嘴，吸进空气，又放出氧气。",
+      "note": "called stomata 是后置分词短语，相当于 that are called stomata；stomata 是 stoma 的复数。 原片把气孔比成嘴来表现气体交换；气体通过气孔进出，并不是植物真的主动吸气、吹气。",
       "vocabs": [
         {
           "word": "openings called stomata",
@@ -875,24 +545,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 209200,
-      "endMs": 212400,
-      "en": "like mouths sucking in air and blowing out oxygen.",
-      "zh": "像一张张嘴，吸进空气，又放出氧气。",
-      "note": "原片把气孔比成嘴来表现气体交换；气体通过气孔进出，并不是植物真的主动吸气、吹气。",
-      "vocabs": [
-        {
-          "word": "blowing out oxygen",
-          "meaning": "放出氧气；呼出氧气",
-          "example": "The picture book describes the tree as “blowing out oxygen,” a playful metaphor."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 212399,
-      "endMs": 215399,
+      "id": 37,
+      "startMs": 213160,
+      "endMs": 215720,
       "en": "Suddenly, the gigantic bee begins to move.",
       "zh": "突然，那只巨大的蜜蜂动了起来。",
       "note": "begin to do 表示动作开始，和 begin doing 在这种用法下通常都可以。",
@@ -905,12 +560,12 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 216399,
-      "endMs": 219400,
-      "en": "A construct made of rigid pieces that slide against each other,",
-      "zh": "它的身体像由硬质部件拼成的构造，各部分可以彼此滑动，",
-      "note": "against 在此强调有接触；which 的作用由 that 承担，that 后的从句修饰 pieces，而非整个构造。",
+      "id": 38,
+      "startMs": 216560,
+      "endMs": 221180,
+      "en": "A construct made of rigid pieces that slide against each other, like a suit of armour.",
+      "zh": "它的身体像由硬质部件拼成的构造，各部分可以彼此滑动，就像一整套铠甲。",
+      "note": "against 在此强调有接触；which 的作用由 that 承担，that 后的从句修饰 pieces，而非整个构造。 a suit of 用于一整套能够配合穿戴的装备；armour 是英式拼写，美式为 armor。",
       "vocabs": [
         {
           "word": "slide against each other",
@@ -920,27 +575,12 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 219599,
-      "endMs": 221400,
-      "en": "like a suit of armour.",
-      "zh": "就像一整套铠甲。",
-      "note": "a suit of 用于一整套能够配合穿戴的装备；armour 是英式拼写，美式为 armor。",
-      "vocabs": [
-        {
-          "word": "a suit of armour",
-          "meaning": "一套铠甲",
-          "example": "The museum displays a suit of armour near the main staircase."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 221599,
-      "endMs": 224400,
-      "en": "It takes off to escape a drop of water the size of an asteroid",
-      "zh": "它飞起来躲避一滴看上去有小行星那么大的水，",
-      "note": "take off 在动物或飞行器的语境中指离开地面；小行星大小是相对感受。",
+      "id": 39,
+      "startMs": 221420,
+      "endMs": 229980,
+      "en": "It takes off to escape a drop of water the size of an asteroid that fell from another blade of grass and is now rushing at you at breathtaking speeds.",
+      "zh": "它飞起来躲避一滴看上去有小行星那么大的水，那滴水从另一片草叶落下，正以惊人的速度向你扑来。",
+      "note": "take off 在动物或飞行器的语境中指离开地面；小行星大小是相对感受。 blade 在 grass 的语境中是狭长叶片，不是刀刃；本条的 that 回指上一条的水滴。 at 加速度或速度描述是常见搭配；breathtaking 强调在这个缩小视角下的惊人观感。",
       "vocabs": [
         {
           "word": "takes off",
@@ -950,42 +590,12 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 224599,
-      "endMs": 226400,
-      "en": "that fell from another blade of grass",
-      "zh": "那滴水从另一片草叶落下，",
-      "note": "blade 在 grass 的语境中是狭长叶片，不是刀刃；本条的 that 回指上一条的水滴。",
-      "vocabs": [
-        {
-          "word": "another blade of grass",
-          "meaning": "另一片草叶",
-          "example": "A tiny beetle rested on another blade of grass."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 226599,
-      "endMs": 229400,
-      "en": "and is now rushing at you at breathtaking speeds.",
-      "zh": "正以惊人的速度向你扑来。",
-      "note": "at 加速度或速度描述是常见搭配；breathtaking 强调在这个缩小视角下的惊人观感。",
-      "vocabs": [
-        {
-          "word": "at breathtaking speeds",
-          "meaning": "以惊人的速度",
-          "example": "Clouds raced over the ridge at breathtaking speeds."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 230400,
-      "endMs": 233400,
-      "en": "You brace for impact, but instead of feeling a strong punch,",
-      "zh": "你做好被撞的准备，可并没有感到一记重击，",
-      "note": "brace for 表示提前做好身体或心理准备；这里的重击是观察者的预期，下一条才给出结果。",
+      "id": 40,
+      "startMs": 230420,
+      "endMs": 235840,
+      "en": "You brace for impact, but instead of feeling a strong punch, you just get sucked in.",
+      "zh": "你做好被撞的准备，可并没有感到一记重击，而是一下就被裹进了水滴里。",
+      "note": "brace for 表示提前做好身体或心理准备；这里的重击是观察者的预期，下一条才给出结果。 get 加过去分词构成口语被动；这里描绘进入水滴的体感，不是说水滴在主动吸气。",
       "vocabs": [
         {
           "word": "brace for impact",
@@ -995,27 +605,12 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 233599,
-      "endMs": 235400,
-      "en": "you just get sucked in.",
-      "zh": "而是一下就被裹进了水滴里。",
-      "note": "get 加过去分词构成口语被动；这里描绘进入水滴的体感，不是说水滴在主动吸气。",
-      "vocabs": [
-        {
-          "word": "get sucked in",
-          "meaning": "被吸进去；被卷入",
-          "example": "Loose threads can get sucked in when the vacuum is switched on."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 235599,
-      "endMs": 238400,
-      "en": "You try to swim, but the water feels thick and sticky",
-      "zh": "你试着游动，可水感觉又稠又黏，",
-      "note": "这里的 thick 是“黏稠”，不是厚度大；feels 强调缩小后的运动体感，水本身没有变成别的液体。",
+      "id": 41,
+      "startMs": 236400,
+      "endMs": 240880,
+      "en": "You try to swim, but the water feels thick and sticky and holds onto your limbs like glue.",
+      "zh": "你试着游动，可水感觉又稠又黏，还像胶水一样黏住你的手脚。",
+      "note": "这里的 thick 是“黏稠”，不是厚度大；feels 强调缩小后的运动体感，水本身没有变成别的液体。 hold onto 表示紧抓不放；像胶水是用来形容微观尺度感受到的流体阻力，不是水真的变成胶。",
       "vocabs": [
         {
           "word": "thick and sticky",
@@ -1025,27 +620,12 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 238599,
-      "endMs": 240400,
-      "en": "and holds onto your limbs like glue.",
-      "zh": "还像胶水一样黏住你的手脚。",
-      "note": "hold onto 表示紧抓不放；像胶水是用来形容微观尺度感受到的流体阻力，不是水真的变成胶。",
-      "vocabs": [
-        {
-          "word": "holds onto your limbs",
-          "meaning": "黏住你的四肢",
-          "example": "In the fable, the climbing plant holds onto your limbs like an extra pair of hands."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 241400,
-      "endMs": 243400,
-      "en": "Air molecules are free spirits,",
-      "zh": "空气分子像一群不受拘束的家伙，",
-      "note": "free spirit 通常指不受拘束的人；这里把分子的运动拟人化。",
+      "id": 42,
+      "startMs": 242360,
+      "endMs": 248300,
+      "en": "Air molecules are free spirits, while water molecules act more like social creatures that group together whenever possible.",
+      "zh": "空气分子像一群不受拘束的家伙，而水分子更像爱群聚的生物，一有机会就聚在一起。",
+      "note": "free spirit 通常指不受拘束的人；这里把分子的运动拟人化。 act like 表示在行为上类似，more 加强与上一条的对比；水分子当然没有社交意愿。 group 可作动词，together 强调聚成一团；whenever possible 是「一有可能就」。",
       "vocabs": [
         {
           "word": "free spirits",
@@ -1055,42 +635,12 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 243600,
-      "endMs": 246400,
-      "en": "while water molecules act more like social creatures",
-      "zh": "而水分子更像爱群聚的生物，",
-      "note": "act like 表示在行为上类似，more 加强与上一条的对比；水分子当然没有社交意愿。",
-      "vocabs": [
-        {
-          "word": "act more like",
-          "meaning": "表现得更像……",
-          "example": "These little lamps act more like lanterns than spotlights."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 246600,
-      "endMs": 248400,
-      "en": "that group together whenever possible.",
-      "zh": "一有机会就聚在一起。",
-      "note": "group 可作动词，together 强调聚成一团；whenever possible 是「一有可能就」。",
-      "vocabs": [
-        {
-          "word": "group together",
-          "meaning": "聚在一起",
-          "example": "The chairs group together easily when we need a larger table."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 248600,
-      "endMs": 250400,
-      "en": "They pull on each other and create",
-      "zh": "它们彼此牵引，形成",
-      "note": "pull on 强调给某物施加拉力；each other 表示动作相互，下一条补上 create 的宾语。",
+      "id": 43,
+      "startMs": 248980,
+      "endMs": 253420,
+      "en": "They pull on each other and create a relatively strong cohesive force that traps you.",
+      "zh": "它们彼此牵引，形成相对较强的内聚作用，让你像被困住一样。",
+      "note": "pull on 强调给某物施加拉力；each other 表示动作相互，下一条补上 create 的宾语。 cohesive 指使同一种材料聚在一起；画面里的「困住」是尺度化比喻，不代表水形成了固定陷阱。",
       "vocabs": [
         {
           "word": "pull on each other",
@@ -1100,27 +650,12 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 250600,
-      "endMs": 253400,
-      "en": "a relatively strong cohesive force that traps you.",
-      "zh": "相对较强的内聚作用，让你像被困住一样。",
-      "note": "cohesive 指使同一种材料聚在一起；画面里的「困住」是尺度化比喻，不代表水形成了固定陷阱。",
-      "vocabs": [
-        {
-          "word": "a relatively strong cohesive force",
-          "meaning": "一种相对较强的内聚力",
-          "example": "The guide describes a relatively strong cohesive force between droplets."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 253600,
-      "endMs": 255400,
-      "en": "You can't help it, but you're still moving,",
-      "zh": "你没法控制，却还在移动，",
-      "note": "still 表示 despite 前面的处境，动作仍然持续；原句将随机运动写成缩小后的亲身感受。",
+      "id": 44,
+      "startMs": 254060,
+      "endMs": 260340,
+      "en": "You can't help it, but you're still moving, tumbling in all directions, helplessly dragged along by an invisible current.",
+      "zh": "你没法控制，却还在移动，朝各个方向翻滚，无助地被一股看不见的“暗流”带着走。",
+      "note": "still 表示 despite 前面的处境，动作仍然持续；原句将随机运动写成缩小后的亲身感受。 tumbling 描述伴随移动的状态；all directions 突出没有稳定方向，呼应布朗运动的随机性。 current 在这里借用“水流”形象；不意味着布朗运动需要实际定向水流。",
       "vocabs": [
         {
           "word": "you're still moving",
@@ -1130,42 +665,12 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 255600,
-      "endMs": 257400,
-      "en": "tumbling in all directions,",
-      "zh": "朝各个方向翻滚，",
-      "note": "tumbling 描述伴随移动的状态；all directions 突出没有稳定方向，呼应布朗运动的随机性。",
-      "vocabs": [
-        {
-          "word": "tumbling in all directions",
-          "meaning": "向各个方向翻滚",
-          "example": "The wind sent the autumn leaves tumbling in all directions."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 257600,
-      "endMs": 260400,
-      "en": "helplessly dragged along by an invisible current.",
-      "zh": "无助地被一股看不见的“暗流”带着走。",
-      "note": "current 在这里借用“水流”形象；不意味着布朗运动需要实际定向水流。",
-      "vocabs": [
-        {
-          "word": "an invisible current",
-          "meaning": "一股看不见的流动",
-          "example": "The loose threads moved as if caught in an invisible current."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 260600,
-      "endMs": 262400,
-      "en": "Floating in this miniature lake",
-      "zh": "在这片微缩湖泊里漂浮着的，",
-      "note": "miniature 表示按小尺度呈现；句首 Floating... are 倒装，真正主语接下一条。",
+      "id": 45,
+      "startMs": 260980,
+      "endMs": 264960,
+      "en": "Floating in this miniature lake are tens of thousands of microorganisms.",
+      "zh": "在这片微缩湖泊里漂浮着的，是数以万计的微生物。",
+      "note": "miniature 表示按小尺度呈现；句首 Floating... are 倒装，真正主语接下一条。 tens of thousands 是大致量级；这里是片中微缩场景的数量描述，不是固定采样结果。",
       "vocabs": [
         {
           "word": "this miniature lake",
@@ -1175,24 +680,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 262600,
-      "endMs": 264400,
-      "en": "are tens of thousands of microorganisms.",
-      "zh": "是数以万计的微生物。",
-      "note": "tens of thousands 是大致量级；这里是片中微缩场景的数量描述，不是固定采样结果。",
-      "vocabs": [
-        {
-          "word": "tens of thousands",
-          "meaning": "数以万计",
-          "example": "Tens of thousands of tiles make up the station's mosaic."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 264600,
-      "endMs": 266400,
+      "id": 46,
+      "startMs": 265640,
+      "endMs": 266840,
       "en": "They take on many forms.",
       "zh": "它们形态各异。",
       "note": "take on 可指呈现某种样貌；并不是说每个个体会变成文中列举的所有形状。",
@@ -1205,12 +695,12 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 266600,
-      "endMs": 268400,
-      "en": "Viruses the size of tennis balls",
-      "zh": "按这个缩小后的视角，有的病毒相当于网球大小，",
-      "note": "the size of 后接用作大小参照的事物；网球大小是相对于缩小的观察者，不是病毒实际大小。",
+      "id": 47,
+      "startMs": 267100,
+      "endMs": 269960,
+      "en": "Viruses the size of tennis balls float around you aimlessly.",
+      "zh": "按这个缩小后的视角，有的病毒相当于网球大小，在你周围漫无方向地漂着。",
+      "note": "the size of 后接用作大小参照的事物；网球大小是相对于缩小的观察者，不是病毒实际大小。 aimlessly 表示看不出固定方向或目的，不是说病毒会有意识地选择方向。",
       "vocabs": [
         {
           "word": "the size of tennis balls",
@@ -1220,27 +710,12 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 268400,
-      "endMs": 269400,
-      "en": "float around you aimlessly.",
-      "zh": "在你周围漫无方向地漂着。",
-      "note": "aimlessly 表示看不出固定方向或目的，不是说病毒会有意识地选择方向。",
-      "vocabs": [
-        {
-          "word": "float around you aimlessly",
-          "meaning": "在你周围漫无方向地漂浮",
-          "example": "In the dream, little paper houses float around you aimlessly."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 269600,
-      "endMs": 272400,
-      "en": "Others, like Euglena oxyuris cells,",
-      "zh": "另一些更大的微生物，比如 Euglena oxyuris 眼虫的细胞，",
-      "note": "物种学名由属名 Euglena 和种加词 oxyuris 组成，用学名修饰 cells；前一句谈的病毒并不是眼虫。",
+      "id": 48,
+      "startMs": 270420,
+      "endMs": 273980,
+      "en": "Others, like Euglena oxyuris cells, pass you like freight trains.",
+      "zh": "另一些更大的微生物，比如 Euglena oxyuris 眼虫的细胞，像货运列车一样从你身边经过。",
+      "note": "物种学名由属名 Euglena 和种加词 oxyuris 组成，用学名修饰 cells；前一句谈的病毒并不是眼虫。 freight 指运输的货物，freight train 是货运列车；此处强调主观感受到的尺度反差。",
       "vocabs": [
         {
           "word": "Euglena oxyuris cells",
@@ -1250,27 +725,12 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 272600,
-      "endMs": 274400,
-      "en": "pass you like freight trains.",
-      "zh": "像货运列车一样从你身边经过。",
-      "note": "freight 指运输的货物，freight train 是货运列车；此处强调主观感受到的尺度反差。",
-      "vocabs": [
-        {
-          "word": "like freight trains",
-          "meaning": "像货运列车一样",
-          "example": "In the miniature film, the wind-up toys rumble past like freight trains."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 274600,
-      "endMs": 277400,
-      "en": "But most look like oily jellyfish the size of a car,",
-      "zh": "但大多数看起来像汽车那么大、油亮亮的水母，",
-      "note": "短语在这里后置修饰 jellyfish；依然是画面里的相对尺度，而不是微生物的实际尺寸。",
+      "id": 49,
+      "startMs": 274400,
+      "endMs": 281320,
+      "en": "But most look like oily jellyfish the size of a car, sporting long tentacles that act like supercharged propellers.",
+      "zh": "但大多数看起来像汽车那么大、油亮亮的水母，还伸着长长的“触须”，像劲道十足的螺旋桨。",
+      "note": "短语在这里后置修饰 jellyfish；依然是画面里的相对尺度，而不是微生物的实际尺寸。 that 引导从句修饰 tentacles；触须和螺旋桨是便于想象的比喻，不等于所有附属结构都是触手。",
       "vocabs": [
         {
           "word": "the size of a car",
@@ -1280,27 +740,12 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 277600,
-      "endMs": 281400,
-      "en": "sporting long tentacles that act like supercharged propellers.",
-      "zh": "还伸着长长的“触须”，像劲道十足的螺旋桨。",
-      "note": "that 引导从句修饰 tentacles；触须和螺旋桨是便于想象的比喻，不等于所有附属结构都是触手。",
-      "vocabs": [
-        {
-          "word": "act like supercharged propellers",
-          "meaning": "像动力十足的螺旋桨那样工作",
-          "example": "In the cartoon, the spinning leaves act like supercharged propellers."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 281600,
-      "endMs": 284400,
-      "en": "Despite the water holding onto them like glue,",
-      "zh": "虽说水像胶一样黏着它们，",
-      "note": "despite 后接名词或动名词结构表示让步；like glue 在本段仍是黏滞阻力的比喻。",
+      "id": 50,
+      "startMs": 282120,
+      "endMs": 290220,
+      "en": "Despite the water holding onto them like glue, some move hundreds of body lengths per second, equivalent to a person shoveling through mud",
+      "zh": "虽说水像胶一样黏着它们，有些每秒仍能移动相当于自身长度几百倍的距离，按体长比例换算，就像一个人在泥里奋力穿行，",
+      "note": "despite 后接名词或动名词结构表示让步；like glue 在本段仍是黏滞阻力的比喻。 body length 用个体长度作单位，便于对比不同体型的速度，并不意味着都以同一绝对速度移动。 equivalent to 引出按某种规则比较的对象；本句比的是相对体长的速度，而不是实际运动条件完全相同。",
       "vocabs": [
         {
           "word": "holding onto them like glue",
@@ -1310,39 +755,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 284599,
-      "endMs": 287400,
-      "en": "some move hundreds of body lengths per second,",
-      "zh": "有些每秒仍能移动相当于自身长度几百倍的距离，",
-      "note": "body length 用个体长度作单位，便于对比不同体型的速度，并不意味着都以同一绝对速度移动。",
-      "vocabs": [
-        {
-          "word": "body lengths per second",
-          "meaning": "每秒移动的体长数",
-          "example": "The diagram compares the two animals in body lengths per second."
-        }
-      ]
-    },
-    {
-      "id": 89,
-      "startMs": 287599,
-      "endMs": 290400,
-      "en": "equivalent to a person shoveling through mud",
-      "zh": "按体长比例换算，就像一个人在泥里奋力穿行，",
-      "note": "equivalent to 引出按某种规则比较的对象；本句比的是相对体长的速度，而不是实际运动条件完全相同。",
-      "vocabs": [
-        {
-          "word": "equivalent to",
-          "meaning": "相当于；等效于",
-          "example": "The longer walk is equivalent to two laps around the park."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 290599,
-      "endMs": 292400,
+      "id": 51,
+      "startMs": 290220,
+      "endMs": 292340,
       "en": "at over 600 kilometres an hour.",
       "zh": "速度还超过每小时 600 千米。",
       "note": "at 引出速度；an hour 表示每小时，此处是影片按体长比例做的换算。",
@@ -1355,12 +770,12 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 292599,
-      "endMs": 296400,
-      "en": "However, bacteria weigh so little and water is so viscous",
-      "zh": "不过，细菌质量很小，而在这样的尺度上，水的黏滞阻力相对很强，",
-      "note": "so…that 跨条引出结果；这里不是说缩小观察会使水的黏度本身突然提高。",
+      "id": 52,
+      "startMs": 293260,
+      "endMs": 298900,
+      "en": "However, bacteria weigh so little and water is so viscous that they basically have no inertia.",
+      "zh": "不过，细菌质量很小，而在这样的尺度上，水的黏滞阻力相对很强，所以惯性的影响几乎可以忽略。",
+      "note": "so…that 跨条引出结果；这里不是说缩小观察会使水的黏度本身突然提高。 basically 在这里是近似说法；原句不是断言细菌真正没有质量或惯性。",
       "vocabs": [
         {
           "word": "water is so viscous",
@@ -1370,24 +785,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 296400,
-      "endMs": 298400,
-      "en": "that they basically have no inertia.",
-      "zh": "所以惯性的影响几乎可以忽略。",
-      "note": "basically 在这里是近似说法；原句不是断言细菌真正没有质量或惯性。",
-      "vocabs": [
-        {
-          "word": "basically have no inertia",
-          "meaning": "惯性的影响小到几乎可忽略",
-          "example": "In this simplified drawing, the smallest particles basically have no inertia for the purposes of the model."
-        }
-      ]
-    },
-    {
-      "id": 93,
-      "startMs": 298599,
-      "endMs": 300400,
+      "id": 53,
+      "startMs": 299320,
+      "endMs": 300840,
       "en": "There is no gliding on this scale.",
       "zh": "在这个尺度上，几乎不会靠惯性继续滑行。",
       "note": "on this scale 指当前的尺寸范围；gliding 这里指不再推进后仍顺势滑动。",
@@ -1400,9 +800,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 300599,
-      "endMs": 304400,
+      "id": 54,
+      "startMs": 301620,
+      "endMs": 305140,
       "en": "The result is a weird jerky motion that's hard to keep track of.",
       "zh": "结果就是这种奇怪的、忽顿忽跳的运动，很难跟得上。",
       "note": "keep track of 表示持续掌握变化；jerky 指动作不均匀、忽快忽停。",
@@ -1415,12 +815,12 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 304599,
-      "endMs": 307400,
-      "en": "Maybe we can learn more about this strange motion",
-      "zh": "也许要弄清这种奇怪运动的更多细节，",
-      "note": "learn more about 后接想进一步认识的话题；这里接下一条的条件。",
+      "id": 55,
+      "startMs": 305840,
+      "endMs": 309620,
+      "en": "Maybe we can learn more about this strange motion if we go even deeper.",
+      "zh": "也许要弄清这种奇怪运动的更多细节，我们还得再往微观深处看看。",
+      "note": "learn more about 后接想进一步认识的话题；这里接下一条的条件。 even 加强比较级 deeper；此处指缩小观察尺度，不一定是实际潜得更深。",
       "vocabs": [
         {
           "word": "learn more about",
@@ -1430,24 +830,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 307599,
-      "endMs": 309400,
-      "en": "if we go even deeper.",
-      "zh": "我们还得再往微观深处看看。",
-      "note": "even 加强比较级 deeper；此处指缩小观察尺度，不一定是实际潜得更深。",
-      "vocabs": [
-        {
-          "word": "go even deeper",
-          "meaning": "再往更深处探究",
-          "example": "We need to go even deeper into the archive to answer that question."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 310000,
-      "endMs": 312000,
+      "id": 56,
+      "startMs": 310260,
+      "endMs": 311780,
       "en": "The Molecule Realm.",
       "zh": "分子的世界。",
       "note": "realm 指一个领域或世界；这里用作章节标题。",
@@ -1460,9 +845,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 312000,
-      "endMs": 316000,
+      "id": 57,
+      "startMs": 312380,
+      "endMs": 316500,
       "en": "You've become the size of a molecule, just under 2 nanometers wide.",
       "zh": "你现在缩到了一个分子的大小，宽度略不到两纳米。",
       "note": "just under 表示稍低于；两纳米是影片给这个虚构视角设定的尺寸，并非所有分子都一样大。",
@@ -1475,9 +860,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 316000,
-      "endMs": 322000,
+      "id": 58,
+      "startMs": 316500,
+      "endMs": 322080,
       "en": "At your new tiny scale, the droplet now seems as big as the moon to a regular human.",
       "zh": "缩到这么小之后，那滴水看起来就像月球对普通人那么大。",
       "note": "比较的是不同尺度下看到的相对大小，不是水滴真实变大。",
@@ -1490,12 +875,12 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 322000,
-      "endMs": 327000,
-      "en": "The blade of grass it rests on could reach from the tip of Alaska to the end of Australia,",
-      "zh": "水滴停着的那片草叶，看上去仿佛能从阿拉斯加一端延伸到澳大利亚的另一端，",
-      "note": "from A to B 表示跨度；这里仍按缩小后的观察尺度作类比。",
+      "id": 59,
+      "startMs": 322480,
+      "endMs": 330360,
+      "en": "The blade of grass it rests on could reach from the tip of Alaska to the end of Australia, and the park is now almost the size of the solar system.",
+      "zh": "水滴停着的那片草叶，看上去仿佛能从阿拉斯加一端延伸到澳大利亚的另一端，整个公园则几乎像太阳系一样大。",
+      "note": "from A to B 表示跨度；这里仍按缩小后的观察尺度作类比。 the size of 后接比较对象；almost 表示接近，这是相对尺度的夸张对照。",
       "vocabs": [
         {
           "word": "from the tip of",
@@ -1505,24 +890,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 327000,
-      "endMs": 330000,
-      "en": "and the park is now almost the size of the solar system.",
-      "zh": "整个公园则几乎像太阳系一样大。",
-      "note": "the size of 后接比较对象；almost 表示接近，这是相对尺度的夸张对照。",
-      "vocabs": [
-        {
-          "word": "almost the size of the solar system",
-          "meaning": "几乎有太阳系那么大",
-          "example": "The cartoon depicts a clock almost the size of the solar system."
-        }
-      ]
-    },
-    {
-      "id": 102,
-      "startMs": 330000,
-      "endMs": 335000,
+      "id": 60,
+      "startMs": 330960,
+      "endMs": 334540,
       "en": "But instead of mostly empty space, it is filled with stuff.",
       "zh": "但与大多是空旷空间的太阳系不同，这里排满了东西。",
       "note": "mostly 说明主要情况，不表示完全空无一物。",
@@ -1535,9 +905,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 335000,
-      "endMs": 339000,
+      "id": 61,
+      "startMs": 335620,
+      "endMs": 339340,
       "en": "Everywhere you look there are innumerable amounts of molecules and atoms.",
       "zh": "无论往哪儿看，都有数不清的分子和原子。",
       "note": "everywhere 加从句引出不论视线朝哪里的情景。",
@@ -1550,9 +920,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 339000,
-      "endMs": 345000,
+      "id": 62,
+      "startMs": 339660,
+      "endMs": 345300,
       "en": "The rigid walls of the grass cells beneath you are clearly vibrating, rippling with waves of energy.",
       "zh": "脚下草叶细胞的硬质细胞壁明显在振动，起伏像一阵阵能量波。",
       "note": "进行时描写当前观察；波纹是影片的可视化表达。",
@@ -1565,9 +935,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 345000,
-      "endMs": 350000,
+      "id": 63,
+      "startMs": 345300,
+      "endMs": 350720,
       "en": "The water droplet contains nearly a sextillion water molecules that are all in motion.",
       "zh": "这一滴水里有近十的二十一次方个水分子，而且都在运动。",
       "note": "in motion 表示处于运动状态；sextillion 按英语短阶计为十的二十一次方，水滴实际分子数随大小而变。",
@@ -1580,9 +950,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 350000,
-      "endMs": 357000,
+      "id": 64,
+      "startMs": 351300,
+      "endMs": 356960,
       "en": "Water is actually a storm of H2O molecules smashing into each other hundreds of trillions of times a second.",
       "zh": "按影片的比喻，水就像一场由 H₂O 分子掀起的风暴：它们相互碰撞，每秒可达数百万亿次。",
       "note": "each other 表示彼此；碰撞频率是影片用于说明尺度的简化估算。",
@@ -1595,9 +965,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 357000,
-      "endMs": 361000,
+      "id": 65,
+      "startMs": 357280,
+      "endMs": 361420,
       "en": "Each of them is moving at speeds of around 2,300 kilometers an hour",
       "zh": "按片中的估算，这些分子的典型速度约为每小时 2,300 公里，",
       "note": "around 表示约数；分子并非全以同一速度运动，速度也随条件而变。",
@@ -1610,9 +980,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 361000,
-      "endMs": 366000,
+      "id": 66,
+      "startMs": 361420,
+      "endMs": 366380,
       "en": "and bombard their surroundings mercilessly, sending small objects hurtling in all directions.",
       "zh": "不断撞击周围，把小物体推得向四面八方乱窜。",
       "note": "all 强调多方向；影片用动态画面描绘许多看不见的碰撞。",
@@ -1625,9 +995,9 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 367000,
-      "endMs": 372000,
+      "id": 67,
+      "startMs": 367060,
+      "endMs": 372200,
       "en": "This is the source of the invisible current that you noticed when you were a thousand times larger.",
       "zh": "这就是你还比现在大一千倍时，感受到那股无形推力的来源。",
       "note": "这里比较两个虚构观察尺度；current 在文中是对先前观察到的作用的比喻。",
@@ -1640,12 +1010,12 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 372000,
-      "endMs": 376000,
-      "en": "Scaling this speed up to the human scale is impossible,",
-      "zh": "但不能把这种速度按比例放大到人的尺度，",
-      "note": "scale up 表示按尺度增大；此处说明这种换算并非物理上有效。",
+      "id": 68,
+      "startMs": 372740,
+      "endMs": 380800,
+      "en": "Scaling this speed up to the human scale is impossible, as a human-sized molecule would be 2,000 times faster than the speed of light.",
+      "zh": "但不能把这种速度按比例放大到人的尺度，否则计算就会得出荒唐的结果：人体大小的分子会以光速的两千倍运动。这在物理上并不成立。",
+      "note": "scale up 表示按尺度增大；此处说明这种换算并非物理上有效。 这里是机械缩放得到的反例，不是实际可行现象。",
       "vocabs": [
         {
           "word": "Scaling this speed up",
@@ -1655,24 +1025,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 376000,
-      "endMs": 381000,
-      "en": "as a human-sized molecule would be 2,000 times faster than the speed of light.",
-      "zh": "否则计算就会得出荒唐的结果：人体大小的分子会以光速的两千倍运动。这在物理上并不成立。",
-      "note": "这里是机械缩放得到的反例，不是实际可行现象。",
-      "vocabs": [
-        {
-          "word": "faster than the speed of light",
-          "meaning": "速度超过光速",
-          "example": "The cartoon jokes that its imaginary character travels faster than the speed of light."
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "startMs": 381000,
-      "endMs": 384000,
+      "id": 69,
+      "startMs": 381740,
+      "endMs": 383900,
       "en": "All this furious motion comes from heat.",
       "zh": "影片把这一切剧烈运动归于热。",
       "note": "furious 在这里是“猛烈的”，不是“愤怒的”；微观热运动是通俗表述。",
@@ -1685,12 +1040,12 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 384000,
-      "endMs": 387000,
-      "en": "Heat is a bit abstract at our human scale,",
-      "zh": "但在我们人类日常生活的尺度上，热是个有点抽象的概念，",
-      "note": "a bit 缓和程度；句子延续到下一条。",
+      "id": 70,
+      "startMs": 384500,
+      "endMs": 390320,
+      "en": "Heat is a bit abstract at our human scale, where you touch something and get a vague sense of whether it's hot or cold.",
+      "zh": "但在我们人类日常生活的尺度上，热是个有点抽象的概念，……在平常的尺度，你碰到一样东西，只能大致感觉它是热是冷。",
+      "note": "a bit 缓和程度；句子延续到下一条。 vague 表示不精确；whether 后面用 or 并列两种可能。",
       "vocabs": [
         {
           "word": "a bit abstract",
@@ -1700,23 +1055,8 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 387000,
-      "endMs": 390000,
-      "en": "where you touch something and get a vague sense of whether it's hot or cold.",
-      "zh": "……在平常的尺度，你碰到一样东西，只能大致感觉它是热是冷。",
-      "note": "vague 表示不精确；whether 后面用 or 并列两种可能。",
-      "vocabs": [
-        {
-          "word": "get a vague sense of",
-          "meaning": "对……有个模糊的感觉",
-          "example": "From the outline, I could get a vague sense of how the story would end."
-        }
-      ]
-    },
-    {
-      "id": 115,
-      "startMs": 390000,
+      "id": 71,
+      "startMs": 390960,
       "endMs": 394000,
       "en": "But down here, you really feel what heat is.",
       "zh": "可到了这个微观尺度，你就能直观感受热和什么有关了。",
@@ -1730,9 +1070,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 394000,
-      "endMs": 402000,
+      "id": 72,
+      "startMs": 394620,
+      "endMs": 401360,
       "en": "The motion of molecules, vibrating, twisting and colliding as if they're inside a furious ball pit.",
       "zh": "分子会运动、振动、转动和碰撞，像在一个闹腾的海洋球池里。",
       "note": "as if 引出形象的比喻；分子并非真的装在球池里。",
@@ -1745,9 +1085,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 402000,
-      "endMs": 407000,
+      "id": 73,
+      "startMs": 402100,
+      "endMs": 406660,
       "en": "When these molecules lose heat, they move more slowly and collide less often.",
       "zh": "这些分子所在的物质冷却时，按片中的简化画面，分子动得较慢，碰撞也较少。",
       "note": "slowly 是修饰动词的副词；碰撞频率还与体系条件有关，不能只凭温度判断任何材料。",
@@ -1760,9 +1100,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 407000,
-      "endMs": 411000,
+      "id": 74,
+      "startMs": 407420,
+      "endMs": 410980,
       "en": "When they gain heat, they speed up and smash together with renewed fervor.",
       "zh": "温度升高时，在动画里它们速度加快，碰撞也显得更猛烈。",
       "note": "fervor 通常形容人的热情，这里把分子的运动拟人化。",
@@ -1775,9 +1115,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 411000,
-      "endMs": 417000,
+      "id": 75,
+      "startMs": 411540,
+      "endMs": 416640,
       "en": "Temperature is basically the measure of the average speed of these fantastic dancers performing all day.",
       "zh": "用这些不停跳舞的分子打个比方，温度反映它们无规则运动的平均动能，并不是直接量平均速度。",
       "note": "原片用速率讲直觉；更严谨地说，在经典理想气体模型中，绝对温度与分子平动的平均动能成正比。",
@@ -1790,12 +1130,12 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 417000,
-      "endMs": 420000,
-      "en": "Suddenly, a molecule hits you especially hard,",
-      "zh": "忽然，一个分子特别猛烈地撞到你，",
-      "note": "hard 在此是副词，修饰 hits；这是带观众代入微观尺度的虚构叙事。",
+      "id": 76,
+      "startMs": 417560,
+      "endMs": 423780,
+      "en": "Suddenly, a molecule hits you especially hard, and you're catapulted out of the water droplet into the air again.",
+      "zh": "忽然，一个分子特别猛烈地撞到你，……一下把你从水滴里弹回空气中。",
+      "note": "hard 在此是副词，修饰 hits；这是带观众代入微观尺度的虚构叙事。 catapult 可作动词，描写突然被抛出；and you're 是被动表达。",
       "vocabs": [
         {
           "word": "especially hard",
@@ -1805,24 +1145,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 420000,
-      "endMs": 424000,
-      "en": "and you're catapulted out of the water droplet into the air again.",
-      "zh": "……一下把你从水滴里弹回空气中。",
-      "note": "catapult 可作动词，描写突然被抛出；and you're 是被动表达。",
-      "vocabs": [
-        {
-          "word": "catapulted out of",
-          "meaning": "从……中被猛地弹出",
-          "example": "The toy figure was catapulted out of its seat when the spring opened."
-        }
-      ]
-    },
-    {
-      "id": 122,
-      "startMs": 424000,
-      "endMs": 428000,
+      "id": 77,
+      "startMs": 424380,
+      "endMs": 427100,
       "en": "And here, you see something unexpected.",
       "zh": "这时，你看到了出乎意料的景象。",
       "note": "形容词 unexpected 放在不定代词 something 后面。",
@@ -1835,9 +1160,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 428000,
-      "endMs": 432000,
+      "id": 78,
+      "startMs": 428160,
+      "endMs": 431340,
       "en": "The stuff between the air molecules. Nothing.",
       "zh": "空气分子之间是什么？几乎是空的。",
       "note": "between 说明空隙的位置；这里强调主要是空隙，并非空气里没有分子。",
@@ -1850,9 +1175,9 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 432000,
-      "endMs": 436000,
+      "id": 79,
+      "startMs": 432440,
+      "endMs": 435220,
       "en": "Between the molecules that make up the air, there is a vacuum.",
       "zh": "构成空气的分子之间，有大片空隙。",
       "note": "make up 在此表示组成，不是编造；vacuum 是片中对分子间空隙的形象说法。",
@@ -1865,12 +1190,12 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 436000,
-      "endMs": 440000,
-      "en": "On average, a molecule in the air travels for about 60 nanometers,",
-      "zh": "在片中所假设的条件下，空气分子两次碰撞之间平均能走大约 60 纳米，",
-      "note": "这里说的是平均自由程，并不是每个分子总走这么远；数值取决于温度、气压等条件。",
+      "id": 80,
+      "startMs": 435980,
+      "endMs": 442860,
+      "en": "On average, a molecule in the air travels for about 60 nanometers, which is about the length of a hockey rink if it were the size of a human.",
+      "zh": "在片中所假设的条件下，空气分子两次碰撞之间平均能走大约 60 纳米，……如果把分子放大到人那么大，这段距离大约有一座冰球场那么长。",
+      "note": "这里说的是平均自由程，并不是每个分子总走这么远；数值取决于温度、气压等条件。 about 表示近似；if 引出尺度变化的假设，冰球场只是用来帮人想象。",
       "vocabs": [
         {
           "word": "on average",
@@ -1880,27 +1205,12 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 440000,
-      "endMs": 444000,
-      "en": "which is about the length of a hockey rink if it were the size of a human.",
-      "zh": "……如果把分子放大到人那么大，这段距离大约有一座冰球场那么长。",
-      "note": "about 表示近似；if 引出尺度变化的假设，冰球场只是用来帮人想象。",
-      "vocabs": [
-        {
-          "word": "about the length of",
-          "meaning": "大约有……那么长",
-          "example": "The line on the map is about the length of my thumb."
-        }
-      ]
-    },
-    {
-      "id": 127,
-      "startMs": 444000,
-      "endMs": 448000,
-      "en": "If we were to compress all the molecules and atoms buzzing around in the room you're watching this in,",
-      "zh": "如果把你所在房间里到处运动的分子和原子全部紧挤在一起，",
-      "note": "buzzing 原可指嗡嗡声，这里比喻粒子四处运动；if we were to 引出思想实验。",
+      "id": 81,
+      "startMs": 443660,
+      "endMs": 451420,
+      "en": "If we were to compress all the molecules and atoms buzzing around in the room you're watching this in, they would only fill about 0.1% of its volume.",
+      "zh": "如果把你所在房间里到处运动的分子和原子全部紧挤在一起，……按画面里的粗略估算，它们只会占房间体积的大约 0.1%。",
+      "note": "buzzing 原可指嗡嗡声，这里比喻粒子四处运动；if we were to 引出思想实验。 its 指房间；这个数字依赖片中设定和对粒子所占体积的估算，不是固定常数。",
       "vocabs": [
         {
           "word": "buzzing around",
@@ -1910,24 +1220,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 448000,
-      "endMs": 452000,
-      "en": "they would only fill about 0.1% of its volume.",
-      "zh": "……按画面里的粗略估算，它们只会占房间体积的大约 0.1%。",
-      "note": "its 指房间；这个数字依赖片中设定和对粒子所占体积的估算，不是固定常数。",
-      "vocabs": [
-        {
-          "word": "fill about 0.1% of its volume",
-          "meaning": "占据其体积的大约千分之一",
-          "example": "In this model, the dots fill about 0.1% of its volume."
-        }
-      ]
-    },
-    {
-      "id": 129,
-      "startMs": 452000,
-      "endMs": 457000,
+      "id": 82,
+      "startMs": 452440,
+      "endMs": 457060,
       "en": "99.9% of the space around you is a vacuum. You just don't notice it.",
       "zh": "换句话说，按这个示意，你身边的空气约有 99.9% 的体积是粒子间的空隙，只是你平时察觉不到。",
       "note": "just 稍微弱化语气；it 指前面谈到的空隙，比例是近似画法。",
@@ -1940,9 +1235,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 457000,
-      "endMs": 463000,
+      "id": 83,
+      "startMs": 457680,
+      "endMs": 462320,
       "en": "Which also means that every time you take a breath, you breathe in mostly nothing with a few atoms.",
       "zh": "所以，每吸一口气，按体积看大部分是空隙，但这一口气仍然含有大量分子。",
       "note": "breathe in 指吸入；原片的 a few atoms 是夸张说法，并不是说每口气真的只有几个粒子。",
@@ -1955,9 +1250,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 463000,
-      "endMs": 465000,
+      "id": 84,
+      "startMs": 463440,
+      "endMs": 464920,
       "en": "The subatomic realm.",
       "zh": "亚原子世界。",
       "note": "subatomic 指小于原子的尺度；realm 是“领域”，这一独立短语是章节转场。",
@@ -1970,9 +1265,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 465820,
-      "endMs": 470100,
+      "id": 85,
+      "startMs": 466100,
+      "endMs": 470000,
       "en": "At your size of under two picometers, scale starts to lose its meaning.",
       "zh": "当你缩小到不到两皮米时，平常用来理解大小的尺度开始失灵。",
       "note": "start to do 表示变化开始；这里是说日常尺度难以用来想象这么小的世界，物理量并没失去定义。",
@@ -1985,12 +1280,12 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 470840,
-      "endMs": 474140,
-      "en": "A human would be nearly two billion kilometers tall relative to you,",
-      "zh": "以你现在的体形作参照，一个人看上去会有将近 20 亿千米高，",
-      "note": "relative to 指明参照对象；数字是把比例放大成直观想象，不是正常人体实际身高。",
+      "id": 86,
+      "startMs": 470640,
+      "endMs": 477340,
+      "en": "A human would be nearly two billion kilometers tall relative to you, so large they could stretch their arms from the Sun to Saturn.",
+      "zh": "以你现在的体形作参照，一个人看上去会有将近 20 亿千米高，仿佛一伸手，就能从太阳够到土星。",
+      "note": "relative to 指明参照对象；数字是把比例放大成直观想象，不是正常人体实际身高。 their 可回指不指明性别的单数 a human；这句用天体间距离形容相对大小，并非给出精确天文距离。",
       "vocabs": [
         {
           "word": "relative to you",
@@ -2000,24 +1295,9 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 474380,
-      "endMs": 477380,
-      "en": "so large they could stretch their arms from the Sun to Saturn.",
-      "zh": "仿佛一伸手，就能从太阳够到土星。",
-      "note": "their 可回指不指明性别的单数 a human；这句用天体间距离形容相对大小，并非给出精确天文距离。",
-      "vocabs": [
-        {
-          "word": "stretch their arms",
-          "meaning": "伸展双臂",
-          "example": "The dancers stretch their arms before the music starts."
-        }
-      ]
-    },
-    {
-      "id": 135,
-      "startMs": 478340,
-      "endMs": 482480,
+      "id": 87,
+      "startMs": 477860,
+      "endMs": 482380,
       "en": "An atomic nucleus would be the size of a grain of sand you could hold on the tip of your finger.",
       "zh": "原子核看起来像一粒可以托在指尖上的沙子。",
       "note": "sand 是不可数名词，数单粒就用 a grain of；沙粒大小仅是按影片视角换算的比喻。",
@@ -2030,9 +1310,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 483100,
-      "endMs": 486960,
+      "id": 88,
+      "startMs": 482720,
+      "endMs": 486880,
       "en": "That grain holds 99.97% of the atom's mass.",
       "zh": "按影片举的例子，这粒“沙子”集中了原子 99.97% 的质量。",
       "note": "所有格标出质量属于这个原子；此处的精确比例是节目给的示意，不是所有原子都恰好相同。",
@@ -2045,12 +1325,12 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 487820,
-      "endMs": 492140,
-      "en": "The rest, a sphere of influence about as large as the Eiffel Tower from your perspective,",
-      "zh": "其余部分在你看来，是一片尺度和埃菲尔铁塔相当的球形区域，",
-      "note": "perspective 可指观察视角，也可指立场；这里强调图像随假想观察者尺度变化，并非所有电子分布都是球形。",
+      "id": 89,
+      "startMs": 487400,
+      "endMs": 494000,
+      "en": "The rest, a sphere of influence about as large as the Eiffel Tower from your perspective, is filled with an electron cloud.",
+      "zh": "其余部分在你看来，是一片尺度和埃菲尔铁塔相当的球形区域，其中分布着电子云。",
+      "note": "perspective 可指观察视角，也可指立场；这里强调图像随假想观察者尺度变化，并非所有电子分布都是球形。 电子云用来描述电子可能出现的位置的概率分布，不是一团可见的物质，也不是电子沿某条固定轨道走过的轨迹。",
       "vocabs": [
         {
           "word": "from your perspective",
@@ -2060,24 +1340,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 492520,
-      "endMs": 494020,
-      "en": "is filled with an electron cloud.",
-      "zh": "其中分布着电子云。",
-      "note": "电子云用来描述电子可能出现的位置的概率分布，不是一团可见的物质，也不是电子沿某条固定轨道走过的轨迹。",
-      "vocabs": [
-        {
-          "word": "an electron cloud",
-          "meaning": "电子云",
-          "example": "The textbook uses shading to represent an electron cloud."
-        }
-      ]
-    },
-    {
-      "id": 139,
-      "startMs": 494020,
-      "endMs": 499420,
+      "id": 90,
+      "startMs": 494860,
+      "endMs": 498880,
       "en": "That's basically all the places where electrons might be at any given moment in time.",
       "zh": "大致可以把它理解为在某一时刻可能发现电子的位置分布。",
       "note": "given 在此表示“选定的”；might 表示可能性，电子云也区分在不同位置找到电子的概率高低。",
@@ -2090,12 +1355,12 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 499820,
-      "endMs": 502980,
-      "en": "Electrons are shapeshifters that morph around outside a nucleus,",
-      "zh": "电子就像会变化形态似的，在原子核周围呈现变化的分布，",
-      "note": "outside 在此作空间介词；shapeshifter 是拟人化称呼，不能理解成肉眼可见的电子小球在变形。",
+      "id": 91,
+      "startMs": 499560,
+      "endMs": 507520,
+      "en": "Electrons are shapeshifters that morph around outside a nucleus, creating a new and vibrating mess of different shapes with every new moment.",
+      "zh": "电子就像会变化形态似的，在原子核周围呈现变化的分布，画面上每一瞬间都像是现出一团新的、颤动不定的形状。",
+      "note": "outside 在此作空间介词；shapeshifter 是拟人化称呼，不能理解成肉眼可见的电子小球在变形。 a mess of 常用来表示杂乱的一团；这是影片把微观变化画出来的手法，不是逐帧直接观察。",
       "vocabs": [
         {
           "word": "outside a nucleus",
@@ -2105,24 +1370,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 503700,
-      "endMs": 507580,
-      "en": "creating a new and vibrating mess of different shapes with every new moment.",
-      "zh": "画面上每一瞬间都像是现出一团新的、颤动不定的形状。",
-      "note": "a mess of 常用来表示杂乱的一团；这是影片把微观变化画出来的手法，不是逐帧直接观察。",
-      "vocabs": [
-        {
-          "word": "vibrating mess",
-          "meaning": "一团颤动不定的东西",
-          "example": "The old fan turned the stack of loose papers into a vibrating mess."
-        }
-      ]
-    },
-    {
-      "id": 142,
-      "startMs": 508440,
-      "endMs": 512780,
+      "id": 92,
+      "startMs": 508360,
+      "endMs": 512680,
       "en": "Unlike the graceful motion of planets, the atomic nuclei are chaotic blurs.",
       "zh": "原子核不像行星那样优雅地运行，在这里看起来像杂乱晃动的模糊影子。",
       "note": "Unlike 在句首建立对比；chaotic blurs 是视觉化语言，不等于核内粒子遵循可画出的经典轨道。",
@@ -2135,9 +1385,9 @@
       ]
     },
     {
-      "id": 143,
+      "id": 93,
       "startMs": 513580,
-      "endMs": 516360,
+      "endMs": 516300,
       "en": "They bulge, roll, quiver and breathe.",
       "zh": "它们鼓起、翻滚、颤动，仿佛还在呼吸。",
       "note": "quiver 指微微抖动；breathe 属于拟人化比喻，不表示原子核是活物。",
@@ -2150,9 +1400,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 516940,
-      "endMs": 521680,
+      "id": 94,
+      "startMs": 516680,
+      "endMs": 521500,
       "en": "They hold back the same energy that powers nuclear bombs, and it doesn't let them sit still.",
       "zh": "节目拿核弹所释放的能量作类比来说明原子核内的能量；在画面里，它们也因此没有静止下来。",
       "note": "sit still 多用来形容人不乱动；这里形容原子核的画面化比喻，不是说其运动由某个宏观装置驱动。",
@@ -2165,9 +1415,9 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 521680,
-      "endMs": 525740,
+      "id": 95,
+      "startMs": 522320,
+      "endMs": 525640,
       "en": "They twist and vibrate sextillions of times a second.",
       "zh": "按影片的量级比喻，它们每秒会扭动并振动数个 10²¹ 次。",
       "note": "twist 强调扭转，vibrate 强调往复变化；sextillion 在英文短数制中是 10²¹，这里是量级示意，不是所有原子核的统一频率。",
@@ -2180,9 +1430,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 527060,
-      "endMs": 529780,
+      "id": 96,
+      "startMs": 526480,
+      "endMs": 529940,
       "en": "It's time to end our journey and return to...",
       "zh": "是时候结束旅程，回到……",
       "note": "It's time to 加动词原形表示“该做某事了”；末尾省略号表示话被打断。",
@@ -2195,9 +1445,9 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 530860,
-      "endMs": 533640,
+      "id": 97,
+      "startMs": 530720,
+      "endMs": 532880,
       "en": "What are you doing? Stop it!",
       "zh": "你在干什么？快停下！",
       "note": "现在进行时问当下发生的动作；和后面的命令句连用，语气变得急切。",
@@ -2210,9 +1460,9 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 535200,
-      "endMs": 536620,
+      "id": 98,
+      "startMs": 534660,
+      "endMs": 537080,
       "en": "The smallest place.",
       "zh": "最小之处。",
       "note": "the 加最高级强调比较中的极端；这里是短标题式说法，提示旅程进入更小的尺度，不是已确定的物理最小空间。",
@@ -2225,9 +1475,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 537660,
-      "endMs": 541660,
+      "id": 99,
+      "startMs": 537080,
+      "endMs": 541540,
       "en": "We have reached the bottom, the border between reality and unreality.",
       "zh": "我们来到这趟旅程的最深处，仿佛站在现实与非现实的交界。",
       "note": "border between 可指实体或抽象边界；这里是抵达理论未知领域的比喻，不是发现现实的物理边缘。",
@@ -2240,9 +1490,9 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 542700,
-      "endMs": 547100,
+      "id": 100,
+      "startMs": 542640,
+      "endMs": 546980,
       "en": "The scale here is the Planck length, which is the distance light travels in a Planck time.",
       "zh": "这里的尺度是普朗克长度，也就是光在一个普朗克时间内传播的距离。",
       "note": "Planck 是人名，首字母大写；该长度是一种自然单位尺度，不是已经证实的最小长度。",
@@ -2255,9 +1505,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 547700,
-      "endMs": 551060,
+      "id": 101,
+      "startMs": 547540,
+      "endMs": 550960,
       "en": "Planck time is the time it takes light to travel a Planck length.",
       "zh": "反过来说，普朗克时间就是光走过一个普朗克长度所用的时间。",
       "note": "it takes X time to do… 表示 X 完成某事所需的时间；两句互述同一尺度关系，而不是实验测得的极限。",
@@ -2270,12 +1520,12 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 551840,
-      "endMs": 555760,
-      "en": "Hmm, okay, none of our models of the universe make sense at scales smaller than this,",
-      "zh": "嗯，再往更小的尺度去，现有的宇宙模型就很难给出可靠的描述了，",
-      "note": "smaller than this 的 this 指刚介绍的尺度；原片强调理论适用范围，并非证明更小尺度不可能存在。",
+      "id": 102,
+      "startMs": 551340,
+      "endMs": 558260,
+      "en": "Hmm, okay, none of our models of the universe make sense at scales smaller than this, so for now, this is it.",
+      "zh": "嗯，再往更小的尺度去，现有的宇宙模型就很难给出可靠的描述了，所以这趟旅程暂时到此为止。",
+      "note": "smaller than this 的 this 指刚介绍的尺度；原片强调理论适用范围，并非证明更小尺度不可能存在。 for now 把判断限定在目前，并给未来的认识留出空间；this is it 在这里表示到头了。",
       "vocabs": [
         {
           "word": "at scales smaller than this",
@@ -2285,27 +1535,12 @@
       ]
     },
     {
-      "id": 153,
-      "startMs": 555960,
-      "endMs": 558060,
-      "en": "so for now, this is it.",
-      "zh": "所以这趟旅程暂时到此为止。",
-      "note": "for now 把判断限定在目前，并给未来的认识留出空间；this is it 在这里表示到头了。",
-      "vocabs": [
-        {
-          "word": "for now",
-          "meaning": "暂且；目前",
-          "example": "The current draft is good enough for now."
-        }
-      ]
-    },
-    {
-      "id": 154,
-      "startMs": 559200,
-      "endMs": 564420,
-      "en": "We think that down here, particles bubble into existence and then spontaneously disappear,",
-      "zh": "有一种设想是，在这个尺度上，粒子会像气泡般冒出来，又自发消失，",
-      "note": "bubble into existence 是形象化说法；We think 引入推测，并非观察到粒子这样生成和消失。",
+      "id": 103,
+      "startMs": 558720,
+      "endMs": 567460,
+      "en": "We think that down here, particles bubble into existence and then spontaneously disappear, creating a quantum foam of unimaginable energy.",
+      "zh": "有一种设想是，在这个尺度上，粒子会像气泡般冒出来，又自发消失，形成能量高得难以想象的“量子泡沫”。",
+      "note": "bubble into existence 是形象化说法；We think 引入推测，并非观察到粒子这样生成和消失。 foam 借用泡沫的外观来描绘极小尺度的假想结构；这里是理论意象，不是已观测到的物质泡沫。",
       "vocabs": [
         {
           "word": "bubble into existence",
@@ -2315,24 +1550,9 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 564820,
-      "endMs": 567560,
-      "en": "creating a quantum foam of unimaginable energy.",
-      "zh": "形成能量高得难以想象的“量子泡沫”。",
-      "note": "foam 借用泡沫的外观来描绘极小尺度的假想结构；这里是理论意象，不是已观测到的物质泡沫。",
-      "vocabs": [
-        {
-          "word": "a quantum foam",
-          "meaning": "量子泡沫",
-          "example": "The lecture presents a quantum foam as one speculative picture rather than a confirmed discovery."
-        }
-      ]
-    },
-    {
-      "id": 156,
-      "startMs": 568020,
-      "endMs": 570500,
+      "id": 104,
+      "startMs": 568040,
+      "endMs": 570260,
       "en": "Can we go even smaller? We don't know.",
       "zh": "还能再往更小的尺度去吗？我们不知道。",
       "note": "even 加强比较级 smaller；go smaller 在这里指继续缩小考察尺度，不是说人可以实际缩小。",
@@ -2345,9 +1565,9 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 571160,
-      "endMs": 572520,
+      "id": 105,
+      "startMs": 570840,
+      "endMs": 572280,
       "en": "It's time to return.",
       "zh": "该回去了。",
       "note": "It's time to 加动词原形，表示事情该做了；return 已含“回去”，通常不用再加 back。",
@@ -2360,9 +1580,9 @@
       ]
     },
     {
-      "id": 158,
+      "id": 106,
       "startMs": 588520,
-      "endMs": 592380,
+      "endMs": 592280,
       "en": "If you look up, the universe is large and strange.",
       "zh": "如果抬头看，宇宙广阔又奇异。",
       "note": "look up 在此指向上看；如果后接 what a word means 一类宾语，也可以指查找。",
@@ -2375,9 +1595,9 @@
       ]
     },
     {
-      "id": 159,
-      "startMs": 592880,
-      "endMs": 595200,
+      "id": 107,
+      "startMs": 592960,
+      "endMs": 594940,
       "en": "So incredibly large and strange.",
       "zh": "广阔得惊人，也奇异得惊人。",
       "note": "incredibly 加强程度；这一短句用重复上文形容词来强调感受。",
@@ -2390,12 +1610,12 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 595640,
-      "endMs": 599260,
-      "en": "But if you look down into the tiny and extremely tiny,",
-      "zh": "可若向下看，看到微小、乃至极其微小的地方，",
-      "note": "形容词前加 the 可以泛指一类事物；look down 在这里延续从大到小的尺度旅程。",
+      "id": 108,
+      "startMs": 595700,
+      "endMs": 603220,
+      "en": "But if you look down into the tiny and extremely tiny, the universe seems even larger and even stranger.",
+      "zh": "可若向下看，看到微小、乃至极其微小的地方，宇宙似乎反而显得更大，也更奇异。",
+      "note": "形容词前加 the 可以泛指一类事物；look down 在这里延续从大到小的尺度旅程。 两个 even 分别修饰比较级，seems 标明这是观感，不是说宇宙体积因观察尺度而增加。",
       "vocabs": [
         {
           "word": "the tiny and extremely tiny",
@@ -2405,24 +1625,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 599640,
-      "endMs": 603280,
-      "en": "the universe seems even larger and even stranger.",
-      "zh": "宇宙似乎反而显得更大，也更奇异。",
-      "note": "两个 even 分别修饰比较级，seems 标明这是观感，不是说宇宙体积因观察尺度而增加。",
-      "vocabs": [
-        {
-          "word": "even larger and even stranger",
-          "meaning": "还要大、还要奇异",
-          "example": "The building seemed even larger and even stranger after the lights went out."
-        }
-      ]
-    },
-    {
-      "id": 162,
-      "startMs": 603860,
-      "endMs": 607720,
+      "id": 109,
+      "startMs": 603600,
+      "endMs": 607400,
       "en": "In the end, the perfect place might be where you are right now.",
       "zh": "说到底，最理想的地方，也许就是你此刻所在的地方。",
       "note": "where 引导表示地点的从句，right now 强调眼下；might 是轻松的自我反思，不是物理结论。",
@@ -2435,9 +1640,9 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 607720,
-      "endMs": 609960,
+      "id": 110,
+      "startMs": 608000,
+      "endMs": 609840,
       "en": "Not too big, not too small.",
       "zh": "不太大，也不太小。",
       "note": "两个 not too 形成整齐的对照，表示大小适中；短句把前面的感叹落回日常尺度。",
@@ -2450,9 +1655,9 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 613826,
-      "endMs": 622826,
+      "id": 111,
+      "startMs": 614780,
+      "endMs": 622740,
       "en": "This bird has magical powers. Let's see a demonstration. Bring in the latest scientific research.",
       "zh": "这只鸟会魔法。来看看它露一手吧。把最新的科学研究搬上来。",
       "note": "demonstration 指展示某种过程；这里进入频道原有的虚构商品演示。",
@@ -2465,9 +1670,9 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 622826,
-      "endMs": 626826,
+      "id": 112,
+      "startMs": 623380,
+      "endMs": 627120,
       "en": "Wow, that's a lot of complicated stuff about the immune system and all its cells.",
       "zh": "哇，免疫系统和其中各种细胞的知识可真复杂。",
       "note": "stuff 是口语里的不可数名词，泛指材料或内容。",
@@ -2480,9 +1685,9 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 626826,
-      "endMs": 629826,
+      "id": 113,
+      "startMs": 627580,
+      "endMs": 629900,
       "en": "How could someone possibly understand all of this?",
       "zh": "这么多内容，怎么可能有人全弄明白？",
       "note": "possibly 在这个疑问句里加强惊讶，不是正面断言。",
@@ -2495,9 +1700,9 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 629826,
-      "endMs": 636826,
+      "id": 114,
+      "startMs": 630600,
+      "endMs": 637060,
       "en": "Incredible! This overview is delightful and easy to grasp, but still scientifically accurate.",
       "zh": "太棒了！这张概览好看又容易懂，还保持了科学准确性。",
       "note": "grasp 从用手抓住引申为理解；准确性是频道对自家海报的说法。",
@@ -2510,9 +1715,9 @@
       ]
     },
     {
-      "id": 168,
-      "startMs": 636826,
-      "endMs": 638826,
+      "id": 115,
+      "startMs": 637360,
+      "endMs": 639060,
       "en": "Let's make it a bit more difficult.",
       "zh": "那就再加一点难度。",
       "note": "a bit 用来修饰比较级，只表示小幅提高。",
@@ -2525,9 +1730,9 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 638826,
-      "endMs": 642826,
+      "id": 116,
+      "startMs": 639840,
+      "endMs": 642640,
       "en": "Can she make all of evolution visible at a glance?",
       "zh": "她能让整个演化历程一眼看清吗？",
       "note": "at a glance 指不必细看，即能迅速获得整体印象。",
@@ -2540,9 +1745,9 @@
       ]
     },
     {
-      "id": 170,
-      "startMs": 643826,
-      "endMs": 651826,
+      "id": 117,
+      "startMs": 644140,
+      "endMs": 651400,
       "en": "This is brilliant. You can clearly see the relationships between species and how they evolved, and look at those illustrations.",
       "zh": "太妙了。物种之间的关系及其演化过程都看得清清楚楚，再看看这些插图。",
       "note": "between 接要比较的对象；此处指海报想呈现的演化联系。",
@@ -2555,9 +1760,9 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 651826,
-      "endMs": 654826,
+      "id": 118,
+      "startMs": 652320,
+      "endMs": 654900,
       "en": "These posters are ready to be shared with the world.",
       "zh": "这些海报可以和大家见面了。",
       "note": "ready 后接被动不定式 to be shared，说明可以发布了。",
@@ -2570,9 +1775,9 @@
       ]
     },
     {
-      "id": 172,
-      "startMs": 654826,
-      "endMs": 660826,
+      "id": 119,
+      "startMs": 655540,
+      "endMs": 660960,
       "en": "These very special pieces of Kurzgesagt are now available on our shop along with many other sciency products,",
       "zh": "按原片播出时的说法，Kurzgesagt 的店里当时有这些特别的作品，也有不少其他带科学味的商品，",
       "note": "sciency 是非正式拼法，表示带科学主题或风格；这里不确认现时供应。",
@@ -2585,9 +1790,9 @@
       ]
     },
     {
-      "id": 173,
-      "startMs": 660826,
-      "endMs": 665826,
+      "id": 120,
+      "startMs": 661320,
+      "endMs": 665920,
       "en": "all researched with care and created with love by the birbs with magical powers.",
       "zh": "都由那些会魔法的小鸟仔细研究、用心制作。",
       "note": "with care 表示认真、细致地；birbs 是 birds 的俏皮写法。",
@@ -2600,9 +1805,9 @@
       ]
     },
     {
-      "id": 174,
-      "startMs": 665826,
-      "endMs": 671826,
+      "id": 121,
+      "startMs": 666360,
+      "endMs": 672360,
       "en": "Every Kurzgesagt product you buy directly funds another moment we get to spend working on our videos.",
       "zh": "按频道的说法，每买一件 Kurzgesagt 产品，就直接支持团队多花一点时间制作视频。",
       "note": "fund 作动词表示提供资金；这是原片对商品收入用途的表述。",
@@ -2615,9 +1820,9 @@
       ]
     },
     {
-      "id": 175,
-      "startMs": 671826,
-      "endMs": 676826,
+      "id": 122,
+      "startMs": 672960,
+      "endMs": 677220,
       "en": "Thank you so much for being a part of our story and for making this channel possible.",
       "zh": "非常感谢你成为我们故事的一部分，也谢谢你让这个频道得以存在。",
       "note": "for 以后接 being，说明感谢的原因；story 比喻频道的发展历程。",
