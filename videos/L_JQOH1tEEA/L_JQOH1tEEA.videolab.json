@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5320,
+      "startMs": 730,
+      "endMs": 5380,
       "en": "What if there are thousands of alien empires in the Milky Way, each spanning a",
       "zh": "假如银河系里有数千个外星帝国，每个都横跨……",
       "note": "What if 引出思想实验，并非有证据的估计；spanning 接到下一条的范围。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 5320,
-      "endMs": 10259,
+      "startMs": 5380,
+      "endMs": 10300,
       "en": "few to maybe tens of star systems, chatting, trading, sometimes shooting or",
       "zh": "几个、甚至几十个恒星系统，彼此聊天、做生意，有时候交火，或者……",
       "note": "tens of 是几十个而非精确数；一串动名词让假想关系显得日常化。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 10259,
-      "endMs": 16160,
+      "startMs": 10300,
+      "endMs": 16180,
       "en": "ignoring each other politely? And if so, why is nobody visiting us? While the",
       "zh": "客客气气地互不理睬？那如果真是这样，为什么没谁来拜访我们？虽说……",
       "note": "politely 和 ignoring 放在一起带玩笑意味；if so 承接虚构前提。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 16160,
-      "endMs": 21080,
+      "startMs": 16180,
+      "endMs": 21220,
       "en": "Milky Way is ancient and gigantic, even traveling at 10% the speed of light, any",
       "zh": "银河系古老又庞大，可哪怕只以光速的十分之一行进，任何一个……",
       "note": "英语也常用 10% of the speed of light；这里只是影片的传播模型假设，不是已实现的速度。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 21080,
-      "endMs": 25240,
+      "startMs": 21220,
+      "endMs": 25260,
       "en": "civilization could take over the whole galaxy within a million years. But we",
       "zh": "文明按这个粗略设想，也能在一百万年内遍及整个银河系。可是我们……",
       "note": "within 给时限；推算依赖扩张速度、停留时间等设定。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 25240,
-      "endMs": 30880,
+      "startMs": 25260,
+      "endMs": 30940,
       "en": "haven't seen anybody yet, so it seems we're alone in the Milky Way. But this",
       "zh": "至今没看到谁来，于是看起来，银河里只有我们。可是这个……",
       "note": "seems 表基于尚无发现作推断，并不排除其他可能。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 30880,
-      "endMs": 36200,
+      "startMs": 30940,
+      "endMs": 36220,
       "en": "idea is built on a lot of assumptions. Usually when scientists speculate where",
       "zh": "判断建立在许多假设上。科学家推测……",
       "note": "用建筑作比喻；假设改变，后面的推论也会变。",
@@ -111,11 +111,11 @@
     },
     {
       "id": 8,
-      "startMs": 36200,
-      "endMs": 39920,
-      "en": "all the alien civilizations are, they assume technology will progress to a",
-      "zh": "外星文明都在哪里时，通常会先假定技术终会进步到……",
-      "note": "assume 后的 will 表被假定的未来发展，不是确定预告。",
+      "startMs": 36220,
+      "endMs": 44980,
+      "en": "all the alien civilizations are, they assume technology will progress to a point where colonizing all of space becomes kind of easy. But what if we're",
+      "zh": "外星文明都在哪里时，通常会先假定技术终会进步到……向整个太空拓居都不太困难的地步。可要是我们……",
+      "note": "assume 后的 will 表被假定的未来发展，不是确定预告。 kind of 缓和 easy；colonizing 在此谈假想的跨天体拓居。",
       "vocabs": [
         {
           "word": "technology will progress",
@@ -126,23 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 39920,
-      "endMs": 44960,
-      "en": "point where colonizing all of space becomes kind of easy. But what if we're",
-      "zh": "向整个太空拓居都不太困难的地步。可要是我们……",
-      "note": "kind of 缓和 easy；colonizing 在此谈假想的跨天体拓居。",
-      "vocabs": [
-        {
-          "word": "kind of easy",
-          "meaning": "不太难；还算容易",
-          "example": "This part of the puzzle is kind of easy."
-        }
-      ]
-    },
-    {
-      "id": 10,
-      "startMs": 44960,
-      "endMs": 49800,
+      "startMs": 44980,
+      "endMs": 49920,
       "en": "thinking about this the wrong way? What if the universe is full of life, but",
       "zh": "想错了方向呢？如果宇宙里到处都有生命，但……",
       "note": "what if 提出反向设想；this 指技术终能让扩张轻松的判断。",
@@ -155,9 +140,9 @@
       ]
     },
     {
-      "id": 11,
-      "startMs": 49800,
-      "endMs": 55520,
+      "id": 10,
+      "startMs": 49920,
+      "endMs": 55600,
       "en": "no matter how technologically advanced you are, space is never easy? What if",
       "zh": "无论技术多先进，太空探索都绝非易事呢？又如果……",
       "note": "让步句把技术水平提出，才给出始终困难的设想；不是经验定律。",
@@ -170,8 +155,8 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 55520,
+      "id": 11,
+      "startMs": 55600,
       "endMs": 60080,
       "en": "aliens slowly crawl through space, expanding like humans did over the",
       "zh": "外星文明只能慢慢穿行太空，像人类当初跨越……",
@@ -185,9 +170,9 @@
       ]
     },
     {
-      "id": 13,
+      "id": 12,
       "startMs": 60080,
-      "endMs": 66420,
+      "endMs": 66340,
       "en": "ocean? Let's look at the only data point we have. Ourselves. The available",
       "zh": "海洋、向外拓居那样呢？来看我们唯一能参照的例子：自己。接下来，看看银河里有多少可用的……",
       "note": "这里指可参照的技术文明只有人类；不是说人类历史只有一条记录。",
@@ -200,9 +185,9 @@
       ]
     },
     {
-      "id": 14,
-      "startMs": 66420,
-      "endMs": 71840,
+      "id": 13,
+      "startMs": 66340,
+      "endMs": 71860,
       "en": "real estate in the galaxy. Oceania is a region with tens of thousands of",
       "zh": "栖居空间。大洋洲有数万座岛屿……",
       "note": "用来表示数量级；real estate 把潜在栖息地戏称为可用地产。",
@@ -215,9 +200,9 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 71840,
-      "endMs": 75840,
+      "id": 14,
+      "startMs": 71860,
+      "endMs": 76000,
       "en": "islands scattered across millions of square kilometers, separated by an",
       "zh": "散布于数百万平方公里的范围内，被……",
       "note": "过去分词修饰 islands；across 强调分布广。",
@@ -230,9 +215,9 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 75960,
-      "endMs": 82320,
+      "id": 15,
+      "startMs": 76000,
+      "endMs": 82380,
       "en": "unforgiving deadly sea. Kind of like a galaxy. Some 5,000 years ago, the first",
       "zh": "险恶的海域隔开。倒有几分像银河系。约五千年前，最早一批……",
       "note": "类比的是彼此隔开的地理结构，不是说大洋洲的迁居模式能证明外星史。",
@@ -245,9 +230,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 82320,
-      "endMs": 87040,
+      "id": 16,
+      "startMs": 82380,
+      "endMs": 87060,
       "en": "people set out to colonize Oceania. Especially the Polynesians achieved",
       "zh": "拓居者开始前往大洋洲各地。其中，波利尼西亚人取得了……",
       "note": "约五千年前是本片对较长期迁居过程的概括，并非所有波利尼西亚岛屿同年定居。",
@@ -260,9 +245,9 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 87040,
-      "endMs": 91560,
+      "id": 17,
+      "startMs": 87060,
+      "endMs": 91600,
       "en": "mind-blowing feats. Without any modern technology, they set out into the",
       "zh": "让人惊叹的成就。没有现代技术，他们还是向着……",
       "note": "mind-blowing 是强烈的口语褒义；没有现代技术不等于没有先进的航海知识。",
@@ -275,9 +260,9 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 91560,
-      "endMs": 97040,
+      "id": 18,
+      "startMs": 91600,
+      "endMs": 97100,
       "en": "vast nothingness, hoping to find a new island to claim or, like, die far",
       "zh": "广阔无边的海上出发，希望找到能落脚的新岛。要不然，搞不好就会死在……",
       "note": "分词表示出航目标；旁白用 or, like 插入黑色幽默，突出航程的不确定。",
@@ -290,9 +275,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 97040,
-      "endMs": 101640,
+      "id": 19,
+      "startMs": 97100,
+      "endMs": 101660,
       "en": "from home. But most of the Pacific Islands are merely a few wet rocks or",
       "zh": "离家很远的地方。但太平洋上多数岛屿不过是几块湿漉漉的礁石，或者一些……",
       "note": "merely 缩小重要性；岛屿情况是旁白的概括，不代表每座岛都有相同条件。",
@@ -305,9 +290,9 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 101640,
-      "endMs": 106439,
+      "id": 20,
+      "startMs": 101660,
+      "endMs": 106380,
       "en": "corals, maybe some palm trees, and if you're lucky, birds making a pit stop.",
       "zh": "珊瑚礁，也许有几棵棕榈树。运气好，还能看到停下来歇脚的鸟。",
       "note": "pit stop 来自赛车进站，借来描述鸟短暂停留。",
@@ -320,9 +305,9 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 106439,
-      "endMs": 110920,
+      "id": 21,
+      "startMs": 107180,
+      "endMs": 110900,
       "en": "Others with more vegetation are often hostile, lacking the resources to",
       "zh": "另一些岛植被更多，条件却往往仍很恶劣，缺少能……",
       "note": "现在分词说明不宜定居的一个原因；与下一条合起来读。",
@@ -335,9 +320,9 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 110920,
-      "endMs": 116239,
+      "id": 22,
+      "startMs": 110900,
+      "endMs": 116280,
       "en": "really sustain a lot of people, and remain uninhabited even today. And then",
       "zh": "养活很多人的资源，直到影片叙述时仍无人居住。接下来……",
       "note": "remain 表状态延续；这里说影片中的一些岛，并非逐一核实当前状态。",
@@ -350,12 +335,12 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 116239,
-      "endMs": 120599,
-      "en": "there are the good islands. The Polynesians colonized them, spreading",
-      "zh": "还有那些条件合适的岛屿。波利尼西亚人在那里拓居，把……",
-      "note": "good 在此指能维持定居所需的环境条件；拓居是历史描述，并非价值评判。",
+      "id": 23,
+      "startMs": 116820,
+      "endMs": 125300,
+      "en": "there are the good islands. The Polynesians colonized them, spreading their culture and society to dozens of remote islands of all sizes. Some",
+      "zh": "还有那些条件合适的岛屿。波利尼西亚人在那里拓居，把……自己的文化和社会生活带到几十座大小各异的偏远岛屿上。其中有些岛……",
+      "note": "good 在此指能维持定居所需的环境条件；拓居是历史描述，并非价值评判。 remote 表距离远、难抵达；of all sizes 强调多样，不是精确抽样。",
       "vocabs": [
         {
           "word": "the good islands",
@@ -365,27 +350,12 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 120599,
-      "endMs": 125240,
-      "en": "their culture and society to dozens of remote islands of all sizes. Some",
-      "zh": "自己的文化和社会生活带到几十座大小各异的偏远岛屿上。其中有些岛……",
-      "note": "remote 表距离远、难抵达；of all sizes 强调多样，不是精确抽样。",
-      "vocabs": [
-        {
-          "word": "remote islands of all sizes",
-          "meaning": "大小各异的偏远岛屿",
-          "example": "The book includes maps of remote islands of all sizes."
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "startMs": 125240,
-      "endMs": 129800,
-      "en": "united in kingdoms spanning many islands, others were independent, many",
-      "zh": "联合成横跨多岛的王国，有些保持独立，还有不少岛上……",
-      "note": "spanning 修饰 kingdoms；others 指其他岛屿社群，并不是一个统一历史进程。",
+      "id": 24,
+      "startMs": 125300,
+      "endMs": 134280,
+      "en": "united in kingdoms spanning many islands, others were independent, many home to competing and belligerent tribes. And although thousands of",
+      "zh": "联合成横跨多岛的王国，有些保持独立，还有不少岛上……有彼此竞争、时有冲突的部族。尽管有些岛相隔数千……",
+      "note": "spanning 修饰 kingdoms；others 指其他岛屿社群，并不是一个统一历史进程。 是影片的概括性措辞，不宜把历史上不同社群一律描述为好战。",
       "vocabs": [
         {
           "word": "kingdoms spanning many islands",
@@ -395,24 +365,9 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 129800,
-      "endMs": 134280,
-      "en": "home to competing and belligerent tribes. And although thousands of",
-      "zh": "有彼此竞争、时有冲突的部族。尽管有些岛相隔数千……",
-      "note": "是影片的概括性措辞，不宜把历史上不同社群一律描述为好战。",
-      "vocabs": [
-        {
-          "word": "competing and belligerent",
-          "meaning": "相互竞争且时有冲突的",
-          "example": "The fictional kingdoms are described as competing and belligerent."
-        }
-      ]
-    },
-    {
-      "id": 28,
+      "id": 25,
       "startMs": 134280,
-      "endMs": 138400,
+      "endMs": 138420,
       "en": "kilometers apart, even the most remote islands were connected with at least",
       "zh": "公里，就连最偏远的岛也多少还保持着……",
       "note": "although 引出相距遥远的让步；with at least 后跨到下一条。",
@@ -425,9 +380,9 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 138400,
-      "endMs": 144240,
+      "id": 26,
+      "startMs": 138420,
+      "endMs": 144320,
       "en": "some trade and exchange. A microcosm of humanity. But it didn't always work",
       "zh": "一些贸易和往来，仿佛人类社会的一个缩影。当然，这也不总能……",
       "note": "microcosm 比喻在小范围里看到更大社会的特征，不表示各处关系完全相同。",
@@ -440,12 +395,12 @@
       ]
     },
     {
-      "id": 30,
-      "startMs": 144240,
-      "endMs": 149040,
-      "en": "out. The extremely isolated Pitcairn Islands were settled for hundreds of",
-      "zh": "顺利维持下去。非常孤立的皮特凯恩群岛，曾有人在那里生活了数百……",
-      "note": "were settled 指历史上的定居过程；for hundreds of 的时间单位在下一条。",
+      "id": 27,
+      "startMs": 144320,
+      "endMs": 152560,
+      "en": "out. The extremely isolated Pitcairn Islands were settled for hundreds of years and relied on trade with each other and bigger islands hundreds of",
+      "zh": "顺利维持下去。非常孤立的皮特凯恩群岛，曾有人在那里生活了数百……年，他们依赖岛与岛之间、以及和数百……",
+      "note": "were settled 指历史上的定居过程；for hundreds of 的时间单位在下一条。 rely on 后接所依赖的对象；with 同时交代当地和较大岛屿之间的往来。",
       "vocabs": [
         {
           "word": "The extremely isolated Pitcairn Islands",
@@ -455,27 +410,12 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 149040,
-      "endMs": 152600,
-      "en": "years and relied on trade with each other and bigger islands hundreds of",
-      "zh": "年，他们依赖岛与岛之间、以及和数百……",
-      "note": "rely on 后接所依赖的对象；with 同时交代当地和较大岛屿之间的往来。",
-      "vocabs": [
-        {
-          "word": "relied on trade",
-          "meaning": "依赖贸易；有赖于贸易",
-          "example": "The village relied on trade with its neighbors."
-        }
-      ]
-    },
-    {
-      "id": 32,
-      "startMs": 152600,
-      "endMs": 156720,
-      "en": "kilometers away. And then the local",
-      "zh": "公里外较大岛屿的贸易。接着，当地的……",
-      "note": "距离短语接上前条 hundreds of；local 后面的名词还没说出，需与下条衔接。",
+      "id": 28,
+      "startMs": 152560,
+      "endMs": 160560,
+      "en": "kilometers away. And then the local population vanished. We don't know why, maybe because the islanders did the human thing and",
+      "zh": "公里外较大岛屿的贸易。接着，当地的……那里的人口后来消失了。原因不明。旁白提出一种可能：岛上居民像人类在许多地方那样，",
+      "note": "距离短语接上前条 hundreds of；local 后面的名词还没说出，需与下条衔接。 vanished 在此描述原有居民后来不再可见于当地，不说明所有人都死亡；后文是多种假设。",
       "vocabs": [
         {
           "word": "kilometers away",
@@ -485,24 +425,9 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 155000,
-      "endMs": 160520,
-      "en": "population vanished. We don't know why, maybe because the islanders did the human thing and",
-      "zh": "那里的人口后来消失了。原因不明。旁白提出一种可能：岛上居民像人类在许多地方那样，",
-      "note": "vanished 在此描述原有居民后来不再可见于当地，不说明所有人都死亡；后文是多种假设。",
-      "vocabs": [
-        {
-          "word": "population vanished",
-          "meaning": "当地人口消失了",
-          "example": "In the novel, the population vanished and left most of the buildings intact."
-        }
-      ]
-    },
-    {
-      "id": 34,
-      "startMs": 160520,
-      "endMs": 166040,
+      "id": 29,
+      "startMs": 160560,
+      "endMs": 166000,
       "en": "ravaged the natural resources until they became unsustainable. Maybe the decline on distant",
       "zh": "过度消耗自然资源，直到无以为继。也可能是远方一些……",
       "note": "unsustainable 指无法长期维持；片中把资源变化作为假设，不是对岛民的定论。",
@@ -515,9 +440,9 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 166040,
-      "endMs": 171399,
+      "id": 30,
+      "startMs": 166000,
+      "endMs": 171420,
       "en": "bigger islands severed important connections. We only know their culture declined and they",
       "zh": "大岛的衰落切断了重要联系。按影片的概括，只知道当地社会衰落，居民……",
       "note": "sever 语气比 weaken 更强；此条仍在转述前面的另一项可能原因。",
@@ -530,9 +455,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 171399,
-      "endMs": 179400,
+      "id": 31,
+      "startMs": 171420,
+      "endMs": 179500,
       "en": "left or died out. What if space is an ocean to us, a hostile place that's hard to conquer?",
       "zh": "离开了，或没有延续下来。那么，如果太空对我们就像一片险恶、难以跨越的海洋呢？",
       "note": "hostile 在这里指环境对人不友好；海洋是给太空尺度作的比方。",
@@ -545,9 +470,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 180360,
-      "endMs": 186600,
+      "id": 32,
+      "startMs": 180620,
+      "endMs": 186540,
       "en": "Would alien civilizations spread like the Polynesians? The universe is kind of a horrible",
       "zh": "外星文明也会像波利尼西亚人那样，在广阔空间里向外迁徙吗？宇宙其实有点……",
       "note": "like 引出对比；指跨海迁徙作为尺度类比，不是在把历史简化为征服。",
@@ -560,8 +485,8 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 186600,
+      "id": 33,
+      "startMs": 186540,
       "endMs": 193240,
       "en": "place. The Milky Way has around 200 billion star systems and it seems that almost all of them",
       "zh": "不友好。影片说，银河系大约有两千亿个恒星系统，而且几乎每个系统似乎都……",
@@ -575,9 +500,9 @@
       ]
     },
     {
-      "id": 39,
+      "id": 34,
       "startMs": 193240,
-      "endMs": 199880,
+      "endMs": 199900,
       "en": "have planets. Estimates vary but there may be some 300 million to tens of billions of rocky",
       "zh": "有行星。估计并不一致，但银河系里可能有三亿到数百亿颗岩质、",
       "note": "vary 表研究口径和结果有差异；很宽的区间说明不确定性。",
@@ -590,12 +515,12 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 199880,
-      "endMs": 205719,
+      "id": 35,
+      "startMs": 199900,
+      "endMs": 205680,
       "en": "Earth-like planets in the habitable zone around a star where water can be liquid. Amazing!",
       "zh": "类地行星位于恒星周围的宜居带，那里可能存在液态水。听着真不错！",
-      "note": "此处依据液态水可能存在的距离范围，不保证实际有水，更不保证适合人类居住。",
+      "note": "此处依据液态水可能存在的距离范围，不保证实际有水，更不保证适合人类居住。 这些是统计推断和模型估计，非直接发现的宜居行星数量。",
       "vocabs": [
         {
           "word": "the habitable zone",
@@ -605,9 +530,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 205719,
-      "endMs": 214920,
+      "id": 36,
+      "startMs": 207080,
+      "endMs": 214960,
       "en": "Except that most of them are terrible. Hells of lava, dead frozen worlds, bare rocks sterile",
       "zh": "可问题是，不少目的地按片中的设想都很糟：有的熔岩遍地，有的冰封死寂，也有的只是裸露岩石，被辐射弄得……",
       "note": "dead 是气氛描写，不必理解为每个世界的生命状况都已被验证。",
@@ -620,24 +545,24 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 214920,
-      "endMs": 221640,
-      "en": "from radiation blanketed by toxic atmospheres. It's easy to forget but Venus and Mars are",
+      "id": 37,
+      "startMs": 214960,
+      "endMs": 221600,
+      "en": "from radiation blanked by toxic atmospheres. It's easy to forget but Venus and Mars are",
       "zh": "难以支持生命，还被有毒的大气包围。人们容易忘记，金星和火星……",
-      "note": "blanket 作动词比喻整片覆盖；有毒是在面向人类宜居的语境下说的。",
+      "note": "blanked 是本片原音与作者字幕一致的用词，这里指被有毒大气所掩盖，通常也可用 blanketed 来表达整片覆盖。",
       "vocabs": [
         {
-          "word": "blanketed by toxic atmospheres",
-          "meaning": "被有毒大气笼罩",
-          "example": "The fictional moons are blanketed by toxic atmospheres."
+          "word": "toxic atmospheres",
+          "meaning": "有毒大气",
+          "example": "Some fictional planets have toxic atmospheres."
         }
       ]
     },
     {
-      "id": 43,
-      "startMs": 221640,
-      "endMs": 229719,
+      "id": 38,
+      "startMs": 221600,
+      "endMs": 229500,
       "en": "Earth-like too. Mars is the next human frontier and fairly exciting but Mars dust is poison",
       "zh": "也属于广义上的类地行星。火星是人类探索的下一道边界，听起来很有意思，但那里的尘埃有害，",
       "note": "frontier 比喻探索的新界线；Earth-like 在这里不等于环境和地球宜居区域一样。",
@@ -650,9 +575,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 229719,
-      "endMs": 234920,
+      "id": 39,
+      "startMs": 230060,
+      "endMs": 235080,
       "en": "and deadly radiation and low gravity will make you sick. Mars is the worst.",
       "zh": "辐射和低重力也会带来健康风险。旁白忍不住吐槽：火星太糟了。",
       "note": "deadly 描述严重风险，不表示任何剂量或每种场景都能造成同一结果。",
@@ -665,8 +590,8 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 235719,
+      "id": 40,
+      "startMs": 235780,
       "endMs": 241400,
       "en": "Except Venus is even worse, crushing you to death, burning and dissolving you in acid.",
       "zh": "但金星还要糟，按旁白的夸张描写，那里的压力、高温和酸性环境足以让人无处可逃。",
@@ -680,9 +605,9 @@
       ]
     },
     {
-      "id": 46,
+      "id": 41,
       "startMs": 242120,
-      "endMs": 247159,
+      "endMs": 247180,
       "en": "If humanity was really motivated and had the resources and energy both could be terraformed",
       "zh": "旁白设想，如果人类意愿很强，又有足够的资源和能源，两颗行星都有可能进行地球化改造，",
       "note": "if 从句给出了反事实或遥远设想的条件；不是说现实已经具备可行方案。",
@@ -695,9 +620,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 247159,
-      "endMs": 252359,
+      "id": 42,
+      "startMs": 247180,
+      "endMs": 252420,
       "en": "within maybe a thousand years. We showed how in other videos. But the thing is we already",
       "zh": "也许需要一千年左右。我们以前的视频讲过这个设想。可问题是，我们已经……",
       "note": "maybe 强调这是高度不确定的设想，不是工程工期。",
@@ -710,9 +635,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 252359,
-      "endMs": 257560,
+      "id": 43,
+      "startMs": 252420,
+      "endMs": 257360,
       "en": "have a planet that's pretty great so currently humanity's motivation is not very strong.",
       "zh": "有了一颗很不错的地球，所以按旁白的说法，目前人类没那么强的动力去做这件事。",
       "note": "motivation 指投入去做的驱动力；这是旁白对社会选择的概括。",
@@ -725,9 +650,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 258519,
-      "endMs": 263879,
+      "id": 44,
+      "startMs": 258140,
+      "endMs": 263960,
       "en": "Now let's think about this in terms of galactic expansion. If the Milky Way is",
       "zh": "现在，从星系尺度的扩张来想一想。如果银河系……",
       "note": "in terms of 告诉听众按什么角度思考；在这里不是宇宙膨胀。",
@@ -740,9 +665,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 263879,
-      "endMs": 268599,
+      "id": 45,
+      "startMs": 263960,
+      "endMs": 268180,
       "en": "like a vast ocean full of islands most are planets like Mars and Venus.",
       "zh": "像一片岛屿众多的辽阔海洋，那么其中大多数「岛」，在故事里都是像火星和金星那样的行星。",
       "note": "海洋和岛屿是比喻；「大多数」属于影片的假想情景。",
@@ -755,9 +680,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 268599,
-      "endMs": 272840,
+      "id": 46,
+      "startMs": 268700,
+      "endMs": 272940,
       "en": "Barren rocks or corals where nothing grows and the elements kill you.",
       "zh": "有的像荒秃的礁岩，寸草不生，严酷的环境足以夺命。",
       "note": "where 从句说明假想目的地；the elements 指环境条件，而非元素周期表的元素。",
@@ -770,9 +695,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 273719,
-      "endMs": 279479,
+      "id": 47,
+      "startMs": 273760,
+      "endMs": 279340,
       "en": "Imagine boarding a generation ship to travel for 100 years or more only to arrive at a new star",
       "zh": "想象登上一艘跨世代飞船，航行一百年，甚至更久，才抵达另一颗恒星。",
       "note": "generation ship 是为多代人在漫长航程中接续生活设想的飞船，并非已实现的技术。",
@@ -785,9 +710,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 279479,
-      "endMs": 287079,
+      "id": 48,
+      "startMs": 279340,
+      "endMs": 287120,
       "en": "and then you get a Mars or worse a Venus. What a letdown! Terraforming them is such an",
       "zh": "结果只找到一颗火星，甚至是更糟的金星。太让人失望了！要改造这样的行星，得投入……",
       "note": "感叹句强调预期落空；火星和金星是类比中的目的地类型。",
@@ -800,9 +725,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 287079,
-      "endMs": 291879,
+      "id": 49,
+      "startMs": 287120,
+      "endMs": 291940,
       "en": "intense investment in terms of resources to make it worth spending the time to travel to",
       "zh": "大量资源。如果落脚点条件这么差，长途星际旅行的时间成本也就很难说划算。",
       "note": "intense 描写投入规模；结合前后文，重点是恶劣目的地难以抵偿资源与航行时间，不是在给出工程步骤。",
@@ -815,9 +740,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 291879,
-      "endMs": 298039,
+      "id": 50,
+      "startMs": 291940,
+      "endMs": 297660,
       "en": "the stars for bad planets. Maybe the simple reason we don't see galaxy spanning civilizations",
       "zh": "如果大多数行星都这么不理想，这或许就是我们看不到横跨银河的文明的一个简单原因。",
       "note": "galaxy spanning 作复合修饰；书面语也常加连字符。前面的 maybe 标明这只是一种解释。",
@@ -830,9 +755,9 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 298039,
-      "endMs": 302359,
+      "id": 51,
+      "startMs": 297660,
+      "endMs": 302600,
       "en": "is that the economics just don't add up for almost all of the star systems out there.",
       "zh": "在那样的设想里，对几乎所有恒星系统来说，这笔账都不划算。",
       "note": "add up 可指一件事合理或可行，在这里借账目讲成本与收益，并非给出硬性经济定律。",
@@ -845,12 +770,12 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 303159,
-      "endMs": 308759,
-      "en": "But wait you might say it's actually easy. A high-tech race with unlimited resources",
-      "zh": "不过你也许会反问：这挺容易吧？一个技术先进、资源无限的文明……",
-      "note": "race 在这段科幻设定指外星文明，不用于给现实人群排序；unlimited 是反方假设。",
+      "id": 52,
+      "startMs": 303180,
+      "endMs": 310120,
+      "en": "But wait you might say it's actually easy. A high-tech race with unlimited resources could automate this process.",
+      "zh": "不过你也许会反问：这挺容易吧？一个技术先进、资源无限的文明……完全可以把这个过程自动化。",
+      "note": "race 在这段科幻设定指外星文明，不用于给现实人群排序；unlimited 是反方假设。 this 指前面想象的行星改造与扩张；could 表在假设条件下可能，并不证明现实可行。",
       "vocabs": [
         {
           "word": "a high-tech race",
@@ -860,27 +785,12 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 308759,
-      "endMs": 320599,
-      "en": "could automate this process.",
-      "zh": "完全可以把这个过程自动化。",
-      "note": "this 指前面想象的行星改造与扩张；could 表在假设条件下可能，并不证明现实可行。",
-      "vocabs": [
-        {
-          "word": "automate this process",
-          "meaning": "让这个过程自动化",
-          "example": "The team hopes to automate this process after documenting the steps."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 310000,
-      "endMs": 314000,
-      "en": "sending thinking machines that report back every few thousand years,",
-      "zh": "……派出具备智能的机器，隔上几千年再回报一次进展，",
-      "note": "back 暗示把消息反馈给最初派遣者；机器人时间尺度是科幻设定。",
+      "id": 53,
+      "startMs": 310480,
+      "endMs": 318100,
+      "en": "sending thinking machines that report back every few thousand years, with new planets ready for fresh settlers or automated ships with embryos.",
+      "zh": "……派出具备智能的机器，隔上几千年再回报一次进展，可能发现适合新定居者的行星，或者设想由自动飞船搭载胚胎。",
+      "note": "back 暗示把消息反馈给最初派遣者；机器人时间尺度是科幻设定。 fresh 在此指新来的；两种内容都属于假想方案，不是现实技术或做法。",
       "vocabs": [
         {
           "word": "report back",
@@ -890,24 +800,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 314000,
-      "endMs": 318000,
-      "en": "with new planets ready for fresh settlers or automated ships with embryos.",
-      "zh": "可能发现适合新定居者的行星，或者设想由自动飞船搭载胚胎。",
-      "note": "fresh 在此指新来的；两种内容都属于假想方案，不是现实技术或做法。",
-      "vocabs": [
-        {
-          "word": "ready for fresh settlers",
-          "meaning": "准备好迎接新定居者",
-          "example": "The game presents a fictional valley ready for fresh settlers."
-        }
-      ]
-    },
-    {
-      "id": 61,
-      "startMs": 318000,
-      "endMs": 322000,
+      "id": 54,
+      "startMs": 318560,
+      "endMs": 321740,
       "en": "But if it were that easy, someone would have done it by now.",
       "zh": "不过，假如事情真那么容易，按影片的推想，应该早就有文明做过了。",
       "note": "would have 加过去分词，表达与假设相联系的结果而非事实。",
@@ -920,9 +815,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 322000,
-      "endMs": 327000,
+      "id": 55,
+      "startMs": 322460,
+      "endMs": 326820,
       "en": "So either we are really alone, or it's not easy.",
       "zh": "要么我们真是孤单的，要么这件事并不容易。",
       "note": "either 与后面的 or 连成两项可能；是作者的简化设问，不是排除其他解释。",
@@ -935,12 +830,12 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 327000,
-      "endMs": 331000,
-      "en": "Thinking about alien civilizations, you need to make loads of assumptions,",
-      "zh": "要讨论外星文明，免不了得先作一大堆假设。",
-      "note": "loads of 是非正式的「很多」，这里提醒结论依赖前提。",
+      "id": 56,
+      "startMs": 327720,
+      "endMs": 336360,
+      "en": "Thinking about alien civilizations, you need to make loads of assumptions, and for this video we're assuming that space is hard even for high-tech civilizations",
+      "zh": "要讨论外星文明，免不了得先作一大堆假设。这支影片假定，就算对高度发达的文明来说，太空旅行也很难，",
+      "note": "loads of 是非正式的「很多」，这里提醒结论依赖前提。 明确标出模拟前提，后面的场景不是观测结果。",
       "vocabs": [
         {
           "word": "make loads of assumptions",
@@ -950,24 +845,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 331000,
-      "endMs": 336000,
-      "en": "and for this video we're assuming that space is hard even for high-tech civilizations",
-      "zh": "这支影片假定，就算对高度发达的文明来说，太空旅行也很难，",
-      "note": "明确标出模拟前提，后面的场景不是观测结果。",
-      "vocabs": [
-        {
-          "word": "we're assuming that",
-          "meaning": "我们假定……",
-          "example": "We're assuming that the shop will open on time."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 336000,
-      "endMs": 339000,
+      "id": 57,
+      "startMs": 336360,
+      "endMs": 339420,
       "en": "that have broken free from the limitations we have today.",
       "zh": "即使它们早已突破了我们今天面临的限制。",
       "note": "break free from 可形容不再受某个条件拘束，这里是科幻框架。",
@@ -980,9 +860,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 339000,
-      "endMs": 342000,
+      "id": 58,
+      "startMs": 340420,
+      "endMs": 342260,
       "en": "Now, things are getting exciting.",
       "zh": "接下来的设想就有意思了。",
       "note": "进行时写变化趋势；常用来进入叙事的新阶段。",
@@ -995,12 +875,12 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 342000,
-      "endMs": 347000,
-      "en": "So what if alien civilizations actually ignore the bad islands",
-      "zh": "如果外星文明真的绕开那些条件不好的「岛屿」，",
-      "note": "islands 是对银河系中相对孤立的星球或恒星系统的比喻，不指地球上的岛。",
+      "id": 59,
+      "startMs": 342260,
+      "endMs": 349780,
+      "en": "So what if alien civilizations actually ignore the bad islands and just pick the very best?",
+      "zh": "如果外星文明真的绕开那些条件不好的「岛屿」，只挑条件最好的呢？",
+      "note": "islands 是对银河系中相对孤立的星球或恒星系统的比喻，不指地球上的岛。 very 放在最高级前，加强范围和语气。",
       "vocabs": [
         {
           "word": "ignore the bad islands",
@@ -1010,24 +890,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 347000,
-      "endMs": 350000,
-      "en": "and just pick the very best?",
-      "zh": "只挑条件最好的呢？",
-      "note": "very 放在最高级前，加强范围和语气。",
-      "vocabs": [
-        {
-          "word": "pick the very best",
-          "meaning": "只挑最好的",
-          "example": "We have room for three designs, so pick the very best."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 350000,
-      "endMs": 354000,
+      "id": 60,
+      "startMs": 350440,
+      "endMs": 353740,
       "en": "Stringing together island empires like the Polynesians.",
       "zh": "那就像波利尼西亚人曾把不同岛屿联结起来一样，在星际间串起「群岛式」文明。",
       "note": "以大洋洲历史作类比，不等于各岛社会是同一种政体，或现实扩张与科幻相同。",
@@ -1040,9 +905,9 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 354000,
-      "endMs": 357000,
+      "id": 61,
+      "startMs": 354860,
+      "endMs": 356640,
       "en": "Thousands of galactic empires.",
       "zh": "成千上万的银河文明。",
       "note": "是本段标题，意在描绘想象的规模，不是已知天体文明统计。",
@@ -1055,12 +920,12 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 357000,
-      "endMs": 360000,
-      "en": "Every star moves in its own orbit through the galaxy,",
-      "zh": "每颗恒星都沿着自己的轨道在银河系里运动，",
-      "note": "its own 强调各自；orbit 指运动路径。",
+      "id": 62,
+      "startMs": 357600,
+      "endMs": 362940,
+      "en": "Every star moves in its own orbit through the galaxy, and most stellar neighborhoods are only temporary.",
+      "zh": "每颗恒星都沿着自己的轨道在银河系里运动，所以大多数恒星的邻里关系只是暂时的。",
+      "note": "its own 强调各自；orbit 指运动路径。 本片的星际帝国均属思想实验，并非已发现外星文明。 neighborhood 把星体附近区域比作邻里，不表示社会组织。",
       "vocabs": [
         {
           "word": "moves in its own orbit",
@@ -1070,27 +935,12 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 360000,
-      "endMs": 363000,
-      "en": "and most stellar neighborhoods are only temporary.",
-      "zh": "所以大多数恒星的邻里关系只是暂时的。",
-      "note": "neighborhood 把星体附近区域比作邻里，不表示社会组织。",
-      "vocabs": [
-        {
-          "word": "stellar neighborhoods",
-          "meaning": "恒星邻域；相互邻近的一群恒星",
-          "example": "The atlas compares several stellar neighborhoods."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 363000,
-      "endMs": 367000,
-      "en": "At any given time, in some regions there will be more good islands than in others,",
-      "zh": "在任一时刻，有些区域条件好的「岛屿」会比别处更多，",
-      "note": "given 在这里表示选定的时刻，档期不必具体指定。",
+      "id": 63,
+      "startMs": 363460,
+      "endMs": 371700,
+      "en": "At any given time, in some regions there will be more good islands than in others, while simply because of bad luck, other regions will be pretty isolated.",
+      "zh": "在任一时刻，有些区域条件好的「岛屿」会比别处更多，另一些区域只因碰巧位置不佳，就会相当孤立。",
+      "note": "given 在这里表示选定的时刻，档期不必具体指定。 这里的 luck 把银河系中位置偶然不利说得口语化。",
       "vocabs": [
         {
           "word": "At any given time",
@@ -1100,27 +950,12 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 367000,
-      "endMs": 372000,
-      "en": "while simply because of bad luck, other regions will be pretty isolated.",
-      "zh": "另一些区域只因碰巧位置不佳，就会相当孤立。",
-      "note": "这里的 luck 把银河系中位置偶然不利说得口语化。",
-      "vocabs": [
-        {
-          "word": "because of bad luck",
-          "meaning": "因为运气不好；因为碰巧不利",
-          "example": "The first team arrived late because of bad luck with the buses."
-        }
-      ]
-    },
-    {
-      "id": 75,
-      "startMs": 372000,
-      "endMs": 375000,
-      "en": "Earth might currently be in one of these backwaters,",
-      "zh": "地球眼下也许就在这样一片偏远地带，",
-      "note": "backwater 本指回水处，引申为偏远地方；是片中提出的可能性。",
+      "id": 64,
+      "startMs": 372520,
+      "endMs": 379540,
+      "en": "Earth might currently be in one of these backwaters, surrounded by really bad islands for dozens of light years in all directions.",
+      "zh": "地球眼下也许就在这样一片偏远地带，四面八方几十光年内，周围都是条件不佳的「岛屿」。",
+      "note": "backwater 本指回水处，引申为偏远地方；是片中提出的可能性。 光年是距离单位；「岛屿条件差」是影片假设，不是盘点了真实目的地。",
       "vocabs": [
         {
           "word": "in one of these backwaters",
@@ -1130,27 +965,12 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 375000,
-      "endMs": 380000,
-      "en": "surrounded by really bad islands for dozens of light years in all directions.",
-      "zh": "四面八方几十光年内，周围都是条件不佳的「岛屿」。",
-      "note": "光年是距离单位；「岛屿条件差」是影片假设，不是盘点了真实目的地。",
-      "vocabs": [
-        {
-          "word": "in all directions",
-          "meaning": "朝所有方向；四面八方",
-          "example": "The paths branch out in all directions."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 380000,
-      "endMs": 384000,
-      "en": "We may be Pitcairn Island, so isolated that nobody knows we're here",
-      "zh": "我们可能像皮特凯恩岛，偏僻到没有别人知道这里有人，",
-      "note": "so ... that ... 引出结果；实际岛屿仅用于类比地理偏远。",
+      "id": 65,
+      "startMs": 380360,
+      "endMs": 387200,
+      "en": "We may be Pitcairn Island, so isolated that nobody knows we're here or cares to establish a colony so remote.",
+      "zh": "我们可能像皮特凯恩岛，偏僻到没有别人知道这里有人，也没人对这么远的地方感兴趣，想来定居。",
+      "note": "so ... that ... 引出结果；实际岛屿仅用于类比地理偏远。 remote 在这里指距离远、难以抵达，不是线上运行。",
       "vocabs": [
         {
           "word": "so isolated that",
@@ -1160,24 +980,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 384000,
-      "endMs": 387000,
-      "en": "or cares to establish a colony so remote.",
-      "zh": "也没人对这么远的地方感兴趣，想来定居。",
-      "note": "remote 在这里指距离远、难以抵达，不是线上运行。",
-      "vocabs": [
-        {
-          "word": "so remote",
-          "meaning": "如此偏远",
-          "example": "The trail reaches a valley so remote that few people visit."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 387000,
-      "endMs": 391000,
+      "id": 66,
+      "startMs": 388060,
+      "endMs": 391320,
       "en": "But elsewhere in the Milky Way, good islands may be more common.",
       "zh": "但银河系的其他地方，适合居住的「岛屿」可能更常见。",
       "note": "may be 表设想中的分布，不是已发现大量外星定居点。",
@@ -1190,12 +995,12 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 391000,
-      "endMs": 395000,
-      "en": "There it would be relatively easy for a high-tech civilization",
-      "zh": "在那里，对高度发达的文明而言，",
-      "note": "relatively 表相对于其他位置更容易，不等于现实中的星际旅行很简单。",
+      "id": 67,
+      "startMs": 392060,
+      "endMs": 399380,
+      "en": "There it would be relatively easy for a high-tech civilization to jump from one good star system to the next, creating connected empires.",
+      "zh": "在那里，对高度发达的文明而言，或许比较容易从一个合适的恒星系统跳到下一个，逐步连成横跨多个恒星系统的文明。",
+      "note": "relatively 表相对于其他位置更容易，不等于现实中的星际旅行很简单。 to the next 表顺次前进；这是假想在同一银河系内的扩展。",
       "vocabs": [
         {
           "word": "relatively easy",
@@ -1205,27 +1010,12 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 395000,
-      "endMs": 400000,
-      "en": "to jump from one good star system to the next, creating connected empires.",
-      "zh": "或许比较容易从一个合适的恒星系统跳到下一个，逐步连成横跨多个恒星系统的文明。",
-      "note": "to the next 表顺次前进；这是假想在同一银河系内的扩展。",
-      "vocabs": [
-        {
-          "word": "from one good star system to the next",
-          "meaning": "从一个合适的恒星系统到下一个",
-          "example": "The fictional crew travels from one good star system to the next."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 400000,
-      "endMs": 405000,
-      "en": "Strings of worlds, with all the adventure and challenges of expansion,",
-      "zh": "一个又一个世界串起来，探索新地方的种种冒险与难题也随之而来，",
-      "note": "string 作名词比喻连续串联，不是物理上的绳子。",
+      "id": 68,
+      "startMs": 400500,
+      "endMs": 407200,
+      "en": "Strings of worlds, with all the adventure and challenges of expansion, even to really good planets.",
+      "zh": "一个又一个世界串起来，探索新地方的种种冒险与难题也随之而来，即使目的地本身条件非常好，也一样。",
+      "note": "string 作名词比喻连续串联，不是物理上的绳子。 really 口语地加强 good；指这一叙事里的相对适居性。",
       "vocabs": [
         {
           "word": "Strings of worlds",
@@ -1235,24 +1025,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 405000,
-      "endMs": 408000,
-      "en": "even to really good planets.",
-      "zh": "即使目的地本身条件非常好，也一样。",
-      "note": "really 口语地加强 good；指这一叙事里的相对适居性。",
-      "vocabs": [
-        {
-          "word": "really good planets",
-          "meaning": "条件真的很好的行星",
-          "example": "The game offers a few really good planets for the next chapter."
-        }
-      ]
-    },
-    {
-      "id": 84,
-      "startMs": 408000,
-      "endMs": 411000,
+      "id": 69,
+      "startMs": 407780,
+      "endMs": 410260,
       "en": "Do they need to animate dead worlds with oceans?",
       "zh": "它们是否要设想让那些有海洋、却尚无生命的世界重新活跃起来？",
       "note": "dead 是科幻形容，不表示这些行星已确认存在或曾经有过生命。",
@@ -1265,9 +1040,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 411000,
-      "endMs": 415000,
+      "id": 70,
+      "startMs": 410900,
+      "endMs": 414640,
       "en": "How do they cope with alien microorganisms or strange ecosystems?",
       "zh": "面对陌生微生物或奇特的生态系统，它们又如何适应？",
       "note": "cope with 只表示面对困难，并未给出实际工程方案。",
@@ -1280,9 +1055,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 415000,
-      "endMs": 419000,
+      "id": 71,
+      "startMs": 415160,
+      "endMs": 419220,
       "en": "Do they need to burn it all down and create a mirror of their home world?",
       "zh": "是在科幻设定中完全替换原有环境，把它变成家乡的翻版？",
       "note": "mirror 在此比喻十分相像；影片提出剧情假设，不是现实生态建议。",
@@ -1295,9 +1070,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 419000,
-      "endMs": 421000,
+      "id": 72,
+      "startMs": 419600,
+      "endMs": 420460,
       "en": "Or do they adapt?",
       "zh": "还是让自己去适应那里？",
       "note": "与上一句的环境改变相对，短问句突出选择。",
@@ -1310,9 +1085,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 421000,
-      "endMs": 425000,
+      "id": 73,
+      "startMs": 421100,
+      "endMs": 424400,
       "en": "How many centuries do they need to make a planet truly their home?",
       "zh": "它们又要花多少个世纪，才会真正把一颗行星变成家园？",
       "note": "make 加宾语和补语，表示使对象变成某种状态；未给出实际时间表。",
@@ -1325,9 +1100,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 425000,
-      "endMs": 430000,
+      "id": 74,
+      "startMs": 425380,
+      "endMs": 429360,
       "en": "Empires expanding in regions full of good islands would probably meet each other.",
       "zh": "影片设想，在条件好的「岛屿」密集处，向外发展的文明很可能相互遇见。",
       "note": "would 与 probably 保留假设性，each other 表相互。",
@@ -1340,12 +1115,12 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 430000,
-      "endMs": 433000,
-      "en": "Maybe they trade, maybe they fight, maybe they have coffee",
-      "zh": "也许它们会交易，也许会发生冲突，或者干脆喝杯咖啡，",
-      "note": "反复使用 maybe，幽默对比外星文明互动的许多想象。",
+      "id": 75,
+      "startMs": 429380,
+      "endMs": 435160,
+      "en": "Maybe they trade, maybe they fight, maybe they have coffee and chat about the meaning of it all.",
+      "zh": "也许它们会交易，也许会发生冲突，或者干脆喝杯咖啡，聊聊这一切有什么意义。",
+      "note": "反复使用 maybe，幽默对比外星文明互动的许多想象。 it all 泛指前面整段想象，也带一点对人生意义的玩笑。",
       "vocabs": [
         {
           "word": "maybe they have coffee",
@@ -1355,27 +1130,12 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 433000,
-      "endMs": 436000,
-      "en": "and chat about the meaning of it all.",
-      "zh": "聊聊这一切有什么意义。",
-      "note": "it all 泛指前面整段想象，也带一点对人生意义的玩笑。",
-      "vocabs": [
-        {
-          "word": "the meaning of it all",
-          "meaning": "这一切的意义",
-          "example": "They sat by the lake discussing the meaning of it all."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 436000,
-      "endMs": 438000,
-      "en": "And just like some of the Polynesian islands,",
-      "zh": "就像波利尼西亚的一些岛屿曾经历过的历史变化一样，",
-      "note": "some 限定范围，不能把多样的岛屿历史混为一谈。",
+      "id": 76,
+      "startMs": 435840,
+      "endMs": 444140,
+      "en": "And just like some of the Polynesian islands, it's likely that many of these planets would be abandoned or for the empires to break apart for a number of reasons.",
+      "zh": "就像波利尼西亚的一些岛屿曾经历过的历史变化一样，影片推测，其中不少行星也可能被放弃，由这些行星连成的文明网络，也可能因种种原因解体。",
+      "note": "some 限定范围，不能把多样的岛屿历史混为一谈。 被动式强调行星不再居住或维系，不规定具体原因。 a number of 表有好几个，后文开始举例。",
       "vocabs": [
         {
           "word": "some of the Polynesian islands",
@@ -1385,42 +1145,12 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 438000,
-      "endMs": 441000,
-      "en": "it's likely that many of these planets would be abandoned",
-      "zh": "影片推测，其中不少行星也可能被放弃，",
-      "note": "被动式强调行星不再居住或维系，不规定具体原因。",
-      "vocabs": [
-        {
-          "word": "would be abandoned",
-          "meaning": "可能遭到放弃",
-          "example": "Several small warehouses would be abandoned under the plan."
-        }
-      ]
-    },
-    {
-      "id": 94,
-      "startMs": 441000,
-      "endMs": 445000,
-      "en": "or for the empires to break apart for a number of reasons.",
-      "zh": "由这些行星连成的文明网络，也可能因种种原因解体。",
-      "note": "a number of 表有好几个，后文开始举例。",
-      "vocabs": [
-        {
-          "word": "for a number of reasons",
-          "meaning": "出于若干原因",
-          "example": "The schedule changed for a number of reasons."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 445000,
-      "endMs": 448000,
-      "en": "First of all, most great neighborhoods would dissolve over time",
-      "zh": "首先，按设想，多数曾经紧密的恒星邻域会随时间瓦解，",
-      "note": "dissolve 借溶解说结构消散，指恒星相对位置变化，不是恒星消失。",
+      "id": 77,
+      "startMs": 445100,
+      "endMs": 450460,
+      "en": "First of all, most great neighborhoods would dissolve over time and connected islands would become remote.",
+      "zh": "首先，按设想，多数曾经紧密的恒星邻域会随时间瓦解，原本相连的「岛屿」就会变得彼此遥远。",
+      "note": "dissolve 借溶解说结构消散，指恒星相对位置变化，不是恒星消失。 会从连通到偏远，正对应前文的恒星邻域会变动。",
       "vocabs": [
         {
           "word": "would dissolve over time",
@@ -1430,24 +1160,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 448000,
-      "endMs": 451000,
-      "en": "and connected islands would become remote.",
-      "zh": "原本相连的「岛屿」就会变得彼此遥远。",
-      "note": "会从连通到偏远，正对应前文的恒星邻域会变动。",
-      "vocabs": [
-        {
-          "word": "would become remote",
-          "meaning": "会变得遥远或偏僻",
-          "example": "If the ferry stopped, the village would become remote again."
-        }
-      ]
-    },
-    {
-      "id": 97,
-      "startMs": 451000,
-      "endMs": 456000,
+      "id": 78,
+      "startMs": 451040,
+      "endMs": 455980,
       "en": "Then it just may be the nature of civilization to become unsustainable or self-destructive.",
       "zh": "再者，影片也在问：文明会不会发展到难以维系、甚至自我毁灭的地步？",
       "note": "may 强调是关于文明的一种推测，不是所谓普遍规律。",
@@ -1460,9 +1175,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 456000,
-      "endMs": 461000,
+      "id": 79,
+      "startMs": 456660,
+      "endMs": 460520,
       "en": "Humanity is extremely young and we've already flirted with extinction.",
       "zh": "按影片的说法，人类文明还很年轻，却已经和灭绝风险擦肩过。",
       "note": "flirt with 借日常动作比喻玩火或接近风险；不是已经灭绝。",
@@ -1475,12 +1190,12 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 461000,
-      "endMs": 465000,
-      "en": "There are numerous existential risks, cultural, technological and environmental",
-      "zh": "威胁文明存续的风险很多，可能来自文化、技术或环境。",
-      "note": "existential 在此指事关持续存在，不是存在主义哲学。",
+      "id": 80,
+      "startMs": 461200,
+      "endMs": 468620,
+      "en": "There are numerous existential risks, cultural, technological and environmental that any civilization has to deal with and",
+      "zh": "威胁文明存续的风险很多，可能来自文化、技术或环境。这些都是任何文明都得应对的风险。而且，",
+      "note": "existential 在此指事关持续存在，不是存在主义哲学。 deal with 后接要处理的问题；本条承接上文的生存风险。",
       "vocabs": [
         {
           "word": "existential risks",
@@ -1490,24 +1205,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 465000,
-      "endMs": 467899,
-      "en": "that any civilization has to deal with and",
-      "zh": "这些都是任何文明都得应对的风险。而且，",
-      "note": "deal with 后接要处理的问题；本条承接上文的生存风险。",
-      "vocabs": [
-        {
-          "word": "has to deal with",
-          "meaning": "不得不应对",
-          "example": "Every small museum has to deal with storage limits."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 468580,
-      "endMs": 474859,
+      "id": 81,
+      "startMs": 468620,
+      "endMs": 475040,
       "en": "Smaller colonies on new planets would likely be less resilient than their home worlds and in bigger danger of dying out",
       "zh": "新行星上的小型聚居地可能不如母星经得起冲击，也更有可能消亡。",
       "note": "resilient 指受打击后仍能维持或恢复；would likely 表假设。",
@@ -1520,9 +1220,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 475339,
-      "endMs": 482179,
+      "id": 82,
+      "startMs": 475580,
+      "endMs": 482260,
       "en": "Whenever this happens, this would leave a good island free again for others to rediscover and colonize. It's free real estate",
       "zh": "每当这种事发生，一座好“岛屿”就又空了出来，别的文明或许能重新发现并定居。白捡的地盘啊！",
       "note": "real estate 本指房地产，这里套用网络笑话打趣，并非实际地产。",
@@ -1535,12 +1235,12 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 482980,
-      "endMs": 485699,
-      "en": "Also space is just a different ballpark",
-      "zh": "而且，太空这事完全是另一种情形。",
-      "note": "ballpark 原指球场，此处把不同处境比作换了一个比赛场地。",
+      "id": 83,
+      "startMs": 483120,
+      "endMs": 491800,
+      "en": "Also space is just a different ballpark The enormous distances between stars make it hard to maintain a consistent civilization",
+      "zh": "而且，太空这事完全是另一种情形。恒星间的距离大得惊人，很难让文明始终保持一致。",
+      "note": "ballpark 原指球场，此处把不同处境比作换了一个比赛场地。 maintain 强调长期维持；这里说远距离可能带来的沟通与文化差异。",
       "vocabs": [
         {
           "word": "a different ballpark",
@@ -1550,24 +1250,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 486059,
-      "endMs": 491859,
-      "en": "The enormous distances between stars make it hard to maintain a consistent civilization",
-      "zh": "恒星间的距离大得惊人，很难让文明始终保持一致。",
-      "note": "maintain 强调长期维持；这里说远距离可能带来的沟通与文化差异。",
-      "vocabs": [
-        {
-          "word": "maintain a consistent civilization",
-          "meaning": "维持一个整体连贯的文明",
-          "example": "The novel asks whether distant settlements can maintain a consistent civilization."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 492219,
-      "endMs": 494780,
+      "id": 84,
+      "startMs": 492600,
+      "endMs": 494880,
       "en": "Just think about how many cultures we have on earth alone",
       "zh": "想想看，单是地球上就有多少种文化。",
       "note": "alone 放在范围之后，强调只算这个地方。",
@@ -1580,9 +1265,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 495460,
-      "endMs": 499219,
+      "id": 85,
+      "startMs": 495640,
+      "endMs": 499420,
       "en": "Imagine if sending a message between continents took decades to arrive",
       "zh": "想象一下，如果在各大洲之间传条消息，也得几十年才能送到。",
       "note": "take 加时长再接 to，说明做一件事耗时多久；此处是类比设想。",
@@ -1595,9 +1280,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 499859,
-      "endMs": 505899,
+      "id": 86,
+      "startMs": 500240,
+      "endMs": 506020,
       "en": "Would colonies care what the home world wants from them if it can neither help nor really enforce its will on them",
       "zh": "如果母星既帮不上忙，也很难让各地按它的意愿行事，那些聚居地还会在乎母星的要求吗？",
       "note": "neither 与 nor 同时否定两件事；整句是虚构条件下的反问。",
@@ -1610,9 +1295,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 506299,
-      "endMs": 512179,
+      "id": 87,
+      "startMs": 506300,
+      "endMs": 512160,
       "en": "This also would make interstellar war except the genocidal kind completely uneconomic",
       "zh": "照旁白设想，这也会让星际战争在经济上极不划算，意在彻底灭绝对方的极端情况除外。",
       "note": "uneconomic 指所需资源远超可能回报；这里只是虚构情景的成本比较。",
@@ -1625,25 +1310,25 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 512780,
-      "endMs": 518019,
-      "en": "Would you go to war with someone because their great-grandfather killed yours at these distances?",
-      "zh": "隔着这么远，你会为了几代人以前的血仇而开战吗？",
-      "note": "at 引出假设的距离条件；旁白用夸张的反问强调成本和时间。",
+      "id": 88,
+      "startMs": 512820,
+      "endMs": 516540,
+      "en": "Would you go to war with someone because their great-grandfather killed yours?",
+      "zh": "你会为了几代人以前的血仇而开战吗？",
+      "note": "反问句用 great-grandfather 指曾祖父，突出事件与当事人已隔了数代。",
       "vocabs": [
         {
-          "word": "at these distances",
-          "meaning": "隔着如此遥远的距离",
-          "example": "At these distances, the signs are difficult to read."
+          "word": "great-grandfather",
+          "meaning": "曾祖父；外曾祖父",
+          "example": "My great-grandfather lived in a small village."
         }
       ]
     },
     {
-      "id": 110,
-      "startMs": 518140,
-      "endMs": 521420,
-      "en": "It's not like anyone could easily sneak up on each other anyway",
+      "id": 89,
+      "startMs": 516540,
+      "endMs": 521460,
+      "en": "At these distances, it's not like anyone could easily sneak up on each other anyway.",
       "zh": "况且，相隔如此遥远，各方也很难在不被察觉的情况下接近彼此。",
       "note": "sneak up on 表不被察觉地接近；本条保留宏观设想，不讨论具体做法。",
       "vocabs": [
@@ -1655,12 +1340,12 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 522299,
-      "endMs": 524420,
-      "en": "and on a much more fundamental level if",
-      "zh": "而在更根本的层面上，如果",
-      "note": "用来从表层现象转向基础解释；if 条件接下一条。",
+      "id": 90,
+      "startMs": 522400,
+      "endMs": 530940,
+      "en": "and on a much more fundamental level if Island empires don't exchange relevant amounts of genetic information if there are no hookups between worlds",
+      "zh": "而在更根本的层面上，如果这些“岛屿帝国”之间没有足够的基因交流，也就是不同世界的居民很少有繁衍上的往来，",
+      "note": "用来从表层现象转向基础解释；if 条件接下一条。 此处指群体间自然的基因交流；hookups 是原片口语玩笑，不是技术术语。",
       "vocabs": [
         {
           "word": "on a much more fundamental level",
@@ -1670,24 +1355,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 524780,
-      "endMs": 530859,
-      "en": "Island empires don't exchange relevant amounts of genetic information if there are no hookups between worlds",
-      "zh": "这些“岛屿帝国”之间没有足够的基因交流，也就是不同世界的居民很少有繁衍上的往来，",
-      "note": "此处指群体间自然的基因交流；hookups 是原片口语玩笑，不是技术术语。",
-      "vocabs": [
-        {
-          "word": "genetic information",
-          "meaning": "遗传信息",
-          "example": "The course explains how genetic information is passed across generations."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 531140,
-      "endMs": 537219,
+      "id": 91,
+      "startMs": 531440,
+      "endMs": 537520,
       "en": "Sooner or later these populations will develop in different directions and eventually become different species",
       "zh": "这些群体迟早可能各自演化，最终成为不同物种。",
       "note": "directions 比喻演化路径；原片为长期隔离情景的推想。",
@@ -1700,9 +1370,9 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 537939,
-      "endMs": 541120,
+      "id": 92,
+      "startMs": 538160,
+      "endMs": 541240,
       "en": "Making it less likely that they'll want to be under common rule",
       "zh": "那样一来，他们可能更不愿意接受共同治理。",
       "note": "rule 在这里是统治或治理，不是一条守则；这是影片对社会后果的假设。",
@@ -1715,12 +1385,12 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 541900,
-      "endMs": 549379,
-      "en": "So the idea of enormously big connected empires may just not be feasible if the galaxy is an ocean where good islands",
-      "zh": "所以，如果银河系真像大海，宜居的“岛屿”",
-      "note": "feasible 指现实条件下能实现；may 仍保留推测。",
+      "id": 93,
+      "startMs": 541740,
+      "endMs": 550520,
+      "en": "So the idea of enormously big connected empires may just not be feasible if the galaxy is an ocean where good islands are few and far between",
+      "zh": "所以，如果银河系真像大海，宜居的“岛屿”少而分散，那么超大规模、彼此连通的帝国，或许并不现实。",
+      "note": "feasible 指现实条件下能实现；may 仍保留推测。 固定习语，兼有数量少和间隔远的感觉。",
       "vocabs": [
         {
           "word": "may just not be feasible",
@@ -1730,24 +1400,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 549420,
-      "endMs": 550859,
-      "en": "are few and far between",
-      "zh": "少而分散，那么超大规模、彼此连通的帝国，或许并不现实。",
-      "note": "固定习语，兼有数量少和间隔远的感觉。",
-      "vocabs": [
-        {
-          "word": "few and far between",
-          "meaning": "稀少而分散",
-          "example": "Bus stops are few and far between on that road."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 550859,
-      "endMs": 557099,
+      "id": 94,
+      "startMs": 550880,
+      "endMs": 557340,
       "en": "But this also means that new civilizations may pop up constantly spread and partially or completely die out",
       "zh": "但这也意味着，新文明可能不断出现、扩张，又部分或彻底消亡。",
       "note": "pop up 是口语，常说原本没在眼前的事物突然出现。",
@@ -1760,9 +1415,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 557500,
-      "endMs": 563939,
+      "id": 95,
+      "startMs": 557920,
+      "endMs": 564100,
       "en": "Even if just by splitting into different factions islands may be recolonized and abandoned over and over",
       "zh": "即便只是文明分裂成不同派别，一座座“岛屿”也可能被反复定居、反复放弃。",
       "note": "重复 over 强调事情反复发生；这里仍是影片的假设。",
@@ -1775,9 +1430,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 564659,
-      "endMs": 566579,
+      "id": 96,
+      "startMs": 564900,
+      "endMs": 566240,
       "en": "What would this mean for us?",
       "zh": "这对我们意味着什么？",
       "note": "what 从影响角度提问；would 表依赖此前假设。",
@@ -1790,9 +1445,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 566579,
-      "endMs": 570799,
+      "id": 97,
+      "startMs": 566800,
+      "endMs": 570940,
       "en": "We might think we're alone only because we're on an isolated island right now",
       "zh": "我们或许以为自己是孤独的，仅仅因为现在恰好处在一座孤立的“岛屿”上。",
       "note": "岛屿是银河中偏远家园的比喻，不是地球真的在海里漂移。",
@@ -1805,9 +1460,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 571239,
-      "endMs": 577919,
+      "id": 98,
+      "startMs": 571460,
+      "endMs": 578000,
       "en": "But there could be thousands of worlds full of diverse civilizations elsewhere that we would eventually drift closer to",
       "zh": "但别处或许还有成千上万个世界，住着各不相同的文明，而我们最终可能会和它们离得更近。",
       "note": "drift 强调慢慢改变相对位置；并非已发现其他文明。",
@@ -1820,9 +1475,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 578480,
-      "endMs": 582240,
+      "id": 99,
+      "startMs": 578860,
+      "endMs": 582380,
       "en": "Does this make the Milky Way more scary or less scary?",
       "zh": "这样想，银河系更让人害怕了，还是没那么可怕了？",
       "note": "并列比较用来邀请听者选择，而不是断言结论。",
@@ -1835,9 +1490,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 582240,
-      "endMs": 587400,
+      "id": 100,
+      "startMs": 582820,
+      "endMs": 587580,
       "en": "Is it a good thing that we'd have time to get our act together before we face anyone else?",
       "zh": "在遇到其他文明之前，我们还有时间先把自己的事理顺，这是不是件好事？",
       "note": "习语，指变得有条理、准备妥当，不是把一场表演拼在一起。",
@@ -1850,9 +1505,9 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 587599,
-      "endMs": 594439,
+      "id": 101,
+      "startMs": 587800,
+      "endMs": 594600,
       "en": "Or is it a great tragedy that we might not have the chance to meet our neighbors beyond for a long long time",
       "zh": "还是说，在很长很长一段时间里都可能见不到天外邻居，才是一大遗憾？",
       "note": "重复 long 加强时长，没有给出具体期限。",
@@ -1865,9 +1520,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 595039,
-      "endMs": 600520,
+      "id": 102,
+      "startMs": 595100,
+      "endMs": 600600,
       "en": "Well, we don't know but it is something for you to ponder tonight when you look up at the sky again",
       "zh": "我们不知道。不过，今晚再抬头看天空时，不妨想想这个问题。",
       "note": "ponder 比 think about 更强调慢慢思索；to ponder 修饰 something。",
@@ -1880,9 +1535,9 @@
       ]
     },
     {
-      "id": 126,
+      "id": 103,
       "startMs": 601000,
-      "endMs": 607280,
+      "endMs": 607520,
       "en": "Hopefully humanity is still at the beginning and we're learning a tiny bit more about the universe every day",
       "zh": "希望人类还在旅程起点，每天都能多了解宇宙一点点。",
       "note": "tiny 加强 bit 的微量感；修饰知识的增量。",
@@ -1895,9 +1550,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 608080,
-      "endMs": 614240,
+      "id": 104,
+      "startMs": 608140,
+      "endMs": 614420,
       "en": "One day we might spot a good island and if we're lucky many more close by",
       "zh": "也许有一天，我们会发现一座好“岛屿”；运气够好，附近说不定还有更多。",
       "note": "用条件句降低断言强度，接续未来探索的设想。",
@@ -1910,9 +1565,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 617200,
-      "endMs": 622360,
+      "id": 105,
+      "startMs": 617140,
+      "endMs": 622520,
       "en": "One huge problem we face as a species is that we can't agree on what's going on",
       "zh": "作为一个物种，我们眼下的一大难题是，对正在发生什么都很难达成共识。",
       "note": "agree on 指对议题达成一致，不等于 agree with 某个人；这里开始转向赞助话题。",
@@ -1925,9 +1580,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 622860,
-      "endMs": 628040,
+      "id": 106,
+      "startMs": 623200,
+      "endMs": 628080,
       "en": "There are loads of news media, but most of them tend to frame reality through their point of view",
       "zh": "新闻媒体有很多，但旁白认为，多数都倾向于从自己的立场呈现现实。",
       "note": "point of view 是观察或解释角度；这里是原片的媒体评论与赞助转场。",
@@ -1940,9 +1595,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 628273,
-      "endMs": 635273,
+      "id": 107,
+      "startMs": 628720,
+      "endMs": 634880,
       "en": "And worse, they're trying to get your attention with the most alarmist take, distorting reality further.",
       "zh": "更糟的是，他们用最耸动的说法抢你的注意力，把现实歪曲得更厉害。",
       "note": "take 作名词指一种看法；alarmist 强调渲染恐慌。",
@@ -1955,9 +1610,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 635273,
-      "endMs": 641273,
+      "id": 108,
+      "startMs": 635980,
+      "endMs": 641000,
       "en": "Ground News, the sponsor of this video, helps you navigate our biased media landscape",
       "zh": "按原广告的说法，本期赞助商 Ground News 能帮你在有偏向的媒体环境里辨清方向，",
       "note": "landscape 从地貌引申为一个领域的整体状况。",
@@ -1970,9 +1625,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 641273,
-      "endMs": 647273,
+      "id": 109,
+      "startMs": 641000,
+      "endMs": 647240,
       "en": "by letting you directly compare different articles on the same topic, from media with opposing viewpoints.",
       "zh": "因为它让你直接比较立场相反的媒体对同一主题写的报道。",
       "note": "opposing 是彼此对立，不只是各不相同。",
@@ -1985,12 +1640,12 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 647273,
-      "endMs": 651273,
-      "en": "This not only reveals how different sides are framing reality for you,",
-      "zh": "这样做不但能看出不同阵营怎样向你呈现现实，",
-      "note": "frame 在媒体语境里指选择呈现事实的角度。",
+      "id": 110,
+      "startMs": 647780,
+      "endMs": 654580,
+      "en": "This not only reveals how different sides are framing reality for you, it also provides you with context you would otherwise miss,",
+      "zh": "这样做不但能看出不同阵营怎样向你呈现现实，还能补上你原本会错过的背景，",
+      "note": "frame 在媒体语境里指选择呈现事实的角度。 otherwise 指如果不采取上文所说的做法。",
       "vocabs": [
         {
           "word": "framing reality",
@@ -2000,27 +1655,12 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 651273,
-      "endMs": 655273,
-      "en": "it also provides you with context you would otherwise miss,",
-      "zh": "还能补上你原本会错过的背景，",
-      "note": "otherwise 指如果不采取上文所说的做法。",
-      "vocabs": [
-        {
-          "word": "you would otherwise miss",
-          "meaning": "否则你会错过的",
-          "example": "The guide points out details you would otherwise miss."
-        }
-      ]
-    },
-    {
-      "id": 135,
-      "startMs": 655273,
-      "endMs": 659273,
-      "en": "which massively improves how you can assess what's really going on in the world",
-      "zh": "让你更能判断世界上究竟发生了什么，",
-      "note": "go on 在此是发生；really 体现对事实的追问。",
+      "id": 111,
+      "startMs": 654820,
+      "endMs": 659640,
+      "en": "which massively improves how you can access what's really going on in the world",
+      "zh": "这能大大改善你获取信息、了解世界上究竟发生了什么的方式，",
+      "note": "原音和作者字幕均使用 access（获取、接触），与 assess（评估）不同。go on 在这里指正在发生。",
       "vocabs": [
         {
           "word": "what's really going on",
@@ -2030,9 +1670,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 659273,
-      "endMs": 664273,
+      "id": 112,
+      "startMs": 659640,
+      "endMs": 664680,
       "en": "and can help you to make up your own mind, similar to what we try to do with Kurzgesagt.",
       "zh": "也能帮你自己拿主意，这和 Kurzgesagt 做视频的初衷很像。",
       "note": "make up one's mind 表示下决心；own 强调独立判断。",
@@ -2045,9 +1685,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 664273,
-      "endMs": 671273,
+      "id": 113,
+      "startMs": 664920,
+      "endMs": 670900,
       "en": "It's like reading a meta study instead of one single study, giving you a much better understanding of the world.",
       "zh": "就像读一项综合研究，而不是只看一项单独研究，能让你对世界了解得更全面。",
       "note": "one 与 single 一起强调仅此一项；此处是广告里的类比。",
@@ -2060,9 +1700,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 671273,
-      "endMs": 675273,
+      "id": 114,
+      "startMs": 671380,
+      "endMs": 675060,
       "en": "Give it a try at ground.news/nutshell.",
       "zh": "原广告接着在口播中给出了一个试用入口。",
       "note": "give something a try 是口语搭配；此处仅转述原视频。",
@@ -2075,12 +1715,12 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 675273,
-      "endMs": 679273,
-      "en": "If you sign up through this link, you'll get 40% off the Vantage plan,",
-      "zh": "广告当时称，通过所给入口注册，Vantage 方案可打六折，",
-      "note": "off 表示从原价减去；这是 2024 年原片宣传，不代表现行优惠。",
+      "id": 115,
+      "startMs": 675780,
+      "endMs": 682520,
+      "en": "If you sign up through this link, you'll get 40% off the Vantage plan, which gives you unlimited access to every Ground News feature.",
+      "zh": "广告当时称，通过所给入口注册，Vantage 方案可打六折，按当时的介绍，可不限次数地使用 Ground News 的所有功能。",
+      "note": "off 表示从原价减去；这是 2024 年原片宣传，不代表现行优惠。 access to 后接能访问的内容；这项权益为原广告所述。",
       "vocabs": [
         {
           "word": "40% off",
@@ -2090,27 +1730,12 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 679273,
-      "endMs": 682273,
-      "en": "which gives you unlimited access to every Ground News feature.",
-      "zh": "按当时的介绍，可不限次数地使用 Ground News 的所有功能。",
-      "note": "access to 后接能访问的内容；这项权益为原广告所述。",
-      "vocabs": [
-        {
-          "word": "unlimited access",
-          "meaning": "不受限制的使用权限",
-          "example": "The old pass gave members unlimited access to the reading room."
-        }
-      ]
-    },
-    {
-      "id": 141,
-      "startMs": 682273,
-      "endMs": 686273,
-      "en": "Your subscription directly supports Kurzgesagt and Ground News,",
-      "zh": "按原片所说，订阅会直接支持 Kurzgesagt 和 Ground News，",
-      "note": "support 在这里指原广告所称的经济支持。",
+      "id": 116,
+      "startMs": 683200,
+      "endMs": 690600,
+      "en": "Your subscription directly supports Kurzgesagt and Ground News, so they can continue to make you less reliant on single sources.",
+      "zh": "按原片所说，订阅会直接支持 Kurzgesagt 和 Ground News，让他们能继续帮助观众减少对单一消息来源的依赖。",
+      "note": "support 在这里指原广告所称的经济支持。 reliant 常接 on；less 表明依赖程度降低，而非完全不依赖。",
       "vocabs": [
         {
           "word": "directly supports",
@@ -2120,24 +1745,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 686273,
-      "endMs": 690273,
-      "en": "so they can continue to make you less reliant on single sources.",
-      "zh": "让他们能继续帮助观众减少对单一消息来源的依赖。",
-      "note": "reliant 常接 on；less 表明依赖程度降低，而非完全不依赖。",
-      "vocabs": [
-        {
-          "word": "less reliant on",
-          "meaning": "不那么依赖……",
-          "example": "Stored rainwater makes the garden less reliant on the town supply."
-        }
-      ]
-    },
-    {
-      "id": 143,
-      "startMs": 690273,
-      "endMs": 692273,
+      "id": 117,
+      "startMs": 691140,
+      "endMs": 692780,
       "en": "This is personal to us.",
       "zh": "这件事和我们有切身关系。",
       "note": "personal 在这里强调亲身经历，不是说有什么私人秘密。",
@@ -2150,12 +1760,12 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 692273,
-      "endMs": 696273,
-      "en": "Like most people, Kurzgesagt founder Philipp, who wrote this video,",
-      "zh": "和大多数人一样，写这期视频的 Kurzgesagt 创始人 Philipp，",
-      "note": "逗号后的 who 从句补充说明人物身份。",
+      "id": 118,
+      "startMs": 693100,
+      "endMs": 699520,
+      "en": "Like most people, Kurzgesagt founder Philipp, who wrote this video, got his information from the same news site for most of his life.",
+      "zh": "和大多数人一样，写这期视频的 Kurzgesagt 创始人 Philipp，人生的大部分时间都从同一家新闻网站获取信息。",
+      "note": "逗号后的 who 从句补充说明人物身份。 for 引出持续的时长或时期。",
       "vocabs": [
         {
           "word": "who wrote this video",
@@ -2165,24 +1775,9 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 696273,
-      "endMs": 699273,
-      "en": "got his information from the same news site for most of his life.",
-      "zh": "人生的大部分时间都从同一家新闻网站获取信息。",
-      "note": "for 引出持续的时长或时期。",
-      "vocabs": [
-        {
-          "word": "for most of his life",
-          "meaning": "他人生的大部分时间里",
-          "example": "He lived near the river for most of his life."
-        }
-      ]
-    },
-    {
-      "id": 146,
-      "startMs": 699273,
-      "endMs": 704273,
+      "id": 119,
+      "startMs": 700020,
+      "endMs": 705020,
       "en": "Until during a long hospital stay, he read all German newspapers out of boredom every day.",
       "zh": "后来一次住院时间很长，他无聊之下每天都读遍德国报纸。",
       "note": "out of 可引出行为的动机。",
@@ -2195,9 +1790,9 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 704273,
-      "endMs": 710273,
+      "id": 120,
+      "startMs": 705360,
+      "endMs": 710460,
       "en": "It was simply shocking and revealing how much framing was going on, especially in headlines.",
       "zh": "各家报道角度竟然能差这么多，尤其是标题，让他既震惊又看明白了不少事。",
       "note": "revealing 指让原本没看见的情况变得明显。",
@@ -2210,12 +1805,12 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 710273,
-      "endMs": 715273,
-      "en": "One would be framing an event as mildly noteworthy, another as a huge scandal,",
-      "zh": "有的把同一件事说成只稍微值得关注，有的却说是场大丑闻，",
-      "note": "mildly 限定程度，与下一种极端说法构成反差。",
+      "id": 121,
+      "startMs": 711260,
+      "endMs": 718540,
+      "en": "One would be framing an event as mildly noteworthy, another as a huge scandal, or one side would completely ignore events.",
+      "zh": "有的把同一件事说成只稍微值得关注，有的却说是场大丑闻，或者有一方干脆完全不提这些事件。",
+      "note": "mildly 限定程度，与下一种极端说法构成反差。 one side 指不同立场中的一方，completely 加强 ignore 的程度。",
       "vocabs": [
         {
           "word": "mildly noteworthy",
@@ -2225,27 +1820,12 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 715273,
-      "endMs": 718273,
-      "en": "or one site would completely ignore events.",
-      "zh": "还有的网站干脆完全不提。",
-      "note": "completely 加强 ignore 的程度。",
-      "vocabs": [
-        {
-          "word": "completely ignore",
-          "meaning": "完全忽略",
-          "example": "The second draft could not completely ignore the costs."
-        }
-      ]
-    },
-    {
-      "id": 150,
-      "startMs": 718273,
-      "endMs": 722273,
-      "en": "If it seems to you that people who you disagree with live in a parallel world,",
-      "zh": "如果你觉得那些跟你意见不同的人像活在另一个世界，",
-      "note": "这里是比喻，形容对现实的理解像来自不同的信息环境。",
+      "id": 122,
+      "startMs": 718900,
+      "endMs": 724320,
+      "en": "If it seems to you that people who you disagree with live in a parallel world, this is a huge reason why.",
+      "zh": "如果你觉得那些跟你意见不同的人像活在另一个世界，这就是其中一个重要原因。",
+      "note": "这里是比喻，形容对现实的理解像来自不同的信息环境。 why 在这里指上条的现象为何会出现。",
       "vocabs": [
         {
           "word": "live in a parallel world",
@@ -2255,27 +1835,12 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 722273,
-      "endMs": 724273,
-      "en": "this is a huge reason why.",
-      "zh": "这就是其中一个重要原因。",
-      "note": "why 在这里指上条的现象为何会出现。",
-      "vocabs": [
-        {
-          "word": "a huge reason why",
-          "meaning": "一个很重要的原因",
-          "example": "The steep hill is a huge reason why people take the bus."
-        }
-      ]
-    },
-    {
-      "id": 152,
-      "startMs": 724273,
-      "endMs": 728273,
-      "en": "But all of us really should have a complete picture of what's going on,",
-      "zh": "不过，旁白认为，每个人都应该全面了解究竟发生了什么。",
-      "note": "picture 比喻整体情形，不是图像。",
+      "id": 123,
+      "startMs": 724960,
+      "endMs": 732440,
+      "en": "But all of us really should have a complete picture of what's going on, and this is why Ground News is a genuine personal recommendation.",
+      "zh": "不过，旁白认为，每个人都应该全面了解究竟发生了什么。这就是为什么他们说，Ground News 是他们真心愿意推荐的。",
+      "note": "picture 比喻整体情形，不是图像。 genuine 强调是真心的；此处仍属于原片赞助内容。",
       "vocabs": [
         {
           "word": "a complete picture",
@@ -2285,24 +1850,9 @@
       ]
     },
     {
-      "id": 153,
-      "startMs": 728273,
-      "endMs": 732273,
-      "en": "and this is why Ground News is a genuine personal recommendation.",
-      "zh": "这就是为什么他们说，Ground News 是他们真心愿意推荐的。",
-      "note": "genuine 强调是真心的；此处仍属于原片赞助内容。",
-      "vocabs": [
-        {
-          "word": "a genuine personal recommendation",
-          "meaning": "真诚的个人推荐",
-          "example": "The review reads like a genuine personal recommendation."
-        }
-      ]
-    },
-    {
-      "id": 154,
-      "startMs": 732273,
-      "endMs": 737273,
+      "id": 124,
+      "startMs": 732860,
+      "endMs": 737640,
       "en": "If you consume news, do it with a bird's eye perspective above the framing.",
       "zh": "如果要看新闻，旁白建议像从上空俯瞰一样，越过各家的报道框架。",
       "note": "这里借从高处看全局作比喻，常见写法也有 bird's-eye view。",
@@ -2315,9 +1865,9 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 737273,
-      "endMs": 743273,
+      "id": 125,
+      "startMs": 737880,
+      "endMs": 743700,
       "en": "So check them out at ground.news/nutshell to make sure you're seeing the full picture.",
       "zh": "原广告最后再次给出网站入口，并说这样有助于看清全貌。",
       "note": "是对整体背景的比喻，呼应上一条；这里只转述原片。",
@@ -2330,9 +1880,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 743273,
-      "endMs": 746273,
+      "id": 126,
+      "startMs": 744080,
+      "endMs": 746320,
       "en": "Welcome to the Kurzgesagt lab.",
       "zh": "欢迎来到 Kurzgesagt 实验室。",
       "note": "常见的开场招呼；此处开始一段俏皮的动画演示。",
@@ -2345,9 +1895,9 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 746273,
-      "endMs": 749273,
+      "id": 127,
+      "startMs": 746540,
+      "endMs": 749120,
       "en": "Let's conduct a few stellar experiments.",
       "zh": "来做几个恒星实验吧。",
       "note": "stellar 在这里是恒星的；所谓实验是虚构示意。",
@@ -2360,9 +1910,9 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 749273,
-      "endMs": 752273,
+      "id": 128,
+      "startMs": 749380,
+      "endMs": 752280,
       "en": "We'll first add some more mass to this protostar.",
       "zh": "先给这颗原恒星增加一点质量。",
       "note": "protostar 指恒星形成早期的天体；增加质量是动画里的示意。",
@@ -2375,9 +1925,9 @@
       ]
     },
     {
-      "id": 159,
-      "startMs": 752273,
-      "endMs": 754273,
+      "id": 129,
+      "startMs": 752280,
+      "endMs": 753480,
       "en": "More.",
       "zh": "再多一点。",
       "note": "此处是省略了宾语和谓语的演示口令，指进一步增加质量。",
@@ -2390,9 +1940,9 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 754273,
-      "endMs": 755273,
+      "id": 130,
+      "startMs": 754440,
+      "endMs": 754960,
       "en": "A bit more.",
       "zh": "再来一点。",
       "note": "a bit 修饰比较级，表示只增加少量。",
@@ -2405,9 +1955,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 755273,
-      "endMs": 760273,
+      "id": 131,
+      "startMs": 755920,
+      "endMs": 760780,
       "en": "Wow, we've just created a blue giant, a star with ten times the mass of our sun.",
       "zh": "哇，画面里刚造出了一颗蓝巨星，质量相当于太阳的十倍。",
       "note": "倍数加 the mass of 可引出比较基准；这是动画中的示例。",
@@ -2420,9 +1970,9 @@
       ]
     },
     {
-      "id": 162,
-      "startMs": 760273,
-      "endMs": 764273,
+      "id": 132,
+      "startMs": 761440,
+      "endMs": 764120,
       "en": "Let's now add a couple of million years and see what happens.",
       "zh": "接下来，把时间快进几百万年，看看会怎样。",
       "note": "what happens 作 see 的宾语；快进是叙事手法。",
@@ -2435,9 +1985,9 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 764273,
-      "endMs": 766273,
+      "id": 133,
+      "startMs": 764680,
+      "endMs": 765580,
       "en": "A supernova.",
       "zh": "一颗超新星。",
       "note": "此处独立成片段，用来惊叹地指出画面所示。",
@@ -2450,9 +2000,9 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 766273,
-      "endMs": 767273,
+      "id": 134,
+      "startMs": 766120,
+      "endMs": 766760,
       "en": "Breathtaking.",
       "zh": "真壮观。",
       "note": "本指美景或场面令人屏息；这里作简短感叹。",
@@ -2465,9 +2015,9 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 767273,
-      "endMs": 771273,
+      "id": 135,
+      "startMs": 767800,
+      "endMs": 770600,
       "en": "And look, it leaves behind a black hole.",
       "zh": "你看，最后还留下了一个黑洞。",
       "note": "behind 表示某个过程结束后仍然剩下。",
@@ -2480,9 +2030,9 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 771273,
-      "endMs": 773273,
+      "id": 136,
+      "startMs": 771680,
+      "endMs": 772620,
       "en": "Fascinating stuff.",
       "zh": "真有意思。",
       "note": "stuff 是口语不可数名词；整句省略完整主谓结构。",
@@ -2495,9 +2045,9 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 773273,
-      "endMs": 775273,
+      "id": 137,
+      "startMs": 773620,
+      "endMs": 775300,
       "en": "Now we record our findings.",
       "zh": "现在把我们的发现记录下来。",
       "note": "record 作动词表示记录；findings 指观察或研究的结果。",
@@ -2510,9 +2060,9 @@
       ]
     },
     {
-      "id": 168,
-      "startMs": 775273,
-      "endMs": 778273,
+      "id": 138,
+      "startMs": 776000,
+      "endMs": 777700,
       "en": "Be careful to preserve the sparkle.",
       "zh": "小心，别把闪光弄没了。",
       "note": "preserve 指保留已有的状态；此处是配合插画的玩笑。",
@@ -2525,9 +2075,9 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 778273,
-      "endMs": 781273,
+      "id": 139,
+      "startMs": 778560,
+      "endMs": 780760,
       "en": "It's now time for Duck's final inspection.",
       "zh": "现在轮到鸭鸭做最后检查。",
       "note": "inspection 指仔细检查质量或状态；Duck 是动画角色。",
@@ -2540,9 +2090,9 @@
       ]
     },
     {
-      "id": 170,
-      "startMs": 781273,
-      "endMs": 783273,
+      "id": 140,
+      "startMs": 780760,
+      "endMs": 782740,
       "en": "This one is always a nail-biter.",
       "zh": "这关总是让人捏把汗。",
       "note": "来自紧张时咬指甲的意象；常说比赛或过程悬念很大。",
@@ -2555,9 +2105,9 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 783273,
-      "endMs": 785273,
+      "id": 141,
+      "startMs": 783160,
+      "endMs": 784740,
       "en": "He has incredibly high standards.",
       "zh": "鸭子的标准可高了。",
       "note": "have high standards 表示对质量要求高；鸭子是片里的角色，严肃措辞和它的形象形成反差。",
@@ -2570,12 +2120,12 @@
       ]
     },
     {
-      "id": 172,
-      "startMs": 785273,
-      "endMs": 788873,
-      "en": "Luckily for us, our work is scientifically accurate,",
-      "zh": "幸好，按创作者的说法，我们的作品符合科学事实，",
-      "note": "scientifically 指从科学角度衡量；这是创作者对自家作品的评价。",
+      "id": 142,
+      "startMs": 785320,
+      "endMs": 793360,
+      "en": "Luckily for us, our work is scientifically accurate, offers an overview of important astrophysical processes, and is a real stunner.",
+      "zh": "幸好，按创作者的说法，我们的作品符合科学事实，……概述了重要的天体物理过程，……还特别好看。",
+      "note": "scientifically 指从科学角度衡量；这是创作者对自家作品的评价。 overview 指全貌式介绍，不要求解释每个细节；of 引出概览对象。 stunner 是口语，指外观格外出众的人或事物；real 加强语气。",
       "vocabs": [
         {
           "word": "scientifically accurate",
@@ -2585,39 +2135,9 @@
       ]
     },
     {
-      "id": 173,
-      "startMs": 788873,
-      "endMs": 792273,
-      "en": "offers an overview of important astrophysical processes,",
-      "zh": "……概述了重要的天体物理过程，",
-      "note": "overview 指全貌式介绍，不要求解释每个细节；of 引出概览对象。",
-      "vocabs": [
-        {
-          "word": "offers an overview",
-          "meaning": "提供一份概览",
-          "example": "The brochure offers an overview of the neighborhood's history."
-        }
-      ]
-    },
-    {
-      "id": 174,
-      "startMs": 792273,
-      "endMs": 794273,
-      "en": "and is a real stunner.",
-      "zh": "……还特别好看。",
-      "note": "stunner 是口语，指外观格外出众的人或事物；real 加强语气。",
-      "vocabs": [
-        {
-          "word": "a real stunner",
-          "meaning": "特别惊艳的东西",
-          "example": "The new mural is a real stunner in the afternoon light."
-        }
-      ]
-    },
-    {
-      "id": 175,
-      "startMs": 794273,
-      "endMs": 796192,
+      "id": 143,
+      "startMs": 794480,
+      "endMs": 795520,
       "en": "Duck approves.",
       "zh": "鸭子表示通过。",
       "note": "approve 在这里不必写明宾语，因为观众知道认可的是海报设计。",
@@ -2630,12 +2150,12 @@
       ]
     },
     {
-      "id": 176,
-      "startMs": 796192,
-      "endMs": 797872,
-      "en": "Looks like it's ready to be shared",
-      "zh": "看来，这件作品已经可以……",
-      "note": "to be shared 是被动不定式；作品是被分享的对象。",
+      "id": 144,
+      "startMs": 796200,
+      "endMs": 802720,
+      "en": "Looks like it's ready to be shared with the world as a poster, a very special piece of Kurzgesagt you can take home and touch.",
+      "zh": "看来，这件作品已经可以…………做成海报，和世界各地的观众见面了。那是一件很特别的 Kurzgesagt 作品，……可以带回家，也能亲手摸到。",
+      "note": "to be shared 是被动不定式；作品是被分享的对象。 as 引出的短语说明作品采用什么形式，不是说它长得像一张海报。 piece 在这里指一件实体作品，不是从某件物品上切下的一块。 take 和 touch 共用上条的作品作宾语，突出它是可触摸的实体。",
       "vocabs": [
         {
           "word": "ready to be shared",
@@ -2645,57 +2165,12 @@
       ]
     },
     {
-      "id": 177,
-      "startMs": 797872,
-      "endMs": 799433,
-      "en": "with the world as a poster,",
-      "zh": "……做成海报，和世界各地的观众见面了。",
-      "note": "as 引出的短语说明作品采用什么形式，不是说它长得像一张海报。",
-      "vocabs": [
-        {
-          "word": "as a poster",
-          "meaning": "作为海报、以海报形式",
-          "example": "The students presented their timeline as a poster."
-        }
-      ]
-    },
-    {
-      "id": 178,
-      "startMs": 799433,
-      "endMs": 801312,
-      "en": "a very special piece of Kurzgesagt",
-      "zh": "那是一件很特别的 Kurzgesagt 作品，",
-      "note": "piece 在这里指一件实体作品，不是从某件物品上切下的一块。",
-      "vocabs": [
-        {
-          "word": "a very special piece of",
-          "meaning": "一件格外特别的……作品",
-          "example": "The quilt is a very special piece of family history."
-        }
-      ]
-    },
-    {
-      "id": 179,
-      "startMs": 801312,
-      "endMs": 803472,
-      "en": "you can take home and touch.",
-      "zh": "……可以带回家，也能亲手摸到。",
-      "note": "take 和 touch 共用上条的作品作宾语，突出它是可触摸的实体。",
-      "vocabs": [
-        {
-          "word": "take home and touch",
-          "meaning": "带回家并亲手触摸",
-          "example": "The workshop lets each child make a small clay animal to take home and touch."
-        }
-      ]
-    },
-    {
-      "id": 180,
-      "startMs": 803472,
-      "endMs": 805073,
-      "en": "You can get this very special poster",
-      "zh": "片中介绍了这张特别的海报，",
-      "note": "very 加强 special；这是广告说法，下一条接着提其他主题商品。",
+      "id": 145,
+      "startMs": 803100,
+      "endMs": 810560,
+      "en": "You can get this very special poster along with many other sciency and spacey things created with love and care from our shop.",
+      "zh": "片中介绍了这张特别的海报，……以及其他不少带点科学味和太空感的小物。这些都是团队用心制作、在自家商店推出的。",
+      "note": "very 加强 special；这是广告说法，下一条接着提其他主题商品。 along with 引出补充项目；sciency 和 spacey 是旁白故意用得轻松俏皮的形容词。 with 引出制作时的态度和方式；created 是过去分词，修饰上条的小物。",
       "vocabs": [
         {
           "word": "this very special poster",
@@ -2705,42 +2180,12 @@
       ]
     },
     {
-      "id": 181,
-      "startMs": 805073,
-      "endMs": 808033,
-      "en": "along with many other sciency and spacey things",
-      "zh": "……以及其他不少带点科学味和太空感的小物。",
-      "note": "along with 引出补充项目；sciency 和 spacey 是旁白故意用得轻松俏皮的形容词。",
-      "vocabs": [
-        {
-          "word": "along with",
-          "meaning": "连同、以及",
-          "example": "The library sent a bookmark along with the reading list."
-        }
-      ]
-    },
-    {
-      "id": 182,
-      "startMs": 808033,
-      "endMs": 811513,
-      "en": "created with love and care from our shop.",
-      "zh": "这些都是团队用心制作、在自家商店推出的。",
-      "note": "with 引出制作时的态度和方式；created 是过去分词，修饰上条的小物。",
-      "vocabs": [
-        {
-          "word": "with love and care",
-          "meaning": "带着热爱、用心地",
-          "example": "Each piece of the costume was stitched with love and care."
-        }
-      ]
-    },
-    {
-      "id": 183,
-      "startMs": 811513,
-      "endMs": 813553,
-      "en": "Every Kurzgesagt product you buy",
-      "zh": "创作者说，观众买下的每一件 Kurzgesagt 商品，",
-      "note": "you buy 作定语从句，修饰 product，省略了关系代词 that。",
+      "id": 146,
+      "startMs": 810560,
+      "endMs": 817860,
+      "en": "Every Kurzgesagt product you buy directly funds another moment we get to spend working on our videos.",
+      "zh": "创作者说，观众买下的每一件 Kurzgesagt 商品，……都会直接资助团队，让我们能多花一点时间…………来制作视频。",
+      "note": "you buy 作定语从句，修饰 product，省略了关系代词 that。 fund 用作动词；directly 说明支持方式。这是片中对资金用途的说明。 get to 表示获得做某事的机会；spend 时间 doing something 说明时间花在哪里。",
       "vocabs": [
         {
           "word": "every Kurzgesagt product you buy",
@@ -2750,62 +2195,17 @@
       ]
     },
     {
-      "id": 184,
-      "startMs": 813553,
-      "endMs": 815673,
-      "en": "directly funds another moment",
-      "zh": "……都会直接资助团队，让我们能多花一点时间……",
-      "note": "fund 用作动词；directly 说明支持方式。这是片中对资金用途的说明。",
-      "vocabs": [
-        {
-          "word": "directly funds",
-          "meaning": "直接资助、直接出资支持",
-          "example": "Each ticket directly funds the after-school music program."
-        }
-      ]
-    },
-    {
-      "id": 185,
-      "startMs": 815673,
-      "endMs": 818513,
-      "en": "we get to spend working on our videos.",
-      "zh": "……来制作视频。",
-      "note": "get to 表示获得做某事的机会；spend 时间 doing something 说明时间花在哪里。",
-      "vocabs": [
-        {
-          "word": "get to spend",
-          "meaning": "得以花费、有机会投入",
-          "example": "On Fridays, we get to spend an hour drawing together."
-        }
-      ]
-    },
-    {
-      "id": 186,
-      "startMs": 818513,
-      "endMs": 821473,
-      "en": "Thank you so much for being a part of our story",
-      "zh": "非常感谢你成为我们故事的一部分，",
-      "note": "thanks 或 thank you for 后可接动名词；这条把观众视为共同经历的参与者。",
+      "id": 147,
+      "startMs": 818080,
+      "endMs": 823420,
+      "en": "Thank you so much for being a part of our story and for making this channel possible.",
+      "zh": "非常感谢你成为我们故事的一部分，……也感谢你让这个频道得以做下去。",
+      "note": "thanks 或 thank you for 后可接动名词；这条把观众视为共同经历的参与者。 make 加宾语和形容词表示使之成为可能；and for 与上一条的 for 并列。",
       "vocabs": [
         {
           "word": "being a part of",
           "meaning": "成为……的一部分",
           "example": "Thank you for being a part of our neighborhood festival."
-        }
-      ]
-    },
-    {
-      "id": 187,
-      "startMs": 821473,
-      "endMs": 823753,
-      "en": "and for making this channel possible.",
-      "zh": "……也感谢你让这个频道得以做下去。",
-      "note": "make 加宾语和形容词表示使之成为可能；and for 与上一条的 for 并列。",
-      "vocabs": [
-        {
-          "word": "making this channel possible",
-          "meaning": "让这个频道得以存在或运行",
-          "example": "The host thanked the volunteers for making this channel possible."
         }
       ]
     }
