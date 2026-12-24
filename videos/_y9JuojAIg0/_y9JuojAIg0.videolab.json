@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5000,
+      "startMs": 440,
+      "endMs": 4360,
       "en": "You probably think you know human history, but you don't.",
       "zh": "你可能以为自己了解人类历史，但其实并不了解。",
       "note": "think 后接省略 that 的宾语从句；but you don't 省略了重复的动词短语。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 8000,
+      "startMs": 5040,
+      "endMs": 7380,
       "en": "What we know is only a fraction of the story.",
       "zh": "我们知道的，只是整个故事的一小部分。",
       "note": "fraction 原指分数，此处强调所知远少于整体。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 8000,
-      "endMs": 12000,
+      "startMs": 8060,
+      "endMs": 11540,
       "en": "Much of the rest is invisible to us, like dark matter.",
       "zh": "其余许多内容，我们看不见，就像暗物质。",
       "note": "to us 限定观察者；暗物质是用来对比无法直接看见的历史。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 12000,
-      "endMs": 16000,
+      "startMs": 12180,
+      "endMs": 15120,
       "en": "We can't see it, only the effects of its presence.",
       "zh": "我们看不见它本身，只能看见它存在所造成的影响。",
       "note": "only 后省略 we can see，突出直接观察与间接推断的区别。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 16000,
-      "endMs": 21000,
+      "startMs": 15860,
+      "endMs": 19840,
       "en": "Invisible like the wind, silently shaking trees and leaves.",
       "zh": "又像风一样看不见，却悄悄摇动树木和枝叶。",
       "note": "现在分词描述风的作用，不是在说明暗物质会摇动树木。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 21000,
-      "endMs": 27000,
+      "startMs": 21260,
+      "endMs": 26440,
       "en": "Almost every trace of the most important chapter in our history has vanished and will forever stay hidden.",
       "zh": "人类历史上最重要的篇章，几乎所有痕迹都已消失，也将永远不为人知。",
       "note": "every 后接单数，故谓语用 has；最重要是旁白的评价。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 27000,
-      "endMs": 30000,
+      "startMs": 26860,
+      "endMs": 28800,
       "en": "We only see the world that emerged from it.",
       "zh": "我们只能看到由它演变而来的世界。",
       "note": "it 回指历史篇章；emerge 不一定表示突然出现。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 30000,
-      "endMs": 39000,
+      "startMs": 28800,
+      "endMs": 38220,
       "en": "The age when our ancestors underwent a fundamental transformation, began cultivating the earth, built settlements and created civilization.",
       "zh": "在那个时代，我们的祖先经历了根本转变：开始耕种土地、建立聚落，并创造出文明。",
       "note": "underwent 是 undergo 的过去式；并列动词随后举出转变的表现。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 39000,
-      "endMs": 44000,
+      "startMs": 38880,
+      "endMs": 43120,
       "en": "We have no writing from this period, no words or eyewitness accounts.",
       "zh": "那段时期没有留下文字，也没有词句或目击者记述。",
       "note": "account 在这里是经过讲述的事件记录，不是账户。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 44000,
-      "endMs": 49000,
+      "startMs": 43660,
+      "endMs": 48820,
       "en": "We don't know their names, how their world felt, sounded or tasted.",
       "zh": "我们不知道他们的名字，也不知道他们的世界给人什么感觉，听起来、尝起来又是什么样。",
       "note": "并列感官动词接 how，强调考古遗物难以复原的亲身体验。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 49000,
-      "endMs": 54000,
+      "startMs": 49240,
+      "endMs": 53340,
       "en": "Only traces in stone, bone and clay remain.",
       "zh": "留下的只有石头、骨骼和陶土里的痕迹。",
       "note": "trace 可指微小遗迹或线索；Only 强调能直接留存的材料有限。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 54000,
-      "endMs": 63000,
+      "startMs": 53820,
+      "endMs": 62860,
       "en": "But recently, with new techniques for DNA sequencing, dating ancient detritus, mathematical models, aerial and lidar archaeology,",
       "zh": "但近来，借助 DNA 测序、古代残留物测年、数学模型、航空考古和激光雷达等新方法……",
       "note": "date 作动词指测定年代；并列项目概括研究手段，没有说明实验步骤。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 63000,
-      "endMs": 68000,
+      "startMs": 63380,
+      "endMs": 67980,
       "en": "we're getting a faint idea of what this world might have looked and felt like.",
       "zh": "我们开始对那个世界也许是什么样、身处其中又是什么感受，有了一点朦胧的认识。",
       "note": "faint 形容认知不清晰；might have looked 表对过去的推测。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 68000,
-      "endMs": 76000,
+      "startMs": 68260,
+      "endMs": 76060,
       "en": "Let's use these newest insights, educated speculation and our imagination to visit the dark matter of our history,",
       "zh": "让我们借助这些最新发现、有根据的推测和想象，去探访历史中的「暗物质」……",
       "note": "educated 在此是基于已有知识，不是说有学历；推测不等同于实证结论。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 76000,
-      "endMs": 80000,
+      "startMs": 76520,
+      "endMs": 79400,
       "en": "the time before a single word was written down.",
       "zh": "也就是还没有一个词被写下来的时代。",
       "note": "a single 加强数量之少；was written down 是被动。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 80000,
-      "endMs": 84000,
+      "startMs": 80300,
+      "endMs": 83620,
       "en": "First, we need to change how we think about our past.",
       "zh": "首先，我们得改变看待过去的方式。",
       "note": "how 从句作 change 的宾语；这里要改变的是时间参照。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 84000,
-      "endMs": 89000,
+      "startMs": 84200,
+      "endMs": 87860,
       "en": "It's sort of madness that we're all pretending to live in the year 2026.",
       "zh": "我们全都假装自己活在 2026 年，这其实有点荒唐。",
       "note": "sort of 缓和强烈用词；pretending 是旁白对纪年习惯的挑衅式说法。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 89000,
-      "endMs": 96000,
+      "startMs": 88800,
+      "endMs": 95300,
       "en": "It awkwardly splits our history into a before and after at a rather random point in the grand scheme of things.",
       "zh": "纵观整个人类历史，这种纪年在一个颇为随意的节点，生硬地把历史切成了前后两段。",
       "note": "习语把单一节点放到更大的尺度上比较；rather 修饰 random。",
@@ -276,9 +276,9 @@
     },
     {
       "id": 19,
-      "startMs": 96000,
-      "endMs": 101000,
-      "en": "Two thousand and twenty-six years ago, humanity was very much deep in the middle of things.",
+      "startMs": 95860,
+      "endMs": 100640,
+      "en": "2026 years ago, humanity was very much deep in the middle of things.",
       "zh": "2026 年前，人类早就处在漫长发展过程的中途了。",
       "note": "very much deep 是口语强化；不表示这里是可精确计算的时间中点。",
       "vocabs": [
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 101000,
-      "endMs": 105000,
+      "startMs": 101420,
+      "endMs": 104740,
       "en": "And this makes it harder to think about our past properly.",
       "zh": "这样一来，我们就更难把过去想清楚。",
       "note": "it 为形式宾语，后面的不定式说明哪件事更难。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 105000,
-      "endMs": 110000,
+      "startMs": 105400,
+      "endMs": 110300,
       "en": "The year zero should be where civilization began, 12,000 years ago.",
       "zh": "照旁白的提议，应把文明的起点，也就是一万二千年前，作为零年。",
       "note": "where 在此指时间节点；这是纪年提议，不是断言各地文明在一年内同步出现。",
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 110000,
-      "endMs": 116000,
+      "startMs": 110820,
+      "endMs": 116340,
       "en": "This is the start of the Holocene, our current geological period and the end of the last Ice Age,",
       "zh": "那是我们现在所处的地质时代「全新世」的开端，也是上一冰期的结束。",
       "note": "Holocene 是地质年代名称；下条说明旁白用来划分时代的气候背景。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 116000,
-      "endMs": 121000,
+      "startMs": 116680,
+      "endMs": 120580,
       "en": "when Earth's climate turned from cold and erratic to warm and stable.",
       "zh": "当时地球气候由寒冷多变，转为温暖且较为稳定。",
       "note": "erratic 表缺乏规律；稳定是长期尺度上的相对比较。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 121000,
-      "endMs": 128000,
+      "startMs": 121520,
+      "endMs": 127580,
       "en": "The human era begins here, enabling our ancestors to lay the foundation for what it means to be human today.",
       "zh": "影片把这当作「人类纪元」的起点：我们的祖先从此得以奠定今日人类生活的基础。",
       "note": "既可指实际打地基，也可比喻创造后来发展的条件；人类纪元不是此处的正式地质单位。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 128000,
-      "endMs": 134000,
+      "startMs": 128060,
+      "endMs": 134400,
       "en": "If we just add 10,000 years to our calendar, suddenly our perspective feels incredibly different.",
       "zh": "如果把日历上的年份简单加上一万年，视角一下子就会变得很不一样。",
       "note": "perspective 指观察问题的角度；feels different 不等于事实发生变化。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 134000,
-      "endMs": 139000,
+      "startMs": 134960,
+      "endMs": 138860,
       "en": "You, fellow human, are living in the year 12,026.",
       "zh": "人类同胞，你现在活在 12026 年。",
       "note": "fellow 表同属一群人；旁白直接称呼观众，用的是刚提出的换算纪年。",
@@ -396,8 +396,8 @@
     },
     {
       "id": 27,
-      "startMs": 139000,
-      "endMs": 144000,
+      "startMs": 139520,
+      "endMs": 143740,
       "en": "You look back on over 12,000 years of history.",
       "zh": "你回望的是一万二千多年的历史。",
       "note": "on 后接所回顾的时期或经历；over 在数字前表示超过。",
@@ -411,8 +411,8 @@
     },
     {
       "id": 28,
-      "startMs": 144000,
-      "endMs": 151000,
+      "startMs": 144120,
+      "endMs": 151060,
       "en": "And while the people living back then may seem impossibly distant, they were exactly the same as we are today.",
       "zh": "虽然当时的人似乎遥远得无法想象，但他们和今天的我们并没有两样。",
       "note": "while 在此引出让步、不是表示同时；「一样」重点是下条所说的现代人与情感。",
@@ -426,11 +426,11 @@
     },
     {
       "id": 29,
-      "startMs": 151000,
-      "endMs": 155000,
-      "en": "Modern humans, experiencing the same emotions,",
-      "zh": "他们是现代人，也体验着同样的情感……",
-      "note": "分词补充描述 modern humans；句子还没说完，继续看下条。",
+      "startMs": 151880,
+      "endMs": 157000,
+      "en": "Modern humans, experiencing the same emotions, wants, and dreams.",
+      "zh": "他们是现代人，也体验着同样的情感……也有渴望和梦想。",
+      "note": "分词补充描述 modern humans；句子还没说完，继续看下条。 wants 是复数名词，和 dreams 一起延续上一句的列举。",
       "vocabs": [
         {
           "word": "experiencing the same emotions",
@@ -441,23 +441,8 @@
     },
     {
       "id": 30,
-      "startMs": 155000,
-      "endMs": 158100,
-      "en": "wants, and dreams.",
-      "zh": "也有渴望和梦想。",
-      "note": "wants 是复数名词，和 dreams 一起延续上一句的列举。",
-      "vocabs": [
-        {
-          "word": "wants, and dreams",
-          "meaning": "渴望与梦想",
-          "example": "The diary records her worries, wants, and dreams."
-        }
-      ]
-    },
-    {
-      "id": 31,
-      "startMs": 158100,
-      "endMs": 163500,
+      "startMs": 157960,
+      "endMs": 162840,
       "en": "This is why every year we create our human era calendar that celebrates all of humanity.",
       "zh": "这就是为什么每年我们都制作一份「人类纪元」日历，向全人类致意。",
       "note": "时间状语说明这是定期制作的项目；celebrates 在此指致敬。",
@@ -470,9 +455,9 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 163500,
-      "endMs": 165779,
+      "id": 31,
+      "startMs": 163420,
+      "endMs": 165380,
       "en": "But more on that at the end of the video.",
       "zh": "不过这个话题留到片尾再说。",
       "note": "省略了 we'll say 一类主句；that 回指日历。",
@@ -485,12 +470,12 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 165779,
-      "endMs": 171500,
-      "en": "Ok, now that the stage is set, let's dive into the dark matter of history, to where",
-      "zh": "好，背景已经交代清楚了。我们来探一探历史的暗物质，去看看一切……",
-      "note": "用演出比喻叙事准备就绪；dark matter 比喻史料难以照见的部分。",
+      "id": 32,
+      "startMs": 165900,
+      "endMs": 172380,
+      "en": "Ok, now that the stage is set, let's dive into the dark matter of history, to where it all began.",
+      "zh": "好，背景已经交代清楚了。我们来探一探历史的暗物质，去看看一切……是从哪里开始的。",
+      "note": "用演出比喻叙事准备就绪；dark matter 比喻史料难以照见的部分。 与上条 where 合成地点从句，指接下来要回望的起点。",
       "vocabs": [
         {
           "word": "the stage is set",
@@ -500,24 +485,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 171500,
-      "endMs": 173019,
-      "en": "it all began.",
-      "zh": "是从哪里开始的。",
-      "note": "与上条 where 合成地点从句，指接下来要回望的起点。",
-      "vocabs": [
-        {
-          "word": "it all began",
-          "meaning": "这一切开始了",
-          "example": "We returned to the workshop where it all began."
-        }
-      ]
-    },
-    {
-      "id": 35,
-      "startMs": 173019,
-      "endMs": 175900,
+      "id": 33,
+      "startMs": 172980,
+      "endMs": 174700,
       "en": "The beginning of civilization.",
       "zh": "文明的开端。",
       "note": "只有名词短语，是镜头转场式的标题，不是对文明起点已达共识。",
@@ -530,9 +500,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 175900,
-      "endMs": 179100,
+      "id": 34,
+      "startMs": 174700,
+      "endMs": 177780,
       "en": "The year zero of human history.",
       "zh": "人类历史的零年。",
       "note": "这是节目自己采用的时间轴起点，不是一般历史纪年里的公认零年。",
@@ -545,12 +515,12 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 179100,
-      "endMs": 183900,
-      "en": "In the hills of southern Anatolia and northern Syria, the first truly connected",
-      "zh": "在安纳托利亚南部和叙利亚北部的丘陵地带，第一个真正相互联结的……",
-      "note": "truly 强调这种联系的程度，所修饰的名词延续到下条。",
+      "id": 35,
+      "startMs": 177780,
+      "endMs": 185620,
+      "en": "In the hills of southern Anatolia and northern Syria, the first truly connected human cultural world emerges.",
+      "zh": "在安纳托利亚南部和叙利亚北部的丘陵地带，第一个真正相互联结的……人类文化圈逐渐形成。",
+      "note": "truly 强调这种联系的程度，所修饰的名词延续到下条。 现在时用于生动讲述过去的变化；这是节目采用的历史叙事。",
       "vocabs": [
         {
           "word": "truly connected",
@@ -560,24 +530,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 183900,
-      "endMs": 186780,
-      "en": "human cultural world emerges.",
-      "zh": "人类文化圈逐渐形成。",
-      "note": "现在时用于生动讲述过去的变化；这是节目采用的历史叙事。",
-      "vocabs": [
-        {
-          "word": "emerges",
-          "meaning": "浮现；形成",
-          "example": "A clearer picture emerges when we compare the records."
-        }
-      ]
-    },
-    {
-      "id": 39,
-      "startMs": 186780,
-      "endMs": 191300,
+      "id": 36,
+      "startMs": 186620,
+      "endMs": 190280,
       "en": "This is Karahan Tepe, one of the first villages known to us.",
       "zh": "这里是卡拉汉泰佩，已知最早的村落之一。",
       "note": "短语后置限定 villages，把判断限制在目前所知范围。",
@@ -590,9 +545,9 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 191300,
-      "endMs": 196300,
+      "id": 37,
+      "startMs": 191100,
+      "endMs": 195320,
       "en": "Today is the first day of our timeline, day one of the year zero.",
       "zh": "今天是我们这条时间线的第一天，也就是零年的第一天。",
       "note": "day one 是同义重述，帮助观众进入假想年代。",
@@ -605,9 +560,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 196300,
-      "endMs": 201060,
+      "id": 38,
+      "startMs": 196200,
+      "endMs": 199780,
       "en": "12,026 years ago from you watching this.",
       "zh": "距你观看这支视频的时刻，有一万两千零二十六年。",
       "note": "ago 从观看时点往回数；这里跟的是视频自己的时间轴。",
@@ -620,12 +575,12 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 201060,
-      "endMs": 204960,
-      "en": "Hundreds of people have come together from tribes around the region for the greatest",
-      "zh": "来自周边部族的数百人聚到一起，参加截至当时规模最大的……",
-      "note": "现在完成时配合历史重现场景，重心是人此刻已经聚集。",
+      "id": 39,
+      "startMs": 200320,
+      "endMs": 209280,
+      "en": "Hundreds of people have come together from tribes around the region for the greatest gathering in history so far, an epic event for everyone involved.",
+      "zh": "来自周边部族的数百人聚到一起，参加截至当时规模最大的……聚会。对每个参与者来说，这都是件大事。",
+      "note": "现在完成时配合历史重现场景，重心是人此刻已经聚集。 involved 置于 everyone 后作定语，不是表示某人很复杂。",
       "vocabs": [
         {
           "word": "have come together",
@@ -635,24 +590,9 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 204960,
-      "endMs": 210500,
-      "en": "gathering in history so far, an epic event for everyone involved.",
-      "zh": "聚会。对每个参与者来说，这都是件大事。",
-      "note": "involved 置于 everyone 后作定语，不是表示某人很复杂。",
-      "vocabs": [
-        {
-          "word": "everyone involved",
-          "meaning": "所有参与其中的人",
-          "example": "The organizers thanked everyone involved in the exhibition."
-        }
-      ]
-    },
-    {
-      "id": 44,
-      "startMs": 210500,
-      "endMs": 217299,
+      "id": 40,
+      "startMs": 209800,
+      "endMs": 216500,
       "en": "They're celebrating the first great construction of humanity, 7,000 years before the pyramids.",
       "zh": "他们正在庆祝人类最早的一项大型建筑工程，比金字塔早七千年。",
       "note": "时间量放在 before 前；该比较是节目采用的约数。",
@@ -665,9 +605,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 217299,
-      "endMs": 221620,
+      "id": 41,
+      "startMs": 217160,
+      "endMs": 220740,
       "en": "How would they have felt if they'd known what it would lead to eventually?",
       "zh": "如果他们知道，这一切最终会通向何方，又会作何感想？",
       "note": "they'd 在 here 是 they had；与 would have felt 构成对过去的反事实假设。",
@@ -680,12 +620,12 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 221620,
-      "endMs": 226579,
-      "en": "With tools of stone and wood, they begin to carve shapes into bedrock, T-shaped",
-      "zh": "他们用石器和木器开始在基岩上雕凿形状：T 形的……",
-      "note": "carve into 强调从表面向材料内部雕凿，bedrock 是下方的坚固岩体。",
+      "id": 42,
+      "startMs": 221380,
+      "endMs": 230320,
+      "en": "With tools of stone and wood, they begin to carve shapes into bedrock, T-shaped columns multiple meters high, decorated with strange animals.",
+      "zh": "他们用石器和木器开始在基岩上雕凿形状：T 形的……石柱有好几米高，上面雕饰着奇异的动物。",
+      "note": "carve into 强调从表面向材料内部雕凿，bedrock 是下方的坚固岩体。 过去分词短语补充说明柱子表面的样貌。",
       "vocabs": [
         {
           "word": "carve shapes into bedrock",
@@ -695,24 +635,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 226579,
-      "endMs": 231260,
-      "en": "columns multiple meters high, decorated with strange animals.",
-      "zh": "石柱有好几米高，上面雕饰着奇异的动物。",
-      "note": "过去分词短语补充说明柱子表面的样貌。",
-      "vocabs": [
-        {
-          "word": "decorated with",
-          "meaning": "用……装饰；饰有……",
-          "example": "The doorway is decorated with patterns of leaves."
-        }
-      ]
-    },
-    {
-      "id": 48,
-      "startMs": 231260,
-      "endMs": 237500,
+      "id": 43,
+      "startMs": 230760,
+      "endMs": 236620,
       "en": "Naked humans proudly presenting their fertility, figurines of birds or beasts.",
       "zh": "有骄傲地展示生殖特征的裸体人物，也有鸟和其他兽类的小雕像。",
       "note": "figurine 指小型雕像；fertility 是旁白对图像主题的理解。",
@@ -725,9 +650,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 237500,
-      "endMs": 240780,
+      "id": 44,
+      "startMs": 237520,
+      "endMs": 240060,
       "en": "We don't know how exactly they did this or why.",
       "zh": "我们不知道他们具体怎么做到的，也不知道为什么这么做。",
       "note": "exactly 放在疑问词后强调确切细节；or why 省略重复部分。",
@@ -740,9 +665,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 240780,
-      "endMs": 243939,
+      "id": 45,
+      "startMs": 240700,
+      "endMs": 243000,
       "en": "Is the first religion being born here?",
       "zh": "最早的宗教会不会就在这里诞生？",
       "note": "进行时被动形象描写事物正在形成；疑问句并不是断言。",
@@ -755,9 +680,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 243939,
-      "endMs": 248379,
+      "id": 46,
+      "startMs": 243800,
+      "endMs": 247620,
       "en": "What are the names of the long-lost forgotten gods they're trying to please?",
       "zh": "如果他们真在讨好某些神灵，那些早已被遗忘的神又叫什么？",
       "note": "long-lost 和 forgotten 叠加营造遥远感；是在列举一种猜测。",
@@ -770,9 +695,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 248379,
-      "endMs": 253579,
+      "id": 47,
+      "startMs": 248160,
+      "endMs": 252600,
       "en": "Or are they just following a human desire to express their inner worlds?",
       "zh": "还是说，他们只是在满足人类表达内心世界的愿望？",
       "note": "inner world 比喻思想、情绪和想象的总和。",
@@ -785,12 +710,12 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 253579,
-      "endMs": 257900,
-      "en": "All we know for sure is that this is a project of epic scale for the Stone Age",
-      "zh": "我们能确定的是，在石器时代，这项工程规模极其庞大，",
-      "note": "of epic scale 后置描述规模，epic 在这里不指史诗体裁。",
+      "id": 48,
+      "startMs": 253300,
+      "endMs": 260320,
+      "en": "All we know for sure is that this is a project of epic scale for the Stone Age and the beginning of a new era for the whole planet.",
+      "zh": "我们能确定的是，在石器时代，这项工程规模极其庞大，它也标志着整个地球进入了一个新时代。",
+      "note": "of epic scale 后置描述规模，epic 在这里不指史诗体裁。 原句与上条并列，新时代是旁白对工程历史意义的判断。",
       "vocabs": [
         {
           "word": "a project of epic scale",
@@ -800,24 +725,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 257900,
-      "endMs": 261099,
-      "en": "and the beginning of a new era for the whole planet.",
-      "zh": "它也标志着整个地球进入了一个新时代。",
-      "note": "原句与上条并列，新时代是旁白对工程历史意义的判断。",
-      "vocabs": [
-        {
-          "word": "the beginning of a new era",
-          "meaning": "新时代的开端",
-          "example": "The bridge marked the beginning of a new era for the town."
-        }
-      ]
-    },
-    {
-      "id": 55,
-      "startMs": 261099,
-      "endMs": 265539,
+      "id": 49,
+      "startMs": 260680,
+      "endMs": 264880,
       "en": "Never before did so many humans collaborate on something so hard.",
       "zh": "在这之前，不曾有这么多人合作做成如此艰难的事。",
       "note": "将否定短语放句首时，用 did so many humans collaborate 的倒装。",
@@ -830,12 +740,12 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 265540,
-      "endMs": 270380,
-      "en": "A brutal effort like this requires a lot of energy and a new kind of organization",
-      "zh": "要完成这么艰苦的事，需要大量精力和新型的组织方式，",
-      "note": "brutal 在这里形容工作异常艰难，不是说人的行为残忍。",
+      "id": 50,
+      "startMs": 265620,
+      "endMs": 273120,
+      "en": "A brutal effort like this requires a lot of energy and a new kind of organization and specialization that's never existed before.",
+      "zh": "要完成这么艰苦的事，需要大量精力和新型的组织方式，还需要前所未有的分工。",
+      "note": "brutal 在这里形容工作异常艰难，不是说人的行为残忍。 这里指不同人承担不同活动；下一句就举了实际例子。",
       "vocabs": [
         {
           "word": "a brutal effort",
@@ -845,24 +755,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 270380,
-      "endMs": 273780,
-      "en": "and specialization that's never existed before.",
-      "zh": "还需要前所未有的分工。",
-      "note": "这里指不同人承担不同活动；下一句就举了实际例子。",
-      "vocabs": [
-        {
-          "word": "specialization",
-          "meaning": "专业分工",
-          "example": "As the workshop grew, specialization became more important."
-        }
-      ]
-    },
-    {
-      "id": 58,
-      "startMs": 273780,
-      "endMs": 280020,
+      "id": 51,
+      "startMs": 273670,
+      "endMs": 280040,
       "en": "While some carve bedrock all day, others gather grain, bake bread, brew beer or hunt",
       "zh": "有些人整天雕凿基岩，另一些人收集谷物、烤面包、酿啤酒或捕猎……",
       "note": "while 这里既标示同时进行，也突出两组人的分工对照。",
@@ -875,9 +770,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 280020,
-      "endMs": 283700,
+      "id": 52,
+      "startMs": 280040,
+      "endMs": 282940,
       "en": "antelopes to feed the builders of the new world.",
       "zh": "羚羊，为这些新世界的建设者提供食物。",
       "note": "to 不定式交代捕猎和准备食物的目的。",
@@ -890,9 +785,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 283700,
-      "endMs": 290180,
+      "id": 53,
+      "startMs": 283760,
+      "endMs": 289200,
       "en": "An avalanche of amazing progress is set in motion that will only gain speed from here.",
       "zh": "一连串惊人的进步由此启动，从这里开始还会不断加速。",
       "note": "运动比喻发展过程启动，gain speed 进一步描写加快。",
@@ -905,12 +800,12 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 290180,
-      "endMs": 294580,
-      "en": "Over millennia, humans have learned that if you put the tasty parts in the ground,",
-      "zh": "几千年来，人们逐渐认识到，如果把好吃的部分种进土里，",
-      "note": "millennia 是 millennium 的复数；这里以朴素语言说对种植的逐步认识。",
+      "id": 54,
+      "startMs": 289780,
+      "endMs": 295480,
+      "en": "Over millennia, humans have learned that if you put the tasty parts in the ground, they come back again.",
+      "zh": "几千年来，人们逐渐认识到，如果把好吃的部分种进土里，它们还会再长出来。",
+      "note": "millennia 是 millennium 的复数；这里以朴素语言说对种植的逐步认识。 这里的 come back 指重新长出，主语回指前条的植物可食用部分。",
       "vocabs": [
         {
           "word": "over millennia",
@@ -920,24 +815,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 294580,
-      "endMs": 295580,
-      "en": "they come back again.",
-      "zh": "它们还会再长出来。",
-      "note": "这里的 come back 指重新长出，主语回指前条的植物可食用部分。",
-      "vocabs": [
-        {
-          "word": "come back again",
-          "meaning": "再次回来；重新长出来",
-          "example": "The flowers come back again each spring."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 295580,
-      "endMs": 298460,
+      "id": 55,
+      "startMs": 295480,
+      "endMs": 297540,
       "en": "Next year, larger, richer.",
       "zh": "到第二年，长得更大，收获也更丰盛。",
       "note": "两个比较级以短句突出新一轮生长的变化。",
@@ -950,12 +830,12 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 298460,
-      "endMs": 303220,
-      "en": "Now with the climate finally stable, communities start to cultivate them in earnest rather",
-      "zh": "如今气候终于趋于稳定，社区开始认真地栽培作物，而不是……",
-      "note": "in earnest 强调从零星尝试到投入做，rather than 跨条引出对照。",
+      "id": 56,
+      "startMs": 297540,
+      "endMs": 305060,
+      "en": "Now with the climate finally stable, communities start to cultivate them in earnest rather than simply gathering from the wild.",
+      "zh": "如今气候终于趋于稳定，社区开始认真地栽培作物，而不是……只从野外采集。",
+      "note": "in earnest 强调从零星尝试到投入做，rather than 跨条引出对照。 the wild 指自然环境，整个动名词短语与前条 cultivate 形成对照。",
       "vocabs": [
         {
           "word": "in earnest",
@@ -965,27 +845,12 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 303220,
-      "endMs": 305700,
-      "en": "than simply gathering from the wild.",
-      "zh": "只从野外采集。",
-      "note": "the wild 指自然环境，整个动名词短语与前条 cultivate 形成对照。",
-      "vocabs": [
-        {
-          "word": "gathering from the wild",
-          "meaning": "从野外采集",
-          "example": "The story describes a shift away from gathering from the wild."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 305700,
-      "endMs": 309939,
-      "en": "Opening up the ground, ripping out plants they don't desire, sowing the food",
-      "zh": "他们翻开土地，拔掉不想要的植物，再播种供食用的作物……",
-      "note": "并列分词串呈现人为管理作物的劳动，句子延续到下一条。",
+      "id": 57,
+      "startMs": 305620,
+      "endMs": 313100,
+      "en": "Opening up the ground, ripping out plants they don't desire, sowing the food of today to have more in a distant tomorrow.",
+      "zh": "他们翻开土地，拔掉不想要的植物，再播种供食用的作物……舍弃眼下的一部分，为遥远的将来换取更多。",
+      "note": "并列分词串呈现人为管理作物的劳动，句子延续到下一条。 tomorrow 不指第二天，而是借指未来。",
       "vocabs": [
         {
           "word": "ripping out",
@@ -995,27 +860,12 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 310000,
-      "endMs": 314120,
-      "en": "of today to have more in a distant tomorrow.",
-      "zh": "舍弃眼下的一部分，为遥远的将来换取更多。",
-      "note": "tomorrow 不指第二天，而是借指未来。",
-      "vocabs": [
-        {
-          "word": "in a distant tomorrow",
-          "meaning": "在遥远的将来",
-          "example": "The benefits may only become clear in a distant tomorrow."
-        }
-      ]
-    },
-    {
-      "id": 68,
-      "startMs": 314120,
-      "endMs": 317440,
-      "en": "The roots of agriculture are here with permanent settlements,",
-      "zh": "农业就从这里扎下根来，伴随着永久定居点，",
-      "note": "permanent 与短期营地形成对照。",
+      "id": 58,
+      "startMs": 313100,
+      "endMs": 320660,
+      "en": "The roots of agriculture are here with permanent settlements, community, ritual, belief all growing around it.",
+      "zh": "农业就从这里扎下根来，伴随着永久定居点，社群、仪式和信仰也都围绕它发展起来。",
+      "note": "permanent 与短期营地形成对照。 growing 是分词，补充说明并列的三种社会现象。",
       "vocabs": [
         {
           "word": "permanent settlements",
@@ -1025,27 +875,12 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 317440,
-      "endMs": 321320,
-      "en": "community, ritual, belief all growing around it.",
-      "zh": "社群、仪式和信仰也都围绕它发展起来。",
-      "note": "growing 是分词，补充说明并列的三种社会现象。",
-      "vocabs": [
-        {
-          "word": "growing around it",
-          "meaning": "围绕它逐渐发展",
-          "example": "A lively market was growing around it."
-        }
-      ]
-    },
-    {
-      "id": 70,
-      "startMs": 321320,
-      "endMs": 323280,
-      "en": "At night, they come together in what must feel",
-      "zh": "到了夜里，人们聚在这样的地方，对他们来说，那一定就像",
-      "note": "must feel 表示叙述者推测当时人的感受。",
+      "id": 59,
+      "startMs": 320660,
+      "endMs": 329140,
+      "en": "At night, they come together in what must feel like cathedrals to drink beer, dance and sing, love each other, squabble and chant vows",
+      "zh": "到了夜里，人们聚在这样的地方，对他们来说，那一定就像走进大教堂。他们喝啤酒、跳舞、唱歌，相爱、拌嘴，还吟唱誓词，献给",
+      "note": "must feel 表示叙述者推测当时人的感受。 借后来熟悉的宏大仪式空间作比，不是说这里有基督教堂。 chant 指有节奏地唱诵，不一定有复杂旋律。",
       "vocabs": [
         {
           "word": "come together",
@@ -1055,39 +890,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 323280,
-      "endMs": 326699,
-      "en": "like cathedrals to drink beer, dance and sing,",
-      "zh": "走进大教堂。他们喝啤酒、跳舞、唱歌，",
-      "note": "借后来熟悉的宏大仪式空间作比，不是说这里有基督教堂。",
-      "vocabs": [
-        {
-          "word": "like cathedrals",
-          "meaning": "像大教堂一样",
-          "example": "The tall caves looked like cathedrals."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 326699,
-      "endMs": 329199,
-      "en": "love each other, squabble and chant vows",
-      "zh": "相爱、拌嘴，还吟唱誓词，献给",
-      "note": "chant 指有节奏地唱诵，不一定有复杂旋律。",
-      "vocabs": [
-        {
-          "word": "chant vows",
-          "meaning": "吟唱誓词；反复念诵誓言",
-          "example": "The characters chant vows in the final scene."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 329199,
-      "endMs": 332780,
+      "id": 60,
+      "startMs": 329140,
+      "endMs": 332060,
       "en": "to unknown gods whose names we'll never know.",
       "zh": "那些名字永远无从知晓的神明。",
       "note": "whose 表所属，连接诸神与它们的名字。",
@@ -1100,12 +905,12 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 332780,
-      "endMs": 334879,
-      "en": "This is why we think this is the true",
-      "zh": "所以我们认为，这才真正算得上",
-      "note": "why 从句引出对前述现象的解释。",
+      "id": 61,
+      "startMs": 332480,
+      "endMs": 336460,
+      "en": "This is why we think this is the true first millennium of our history.",
+      "zh": "所以我们认为，这才真正算得上我们历史上的第一个千年。",
+      "note": "why 从句引出对前述现象的解释。 此处是视频采用的纪年视角，不是说那以前没有人类历史。",
       "vocabs": [
         {
           "word": "This is why",
@@ -1115,27 +920,12 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 334879,
-      "endMs": 337199,
-      "en": "first millennium of our history.",
-      "zh": "我们历史上的第一个千年。",
-      "note": "此处是视频采用的纪年视角，不是说那以前没有人类历史。",
-      "vocabs": [
-        {
-          "word": "first millennium",
-          "meaning": "第一个千年",
-          "example": "The display covers the first millennium of the city's history."
-        }
-      ]
-    },
-    {
-      "id": 76,
-      "startMs": 337199,
-      "endMs": 339160,
-      "en": "Among the people of Taş Tepeler,",
-      "zh": "在塔什泰佩莱尔的这些人当中，",
-      "note": "现代名称，在下一条说明这不是古人自称。",
+      "id": 62,
+      "startMs": 337260,
+      "endMs": 344200,
+      "en": "Among the people of Taş Tepeler, a name that we've given them, a completely new way of life has emerged and is slowly spreading.",
+      "zh": "在塔什泰佩莱尔的这些人当中，这个名字是我们后来起的，一种全新的生活方式已经出现，并且正在缓慢传播。",
+      "note": "现代名称，在下一条说明这不是古人自称。 that 在定语从句中充当 given 的宾语。 现在完成时强调变化已发生且后果仍在持续。 进行时表示过程尚未结束。",
       "vocabs": [
         {
           "word": "Taş Tepeler",
@@ -1145,57 +935,12 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 339160,
-      "endMs": 340760,
-      "en": "a name that we've given them,",
-      "zh": "这个名字是我们后来起的，",
-      "note": "that 在定语从句中充当 given 的宾语。",
-      "vocabs": [
-        {
-          "word": "a name that we've given them",
-          "meaning": "我们给他们起的名字",
-          "example": "It's a name that we've given them for convenience."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 340760,
-      "endMs": 343039,
-      "en": "a completely new way of life has emerged",
-      "zh": "一种全新的生活方式已经出现，",
-      "note": "现在完成时强调变化已发生且后果仍在持续。",
-      "vocabs": [
-        {
-          "word": "has emerged",
-          "meaning": "已经出现；逐渐浮现",
-          "example": "A new pattern has emerged from the survey."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 343039,
-      "endMs": 345039,
-      "en": "and is slowly spreading.",
-      "zh": "并且正在缓慢传播。",
-      "note": "进行时表示过程尚未结束。",
-      "vocabs": [
-        {
-          "word": "is slowly spreading",
-          "meaning": "正在缓慢扩散",
-          "example": "The new style is slowly spreading to nearby towns."
-        }
-      ]
-    },
-    {
-      "id": 80,
-      "startMs": 345039,
-      "endMs": 347079,
-      "en": "More villages are emerging from which",
-      "zh": "陆续出现更多村落，从这些村落中",
-      "note": "from which 的 which 指前面的 villages。",
+      "id": 63,
+      "startMs": 344820,
+      "endMs": 352300,
+      "en": "More villages are emerging from which more epic constructions are started, like Göbekli Tepe, the largest we've found so far.",
+      "zh": "陆续出现更多村落，从这些村落中又兴建起更多宏大的建筑，比如哥贝克力石阵，这是迄今发现规模最大的一处。",
+      "note": "from which 的 which 指前面的 villages。 epic 在这里强调规模，不是文学体裁。 so far 限定已知发现范围，不排除未来出现更大的。",
       "vocabs": [
         {
           "word": "are emerging",
@@ -1205,42 +950,12 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 347079,
-      "endMs": 349399,
-      "en": "more epic constructions are started,",
-      "zh": "又兴建起更多宏大的建筑，",
-      "note": "epic 在这里强调规模，不是文学体裁。",
-      "vocabs": [
-        {
-          "word": "epic constructions",
-          "meaning": "宏大的建筑工程",
-          "example": "The old capital was known for its epic constructions."
-        }
-      ]
-    },
-    {
-      "id": 82,
-      "startMs": 349399,
-      "endMs": 352519,
-      "en": "like Göbekli Tepe, the largest we've found so far.",
-      "zh": "比如哥贝克力石阵，这是迄今发现规模最大的一处。",
-      "note": "so far 限定已知发现范围，不排除未来出现更大的。",
-      "vocabs": [
-        {
-          "word": "the largest we've found so far",
-          "meaning": "我们迄今找到的最大一个",
-          "example": "This is the largest we've found so far."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 353399,
-      "endMs": 355620,
-      "en": "Slowly but steadily, farming turns",
-      "zh": "慢慢地，却也一步一步，农业",
-      "note": "but 突出变化虽慢，方向却明确。",
+      "id": 64,
+      "startMs": 353480,
+      "endMs": 357940,
+      "en": "Slowly but steadily, farming turns from a seasonal activity into a lifestyle.",
+      "zh": "慢慢地，却也一步一步，农业从季节性活动变成了一种生活方式。",
+      "note": "but 突出变化虽慢，方向却明确。 与前一条 turns 合成 turn from A into B，表示转变。",
       "vocabs": [
         {
           "word": "Slowly but steadily",
@@ -1250,27 +965,12 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 355620,
-      "endMs": 358280,
-      "en": "from a seasonal activity into a lifestyle.",
-      "zh": "从季节性活动变成了一种生活方式。",
-      "note": "与前一条 turns 合成 turn from A into B，表示转变。",
-      "vocabs": [
-        {
-          "word": "a seasonal activity",
-          "meaning": "季节性活动",
-          "example": "Selling fruit was once a seasonal activity for the family."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 358280,
-      "endMs": 361359,
-      "en": "And as it does, more food means more people,",
-      "zh": "随着这个变化发生，更多食物能养活更多人，",
-      "note": "means 表带来的结果，后面接人口和分工。",
+      "id": 65,
+      "startMs": 358340,
+      "endMs": 367120,
+      "en": "And as it does, more food means more people, new specialists, longer trade networks, the first craftsmen, artists and overseers.",
+      "zh": "随着这个变化发生，更多食物能养活更多人，催生了掌握专门技能的人，也拉长了贸易网络，最早的工匠、艺术家和管理者也出现了。",
+      "note": "means 表带来的结果，后面接人口和分工。 network 指不同地点和人群之间建立起来的联系。 overseer 侧重负责监管事务或安排工作。",
       "vocabs": [
         {
           "word": "more food means more people",
@@ -1280,39 +980,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 361359,
-      "endMs": 364039,
-      "en": "new specialists, longer trade networks,",
-      "zh": "催生了掌握专门技能的人，也拉长了贸易网络，",
-      "note": "network 指不同地点和人群之间建立起来的联系。",
-      "vocabs": [
-        {
-          "word": "trade networks",
-          "meaning": "贸易网络",
-          "example": "Trade networks linked the port to inland villages."
-        }
-      ]
-    },
-    {
-      "id": 87,
-      "startMs": 364039,
-      "endMs": 367960,
-      "en": "the first craftsmen, artists and overseers.",
-      "zh": "最早的工匠、艺术家和管理者也出现了。",
-      "note": "overseer 侧重负责监管事务或安排工作。",
-      "vocabs": [
-        {
-          "word": "overseers",
-          "meaning": "监督者；管理人员",
-          "example": "The records name two overseers for the building project."
-        }
-      ]
-    },
-    {
-      "id": 88,
-      "startMs": 367960,
-      "endMs": 371120,
+      "id": 66,
+      "startMs": 367480,
+      "endMs": 370260,
       "en": "From bread to living on dead ancestors.",
       "zh": "从面包，到与逝去的祖先同住。",
       "note": "on 是空间上的双关，铺垫后来讲的屋内埋葬习俗。",
@@ -1325,12 +995,12 @@
       ]
     },
     {
-      "id": 89,
+      "id": 67,
       "startMs": 371120,
-      "endMs": 373719,
-      "en": "10,000 years ago, the third millennium",
-      "zh": "一万年前，人类纪元的第三个千年",
-      "note": "沿用视频自己的纪年框架。",
+      "endMs": 375080,
+      "en": "10,000 years ago, the third millennium of the human era begins.",
+      "zh": "一万年前，人类纪元的第三个千年开始了。",
+      "note": "沿用视频自己的纪年框架。 用现在时叙述过去，增强时间旅行般的临场感。",
       "vocabs": [
         {
           "word": "the third millennium",
@@ -1340,24 +1010,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 373719,
-      "endMs": 375840,
-      "en": "of the human era begins.",
-      "zh": "开始了。",
-      "note": "用现在时叙述过去，增强时间旅行般的临场感。",
-      "vocabs": [
-        {
-          "word": "begins",
-          "meaning": "开始",
-          "example": "The story begins with a journey across the sea."
-        }
-      ]
-    },
-    {
-      "id": 91,
-      "startMs": 375840,
-      "endMs": 379840,
+      "id": 68,
+      "startMs": 375800,
+      "endMs": 378960,
       "en": "Perhaps five to 10 million of us inhabit our world.",
       "zh": "那时地球上可能生活着五百万到一千万人。",
       "note": "inhabit 直接接地点作宾语，不加 in。",
@@ -1370,9 +1025,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 379840,
-      "endMs": 382000,
+      "id": 69,
+      "startMs": 379480,
+      "endMs": 381440,
       "en": "Progress was not a straight line.",
       "zh": "进步并不是沿一条直线发生的。",
       "note": "比喻发展不是均匀、单向地推进。",
@@ -1385,12 +1040,12 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 382000,
-      "endMs": 383840,
-      "en": "Different communities experimented",
-      "zh": "不同社群都在尝试",
-      "note": "这里指尝试新的生活形式，不是实验室实验。",
+      "id": 70,
+      "startMs": 381440,
+      "endMs": 388600,
+      "en": "Different communities experimented with different ways of living and some paths succeeded while others disappeared.",
+      "zh": "不同社群都在尝试不同的生活方式。有些方式延续下来，有些消失了。",
+      "note": "这里指尝试新的生活形式，不是实验室实验。 of 后的 living 是动名词，说明所谈的是怎样生活。 paths 是生活选择的比喻，不是现实路径。",
       "vocabs": [
         {
           "word": "experimented",
@@ -1400,39 +1055,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 383840,
-      "endMs": 385439,
-      "en": "with different ways of living",
-      "zh": "不同的生活方式。",
-      "note": "of 后的 living 是动名词，说明所谈的是怎样生活。",
-      "vocabs": [
-        {
-          "word": "ways of living",
-          "meaning": "生活方式",
-          "example": "The book describes many ways of living in a city."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 385439,
-      "endMs": 389519,
-      "en": "and some paths succeeded while others disappeared.",
-      "zh": "有些方式延续下来，有些消失了。",
-      "note": "paths 是生活选择的比喻，不是现实路径。",
-      "vocabs": [
-        {
-          "word": "some paths succeeded",
-          "meaning": "有些道路走通了；有些办法奏效了",
-          "example": "Some paths succeeded, while others led nowhere."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 389519,
-      "endMs": 392540,
+      "id": 71,
+      "startMs": 389520,
+      "endMs": 392040,
       "en": "Exchange networks already old grow busier.",
       "zh": "原本就很古老的交换网络，变得更加繁忙。",
       "note": "grow 在这里是连系动词，近似 become。",
@@ -1445,12 +1070,12 @@
       ]
     },
     {
-      "id": 97,
+      "id": 72,
       "startMs": 392540,
-      "endMs": 396799,
-      "en": "Tools, beads, seashells and above all obsidian,",
-      "zh": "工具、珠饰、贝壳，尤其是黑曜石，",
-      "note": "把黑曜石从并列物品中突出出来。",
+      "endMs": 398960,
+      "en": "Tools, beads, seashells and above all obsidian, the jet black volcanic glass that flakes",
+      "zh": "工具、珠饰、贝壳，尤其是黑曜石，这种乌黑的火山玻璃，剥落时会形成",
+      "note": "把黑曜石从并列物品中突出出来。 jet black 比单纯 black 更强调颜色浓黑。",
       "vocabs": [
         {
           "word": "above all",
@@ -1460,24 +1085,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 396840,
-      "endMs": 399119,
-      "en": "the jet black volcanic glass that flakes",
-      "zh": "这种乌黑的火山玻璃，剥落时会形成",
-      "note": "jet black 比单纯 black 更强调颜色浓黑。",
-      "vocabs": [
-        {
-          "word": "jet black",
-          "meaning": "乌黑的；漆黑的",
-          "example": "The bird has jet black feathers."
-        }
-      ]
-    },
-    {
-      "id": 99,
-      "startMs": 399119,
-      "endMs": 402560,
+      "id": 73,
+      "startMs": 398960,
+      "endMs": 401560,
       "en": "into razor edges, travel hundreds of kilometers.",
       "zh": "像剃刀一样锋利的边缘，被一路运到几百公里外。",
       "note": "真正走了几百公里的是前面列举的贸易物品，用逗号插入材料说明。",
@@ -1490,9 +1100,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 402560,
-      "endMs": 405640,
+      "id": 74,
+      "startMs": 402320,
+      "endMs": 404820,
       "en": "You could call it the black gold of the Stone Age.",
       "zh": "可以说，它就是石器时代的黑色黄金。",
       "note": "借黄金比喻黑曜石的价值，不是说它含黄金。",
@@ -1505,9 +1115,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 405640,
-      "endMs": 410219,
+      "id": 75,
+      "startMs": 405040,
+      "endMs": 409240,
       "en": "It ties distant villages into a single web of contact.",
       "zh": "它把相距遥远的村落连进同一张联系网。",
       "note": "web 借蛛网形状表现多点相连。",
@@ -1520,9 +1130,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 410219,
-      "endMs": 413599,
+      "id": 76,
+      "startMs": 409240,
+      "endMs": 412760,
       "en": "The permanent villages grow larger and more elaborate.",
       "zh": "这些永久村落规模更大，结构也更复杂了。",
       "note": "elaborate 强调构造和组织复杂，不是单纯面积变大。",
@@ -1535,12 +1145,12 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 413599,
-      "endMs": 415599,
-      "en": "We don't know exactly why so many people",
-      "zh": "我们并不确切知道，为什么那么多人",
-      "note": "why 引导间接疑问，后面用陈述语序。",
+      "id": 77,
+      "startMs": 413640,
+      "endMs": 421220,
+      "en": "We don't know exactly why so many people clustered together, more hands for the harvest, kinships, festivals and prayers to forgotten gods,",
+      "zh": "我们并不确切知道，为什么那么多人聚到一起。也许是收获时需要更多人手，也许是亲族关系、节庆，以及向已被遗忘的神祈祷，",
+      "note": "why 引导间接疑问，后面用陈述语序。 hands 用身体部位代指劳动者。 to 标出祈祷的对象；这些是可能原因而非定论。",
       "vocabs": [
         {
           "word": "don't know exactly why",
@@ -1550,39 +1160,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 415599,
-      "endMs": 418359,
-      "en": "clustered together, more hands for the harvest,",
-      "zh": "聚到一起。也许是收获时需要更多人手，",
-      "note": "hands 用身体部位代指劳动者。",
-      "vocabs": [
-        {
-          "word": "more hands for the harvest",
-          "meaning": "收获需要更多人手",
-          "example": "The farm hired more hands for the harvest."
-        }
-      ]
-    },
-    {
-      "id": 105,
-      "startMs": 418359,
-      "endMs": 421560,
-      "en": "kinships, festivals and prayers to forgotten gods,",
-      "zh": "也许是亲族关系、节庆，以及向已被遗忘的神祈祷，",
-      "note": "to 标出祈祷的对象；这些是可能原因而非定论。",
-      "vocabs": [
-        {
-          "word": "prayers to forgotten gods",
-          "meaning": "向已被遗忘的神祈祷",
-          "example": "The novel imagines prayers to forgotten gods."
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "startMs": 421560,
-      "endMs": 424000,
+      "id": 78,
+      "startMs": 421620,
+      "endMs": 423140,
       "en": "trade, safety in numbers.",
       "zh": "又或许是贸易，或人多能更安全。",
       "note": "固定习语，强调集体能降低个体风险。",
@@ -1595,12 +1175,12 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 424000,
-      "endMs": 426679,
-      "en": "But the largest communities humans have ever formed",
-      "zh": "但人类截至当时建立的规模最大的聚落，",
-      "note": "ever 扩大比较范围；结合叙述时间，是截至那时。",
+      "id": 79,
+      "startMs": 424020,
+      "endMs": 427960,
+      "en": "But the largest communities humans have ever formed emerge around this time.",
+      "zh": "但人类截至当时建立的规模最大的聚落，确实在前后这个时期出现了。",
+      "note": "ever 扩大比较范围；结合叙述时间，是截至那时。 around 表大致的时间，不给出精确日期。",
       "vocabs": [
         {
           "word": "humans have ever formed",
@@ -1610,27 +1190,12 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 426680,
-      "endMs": 428880,
-      "en": "emerge around this time.",
-      "zh": "确实在前后这个时期出现了。",
-      "note": "around 表大致的时间，不给出精确日期。",
-      "vocabs": [
-        {
-          "word": "around this time",
-          "meaning": "在这段时期前后",
-          "example": "Several workshops opened around this time."
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "startMs": 428880,
-      "endMs": 431040,
-      "en": "Let's travel west to Çatalhöyük,",
-      "zh": "现在往西走，到恰塔霍裕克看看。",
-      "note": "遗址专名，原转写按读音误分词。",
+      "id": 80,
+      "startMs": 428400,
+      "endMs": 434900,
+      "en": "Let's travel west to Çatalhöyük, a metropolis of hundreds of people around 8,500 years ago.",
+      "zh": "现在往西走，到恰塔霍裕克看看。约八千五百年前，在这里住上几百人就算得上大都会。",
+      "note": "遗址专名，原转写按读音误分词。 metropolis 与数百人并用，突出相对于当时的规模。",
       "vocabs": [
         {
           "word": "Çatalhöyük",
@@ -1640,24 +1205,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 431040,
-      "endMs": 435720,
-      "en": "a metropolis of hundreds of people around 8,500 years ago.",
-      "zh": "约八千五百年前，在这里住上几百人就算得上大都会。",
-      "note": "metropolis 与数百人并用，突出相对于当时的规模。",
-      "vocabs": [
-        {
-          "word": "a metropolis of hundreds of people",
-          "meaning": "一座只有数百人的大都会",
-          "example": "In a world of tiny hamlets, it felt like a metropolis of hundreds of people."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 435720,
-      "endMs": 439599,
+      "id": 81,
+      "startMs": 435480,
+      "endMs": 438780,
       "en": "The village has a unique architecture and way of life.",
       "zh": "村子有独特的建筑和生活方式。",
       "note": "architecture 指整体建造方式，不是某栋房屋。",
@@ -1670,12 +1220,12 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 439599,
-      "endMs": 441240,
-      "en": "There are no streets or alleys,",
-      "zh": "没有街道，也没有巷子，",
-      "note": "两者区别主要在宽窄与通行功能。",
+      "id": 82,
+      "startMs": 439240,
+      "endMs": 443020,
+      "en": "There are no streets or alleys, only houses hugging each other closely,",
+      "zh": "没有街道，也没有巷子，只有一间紧挨一间的房子，",
+      "note": "两者区别主要在宽窄与通行功能。 hug 用来拟人化描写房屋彼此贴得很近。",
       "vocabs": [
         {
           "word": "streets or alleys",
@@ -1685,27 +1235,12 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 441240,
-      "endMs": 443400,
-      "en": "only houses hugging each other closely,",
-      "zh": "只有一间紧挨一间的房子，",
-      "note": "hug 用来拟人化描写房屋彼此贴得很近。",
-      "vocabs": [
-        {
-          "word": "hugging each other closely",
-          "meaning": "紧贴在一起",
-          "example": "From above, the cottages look as if they are hugging each other closely."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 443400,
-      "endMs": 446100,
-      "en": "accessible only by wooden ladders and bridges",
-      "zh": "只能通过木梯和木桥，",
-      "note": "by 引出进入方式，不是动作执行者。",
+      "id": 83,
+      "startMs": 443780,
+      "endMs": 447360,
+      "en": "accessible only by wooden ladders and bridges and holes in their roofs.",
+      "zh": "只能通过木梯和木桥，再从屋顶的洞口进出。",
+      "note": "by 引出进入方式，不是动作执行者。 their 回指前面挨在一起的房子。",
       "vocabs": [
         {
           "word": "accessible only by",
@@ -1715,27 +1250,12 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 446100,
-      "endMs": 447900,
-      "en": "and holes in their roofs.",
-      "zh": "再从屋顶的洞口进出。",
-      "note": "their 回指前面挨在一起的房子。",
-      "vocabs": [
-        {
-          "word": "holes in their roofs",
-          "meaning": "屋顶上的开口",
-          "example": "The storm left holes in their roofs."
-        }
-      ]
-    },
-    {
-      "id": 116,
-      "startMs": 447900,
-      "endMs": 451000,
-      "en": "Surrounded by farmland and feral goats and sheep,",
-      "zh": "村子四周是农田，还有放养或野化的山羊和绵羊，",
-      "note": "feral 通常指曾被驯化却在野外生存；与下文饲养表述存在语义张力。",
+      "id": 84,
+      "startMs": 447940,
+      "endMs": 452760,
+      "en": "Surrounded by farmland and feral goats and sheep, the first animals raised for food.",
+      "zh": "村子四周是农田，还有放养或野化的山羊和绵羊，它们属于最早被人饲养来获取食物的动物。",
+      "note": "feral 通常指曾被驯化却在野外生存；与下文饲养表述存在语义张力。 raise 在此是养育或饲养，for 表目的。",
       "vocabs": [
         {
           "word": "feral goats and sheep",
@@ -1745,27 +1265,12 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 451000,
-      "endMs": 453680,
-      "en": "the first animals raised for food.",
-      "zh": "它们属于最早被人饲养来获取食物的动物。",
-      "note": "raise 在此是养育或饲养，for 表目的。",
-      "vocabs": [
-        {
-          "word": "raised for food",
-          "meaning": "为获取食物而饲养的",
-          "example": "These fish are raised for food rather than display."
-        }
-      ]
-    },
-    {
-      "id": 118,
+      "id": 85,
       "startMs": 453680,
-      "endMs": 455960,
-      "en": "The insides were beautifully decorated,",
-      "zh": "屋内装饰得很漂亮：",
-      "note": "beautifully 修饰 decorated，说明装饰效果。",
+      "endMs": 462220,
+      "en": "The insides were beautifully decorated, paintings of animals adorn rooms, plastered bull skulls are set into walls, painted in striking red ochre,",
+      "zh": "屋内装饰得很漂亮：动物画点缀着房间，覆过灰泥的公牛头骨嵌在墙上，涂着醒目的红赭石颜料，",
+      "note": "beautifully 修饰 decorated，说明装饰效果。 adorn 比 decorate 更有描绘意味。 set into 指装入表面凹处；bull 是据语境更正的转写。 striking 指特别抓眼，ochre 是赭石类颜料。",
       "vocabs": [
         {
           "word": "beautifully decorated",
@@ -1775,57 +1280,12 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 456000,
-      "endMs": 458120,
-      "en": "paintings of animals adorn rooms,",
-      "zh": "动物画点缀着房间，",
-      "note": "adorn 比 decorate 更有描绘意味。",
-      "vocabs": [
-        {
-          "word": "adorn rooms",
-          "meaning": "装点房间",
-          "example": "Woven rugs adorn rooms throughout the house."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 458120,
-      "endMs": 460599,
-      "en": "plastered bull skulls are set into walls,",
-      "zh": "覆过灰泥的公牛头骨嵌在墙上，",
-      "note": "set into 指装入表面凹处；bull 是据语境更正的转写。",
-      "vocabs": [
-        {
-          "word": "set into walls",
-          "meaning": "嵌在墙里",
-          "example": "Small lamps are set into walls along the stairs."
-        }
-      ]
-    },
-    {
-      "id": 121,
-      "startMs": 460599,
-      "endMs": 462960,
-      "en": "painted in striking red ochre,",
-      "zh": "涂着醒目的红赭石颜料，",
-      "note": "striking 指特别抓眼，ochre 是赭石类颜料。",
-      "vocabs": [
-        {
-          "word": "striking red ochre",
-          "meaning": "醒目的红赭石色",
-          "example": "The artist outlined the figures in striking red ochre."
-        }
-      ]
-    },
-    {
-      "id": 122,
-      "startMs": 462960,
-      "endMs": 465000,
-      "en": "and figurines of animals and of nature.",
-      "zh": "还有动物和其他自然事物的小雕像。",
-      "note": "figurine 指体积较小的雕塑，不是绘画。",
+      "id": 86,
+      "startMs": 462980,
+      "endMs": 470080,
+      "en": "and figurines of animals and of naked females, maybe they were goddesses, maybe our ancestors just admired the female",
+      "zh": "还有动物以及裸体女性的小雕像。也许她们是女神，也许我们的祖先只是欣赏女性的",
+      "note": "figurine 指体积较小的雕塑，不是绘画。 后半句接 naked females。 female 要和下一条的 form 连读，指女性的外形。",
       "vocabs": [
         {
           "word": "figurines",
@@ -1835,24 +1295,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 465000,
-      "endMs": 470040,
-      "en": "Naked females, maybe they were goddesses, maybe our ancestors just admired the female",
-      "zh": "这些是裸体女性的形象。也许她们是女神，也许我们的祖先只是欣赏女性的",
-      "note": "female 要和下一条的 form 连读，指女性的外形。",
-      "vocabs": [
-        {
-          "word": "admired the female",
-          "meaning": "欣赏女性的……",
-          "example": "The sculptor admired the female figures in the collection."
-        }
-      ]
-    },
-    {
-      "id": 124,
-      "startMs": 470040,
-      "endMs": 473759,
+      "id": 87,
+      "startMs": 470080,
+      "endMs": 472800,
       "en": "form as many of us do today, we don't know.",
       "zh": "体态，就像如今很多人一样。我们并不知道。",
       "note": "do 代替前文的动作，避免重复。",
@@ -1865,9 +1310,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 473759,
-      "endMs": 478359,
+      "id": 88,
+      "startMs": 473620,
+      "endMs": 477220,
       "en": "Life in these houses feels eerily similar to our life today.",
       "zh": "这些房屋里的生活，竟和我们今天的生活惊人地相似。",
       "note": "eerily 不只强调相似程度，也带有一种难以解释的感觉。",
@@ -1880,12 +1325,12 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 478359,
-      "endMs": 482839,
-      "en": "Families ate meals of bread and nuts, ate cheese and drank beer, complained about",
-      "zh": "一家人吃面包和坚果、吃奶酪、喝啤酒，还会抱怨",
-      "note": "about 引出抱怨的对象，接在下一条。",
+      "id": 89,
+      "startMs": 478060,
+      "endMs": 486600,
+      "en": "Families ate meals of bread and nuts, ate cheese and drank beer, complained about a noisy neighbour or admired a strong lad who beat back a leopard.",
+      "zh": "一家人吃面包和坚果、吃奶酪、喝啤酒，还会抱怨吵闹的邻居，或佩服那个打退豹子的壮小伙。",
+      "note": "about 引出抱怨的对象，接在下一条。 这里用来形容把来袭者赶退，而不是赢下一场比赛。",
       "vocabs": [
         {
           "word": "complained about",
@@ -1895,25 +1340,10 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 482839,
-      "endMs": 487600,
-      "en": "a noisy neighbour or admired a strong lad who beat back a leopard.",
-      "zh": "吵闹的邻居，或佩服那个打退豹子的壮小伙。",
-      "note": "这里用来形容把来袭者赶退，而不是赢下一场比赛。",
-      "vocabs": [
-        {
-          "word": "beat back",
-          "meaning": "击退；赶退",
-          "example": "The volunteers worked together to beat back the rising floodwater."
-        }
-      ]
-    },
-    {
-      "id": 128,
-      "startMs": 487600,
-      "endMs": 491339,
-      "en": "And they honoured their dead in a well-fascinating way.",
+      "id": 90,
+      "startMs": 487080,
+      "endMs": 490720,
+      "en": "And they honoured their dead in a, well, fascinating way.",
       "zh": "他们纪念逝者的方式，也着实耐人寻味。",
       "note": "the dead 是形容词名词化，泛指死去的人；well 附近可能是口语停顿。",
       "vocabs": [
@@ -1925,9 +1355,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 491339,
-      "endMs": 496899,
+      "id": 91,
+      "startMs": 491280,
+      "endMs": 496040,
       "en": "If a loved one died, they buried them in their homes, deep below the floorboards.",
       "zh": "亲人去世后，人们会把亲人埋在家中地板下的深处。",
       "note": "floorboards 指铺地板用的板；below 说明相对位置。",
@@ -1940,9 +1370,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 496899,
-      "endMs": 503700,
+      "id": 92,
+      "startMs": 496380,
+      "endMs": 502840,
       "en": "After a few years, their bodies were exhumed and their heads removed, decorated and painted.",
       "zh": "过几年，人们再把遗体掘出，取出头骨加以装饰、上色。",
       "note": "exhume 专指把埋葬的遗体挖出，这里是考古文化的一般叙述。",
@@ -1955,12 +1385,12 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 503700,
-      "endMs": 508500,
-      "en": "Each one did it in their own unique way, some sculpting faces with plaster, others",
-      "zh": "各家有各家的做法，有些用灰泥塑出面部，另一些",
-      "note": "own 强调每家做法不一样，some 和 others 构成对照。",
+      "id": 93,
+      "startMs": 503680,
+      "endMs": 509820,
+      "en": "Each one did it in their own unique way, some sculpting faces with plaster, others using colourful stones.",
+      "zh": "各家有各家的做法，有些用灰泥塑出面部，另一些则用彩色石子来装饰。",
+      "note": "own 强调每家做法不一样，some 和 others 构成对照。 colourful 是英式拼写，美式通常写 colorful。",
       "vocabs": [
         {
           "word": "in their own unique way",
@@ -1970,24 +1400,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 508500,
-      "endMs": 510700,
-      "en": "using colourful stones.",
-      "zh": "则用彩色石子来装饰。",
-      "note": "colourful 是英式拼写，美式通常写 colorful。",
-      "vocabs": [
-        {
-          "word": "colourful stones",
-          "meaning": "色彩各异的石子",
-          "example": "The garden path was edged with colourful stones."
-        }
-      ]
-    },
-    {
-      "id": 133,
-      "startMs": 510700,
-      "endMs": 512340,
+      "id": 94,
+      "startMs": 510660,
+      "endMs": 511560,
       "en": "Why do all of this?",
       "zh": "为什么要费这一番功夫呢？",
       "note": "this 指前面整套纪念仪式，不是单指用石子装饰。",
@@ -2000,12 +1415,12 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 512340,
-      "endMs": 516980,
-      "en": "Maybe to keep your family and their memory alive, to have them to tell great stories",
-      "zh": "也许是为了让亲人和有关他们的记忆一直留在生活里，好讲起那些精彩故事，",
-      "note": "keep A alive 在此是让记忆留存；后半句有口语歧义，按上下文处理。",
+      "id": 95,
+      "startMs": 512160,
+      "endMs": 518920,
+      "en": "Maybe to keep your family and their memory alive, to have them to tell great stories of the mystic world beyond theirs.",
+      "zh": "也许是为了让亲人和有关他们的记忆一直留在生活里，好讲起那些精彩故事，那些关于他们所处世界之外、那个神秘世界的故事。",
+      "note": "keep A alive 在此是让记忆留存；后半句有口语歧义，按上下文处理。 mystic 在此带有超自然、超越日常经验的色彩。",
       "vocabs": [
         {
           "word": "keep your family and their memory alive",
@@ -2015,24 +1430,9 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 516980,
-      "endMs": 519820,
-      "en": "of the mystic world beyond theirs.",
-      "zh": "那些关于他们所处世界之外、那个神秘世界的故事。",
-      "note": "mystic 在此带有超自然、超越日常经验的色彩。",
-      "vocabs": [
-        {
-          "word": "the mystic world",
-          "meaning": "神秘的世界",
-          "example": "The novel's villagers tell legends about the mystic world beyond the forest."
-        }
-      ]
-    },
-    {
-      "id": 136,
-      "startMs": 519820,
-      "endMs": 525259,
+      "id": 96,
+      "startMs": 519780,
+      "endMs": 523620,
       "en": "Whatever the reason was, the living and the dead remained close.",
       "zh": "不论原因是什么，活人与逝者始终关系密切。",
       "note": "whatever 引导让步从句，表示不同原因都不影响结论。",
@@ -2045,9 +1445,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 525259,
-      "endMs": 528820,
+      "id": 97,
+      "startMs": 524600,
+      "endMs": 527660,
       "en": "From gathering grain to war and domination.",
       "zh": "从采集谷物，到战争与支配。",
       "note": "标题式短句，用 from A to B 概括跨度。",
@@ -2060,9 +1460,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 528820,
-      "endMs": 532939,
+      "id": 98,
+      "startMs": 527660,
+      "endMs": 532880,
       "en": "In the fourth millennium of the human era, farmers began spreading in different directions",
       "zh": "按片中的人类纪元计年，到了第四个千年，农民开始向各个方向迁移，",
       "note": "spreading 在此描述人群逐渐迁移，不是疾病传播；沿用片中的纪年体系。",
@@ -2075,12 +1475,12 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 532939,
-      "endMs": 537939,
-      "en": "from South West Asia, carrying plants, animals, technologies and new ways of life",
-      "zh": "从西南亚出发，带上作物、家畜、技术和新的生活方式，",
-      "note": "ways of life 泛指群体的日常生计和社会习惯。",
+      "id": 99,
+      "startMs": 532880,
+      "endMs": 538360,
+      "en": "from South West Asia, carrying plants, animals, technologies and new ways of life with them.",
+      "zh": "从西南亚出发，带上作物、家畜、技术和新的生活方式，一路向外扩展。",
+      "note": "ways of life 泛指群体的日常生计和社会习惯。 承接上一条 carrying，把所带的东西与迁移群体联系起来。",
       "vocabs": [
         {
           "word": "new ways of life",
@@ -2090,27 +1490,12 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 537939,
-      "endMs": 539460,
-      "en": "with them.",
-      "zh": "一路向外扩展。",
-      "note": "承接上一条 carrying，把所带的东西与迁移群体联系起来。",
-      "vocabs": [
-        {
-          "word": "with them",
-          "meaning": "随他们一起",
-          "example": "The newcomers brought familiar songs with them."
-        }
-      ]
-    },
-    {
-      "id": 141,
-      "startMs": 539460,
-      "endMs": 543579,
-      "en": "Across Europe and Asia, they encountered communities who'd lived by hunting, fishing",
-      "zh": "他们在欧洲和亚洲各地遇到早已有居民的社群。那里的人靠狩猎、捕鱼",
-      "note": "encounter 比 meet 稍正式，强调走到一个地方遇见。",
+      "id": 100,
+      "startMs": 539140,
+      "endMs": 545480,
+      "en": "Across Europe and Asia, they encountered communities who'd lived by hunting, fishing and gathering for thousands of years.",
+      "zh": "他们在欧洲和亚洲各地遇到早已有居民的社群。那里的人靠狩猎、捕鱼和采集生活，已经延续了数千年。",
+      "note": "encounter 比 meet 稍正式，强调走到一个地方遇见。 for 引出持续时间，衔接上条的 had lived。",
       "vocabs": [
         {
           "word": "encountered communities",
@@ -2120,27 +1505,12 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 543579,
-      "endMs": 546539,
-      "en": "and gathering for thousands of years.",
-      "zh": "和采集生活，已经延续了数千年。",
-      "note": "for 引出持续时间，衔接上条的 had lived。",
-      "vocabs": [
-        {
-          "word": "for thousands of years",
-          "meaning": "长达数千年",
-          "example": "People have used that mountain pass for thousands of years."
-        }
-      ]
-    },
-    {
-      "id": 143,
-      "startMs": 546540,
-      "endMs": 551340,
-      "en": "Other groups met, traded materials, shared technologies and sometimes competed for the",
-      "zh": "不同人群相遇，交易物资、交流技术，有时也争夺",
-      "note": "trade 可直接接交换的物资。",
+      "id": 101,
+      "startMs": 546220,
+      "endMs": 552220,
+      "en": "Different groups met, traded materials, shared technologies and sometimes competed for the same landscapes.",
+      "zh": "不同人群相遇，交易物资、交流技术，有时也争夺同一片土地。",
+      "note": "trade 可直接接交换的物资。 landscape 在此侧重人群活动的地域，不只是风景。",
       "vocabs": [
         {
           "word": "traded materials",
@@ -2150,24 +1520,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 551340,
-      "endMs": 552980,
-      "en": "same landscapes.",
-      "zh": "同一片土地。",
-      "note": "landscape 在此侧重人群活动的地域，不只是风景。",
-      "vocabs": [
-        {
-          "word": "same landscapes",
-          "meaning": "同一片地域",
-          "example": "Different communities often relied on the same landscapes for food."
-        }
-      ]
-    },
-    {
-      "id": 145,
-      "startMs": 552980,
-      "endMs": 558000,
+      "id": 102,
+      "startMs": 552920,
+      "endMs": 557340,
       "en": "In some regions, hunter-gatherers and farmers lived alongside one another for centuries.",
       "zh": "有些地方，狩猎采集者与农民比邻生活了几百年。",
       "note": "alongside 可以是地理上相邻，也可以指同时存在。",
@@ -2180,9 +1535,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 558000,
-      "endMs": 562240,
+      "id": 103,
+      "startMs": 557660,
+      "endMs": 561320,
       "en": "In others, farming gradually became the dominant way of life.",
       "zh": "而在别的地方，农业渐渐成了占主导的生活方式。",
       "note": "dominant 强调最普遍或最具影响力，不等于唯一。",
@@ -2195,12 +1550,12 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 562240,
-      "endMs": 566180,
-      "en": "Different farming tribes established themselves, but the relationships between them were",
-      "zh": "不同的农耕部落逐渐站稳脚跟，但彼此之间的关系",
-      "note": "反身代词表示群体在某地建立起稳定的地位。",
+      "id": 104,
+      "startMs": 561920,
+      "endMs": 567260,
+      "en": "Different farming tribes established themselves, but the relationships between them were not always peaceful.",
+      "zh": "不同的农耕部落逐渐站稳脚跟，但彼此之间的关系并不总是和平的。",
+      "note": "反身代词表示群体在某地建立起稳定的地位。 not always 是部分否定，不等于从来没有和平。",
       "vocabs": [
         {
           "word": "established themselves",
@@ -2210,27 +1565,12 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 566180,
-      "endMs": 568140,
-      "en": "not always peaceful.",
-      "zh": "并不总是和平的。",
-      "note": "not always 是部分否定，不等于从来没有和平。",
-      "vocabs": [
-        {
-          "word": "not always peaceful",
-          "meaning": "并不总是和平的",
-          "example": "The negotiations were productive but not always peaceful."
-        }
-      ]
-    },
-    {
-      "id": 149,
-      "startMs": 568140,
-      "endMs": 573140,
-      "en": "We found skeletons bearing wounds from arrows, clubs and other weapons and grim",
-      "zh": "考古发现了有武器伤痕的遗骨，也发现了令人不寒而栗的",
-      "note": "bearing 是分词，修饰 skeletons，相当于带着某种痕迹。",
+      "id": 105,
+      "startMs": 567880,
+      "endMs": 574040,
+      "en": "We found skeletons bearing wounds from arrows, clubs and other weapons and grim mass graves.",
+      "zh": "考古发现了带有箭矢、棍棒等武器造成伤痕的遗骨，也发现令人不寒而栗的集体墓葬。",
+      "note": "bearing 是分词，修饰 skeletons，相当于带着某种痕迹。 mass 修饰 graves，指同一埋葬地点有多位死者，并不单凭这个词断定死因。",
       "vocabs": [
         {
           "word": "bearing wounds",
@@ -2240,27 +1580,12 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 573140,
-      "endMs": 574900,
-      "en": "mass graves.",
-      "zh": "集体墓葬。",
-      "note": "mass 修饰 graves，指同一埋葬地点有多位死者，并不单凭这个词断定死因。",
-      "vocabs": [
-        {
-          "word": "mass graves",
-          "meaning": "集体墓葬",
-          "example": "The report distinguishes mass graves from ordinary family burial plots."
-        }
-      ]
-    },
-    {
-      "id": 151,
-      "startMs": 574940,
-      "endMs": 578820,
-      "en": "Some of the bones tipped in together, some with arrow heads still lodged in the bone,",
-      "zh": "一些遗骨混在一起，有些还保留着明显的武器伤痕；",
-      "note": "lodge 作动词时可表示某物卡在某处；这里是在描述考古物证。",
+      "id": 106,
+      "startMs": 574580,
+      "endMs": 582880,
+      "en": "Bodies tipped in together, some with arrowheads still lodged in the bone, some filled with men struck down from behind, others with whole families.",
+      "zh": "一些遗体被堆放在一起，有的骨骼里还嵌着箭头；有些墓葬里的男子从背后遭袭身亡，有些墓葬里则埋着整个家庭。",
+      "note": "lodge 作动词时可表示某物卡在某处；这里是在描述考古物证。 whole 强调一个家庭的成员作为整体，并非只指一位亲属。",
       "vocabs": [
         {
           "word": "lodged in",
@@ -2270,27 +1595,12 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 578820,
-      "endMs": 582859,
-      "en": "some filled with men struck down from behind, others with whole families.",
-      "zh": "有些墓葬里是遭袭的男子，有些则埋着整个家庭。",
-      "note": "whole 强调一个家庭的成员作为整体，并非只指一位亲属。",
-      "vocabs": [
-        {
-          "word": "whole families",
-          "meaning": "整个家庭",
-          "example": "Whole families moved to the new district together."
-        }
-      ]
-    },
-    {
-      "id": 153,
-      "startMs": 582859,
-      "endMs": 587780,
-      "en": "We don't know how violent the transition to farming was or how common it really",
-      "zh": "我们不知道转向农业的过程有多暴力，也不清楚暴力究竟有多普遍。",
-      "note": "此处追问的是暴力的普遍程度，不仅是有没有出现。",
+      "id": 107,
+      "startMs": 583540,
+      "endMs": 591480,
+      "en": "We don't know how violent the transition to farming was or how common it really was, but violence was part of the dark matter of history.",
+      "zh": "我们不知道转向农业的过程有多暴力，也不清楚暴力究竟有多普遍。但暴力确实存在，是历史中难以看见的一部分。",
+      "note": "此处追问的是暴力的普遍程度，不仅是有没有出现。 借不可直接观测的暗物质比喻史料中难以直接重建的事情。",
       "vocabs": [
         {
           "word": "how common",
@@ -2300,24 +1610,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 587780,
-      "endMs": 592500,
-      "en": "was, but violence was part of the dark matter of history.",
-      "zh": "但暴力确实存在，是历史中难以看见的一部分。",
-      "note": "借不可直接观测的暗物质比喻史料中难以直接重建的事情。",
-      "vocabs": [
-        {
-          "word": "the dark matter of history",
-          "meaning": "历史的暗物质；难以直接看见的历史",
-          "example": "The author calls everyday labor the dark matter of history."
-        }
-      ]
-    },
-    {
-      "id": 155,
-      "startMs": 592500,
-      "endMs": 597140,
+      "id": 108,
+      "startMs": 592440,
+      "endMs": 596200,
       "en": "As communities grew larger and more permanent, new challenges emerged.",
       "zh": "随着聚落规模扩大、居住更稳定，新的难题也出现了。",
       "note": "emerge 强调问题变得明显，未必原先完全不存在。",
@@ -2330,9 +1625,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 597140,
-      "endMs": 602219,
+      "id": 109,
+      "startMs": 596860,
+      "endMs": 601100,
       "en": "Food had to be stored, resources managed and social tensions resolved.",
       "zh": "粮食得储存，资源得管理，人与人之间的矛盾也得化解。",
       "note": "末两项省略了第一项的 had to be，形成简洁排比。",
@@ -2345,12 +1640,12 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 602219,
-      "endMs": 605859,
-      "en": "Cities and towns had to permanently protect themselves.",
-      "zh": "村镇和城市不得不建立长期的防护。",
-      "note": "themselves 回指 cities and towns；强调聚落自身的安全。",
+      "id": 110,
+      "startMs": 601800,
+      "endMs": 605000,
+      "en": "Villages and towns had to permanently protect themselves.",
+      "zh": "村庄和城镇不得不长期保护自己。",
+      "note": "themselves 回指 villages and towns；强调聚落自身的安全。",
       "vocabs": [
         {
           "word": "protect themselves",
@@ -2360,9 +1655,9 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 605859,
-      "endMs": 610379,
+      "id": 111,
+      "startMs": 605760,
+      "endMs": 609420,
       "en": "It's incredible to think how many wild stories we're missing from that time.",
       "zh": "想想看，那时不知道还有多少跌宕起伏的故事，是我们永远没听到的。",
       "note": "missing 指史事没有留下可辨认的记录，而非故事被人故意藏起来。",
@@ -2375,9 +1670,9 @@
       ]
     },
     {
-      "id": 159,
-      "startMs": 610379,
-      "endMs": 612900,
+      "id": 112,
+      "startMs": 610020,
+      "endMs": 611760,
       "en": "The first epic siege.",
       "zh": "第一次规模浩大的围城。",
       "note": "epic 形容规模或戏剧性，是旁白设想，不是已确定的事件。",
@@ -2390,9 +1685,9 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 612900,
-      "endMs": 617300,
+      "id": 113,
+      "startMs": 612220,
+      "endMs": 615820,
       "en": "One culture attacking another, defences along the perimeters.",
       "zh": "一个群体攻击另一个群体，外围筑起防御工事。",
       "note": "perimeter 是周界，along 强调沿着延伸；片中仍是假想场景。",
@@ -2405,9 +1700,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 617300,
-      "endMs": 619979,
+      "id": 114,
+      "startMs": 617140,
+      "endMs": 619840,
       "en": "Heroic victories, devastating defeats.",
       "zh": "辉煌的胜利，惨痛的败仗。",
       "note": "与 heroic victories 对照，把想象中的故事两极并列。",
@@ -2420,24 +1715,24 @@
       ]
     },
     {
-      "id": 162,
-      "startMs": 620000,
-      "endMs": 626000,
-      "en": "On a much smaller scale still, but more personal, more intense for the people who live through it.",
+      "id": 115,
+      "startMs": 620600,
+      "endMs": 625780,
+      "en": "On a much smaller scale still, but more personal, more intense for the people who lived through it.",
       "zh": "规模仍然小得多，但对亲历者而言，它更切身，也更激烈。",
       "note": "强调人亲历一段事件，常用于不轻松的经历。",
       "vocabs": [
         {
-          "word": "live through",
+          "word": "lived through",
           "meaning": "亲身经历；熬过",
           "example": "My grandparents lived through years of uncertainty."
         }
       ]
     },
     {
-      "id": 163,
-      "startMs": 626000,
-      "endMs": 629000,
+      "id": 116,
+      "startMs": 626560,
+      "endMs": 628360,
       "en": "But there was more to their lives than war.",
       "zh": "但他们的生活不只有战争。",
       "note": "more to X than Y 表示 Y 不是 X 的全部。",
@@ -2450,9 +1745,9 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 629000,
-      "endMs": 632000,
+      "id": 117,
+      "startMs": 628980,
+      "endMs": 632360,
       "en": "How the people of this time truly felt and what they believed in.",
       "zh": "那个时代的人内心到底有怎样的感受，又相信什么？",
       "note": "believe in 可指信奉观念或相信某事物存在。",
@@ -2465,9 +1760,9 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 632000,
-      "endMs": 638000,
+      "id": 118,
+      "startMs": 632600,
+      "endMs": 637800,
       "en": "How they argued, made peace, feasted, played with their children and mourned their lovers.",
       "zh": "他们如何争吵、和好、设宴，怎样和孩子玩耍，又怎样哀悼逝去的爱人？",
       "note": "既可指个人和解，也可指群体结束争端。",
@@ -2480,9 +1775,9 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 638000,
-      "endMs": 641000,
+      "id": 119,
+      "startMs": 638440,
+      "endMs": 640060,
       "en": "Almost none of it survives.",
       "zh": "这些几乎一点也没有留下来。",
       "note": "it 概括上文那些难以保存的生活细节。",
@@ -2495,9 +1790,9 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 641000,
-      "endMs": 647000,
+      "id": 120,
+      "startMs": 640820,
+      "endMs": 646860,
       "en": "Around 8,000 years ago, farming communities had spread across much of southwest Asia and into Europe.",
       "zh": "约八千年前，农业聚落已遍布西南亚大片地区，并向欧洲扩展。",
       "note": "过去完成时回顾叙述时间点以前已发生的扩展。",
@@ -2510,10 +1805,10 @@
       ]
     },
     {
-      "id": 168,
-      "startMs": 647000,
-      "endMs": 653000,
-      "en": "New forms of life seem to be flourishing, but history rarely moves in a straight line.",
+      "id": 121,
+      "startMs": 647660,
+      "endMs": 652800,
+      "en": "New forms of life seemed to be flourishing, but history rarely moves in a straight line.",
       "zh": "新的生活方式似乎蓬勃发展，可历史很少沿直线前进。",
       "note": "这里是比喻，强调历史进程并非平稳连续。",
       "vocabs": [
@@ -2525,9 +1820,9 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 653000,
-      "endMs": 656000,
+      "id": 122,
+      "startMs": 653480,
+      "endMs": 655440,
       "en": "The Dark Matter Apocalypse",
       "zh": "［章节标题：一场大灾变］",
       "note": "转写为 Dark Matter，但与冰湖溃决主题不符，标题前半暂不猜。",
@@ -2540,9 +1835,9 @@
       ]
     },
     {
-      "id": 170,
-      "startMs": 656000,
-      "endMs": 662000,
+      "id": 123,
+      "startMs": 656400,
+      "endMs": 661920,
       "en": "Around the year 3800 of the human era, a sudden catastrophe happened in North America.",
       "zh": "大约在人类纪元 3800 年，北美突然发生了一场灾难。",
       "note": "此处为片中使用的人类纪元，不能按公元 3800 年理解。",
@@ -2555,9 +1850,9 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 662000,
-      "endMs": 670000,
+      "id": 124,
+      "startMs": 662500,
+      "endMs": 670080,
       "en": "The receding glaciers of the last Ice Age had created one of the largest lakes in Earth's history, larger than the Caspian Sea today.",
       "zh": "末次冰期消退的冰川造就了地球历史上最大的湖泊之一，比今天的里海还大。",
       "note": "receding 作定语，表示冰川边缘后退。",
@@ -2570,9 +1865,9 @@
       ]
     },
     {
-      "id": 172,
-      "startMs": 670000,
-      "endMs": 675000,
+      "id": 125,
+      "startMs": 670640,
+      "endMs": 675120,
       "en": "It was held back by supermassive ice sheets, which formed a gigantic dam.",
       "zh": "巨大的冰盖挡住了湖水，形成一道庞大的冰坝。",
       "note": "hold back 在这里是物理阻挡，不是压抑情绪。",
@@ -2585,9 +1880,9 @@
       ]
     },
     {
-      "id": 173,
-      "startMs": 675000,
-      "endMs": 678000,
+      "id": 126,
+      "startMs": 675820,
+      "endMs": 678300,
       "en": "A dam of ice in a warming world.",
       "zh": "可那是一道冰坝，而世界正在变暖。",
       "note": "这句用名词短语作独立句，为冰坝失稳作铺垫。",
@@ -2600,9 +1895,9 @@
       ]
     },
     {
-      "id": 174,
-      "startMs": 678000,
-      "endMs": 680000,
+      "id": 127,
+      "startMs": 679000,
+      "endMs": 679540,
       "en": "Oh well.",
       "zh": "嗯，可想而知。",
       "note": "在此是带反讽的简短感叹。",
@@ -2615,9 +1910,9 @@
       ]
     },
     {
-      "id": 175,
-      "startMs": 680000,
-      "endMs": 684000,
+      "id": 128,
+      "startMs": 680500,
+      "endMs": 684020,
       "en": "Surprising no one, the dam melted and suddenly failed.",
       "zh": "果然，冰坝融化后突然溃决。",
       "note": "分词结构对后面整件事作插评。",
@@ -2630,9 +1925,9 @@
       ]
     },
     {
-      "id": 176,
-      "startMs": 684000,
-      "endMs": 687000,
+      "id": 129,
+      "startMs": 684880,
+      "endMs": 687080,
       "en": "The whole lake suddenly drained into the ocean.",
       "zh": "整座湖的水一下子泄入海洋。",
       "note": "主语是湖泊，表示其中的水流走。",
@@ -2645,9 +1940,9 @@
       ]
     },
     {
-      "id": 177,
-      "startMs": 687000,
-      "endMs": 694000,
+      "id": 130,
+      "startMs": 687500,
+      "endMs": 693840,
       "en": "Global sea levels rose by 1 to 2 meters and the great conveyor belt that carried warm water northwards slowed down.",
       "zh": "全球海平面升高了约一到两米，向北输送暖水的那条巨大洋流输送带也减弱了。",
       "note": "这里借工业设备比喻海洋环流，数值是影片所述估计。",
@@ -2660,9 +1955,9 @@
       ]
     },
     {
-      "id": 178,
-      "startMs": 694000,
-      "endMs": 702000,
+      "id": 131,
+      "startMs": 694580,
+      "endMs": 702100,
       "en": "Across the North Atlantic and Europe and into the Near East, the climate turned colder and drier, in some regions by several degrees.",
       "zh": "从北大西洋到欧洲，再到近东，气候变得更冷、更干燥，有些地方降温达好几度。",
       "note": "by several degrees 修饰降温幅度，不是干燥程度。",
@@ -2675,9 +1970,9 @@
       ]
     },
     {
-      "id": 179,
-      "startMs": 702000,
-      "endMs": 710000,
+      "id": 132,
+      "startMs": 702920,
+      "endMs": 709560,
       "en": "Rain patterns shifted, summers grew longer and harsher, and a drought lasting well over a century parched the land.",
       "zh": "降雨规律改变，夏季更长、更难熬，持续远超一个世纪的旱情使土地变得干枯。",
       "note": "well 修饰 over，强调超出不少。",
@@ -2690,9 +1985,9 @@
       ]
     },
     {
-      "id": 180,
-      "startMs": 710000,
-      "endMs": 712000,
+      "id": 133,
+      "startMs": 710720,
+      "endMs": 711620,
       "en": "This was bad.",
       "zh": "这可不妙。",
       "note": "朴素短句承接严重的气候变化，带刻意的轻描淡写。",
@@ -2705,9 +2000,9 @@
       ]
     },
     {
-      "id": 181,
-      "startMs": 712000,
-      "endMs": 720000,
+      "id": 134,
+      "startMs": 712680,
+      "endMs": 720020,
       "en": "Humans had spent the last few thousand years learning to depend on predictable rainfall to grow crops, and suddenly this was over.",
       "zh": "过去几千年，人们学会了依赖可预测的降雨种植作物，但这种稳定突然没了。",
       "note": "depend on 后面可接所依赖的事物；to grow crops 说明目的。",
@@ -2720,9 +2015,9 @@
       ]
     },
     {
-      "id": 182,
-      "startMs": 720000,
-      "endMs": 725000,
+      "id": 135,
+      "startMs": 720940,
+      "endMs": 724600,
       "en": "For some communities, this turned into an existential crisis.",
       "zh": "对某些聚落来说，这演变成了一场生存危机。",
       "note": "此处说的是聚落能否维系，不是个人的意义困惑。",
@@ -2735,9 +2030,9 @@
       ]
     },
     {
-      "id": 183,
-      "startMs": 725000,
-      "endMs": 730000,
+      "id": 136,
+      "startMs": 725580,
+      "endMs": 730120,
       "en": "But people were resilient and adapted, finding new ways to sustain themselves.",
       "zh": "但人们有韧性，适应了变化，也找到了维持生计的新办法。",
       "note": "sustain 在这里指维持生活所需。",
@@ -2750,9 +2045,9 @@
       ]
     },
     {
-      "id": 184,
-      "startMs": 730000,
-      "endMs": 738000,
+      "id": 137,
+      "startMs": 730560,
+      "endMs": 738040,
       "en": "Some leaned harder on their animals, some turned to sea for food, others shifted their settlements from plains to neighboring mountains.",
       "zh": "有些人更依赖牲畜，有些人转向大海寻找食物，还有些人把聚落从平原迁到附近山区。",
       "note": "lean on 可指依靠某种资源；harder 强调依赖程度增加。",
@@ -2765,9 +2060,9 @@
       ]
     },
     {
-      "id": 185,
-      "startMs": 738000,
-      "endMs": 742000,
+      "id": 138,
+      "startMs": 738760,
+      "endMs": 742420,
       "en": "Or they just left, looking for a completely new home.",
       "zh": "也有人干脆离开，去寻找一个全新的家园。",
       "note": "分词短语说明离开后的目的或行动。",
@@ -2780,9 +2075,9 @@
       ]
     },
     {
-      "id": 186,
-      "startMs": 742000,
-      "endMs": 751000,
+      "id": 139,
+      "startMs": 743480,
+      "endMs": 751260,
       "en": "We know that during this time all over the world, migration towards rivers and lakes sped up, bringing agriculture and technology with them.",
       "zh": "我们知道，那段时期世界各地向河流和湖泊迁徙的速度加快，迁徙者也把农业和技术带到了新地方。",
       "note": "speed up 在此作不及物短语，主语是迁徙过程。",
@@ -2795,9 +2090,9 @@
       ]
     },
     {
-      "id": 187,
-      "startMs": 751000,
-      "endMs": 761000,
+      "id": 140,
+      "startMs": 751920,
+      "endMs": 761620,
       "en": "Some of the most consequential journeys led into the Nile Valley, where farming villages took root and slowly laid the ground for the rich civilization that would one day rise there.",
       "zh": "其中一些影响最深远的迁徙通向尼罗河谷。农业村落在那里扎根，逐步为后来兴起的繁盛文明打下了基础。",
       "note": "比喻定居或某事物开始稳定发展。",
@@ -2810,9 +2105,9 @@
       ]
     },
     {
-      "id": 188,
-      "startMs": 761000,
-      "endMs": 764000,
+      "id": 141,
+      "startMs": 761900,
+      "endMs": 764300,
       "en": "And in Mesopotamia, something remarkable began.",
       "zh": "而在美索不达米亚，非同寻常的变化也开始了。",
       "note": "形容词修饰 something 时后置。",
@@ -2825,9 +2120,9 @@
       ]
     },
     {
-      "id": 189,
-      "startMs": 764000,
-      "endMs": 774000,
+      "id": 142,
+      "startMs": 764500,
+      "endMs": 774360,
       "en": "Over the generations, communities started to bend the rivers to their will, digging canals, steering water onto their fields, storing the grain it produced.",
       "zh": "经过几代人的努力，各聚落开始按自己的需要利用河流：开挖运河，把水引进田里，再储存灌溉所产出的粮食。",
       "note": "bend X to one's will 是比喻，指使 X 顺从自己的意愿。",
@@ -2840,9 +2135,9 @@
       ]
     },
     {
-      "id": 190,
-      "startMs": 775000,
-      "endMs": 780080,
+      "id": 143,
+      "startMs": 775060,
+      "endMs": 780060,
       "en": "It was one of the great leaps in human organization, and over the long run it would make them the",
       "zh": "这是人类组织方式的一次重大飞跃。长远来看，它会让他们成为那个……",
       "note": "强调结果要经过一段时间才会显现；them 承接前文采用灌溉等办法的人群。",
@@ -2855,12 +2150,12 @@
       ]
     },
     {
-      "id": 191,
-      "startMs": 780080,
-      "endMs": 785599,
-      "en": "richest people of their age, their surpluses feeding a population boom that much later",
-      "zh": "……时代最富裕的人。富余的食物推动人口激增，而又过了很久，这种增长……",
-      "note": "their surpluses feeding 是补充性的分词结构，说明粮食富余如何支撑增长。",
+      "id": 144,
+      "startMs": 780060,
+      "endMs": 788540,
+      "en": "richest people of their age, their surpluses feeding a population boom that much later would give rise to the first true city-states.",
+      "zh": "……时代最富裕的人。富余的食物推动人口激增，而又过了很久，这种增长…………孕育出了最早真正意义上的城邦。",
+      "note": "their surpluses feeding 是补充性的分词结构，说明粮食富余如何支撑增长。 to 后接事物名词；would 表示从过去看后来发生的事。",
       "vocabs": [
         {
           "word": "population boom",
@@ -2870,24 +2165,9 @@
       ]
     },
     {
-      "id": 192,
-      "startMs": 785599,
-      "endMs": 789740,
-      "en": "would give rise to the first true city-states.",
-      "zh": "……孕育出了最早真正意义上的城邦。",
-      "note": "to 后接事物名词；would 表示从过去看后来发生的事。",
-      "vocabs": [
-        {
-          "word": "give rise to",
-          "meaning": "引发、促成、产生",
-          "example": "Regular meetings gave rise to a new partnership."
-        }
-      ]
-    },
-    {
-      "id": 193,
-      "startMs": 789740,
-      "endMs": 796600,
+      "id": 145,
+      "startMs": 789500,
+      "endMs": 795440,
       "en": "It must have been such a time of drama and suffering, but also hope and persistence.",
       "zh": "那一定是个充满变故和苦难，却也不乏希望和坚持的时代。",
       "note": "must have 加过去分词表示对过去作推断，不是历史义务。",
@@ -2900,9 +2180,9 @@
       ]
     },
     {
-      "id": 194,
-      "startMs": 796600,
-      "endMs": 801080,
+      "id": 146,
+      "startMs": 796520,
+      "endMs": 800080,
       "en": "After a century or two, the climate stabilized and the droughts ended.",
       "zh": "一两个世纪后，气候趋于稳定，干旱结束了。",
       "note": "不及物用法，表示气候自身状态趋稳。",
@@ -2915,9 +2195,9 @@
       ]
     },
     {
-      "id": 195,
-      "startMs": 801080,
-      "endMs": 804719,
+      "id": 147,
+      "startMs": 800760,
+      "endMs": 803400,
       "en": "Humanity found itself once again in a new position.",
       "zh": "人类又一次来到了新的历史关口。",
       "note": "find oneself 常指未必有意、但最后已经进入某种处境。",
@@ -2930,11 +2210,11 @@
       ]
     },
     {
-      "id": 196,
-      "startMs": 804719,
-      "endMs": 811119,
-      "en": "Civil societies had mastered their first proper test, and now they would make their next big jump forward.",
-      "zh": "早期文明社会通过了第一次真正的考验，接下来，他们又要迈出一大步。",
+      "id": 148,
+      "startMs": 804200,
+      "endMs": 810840,
+      "en": "Agricultural societies had mastered their first proper test, and now they would make their next big jump forward.",
+      "zh": "农业社会通过了第一次真正的考验，接下来他们又要迈出一大步。",
       "note": "jump forward 用跳跃形容进展，而非位置突然改变。",
       "vocabs": [
         {
@@ -2945,9 +2225,9 @@
       ]
     },
     {
-      "id": 197,
-      "startMs": 811119,
-      "endMs": 815219,
+      "id": 149,
+      "startMs": 811560,
+      "endMs": 813880,
       "en": "The end of the dark matter era.",
       "zh": "“暗物质时代”的终结。",
       "note": "视频借天文学术语指没有留下文字记录的早期人类历史，并不是当时存在特殊的物质。",
@@ -2960,12 +2240,12 @@
       ]
     },
     {
-      "id": 198,
-      "startMs": 815219,
-      "endMs": 820879,
-      "en": "Around the year 5,000 of the human era, 7,000 years ago, the speed of progress changes",
-      "zh": "大约在人类纪元 5,000 年，也就是距今约 7,000 年，发展的速度变了，",
-      "note": "5,000 采用影片的人类纪元纪年，不是公元前 5,000 年；两处时间是同一时期的两种表达。",
+      "id": 150,
+      "startMs": 814560,
+      "endMs": 822820,
+      "en": "Around the year 5,000 of the human era, 7,000 years ago, the speed of progress changes and so does the pace of our story now.",
+      "zh": "大约在人类纪元 5,000 年，也就是距今约 7,000 年，发展的速度变了，……我们的故事也跟着变了节奏。",
+      "note": "5,000 采用影片的人类纪元纪年，不是公元前 5,000 年；两处时间是同一时期的两种表达。 so does 用倒装表示另一件事也随之如此。",
       "vocabs": [
         {
           "word": "the speed of progress",
@@ -2975,27 +2255,12 @@
       ]
     },
     {
-      "id": 199,
-      "startMs": 820879,
-      "endMs": 823480,
-      "en": "and so does the pace of our story now.",
-      "zh": "……我们的故事也跟着变了节奏。",
-      "note": "so does 用倒装表示另一件事也随之如此。",
-      "vocabs": [
-        {
-          "word": "the pace of our story",
-          "meaning": "故事的节奏",
-          "example": "The pace of our story quickens once the train leaves."
-        }
-      ]
-    },
-    {
-      "id": 200,
-      "startMs": 823480,
-      "endMs": 828560,
-      "en": "A steady food supply allows populations to grow, some villages expand to impressive",
-      "zh": "稳定的食物供应让人口得以增长，一些村落发展到了相当惊人的……",
-      "note": "steady 指供应持续而可靠；不是说食物本身固定不动。",
+      "id": 151,
+      "startMs": 822820,
+      "endMs": 828800,
+      "en": "A steady food supply allows populations to grow, some villages expand to impressive sizes.",
+      "zh": "稳定的食物供应让人口得以增长，一些村落发展到了相当惊人的…………规模。",
+      "note": "steady 指供应持续而可靠；不是说食物本身固定不动。 接前条 impressive，复数对应多个村落各自的规模。",
       "vocabs": [
         {
           "word": "a steady food supply",
@@ -3005,27 +2270,12 @@
       ]
     },
     {
-      "id": 201,
-      "startMs": 828560,
-      "endMs": 829599,
-      "en": "sizes.",
-      "zh": "……规模。",
-      "note": "接前条 impressive，复数对应多个村落各自的规模。",
-      "vocabs": [
-        {
-          "word": "sizes",
-          "meaning": "大小、规模",
-          "example": "The workshop comes in three group sizes."
-        }
-      ]
-    },
-    {
-      "id": 202,
-      "startMs": 829600,
-      "endMs": 835079,
-      "en": "By around 6,000 years ago, in what's now Ukraine, people of Trypillia culture built",
-      "zh": "到了约 6,000 年前，在今天的乌克兰一带，特里皮利亚文化的人们建起了……",
-      "note": "what's now 是“如今称为……的地方”，不把现代国名直接套到古代。",
+      "id": 152,
+      "startMs": 829560,
+      "endMs": 836200,
+      "en": "By around 6,000 years ago, in what's now Ukraine, people of Trypillia culture built true mega-settlements.",
+      "zh": "到了约 6,000 年前，在今天的乌克兰一带，特里皮利亚文化的人们建起了…………真正的大型聚落。",
+      "note": "what's now 是“如今称为……的地方”，不把现代国名直接套到古代。 mega- 强调尺度巨大；settlement 强调人们定居，并不自动等于城市。",
       "vocabs": [
         {
           "word": "in what's now Ukraine",
@@ -3035,27 +2285,12 @@
       ]
     },
     {
-      "id": 203,
-      "startMs": 835079,
-      "endMs": 836960,
-      "en": "true mega-settlements.",
-      "zh": "……真正的大型聚落。",
-      "note": "mega- 强调尺度巨大；settlement 强调人们定居，并不自动等于城市。",
-      "vocabs": [
-        {
-          "word": "mega-settlements",
-          "meaning": "大型聚落、超大型定居点",
-          "example": "The exhibition compares ancient mega-settlements with smaller farming villages."
-        }
-      ]
-    },
-    {
-      "id": 204,
-      "startMs": 836960,
-      "endMs": 841799,
-      "en": "Places like Talyanki, vast concentric rings of houses, home to thousands of people",
-      "zh": "像塔良基这样的地方，房屋排成巨大的同心环，住着成千上万人。",
-      "note": "concentric 意为有共同中心；随后 home to 补充说明聚落的居民。",
+      "id": 153,
+      "startMs": 836640,
+      "endMs": 845040,
+      "en": "Places like Talianky, vast concentric rings of houses, home to thousands of people farming wheat, barley and peas, and keeping animals.",
+      "zh": "像塔良基这样的地方，房屋排成巨大的同心环，住着成千上万人。他们种小麦、大麦和豌豆，也饲养牲畜。",
+      "note": "concentric 意为有共同中心；随后 home to 补充说明聚落的居民。 keeping 在农业语境指持续饲养；与 farming 并列描述居民的生计。",
       "vocabs": [
         {
           "word": "concentric rings",
@@ -3065,27 +2300,12 @@
       ]
     },
     {
-      "id": 205,
-      "startMs": 841799,
-      "endMs": 845960,
-      "en": "farming wheat, barley and peas, and keeping animals.",
-      "zh": "他们种小麦、大麦和豌豆，也饲养牲畜。",
-      "note": "keeping 在农业语境指持续饲养；与 farming 并列描述居民的生计。",
-      "vocabs": [
-        {
-          "word": "keeping animals",
-          "meaning": "饲养动物",
-          "example": "Keeping animals takes daily care, even in bad weather."
-        }
-      ]
-    },
-    {
-      "id": 206,
-      "startMs": 845960,
-      "endMs": 850159,
-      "en": "As these centers of humanity grow and become more and more common, trade between",
-      "zh": "随着这些人口中心扩张，也变得越来越普遍，",
-      "note": "重复比较结构 more and more 表示程度逐渐提高。",
+      "id": 154,
+      "startMs": 845820,
+      "endMs": 850980,
+      "en": "As these centers of humanity grow and become more and more common, trade between them explodes.",
+      "zh": "随着这些人口中心扩张，也变得越来越普遍，……聚落之间的贸易也迅速增长。",
+      "note": "重复比较结构 more and more 表示程度逐渐提高。 不是字面爆炸；trade between them 是跨条的主语。",
       "vocabs": [
         {
           "word": "more and more common",
@@ -3095,24 +2315,9 @@
       ]
     },
     {
-      "id": 207,
-      "startMs": 850159,
-      "endMs": 851920,
-      "en": "them explodes.",
-      "zh": "……聚落之间的贸易也迅速增长。",
-      "note": "不是字面爆炸；trade between them 是跨条的主语。",
-      "vocabs": [
-        {
-          "word": "explodes",
-          "meaning": "爆发式增长",
-          "example": "Demand explodes when the school year begins."
-        }
-      ]
-    },
-    {
-      "id": 208,
+      "id": 155,
       "startMs": 851920,
-      "endMs": 856960,
+      "endMs": 856580,
       "en": "With materials and goods, ideas are being exchanged and progress picks up pace again.",
       "zh": "原料和货物来往，观念也随之交流，发展再次加速。",
       "note": "pick up 意为增大，pace 是推进速度；前半句用被动语态强调思想本身在流通。",
@@ -3125,10 +2330,10 @@
       ]
     },
     {
-      "id": 209,
+      "id": 156,
       "startMs": 856960,
-      "endMs": 860000,
-      "en": "The copper, the plow, the wheel.",
+      "endMs": 858860,
+      "en": "Copper, the plow, the wheel.",
       "zh": "铜、犁、轮子。",
       "note": "plow 是美式拼法，英式写作 plough；三组名词并列，点出技术变化。",
       "vocabs": [
@@ -3140,9 +2345,9 @@
       ]
     },
     {
-      "id": 210,
-      "startMs": 860000,
-      "endMs": 863920,
+      "id": 157,
+      "startMs": 859480,
+      "endMs": 862900,
       "en": "We're now traveling to Uruk in the year 6,800.",
       "zh": "现在我们来到人类纪元 6,800 年的乌鲁克。",
       "note": "这里是叙事上的时空跳转；年份继续使用影片的人类纪元。",
@@ -3155,9 +2360,9 @@
       ]
     },
     {
-      "id": 211,
-      "startMs": 863920,
-      "endMs": 867540,
+      "id": 158,
+      "startMs": 863300,
+      "endMs": 866480,
       "en": "One of the first real cities in the history of the world.",
       "zh": "那是有史以来最早真正意义上的城市之一。",
       "note": "one of 后的中心名词用复数；不表示它是唯一最早的城市。",
@@ -3170,9 +2375,9 @@
       ]
     },
     {
-      "id": 212,
-      "startMs": 867540,
-      "endMs": 872520,
+      "id": 159,
+      "startMs": 867080,
+      "endMs": 871800,
       "en": "It houses tens of thousands, has monumental temples and genuine urban life.",
       "zh": "这里住着数万人，有气势宏伟的神庙，也有真正的城市生活。",
       "note": "monumental 不只是“纪念性的”，也可形容体量和气势宏大。",
@@ -3185,9 +2390,9 @@
       ]
     },
     {
-      "id": 213,
-      "startMs": 872520,
-      "endMs": 876440,
+      "id": 160,
+      "startMs": 872260,
+      "endMs": 875920,
       "en": "A village can live from memory, a city can't.",
       "zh": "村庄靠人的记忆还能运转，城市就不行了。",
       "note": "这里在对比口头记忆与记录；后半句省略了前面的动词短语。",
@@ -3200,9 +2405,9 @@
       ]
     },
     {
-      "id": 214,
-      "startMs": 876440,
-      "endMs": 880400,
+      "id": 161,
+      "startMs": 876260,
+      "endMs": 879540,
       "en": "So a new social class emerges, administrators.",
       "zh": "于是出现了一个新的社会阶层：行政管理者。",
       "note": "emerge 表示从无到有、逐渐显现；administrators 说明新阶层是谁。",
@@ -3215,12 +2420,12 @@
       ]
     },
     {
-      "id": 215,
-      "startMs": 880400,
-      "endMs": 885120,
-      "en": "They count the grain, distribute resources, collect taxes that enable the expansion",
-      "zh": "他们清点谷物、分配资源、收取税赋，这些税赋使城市得以……",
-      "note": "that 引出修饰 taxes 的从句；expansion 后接城市。",
+      "id": 162,
+      "startMs": 880380,
+      "endMs": 885840,
+      "en": "They count the grain, distribute resources, collect taxes that enable the expansion of their cities.",
+      "zh": "他们清点谷物、分配资源、收取税赋，这些税赋使城市得以…………扩张。",
+      "note": "that 引出修饰 taxes 的从句；expansion 后接城市。 of 把城市与前一条的 expansion 连起来，说明是城市在扩大。",
       "vocabs": [
         {
           "word": "collect taxes",
@@ -3230,24 +2435,9 @@
       ]
     },
     {
-      "id": 216,
-      "startMs": 885120,
-      "endMs": 886680,
-      "en": "of their cities.",
-      "zh": "……扩张。",
-      "note": "of 把城市与前一条的 expansion 连起来，说明是城市在扩大。",
-      "vocabs": [
-        {
-          "word": "of their cities",
-          "meaning": "他们城市的",
-          "example": "The council mapped the growth of their cities."
-        }
-      ]
-    },
-    {
-      "id": 217,
-      "startMs": 886680,
-      "endMs": 890160,
+      "id": 163,
+      "startMs": 886620,
+      "endMs": 889240,
       "en": "To manage all that, they invent the first accounting system.",
       "zh": "为了管理这一切，他们发明了最早的记账系统。",
       "note": "to manage ... 表目的；此处记账不限于金钱，还包括粮食等实物。",
@@ -3260,12 +2450,12 @@
       ]
     },
     {
-      "id": 218,
-      "startMs": 890160,
-      "endMs": 895360,
-      "en": "Marks on clay balls and tablets counting barley or sheep, slowly transforming into",
-      "zh": "泥球和泥板上的记号用来清点大麦、羊等物资，渐渐演变成……",
-      "note": "现在分词短语补充长期变化；不是泥板本身变了，而是记号的用途与性质变化。",
+      "id": 164,
+      "startMs": 889880,
+      "endMs": 896180,
+      "en": "Marks on clay balls and tablets counting barley or sheep, slowly transforming into actual writing.",
+      "zh": "泥球和泥板上的记号用来清点大麦、羊等物资，渐渐演变成…………真正的文字。",
+      "note": "现在分词短语补充长期变化；不是泥板本身变了，而是记号的用途与性质变化。 actual 强调从简单计数符号过渡到可构成文字的系统。",
       "vocabs": [
         {
           "word": "transforming into",
@@ -3275,24 +2465,9 @@
       ]
     },
     {
-      "id": 219,
-      "startMs": 895360,
-      "endMs": 897160,
-      "en": "actual writing.",
-      "zh": "……真正的文字。",
-      "note": "actual 强调从简单计数符号过渡到可构成文字的系统。",
-      "vocabs": [
-        {
-          "word": "actual writing",
-          "meaning": "真正的文字",
-          "example": "The worksheet distinguishes decorative marks from actual writing."
-        }
-      ]
-    },
-    {
-      "id": 220,
-      "startMs": 897160,
-      "endMs": 900680,
+      "id": 165,
+      "startMs": 896960,
+      "endMs": 899960,
       "en": "It's here that the dark matter period of history ends.",
       "zh": "历史的“暗物质时期”至此结束。",
       "note": "强调句把 here 提到前面，突出文字记录出现这个转折。",
@@ -3305,9 +2480,9 @@
       ]
     },
     {
-      "id": 221,
-      "startMs": 900680,
-      "endMs": 903080,
+      "id": 166,
+      "startMs": 900600,
+      "endMs": 902560,
       "en": "With a note scratched into wet clay.",
       "zh": "它结束于这样一条记录：有人在湿泥上刻下了几笔。",
       "note": "scratched into 是过去分词短语，修饰 note；into 指刻痕进入泥面。",
@@ -3320,9 +2495,9 @@
       ]
     },
     {
-      "id": 222,
-      "startMs": 903080,
-      "endMs": 906439,
+      "id": 167,
+      "startMs": 903040,
+      "endMs": 905500,
       "en": "The first name in history, Kushim.",
       "zh": "旁白称，这就是历史上最早记录下来的名字：库希姆。",
       "note": "这里是影片所指的早期留存记录，不是说此前无人有名字；Kushim 也可能是职称。",
@@ -3335,9 +2510,9 @@
       ]
     },
     {
-      "id": 223,
-      "startMs": 906439,
-      "endMs": 912760,
+      "id": 168,
+      "startMs": 906300,
+      "endMs": 911300,
       "en": "A signature on a tablet, recording barley for beer, handed over at a temple.",
       "zh": "它像个落款，写在一块记录向神庙交付酿啤酒用的大麦的泥板上。",
       "note": "过去分词修饰交给神庙的物资；hand over 强调交接。",
@@ -3350,9 +2525,9 @@
       ]
     },
     {
-      "id": 224,
-      "startMs": 912760,
-      "endMs": 913759,
+      "id": 169,
+      "startMs": 912620,
+      "endMs": 913280,
       "en": "It's not much.",
       "zh": "留下的就这么一点。",
       "note": "it 指这一小段留存记录，不是评价这个人。",
@@ -3365,12 +2540,12 @@
       ]
     },
     {
-      "id": 225,
-      "startMs": 913759,
-      "endMs": 918159,
-      "en": "We don't know anything else about Kushim, how he was feeling when he received the beer,",
-      "zh": "关于库希姆，我们别的都不知道：他收到啤酒时是什么心情，",
-      "note": "how 引出的间接疑问按陈述语序排列，后续接一串未知问题。",
+      "id": 170,
+      "startMs": 913660,
+      "endMs": 920700,
+      "en": "We don't know anything else about Kushim, how he was feeling when he received the beer, if he had any of it that day or what it tasted like.",
+      "zh": "关于库希姆，我们别的都不知道：他收到啤酒时是什么心情，……当天喝没喝，又是什么味道。",
+      "note": "how 引出的间接疑问按陈述语序排列，后续接一串未知问题。 what ... like 问感受或特征；间接疑问不再倒装。",
       "vocabs": [
         {
           "word": "we don't know anything else",
@@ -3380,24 +2555,9 @@
       ]
     },
     {
-      "id": 226,
-      "startMs": 918159,
-      "endMs": 921560,
-      "en": "if he had any of it that day or what it tasted like.",
-      "zh": "……当天喝没喝，又是什么味道。",
-      "note": "what ... like 问感受或特征；间接疑问不再倒装。",
-      "vocabs": [
-        {
-          "word": "what it tasted like",
-          "meaning": "它是什么味道",
-          "example": "Could you describe what it tasted like?"
-        }
-      ]
-    },
-    {
-      "id": 227,
-      "startMs": 921560,
-      "endMs": 925519,
+      "id": 171,
+      "startMs": 921420,
+      "endMs": 924560,
       "en": "What his life was like in the first city to ever grace our planet.",
       "zh": "我们也不知道，他在地球上最早出现的城市里过着怎样的生活。",
       "note": "承接 we don't know；grace our planet 把城市的出现说得更有诗意。",
@@ -3410,9 +2570,9 @@
       ]
     },
     {
-      "id": 228,
-      "startMs": 925519,
-      "endMs": 929959,
+      "id": 172,
+      "startMs": 925220,
+      "endMs": 930060,
       "en": "We finally have a name which stands for all the forgotten ones in the dark matter",
       "zh": "我们终于有了一个名字，代表“暗物质时代”里那些被遗忘的人，",
       "note": "这里是象征某一群人，而不是常见的“某缩写代表全称”。",
@@ -3425,9 +2585,9 @@
       ]
     },
     {
-      "id": 229,
-      "startMs": 930000,
-      "endMs": 936160,
+      "id": 173,
+      "startMs": 930060,
+      "endMs": 936240,
       "en": "of history. All the lives, experiences and accomplishments which paved the way for our",
       "zh": "……那些人过过的生活、经历的一切和取得的成就，都为我们……",
       "note": "以铺路比喻创造后续发展的条件；our 后面跨条接 civilization。",
@@ -3440,9 +2600,9 @@
       ]
     },
     {
-      "id": 230,
-      "startMs": 936160,
-      "endMs": 945679,
+      "id": 174,
+      "startMs": 936240,
+      "endMs": 945820,
       "en": "civilization today. That's why the human era calendar is our most cherished project every year.",
       "zh": "……今天的文明打下了基础。正因如此，“人类纪元日历”是我们每年最珍视的项目。",
       "note": "cherished 不只是受欢迎，而是对说话者来说有特别的感情价值。",
@@ -3455,9 +2615,9 @@
       ]
     },
     {
-      "id": 231,
-      "startMs": 946240,
-      "endMs": 952800,
+      "id": 175,
+      "startMs": 946380,
+      "endMs": 952840,
       "en": "It starts counting not 2000 but 12 000 years ago at the dawn of human civilization. We want to",
       "zh": "它不是从两千年前算起，而是从约一万两千年前、人类文明初露曙光时算起。我们想……",
       "note": "dawn 本指黎明，此处比喻开端；时间是这套民间纪年方案所采用的近似起点。",
@@ -3470,9 +2630,9 @@
       ]
     },
     {
-      "id": 232,
-      "startMs": 952800,
-      "endMs": 958800,
+      "id": 176,
+      "startMs": 952840,
+      "endMs": 958480,
       "en": "include all of humanity and remind you that your story is part of the human era as well.",
       "zh": "……把全人类都纳入其中，也提醒你：你的故事同样属于人类纪元。",
       "note": "通常置于句末，在这里强调个人故事也被纳入共同历史。",
@@ -3485,10 +2645,10 @@
       ]
     },
     {
-      "id": 233,
-      "startMs": 958879,
-      "endMs": 965840,
-      "en": "Our 12 027 calendar just dropped and this year we honor the dark tales and legends",
+      "id": 177,
+      "startMs": 958680,
+      "endMs": 965660,
+      "en": "Our 12,027 calendar just dropped and this year we honor the dark tales and legends",
       "zh": "我们的 12,027 年日历刚刚推出，今年我们要向那些幽暗的故事和传说致敬，",
       "note": "drop 在商品和作品发布语境里是非正式说法；年份沿用日历的纪年。",
       "vocabs": [
@@ -3500,9 +2660,9 @@
       ]
     },
     {
-      "id": 234,
-      "startMs": 965840,
-      "endMs": 971520,
+      "id": 178,
+      "startMs": 965660,
+      "endMs": 971500,
       "en": "that helped us make sense of the world before science. Each month takes you on a journey",
       "zh": "……在科学出现之前，人们借这些故事理解世界。每一页月历都会带你踏上一趟旅程，",
       "note": "make sense of 强调把纷乱的现象理出头绪，不表示故事等同于科学。",
@@ -3515,9 +2675,9 @@
       ]
     },
     {
-      "id": 235,
-      "startMs": 971520,
-      "endMs": 977120,
+      "id": 179,
+      "startMs": 971500,
+      "endMs": 977100,
       "en": "through forgotten worlds and human imagination. It's not just a year's worth of Kurzgesagt art",
       "zh": "……穿过被遗忘的世界，走进人类的想象。它不只是给……",
       "note": "worth 这里说数量而不是货币价值；整句以 not just 引出下一条的进一步定位。",
@@ -3530,9 +2690,9 @@
       ]
     },
     {
-      "id": 236,
-      "startMs": 977120,
-      "endMs": 983039,
+      "id": 180,
+      "startMs": 977100,
+      "endMs": 983020,
       "en": "for your home, it's a declaration of human expression and creativity in a time of meaningless",
       "zh": "……家里添上一整年的 Kurzgesagt 插画；在这个无意义的……",
       "note": "declaration 表示公开表明立场；句末形容词跨条修饰 AI slop。",
@@ -3545,9 +2705,9 @@
       ]
     },
     {
-      "id": 237,
-      "startMs": 983039,
-      "endMs": 989280,
+      "id": 181,
+      "startMs": 983020,
+      "endMs": 989300,
       "en": "AI slop. That's also why our calendar comes with a postcard that features one of six concept",
       "zh": "……AI 粗制内容泛滥的时代，它也是对人类表达与创造力的宣示。所以，这本日历还附了一张明信片，印有六张……",
       "note": "slop 是贬义口语，针对低质内容；comes with 在商品介绍中指附赠。",
@@ -3560,9 +2720,9 @@
       ]
     },
     {
-      "id": 238,
-      "startMs": 989280,
-      "endMs": 994000,
+      "id": 182,
+      "startMs": 989300,
+      "endMs": 993840,
       "en": "sketches from our illustrators. Pair the calendar with our human era calendar art book",
       "zh": "……概念草图中的一张，出自我们的插画师。你还可以把日历和我们的人类纪元日历画册搭配起来，",
       "note": "pair A with B 表示使两件互补的东西成套或并用。",
@@ -3575,9 +2735,9 @@
       ]
     },
     {
-      "id": 239,
-      "startMs": 994000,
-      "endMs": 999519,
+      "id": 183,
+      "startMs": 993840,
+      "endMs": 999500,
       "en": "to collect every calendar illustration we've ever made or bundle it with our new space video",
       "zh": "……收藏我们创作过的每一幅日历插画；或者把它和新出的太空视频……",
       "note": "bundle 在商品语境指把多个产品组合在一起，it 指日历。",
@@ -3590,8 +2750,8 @@
       ]
     },
     {
-      "id": 240,
-      "startMs": 999519,
+      "id": 184,
+      "startMs": 999500,
       "endMs": 1005200,
       "en": "art book. Both art books are jam-packed with behind the scenes sketches, stories and fun",
       "zh": "……画册一起买。两本画册都装满了幕后草图、故事和有趣的……",
@@ -3605,9 +2765,9 @@
       ]
     },
     {
-      "id": 241,
+      "id": 185,
       "startMs": 1005200,
-      "endMs": 1011120,
+      "endMs": 1011180,
       "en": "facts from the Kurzgesagt team. Your purchase funds our independent science channel, gives",
       "zh": "……小知识，都来自 Kurzgesagt 团队。你的购买会资助我们的独立科普频道，给……",
       "note": "fund 在此是动词，主语 your purchase 指这笔消费，不是购买动作本身在发钱。",
@@ -3620,9 +2780,9 @@
       ]
     },
     {
-      "id": 242,
-      "startMs": 1011120,
-      "endMs": 1016400,
+      "id": 186,
+      "startMs": 1011180,
+      "endMs": 1016420,
       "en": "our artists and researchers the time good work requires, helps us release new free",
       "zh": "……插画师和研究人员留出好作品所需的时间，也让我们能继续发布新的免费……",
       "note": "good work requires 是省略关系词的定语从句，修饰 time。",
@@ -3635,9 +2795,9 @@
       ]
     },
     {
-      "id": 243,
-      "startMs": 1016400,
-      "endMs": 1023520,
+      "id": 187,
+      "startMs": 1016420,
+      "endMs": 1023540,
       "en": "educational videos for everyone and spark curiosity for science. Treat yourself or gift",
       "zh": "……科普视频，让每个人都能看，也激发对科学的好奇心。犒劳一下自己，或者把……",
       "note": "spark 本指火花，作动词表示点燃兴趣；treat yourself 是给自己一点奖励。",
@@ -3650,10 +2810,10 @@
       ]
     },
     {
-      "id": 244,
-      "startMs": 1023520,
-      "endMs": 1029439,
-      "en": "the 12 027 human era calendar to someone you want to inspire through the whole year.",
+      "id": 188,
+      "startMs": 1023540,
+      "endMs": 1029760,
+      "en": "the 12,027 human era calendar to someone you want to inspire through the whole year.",
       "zh": "……这本 12,027 年人类纪元日历，送给一位你希望在接下来一年都能给他灵感的人。",
       "note": "someone 后省略了修饰它的关系词；through 表示持续覆盖整段时间。",
       "vocabs": [
@@ -3665,9 +2825,9 @@
       ]
     },
     {
-      "id": 245,
-      "startMs": 1030400,
-      "endMs": 1038400,
+      "id": 189,
+      "startMs": 1030580,
+      "endMs": 1038300,
       "en": "Support art about humans by humans for humans. You want to listen to the beautiful soundtrack",
       "zh": "支持关于人、由人创作、也为人而作的艺术。想听这段好听的原声配乐……",
       "note": "about、by、for 分别引出题材、创作者与受众，构成三段并列。",
@@ -3680,32 +2840,17 @@
       ]
     },
     {
-      "id": 246,
-      "startMs": 1038400,
-      "endMs": 1042640,
-      "en": "without my annoying voice? Well, it's up to you. Just select the audio track",
-      "zh": "……不听我这烦人的声音吗？好，你自己选。只要在下面选音轨……",
-      "note": "第一句跨条结束；随后把要不要切换音轨的决定交给观众。",
+      "id": 190,
+      "startMs": 1038300,
+      "endMs": 1046280,
+      "en": "without my annoying voice? Well, it's up to you. Just select the audio track Interlingua down here and watch the video again as a music video.",
+      "zh": "……不听我这烦人的声音吗？好，你自己选。只要在下面选音轨…………Interlingua，然后把这个视频当作音乐短片再看一遍。",
+      "note": "第一句跨条结束；随后把要不要切换音轨的决定交给观众。 as 表示观看方式；Interlingua 是旁白说的音轨选项。",
       "vocabs": [
         {
           "word": "it's up to you",
           "meaning": "由你决定、全看你自己",
           "example": "We can take the train or the bus; it's up to you."
-        }
-      ]
-    },
-    {
-      "id": 247,
-      "startMs": 1042640,
-      "endMs": 1050320,
-      "en": "Interlingua down here and watch the video again as a music video.",
-      "zh": "……Interlingua，然后把这个视频当作音乐短片再看一遍。",
-      "note": "as 表示观看方式；Interlingua 是旁白说的音轨选项。",
-      "vocabs": [
-        {
-          "word": "as a music video",
-          "meaning": "当作音乐短片",
-          "example": "The band released the rehearsal footage as a music video."
         }
       ]
     }
