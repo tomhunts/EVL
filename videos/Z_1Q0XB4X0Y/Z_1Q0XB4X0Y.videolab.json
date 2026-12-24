@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6000,
+      "startMs": 640,
+      "endMs": 5500,
       "en": "A three-story building is about 10 meters tall, six times bigger than you.",
       "zh": "一栋三层楼高约 10 米，大约是你身高的六倍。",
       "note": "three-story 作名词前的复合定语，用连字符，story 不加复数；这里比的是高度。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 11000,
+      "startMs": 6020,
+      "endMs": 10680,
       "en": "In the opposite direction, six times smaller than you, you get things like a cute squirrel,",
       "zh": "往小的方向看，尺寸约为你身高六分之一的，有可爱的小松鼠之类，",
       "note": "这里不是实际转身，而是沿着尺寸从人往小的那一端看；six times smaller 按原片口径译为约六分之一。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 11000,
-      "endMs": 14000,
+      "startMs": 11020,
+      "endMs": 13260,
       "en": "about 27 centimeters small.",
       "zh": "也就 27 厘米左右。",
       "note": "通常说 long 或 tall；旁白故意用 small，与开头的 tall 呼应。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 14000,
-      "endMs": 19000,
+      "startMs": 13920,
+      "endMs": 17900,
       "en": "So the building is just as big relative to you as you are to a squirrel.",
       "zh": "所以那栋楼相对于你有多大，你相对于松鼠就有多大。",
       "note": "relative to 指比较基准；两端是在比较近似比例，不是相差同样多的厘米。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 19000,
-      "endMs": 22000,
+      "startMs": 18740,
+      "endMs": 21080,
       "en": "You're in the middle. It's easy to understand.",
       "zh": "你就在中间。这不难理解。",
       "note": "这里的中间按大小倍数比较，并非把两端长度做算术平均。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 22000,
-      "endMs": 26000,
+      "startMs": 22180,
+      "endMs": 25220,
       "en": "In fact, you are in the middle of everything in the universe.",
       "zh": "其实，放眼宇宙中的万物，你也处在尺寸的中间。",
       "note": "这是为后面尺度对比铺陈的说法，不是说人处在宇宙空间的中心。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 26000,
-      "endMs": 33000,
+      "startMs": 25920,
+      "endMs": 32420,
       "en": "Let's go on a fantastical journey together to the small and the large and see if it's really true.",
       "zh": "我们一起来场奇妙的旅程，去看看微小和巨大的世界，验证是不是这样。",
       "note": "go on a journey 是固定搭配；fantastical 带超现实、充满想象的意味，不只是“很棒”。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 33000,
-      "endMs": 36000,
+      "startMs": 33660,
+      "endMs": 36160,
       "en": "An A320 is 37 meters long.",
       "zh": "一架空客 A320 长 37 米。",
       "note": "英语在 long 前放“数值＋长度单位”，此处是原片取整后的机身长度。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 36000,
-      "endMs": 40000,
+      "startMs": 36920,
+      "endMs": 39940,
       "en": "The rufous hummingbird is around seven centimeters.",
       "zh": "棕煌蜂鸟的体长大约是 7 厘米。",
       "note": "around 放在数字前表示约数；鸟的体长会因个体等因素而异。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 40000,
-      "endMs": 44000,
+      "startMs": 40600,
+      "endMs": 43980,
       "en": "Both of these flyers are 23 times bigger or smaller than you,",
       "zh": "这两个会飞的家伙，一个约是你身高的 23 倍，一个约是你的二十三分之一，",
       "note": "flyer 在这里泛指会飞的对象，飞机和鸟都包括在内，不是“传单”。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 44000,
-      "endMs": 47000,
+      "startMs": 44420,
+      "endMs": 46420,
       "en": "and both fly intercontinental distances.",
       "zh": "而且都能飞过洲际距离。",
       "note": "intercontinental 意为“洲际的”；此处比较的是距离量级，不是说它们飞同一条路线。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 47000,
-      "endMs": 51000,
+      "startMs": 47180,
+      "endMs": 50280,
       "en": "The tiny bird migrates between Alaska and Mexico.",
       "zh": "这只小鸟在阿拉斯加和墨西哥之间迁徙。",
       "note": "migrate 常说季节性迁徙；between A and B 给出两端地点。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 51000,
-      "endMs": 57000,
+      "startMs": 51100,
+      "endMs": 56960,
       "en": "If the Hummingbird were the same size as the jet, it would circle the Earth 85 times every year.",
       "zh": "如果把这只蜂鸟放大到和客机一样大，按比例算，它每年能绕地球 85 圈。",
       "note": "circle 可直接接宾语；were ... would 是反事实假设，数字只是片中的等比例想象。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 57000,
-      "endMs": 63000,
+      "startMs": 57700,
+      "endMs": 62740,
       "en": "Dinoponera, the largest ant in the world, is about 55 times smaller than you.",
       "zh": "旁白称巨针蚁属有世界上最大的蚂蚁，这里举的蚂蚁体长约是你身高的五十五分之一。",
       "note": "最高级前用 the，in the world 表示比较范围；Dinoponera 是属名，“最大”按影片的比较口径理解。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 63000,
-      "endMs": 68000,
+      "startMs": 63980,
+      "endMs": 67520,
       "en": "Their small colonies have around 100 individuals but no queens.",
       "zh": "它们的小群落约有 100 只蚂蚁，却没有蚁后。",
       "note": "individual 在生态叙述中可指一只生物；around 提示这是大致数量。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 68000,
-      "endMs": 74000,
+      "startMs": 67960,
+      "endMs": 73820,
       "en": "Instead, they ruthlessly compete for status within the nest, which can reach 1.2 meters deep.",
       "zh": "它们改在巢里激烈争夺地位；蚁巢最深可达约 1.2 米。",
       "note": "compete for 后接争取的对象；修饰巢穴的 which 从句给的是片中可能达到的深度。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 74000,
-      "endMs": 79000,
+      "startMs": 74380,
+      "endMs": 78980,
       "en": "If humans lived like Dinoponera, we'd be building towers of over 25 stories",
       "zh": "如果人类像巨针蚁一样生活，我们就会建造超过 25 层的高楼，",
       "note": "over 放在数字前表“多于”；stories 是美式“楼层”，这里是幽默的等比例类比。",
@@ -261,11 +261,11 @@
     },
     {
       "id": 18,
-      "startMs": 79000,
-      "endMs": 85000,
-      "en": "filled with offices and ruthlessly competing for status and weight.",
-      "zh": "把里面填满办公室，还在里头拼命争地位、争分量。",
-      "note": "filled with 作后置修饰，接上一条的 towers；weight 在拟人化语境里也带“分量”的双关。",
+      "startMs": 78980,
+      "endMs": 83660,
+      "en": "filled with offices and ruthlessly competing for status and... wait…",
+      "zh": "把里面填满办公室，还在里头拼命争地位，而且……等等……",
+      "note": "filled with 修饰前句的 towers；wait 是旁白突然意识到人类社会也类似而打断自己的口语幽默。",
       "vocabs": [
         {
           "word": "filled with offices",
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 85000,
-      "endMs": 89000,
+      "startMs": 84460,
+      "endMs": 88520,
       "en": "The deadliest and most annoying insect in the world is the mosquito,",
       "zh": "旁白说，世上最致命、也最烦人的昆虫是蚊子，",
       "note": "most 构成最高级；annoying 带说话人的主观评价，不是科学排名。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 89000,
-      "endMs": 96000,
+      "startMs": 89100,
+      "endMs": 95580,
       "en": "235 times smaller than you, while on the other end, the Empire State Building is about that much larger than you.",
       "zh": "它的尺寸约是你身高的二百三十五分之一；而另一端，帝国大厦约是你身高的同样倍数。",
       "note": "这里指尺寸比较轴的另一端；that much 回指上一分句的近似倍率。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 96000,
-      "endMs": 103000,
+      "startMs": 96220,
+      "endMs": 102180,
       "en": "Kind of unimaginable how something this small creates so much devastation for something that big.",
       "zh": "这么小的东西能给大得多的对象造成如此严重的损害，真有点难以想象。",
       "note": "kind of 缓和形容词，开头省去 It's，是旁白中的口语说法。",
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 103000,
-      "endMs": 106000,
+      "startMs": 102800,
+      "endMs": 105560,
       "en": "We're getting to the borders of human perception now.",
       "zh": "我们现在快到人类感知能力的边界了。",
       "note": "borders 在这里是抽象的限度，不是国界，也不是一个精确的生理阈值。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 106000,
-      "endMs": 112000,
+      "startMs": 106600,
+      "endMs": 111360,
       "en": "Like coarse grains of sand about 3 millimeters, 550 times smaller than you.",
       "zh": "比如约 3 毫米的粗砂粒，尺寸约是你身高的五百五十分之一。",
       "note": "coarse 描述粒径较大或质地粗糙；grain 是表示单粒沙子的可数名词。",
@@ -352,7 +352,7 @@
     {
       "id": 24,
       "startMs": 112000,
-      "endMs": 118000,
+      "endMs": 117260,
       "en": "You can feel their shape and roughness between your fingers, and if you focus, see them individually.",
       "zh": "指间能感觉到它们的形状和粗糙感，仔细看还能一粒粒分辨出来。",
       "note": "individually 强调逐个看见；focus 在这里是集中注意力观察，未必指调整设备焦距。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 118000,
-      "endMs": 121000,
+      "startMs": 118240,
+      "endMs": 121240,
       "en": "We mix them into concrete that can hold up the tallest towers ever built,",
       "zh": "把沙子拌进混凝土，就能支撑人类建过的最高楼，",
       "note": "hold up 有“支撑”“使延误”等义项，这里说的是支承建筑物。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 121000,
-      "endMs": 127000,
+      "startMs": 121680,
+      "endMs": 126580,
       "en": "like the 828-meter-tall Burj Khalifa that's 500 times larger than you.",
       "zh": "比如高 828 米的哈利法塔，高度约是你身高的 500 倍。",
       "note": "数值、单位和 tall 作前置修饰时用连字符，meter 用单数；500 倍为影片约数。",
@@ -396,8 +396,8 @@
     },
     {
       "id": 27,
-      "startMs": 127000,
-      "endMs": 132000,
+      "startMs": 127060,
+      "endMs": 131640,
       "en": "If you were that tall, people would be as small to you as grains of sand in your hand.",
       "zh": "如果你有那么高，你眼里的人就会像手心里的沙粒那么小。",
       "note": "as ... as 作同等级比较；to you 说明比较基于谁的视角。",
@@ -411,7 +411,7 @@
     },
     {
       "id": 28,
-      "startMs": 132000,
+      "startMs": 132200,
       "endMs": 134000,
       "en": "Hey, be gentle.",
       "zh": "喂，轻一点。",
@@ -426,8 +426,8 @@
     },
     {
       "id": 29,
-      "startMs": 134000,
-      "endMs": 138000,
+      "startMs": 134960,
+      "endMs": 138140,
       "en": "Anything smaller or bigger, and it becomes hard to grasp.",
       "zh": "再小一些或再大一些，就很难有直观概念了。",
       "note": "grasp 本义是抓牢，在这里指从直觉上理解某个尺度。",
@@ -441,8 +441,8 @@
     },
     {
       "id": 30,
-      "startMs": 138000,
-      "endMs": 143000,
+      "startMs": 138860,
+      "endMs": 143540,
       "en": "A medium-sized city like Lisbon is about 6,000 times larger than yourself",
       "zh": "像里斯本这样的中等城市，按影片这样比，尺度约是你身高的 6000 倍，",
       "note": "medium-sized 前置作复合形容词；比较的是一个城市的线性尺度，不是面积或人口。",
@@ -456,8 +456,8 @@
     },
     {
       "id": 31,
-      "startMs": 143000,
-      "endMs": 147000,
+      "startMs": 143540,
+      "endMs": 147340,
       "en": "and permeated by a network of highways, roads, and alleys.",
       "zh": "城里遍布公路、道路和小巷，连成一张路网。",
       "note": "a network of 后列出网络的组成部分；巷道与公路大小有别，但都可纳入类比。",
@@ -471,8 +471,8 @@
     },
     {
       "id": 32,
-      "startMs": 147000,
-      "endMs": 151000,
+      "startMs": 148000,
+      "endMs": 151120,
       "en": "On the other end, about 6,000 times smaller than you,",
       "zh": "另一端，尺寸约为你身高六千分之一的，",
       "note": "这里从城市跳转到小尺度；倒装结构的主语留在下一条才出现。",
@@ -486,8 +486,8 @@
     },
     {
       "id": 33,
-      "startMs": 151000,
-      "endMs": 154000,
+      "startMs": 151120,
+      "endMs": 154080,
       "en": "are your small arteries permeating your whole body.",
       "zh": "就是遍布你全身的细小动脉。",
       "note": "permeating 是分词，修饰 small arteries；这里强调网络分布，而非字面上的渗透。",
@@ -501,26 +501,11 @@
     },
     {
       "id": 34,
-      "startMs": 154000,
-      "endMs": 155000,
-      "en": "Action!",
-      "zh": "开拍！",
-      "note": "影视片场用 Action! 让演员开始表演；这里借用片场口令给段落收尾。",
-      "vocabs": [
-        {
-          "word": "Action!",
-          "meaning": "开拍！；开始！",
-          "example": "The director called out “Action!” and everyone stepped into frame."
-        }
-      ]
-    },
-    {
-      "id": 35,
-      "startMs": 155000,
-      "endMs": 160000,
-      "en": "you're in the middle between your network of blood vessels and the network of a city like Lisbon.",
+      "startMs": 154780,
+      "endMs": 159760,
+      "en": "Actually, you're in the middle between your network of blood vessels and the network of a city like Lisbon.",
       "zh": "你的尺度，介于你自己的血管网与里斯本这样一座城市的网络之间。",
-      "note": "middle 指片中按倍率比较的中间尺度，不是距离的算术中点。",
+      "note": "actually 表示转折或强调；middle 指相对尺度而非距离的算术中点。",
       "vocabs": [
         {
           "word": "in the middle between",
@@ -530,9 +515,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 160000,
-      "endMs": 165000,
+      "id": 35,
+      "startMs": 160400,
+      "endMs": 164080,
       "en": "If you think of a city as a living being, you find more and more parallels.",
       "zh": "如果把城市想成一个生命体，就会发现越来越多的相似之处。",
       "note": "parallel 在此作名词，指可比的共同点，不是几何上的平行线。",
@@ -545,9 +530,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 165000,
-      "endMs": 171000,
+      "id": 36,
+      "startMs": 164740,
+      "endMs": 171020,
       "en": "A small alley is as small to the city as an arteriole 0.1 mm wide is to you.",
       "zh": "对城市而言，一条小巷的尺度，就好比对你而言一根约 0.1 毫米宽的小动脉。",
       "note": "是血管名称；as small to A as B is to C 比的是相对尺度。",
@@ -560,9 +545,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 171000,
-      "endMs": 177000,
+      "id": 37,
+      "startMs": 171020,
+      "endMs": 176300,
       "en": "Your tiniest capillaries are to you what the pipes bringing water to homes are to Lisbon.",
       "zh": "你最细的毛细血管对你的意义，就像给住户送水的管道对里斯本一样。",
       "note": "bringing 开头的分词结构修饰 pipes；是网络作用的比方，不是说两者结构或功能完全相同。",
@@ -575,9 +560,9 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 177000,
-      "endMs": 180000,
+      "id": 38,
+      "startMs": 177600,
+      "endMs": 180120,
       "en": "Going further, 100,000 times smaller than you,",
       "zh": "再往小处走，来到约为你十万分之一的尺度，",
       "note": "times smaller 按上下文表示取倍率倒数，不是从你的尺寸减去十万倍。",
@@ -590,9 +575,9 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 180000,
-      "endMs": 184000,
+      "id": 39,
+      "startMs": 180440,
+      "endMs": 183880,
       "en": "we reach a typical skin cell about 30 µm in diameter.",
       "zh": "我们就能见到一个典型皮肤细胞，直径约三十微米。",
       "note": "数值加 in diameter 说明量的是直径；典型值不代表每个皮肤细胞都一样。",
@@ -605,9 +590,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 184000,
-      "endMs": 189000,
+      "id": 40,
+      "startMs": 184280,
+      "endMs": 189060,
       "en": "A neutrophil is half as big and one of your red blood cells is merely 7 µm.",
       "zh": "中性粒细胞约有它一半大，红细胞直径约只有七微米。",
       "note": "as big 的参照是上句的皮肤细胞；这些是近似长度对比，不是体积对比。",
@@ -620,9 +605,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 189000,
-      "endMs": 194000,
+      "id": 41,
+      "startMs": 189580,
+      "endMs": 193880,
       "en": "They are as small to you as you are to the entire Tokyo metropolitan area,",
       "zh": "这些细胞相对于你的尺寸，就好比你相对于整个东京都市圈的尺寸。",
       "note": "metropolitan area 是核心城市及其联系紧密的周边，并不只是行政区。",
@@ -635,9 +620,9 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 194000,
-      "endMs": 198000,
+      "id": 42,
+      "startMs": 194180,
+      "endMs": 198100,
       "en": "the largest urban area in the world spanning over 160 km.",
       "zh": "按影片引用的比较口径，这是当时全球规模最大的都市区，范围横跨一百六十多千米。",
       "note": "spanning 后接跨度；城市大小与排名受统计时点和边界定义影响。",
@@ -650,9 +635,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 198000,
-      "endMs": 205000,
+      "id": 43,
+      "startMs": 198100,
+      "endMs": 204480,
       "en": "You are so incredibly big, filled with so much complexity, so many different moving parts.",
       "zh": "你看，你大得惊人，内部还如此复杂，有那么多各自运作的部分。",
       "note": "moving parts 可泛指共同运作的诸多组成要素。",
@@ -665,9 +650,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 205000,
-      "endMs": 209000,
+      "id": 44,
+      "startMs": 205340,
+      "endMs": 209060,
       "en": "Or are you just a cell in the human civilization's superstructure?",
       "zh": "可反过来看，你会不会只是人类文明这座巨大结构中的一个细胞？",
       "note": "把人在社会中的位置比作细胞在身体中的位置，不是在作字面的生物分类。",
@@ -680,9 +665,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 209000,
-      "endMs": 211000,
+      "id": 45,
+      "startMs": 209740,
+      "endMs": 210440,
       "en": "Are you both?",
       "zh": "你会不会同时是这两种角色？",
       "note": "both 回指上一段的巨大复杂个体与更大结构中的小个体。",
@@ -695,9 +680,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 211000,
-      "endMs": 214000,
+      "id": 46,
+      "startMs": 211080,
+      "endMs": 213180,
       "en": "Our steps are getting larger and larger now.",
       "zh": "现在，我们每一步跨越的尺度越来越大。",
       "note": "重复比较级表示程度渐增；steps 是比较尺寸的档位。",
@@ -710,9 +695,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 214000,
-      "endMs": 221000,
+      "id": 47,
+      "startMs": 214300,
+      "endMs": 220960,
       "en": "Germany is around 875 km from north to south and the fourth biggest agricultural exporter in the world.",
       "zh": "德国南北长约八百七十五千米，按片中引用的统计口径，当时是世界第四大农产品出口国。",
       "note": "from 与 to 标出起止方向；排名为片中使用的历史数据。",
@@ -725,9 +710,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 221000,
-      "endMs": 226000,
+      "id": 48,
+      "startMs": 221820,
+      "endMs": 225980,
       "en": "Rhizobia is a nitrogen-fixing bacteria up to 3 µm long",
       "zh": "另一端是能固氮的根瘤菌，长度可达三微米。",
       "note": "nitrogen-fixing 是前置复合形容词；Rhizobia 通译根瘤菌。",
@@ -740,9 +725,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 226000,
-      "endMs": 230000,
+      "id": 49,
+      "startMs": 226320,
+      "endMs": 229740,
       "en": "and without it that sort of agricultural production is impossible.",
       "zh": "旁白以此说明，这类农业生产离不开细小生物发挥作用。",
       "note": "that sort of 限定所谈的生产类型；原句的 impossible 是强调重要性，不宜解释为所有农业都只有同一途径。",
@@ -755,9 +740,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 230000,
-      "endMs": 235000,
+      "id": 50,
+      "startMs": 230640,
+      "endMs": 235100,
       "en": "So we have a country and a bacterium depending on each other and you are in the middle,",
       "zh": "于是，在旁白的比方里，一整个国家和小小的细菌有相互依存的联系，而你位于尺度中间：",
       "note": "分词短语说明两者的关系；是对农业与微小生物关联的概括。",
@@ -770,9 +755,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 235000,
-      "endMs": 240000,
+      "id": 51,
+      "startMs": 235560,
+      "endMs": 240160,
       "en": "both being roughly 550,000 times larger or smaller than you.",
       "zh": "一方大约是你尺度的五十五万倍，另一方大约只有你的五十五万分之一。",
       "note": "roughly 表量级近似；larger or smaller 分别对应两个相反方向的倍率。",
@@ -785,9 +770,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 240000,
-      "endMs": 242000,
+      "id": 52,
+      "startMs": 240900,
+      "endMs": 242060,
       "en": "What about the whole Earth?",
       "zh": "那整个地球呢？",
       "note": "what about 用来换到下一个比较对象。",
@@ -800,12 +785,12 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 242000,
-      "endMs": 249000,
-      "en": "It's about 12,700 km in diameter, about 7.7 billion times larger than you.",
+      "id": 53,
+      "startMs": 242700,
+      "endMs": 248860,
+      "en": "It's about 12,700 kilometers in diameter, about 7.7 billion times larger than you.",
       "zh": "地球直径约一万两千七百千米，按片中取用的身高来比，约为你的七十七亿倍。",
-      "note": "7.7 billion 是 77 亿；比较的是线性尺寸，取不同身高会得到不同倍率。",
+      "note": "原音主、独立及慢速识别为 billion，作者英语字幕为 million。按直径12700千米除以约1.65米，正确量级约770万倍（7.7 million），原英语保留实际读法，不能将原音错误用作正确事实。",
       "vocabs": [
         {
           "word": "about 7.7 billion times",
@@ -815,11 +800,11 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 249000,
-      "endMs": 252000,
-      "en": "On the other side of the scale is corynebacteria,",
-      "zh": "而在尺寸的另一端，是棒状杆菌，",
+      "id": 54,
+      "startMs": 249640,
+      "endMs": 252140,
+      "en": "On the other side of the scale is Corynebacterium,",
+      "zh": "而在尺寸的另一端，是棒状杆菌属的一种细菌，",
       "note": "scale 指大小的数量级，不是秤上读出的重量。",
       "vocabs": [
         {
@@ -830,24 +815,24 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 252000,
-      "endMs": 258000,
-      "en": "as little as 0.3 µm across living on your skin and eyes along with 100 billion other bacteria,",
+      "id": 55,
+      "startMs": 252500,
+      "endMs": 258480,
+      "en": "as little as 0.3 micrometers across living on your skin and eyes along with 100 billion other bacteria,",
       "zh": "有些宽度只有约 0.3 微米。按片中描述，包括它们在内的许多细菌生活在皮肤及眼表，数量估算约有千亿。",
       "note": "across 说的是宽度；as little as 指所举较小尺寸，不代表棒状杆菌都这么小。",
       "vocabs": [
         {
-          "word": "as little as 0.3 µm across",
+          "word": "as little as 0.3 micrometers across",
           "meaning": "横向尺寸小到约 0.3 微米",
           "example": "In the model, a gap can be as little as 0.3 µm across."
         }
       ]
     },
     {
-      "id": 57,
-      "startMs": 258000,
-      "endMs": 262000,
+      "id": 56,
+      "startMs": 259060,
+      "endMs": 261820,
       "en": "more than 10 times more than there are humans on Earth.",
       "zh": "这个数量按节目当时的比较，超过地球人口的十倍。",
       "note": "比较的是个体数量，不是体积或重量；人口和细菌数都依赖节目取用的估计。",
@@ -860,10 +845,10 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 262000,
-      "endMs": 266000,
-      "en": "Again, you are in the centre, right in the middle of something so large",
+      "id": 57,
+      "startMs": 262540,
+      "endMs": 266160,
+      "en": "Again, you're in the centre, right in the middle of something so large",
       "zh": "你又一次站在尺度的中间：一端巨大到……",
       "note": "right 在这里用于加强；也就是按比例比较的中间位置。",
       "vocabs": [
@@ -875,9 +860,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 266000,
-      "endMs": 269000,
+      "id": 58,
+      "startMs": 266160,
+      "endMs": 269120,
       "en": "that our civilization is a mere scratch on its surface",
       "zh": "整个人类文明仿佛只是它表面的一道浅痕；",
       "note": "mere 强调微不足道；旁白用来比拟文明与行星尺寸的差距。",
@@ -890,9 +875,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 269000,
-      "endMs": 274000,
+      "id": 59,
+      "startMs": 269120,
+      "endMs": 273760,
       "en": "and something so small and numerous you never notice its presence even as it touches you.",
       "zh": "另一端则极小又极多，哪怕就在你身上，你也不会察觉。",
       "note": "presence 指存在或在场；never 是旁白的概括性夸张，不表示任何条件下都无法检测。",
@@ -905,9 +890,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 274000,
-      "endMs": 277000,
+      "id": 60,
+      "startMs": 274460,
+      "endMs": 277200,
       "en": "Does that make you feel small or big?",
       "zh": "这让你觉得自己渺小，还是巨大？",
       "note": "make 加宾语和不带 to 的 feel；是邀请换参照系的口语问题。",
@@ -920,9 +905,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 277000,
-      "endMs": 280000,
+      "id": 61,
+      "startMs": 277680,
+      "endMs": 280280,
       "en": "From here on out, your brain is breaking a bit.",
       "zh": "接下来，这些尺度就有点让人脑子转不过来了。",
       "note": "固定口语过渡；brain is breaking 是夸张，不是医学说法。",
@@ -935,9 +920,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 280000,
-      "endMs": 288000,
+      "id": 62,
+      "startMs": 281000,
+      "endMs": 288060,
       "en": "Four times wider than Earth is Neptune, a cold blue gas giant 49,500 km wide.",
       "zh": "海王星大约有地球四倍宽，直径约四万九千五百千米，是一颗寒冷的蓝色巨行星。",
       "note": "说的是直径而不是体积；影片笼统称气体巨行星，更具体的分类是冰巨行星。",
@@ -950,9 +935,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 288000,
-      "endMs": 294000,
+      "id": 63,
+      "startMs": 289020,
+      "endMs": 293640,
       "en": "The largest planet, though, is Jupiter, 140,000 km in diameter.",
       "zh": "不过，最大的行星是木星，直径约十四万千米。",
       "note": "though 表转折；这里的比较范围是太阳系。",
@@ -965,9 +950,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 294000,
-      "endMs": 298000,
+      "id": 64,
+      "startMs": 294520,
+      "endMs": 297540,
       "en": "A titanic abyss shrouded in terrible winds.",
       "zh": "那是一片仿佛深不见底的世界，被猛烈的风暴包围。",
       "note": "shroud 原指遮盖，此处帮旁白营造气氛；深渊是视觉比喻。",
@@ -980,9 +965,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 298000,
-      "endMs": 302000,
+      "id": 65,
+      "startMs": 298480,
+      "endMs": 302060,
       "en": "You could drop Earth whole into its depths and it would simply vanish.",
       "zh": "打个比方，把整个地球投进它深处，地球就仿佛会消失得无影无踪。",
       "note": "would 引出假想结果，只说明尺度差距，不是对行星碰撞的模拟。",
@@ -995,9 +980,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 302000,
-      "endMs": 308000,
+      "id": 66,
+      "startMs": 302780,
+      "endMs": 308120,
       "en": "On the opposite scale, we find the deadly West Nile virus, 50 nm in diameter,",
       "zh": "另一端则是西尼罗病毒，直径约五十纳米。",
       "note": "nm 代表 nanometer，纳米；此处只把名称与近似尺寸作为尺度例子。",
@@ -1010,8 +995,8 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 308000,
+      "id": 67,
+      "startMs": 308940,
       "endMs": 310000,
       "en": "or one step down,",
       "zh": "或者再往小一档，……",
@@ -1025,24 +1010,24 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 310000,
-      "endMs": 315000,
-      "en": "[Safety summary] The spike proteins on a coronavirus are a still smaller example.",
-      "zh": "【安全概述】冠状病毒表面的刺突蛋白，是另一个更微小的例子。",
-      "note": "still 加强比较级 smaller；安全概述只用于呈现尺寸层级。",
+      "id": 68,
+      "startMs": 310440,
+      "endMs": 315080,
+      "en": "the spike proteins on a coronavirus that open up cells for its RNA payload,",
+      "zh": "冠状病毒表面的刺突蛋白，帮助病毒进入细胞并递送其RNA，",
+      "note": "payload 是载荷；这里是对病毒进入宿主细胞的概念比喻，重点是尺度比较，不涉及实验方法。",
       "vocabs": [
         {
-          "word": "a still smaller example",
-          "meaning": "一个更微小的例子",
-          "example": "The smallest tile offers a still smaller example."
+          "word": "the spike proteins",
+          "meaning": "刺突蛋白",
+          "example": "The illustration labels the spike proteins."
         }
       ]
     },
     {
-      "id": 70,
-      "startMs": 315000,
-      "endMs": 319000,
+      "id": 69,
+      "startMs": 315800,
+      "endMs": 319160,
       "en": "They are as small to you as you are to the planet Jupiter.",
       "zh": "它们相对于你有多小，就像你相对于木星有多小。",
       "note": "as ... as 比较的是尺度比例，不是比较三者实际长度相等。",
@@ -1055,9 +1040,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 319000,
-      "endMs": 324000,
+      "id": 70,
+      "startMs": 319900,
+      "endMs": 324440,
       "en": "You are in the middle between gigantic planets and the world of viruses.",
       "zh": "你恰好处在巨大的行星和微观的病毒世界之间。",
       "note": "这里接近按数量级来看居中，不是把两端长度取算术平均。",
@@ -1070,9 +1055,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 324000,
-      "endMs": 328000,
+      "id": 71,
+      "startMs": 325220,
+      "endMs": 328020,
       "en": "These tiny things. So deadly.",
       "zh": "这么微小的东西，影响却可能这么严重。",
       "note": "用短句制造大小与影响之间的反差，不表示所有类似事物都同样危险。",
@@ -1085,9 +1070,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 328000,
-      "endMs": 330000,
+      "id": 72,
+      "startMs": 329400,
+      "endMs": 330520,
       "en": "Let that sink in.",
       "zh": "想一想这有多不可思议。",
       "note": "sink in 比喻一件事逐渐被真正理解。",
@@ -1100,54 +1085,54 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 330000,
-      "endMs": 334000,
-      "en": "[Safety summary] A very small virus can still cause serious harm.",
-      "zh": "【安全概述】病毒虽然很小，仍有可能造成严重伤害。",
-      "note": "安全概述：can 表可能，不表示所有病毒具有同样风险。",
+      "id": 73,
+      "startMs": 331320,
+      "endMs": 334600,
+      "en": "A tiny virus is taking over and killing lung cells",
+      "zh": "一种微小的病毒正在侵入并损害肺细胞，",
+      "note": "take over 比喻病毒感染细胞后的改变；并非所有感染都会导致同样的严重后果。",
       "vocabs": [
         {
-          "word": "cause serious harm",
-          "meaning": "造成严重伤害",
-          "example": "A hidden flaw can cause serious harm to the bridge."
+          "word": "lung cells",
+          "meaning": "肺细胞",
+          "example": "The illustration depicts lung cells."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "startMs": 334600,
+      "endMs": 339600,
+      "en": "up to 500 times larger than itself, with the help of a tiny protein weapon.",
+      "zh": "这些细胞的尺寸可达病毒的500倍，而病毒借助的是微小的蛋白质“武器”。",
+      "note": "up to 表范围上限；protein weapon 是科普比喻，非实际武器。这里只是尺寸与感染的概念描述。",
+      "vocabs": [
+        {
+          "word": "up to 500 times larger",
+          "meaning": "最多大500倍",
+          "example": "The scale model compares objects up to 500 times larger."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 334000,
-      "endMs": 339000,
-      "en": "[Safety summary] Size alone doesn't tell you how large its effects can be.",
-      "zh": "【安全概述】单凭大小，不能判断事物影响有多大。",
-      "note": "安全概述：alone 强调只看一个指标不够。",
+      "startMs": 340160,
+      "endMs": 345480,
+      "en": "That's like you trying to kill a giant the size of the Burj Khalifa with a screwdriver.",
+      "zh": "就像试图用一把螺丝刀对付哈利法塔那么大的巨人。",
+      "note": "这是虚构的尺度反差比喻，不是实际暴力情景、行动建议或方法。",
       "vocabs": [
         {
-          "word": "Size alone",
-          "meaning": "单凭大小",
-          "example": "Size alone won't tell you how much the suitcase weighs."
+          "word": "the size of the Burj Khalifa",
+          "meaning": "哈利法塔那么大",
+          "example": "The imagined tower was the size of the Burj Khalifa."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 339000,
-      "endMs": 345000,
-      "en": "[Safety summary] The comparison is about scale, from the tiny to the enormous.",
-      "zh": "【安全概述】这里比较的是从极小到极大的尺度。",
-      "note": "安全概述：the 加形容词在此作抽象类别，不增加关于对象的其他信息。",
-      "vocabs": [
-        {
-          "word": "from the tiny to the enormous",
-          "meaning": "从极小到极大",
-          "example": "The display ranges from the tiny to the enormous."
-        }
-      ]
-    },
-    {
-      "id": 77,
-      "startMs": 345000,
-      "endMs": 349000,
+      "startMs": 346900,
+      "endMs": 349620,
       "en": "But the real boss of the solar system is the sun.",
       "zh": "不过，太阳系里真正占主导的是太阳。",
       "note": "boss 是突出太阳中心地位的拟人比喻。",
@@ -1160,9 +1145,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 349000,
-      "endMs": 353000,
+      "id": 77,
+      "startMs": 350180,
+      "endMs": 353380,
       "en": "10 times bigger than Jupiter, a billion times larger than you,",
       "zh": "按片中尺寸估计，它有木星的约十倍，是人身高的约十亿倍。",
       "note": "billion 在英语短数级为 10⁹；larger 在此按长度尺度比较，不是质量或体积。",
@@ -1175,9 +1160,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 353000,
-      "endMs": 357000,
+      "id": 78,
+      "startMs": 353740,
+      "endMs": 357340,
       "en": "controlling all the planets and source of all energy that drives life.",
       "zh": "它的引力影响各颗行星，也是维持地表多数生命活动的主要能量来源。",
       "note": "原片是强调性概括；并不否定不依赖太阳能的生态系统。",
@@ -1190,9 +1175,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 357000,
-      "endMs": 361000,
+      "id": 79,
+      "startMs": 357920,
+      "endMs": 361140,
       "en": "A billion times smaller than you, clearly the boss of our body,",
       "zh": "再往小处看，比你小约十亿倍的东西，影片称它是身体里的「老大」，",
       "note": "times smaller 沿用视频的比例口语，中文用分之一来减少歧义。",
@@ -1205,9 +1190,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 361000,
-      "endMs": 365000,
+      "id": 80,
+      "startMs": 361600,
+      "endMs": 365620,
       "en": "is a DNA strand, containing all the information making your life possible.",
       "zh": "也就是 DNA 链，承载着生命活动需要的遗传信息。",
       "note": "strand 指一股细长的链；原片用 all 强调重要性，并不是说 DNA 单独就能构成生命。",
@@ -1220,9 +1205,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 366000,
-      "endMs": 370000,
+      "id": 81,
+      "startMs": 366100,
+      "endMs": 370080,
       "en": "You're right in the middle between the most important factors keeping everything alive.",
       "zh": "从一个尺度看，你刚好居于两种对生命很重要的事物之间。",
       "note": "right 加强中间位置的感觉；这是尺度图的修辞，不必按精确中点理解。",
@@ -1235,9 +1220,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 370000,
-      "endMs": 374000,
+      "id": 82,
+      "startMs": 371040,
+      "endMs": 373760,
       "en": "From here on, things just kind of stop making sense.",
       "zh": "再往下讲，大小就开始有点超出直觉了。",
       "note": "不是说后面的数值没有意义，而是画面尺度让人难以想象。",
@@ -1250,9 +1235,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 374000,
-      "endMs": 379000,
+      "id": 83,
+      "startMs": 374740,
+      "endMs": 378740,
       "en": "A billion is already too much, but now everything just seems to mean a lot.",
       "zh": "十亿本来就大得难以想象，再往上好像只剩「特别多」这个感觉了。",
       "note": "a lot 在此承接数量，指人难以直觉区分极大的量级。",
@@ -1265,9 +1250,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 379000,
-      "endMs": 383000,
+      "id": 84,
+      "startMs": 379200,
+      "endMs": 382840,
       "en": "The supermassive black hole at the center of our galaxy, Sagittarius A*,",
       "zh": "银河系中心的超大质量黑洞，叫作人马座 A*，",
       "note": "supermassive 指质量级别；下条的比较另说长度尺度。",
@@ -1280,9 +1265,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 383000,
-      "endMs": 387000,
+      "id": 85,
+      "startMs": 383540,
+      "endMs": 386200,
       "en": "is 14.5 billion times bigger than you.",
       "zh": "按片中的尺寸比较，大约是你这个尺度的一百四十五亿倍。",
       "note": "短数级 billion 为 10⁹，14.5 × 10⁹ 即一百四十五亿。",
@@ -1295,9 +1280,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 387000,
-      "endMs": 391000,
+      "id": 86,
+      "startMs": 386840,
+      "endMs": 390920,
       "en": "A hydrogen atom is 15.5 billion times smaller than you.",
       "zh": "一个氢原子的尺度，约为你的一百五十五亿分之一。",
       "note": "times smaller 按比例理解，数字保留片中的近似口径。",
@@ -1310,9 +1295,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 391000,
-      "endMs": 393000,
+      "id": 87,
+      "startMs": 391340,
+      "endMs": 392700,
       "en": "Yeah, okay, sure.",
       "zh": "好吧，听上去也只能点头了。",
       "note": "三个简短口语回应连用，带一点对惊人数字的无奈玩笑。",
@@ -1325,9 +1310,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 393000,
-      "endMs": 396000,
+      "id": 88,
+      "startMs": 393280,
+      "endMs": 395980,
       "en": "But the thing is, we're not even close to being done,",
       "zh": "可关键是，我们离讲完还早得很。",
       "note": "not even close 强调距离目标仍很远，不只是还差一点。",
@@ -1340,9 +1325,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 396000,
-      "endMs": 400000,
+      "id": 89,
+      "startMs": 396440,
+      "endMs": 399480,
       "en": "and it's not impossible to get at least a sense of how these scale.",
       "zh": "不过，要多少体会到这些量级的差别，也不是完全不可能。",
       "note": "a sense of 指粗略感受，不要求精确想象。",
@@ -1355,9 +1340,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 400000,
-      "endMs": 404000,
+      "id": 90,
+      "startMs": 400820,
+      "endMs": 404080,
       "en": "The solar system is 22 trillion times larger than you.",
       "zh": "按影片所取的尺度，太阳系约是人的二十二万亿倍。",
       "note": "trillion 是 10¹²；太阳系边界取法不同，数值是片中比较口径。",
@@ -1370,9 +1355,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 404000,
-      "endMs": 408000,
+      "id": 91,
+      "startMs": 404540,
+      "endMs": 407900,
       "en": "On the other end of the scale is the wavelength of low-energy neutrinos",
       "zh": "尺度的另一头，是低能中微子的波长；这些中微子",
       "note": "这里比较的是波长，不等于在量中微子的直径。",
@@ -1385,9 +1370,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 408000,
-      "endMs": 410000,
+      "id": 92,
+      "startMs": 407900,
+      "endMs": 410160,
       "en": "released from fusion reactions in our sun.",
       "zh": "来自太阳内部的聚变反应。",
       "note": "fusion 是合并；此处说太阳内部的自然现象。",
@@ -1400,9 +1385,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 410000,
-      "endMs": 414000,
+      "id": 93,
+      "startMs": 410680,
+      "endMs": 413700,
       "en": "About 100 trillion of them are passing through you every single second,",
       "zh": "按影片估计，每秒约有一百万亿个这样的中微子穿过你。",
       "note": "single 在此加强语气；通量为片中估计。",
@@ -1415,9 +1400,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 414000,
-      "endMs": 416000,
+      "id": 94,
+      "startMs": 414060,
+      "endMs": 416080,
       "en": "like ghosts a trillion times smaller than you,",
       "zh": "像幽灵一样掠过，片中用于比较的尺度约为你的一万亿分之一，",
       "note": "仍承接上面的波长比较；幽灵比喻它们很少与人体物质相互作用。",
@@ -1430,8 +1415,8 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 416000,
+      "id": 95,
+      "startMs": 416400,
       "endMs": 419000,
       "en": "basically never hitting any of the particles inside you.",
       "zh": "几乎从不和你体内的粒子发生相互作用。",
@@ -1445,9 +1430,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 419000,
-      "endMs": 422000,
+      "id": 96,
+      "startMs": 419520,
+      "endMs": 421900,
       "en": "If you moved through the solar system in a straight line,",
       "zh": "假如你沿一条直线穿过太阳系，",
       "note": "if 引入思想实验的路线，不是航行方案。",
@@ -1460,9 +1445,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 422000,
-      "endMs": 425000,
+      "id": 97,
+      "startMs": 422320,
+      "endMs": 424120,
       "en": "you probably wouldn't hit anything either.",
       "zh": "多半也不会撞上任何东西。",
       "note": "probably 与 would 表假设中的可能；用行星间空旷程度作类比。",
@@ -1475,9 +1460,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 425000,
-      "endMs": 428000,
+      "id": 98,
+      "startMs": 424740,
+      "endMs": 427600,
       "en": "Although things are beginning to get really weird now.",
       "zh": "再往下比，事情就真的开始离奇起来了。",
       "note": "get 加形容词表示状态变化，really 是口语加强。",
@@ -1490,9 +1475,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 428000,
-      "endMs": 430000,
+      "id": 99,
+      "startMs": 427600,
+      "endMs": 430420,
       "en": "A single proton at the heart of the hydrogen atom",
       "zh": "氢原子核心中的一颗质子，",
       "note": "heart 比喻中心；在此指原子核语境。",
@@ -1505,9 +1490,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 430000,
-      "endMs": 434000,
+      "id": 100,
+      "startMs": 430420,
+      "endMs": 434140,
       "en": "is almost exactly one quadrillion times smaller than you.",
       "zh": "尺度大约是人的一千万亿分之一，也就是约 10⁻¹⁵。",
       "note": "英语短数级 quadrillion 是 10¹⁵；smaller 表对人的长度尺度取相反方向的比例。",
@@ -1520,9 +1505,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 434000,
-      "endMs": 436000,
+      "id": 101,
+      "startMs": 434670,
+      "endMs": 436440,
       "en": "If the proton were as big as you,",
       "zh": "假如把那颗质子放大到和你一样大，",
       "note": "as ... as 表同等尺度；这是比例放大，不是现实改变粒子尺寸。",
@@ -1535,9 +1520,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 436000,
-      "endMs": 441000,
+      "id": 102,
+      "startMs": 436900,
+      "endMs": 440400,
       "en": "the hydrogen atoms would be taller than 12 Mount Everests.",
       "zh": "同样放大后，一个氢原子就比十二座珠穆朗玛峰叠起来还高。",
       "note": "类比用山峰高度帮人想象尺寸；数字是原片的尺度示意。",
@@ -1550,9 +1535,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 441000,
-      "endMs": 445000,
+      "id": 103,
+      "startMs": 441160,
+      "endMs": 445080,
       "en": "On the other end, we meet something that just breaks human brains,",
       "zh": "尺度的另一头，是一种人类直觉很难处理的东西，",
       "note": "是幽默夸张，不是说真的造成身体伤害。",
@@ -1565,9 +1550,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 445000,
-      "endMs": 447000,
+      "id": 104,
+      "startMs": 445500,
+      "endMs": 447260,
       "en": "the incredible vastness of space.",
       "zh": "那就是太空大得不可思议。",
       "note": "vastness 是名词，指巨大的空间范围。",
@@ -1580,9 +1565,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 447000,
-      "endMs": 450000,
+      "id": 105,
+      "startMs": 447620,
+      "endMs": 449980,
       "en": "We just have no reference for these distances at all.",
       "zh": "这些距离根本没有我们日常熟悉的参照。",
       "note": "reference 在此是尺度参照，不是参考书目。",
@@ -1595,9 +1580,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 450000,
-      "endMs": 453000,
+      "id": 106,
+      "startMs": 450690,
+      "endMs": 453620,
       "en": "The distance to the closest star to Earth, Alpha Centauri,",
       "zh": "以地球到最近的恒星系统，也就是半人马座阿尔法星系统为例，",
       "note": "Alpha Centauri 是恒星系统；其中距离太阳最近的恒星是比邻星，影片把系统当距离标记。",
@@ -1610,9 +1595,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 453000,
-      "endMs": 457000,
+      "id": 107,
+      "startMs": 454040,
+      "endMs": 457360,
       "en": "is not one quadrillion times in the other direction from the tiny proton,",
       "zh": "这个距离相对人的尺度，并不是质子那一侧反方向的一千万亿倍，",
       "note": "不是空间上朝反方向飞，而是在大小或距离的比例图中往更大一端走。",
@@ -1625,9 +1610,9 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 457000,
-      "endMs": 459000,
+      "id": 108,
+      "startMs": 457780,
+      "endMs": 459020,
       "en": "but 24 quadrillion.",
       "zh": "而是2.4 × 10¹⁶ 倍。",
       "note": "按英文短数级，24 × 10¹⁵ 等于 2.4 × 10¹⁶；科学记数法可避开兆的用法差异。",
@@ -1640,9 +1625,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 459000,
-      "endMs": 463000,
+      "id": 109,
+      "startMs": 459840,
+      "endMs": 463020,
       "en": "Space is just so large, it's kind of mean.",
       "zh": "太空实在大得离谱，都有点不讲道理了。",
       "note": "mean 在这里是「刻薄的」，作者把太空拟人化来开玩笑。",
@@ -1655,9 +1640,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 463000,
-      "endMs": 465000,
+      "id": 110,
+      "startMs": 463620,
+      "endMs": 465020,
       "en": "And it goes on like this.",
       "zh": "而这种尺度对比还会继续。",
       "note": "go on 表持续；it 指沿尺度逐项比较的叙述。",
@@ -1670,9 +1655,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 465000,
-      "endMs": 470240,
+      "id": 111,
+      "startMs": 465560,
+      "endMs": 469480,
       "en": "A quintillion times smaller than you is the strange world of the quarks.",
       "zh": "再缩小到你身长的十的十八次方分之一，就是奇异的夸克世界。",
       "note": "英语短标度 quintillion 是 10¹⁸；times smaller 在这里按尺度相除来理解。",
@@ -1685,9 +1670,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 470240,
-      "endMs": 475380,
+      "id": 112,
+      "startMs": 470140,
+      "endMs": 475320,
       "en": "The proton is not actually like a tiny ball, but kind of just a ripple on the surface of",
       "zh": "质子其实不像一颗小球，倒更像是",
       "note": "ripple 是视觉比喻，kind of just 表明旁白只是在找近似的画面。",
@@ -1700,9 +1685,9 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 475380,
-      "endMs": 477780,
+      "id": 113,
+      "startMs": 475320,
+      "endMs": 476460,
       "en": "the ocean of quarks.",
       "zh": "夸克海洋表面的一道涟漪。",
       "note": "ocean 强调内部结构复杂，不是说质子里真的盛着液体。",
@@ -1715,9 +1700,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 477780,
-      "endMs": 482879,
+      "id": 114,
+      "startMs": 477480,
+      "endMs": 482860,
       "en": "Every moment, countless quarks pop into existence, along with their antiparticle enemies, before",
       "zh": "按影片的简化图景，无数夸克时时冒出来，同时出现的还有它们的反粒子，随后",
       "note": "pop 描写突然而生动；这不是可逐颗追踪的粒子画面。",
@@ -1730,9 +1715,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 482879,
-      "endMs": 487039,
+      "id": 115,
+      "startMs": 482860,
+      "endMs": 486280,
       "en": "doing furious battle and annihilating each other in an instant.",
       "zh": "就激烈交锋，转眼间彼此湮灭。",
       "note": "annihilate 在粒子物理中指粒子与反粒子转化为其他粒子或辐射；交锋是拟人。",
@@ -1745,9 +1730,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 487039,
-      "endMs": 488039,
+      "id": 116,
+      "startMs": 486980,
+      "endMs": 487360,
       "en": "How many?",
       "zh": "究竟有多少？",
       "note": "短问句省略了前文的粒子名，读者从上下文补全。",
@@ -1760,9 +1745,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 488039,
-      "endMs": 492039,
+      "id": 117,
+      "startMs": 488040,
+      "endMs": 491980,
       "en": "Impossible to say, because the harder you look for them, the more quarks seem to",
       "zh": "没法给个简单的数，因为你探测得越细，似乎就会有越多夸克",
       "note": "与下半句 the more 组成比较级结构；这里的“看”是探测，不表示肉眼观察。",
@@ -1775,9 +1760,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 492039,
-      "endMs": 493039,
+      "id": 118,
+      "startMs": 491980,
+      "endMs": 492380,
       "en": "appear.",
       "zh": "显现出来。",
       "note": "承接前一句 seem to，指探测到的细节，并非固定个数的微型小球。",
@@ -1790,9 +1775,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 493079,
-      "endMs": 496079,
+      "id": 119,
+      "startMs": 493040,
+      "endMs": 495340,
       "en": "We're simplifying so much, it's like a lie anyway.",
       "zh": "我们已经简化得太多，几乎像在说谎了。",
       "note": "so … that 的结果在这里由逗号后的说法承担；“像说谎”是自嘲。",
@@ -1805,9 +1790,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 496079,
-      "endMs": 498920,
+      "id": 120,
+      "startMs": 496020,
+      "endMs": 498180,
       "en": "However we choose to illustrate this, it's wrong.",
       "zh": "无论怎么画成图，都免不了失真。",
       "note": "however 引出让步，表示选哪种图示都不能与实物画等号。",
@@ -1820,9 +1805,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 498920,
-      "endMs": 502799,
+      "id": 121,
+      "startMs": 498820,
+      "endMs": 502180,
       "en": "What actually is a quark, what does it look like to human minds?",
       "zh": "那夸克到底是什么？在人类能想象的画面里，它长什么样？",
       "note": "look like 询问外观；并非说物理学对夸克的性质一无所知。",
@@ -1835,9 +1820,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 502799,
-      "endMs": 504439,
+      "id": 122,
+      "startMs": 502740,
+      "endMs": 503400,
       "en": "Nobody knows.",
       "zh": "没人知道该怎么画出它真正的模样。",
       "note": "nobody 本身带否定；这里回答的是直观外形，不否定实验研究。",
@@ -1850,9 +1835,9 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 504439,
-      "endMs": 508280,
+      "id": 123,
+      "startMs": 504020,
+      "endMs": 506980,
       "en": "As you sit here, confused, let's look up again.",
       "zh": "你可能还坐在那儿一脸茫然。我们再往更大的尺度看吧。",
       "note": "up 在这里也指从微观尺度回到更大尺度，不只是抬头。",
@@ -1865,9 +1850,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 508280,
-      "endMs": 512200,
+      "id": 124,
+      "startMs": 508160,
+      "endMs": 512220,
       "en": "The ocean of quarks in a proton, inside a single atom of a single cell of your",
       "zh": "你身上单个细胞中的单个原子，其质子里那片“夸克海”，",
       "note": "inside 强调嵌套；本条连续把观察尺度从身体缩到细胞、原子、质子。",
@@ -1880,9 +1865,9 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 512200,
-      "endMs": 518640,
+      "id": 125,
+      "startMs": 512220,
+      "endMs": 518180,
       "en": "body, is as small to you as you are compared to a sphere around 174 light years across,",
       "zh": "相对你有多小，就像你相对一个直径约 174 光年的球体有多小。",
       "note": "as … as 比较的是两组尺度的比例，不表示一个物体真的变成另一个。",
@@ -1895,9 +1880,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 518640,
-      "endMs": 521359,
+      "id": 126,
+      "startMs": 518440,
+      "endMs": 520700,
       "en": "containing about 16,000 stars.",
       "zh": "那个球体里大约有一万六千颗恒星。",
       "note": "分词短语补充说明球体里有什么；about 指影片估算。",
@@ -1910,9 +1895,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 521359,
-      "endMs": 524560,
+      "id": 127,
+      "startMs": 521320,
+      "endMs": 523660,
       "en": "And this is just a tiny speck of dust to our galaxy.",
       "zh": "可比起银河系，这也不过是一粒小尘埃。",
       "note": "speck 指细小的点；此处比喻尺度差，不是说星域真是尘埃。",
@@ -1925,9 +1910,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 524560,
-      "endMs": 529079,
+      "id": 128,
+      "startMs": 524440,
+      "endMs": 528140,
       "en": "The Milky Way is close to one sextillion times larger than you.",
       "zh": "银河系的尺度接近你身长的十的二十一次方倍。",
       "note": "英语短标度 sextillion 是 10²¹；这里比较长度，不是质量或体积。",
@@ -1940,9 +1925,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 529079,
-      "endMs": 534040,
+      "id": 129,
+      "startMs": 528960,
+      "endMs": 533120,
       "en": "At the opposite end, we have particles a sextillion times smaller than yourself.",
       "zh": "在尺度的另一端，我们又遇到比你小约十的二十一次方倍的例子。",
       "note": "按比例理解为约 10⁻²¹；下条举的是波长，不等于粒子的实体直径。",
@@ -1955,9 +1940,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 534040,
-      "endMs": 539439,
+      "id": 130,
+      "startMs": 533840,
+      "endMs": 538440,
       "en": "Like the wavelength of high-energy neutrinos released when cosmic rays hit our atmosphere.",
       "zh": "比如宇宙射线撞上大气时，产生的高能中微子的波长。",
       "note": "wavelength 是波长，不是量到一个中微子的几何直径。",
@@ -1970,9 +1955,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 539439,
-      "endMs": 541400,
+      "id": 131,
+      "startMs": 538900,
+      "endMs": 540480,
       "en": "We're getting to the end.",
       "zh": "这趟尺度之旅，快到尽头了。",
       "note": "get to 表逐渐接近；这里说视频尺度演示的尾声。",
@@ -1985,9 +1970,9 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 541400,
-      "endMs": 546680,
+      "id": 132,
+      "startMs": 541180,
+      "endMs": 545720,
       "en": "The observable universe is 93 billion light years in diameter.",
       "zh": "可观测宇宙的直径约为 930 亿光年。",
       "note": "diameter 是穿过中心的全长，不是半径；可观测宇宙也不等同于整个宇宙。",
@@ -2000,9 +1985,9 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 546720,
-      "endMs": 550560,
+      "id": 133,
+      "startMs": 546520,
+      "endMs": 549680,
       "en": "Close to a billion, billion, billion human lengths.",
       "zh": "差不多相当于十的二十七次方个人体长度。",
       "note": "billion、billion、billion 相乘是 10²⁷；原片是数量级类比。",
@@ -2015,9 +2000,9 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 550560,
-      "endMs": 553080,
+      "id": 134,
+      "startMs": 550400,
+      "endMs": 552180,
       "en": "But it's still finite.",
       "zh": "但它仍然是有限的。",
       "note": "finite 讨论这里的可观测范围，不证明整个宇宙有限。",
@@ -2030,9 +2015,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 553080,
-      "endMs": 558440,
+      "id": 135,
+      "startMs": 552940,
+      "endMs": 557420,
       "en": "It's only 465,000 Milky Ways side by side.",
       "zh": "也就是大约四十六万五千个银河系并排的宽度。",
       "note": "把长度并排比较；不是说已观测到星系按这种顺序排列。",
@@ -2045,9 +2030,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 558440,
-      "endMs": 562760,
+      "id": 136,
+      "startMs": 557940,
+      "endMs": 562840,
       "en": "If you were the size of our galaxy, the observable universe would only be a day's",
       "zh": "如果你有银河系那么大，横穿可观测宇宙，就仿佛只要开一天的",
       "note": "这是按人体比例缩放后的直觉类比，不表示真实宇宙旅行的耗时。",
@@ -2060,9 +2045,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 562760,
-      "endMs": 564640,
+      "id": 137,
+      "startMs": 562840,
+      "endMs": 563600,
       "en": "drive across.",
       "zh": "车。",
       "note": "接上条的 a day's，形成 a day's drive across，表示按假设比例的横跨距离。",
@@ -2075,9 +2060,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 564640,
-      "endMs": 568160,
+      "id": 138,
+      "startMs": 564140,
+      "endMs": 567740,
       "en": "On the other end of that scale, we have the tiniest particle ever detected.",
       "zh": "在尺度另一头，影片把一个高速质子的测量情形当作最小尺度的例子。",
       "note": "这里比较的是参考系相关的长度尺度，不是发现一种比质子更小的新粒子。",
@@ -2090,9 +2075,9 @@
       ]
     },
     {
-      "id": 140,
+      "id": 139,
       "startMs": 568160,
-      "endMs": 573200,
+      "endMs": 572320,
       "en": "A proton travelling so close to the speed of light, it got squished into a pancake.",
       "zh": "它飞得极接近光速，从所选参考系看，沿运动方向仿佛被压成了薄饼。",
       "note": "“薄饼”是长度收缩的视觉比喻；质子并未在自身静止参考系中被物理压扁。",
@@ -2105,9 +2090,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 573200,
-      "endMs": 578320,
+      "id": 140,
+      "startMs": 573160,
+      "endMs": 577060,
       "en": "As small compared to you, as the whole observable universe is big to you.",
       "zh": "在这种比较下，它相对你有多小，就像整个可观测宇宙相对你有多大。",
       "note": "跨尺度比较的是相对比例；质子这端用的是所选参考系中收缩后的长度。",
@@ -2120,9 +2105,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 578320,
-      "endMs": 581640,
+      "id": 141,
+      "startMs": 578200,
+      "endMs": 580980,
       "en": "We're at the border of things that we have evidence for.",
       "zh": "我们已到了目前有观测证据支撑的尺度边缘。",
       "note": "border 比喻证据范围的边界，不是宇宙的实体边界。",
@@ -2135,9 +2120,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 581640,
-      "endMs": 584120,
+      "id": 142,
+      "startMs": 581540,
+      "endMs": 583360,
       "en": "Are you truly in the middle of everything?",
       "zh": "那么，你真处于一切尺度的正中间吗？",
       "note": "此处问的是尺度跨度的中点，不是说人体位于宇宙的空间中心。",
@@ -2150,9 +2135,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 584120,
-      "endMs": 588320,
+      "id": 143,
+      "startMs": 584040,
+      "endMs": 588300,
       "en": "The theoretical smallest physical distance is the Planck length, a hundred million",
       "zh": "理论上有一个极小的特征尺度，叫普朗克长度。按片中的对比，它比",
       "note": "它是理论上的特征尺度，不是已证明的最小距离；“最小”是旁白的通俗说法。",
@@ -2165,9 +2150,9 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 588320,
-      "endMs": 591320,
+      "id": 144,
+      "startMs": 588300,
+      "endMs": 590580,
       "en": "times smaller than even the pancake proton.",
       "zh": "“薄饼质子”的长度还要小约一亿倍。",
       "note": "这是片中对所选参考系中高速质子长度的昵称；并非质子的固有尺寸。",
@@ -2180,9 +2165,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 591320,
-      "endMs": 595039,
+      "id": 145,
+      "startMs": 591240,
+      "endMs": 594860,
       "en": "But we don't know if it's real, only that our theories of the universe break down",
       "zh": "但我们不知道它是不是真正的最小长度。只知道现有宇宙理论",
       "note": "break down 在这里指理论描述难以继续适用，不是物理世界本身坏掉。",
@@ -2195,9 +2180,9 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 595039,
-      "endMs": 596039,
+      "id": 146,
+      "startMs": 594860,
+      "endMs": 595140,
       "en": "here.",
       "zh": "在这个尺度附近会失效。",
       "note": "此处指理论适用的尺度范围，不是某个可指向的地点。",
@@ -2210,10 +2195,10 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 596039,
-      "endMs": 600520,
-      "en": "Likewise, on the other end, does the bigness of the universe match the smallest",
+      "id": 147,
+      "startMs": 595880,
+      "endMs": 600400,
+      "en": "Likewise, on the other end, does the bigness of the universe match the smallness",
       "zh": "同样，另一头的宇宙有多大，是否恰能和极小的",
       "note": "bigness 很口语；此处继续比较从人体往两头延伸的相对尺度。",
       "vocabs": [
@@ -2225,9 +2210,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 600520,
-      "endMs": 602159,
+      "id": 148,
+      "startMs": 600400,
+      "endMs": 601460,
       "en": "of the Planck length?",
       "zh": "普朗克长度相呼应？",
       "note": "承接上条的尺度比较；不表示这两端一定对称。",
@@ -2240,9 +2225,9 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 602159,
-      "endMs": 606079,
+      "id": 149,
+      "startMs": 602100,
+      "endMs": 605700,
       "en": "Well, actually, the universe could be considerably larger than that.",
       "zh": "其实，整个宇宙完全可能比刚才那个尺度大得多。",
       "note": "considerably 加强比较级；could 表可能，这里区分整个宇宙和可观测范围。",
@@ -2255,9 +2240,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 606079,
-      "endMs": 608879,
+      "id": 150,
+      "startMs": 605900,
+      "endMs": 607580,
       "en": "But we will never know.",
       "zh": "但按片中的说法，我们永远无从知道它到底有多大。",
       "note": "旁白借观测限制收束；这不是对整个宇宙确切大小的测量结论。",
@@ -2270,9 +2255,9 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 608879,
-      "endMs": 614519,
+      "id": 151,
+      "startMs": 608640,
+      "endMs": 610900,
       "en": "Let's go back and look at the dimensions again.",
       "zh": "我们回过头，再看看这些尺度。",
       "note": "dimensions 在这里指相关对象的大小，不是额外的空间维度。",
@@ -2285,9 +2270,9 @@
       ]
     },
     {
-      "id": 153,
-      "startMs": 614519,
-      "endMs": 618199,
+      "id": 152,
+      "startMs": 613940,
+      "endMs": 618220,
       "en": "There are so many big things and so many small things wrapped up in them.",
       "zh": "世界上有那么多巨大的东西，里面又包着那么多微小的东西。",
       "note": "wrapped up 比喻一层嵌着一层；them 回指巨大的东西。",
@@ -2300,9 +2285,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 620000,
-      "endMs": 630700,
+      "id": 153,
+      "startMs": 621640,
+      "endMs": 626820,
       "en": "The universe seems to be exactly the right size, with you in the middle.",
       "zh": "宇宙的大小似乎刚刚好，而你就在中间。",
       "note": "exactly 强调恰好；right 在这里是合适，不是右边。",
@@ -2315,9 +2300,9 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 630700,
-      "endMs": 634919,
+      "id": 154,
+      "startMs": 630160,
+      "endMs": 634920,
       "en": "How do you try to get it exactly right, say, when you have to make a big choice, like buying",
       "zh": "那么做重大决定时，怎样才能选得刚刚好？比如说，要买",
       "note": "it 指正在做的决定；say 在这里用于引出例子。",
@@ -2330,9 +2315,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 634919,
-      "endMs": 636280,
+      "id": 155,
+      "startMs": 634920,
+      "endMs": 635660,
       "en": "a new mattress?",
       "zh": "一张新床垫。",
       "note": "mattress 指床垫，而不包括床架。",
@@ -2345,9 +2330,9 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 636280,
-      "endMs": 640039,
+      "id": 156,
+      "startMs": 636220,
+      "endMs": 639320,
       "en": "You probably compare trustworthy reviews and test out a few models.",
       "zh": "你大概会比较靠谱的评价，再试试几个型号。",
       "note": "trustworthy 指值得信赖；此处说的是购物时参考的评价。",
@@ -2360,9 +2345,9 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 640039,
-      "endMs": 644080,
+      "id": 157,
+      "startMs": 639960,
+      "endMs": 644060,
       "en": "But what if you plan to spend money on something you can't just return to the seller, and",
       "zh": "但如果你要花钱做一件不能找卖家退掉的事，",
       "note": "return 在购物语境里指退货，不只是把物品带回某处。",
@@ -2375,9 +2360,9 @@
       ]
     },
     {
-      "id": 159,
-      "startMs": 644080,
-      "endMs": 647320,
+      "id": 158,
+      "startMs": 644060,
+      "endMs": 646420,
       "en": "the decision doesn't just affect your aching back?",
       "zh": "而且这个决定影响的也不只是你酸痛的后背呢？",
       "note": "aching 作定语表示持续疼痛，呼应前面的床垫例子。",
@@ -2390,9 +2375,9 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 647320,
-      "endMs": 653520,
+      "id": 159,
+      "startMs": 647140,
+      "endMs": 652520,
       "en": "GiveWell is an independent and rigorous resource for a different kind of purchase – a donation.",
       "zh": "这就引出了另一种花钱方式：捐赠。原广告把 GiveWell 介绍为一个独立、严谨的参考来源。",
       "note": "rigorous 强调方法严谨；这里转述 2023 年原广告的自我介绍。",
@@ -2405,9 +2390,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 653520,
-      "endMs": 657600,
+      "id": 160,
+      "startMs": 653400,
+      "endMs": 657420,
       "en": "GiveWell's mission is to let donors make informed decisions about high-impact giving.",
       "zh": "按原广告的说法，GiveWell 的使命是让捐助者掌握信息后，再决定怎样捐赠更有成效。",
       "note": "informed 强调有信息作为依据，不表示决定一定正确。",
@@ -2420,9 +2405,9 @@
       ]
     },
     {
-      "id": 162,
-      "startMs": 657600,
-      "endMs": 661600,
+      "id": 161,
+      "startMs": 657420,
+      "endMs": 661360,
       "en": "That's why they've now spent over 15 years researching charitable organizations",
       "zh": "为此，原片称，到当时他们已花了十五年多研究慈善组织，",
       "note": "spend 后可接时长，再接动名词；now 以原片播出时点为准。",
@@ -2435,9 +2420,9 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 661600,
-      "endMs": 665560,
+      "id": 162,
+      "startMs": 661360,
+      "endMs": 665540,
       "en": "and only direct funding to a few of the highest-impact opportunities they've found",
       "zh": "并只把资金导向他们评估后找到的少数高成效项目，",
       "note": "direct 在这里作动词，to 引出资金去向；“高成效”按原片归于机构的评估。",
@@ -2450,9 +2435,9 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 665560,
-      "endMs": 670480,
+      "id": 163,
+      "startMs": 665540,
+      "endMs": 669680,
       "en": "in global health and poverty alleviation, and why we trust their judgment.",
       "zh": "涉及全球健康和减贫。旁白说，这也是他们信任 GiveWell 判断的原因。",
       "note": "alleviation 指减轻问题，不表示完全消除。",
@@ -2465,9 +2450,9 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 670480,
-      "endMs": 674519,
+      "id": 164,
+      "startMs": 670460,
+      "endMs": 673840,
       "en": "You can find all of their research and recommendations on their site for free.",
       "zh": "原片称，该机构的网站当时免费提供全部研究与建议。",
       "note": "research 在这里为不可数名词；免费是原广告的时点表述。",
@@ -2480,9 +2465,9 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 674520,
-      "endMs": 680240,
+      "id": 165,
+      "startMs": 674360,
+      "endMs": 678980,
       "en": "Over 100,000 donors have used GiveWell to donate more than $1 billion.",
       "zh": "按原片当时的说法，已有十多万名捐助者通过 GiveWell 捐出超过十亿美元。",
       "note": "more than 表示超过这一界线；数字是原片历史口播。",
@@ -2495,9 +2480,9 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 680240,
-      "endMs": 685760,
+      "id": 166,
+      "startMs": 679780,
+      "endMs": 685800,
       "en": "These donations have the potential to save over 150,000 lives and improve the lives",
       "zh": "原片估计，这些捐款有可能挽救超过十五万人的生命，并改善",
       "note": "potential 表示预计有这种可能，并非已经观察到的结果。",
@@ -2510,9 +2495,9 @@
       ]
     },
     {
-      "id": 168,
-      "startMs": 685760,
-      "endMs": 687600,
+      "id": 167,
+      "startMs": 685800,
+      "endMs": 686760,
       "en": "of millions more.",
       "zh": "另外数百万人的生活。",
       "note": "more 表示在前述人数之外另有一批；这里承接原片估算。",
@@ -2525,9 +2510,9 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 687600,
-      "endMs": 691200,
+      "id": 168,
+      "startMs": 687420,
+      "endMs": 691100,
       "en": "If you've never donated through GiveWell before, you can have your donation matched",
       "zh": "广告当时称，从未通过 GiveWell 捐赠的人，符合条件的捐款可获配捐，",
       "note": "have 加宾语和过去分词，表示由他方执行；这里不是当前活动。",
@@ -2540,9 +2525,9 @@
       ]
     },
     {
-      "id": 170,
-      "startMs": 691200,
-      "endMs": 696120,
+      "id": 169,
+      "startMs": 691100,
+      "endMs": 695220,
       "en": "up to $100 before the end of the year, or as long as matching funds last.",
       "zh": "配捐上限为一百美元，有效期截至当年年底，或到配捐资金用完为止。",
       "note": "last 作动词表示持续；这是 2023 年原广告的条件。",
@@ -2555,9 +2540,9 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 696120,
-      "endMs": 700519,
+      "id": 170,
+      "startMs": 695660,
+      "endMs": 699880,
       "en": "Donations made through them are tax-deductible, and GiveWell doesn't take a cut.",
       "zh": "原广告还称，通过该机构捐款可享税收抵扣，且 GiveWell 不从中抽成。",
       "note": "a cut 是从一笔款项中取得的份额；税收待遇取决于适用地区和资格。",
@@ -2570,9 +2555,9 @@
       ]
     },
     {
-      "id": 172,
-      "startMs": 700519,
-      "endMs": 706479,
+      "id": 171,
+      "startMs": 700080,
+      "endMs": 706100,
       "en": "To claim your match, go to givewell.org, pick YouTube, and enter Kurzgesagt at checkout",
       "zh": "原广告当时给出了领取配捐的入口，并提到在结算时选择 YouTube、填入 Kurzgesagt，",
       "note": "checkout 指交易结算阶段；这里只记录原视频说明。",
@@ -2585,9 +2570,9 @@
       ]
     },
     {
-      "id": 173,
-      "startMs": 706479,
-      "endMs": 708199,
+      "id": 172,
+      "startMs": 706100,
+      "endMs": 708060,
       "en": "to get your donation matched.",
       "zh": "以获得配捐。",
       "note": "get 加宾语和过去分词，与前面的 have your donation matched 意思相近；不代表活动现在有效。",
@@ -2600,9 +2585,9 @@
       ]
     },
     {
-      "id": 174,
-      "startMs": 724199,
-      "endMs": 728399,
+      "id": 173,
+      "startMs": 724060,
+      "endMs": 727340,
       "en": "Thanks to all of you out there for all the love and support.",
       "zh": "感谢各位一直以来的喜爱和支持。",
       "note": "love 在公开致谢中可指喜爱或关心，不一定是爱情。",
@@ -2615,9 +2600,9 @@
       ]
     },
     {
-      "id": 175,
-      "startMs": 728440,
-      "endMs": 731920,
+      "id": 174,
+      "startMs": 728000,
+      "endMs": 731100,
       "en": "We wish you a peaceful and cosy turn of the year.",
       "zh": "愿大家平安、舒心地跨年。",
       "note": "turn 在此指两个时期交替，并非转身。",
@@ -2630,9 +2615,9 @@
       ]
     },
     {
-      "id": 176,
-      "startMs": 731920,
-      "endMs": 734280,
+      "id": 175,
+      "startMs": 731740,
+      "endMs": 734160,
       "en": "See you back at full throttle in January.",
       "zh": "一月见，到时我们再全速开工。",
       "note": "throttle 本指控制动力的装置，短语在这里是恢复满负荷工作的比喻。",
