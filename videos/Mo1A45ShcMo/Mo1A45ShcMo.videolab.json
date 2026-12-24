@@ -6,11 +6,11 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 5000,
+      "startMs": 640,
+      "endMs": 5080,
       "en": "Stress is an ancient superpower that's slowly killing you.",
       "zh": "压力反应是一种古老的超能力，却可能在不知不觉中损害健康。",
-      "note": "超能力和「慢慢杀死你」都是开场修辞，主要为长期压力的风险铺垫，不是说每次压力反应都致命。",
+      "note": "超能力和「慢慢杀死你」都是开场修辞，主要为长期压力的风险铺垫，不是说每次压力反应都致命。 适量压力可能有益，持续或过强的压力可能影响健康；参考 https://www.who.int/news-room/questions-and-answers/item/stress",
       "vocabs": [
         {
           "word": "an ancient superpower",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 5000,
-      "endMs": 9000,
+      "startMs": 5560,
+      "endMs": 8900,
       "en": "It evolved as one of the most powerful tools for survival,",
       "zh": "它在演化中成了极强的生存工具之一……",
       "note": "tool 在这里指能帮助生存的机制，不是有形器物。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 12000,
+      "startMs": 8900,
+      "endMs": 12300,
       "en": "but has turned into a double-edged sword in the modern world.",
       "zh": "但到了现代，它变成了一把双刃剑。",
       "note": "固定比喻，表示同一件事既有帮助又可能造成损害。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 12000,
-      "endMs": 17000,
+      "startMs": 12820,
+      "endMs": 16780,
       "en": "It grants your wish to rise to a gnarly challenge or to work harder,",
       "zh": "它能让你打起精神，应对棘手的挑战，或者更加卖力……",
       "note": "gnarly 是非正式说法，此处意为棘手；rise to 表能应对挑战。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 17000,
-      "endMs": 20000,
+      "startMs": 16780,
+      "endMs": 19500,
       "en": "but claims a chunk of your life force in return,",
       "zh": "却要你拿一部分精力作为代价。",
       "note": "claims 在这里是索取；「生命力」是描述代价的比喻，并不是可直接测量的指标。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 20000,
-      "endMs": 23000,
+      "startMs": 20200,
+      "endMs": 22120,
       "en": "unless you learn how to use it right.",
       "zh": "除非你学会怎样正确应对它。",
       "note": "unless 相当于 if ... not；此句是影片过渡，不表示压力一定可完全靠个人控制。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 23000,
-      "endMs": 25000,
+      "startMs": 23060,
+      "endMs": 24980,
       "en": "What is stress? Why is it harmful?",
       "zh": "什么是压力？它为什么会有害？",
       "note": "it 指上一问的 stress；harmful 是有潜在危害，不等于任何情境下都有害。",
@@ -111,8 +111,8 @@
     },
     {
       "id": 8,
-      "startMs": 25000,
-      "endMs": 29000,
+      "startMs": 25540,
+      "endMs": 27520,
       "en": "And what can you do to escape its consequences?",
       "zh": "我们又能做些什么，避免那些后果？",
       "note": "escape 作动词可比喻避免后果；这里是提出问题，还没有给出做法。",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 29000,
-      "endMs": 32000,
+      "startMs": 28660,
+      "endMs": 31800,
       "en": "All living things strive for homeostasis,",
       "zh": "所有生物都在努力维持稳态……",
       "note": "strive 带拟人意味，指生物调节系统的总体效果，不代表每种生物都有意识地努力。",
@@ -142,7 +142,7 @@
     {
       "id": 10,
       "startMs": 32000,
-      "endMs": 34000,
+      "endMs": 33720,
       "en": "a state where their body is in balance.",
       "zh": "也就是让体内状态保持平衡。",
       "note": "homeostasis 在这里用平衡作简释，指在变化中调节，并非各项指标始终不变。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 34000,
-      "endMs": 36000,
+      "startMs": 34340,
+      "endMs": 36200,
       "en": "To maintain this balance, they make adjustments,",
       "zh": "为了维持这种平衡，生物会作出调整……",
       "note": "to maintain 引出目的；adjustment 多用于使行为或状态适应条件。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 36000,
-      "endMs": 39000,
+      "startMs": 36200,
+      "endMs": 38820,
       "en": "like moving into the sunlight or eating nutrients.",
       "zh": "比如移到阳光下，或者摄取养分。",
       "note": "like 后接几个动名词举例；并不是说这两种方式适用于全部生物。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 39000,
-      "endMs": 43000,
+      "startMs": 39520,
+      "endMs": 42980,
       "en": "But the world is a cruel place with death lurking behind every corner,",
       "zh": "可外面的世界很严酷，危险仿佛无处不在。",
       "note": "lurk 指隐伏；这里将严酷环境戏剧化，不是对身边危险概率的判断。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 43000,
-      "endMs": 47000,
+      "startMs": 43360,
+      "endMs": 46360,
       "en": "and organisms need a way to react to extreme situations.",
       "zh": "生物得有办法应对极端情况。",
       "note": "react to 强调在遇到刺激之后作出反应；situation 指处境。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 47000,
-      "endMs": 51000,
+      "startMs": 47120,
+      "endMs": 50720,
       "en": "This is how stress evolved as a physical response to a stressor,",
       "zh": "旁白用这个背景来解释压力：它是身体针对应激源的反应……",
       "note": "此处强调身体反应；演化缘由是科普式概括，stress 还可指心理体验。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 51000,
-      "endMs": 54000,
+      "startMs": 51060,
+      "endMs": 53000,
       "en": "which is anything challenging or dangerous.",
       "zh": "而应激源，就是那些具有挑战性或带来危险的事物。",
       "note": "形容词跟在 anything 后；or 连起挑战和危险，并不等于两者完全相同。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 54000,
-      "endMs": 57000,
+      "startMs": 53820,
+      "endMs": 57180,
       "en": "Stress is a very fast, drastic change of the state of the body",
       "zh": "压力会让身体状态迅速发生显著变化……",
       "note": "drastic 表幅度大；整句是对急性压力反应的简化描述。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 57000,
-      "endMs": 60000,
+      "startMs": 57180,
+      "endMs": 60520,
       "en": "that prioritizes survival, an emergency program",
       "zh": "让生存优先，就像启动一套应急程序……",
       "note": "program 把生理过程比作计算机程序，不表示身体只按一种固定脚本行动。",
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 60000,
-      "endMs": 65000,
+      "startMs": 60520,
+      "endMs": 64260,
       "en": "that lets the organism push way out of its comfort zone to survive.",
       "zh": "让生物在紧急关头远超平时能承受的范围，以求活下来。",
       "note": "comfort zone 既可描述熟悉的心理范围，也可在这里比喻常态；way 加强程度。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 65000,
-      "endMs": 67000,
+      "startMs": 64780,
+      "endMs": 67300,
       "en": "To understand how stress works in humans,",
       "zh": "为了弄清人类的压力反应是怎么回事……",
       "note": "how 引导嵌入疑问，使用陈述语序；下一条提供示例。",
@@ -306,8 +306,8 @@
     },
     {
       "id": 21,
-      "startMs": 67000,
-      "endMs": 70000,
+      "startMs": 67620,
+      "endMs": 69940,
       "en": "let's visit a scene 50,000 years ago.",
       "zh": "我们来看一个设定在五万年前的场景。",
       "note": "visit 是叙事上的想象穿越；下面不是已记录的真实史前事件。",
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 70000,
-      "endMs": 73000,
+      "startMs": 70460,
+      "endMs": 72800,
       "en": "The superpower awakens.",
       "zh": "超能力苏醒。",
       "note": "以拟人化短句当章节标题，承接开头的应急反应比喻。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 73000,
-      "endMs": 77000,
+      "startMs": 73520,
+      "endMs": 77560,
       "en": "A group of early homo sapiens are huddled around a fire",
       "zh": "一群早期智人挤在火堆旁……",
       "note": "huddle 表挤靠在一起；这里是虚构场景的铺垫。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 77000,
-      "endMs": 82000,
+      "startMs": 77880,
+      "endMs": 82040,
       "en": "when suddenly a desperate and starving saber-toothed tiger attacks their camp.",
       "zh": "突然，一只饿得发急的剑齿虎闯进营地，发动袭击。",
       "note": "两个形容词并列，营造假想危机场景；不是动物行为指南。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 83000,
-      "endMs": 88000,
+      "startMs": 82720,
+      "endMs": 87080,
       "en": "Their leader, Urr the Bearsmasher, jumps up as time slows down.",
       "zh": "他们的首领「砸熊者乌尔」一跃而起，仿佛时间慢了下来。",
       "note": "这是影视化描写的主观时间感，不是说时间真的变慢。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 88000,
-      "endMs": 91000,
+      "startMs": 87080,
+      "endMs": 90620,
       "en": "His brain classifies the tiger as a critical stressor",
       "zh": "他的大脑将剑齿虎识别为一个极紧急的应激源……",
       "note": "critical 表紧要的；stressor 是触发反应的刺激，不是反应本身。",
@@ -396,8 +396,8 @@
     },
     {
       "id": 27,
-      "startMs": 91000,
-      "endMs": 93000,
+      "startMs": 90620,
+      "endMs": 92780,
       "en": "and unleashes the stress response.",
       "zh": "并触发了应激反应。",
       "note": "unleash 有突然释放的意味，形容反应快速出现。",
@@ -411,8 +411,8 @@
     },
     {
       "id": 28,
-      "startMs": 93000,
-      "endMs": 97000,
+      "startMs": 93540,
+      "endMs": 97180,
       "en": "Adrenal glands pump out adrenaline that rushes through Urr's body,",
       "zh": "肾上腺迅速释放肾上腺素，让它传遍乌尔全身……",
       "note": "口语短语，突出快速释放；肾上腺并不是像心脏那样机械泵出激素。",
@@ -426,8 +426,8 @@
     },
     {
       "id": 29,
-      "startMs": 97000,
-      "endMs": 100000,
+      "startMs": 97180,
+      "endMs": 99320,
       "en": "activating fight-or-flight mode.",
       "zh": "启动了「战或逃」反应。",
       "note": "是急性威胁反应的常用简化说法；真实反应不局限于这两个选项。",
@@ -441,8 +441,8 @@
     },
     {
       "id": 30,
-      "startMs": 100000,
-      "endMs": 103000,
+      "startMs": 99520,
+      "endMs": 102900,
       "en": "His heart starts beating faster and his lungs accelerate,",
       "zh": "他的心跳开始加速，呼吸也变快……",
       "note": "start 后接动名词；lungs accelerate 是用肺代指呼吸活动加快。",
@@ -456,8 +456,8 @@
     },
     {
       "id": 31,
-      "startMs": 103000,
-      "endMs": 108000,
+      "startMs": 103180,
+      "endMs": 107320,
       "en": "providing an emergency supply of nutrients and oxygen to all critical systems.",
       "zh": "为此刻优先运转的身体系统紧急供应营养物质和氧气。",
       "note": "providing 分词短语补充前述变化的功能；关键系统是影片的概括，不是固定清单。",
@@ -471,8 +471,8 @@
     },
     {
       "id": 32,
-      "startMs": 108000,
-      "endMs": 112000,
+      "startMs": 108100,
+      "endMs": 112280,
       "en": "Adrenaline dictates that his muscles have energy priority over his other organs",
       "zh": "按影片的简化解释，肾上腺素让他的肌肉比其他器官优先得到能量……",
       "note": "priority 表优先次序；dictates 是拟人表达，不是激素向器官发出口头命令。",
@@ -486,8 +486,8 @@
     },
     {
       "id": 33,
-      "startMs": 112000,
-      "endMs": 114000,
+      "startMs": 112280,
+      "endMs": 114360,
       "en": "and activates them for rapid action.",
       "zh": "让肌肉做好迅速行动的准备。",
       "note": "for 表目的；them 回指前一条的肌肉。",
@@ -501,8 +501,8 @@
     },
     {
       "id": 34,
-      "startMs": 114000,
-      "endMs": 117000,
+      "startMs": 114860,
+      "endMs": 117020,
       "en": "Their strength and speed are ramped up.",
       "zh": "肌肉能使出的力量更大，动作也更快。",
       "note": "上下文指提升，ramp up 表增强；不意味着实际反应会在所有人身上同时增加两项表现。",
@@ -516,8 +516,8 @@
     },
     {
       "id": 35,
-      "startMs": 117000,
-      "endMs": 121000,
+      "startMs": 117080,
+      "endMs": 121520,
       "en": "Pain and fatigue signals are muted while his senses become super sharp",
       "zh": "痛感和疲劳信号暂时变弱，感官却变得格外敏锐……",
       "note": "mute 像把声音调小，形容感受暂时弱化；while 并列对照两种体验。",
@@ -531,7 +531,7 @@
     },
     {
       "id": 36,
-      "startMs": 121000,
+      "startMs": 121520,
       "endMs": 123000,
       "en": "and lock in on the threat.",
       "zh": "把注意力牢牢锁在威胁上。",
@@ -546,8 +546,8 @@
     },
     {
       "id": 37,
-      "startMs": 123000,
-      "endMs": 126000,
+      "startMs": 123700,
+      "endMs": 126420,
       "en": "Urr perceives every detail with maximum clarity",
       "zh": "乌尔觉得每个细节都异常清楚……",
       "note": "maximum 是强化叙事的措辞；应激并不总会让判断或记忆变准确。",
@@ -561,8 +561,8 @@
     },
     {
       "id": 38,
-      "startMs": 126000,
-      "endMs": 129000,
+      "startMs": 126420,
+      "endMs": 129160,
       "en": "and realizes the tiger is getting ready to pounce.",
       "zh": "并意识到剑齿虎就要扑过来了。",
       "note": "pounce 指突然扑向目标；仍是虚构段落的动物动作，不是应对建议。",
@@ -576,8 +576,8 @@
     },
     {
       "id": 39,
-      "startMs": 129000,
-      "endMs": 132000,
+      "startMs": 129680,
+      "endMs": 131540,
       "en": "There's only a split second to react.",
       "zh": "留给他反应的时间只有一刹那。",
       "note": "习语强调时间紧迫，并不是精确计时。",
@@ -591,8 +591,8 @@
     },
     {
       "id": 40,
-      "startMs": 132000,
-      "endMs": 135000,
+      "startMs": 132300,
+      "endMs": 135100,
       "en": "Adrenaline forces Urr to make a quick, impulsive decision.",
       "zh": "按影片的描写，肾上腺素让乌尔匆忙作出一个冲动的决定。",
       "note": "impulsive 强调未充分权衡；现实中的决策受多种因素影响，不能只归因于一种激素。",
@@ -606,8 +606,8 @@
     },
     {
       "id": 41,
-      "startMs": 135000,
-      "endMs": 139000,
+      "startMs": 135440,
+      "endMs": 139180,
       "en": "Without thinking about it, he chooses to fight and attacks with full force.",
       "zh": "他没来得及细想，选择了反抗，拼尽全力迎了上去。",
       "note": "without 加动名词表示缺少某个伴随过程；这只是故事情节。",
@@ -621,8 +621,8 @@
     },
     {
       "id": 42,
-      "startMs": 139000,
-      "endMs": 141000,
+      "startMs": 139700,
+      "endMs": 141580,
       "en": "But the battle is long and arduous.",
       "zh": "但这场搏斗漫长又艰难。",
       "note": "arduous 强调耗费精力，比 long 多一层困难感。",
@@ -636,8 +636,8 @@
     },
     {
       "id": 43,
-      "startMs": 141000,
-      "endMs": 144000,
+      "startMs": 141880,
+      "endMs": 144320,
       "en": "The animal is desperate and will not back down.",
       "zh": "那只动物被逼急了，不肯退让。",
       "note": "形式上是将来式，此处表达坚决不退；是对虚构动物的叙述。",
@@ -651,8 +651,8 @@
     },
     {
       "id": 44,
-      "startMs": 144000,
-      "endMs": 147000,
+      "startMs": 144700,
+      "endMs": 146340,
       "en": "Our humans risk exhaustion.",
       "zh": "这群人有体力耗尽的风险。",
       "note": "risk 作动词直接接名词；指有可能发生，而非已经发生。",
@@ -666,8 +666,8 @@
     },
     {
       "id": 45,
-      "startMs": 147000,
-      "endMs": 150000,
+      "startMs": 147080,
+      "endMs": 149500,
       "en": "A new hormone joins the battle, cortisol.",
       "zh": "另一种激素登场了：皮质醇。",
       "note": "new 是就故事的出场顺序而言，不表示这时才发现该激素；加入战斗是拟人。",
@@ -681,7 +681,7 @@
     },
     {
       "id": 46,
-      "startMs": 150000,
+      "startMs": 150420,
       "endMs": 155000,
       "en": "Cortisol is the slower, more strategic hormone that manages a longer stress response.",
       "zh": "皮质醇的作用没那么快。影片把它比作更善于统筹的激素，负责调节持续更久的应激反应。",
@@ -696,8 +696,8 @@
     },
     {
       "id": 47,
-      "startMs": 155000,
-      "endMs": 165000,
+      "startMs": 155740,
+      "endMs": 164620,
       "en": "It orders a total shift of all body systems, ramping up the fuel supply while suppressing all non-essential functions like resting, disease defense or digestion.",
       "zh": "它向全身各系统发出指令，增加能量供应，同时暂时抑制休息、疾病防御和消化这类眼下并不优先的功能。",
       "note": "与 suppressing 并列，说明压力反应怎样调整优先级；并非所有这些功能都完全停止。",
@@ -711,8 +711,8 @@
     },
     {
       "id": 48,
-      "startMs": 165000,
-      "endMs": 169000,
+      "startMs": 165540,
+      "endMs": 168920,
       "en": "Urr's body isn't his own anymore, it belongs to stress.",
       "zh": "乌尔的身体仿佛不再归他自己，而是被应激反应接管了。",
       "note": "anymore 在否定句中表示不再；「接管」是拟人夸张。",
@@ -726,8 +726,8 @@
     },
     {
       "id": 49,
-      "startMs": 169000,
-      "endMs": 173000,
+      "startMs": 169800,
+      "endMs": 173040,
       "en": "Finally, Urr the Bearsmasher deals the killing blow.",
       "zh": "终于，号称「碎熊手」的乌尔给了老虎最后一击。",
       "note": "是节目虚构情节；deal 在固定搭配里是给予，不指交易。",
@@ -741,8 +741,8 @@
     },
     {
       "id": 50,
-      "startMs": 173000,
-      "endMs": 180000,
+      "startMs": 173760,
+      "endMs": 180340,
       "en": "The tribe gathers in celebration. Their bodies shut down fight or flight and activate rest and digest.",
       "zh": "族人聚在一起庆祝，身体退出「战斗或逃跑」反应，转入「休息与消化」状态。",
       "note": "与 fight or flight 相对，是帮助记忆自主神经功能重点的通俗简称。",
@@ -756,8 +756,8 @@
     },
     {
       "id": 51,
-      "startMs": 180000,
-      "endMs": 184000,
+      "startMs": 181100,
+      "endMs": 184040,
       "en": "Wounds begin to hurt and muscles cry in exhaustion.",
       "zh": "伤口开始疼了，肌肉也在疲惫中「叫苦」。",
       "note": "muscles cry 是拟人，描写脱离紧急状态后感到酸痛和疲惫。",
@@ -771,8 +771,8 @@
     },
     {
       "id": 52,
-      "startMs": 184000,
-      "endMs": 190000,
+      "startMs": 184720,
+      "endMs": 189700,
       "en": "It's time to recover and heal, bond and tell stories about how they killed the angry tiger god.",
       "zh": "该休养、愈合、拉近彼此的关系，也该讲讲他们打败那头暴怒「虎神」的故事了。",
       "note": "recover 泛指恢复状态，heal 更侧重创伤愈合；其余动作与二者并列。",
@@ -786,8 +786,8 @@
     },
     {
       "id": 53,
-      "startMs": 190000,
-      "endMs": 193000,
+      "startMs": 190180,
+      "endMs": 192780,
       "en": "Some fall asleep, others eat to replenish.",
       "zh": "有人睡着了，有人吃东西补充体力。",
       "note": "to 说明吃东西的目的；replenish 的宾语能量可由上下文省略。",
@@ -801,8 +801,8 @@
     },
     {
       "id": 54,
-      "startMs": 193000,
-      "endMs": 197000,
+      "startMs": 193360,
+      "endMs": 196700,
       "en": "The tribe relaxes and homeostasis is being restored.",
       "zh": "族人放松下来，身体内环境的稳态正在恢复。",
       "note": "不是内部毫无变化，而指系统在调节中维持或恢复相对稳定状态。",
@@ -816,8 +816,8 @@
     },
     {
       "id": 55,
-      "startMs": 197000,
-      "endMs": 204000,
+      "startMs": 197580,
+      "endMs": 203400,
       "en": "These people are your ancestors. When did this amazing superpower turn into a curse?",
       "zh": "这些人就是你的祖先。可这项惊人的超能力，是什么时候变成诅咒的？",
       "note": "把本来有益但也可能带来问题的反应比作诅咒。",
@@ -831,8 +831,23 @@
     },
     {
       "id": 56,
-      "startMs": 207000,
-      "endMs": 212000,
+      "startMs": 204360,
+      "endMs": 206040,
+      "en": "The Deadly Email.",
+      "zh": "致命的邮件。",
+      "note": "章节标题，用夸张比喻说明普通数字信息有时也可能引发本来用于危险情境的压力反应。",
+      "vocabs": [
+        {
+          "word": "The Deadly Email",
+          "meaning": "致命的邮件",
+          "example": "The Deadly Email is a chapter title in the video."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 207120,
+      "endMs": 212360,
       "en": "Our world has changed so quickly and profoundly that our biology couldn't keep up.",
       "zh": "生活环境变得太快、太彻底，我们的生理机制没能跟上。",
       "note": "keep up 偏重在持续变化中保持同样步调。",
@@ -845,9 +860,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 212000,
-      "endMs": 215000,
+      "id": 58,
+      "startMs": 212840,
+      "endMs": 215640,
       "en": "Stress is still the same it was 50,000 years ago.",
       "zh": "旁白认为，应激反应的基本机制仍和五万年前相似。",
       "note": "ago 向过去回指；具体数字服务于演化时间尺度的讲解。",
@@ -860,9 +875,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 215000,
-      "endMs": 219000,
+      "id": 59,
+      "startMs": 216320,
+      "endMs": 219760,
       "en": "Sense a stressor, react immediately and with full force.",
       "zh": "感知压力源，然后立刻全力应对。",
       "note": "两个方式状语修饰 react；这是旁白归纳的简化模式。",
@@ -875,9 +890,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 219000,
-      "endMs": 224000,
+      "id": 60,
+      "startMs": 220120,
+      "endMs": 224400,
       "en": "Prioritize present moment survival, make sacrifices if necessary.",
       "zh": "先顾眼前的生存，必要时暂时牺牲其他功能。",
       "note": "相当于 if it is necessary，省略可恢复的成分。",
@@ -890,9 +905,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 224000,
-      "endMs": 228000,
+      "id": 61,
+      "startMs": 224860,
+      "endMs": 227900,
       "en": "That works well when you have to jump out of the way of a car.",
       "zh": "当你得立刻跳开、躲过汽车时，这个办法很好用。",
       "note": "jump out of the way 突出快速闪开；下文转去讨论不需要这类动作的压力。",
@@ -905,9 +920,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 228000,
-      "endMs": 233000,
+      "id": 62,
+      "startMs": 228320,
+      "endMs": 233320,
       "en": "But most stressors we encounter nowadays are abstract, acute and more numerous.",
       "zh": "但如今遇到的压力源，大多更抽象，往往突然冒出来，数量也更多。",
       "note": "acute 可说单次压力来得急；慢性的处境也可以反复触发短促的应激。",
@@ -920,9 +935,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 233000,
-      "endMs": 239000,
+      "id": 63,
+      "startMs": 233640,
+      "endMs": 238900,
       "en": "Often intangible, persist for much longer and usually don't even require physical action.",
       "zh": "它们往往摸不着、看不见，持续更久，通常甚至不需要采取身体行动。",
       "note": "persist 强调没有很快消失，much 放在比较级前加强幅度。",
@@ -935,9 +950,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 239000,
-      "endMs": 248000,
+      "id": 64,
+      "startMs": 239580,
+      "endMs": 247840,
       "en": "The tigers of the past are now angry emails, deadlines, online dating, rush hour traffic or doom scrolling the news and social media.",
       "zh": "从前那些「老虎」，如今成了火气十足的邮件、截止日期、网上约会、高峰期堵车，或停不下来地刷负面新闻和社交媒体。",
       "note": "doom 暗示信息令人焦虑；doomscrolling 也常写成一个词。",
@@ -950,9 +965,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 248000,
-      "endMs": 252000,
+      "id": 65,
+      "startMs": 248180,
+      "endMs": 251800,
       "en": "But our brains are built to take fear very seriously.",
       "zh": "可我们的大脑对于恐惧信号，本来就会非常当回事。",
       "note": "take something seriously 表重视或认真应对，而非字面的拿走。",
@@ -965,9 +980,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 252000,
-      "endMs": 260000,
+      "id": 66,
+      "startMs": 252140,
+      "endMs": 260200,
       "en": "So if you experience even a short burst of anxiety over an email or because you scrolled through Twitter, the helping hand of stress springs to action.",
       "zh": "所以，哪怕一封邮件或刷了几下推特，只让你短暂焦虑了一阵，应激反应也会立刻出手帮忙。",
       "note": "burst 形容突发而相对短暂；helping hand 是拟人比喻。",
@@ -980,9 +995,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 260000,
-      "endMs": 268000,
+      "id": 67,
+      "startMs": 260220,
+      "endMs": 267320,
       "en": "You could have dozens of these micro stressors per day constantly activating your stress response even if you barely notice anymore.",
       "zh": "一天可能有几十个这样的微小压力源，不断触发应激反应，即使你已经几乎察觉不到。",
       "note": "barely 带接近否定的意思；even if 引出让步条件。",
@@ -995,9 +1010,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 268000,
-      "endMs": 281000,
+      "id": 68,
+      "startMs": 268380,
+      "endMs": 281440,
       "en": "While these micro threats stack up, we also have to deal with bigger stressors like unpaid overtime, angry clients, rising rents, inflation and health care or tariffs and chaos making our future more uncertain.",
       "zh": "这些小威胁不断累积，我们还得应付更大的压力：无偿加班、火大的客户、上涨的房租和物价、医疗负担，以及关税和混乱带来的未来不确定性。",
       "note": "stack 原指把东西堆起来；这里说多种压力源累积。",
@@ -1010,9 +1025,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 281000,
-      "endMs": 289000,
+      "id": 69,
+      "startMs": 282120,
+      "endMs": 289120,
       "en": "But the boost we get from stress can also be extremely helpful if you have to study for an exam, run a marathon or complete a big project.",
       "zh": "不过，备考、跑马拉松或者完成一项大工程时，压力带来的那股劲也可能很管用。",
       "note": "boost 是劲头或表现的提升；can 表可能性，不保证每个人都受益。",
@@ -1025,9 +1040,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 289000,
-      "endMs": 294000,
+      "id": 70,
+      "startMs": 289120,
+      "endMs": 293840,
       "en": "It's a proper superpower and can feel exhilarating, even addictive.",
       "zh": "它就像货真价实的超能力，能让人兴奋，甚至有点上瘾。",
       "note": "exhilarating 形容让人兴奋的体验；addictive 是这里的通俗说法，不表示临床诊断。",
@@ -1040,9 +1055,9 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 294000,
-      "endMs": 299000,
+      "id": 71,
+      "startMs": 294480,
+      "endMs": 299080,
       "en": "So many of us end up abusing it, especially if you work in a competitive field.",
       "zh": "所以很多人最后会用过头，尤其是在竞争激烈的领域工作时。",
       "note": "end up 加动名词说明最终走向；it 回指压力带来的短时提振。",
@@ -1055,10 +1070,10 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 299000,
-      "endMs": 305000,
-      "en": "You may keep pushing and challenging yourselves and others rely on stress to get your best performance possible.",
+      "id": 72,
+      "startMs": 299420,
+      "endMs": 304780,
+      "en": "You may keep pushing and challenging yourselves and others, relying on stress to get your best performance possible.",
       "zh": "你可能不断逼自己和别人迎接更难的挑战，靠压力逼出最好表现。",
       "note": "possible 放在名词后扩展最高级含义；原句的多个动作连续列出。",
       "vocabs": [
@@ -1070,9 +1085,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 305000,
-      "endMs": 310000,
+      "id": 73,
+      "startMs": 305560,
+      "endMs": 309880,
       "en": "The problem is that stress was only ever intended to be used in short spurts and critical",
       "zh": "问题是，按旁白的比喻，应激反应原本只适合短时启动，用于紧要的……",
       "note": "spurt 指短时突增；intended 是对演化功能的拟人表达，并无预先设计者。",
@@ -1085,9 +1100,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 310000,
-      "endMs": 314360,
+      "id": 74,
+      "startMs": 309880,
+      "endMs": 314580,
       "en": "situations. If it's activated over days, weeks and months with no release, it",
       "zh": "……关头。可要是它连续活跃几天、几周甚至几个月，都没缓下来，",
       "note": "release 不指解开实体束缚，而指紧绷的状态迟迟没有松下来。",
@@ -1100,12 +1115,12 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 314360,
-      "endMs": 320000,
+      "id": 75,
+      "startMs": 314580,
+      "endMs": 318460,
       "en": "becomes chronic stress, one of the deadliest conditions for humans.",
       "zh": "就会成为慢性压力。视频用很重的语气提醒，它可能严重影响健康。",
-      "note": "chronic 强调持续时间；原片的最高级是警示性修辞，不是可用于个人预测的死亡率排名。",
+      "note": "chronic 强调持续时间；原片的最高级是警示性修辞，不是可用于个人预测的死亡率排名。 参考 https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
       "vocabs": [
         {
           "word": "chronic stress",
@@ -1115,8 +1130,8 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 320000,
+      "id": 76,
+      "startMs": 319440,
       "endMs": 325220,
       "en": "How chronic stress destroys you. The price of chronic stress is the slow",
       "zh": "慢性压力怎样损害健康。长期承受压力的代价，是身体和大脑",
@@ -1130,9 +1145,9 @@
       ]
     },
     {
-      "id": 76,
+      "id": 77,
       "startMs": 325220,
-      "endMs": 329400,
+      "endMs": 329380,
       "en": "destruction of every part of your body and brain. As the stress cascade is",
       "zh": "许多方面可能逐步受影响。压力反应一环扣一环，",
       "note": "cascade 是连锁反应的比喻；原片所说「每一部分都毁坏」不宜当作人人都会出现的结果。",
@@ -1145,9 +1160,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 329400,
-      "endMs": 334039,
+      "id": 78,
+      "startMs": 329380,
+      "endMs": 334100,
       "en": "activated over and over, adrenaline and cortisol keep flooding your body. Your",
       "zh": "反复被激活时，肾上腺素和皮质醇就会一波波涌来。",
       "note": "这一重复表达强调不是一次突发反应。",
@@ -1160,9 +1175,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 334039,
-      "endMs": 337660,
+      "id": 79,
+      "startMs": 334100,
+      "endMs": 337860,
       "en": "fight-or-flight systems are over-activated while your rest and",
       "zh": "「战斗或逃跑」系统持续处于高度活跃状态，而负责休息",
       "note": "复合短语指身体应对威胁的应急反应，不指现实中打斗。",
@@ -1175,9 +1190,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 337859,
-      "endMs": 342420,
+      "id": 80,
+      "startMs": 337860,
+      "endMs": 342520,
       "en": "digest functions are constantly suppressed. Your muscles tense up for a",
       "zh": "和消化的功能则受到抑制。肌肉绷紧了，好像在等",
       "note": "被动语态强调功能被压低，不等于完全停止。",
@@ -1190,9 +1205,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 342420,
-      "endMs": 347060,
+      "id": 81,
+      "startMs": 342520,
+      "endMs": 347080,
       "en": "fight that never comes. Instead, your back, shoulders and neck scream under the",
       "zh": "一场根本不会发生的搏斗。结果，背部、肩部和颈部反而因为",
       "note": "是把身体持续备战拟人化，不是描述真实冲突。",
@@ -1205,9 +1220,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 347060,
-      "endMs": 351939,
+      "id": 82,
+      "startMs": 347080,
+      "endMs": 351880,
       "en": "tension and you get pounding headaches. Your digestive tract cramps and suffers",
       "zh": "紧绷而疼痛，也可能出现搏动性头痛。消化道也可能痉挛，",
       "note": "pounding 借敲击形容痛感，不能单凭这一症状确定原因。",
@@ -1220,8 +1235,8 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 351939,
+      "id": 83,
+      "startMs": 351880,
       "endMs": 356420,
       "en": "either holding things in too long or rushing things out. Your fat",
       "zh": "食物通过消化道的速度时而太慢，时而太快。脂肪",
@@ -1235,9 +1250,9 @@
       ]
     },
     {
-      "id": 83,
+      "id": 84,
       "startMs": 356420,
-      "endMs": 360420,
+      "endMs": 360400,
       "en": "metabolism is disrupted and starts slowing down fat breakdown while",
       "zh": "代谢也可能被扰乱：脂肪分解变慢，",
       "note": "breakdown 在这里是物质分解，不是情绪崩溃或设备故障。",
@@ -1250,9 +1265,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 360420,
-      "endMs": 364899,
+      "id": 85,
+      "startMs": 360400,
+      "endMs": 364780,
       "en": "increasing fat buildup in your belly area. Your cells become less responsive",
       "zh": "腹部脂肪积聚可能增加。细胞对",
       "note": "后面 to 说明对什么的反应下降；并非所有人都会出现同一变化。",
@@ -1265,9 +1280,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 364899,
-      "endMs": 369339,
+      "id": 86,
+      "startMs": 364780,
+      "endMs": 369400,
       "en": "to insulin, increasing your risk of metabolic diseases. Your heart keeps",
       "zh": "胰岛素的反应减弱，使代谢性疾病的风险增高。心脏继续",
       "note": "分词说明可能后果；风险升高不等于一定发生。",
@@ -1280,9 +1295,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 369339,
-      "endMs": 373379,
+      "id": 87,
+      "startMs": 369400,
+      "endMs": 373320,
       "en": "pounding, eager to supply your body with fuel, but your blood vessels aren't built",
       "zh": "怦怦跳，好像急着给身体输送燃料。但血管并不是为了",
       "note": "supply A with B 表给 A 提供 B；fuel 比喻身体活动所需的能量。",
@@ -1295,9 +1310,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 373379,
-      "endMs": 377259,
+      "id": 88,
+      "startMs": 373320,
+      "endMs": 377200,
       "en": "for this constant over-activation and get destroyed in the process, massively",
       "zh": "长期处于如此激活的状态而生，久而久之也可能受损，从而",
       "note": "原片 get destroyed 语气很重，这里说长期负担可能带来损害。",
@@ -1310,8 +1325,8 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 377259,
+      "id": 89,
+      "startMs": 377200,
       "endMs": 381340,
       "en": "increasing your risk of a heart attack or stroke. Your immune system gets",
       "zh": "增加心脏病发作或中风的风险。免疫系统也会",
@@ -1325,9 +1340,9 @@
       ]
     },
     {
-      "id": 89,
+      "id": 90,
       "startMs": 381340,
-      "endMs": 385259,
+      "endMs": 385260,
       "en": "weaker and stronger at the same time, in a way that causes maximum damage",
       "zh": "在有些方面反应变弱，在另一些方面又更活跃，两种变化都可能带来",
       "note": "并非免疫力这个单一指标同时升降，而是不同功能可能朝不同方向变化。",
@@ -1340,8 +1355,8 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 385259,
+      "id": 91,
+      "startMs": 385260,
       "endMs": 389060,
       "en": "to you. The parts that protect you from disease are suppressed because who",
       "zh": "伤害。有些保护人免受疾病影响的反应受到抑制。视频打了个比方：",
@@ -1355,9 +1370,9 @@
       ]
     },
     {
-      "id": 91,
+      "id": 92,
       "startMs": 389060,
-      "endMs": 392780,
+      "endMs": 392740,
       "en": "cares about a cold if you have to fight a tiger. This increases your",
       "zh": "眼前要是有老虎，哪还顾得上感冒？视频接着讲",
       "note": "和上一条 who 合起来是反问，用假想危险说明急性应急时的取舍。",
@@ -1370,12 +1385,12 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 392780,
-      "endMs": 397780,
+      "id": 93,
+      "startMs": 392740,
+      "endMs": 397840,
       "en": "risk of infections, cancer and autoimmune diseases. Meanwhile, cells that cause",
       "zh": "感染、癌症和自身免疫性疾病等风险。与此同时，参与",
-      "note": "原片把数类风险放在一起；证据和机制因疾病而异，不能说慢性压力会直接导致癌症。",
+      "note": "原片把数类风险放在一起；证据和机制因疾病而异，不能说慢性压力会直接导致癌症。 参考 https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
       "vocabs": [
         {
           "word": "autoimmune diseases",
@@ -1385,8 +1400,8 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 397780,
+      "id": 94,
+      "startMs": 397840,
       "endMs": 401700,
       "en": "inflammation for wound healing are massively boosted, inflaming your",
       "zh": "伤口愈合的炎症反应可能变得更活跃，影响身体",
@@ -1400,9 +1415,9 @@
       ]
     },
     {
-      "id": 94,
+      "id": 95,
       "startMs": 401700,
-      "endMs": 406900,
+      "endMs": 406920,
       "en": "tissue all over. Your brain gets rewired to serve stress. Perceiving an",
       "zh": "各处组织。大脑的工作模式也可能被改变，越来越偏向应对压力。它把眼下感知成",
       "note": "rewire 借电路改线描述功能变化，不是大脑真的装了电线。",
@@ -1415,9 +1430,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 406900,
-      "endMs": 410659,
+      "id": 96,
+      "startMs": 406920,
+      "endMs": 410640,
       "en": "ongoing critical emergency, it slows down calm reflection and thinking,",
       "zh": "一场持续的严重紧急状况，于是放慢冷静反思和分析，",
       "note": "ongoing 强调迟迟没有结束；这里是对警觉状态的比喻。",
@@ -1430,8 +1445,8 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 410659,
+      "id": 97,
+      "startMs": 411000,
       "endMs": 415060,
       "en": "instead favoring quick and rapid reactions. You literally get worse at",
       "zh": "更偏向快速反应。结果，你可能更难",
@@ -1445,7 +1460,7 @@
       ]
     },
     {
-      "id": 97,
+      "id": 98,
       "startMs": 415060,
       "endMs": 419500,
       "en": "thinking clearly and lose wisdom points. You're much more likely to make",
@@ -1460,7 +1475,7 @@
       ]
     },
     {
-      "id": 98,
+      "id": 99,
       "startMs": 419500,
       "endMs": 425060,
       "en": "bad, impulsive decisions like breaking up, eating junk food or using drugs. You",
@@ -1475,9 +1490,9 @@
       ]
     },
     {
-      "id": 99,
+      "id": 100,
       "startMs": 425060,
-      "endMs": 429659,
+      "endMs": 429580,
       "en": "become worse at solving your problems while creating new ones. Under chronic",
       "zh": "更难解决原本的问题，却又添了些新问题。在慢性",
       "note": "ones 代指 problems；while 把两种不利变化并列。",
@@ -1490,12 +1505,12 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 429659,
-      "endMs": 434579,
+      "id": 101,
+      "startMs": 429580,
+      "endMs": 434580,
       "en": "stress, you're simply a worse version of yourself. If this persists, your",
       "zh": "压力下，你可能没有平时那么能从容应对。如果这种状态持续，",
-      "note": "persist 表一直不退；原文的 worse version 是对状态的评价，不是对人的价值判断。",
+      "note": "persist 表一直不退；原文的 worse version 是对状态的评价，不是对人的价值判断。 出现压力反应不意味着一个人变差；长期影响生活时可寻求专业支持。参考 https://www.who.int/news-room/questions-and-answers/item/stress",
       "vocabs": [
         {
           "word": "If this persists",
@@ -1505,9 +1520,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 434579,
-      "endMs": 438780,
+      "id": 102,
+      "startMs": 434580,
+      "endMs": 438800,
       "en": "memory and cognitive abilities get worse as you slide into anxiety and",
       "zh": "记忆和认知能力也可能受到影响，焦虑或抑郁的风险可能上升。",
       "note": "包括记忆、注意和思考等方面；这里只谈可能变化，不是逐步走向某种诊断的必经路线。",
@@ -1520,9 +1535,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 438780,
-      "endMs": 442620,
+      "id": 103,
+      "startMs": 438800,
+      "endMs": 442580,
       "en": "depression. So your chances of getting out of a stressful situation in the",
       "zh": "所以在现代生活中，要摆脱让你有压力的处境，",
       "note": "get out of 比喻离开一种状态，不局限于离开某个地方。",
@@ -1535,9 +1550,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 442620,
-      "endMs": 446580,
+      "id": 104,
+      "startMs": 442580,
+      "endMs": 446640,
       "en": "modern world worsen the longer you're chronically stressed. A hellish,",
       "zh": "压力拖得越久，可能就越难。这是一个让人难熬的",
       "note": "the longer 表两个变化的联动；不是对每个人都成立的线性公式。",
@@ -1550,9 +1565,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 446580,
-      "endMs": 451340,
+      "id": 105,
+      "startMs": 447260,
+      "endMs": 451620,
       "en": "vicious circle. If you can't escape it, odds are that you may die earlier and",
       "zh": "恶性循环。视频提醒，如果一直无法摆脱，某些长期健康风险可能增大，包括",
       "note": "指一个问题加剧另一个，后者又反过来加剧前者；原片带有死亡警示而非个体预言。",
@@ -1565,9 +1580,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 451340,
-      "endMs": 457267,
+      "id": 106,
+      "startMs": 451620,
+      "endMs": 456780,
       "en": "suffer greatly along the way. How to use stress as intended.",
       "zh": "早逝风险，过程本身也可能相当痛苦。接下来：让压力发挥本来的作用。",
       "note": "标题把人体应急反应拟作有设计目的的系统；这是预告，未在此条给出建议。",
@@ -1580,9 +1595,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 457267,
-      "endMs": 462986,
+      "id": 107,
+      "startMs": 458020,
+      "endMs": 462900,
       "en": "Stress can be your friend. In measured doses, acute stress enables you to conquer",
       "zh": "压力也能成为你的帮手。适度的急性压力能帮你克服",
       "note": "dose 原指剂量；这里打比方说压力适量，不是用药建议。",
@@ -1595,9 +1610,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 462986,
-      "endMs": 466827,
+      "id": 108,
+      "startMs": 462900,
+      "endMs": 466880,
       "en": "mountains and push beyond your comfort zone, helps you to improve your skills",
       "zh": "艰难挑战、走出舒适区，还能帮你提高技能、",
       "note": "comfort zone 指让自己感到熟悉、有把握的范围。",
@@ -1610,9 +1625,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 466827,
-      "endMs": 471626,
+      "id": 109,
+      "startMs": 466880,
+      "endMs": 471620,
       "en": "and grow as a person, and it can make it feel amazing to perform at your very",
       "zh": "实现个人成长。它也可能让你在发挥出自己",
       "note": "as a person 说明成长的是经验、心态或能力，不是身高。",
@@ -1625,9 +1640,9 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 471626,
-      "endMs": 475966,
+      "id": 110,
+      "startMs": 471620,
+      "endMs": 475900,
       "en": "best. But to get the good without the bad, it's critical that you properly",
       "zh": "最佳水平时，感觉特别棒。但要想从中受益、又少受负面影响，关键在于让",
       "note": "good 和 bad 在这里是名词式用法；不是保证能消除所有坏处。",
@@ -1640,9 +1655,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 475966,
-      "endMs": 480867,
+      "id": 111,
+      "startMs": 475900,
+      "endMs": 480940,
       "en": "wind down your fight or flight response and relax. Listen to your body.",
       "zh": "自己的战斗或逃跑反应逐渐平息，好好放松。留意身体给你的信号。",
       "note": "wind down 强调从活跃或紧张状态一点点缓下来。",
@@ -1655,9 +1670,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 480867,
-      "endMs": 485646,
+      "id": 112,
+      "startMs": 481520,
+      "endMs": 485540,
       "en": "If you feel stressed, you are stressed full stop. There's no universal",
       "zh": "觉得有压力，那就是有压力。就这么简单。并不存在一条",
       "note": "full stop 是英式的“句号”，口语中表示到此为止，不必另加条件。",
@@ -1670,9 +1685,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 485646,
-      "endMs": 488526,
+      "id": 113,
+      "startMs": 485540,
+      "endMs": 488700,
       "en": "threshold you have to reach before you're allowed to do something about it.",
       "zh": "人人都得达到的门槛，过了它才有资格处理自己的压力。",
       "note": "universal 要和此条的 threshold 连读；说感受值得关注，不是在定义诊断标准。",
@@ -1685,9 +1700,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 488526,
-      "endMs": 493587,
+      "id": 114,
+      "startMs": 489100,
+      "endMs": 493540,
       "en": "Next, ask yourself, is your stress response productive in your situation",
       "zh": "接下来，问问自己：在眼下的处境中，这种压力反应有帮助吗？",
       "note": "productive 在此指能帮助应对，不等于要求人时刻保持高产。",
@@ -1700,9 +1715,9 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 493587,
-      "endMs": 498126,
+      "id": 115,
+      "startMs": 493820,
+      "endMs": 498240,
       "en": "and is there an end in sight? If you're studying for exams or moving house,",
       "zh": "事情看得到尽头吗？比如，你是不是正在备考或搬家？",
       "note": "in sight 字面是在视野中，实际指能预见何时结束。",
@@ -1715,9 +1730,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 498126,
-      "endMs": 502566,
+      "id": 116,
+      "startMs": 498600,
+      "endMs": 502560,
       "en": "stress is a superpower, helping you unlock your full potential. But your",
       "zh": "用旁白的话说，这种时候压力像一种超能力，能帮你发挥潜力。不过，",
       "note": "unlock 比喻打开原先受限的能力；超能力也是修辞，不是普遍效果。",
@@ -1730,9 +1745,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 502566,
-      "endMs": 505767,
+      "id": 117,
+      "startMs": 502560,
+      "endMs": 505680,
       "en": "health needs breaks from fight-or-flight mode, be it meeting",
       "zh": "身体也需要从战斗或逃跑状态中歇一歇，不管是去见",
       "note": "fight-or-flight 概括面对威胁时的一类应激反应。",
@@ -1745,9 +1760,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 505767,
-      "endMs": 510206,
+      "id": 118,
+      "startMs": 505680,
+      "endMs": 510220,
       "en": "friends, working out or going for a walk in nature. Relaxation is not being",
       "zh": "朋友、运动，还是在大自然里走走。放松可不是",
       "note": "go for a walk 指去走一走；这些是原片列出的不同放松示例。",
@@ -1760,9 +1775,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 510206,
-      "endMs": 515966,
+      "id": 119,
+      "startMs": 510220,
+      "endMs": 516020,
       "en": "lazy. This is serious self-care. If you relax actively and regularly, you'll keep",
       "zh": "偷懒。这是认真照顾自己。旁白说，如果经常主动安排放松，",
       "note": "serious 强调这不是无关紧要的事；self-care 是一般自我照顾。",
@@ -1775,9 +1790,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 515966,
-      "endMs": 519966,
+      "id": 120,
+      "startMs": 516020,
+      "endMs": 520000,
       "en": "stress from claiming a price on your body and mind and still be able to use",
       "zh": "就更可能减少压力对身心的消耗，同时还能利用",
       "note": "body and mind 强调整体负担；片中说法不是保证不会受到影响。",
@@ -1790,9 +1805,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 519966,
-      "endMs": 524446,
+      "id": 121,
+      "startMs": 520000,
+      "endMs": 524480,
       "en": "its power. If you can't do this at the moment, plan active relaxation time",
       "zh": "压力带来的动力。如果现在暂时做不到，旁白建议尽量早点安排",
       "note": "plan 作动词表示事先留出时间；并非要求放松时一定进行体育活动。",
@@ -1805,9 +1820,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 524446,
-      "endMs": 529327,
+      "id": 122,
+      "startMs": 524480,
+      "endMs": 529360,
       "en": "as soon as you can. Without this stressing you out, okay, but what if",
       "zh": "一段时间来歇一歇。当然，别让这件事反而给你添压力。好，那如果",
       "note": "stress someone out 口语指让某人感到压力。",
@@ -1820,9 +1835,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 529327,
-      "endMs": 534006,
+      "id": 123,
+      "startMs": 529360,
+      "endMs": 534140,
       "en": "you suffer from constant unhelpful stress? You can't control your body's",
       "zh": "让你难受的压力一直存在呢？身体的压力反应，你不能直接",
       "note": "unhelpful 表示在当前处境下无益，不能当作一个临床诊断名。",
@@ -1835,9 +1850,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 534006,
-      "endMs": 538006,
+      "id": 124,
+      "startMs": 534140,
+      "endMs": 538140,
       "en": "stress response, but you can influence it. As annoying as this is,",
       "zh": "控制，却可以影响。这话可能有点让人烦，但",
       "note": "句首形容词让步结构，意思接近 although this is annoying。",
@@ -1850,12 +1865,12 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 538006,
-      "endMs": 543166,
+      "id": 125,
+      "startMs": 538460,
+      "endMs": 543320,
       "en": "mindfulness, like meditation or yoga, is scientifically proven to take the edge",
       "zh": "像冥想或某些瑜伽练习这样的正念方法，研究表明可能让紧张的处境",
-      "note": "和下条的 off 连读。原片用语较肯定；可能有帮助不等于对每个人都有效。[世卫组织压力应对指南](https://www.who.int/publications/i/item/9789240003927)提供一般性参考。",
+      "note": "和下条的 off 连读。原片用语较肯定；可能有帮助不等于对每个人都有效。[世卫组织压力应对指南](https://www.who.int/publications/i/item/9789240003927)提供一般性参考。 正念可能帮助部分人，不能保证效果、替代专业治疗。参考 https://www.nccih.nih.gov/health/stress",
       "vocabs": [
         {
           "word": "take the edge",
@@ -1865,9 +1880,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 543166,
-      "endMs": 547407,
+      "id": 126,
+      "startMs": 543320,
+      "endMs": 547520,
       "en": "off stressful situations and to tell your brain that this email is not a",
       "zh": "没那么难熬，就像提醒大脑：这只是一封邮件，不是",
       "note": "tell 是拟人比喻，不是说大脑能听见一句实际指令。",
@@ -1880,9 +1895,9 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 547407,
-      "endMs": 551327,
+      "id": 127,
+      "startMs": 547520,
+      "endMs": 551360,
       "en": "deadly tiger. But the single most effective way to remove stress from",
       "zh": "一头会要你命的老虎。不过，按片中的观点，要减轻生活中的压力，最直接的做法是",
       "note": "single 加强最高级；这是旁白概括，现实中不存在人人通用的处理办法。",
@@ -1895,9 +1910,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 551327,
-      "endMs": 555886,
+      "id": 128,
+      "startMs": 551360,
+      "endMs": 555840,
       "en": "your life is to remove the stressor itself. Become your own personal",
       "zh": "减少压力源本身。你可以暂时充当自己的",
       "note": "stressor 是造成压力的因素；不同于作为反应的 stress。",
@@ -1910,9 +1925,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 555886,
-      "endMs": 559206,
+      "id": 129,
+      "startMs": 555840,
+      "endMs": 559220,
       "en": "assistant and assess where tiny bursts of stress are coming from",
       "zh": "助理，找找每天那些突然冒出来的小压力来自哪里。",
       "note": "burst 强调突然出现且持续不久。",
@@ -1925,9 +1940,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 559206,
-      "endMs": 563886,
+      "id": 130,
+      "startMs": 559220,
+      "endMs": 563920,
       "en": "during your day. Do you feel stressed when you doom scroll? Social media",
       "zh": "比如，一直刷负面消息的时候，你会觉得有压力吗？",
       "note": "也常写 doomscroll，指停不下来地刷令人沮丧或焦虑的内容。",
@@ -1940,9 +1955,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 563927,
-      "endMs": 568367,
+      "id": 131,
+      "startMs": 563920,
+      "endMs": 568340,
       "en": "doesn't show us what we want, but what makes us engage. And negative",
       "zh": "旁白认为，社交媒体展示的不一定是我们想看的，而是最能促使我们继续互动的内容。负面",
       "note": "engage 在平台语境可指点击、评论、停留等参与。",
@@ -1955,9 +1970,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 568367,
-      "endMs": 572967,
+      "id": 132,
+      "startMs": 568340,
+      "endMs": 572920,
       "en": "emotions make us engage the most. So simply getting rid of the apps or",
       "zh": "情绪尤其容易拉高互动。因此，光是删掉某些应用，或者",
       "note": "get rid of 是去掉某物；这里是片中建议，不是必须照做。",
@@ -1970,9 +1985,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 572967,
-      "endMs": 576807,
+      "id": 133,
+      "startMs": 572920,
+      "endMs": 576780,
       "en": "unfollowing stressful people can actually remove a lot of stress from",
       "zh": "取消关注那些让你紧张的人，就可能减少很多",
       "note": "unfollow 是社交平台用语；stressful 描述交流带来的体验，不等于给对方贴标签。",
@@ -1985,9 +2000,9 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 576807,
-      "endMs": 580527,
+      "id": 134,
+      "startMs": 576780,
+      "endMs": 580600,
       "en": "your life. Especially with the really big problems, removing the",
       "zh": "生活中的压力。尤其遇到特别棘手的大问题，片中认为减少",
       "note": "really 加强程度；问题越大不代表个人越能控制其成因。",
@@ -2000,9 +2015,9 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 580527,
-      "endMs": 584206,
+      "id": 135,
+      "startMs": 580600,
+      "endMs": 584100,
       "en": "stressor is extremely effective. If you live in a dangerous",
       "zh": "压力源会很有帮助。比如，如果所在社区不安全，",
       "note": "旁白引出环境因素；这不是说受影响的人能够仅靠自己改变环境。",
@@ -2015,9 +2030,9 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 584206,
-      "endMs": 587727,
+      "id": 136,
+      "startMs": 584100,
+      "endMs": 587680,
       "en": "neighborhood, move. If you're bullied at school, see if you can",
       "zh": "旁白举的办法是搬家；如果在学校被霸凌，则看看能不能",
       "note": "被动式把经历落在受影响的人身上；应对霸凌不能简单归为受害者的选择。",
@@ -2030,9 +2045,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 587727,
-      "endMs": 592047,
+      "id": 137,
+      "startMs": 587680,
+      "endMs": 592020,
       "en": "change your environment. While this is drastic advice and may not be",
       "zh": "改变所处的环境。这些是幅度很大的改变，未必",
       "note": "是原片举例，是否能做还取决于安全、资源和可获得的支持。",
@@ -2045,9 +2060,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 592047,
-      "endMs": 595567,
+      "id": 138,
+      "startMs": 592020,
+      "endMs": 595480,
       "en": "easy, it will have the biggest impact on your chronic stress levels.",
       "zh": "做得到；但按旁白的判断，如果能减少关键压力源，可能显著减轻长期压力。",
       "note": "chronic 指持续或反复发生，不只是一次紧张；片中结果并非对个人的承诺。",
@@ -2060,9 +2075,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 596022,
-      "endMs": 598982,
+      "id": 139,
+      "startMs": 596240,
+      "endMs": 598500,
       "en": "So think about what you can change in the midterm.",
       "zh": "所以，想想接下来一段时间里，有哪些事是你能改变的。",
       "note": "midterm 此处指介于眼下与长期之间的时间，不是期中考试。",
@@ -2075,9 +2090,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 598982,
-      "endMs": 602422,
+      "id": 140,
+      "startMs": 599160,
+      "endMs": 602400,
       "en": "Of course, there are situations where you can't just eliminate the stressor",
       "zh": "当然，有些情况下，你没法直接消除压力源，",
       "note": "stressor 指引起压力的因素，而不是压力反应本身。",
@@ -2090,9 +2105,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 602422,
-      "endMs": 604822,
+      "id": 141,
+      "startMs": 602400,
+      "endMs": 604200,
       "en": "or meditate the chronic stress away.",
       "zh": "也没法靠冥想让长期压力消失。",
       "note": "动词＋宾语＋away 表示通过某动作让某事物消失。",
@@ -2105,9 +2120,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 604822,
-      "endMs": 607381,
+      "id": 142,
+      "startMs": 604700,
+      "endMs": 607340,
       "en": "If your brain is stuck in stress mode for too long,",
       "zh": "如果大脑陷在压力状态里太久，",
       "note": "mode 在这里是比喻，指大脑应对压力的状态。",
@@ -2120,9 +2135,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 607381,
-      "endMs": 610022,
+      "id": 143,
+      "startMs": 607540,
+      "endMs": 609740,
       "en": "it will get worse and worse at solving problems.",
       "zh": "就会越来越难解决问题。",
       "note": "重复比较级表示情况持续恶化。",
@@ -2135,9 +2150,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 610022,
-      "endMs": 613061,
+      "id": 144,
+      "startMs": 609880,
+      "endMs": 612760,
       "en": "You may not be able to think clearly to get out of your situation.",
       "zh": "你可能没法理清思路，找到脱离困境的办法。",
       "note": "to get out of 说明清晰思考所要达成的目的。",
@@ -2150,9 +2165,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 613061,
-      "endMs": 617061,
+      "id": 145,
+      "startMs": 613320,
+      "endMs": 616580,
       "en": "In these cases, the most powerful move is to ask for help.",
       "zh": "在这种情况下，旁白认为最有用的一步是开口求助。",
       "note": "ask for 后接所请求的事物。",
@@ -2165,12 +2180,12 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 617061,
-      "endMs": 620342,
+      "id": 146,
+      "startMs": 617260,
+      "endMs": 619900,
       "en": "Open up to friends or family or get professional help.",
       "zh": "可以向亲友敞开心扉，也可以寻求专业帮助。",
-      "note": "open up to someone 指愿意说出自己的感受；原片在此提供一般性选择。",
+      "note": "open up to someone 指愿意说出自己的感受；原片在此提供一般性选择。 如果持续难以应对、影响日常生活，寻求可信赖的专业人员是合理选择。参考 https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet",
       "vocabs": [
         {
           "word": "Open up to",
@@ -2180,9 +2195,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 620342,
-      "endMs": 623861,
+      "id": 147,
+      "startMs": 620620,
+      "endMs": 623100,
       "en": "An extra pair of hands can make a huge difference.",
       "zh": "多一个人搭把手，就可能大不一样。",
       "note": "用 hands 借指能帮忙的人，非字面上多一双手。",
@@ -2195,9 +2210,9 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 623861,
-      "endMs": 626982,
+      "id": 148,
+      "startMs": 624040,
+      "endMs": 626840,
       "en": "In the end, life will throw stressors your way.",
       "zh": "说到底，生活总会给你带来压力源。",
       "note": "throw something someone's way 常比喻让某人碰上某事。",
@@ -2210,9 +2225,9 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 626982,
-      "endMs": 628421,
+      "id": 149,
+      "startMs": 627180,
+      "endMs": 628180,
       "en": "This is unavoidable.",
       "zh": "这是无法避免的。",
       "note": "un- 否定 avoidable，表示无论如何都会遇到。",
@@ -2225,9 +2240,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 628421,
-      "endMs": 632181,
+      "id": 150,
+      "startMs": 628680,
+      "endMs": 631780,
       "en": "And that's OK. Stress is your superpower.",
       "zh": "这也没关系。压力是你的超能力。",
       "note": "这里是对压力反应有时能帮助应对挑战的比喻，不是说压力总是有益。",
@@ -2240,9 +2255,9 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 632181,
-      "endMs": 635862,
+      "id": 151,
+      "startMs": 632380,
+      "endMs": 635960,
       "en": "Use it, but never forget to get to the other side of it.",
       "zh": "可以借它一把力，但别忘了，最后还得从压力里走出来。",
       "note": "把经历压力比作穿过一段路，强调不是一直维持高压。",
@@ -2255,9 +2270,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 637222,
-      "endMs": 640181,
+      "id": 152,
+      "startMs": 637000,
+      "endMs": 639760,
       "en": "That's why we created a health journal.",
       "zh": "这就是我们制作健康手账的原因。",
       "note": "that 回指前文的讨论；此处转入原视频商品介绍。",
@@ -2270,9 +2285,9 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 640181,
-      "endMs": 642421,
+      "id": 153,
+      "startMs": 640240,
+      "endMs": 642320,
       "en": "We've collected all the latest health science",
       "zh": "按广告里所说，我们汇集了当时最新的健康科学知识，",
       "note": "latest 是原广告播出时的说法，不代表目前最新或经过独立评估。",
@@ -2285,9 +2300,9 @@
       ]
     },
     {
-      "id": 153,
-      "startMs": 642421,
-      "endMs": 644502,
+      "id": 154,
+      "startMs": 642320,
+      "endMs": 644600,
       "en": "and designed a framework to help you figure out",
       "zh": "设计了一套方法，帮你弄清楚",
       "note": "framework 指可重复使用的一套组织方法。",
@@ -2300,9 +2315,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 644502,
-      "endMs": 647862,
+      "id": 155,
+      "startMs": 644600,
+      "endMs": 647560,
       "en": "what actually works for your life without pressure or guilt.",
       "zh": "什么真正适合你的生活，不必有压力，也不用自责。",
       "note": "without 后接名词，说明可免于某种感受。",
@@ -2315,9 +2330,9 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 647862,
-      "endMs": 652181,
+      "id": 156,
+      "startMs": 647680,
+      "endMs": 651800,
       "en": "If you want to reduce stress, start with the rest and mental health chapter.",
       "zh": "想减少压力，可以先看休息与心理健康那一章。",
       "note": "with 后接要优先接触的内容；这里转述手账的使用介绍。",
@@ -2330,9 +2345,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 652182,
-      "endMs": 655222,
+      "id": 157,
+      "startMs": 652320,
+      "endMs": 654860,
       "en": "Or dive into nutrition or physical fitness.",
       "zh": "也可以深入了解营养或身体锻炼。",
       "note": "dive into 在这里比喻集中学习。",
@@ -2345,9 +2360,9 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 655222,
-      "endMs": 657302,
+      "id": 158,
+      "startMs": 655420,
+      "endMs": 657140,
       "en": "Each chapter is packed with real science,",
       "zh": "按原视频介绍，每一章都收录了许多科学知识，",
       "note": "packed with 表示内容丰富，不只是物理上装满。",
@@ -2360,9 +2375,9 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 657302,
-      "endMs": 660502,
+      "id": 159,
+      "startMs": 657440,
+      "endMs": 660200,
       "en": "lots of examples and inspiration to get you started.",
       "zh": "还有大量例子和帮你起步的灵感。",
       "note": "get someone started 意为帮助某人开始。",
@@ -2375,9 +2390,9 @@
       ]
     },
     {
-      "id": 159,
-      "startMs": 660502,
-      "endMs": 663461,
+      "id": 160,
+      "startMs": 660740,
+      "endMs": 663140,
       "en": "But you can make it completely your own to fit your needs.",
       "zh": "不过你可以完全按自己的需要调整，把它变成自己的。",
       "note": "fit 在这里指满足需求，而非大小合适。",
@@ -2390,9 +2405,9 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 663461,
-      "endMs": 667222,
+      "id": 161,
+      "startMs": 663620,
+      "endMs": 666860,
       "en": "In the end, you'll have built a custom health mix that works for you.",
       "zh": "按广告的说法，到最后，你会配出一套适合自己的健康习惯。",
       "note": "work for 在这里指适用，而不是给某人工作。",
@@ -2405,9 +2420,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 667222,
-      "endMs": 670102,
+      "id": 162,
+      "startMs": 667380,
+      "endMs": 670000,
       "en": "We also made it as beautiful and fun as possible,",
       "zh": "我们也尽量把它做得漂亮又有趣，",
       "note": "as … as possible 表示在条件允许的范围内尽量做到。",
@@ -2420,9 +2435,9 @@
       ]
     },
     {
-      "id": 162,
-      "startMs": 670102,
-      "endMs": 672422,
+      "id": 163,
+      "startMs": 670320,
+      "endMs": 672580,
       "en": "as taking care of your health should always be.",
       "zh": "照顾自己的健康，本来就该是这样。",
       "note": "taking care of your health 是动名词短语，在分句中作主语。",
@@ -2435,9 +2450,9 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 673062,
-      "endMs": 674901,
+      "id": 164,
+      "startMs": 673320,
+      "endMs": 674580,
       "en": "And you're not doing this alone.",
       "zh": "而且，你不是一个人在做这件事。",
       "note": "alone 表示没有同行者或支持；这里是原广告的社群表述。",
@@ -2450,9 +2465,9 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 674901,
-      "endMs": 678022,
+      "id": 165,
+      "startMs": 675080,
+      "endMs": 677940,
       "en": "We'll check in from time to time and we'd love to hear from you,",
       "zh": "我们会不时问问近况，也很想听到你的消息。",
       "note": "check in 不只指登记入住；from time to time 表示偶尔。",
@@ -2465,12 +2480,12 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 678101,
-      "endMs": 682422,
-      "en": "share your progress and inspire other burbs on their health journey.",
+      "id": 166,
+      "startMs": 678200,
+      "endMs": 681920,
+      "en": "share your progress and inspire other birbs on their health journey.",
       "zh": "分享你的进展，也给同样在努力变健康的伙伴一些鼓励。",
-      "note": "progress 通常不可数；转写 burbs 在语境中疑为对粉丝的俏皮称呼，译文保留为“伙伴”。",
+      "note": "progress 通常不可数；birbs 是 Kurzgesagt 对粉丝的俏皮称呼，译为伙伴。",
       "vocabs": [
         {
           "word": "share your progress",
@@ -2480,9 +2495,9 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 682422,
-      "endMs": 684741,
+      "id": 167,
+      "startMs": 682560,
+      "endMs": 684520,
       "en": "After the gratitude journal and the habit journal,",
       "zh": "继感恩手账和习惯手账之后，",
       "note": "gratitude 是感激之情；此处指记录值得感激之事的手账。",
@@ -2495,9 +2510,9 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 684741,
-      "endMs": 688022,
+      "id": 168,
+      "startMs": 684880,
+      "endMs": 687560,
       "en": "this is the third part in our best selling journal series.",
       "zh": "这是我们这个畅销手账系列的第三本。",
       "note": "part 在这里是系列中的一册；“畅销”为原广告的描述。",
@@ -2510,9 +2525,9 @@
       ]
     },
     {
-      "id": 168,
-      "startMs": 688022,
-      "endMs": 689862,
+      "id": 169,
+      "startMs": 688200,
+      "endMs": 689700,
       "en": "To kickstart your health journey,",
       "zh": "为了帮你在养成健康习惯这件事上开个好头，",
       "note": "比喻推动某事开始；可作动词也可作名词。",
@@ -2525,9 +2540,9 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 689862,
-      "endMs": 693621,
+      "id": 170,
+      "startMs": 690060,
+      "endMs": 693180,
       "en": "we've also created some exclusive health club merch for you.",
       "zh": "我们还做了一些健康俱乐部的专属周边。",
       "note": "merch 是 merchandise 的口语缩略，指周边商品。",
@@ -2540,9 +2555,9 @@
       ]
     },
     {
-      "id": 170,
-      "startMs": 693621,
-      "endMs": 696982,
+      "id": 171,
+      "startMs": 693800,
+      "endMs": 696520,
       "en": "Wear them as companions to remind you of your goal.",
       "zh": "把它们戴在身上，像有个伙伴一样提醒你别忘了自己的目标。",
       "note": "remind someone of something 表示让某人想起某事。",
@@ -2555,9 +2570,9 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 696982,
-      "endMs": 699142,
+      "id": 172,
+      "startMs": 697080,
+      "endMs": 698780,
       "en": "Just give yourself one month.",
       "zh": "就给自己一个月。",
       "note": "give 在这里表示留出一段时间给自己。",
@@ -2570,9 +2585,9 @@
       ]
     },
     {
-      "id": 172,
-      "startMs": 699142,
-      "endMs": 700901,
+      "id": 173,
+      "startMs": 699260,
+      "endMs": 700920,
       "en": "Try it. See where it takes you.",
       "zh": "试一试，看看接下来会有什么收获。",
       "note": "take 用来比喻一次尝试将带来的结果；此处为原广告的收尾。",
