@@ -7,10 +7,10 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 4000,
+      "endMs": 3440,
       "en": "The problem with smoking is that it's kind of amazing.",
       "zh": "吸烟麻烦就麻烦在，它会让人觉得「还挺妙」。",
-      "note": "kind of 缓和语气；这是挑衅式开场，用来解释吸引力，不是赞成吸烟。",
+      "note": "kind of 缓和语气；这是挑衅式开场，用来解释吸引力，不是赞成吸烟。 全片旨在解释成瘾和长期危害，不鼓励开始吸烟；烟草无安全用量。参考 https://www.who.int/news-room/fact-sheets/detail/tobacco",
       "vocabs": [
         {
           "word": "kind of amazing",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 4000,
-      "endMs": 9000,
+      "startMs": 4260,
+      "endMs": 9020,
       "en": "This is an irresponsible thing to say, but if we're going to talk about it, we might as well do so honestly.",
       "zh": "这么说听起来不负责任，但既然要谈，不如就坦白地谈。",
       "note": "常表示既然事情已如此，就作出一种合情理的选择；do so 指谈论它。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 9000,
-      "endMs": 14000,
+      "startMs": 9980,
+      "endMs": 13660,
       "en": "Smoking creates a temporary problem and offers an instant solution.",
       "zh": "吸烟制造一个暂时的问题，又给出一个立刻见效的「解法」。",
       "note": "solution 在此带反讽，指依赖循环中的暂时缓解，不是健康问题的真正解决。",
@@ -51,11 +51,11 @@
     },
     {
       "id": 4,
-      "startMs": 14000,
-      "endMs": 19000,
+      "startMs": 14400,
+      "endMs": 19240,
       "en": "Once your brain is used to nicotine, for up to 72 hours you're itchy, nervous and stressed.",
       "zh": "一旦大脑习惯了尼古丁，停止接触后可能会感到坐立不安、紧张而有压力；旁白用长达 72 小时来形容这个阶段。",
-      "note": "be used to 表习惯，别与 used to do 混淆；时长按片中粗略说法，不是个体戒断时间表。",
+      "note": "be used to 表习惯，别与 used to do 混淆；时长按片中粗略说法，不是个体戒断时间表。 戒断可能持续更久，并且可反复出现；参考 https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/withdrawal-fact-sheet",
       "vocabs": [
         {
           "word": "is used to nicotine",
@@ -66,11 +66,11 @@
     },
     {
       "id": 5,
-      "startMs": 19000,
-      "endMs": 24000,
+      "startMs": 19900,
+      "endMs": 23360,
       "en": "But one drag and instantly you feel really good.",
       "zh": "但旁白形容，再接触尼古丁时，这种难受可能一下减轻，让人短暂觉得好受。",
-      "note": "用夸张的瞬时反差解释成瘾循环，并非向观众推荐具体行为。",
+      "note": "用夸张的瞬时反差解释成瘾循环，并非向观众推荐具体行为。 这通常是依赖和戒断缓解循环中的短暂感受。参考 https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/withdrawal-fact-sheet",
       "vocabs": [
         {
           "word": "instantly you feel really good",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 24000,
-      "endMs": 27000,
+      "startMs": 24280,
+      "endMs": 26380,
       "en": "But it's way more than just a physical addiction.",
       "zh": "可这又远不只是身体依赖。",
       "note": "way 用作口语加强词；这里把生理依赖与社交、习惯等其他因素区分开。",
@@ -96,11 +96,11 @@
     },
     {
       "id": 7,
-      "startMs": 27000,
-      "endMs": 32000,
+      "startMs": 27260,
+      "endMs": 32440,
       "en": "Smoking helps you focus at work and is an excuse to take regular breaks, which is good for you mentally.",
       "zh": "旁白说，有人觉得吸烟让工作时更专注，还把它当成定期休息的借口，而休息本身能让人喘口气。",
-      "note": "which 就近联系休息的作用；专注是影片描述的体验，不是把吸烟作为办公建议。",
+      "note": "which 就近联系休息的作用；专注是影片描述的体验，不是把吸烟作为办公建议。 吸烟不是安全的专注或压力管理方式；参考 https://www.who.int/news-room/fact-sheets/detail/tobacco",
       "vocabs": [
         {
           "word": "take regular breaks",
@@ -111,11 +111,11 @@
     },
     {
       "id": 8,
-      "startMs": 32000,
-      "endMs": 39000,
+      "startMs": 33020,
+      "endMs": 39140,
       "en": "It's a tool against boredom, it suppresses your appetite, it makes bad moments feel less bad and good moments better.",
       "zh": "在有些人的体验里，它像是解闷的工具，会压下食欲，也仿佛让难熬的时候没那么难熬、开心的时候更开心。",
-      "note": "against 有对抗之意；这段主观吸引力是为讲风险作铺垫，不是情绪或体重管理建议。",
+      "note": "against 有对抗之意；这段主观吸引力是为讲风险作铺垫，不是情绪或体重管理建议。 不建议以吸烟控制食欲或情绪。参考 https://www.who.int/news-room/fact-sheets/detail/tobacco",
       "vocabs": [
         {
           "word": "a tool against boredom",
@@ -126,8 +126,8 @@
     },
     {
       "id": 9,
-      "startMs": 39000,
-      "endMs": 44000,
+      "startMs": 39640,
+      "endMs": 44200,
       "en": "It's social, fun together and a good way to make friends as smokers always group up.",
       "zh": "对一些人来说，它也是社交活动：结伴觉得有趣，吸烟的人聚在一起时也可能交上朋友。",
       "note": "这是影片对一些社交感受的转述；always 在此不是普遍规律，也不代表需要靠吸烟结交朋友。",
@@ -141,8 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 44000,
-      "endMs": 50000,
+      "startMs": 44420,
+      "endMs": 50100,
       "en": "Your lips are one of the most sensitive parts of your body and putting something between them is deeply satisfying.",
       "zh": "嘴唇对触感很敏锐，而把东西含在两唇之间，也可能让人感到满足。",
       "note": "one of 后接复数；旁白用感官体验解释行为吸引力，并非证明每个人都会如此。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 50000,
-      "endMs": 53000,
+      "startMs": 50440,
+      "endMs": 52980,
       "en": "So now that we've given smoking an honest introduction,",
       "zh": "现在，既然我们已经把吸烟为什么会吸引人摊开来说……",
       "note": "now that 引出已经具备的背景，主句在下一条。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 53000,
-      "endMs": 61000,
+      "startMs": 53380,
+      "endMs": 60760,
       "en": "let's smoke a cigarette together to see why it makes you feel so good and what exactly happens inside your body when you do it.",
       "zh": "影片就用一场假想的吸烟体验，看看为什么会有那种感觉，身体里又发生了什么。",
       "note": "原片用「一起」模拟观察视角，是叙事引子而不是邀请观众照做。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 61000,
-      "endMs": 63000,
+      "startMs": 60840,
+      "endMs": 62480,
       "en": "The best worst thing.",
       "zh": "感觉最好，却可能最糟的事。",
       "note": "两个相反的最高级故意拼在一起，突出短暂奖励和长远危害的反差。",
@@ -201,8 +201,8 @@
     },
     {
       "id": 14,
-      "startMs": 63000,
-      "endMs": 68000,
+      "startMs": 63540,
+      "endMs": 68240,
       "en": "A cigarette is dried tobacco leaves mixed with chemicals that make it burn slowly,",
       "zh": "香烟由干燥的烟叶和其他物质制成。影片提到，有些成分能影响燃烧……",
       "note": "dried 是过去分词作形容词；这是产品组成的概述，不是制作方法。",
@@ -216,8 +216,8 @@
     },
     {
       "id": 15,
-      "startMs": 68000,
-      "endMs": 73000,
+      "startMs": 68540,
+      "endMs": 72980,
       "en": "helping you to absorb nicotine and flavours that make the smoke less harsh.",
       "zh": "也有些成分和尼古丁吸收、烟雾口感有关，让烟味没那么呛。",
       "note": "harsh 形容口感或刺激性；感觉较温和不能推出危害更低。",
@@ -231,8 +231,8 @@
     },
     {
       "id": 16,
-      "startMs": 73000,
-      "endMs": 75000,
+      "startMs": 73660,
+      "endMs": 74520,
       "en": "Let's light it.",
       "zh": "影片中的模拟场景，接下来进入点燃香烟这一幕。",
       "note": "原句是剧情中的模拟口吻；这里只作为下一幕，不把它转成现实动作建议。",
@@ -246,8 +246,8 @@
     },
     {
       "id": 17,
-      "startMs": 75000,
-      "endMs": 85000,
+      "startMs": 80920,
+      "endMs": 85120,
       "en": "Cigarette smoke is 95% gases like carbon dioxide and water vapour.",
       "zh": "按片中给出的划分，烟雾约有 95% 是二氧化碳、水蒸气等气体。",
       "note": "vapour 为英式拼法；比例是影片的烟雾构成近似，并不表示气体部分安全。",
@@ -261,8 +261,8 @@
     },
     {
       "id": 18,
-      "startMs": 85000,
-      "endMs": 93000,
+      "startMs": 85120,
+      "endMs": 92880,
       "en": "The remaining 5% are particles called tar and they contain the magic sauce, carbon or nitrogen compounds filled with nicotine.",
       "zh": "影片把其余约 5% 的颗粒物概括为焦油，并用戏谑口吻引出其中与尼古丁相关的成分。",
       "note": "remaining 指前述分类下的余量；magic sauce 是口语嘲讽，不意味着有益。",
@@ -276,8 +276,8 @@
     },
     {
       "id": 19,
-      "startMs": 93000,
-      "endMs": 100000,
+      "startMs": 93320,
+      "endMs": 100480,
       "en": "As you inhale, billions of particles interact with everything they pass through, getting stuck on your throat, tongue and trachea.",
       "zh": "烟雾进入时，大量颗粒会接触经过的表面，附着在咽喉、舌头和气管上。",
       "note": "分词短语补充颗粒经过后的结果；billions 是旁白用来凸显规模的量级。",
@@ -291,8 +291,8 @@
     },
     {
       "id": 20,
-      "startMs": 101000,
-      "endMs": 105000,
+      "startMs": 100700,
+      "endMs": 105100,
       "en": "Your lungs are like big inflatable sponges and have a filter and barrier.",
       "zh": "肺像能鼓起来的大海绵，还有帮忙过滤和阻挡异物的屏障。",
       "note": "比喻肺可以随呼吸扩张，不是说肺的组织和海绵相同。",
@@ -306,9 +306,9 @@
     },
     {
       "id": 21,
-      "startMs": 105000,
-      "endMs": 109000,
-      "en": "The cilia cells with hair like extensions covered by a layer of mucus.",
+      "startMs": 105540,
+      "endMs": 109020,
+      "en": "The cilia cells with hair-like extensions covered by a layer of mucus.",
       "zh": "这层防护有气道细胞表面像细毛的纤毛，上面覆盖着黏液。",
       "note": "原句压缩了细胞与纤毛的关系；纤毛是细胞表面的毛状突起，不是细胞本身。",
       "vocabs": [
@@ -321,8 +321,8 @@
     },
     {
       "id": 22,
-      "startMs": 109000,
-      "endMs": 114000,
+      "startMs": 109460,
+      "endMs": 113560,
       "en": "They trap dust or bacteria to be swept away in a sort of dance.",
       "zh": "灰尘或细菌会被黏在这里，再被像跳舞般摆动的纤毛带走。",
       "note": "不定式的被动形式；dance 比喻协调摆动，不是说灰尘自己在动。",
@@ -336,8 +336,8 @@
     },
     {
       "id": 23,
-      "startMs": 114000,
-      "endMs": 120000,
+      "startMs": 113560,
+      "endMs": 120580,
       "en": "Tar particles land in the mucus and turn into a sticky brown substance that stops the dance and paralyzes the cilia,",
       "zh": "焦油颗粒落进黏液，形成棕色、黏糊糊的东西，扰乱纤毛摆动，像是让它们停了舞。",
       "note": "a sort of dance 的比喻延续到这里；paralyzes 是旁白的强烈措辞。",
@@ -351,8 +351,8 @@
     },
     {
       "id": 24,
-      "startMs": 120000,
-      "endMs": 124000,
+      "startMs": 121000,
+      "endMs": 124140,
       "en": "allowing them to get deeper into your lungs to the alveoli.",
       "zh": "这样，颗粒就更容易深入肺部，抵达肺泡。",
       "note": "allowing them 的 them 指颗粒，而不是已经受影响的纤毛。",
@@ -366,8 +366,8 @@
     },
     {
       "id": 25,
-      "startMs": 124000,
-      "endMs": 128000,
+      "startMs": 124800,
+      "endMs": 128340,
       "en": "Alveoli are little air sacs and here's where your actual breathing happens.",
       "zh": "肺泡是很小的气囊，是肺内进行气体交换的地方。",
       "note": "alveoli 是复数；actual breathing 是旁白简写，此处重点是气体交换。",
@@ -381,8 +381,8 @@
     },
     {
       "id": 26,
-      "startMs": 128000,
-      "endMs": 135000,
+      "startMs": 128660,
+      "endMs": 134460,
       "en": "They have very thin walls so that oxygen can transfer to your blood and carbon dioxide can leave.",
       "zh": "气囊的壁很薄，氧气能进入血液，二氧化碳也能离开血液。",
       "note": "so that 引出薄壁结构支持的功能；leave 是与氧进入相对照的方向。",
@@ -396,8 +396,8 @@
     },
     {
       "id": 27,
-      "startMs": 135000,
-      "endMs": 137000,
+      "startMs": 135140,
+      "endMs": 136980,
       "en": "Now the magic is released.",
       "zh": "这时，旁白所说的「魔力」就登场了。",
       "note": "magic 是讽刺式外号，引出尼古丁的短期效应，不是在称赞它。",
@@ -411,8 +411,8 @@
     },
     {
       "id": 28,
-      "startMs": 137000,
-      "endMs": 144000,
+      "startMs": 137620,
+      "endMs": 144060,
       "en": "Nicotine passes through the thin walls and enters your bloodstream, reaching your brain so fast that it feels instant.",
       "zh": "尼古丁透过这些薄壁进入血液，很快抵达大脑，快得让人觉得几乎是瞬间。",
       "note": "feels 说主观体验；旁白未给出适用于所有人的精确耗时。",
@@ -426,8 +426,8 @@
     },
     {
       "id": 29,
-      "startMs": 144000,
-      "endMs": 147000,
+      "startMs": 145040,
+      "endMs": 146820,
       "en": "The positive effect arrives right away.",
       "zh": "那种被体验为正面的感受，仿佛马上就来了。",
       "note": "right away 表很快；positive 描述主观奖励，不等于有益健康。",
@@ -441,8 +441,8 @@
     },
     {
       "id": 30,
-      "startMs": 147000,
-      "endMs": 152000,
+      "startMs": 147900,
+      "endMs": 152140,
       "en": "If your brain had a control board, smoking would be like pressing all the buttons at once,",
       "zh": "如果大脑有块控制面板，吸烟就好比一下子把所有按钮都按了……",
       "note": "if 加 would 构成假设类比；不是说每个脑部过程都被同样启动。",
@@ -456,8 +456,8 @@
     },
     {
       "id": 31,
-      "startMs": 152000,
-      "endMs": 155000,
+      "startMs": 152420,
+      "endMs": 155620,
       "en": "releasing loads of transmitters and hormones that affect your whole body.",
       "zh": "让大量神经递质和激素参与反应，从而影响全身。",
       "note": "that 从句补充修饰前面的递质和激素；loads of 是口语强调，并无定量给药含义。",
@@ -471,8 +471,8 @@
     },
     {
       "id": 32,
-      "startMs": 155000,
-      "endMs": 160759,
+      "startMs": 156360,
+      "endMs": 160920,
       "en": "Epinephrine and cortisol make your heart beat faster and your body ready for action.",
       "zh": "肾上腺素和皮质醇让心跳加快，让身体做好行动准备。",
       "note": "make 后接宾语和不带 to 的动词；这是影片对身体反应的简化概括。",
@@ -486,8 +486,8 @@
     },
     {
       "id": 33,
-      "startMs": 161799,
-      "endMs": 167560,
+      "startMs": 162060,
+      "endMs": 167600,
       "en": "Dopamine makes you feel happy and relaxed and reduces your appetite. Beta endorphins reduce",
       "zh": "旁白说，多巴胺带来愉快和放松的感受，也会抑制食欲。β-内啡肽则能减轻……",
       "note": "feel 作系动词带形容词；主观感受不是健康益处，后半句接下一条。",
@@ -501,8 +501,8 @@
     },
     {
       "id": 34,
-      "startMs": 167560,
-      "endMs": 174199,
+      "startMs": 167600,
+      "endMs": 174300,
       "en": "pain and stress. Nicotine excites and calms you at the same time. You become more alert and able",
       "zh": "疼痛和压力。旁白形容，尼古丁既让人兴奋，也让人放松。你会感觉自己更警觉，也更能……",
       "note": "并列看似相反的主观感受，不能理解为每个人的体验都一样。",
@@ -516,8 +516,8 @@
     },
     {
       "id": 35,
-      "startMs": 174199,
-      "endMs": 179719,
+      "startMs": 174300,
+      "endMs": 180400,
       "en": "to focus, your nerves become more sensitive to pleasant sensations, then your whole body relaxes.",
       "zh": "集中注意力，也更容易感受到愉快的刺激，随后全身仿佛放松下来。",
       "note": "sensitive 后接 to 表对何种刺激更有反应；这段仍在描写影片中的感受。",
@@ -531,8 +531,8 @@
     },
     {
       "id": 36,
-      "startMs": 180439,
-      "endMs": 186119,
+      "startMs": 180400,
+      "endMs": 186220,
       "en": "Together, all of these effects just feel great. But your brain immediately tries to return to",
       "zh": "这些感受叠在一起，刚开始似乎很不错。但大脑立刻就试着回到……",
       "note": "return to 的对象在下一条；「想要回来」是对调节过程的拟人。",
@@ -546,8 +546,8 @@
     },
     {
       "id": 37,
-      "startMs": 186119,
-      "endMs": 190840,
+      "startMs": 186220,
+      "endMs": 190940,
       "en": "normal and pushes back against the effects of nicotine. Which is fine as long as you have",
       "zh": "原来的状态，抵消尼古丁带来的影响。当血液中还有……",
       "note": "push back 借物理用力比喻生理调节；不是身体有意作决定。",
@@ -561,8 +561,8 @@
     },
     {
       "id": 38,
-      "startMs": 190840,
-      "endMs": 196599,
+      "startMs": 190940,
+      "endMs": 196420,
       "en": "nicotine inside your blood, but once its effects wear off, your body is left overcompensating,",
       "zh": "尼古丁时，照旁白的比方，两股作用暂时并存。可等它的效应消退，身体的补偿反应还在，",
       "note": "wear off 常说效应过去；overcompensating 表调节一时超过所需。",
@@ -576,8 +576,8 @@
     },
     {
       "id": 39,
-      "startMs": 196599,
-      "endMs": 201799,
+      "startMs": 196780,
+      "endMs": 201900,
       "en": "creating a massive imbalance within itself. The more you smoke, the harder your body tries",
       "zh": "于是身体仿佛明显失去了平衡。吸得越多，身体在片中的比方里越努力……",
       "note": "massive 加强语气；下一句以 the 比较级结构写前后联动，不是精确剂量关系。",
@@ -591,8 +591,8 @@
     },
     {
       "id": 40,
-      "startMs": 201799,
-      "endMs": 207079,
+      "startMs": 201900,
+      "endMs": 207020,
       "en": "to push back, which is why nicotine is so addictive. You stop feeling like yourself without",
       "zh": "去抵消，这也是旁白解释尼古丁为何容易成瘾的方式。没有它，你就开始觉得……",
       "note": "feel like yourself 指感觉和自己的日常状态相仿，不是身份改变。",
@@ -606,8 +606,8 @@
     },
     {
       "id": 41,
-      "startMs": 207079,
-      "endMs": 211079,
+      "startMs": 207020,
+      "endMs": 211140,
       "en": "it. It's still great, but now you also need it just to feel normal.",
       "zh": "不太像平常的自己。那种短暂的感觉仍在，可按片中的描写，现在没它就很难觉得正常。",
       "note": "just to 突出目的发生变化；这一句描写依赖，不是推介使用。",
@@ -621,8 +621,8 @@
     },
     {
       "id": 42,
-      "startMs": 211799,
-      "endMs": 215399,
+      "startMs": 211960,
+      "endMs": 215480,
       "en": "If that was all smoking did, well that would be kind of okay.",
       "zh": "旁白转而打了个假设：要是吸烟只有这点影响，那倒还好说。",
       "note": "口语里可用 was 作假设；下一句会推翻「只有这些」的设想。",
@@ -636,8 +636,8 @@
     },
     {
       "id": 43,
-      "startMs": 220280,
-      "endMs": 223719,
+      "startMs": 220200,
+      "endMs": 223280,
       "en": "Nicotine comes with thousands of different chemical buddies.",
       "zh": "可尼古丁并不是单独出现的，烟雾还带来数千种化学物质。",
       "note": "come with 说明某物还伴随其他东西；数量沿用影片概括。",
@@ -651,8 +651,8 @@
     },
     {
       "id": 44,
-      "startMs": 223719,
-      "endMs": 229239,
+      "startMs": 223920,
+      "endMs": 229320,
       "en": "Cadmium, lead, arsenic and cyanide, hydrogen peroxide or nitrogen oxides cause damage",
       "zh": "镉、铅、砷、氰化物、过氧化氢和氮氧化物等，按片中说明都会在所到之处造成损伤。",
       "note": "damage 在这里通常是不可数名词；这里只转述片中举例，不给出接触或处理信息。",
@@ -666,8 +666,8 @@
     },
     {
       "id": 45,
-      "startMs": 229239,
-      "endMs": 234039,
+      "startMs": 229320,
+      "endMs": 234120,
       "en": "wherever they end up. Carbon monoxide reduces how much oxygen your blood can carry.",
       "zh": "无论到哪儿都可能造成损伤；一氧化碳还会降低血液携带氧气的能力。",
       "note": "嵌入式问句使用陈述语序；这里是对携氧能力的通俗解释。",
@@ -681,8 +681,8 @@
     },
     {
       "id": 46,
-      "startMs": 235000,
-      "endMs": 240440,
+      "startMs": 235180,
+      "endMs": 240260,
       "en": "In your lungs, your cilia cells struggle. It's hard to push mucus clogged up with tar,",
       "zh": "在肺和气道里，带纤毛的细胞难以维持清扫工作：沾了焦油的黏液很难推走，",
       "note": "影片的简化叫法；关键在于细胞表面的纤毛参与移动黏液。",
@@ -696,8 +696,8 @@
     },
     {
       "id": 47,
-      "startMs": 240440,
-      "endMs": 245880,
+      "startMs": 240260,
+      "endMs": 245980,
       "en": "and some of your cilia cells die. Your alveoli are super sensitive and can't handle this sort",
       "zh": "有些纤毛细胞还会死亡。肺泡非常敏感，也很难应付这种……",
       "note": "接上下一条的 of stress；handle 在这里是承受或处理，不是用手操作。",
@@ -711,8 +711,8 @@
     },
     {
       "id": 48,
-      "startMs": 245880,
-      "endMs": 251080,
+      "startMs": 245980,
+      "endMs": 251160,
       "en": "of stress. A few of your tiny air sacs pop like balloons, causing irreparable damage.",
       "zh": "压力。旁白把受损的小肺泡比作破掉的气球，说明这类损伤可能难以修复。",
       "note": "是肺泡受损的外观比喻，不表示实际过程等同气球爆裂。",
@@ -726,8 +726,8 @@
     },
     {
       "id": 49,
-      "startMs": 251719,
-      "endMs": 256360,
+      "startMs": 251940,
+      "endMs": 256500,
       "en": "Your body needs to get rid of all this tar immediately. Goblet cells pump out extra",
       "zh": "身体要尽快清理这些焦油，杯状细胞分泌更多……",
       "note": "get rid of 在此指去除；pump out 是形容大量分泌的口语比喻。",
@@ -741,8 +741,8 @@
     },
     {
       "id": 50,
-      "startMs": 256360,
-      "endMs": 260520,
+      "startMs": 256500,
+      "endMs": 260580,
       "en": "mucus to compensate, which makes breathing harder, so you start coughing to get the",
       "zh": "黏液作为补偿，反而让呼吸更费力，于是你开始咳嗽，想把……",
       "note": "which 引出前述黏液增多可能带来的后果；不是根据症状作诊断。",
@@ -756,8 +756,8 @@
     },
     {
       "id": 51,
-      "startMs": 260519,
-      "endMs": 266199,
+      "startMs": 260580,
+      "endMs": 266260,
       "en": "tar and mucus out. Your immune system activates and macrophages begin eating up tar particles.",
       "zh": "焦油和黏液排出去。免疫系统也被激活，巨噬细胞开始吞噬焦油颗粒。",
       "note": "这类免疫细胞可吞噬颗粒等；eating up 是影片的形象说法。",
@@ -771,8 +771,8 @@
     },
     {
       "id": 52,
-      "startMs": 267000,
-      "endMs": 271399,
+      "startMs": 267240,
+      "endMs": 271300,
       "en": "Smokers have way more of these clean-up cells here because their lungs are literally",
       "zh": "按影片的说法，吸烟者肺里这类「清洁细胞」更多，因为那里……",
       "note": "是对巨噬细胞作用的口语称呼，不是细胞的正式分类。",
@@ -786,8 +786,8 @@
     },
     {
       "id": 53,
-      "startMs": 271399,
-      "endMs": 276280,
+      "startMs": 271300,
+      "endMs": 275900,
       "en": "full of dirt. But the nicotine makes the macrophages sluggish and inefficient.",
       "zh": "聚积了更多颗粒和污染物。不过，视频说尼古丁会使巨噬细胞变得迟钝、低效。",
       "note": "sluggish 指反应慢，inefficient 指处理效率低；dirt 是对沉积颗粒的俗称。",
@@ -801,8 +801,8 @@
     },
     {
       "id": 54,
-      "startMs": 276280,
-      "endMs": 280439,
+      "startMs": 276440,
+      "endMs": 280560,
       "en": "Worse, they vomit chemicals that dissolve your lung tissue and cause tiny wounds that",
       "zh": "更糟的是，按旁白的夸张说法，这些细胞会「吐」出物质，损伤肺组织，留下细小创口，",
       "note": "vomit 是形容释放物质的拟人，不是细胞真的呕吐。",
@@ -816,8 +816,8 @@
     },
     {
       "id": 55,
-      "startMs": 280439,
-      "endMs": 285479,
+      "startMs": 280560,
+      "endMs": 285480,
       "en": "turn into scar tissue. Scars in your lungs are bad if you like breathing.",
       "zh": "这些地方之后可能形成瘢痕。旁白打趣说，要是你想好好呼吸，肺里有瘢痕可不是好事。",
       "note": "turn into 表形成或转变；后半句是影片的讽刺口吻，不是对个体病情下结论。",
@@ -831,8 +831,8 @@
     },
     {
       "id": 56,
-      "startMs": 286199,
-      "endMs": 293799,
+      "startMs": 289060,
+      "endMs": 293860,
       "en": "Nicotine raises your heart rate while ordering blood vessels all over your body to constrict.",
       "zh": "尼古丁还会使心率上升，并促使全身许多血管收缩。",
       "note": "ordering 是拟人；constrict 指血管口径收窄。",
@@ -846,8 +846,8 @@
     },
     {
       "id": 57,
-      "startMs": 294519,
-      "endMs": 300039,
+      "startMs": 294720,
+      "endMs": 300140,
       "en": "Meanwhile, toxic chemicals get stuck, causing countless tiny wounds all over your body that",
       "zh": "与此同时，按片中的简化说明，有害物质可能沉积并损伤血管，留下许多细小病损，",
       "note": "在此比喻物质沉积；many tiny wounds 是旁白用来呈现损伤的形象说法。",
@@ -861,8 +861,8 @@
     },
     {
       "id": 58,
-      "startMs": 300039,
-      "endMs": 305239,
+      "startMs": 300140,
+      "endMs": 305120,
       "en": "will turn into scars. Those scars leak proteins that create random blood clots,",
       "zh": "这些部位可能形成瘢痕，并与促使血块形成的反应有关，",
       "note": "random 在这里是叙事中的「出乎意料」；斑块、血管损伤与血栓形成过程不只由瘢痕直接产生。",
@@ -876,8 +876,8 @@
     },
     {
       "id": 59,
-      "startMs": 305239,
-      "endMs": 308240,
+      "startMs": 305460,
+      "endMs": 307340,
       "en": "making your blood vessels even narrower.",
       "zh": "结果让血管变得更窄。",
       "note": "分词短语说明接续的结果；even 修饰比较级 narrower。",
@@ -891,8 +891,8 @@
     },
     {
       "id": 60,
-      "startMs": 308240,
-      "endMs": 314240,
+      "startMs": 308340,
+      "endMs": 314300,
       "en": "Constricted and narrow vessels put a lot of stress on your heart muscle that has to work much harder to keep blood flowing.",
       "zh": "血管收窄会给心肌增加负担。为了维持血液流动，心脏就得更卖力。",
       "note": "keep 加宾语再加动名词，表示让某个过程持续。",
@@ -906,8 +906,8 @@
     },
     {
       "id": 61,
-      "startMs": 318000,
-      "endMs": 322080,
+      "startMs": 317840,
+      "endMs": 321900,
       "en": "Inside your skin, the chemicals trigger enzymes that break down collagen,",
       "zh": "在皮肤内部，这些化学物质会促使分解胶原蛋白的酶发挥作用。",
       "note": "break down 在这里是分解，不是设备发生故障。",
@@ -921,8 +921,8 @@
     },
     {
       "id": 62,
-      "startMs": 322080,
-      "endMs": 327120,
+      "startMs": 322340,
+      "endMs": 326720,
       "en": "the protein that makes your skin elastic and smooth. This creates folds and wrinkles.",
       "zh": "胶原蛋白是让皮肤保持弹性和平滑的蛋白质。影片指出，它的变化会让皱褶和皱纹更容易出现。",
       "note": "两个形容词作宾语补语，说明皮肤呈现的状态。",
@@ -936,8 +936,8 @@
     },
     {
       "id": 63,
-      "startMs": 327120,
-      "endMs": 330240,
+      "startMs": 327360,
+      "endMs": 330220,
       "en": "Your skin ages much quicker, and you look older sooner.",
       "zh": "皮肤可能老化得更快，也就更早显出老态。",
       "note": "much 用来加强比较级，不能替换成 very quicker。",
@@ -951,8 +951,8 @@
     },
     {
       "id": 64,
-      "startMs": 331039,
-      "endMs": 334240,
+      "startMs": 331220,
+      "endMs": 333920,
       "en": "But maybe the worst thing is what happens to your immune system.",
       "zh": "但最令人担心的，可能是它对免疫系统的影响。",
       "note": "what 引导名词性从句，整段作 is 后面的内容。",
@@ -966,8 +966,8 @@
     },
     {
       "id": 65,
-      "startMs": 334240,
-      "endMs": 337600,
+      "startMs": 334460,
+      "endMs": 337320,
       "en": "All over your body it reacts to tiny wounds and activates,",
       "zh": "按影片的简化描述，免疫系统会对身体各处的细微损伤作出反应，",
       "note": "react to 指因刺激而响应；tiny 形容损伤很小。",
@@ -981,8 +981,8 @@
     },
     {
       "id": 66,
-      "startMs": 337600,
-      "endMs": 341120,
+      "startMs": 337620,
+      "endMs": 341240,
       "en": "fighting an invisible enemy, damaging healthy cells in the process.",
       "zh": "对付看不见的威胁时，这个过程也可能损伤健康细胞。",
       "note": "常补充说明某个主要行为带来的伴随结果。",
@@ -996,8 +996,8 @@
     },
     {
       "id": 67,
-      "startMs": 341920,
-      "endMs": 345039,
+      "startMs": 342100,
+      "endMs": 345160,
       "en": "While at the same time, the nicotine makes it slow and sluggish.",
       "zh": "与此同时，尼古丁等因素却可能使某些免疫反应迟缓，",
       "note": "近义词并列，用来加强迟缓的画面感；不是所有免疫功能都一律减慢。",
@@ -1011,8 +1011,8 @@
     },
     {
       "id": 68,
-      "startMs": 345840,
-      "endMs": 350640,
+      "startMs": 345960,
+      "endMs": 350680,
       "en": "Worse at fighting actual diseases. We could go on like this, but this is getting old.",
       "zh": "让机体更难抵抗真正的疾病。还能继续列下去，不过影片想说的已经很清楚了。",
       "note": "getting old 可以字面指变老，也可指一件事重复太多而让人厌倦。",
@@ -1026,8 +1026,8 @@
     },
     {
       "id": 69,
-      "startMs": 351600,
-      "endMs": 355040,
+      "startMs": 351320,
+      "endMs": 354780,
       "en": "In a nutshell, every single one of your organs is highly stressed",
       "zh": "简单来说，影片要强调的是，吸烟会给全身多个器官增加负担，",
       "note": "把复杂信息压缩到一句话里；every single one 是原片的强调，不表示每个器官必然同等受损。",
@@ -1041,7 +1041,7 @@
     },
     {
       "id": 70,
-      "startMs": 355040,
+      "startMs": 354780,
       "endMs": 360320,
       "en": "and suffers some kind of permanent damage. Over time, fats get stuck in the scars inside",
       "zh": "也可能带来持久的损害。长此以往，脂质可能在血管受损处堆积。",
@@ -1057,7 +1057,7 @@
     {
       "id": 71,
       "startMs": 360320,
-      "endMs": 365200,
+      "endMs": 364720,
       "en": "blood vessels, which get narrower and narrower until they start to suffocate your organs.",
       "zh": "血管越来越窄，器官也可能得不到足够的血液供应。",
       "note": "「比较级加 and 再重复」强调程度持续变化；suffocate 在这里是供血不足的比喻。",
@@ -1071,8 +1071,8 @@
     },
     {
       "id": 72,
-      "startMs": 365200,
-      "endMs": 369280,
+      "startMs": 365360,
+      "endMs": 369040,
       "en": "Your overworked heart beats even harder to push blood through the extra resistance,",
       "zh": "心脏负担已经很重，还要更用力，才能推动血液克服这些阻力。",
       "note": "through 写通过的过程；resistance 在此为物理阻力，不是反对意见。",
@@ -1086,8 +1086,8 @@
     },
     {
       "id": 73,
-      "startMs": 369280,
-      "endMs": 374640,
+      "startMs": 369520,
+      "endMs": 374560,
       "en": "and your blood pressure rises. So hard that fluids seep out of blood vessels into your lungs,",
       "zh": "血压也会上升。影片还描述，某些严重情况下，液体可能从血管渗入肺部，",
       "note": "seep 强调渗出；不表示一般血压升高必然导致肺内积液。",
@@ -1101,8 +1101,8 @@
     },
     {
       "id": 74,
-      "startMs": 374640,
-      "endMs": 378719,
+      "startMs": 374860,
+      "endMs": 378760,
       "en": "which makes breathing even harder. The likelihood of a blood clot blocking",
       "zh": "让呼吸更困难。此外，血栓堵住",
       "note": "blocking 后接被堵住的部位；clot 是凝结的血块。",
@@ -1116,8 +1116,8 @@
     },
     {
       "id": 75,
-      "startMs": 378719,
-      "endMs": 382640,
+      "startMs": 378760,
+      "endMs": 382740,
       "en": "a critical passage in the body rises enormously, which can eventually cause a",
       "zh": "人体重要血管的风险也会增加，最终可能引发",
       "note": "主语是上条 The likelihood，不是 the body；原文换行跨开了主语和谓语。",
@@ -1131,11 +1131,11 @@
     },
     {
       "id": 76,
-      "startMs": 382640,
-      "endMs": 388320,
+      "startMs": 382740,
+      "endMs": 388340,
       "en": "heart attack or a stroke. Almost all smokers eventually get chronic obstructive pulmonary",
       "zh": "心脏病发作或中风。吸烟也显著增加慢性阻塞性肺疾病的风险，但并不意味着每个吸烟者都会患病。",
-      "note": "影片的 almost all 是过度概括：吸烟提高慢阻肺风险，但不表示几乎人人必然患病。",
+      "note": "影片的 almost all 是过度概括：吸烟提高慢阻肺风险，但不表示几乎人人必然患病。 吸烟显著增加 COPD 风险，但并非几乎所有吸烟者都会发展为确诊 COPD。参考 https://www.cdc.gov/tobacco/about/cigarettes-and-copd.html",
       "vocabs": [
         {
           "word": "heart attack or a stroke",
@@ -1146,8 +1146,8 @@
     },
     {
       "id": 77,
-      "startMs": 388320,
-      "endMs": 393200,
+      "startMs": 388340,
+      "endMs": 393180,
       "en": "disease. So many of your alveoli are irreversibly destroyed that you're always",
       "zh": "慢阻肺的某些患者可能有肺泡不可逆损伤，出现持续",
       "note": "irreversibly 描述该类组织损伤难以逆转，不表示每位患者都有同样程度的损伤。",
@@ -1161,11 +1161,11 @@
     },
     {
       "id": 78,
-      "startMs": 393200,
-      "endMs": 398480,
+      "startMs": 393180,
+      "endMs": 398200,
       "en": "short of breath, never able to breathe freely. Once you have it, it can only get worse,",
       "zh": "气短，呼吸不再像以前那样轻松。慢阻肺不能根治，但病程因人而异，并非得病后就只会越来越重。",
-      "note": "是描述呼吸感受的常用短语；原片把症状和病程说得过于统一，不能作为个人预后。",
+      "note": "是描述呼吸感受的常用短语；原片把症状和病程说得过于统一，不能作为个人预后。 戒烟和治疗可改善症状、减缓恶化；不可逆的肺泡损伤与症状能改善并不矛盾。参考 https://www.cdc.gov/tobacco/about/cigarettes-and-copd.html",
       "vocabs": [
         {
           "word": "short of breath",
@@ -1176,8 +1176,8 @@
     },
     {
       "id": 79,
-      "startMs": 398480,
-      "endMs": 401920,
+      "startMs": 398640,
+      "endMs": 401880,
       "en": "never better again. Finally, there's cancer.",
       "zh": "症状也有可能改善，不是「再也不会好转」。最后，还要说到癌症。",
       "note": "finally 这里用来引出最后一项风险；慢阻肺不能根治与症状可以改善并不矛盾。",
@@ -1191,8 +1191,8 @@
     },
     {
       "id": 80,
-      "startMs": 402719,
-      "endMs": 406719,
+      "startMs": 402620,
+      "endMs": 406780,
       "en": "You get a sort of double whammy. On the one hand, you flood your whole system and",
       "zh": "这就像是两重打击。一方面，按影片的说法，烟雾里的多种物质会进入全身，",
       "note": "whammy 是口语；a sort of 表这是近似比喻。",
@@ -1206,8 +1206,8 @@
     },
     {
       "id": 81,
-      "startMs": 406719,
-      "endMs": 410560,
+      "startMs": 406780,
+      "endMs": 410520,
       "en": "especially your lungs with at least 70 highly cancer-causing chemicals.",
       "zh": "肺更会受到直接影响。片中称，烟草烟雾至少含七十种致癌化学物质。",
       "note": "at least 给出下界；数值是片中叙述的统计口径。",
@@ -1221,8 +1221,8 @@
     },
     {
       "id": 82,
-      "startMs": 411120,
-      "endMs": 414400,
+      "startMs": 411400,
+      "endMs": 414460,
       "en": "And on the other hand, you paralyze the part of your immune system that",
       "zh": "另一方面，影片形容，免疫系统中一部分原本能",
       "note": "和上一条 On the one hand 对照；paralyze 是原片强调削弱的比喻。",
@@ -1236,8 +1236,8 @@
     },
     {
       "id": 83,
-      "startMs": 414400,
-      "endMs": 418719,
+      "startMs": 414460,
+      "endMs": 418720,
       "en": "kills and prevents cancer. This is why cancer is so likely in smokers.",
       "zh": "识别和清除异常细胞的功能也可能受削弱。这是影片用来解释吸烟增加患癌风险的因素之一。",
       "note": "so 加强程度；不能把较高风险理解成个体必然患癌。",
@@ -1251,8 +1251,8 @@
     },
     {
       "id": 84,
-      "startMs": 419359,
-      "endMs": 424560,
+      "startMs": 419620,
+      "endMs": 424680,
       "en": "Ultimately, smoking is uniquely dangerous among the things you are legally allowed to do.",
       "zh": "说到底，影片认为，在人们可合法做的事情里，吸烟是健康风险尤其高的一项。",
       "note": "uniquely 强调原片所作比较，并不是一套法律或风险排名。",
@@ -1266,11 +1266,11 @@
     },
     {
       "id": 85,
-      "startMs": 425599,
-      "endMs": 431039,
+      "startMs": 425380,
+      "endMs": 431200,
       "en": "The average smoker loses 10 years of life, which means that some lose like 5 years and",
       "zh": "按影片采用的群体估算，长期吸烟平均会损失大约十年寿命；原片还举例说，有的人可能少活约五年，",
-      "note": "是群体估算，不能理解为任何个人的寿命都一定减少十年。",
+      "note": "是群体估算，不能理解为任何个人的寿命都一定减少十年。 参考 https://www.cdc.gov/tobacco/about/benefits-of-quitting.html",
       "vocabs": [
         {
           "word": "loses 10 years of life",
@@ -1281,8 +1281,8 @@
     },
     {
       "id": 86,
-      "startMs": 431039,
-      "endMs": 436640,
+      "startMs": 431200,
+      "endMs": 436620,
       "en": "others more like 25. You don't know which one will be you. But it cuts into your health span",
       "zh": "也有人可能少活二十五年左右。这些数字并不能预知一个人的结局；影片还指出，吸烟也会缩短健康寿命，",
       "note": "health span 指处于较健康状态的寿命，不等于总寿命；数值只作群体差异的示例。",
@@ -1296,8 +1296,8 @@
     },
     {
       "id": 87,
-      "startMs": 436640,
-      "endMs": 440960,
+      "startMs": 436620,
+      "endMs": 441600,
       "en": "even more, making a much larger part of your life spent being chronically sick.",
       "zh": "让人在生命中更长的一段时间里可能受到慢性疾病困扰。",
       "note": "chronically 强调持续或反复；译文避免把群体估计变成个人的必然经历。",
@@ -1311,11 +1311,26 @@
     },
     {
       "id": 88,
-      "startMs": 443520,
-      "endMs": 446479,
-      "en": "So why don't smokers just, like, stop doing it?",
+      "startMs": 442120,
+      "endMs": 442700,
+      "en": "Oof!",
+      "zh": "唉！",
+      "note": "感叹词，表示沉重、无奈的反应，承接上面的健康风险。",
+      "vocabs": [
+        {
+          "word": "Oof!",
+          "meaning": "唉；哎呀",
+          "example": "Oof! That was a difficult day."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "startMs": 443660,
+      "endMs": 447000,
+      "en": "So why don't smokers not just, like, stop doing it?",
       "zh": "那为什么吸烟的人不能说停就停呢？",
-      "note": "stop doing 表不再继续；stop to do 则表示停下来做另一件事。",
+      "note": "stop doing 表不再继续；stop to do 则表示停下来做另一件事。 原片使用了口语双重否定，实际意图是问为什么不直接停止吸烟。",
       "vocabs": [
         {
           "word": "stop doing it",
@@ -1325,9 +1340,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 447439,
-      "endMs": 451919,
+      "id": 90,
+      "startMs": 447320,
+      "endMs": 451960,
       "en": "Smokers are often seen as unhinged or without discipline, which is unfair.",
       "zh": "有人把吸烟者说成「不理智」或缺乏自律，这并不公平。",
       "note": "被动结构转述社会评价，并不代表影片或译者认同。",
@@ -1340,9 +1355,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 452479,
-      "endMs": 456639,
+      "id": 91,
+      "startMs": 452720,
+      "endMs": 456640,
       "en": "Nicotine is one of the most physically and psychologically addictive substances known",
       "zh": "尼古丁在身体和心理两方面都很容易让人产生依赖，",
       "note": "两个副词修饰 addictive；依赖不是性格或道德缺陷。",
@@ -1355,9 +1370,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 456639,
-      "endMs": 461599,
+      "id": 92,
+      "startMs": 456640,
+      "endMs": 461620,
       "en": "to humanity. If you ever start using it, you'll likely struggle with it for the rest of your",
       "zh": "这是影片所强调的成瘾风险。一旦开始，有些人可能长期为摆脱依赖而挣扎，",
       "note": "it 指尼古丁依赖；likely 不是说每个人一辈子都无法摆脱。",
@@ -1370,12 +1385,12 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 461599,
-      "endMs": 464799,
+      "id": 93,
+      "startMs": 461620,
+      "endMs": 464880,
       "en": "life. The physical addiction lasts around 3 days.",
       "zh": "甚至很长一段时间。片中用大约三天来形容一段早期的生理戒断，并不是说三天就会结束，实际时长因人而异。",
-      "note": "around 表估计；physical addiction 在这里用来概括早期生理戒断感受，不是依赖必然经历的时程。",
+      "note": "around 表估计；physical addiction 在这里用来概括早期生理戒断感受，不是依赖必然经历的时程。 三天仅是影片概括的早期戒断；NCI 指戒断症状可能延续数周或更久。详见 https://www.cancer.gov/about-cancer/causes-prevention/risk/tobacco/withdrawal-fact-sheet",
       "vocabs": [
         {
           "word": "lasts around 3 days",
@@ -1385,9 +1400,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 465000,
-      "endMs": 469719,
+      "id": 94,
+      "startMs": 465260,
+      "endMs": 469340,
       "en": "But the psychological addiction is much harder to overcome, because you form strong habits",
       "zh": "不过，心理依赖往往更难摆脱，因为习惯已经扎得很深，",
       "note": "overcome 可用来描述逐渐摆脱一种依赖或克服障碍。",
@@ -1400,9 +1415,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 469719,
-      "endMs": 473960,
+      "id": 95,
+      "startMs": 469360,
+      "endMs": 473920,
       "en": "and it's connected to many social cues, like hanging out with friends or winding down from",
       "zh": "又会和很多社交线索连在一起，比如与朋友相聚，或者从",
       "note": "cue 指能触发某种反应的提示；不表示每个人的感受一样。",
@@ -1415,9 +1430,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 473960,
-      "endMs": 475160,
+      "id": 96,
+      "startMs": 473920,
+      "endMs": 474340,
       "en": "work.",
       "zh": "工作中抽身、放松下来。",
       "note": "与上一条的 winding down from 连读，指逐渐放松，离开工作的紧张状态。",
@@ -1430,9 +1445,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 475160,
-      "endMs": 480640,
+      "id": 97,
+      "startMs": 475140,
+      "endMs": 479940,
       "en": "The perverse thing is that almost everybody who starts smoking, starts smoking as a teenager.",
       "zh": "讽刺的是，按片中的概括，几乎每个开始吸烟的人，都是从青少年时期开始的。",
       "note": "as 在这里标出年龄阶段；“几乎每个”是影片的概括，不是对个人的推断。",
@@ -1445,9 +1460,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 480640,
-      "endMs": 484600,
+      "id": 98,
+      "startMs": 480300,
+      "endMs": 484540,
       "en": "The tobacco industry has to target vulnerable brains and get them hooked on the pleasurable",
       "zh": "旁白认为，烟草行业要维持下去，就得把容易受影响的年轻人当作目标，让他们对尼古丁带来的",
       "note": "hooked on 是口语；这里批评营销，不是在描述怎么实施。",
@@ -1460,9 +1475,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 484600,
-      "endMs": 487600,
+      "id": 99,
+      "startMs": 484540,
+      "endMs": 486920,
       "en": "effects of nicotine or it would go away.",
       "zh": "愉悦感形成依赖，不然这个行业就会消失。",
       "note": "此处不是某个人离开，而是旁白假设行业无法持续。",
@@ -1475,9 +1490,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 487600,
-      "endMs": 491640,
+      "id": 100,
+      "startMs": 487540,
+      "endMs": 491620,
       "en": "Today about a billion people will light a cigarette, which is a lot, but at least",
       "zh": "按影片当时的估计，一天大约有十亿人会点烟。虽然这很多，但至少",
       "note": "light 作动词指点燃；数字是原片估计，不是某一天的实时计数。",
@@ -1490,9 +1505,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 491640,
-      "endMs": 493879,
+      "id": 101,
+      "startMs": 491620,
+      "endMs": 493000,
       "en": "the trends are looking good.",
       "zh": "趋势看起来在好转。",
       "note": "looking 表目前看来如此，不等于结果已经确定；此处承接片中历史数据。",
@@ -1505,9 +1520,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 493879,
-      "endMs": 500399,
+      "id": 102,
+      "startMs": 493620,
+      "endMs": 499260,
       "en": "In 2000 34% of adults were smoking, in 2020 it was only 23%.",
       "zh": "按片中引用的数据，2000 年有 34% 的成年人吸烟；到了 2020 年，这个比例降到 23%。",
       "note": "与 in 2020 对照，标记比较的两个年份；不代表任何特定国家或个人。",
@@ -1520,12 +1535,12 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 500399,
-      "endMs": 505239,
+      "id": 103,
+      "startMs": 499900,
+      "endMs": 504180,
       "en": "Still in 2023 about 8 million people died from it.",
       "zh": "不过，按旁白所引估算，2023 年仍有大约八百万人因吸烟而死。",
-      "note": "still 强调即便长期趋势好转，问题仍存在；人数是片中引用的估计。",
+      "note": "still 强调即便长期趋势好转，问题仍存在；人数是片中引用的估计。 原片使用历史估计，WHO 最新概况见 https://www.who.int/news-room/fact-sheets/detail/tobacco",
       "vocabs": [
         {
           "word": "still in 2023",
@@ -1535,9 +1550,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 505239,
-      "endMs": 507280,
+      "id": 104,
+      "startMs": 505140,
+      "endMs": 506640,
       "en": "But it's not all doom and gloom.",
       "zh": "但也并非一片黯淡。",
       "note": "押韵习语，常用于语气里有转机的时候。",
@@ -1550,9 +1565,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 507280,
-      "endMs": 510920,
+      "id": 105,
+      "startMs": 507260,
+      "endMs": 510960,
       "en": "There are many successful strategies for quitting, we've put links to some in the",
       "zh": "有不少戒烟方法取得过成效。影片说，部分资源的链接放在了",
       "note": "for 后接动名词说明目的；此处只转述资源说明，不提供新的个人方案。",
@@ -1565,9 +1580,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 510920,
-      "endMs": 512579,
+      "id": 106,
+      "startMs": 510960,
+      "endMs": 511700,
       "en": "video description.",
       "zh": "视频简介里。",
       "note": "description 指视频随附的文字区域，不是口头旁白。",
@@ -1580,12 +1595,12 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 512579,
-      "endMs": 517579,
+      "id": 107,
+      "startMs": 512340,
+      "endMs": 516800,
       "en": "People who stop smoking by the age of 35 on average don't die earlier than non-smokers.",
       "zh": "旁白引用群体研究说，在三十五岁前后、最迟到这个年龄戒烟的人，平均寿命未显示比不吸烟者短。",
-      "note": "强调群体平均；年龄不是个人风险界线，也不是寿命保证。",
+      "note": "强调群体平均；年龄不是个人风险界线，也不是寿命保证。 无论年龄，戒烟都有益，参考 https://www.cdc.gov/tobacco/about/benefits-of-quitting.html",
       "vocabs": [
         {
           "word": "on average",
@@ -1595,9 +1610,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 517579,
-      "endMs": 521799,
+      "id": 108,
+      "startMs": 517480,
+      "endMs": 521000,
       "en": "If you're older than that, even quitting late can add years to your life.",
       "zh": "如果已经超过这个年龄，影片指出，后来再戒烟仍可能为人生多争取几年。",
       "note": "can 表可能；这里转述平均趋势，不预测某一个人的寿命。",
@@ -1610,9 +1625,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 521800,
-      "endMs": 526160,
+      "id": 109,
+      "startMs": 521680,
+      "endMs": 526200,
       "en": "It's a bit like with climate change, every bit counts, even if damage has already been",
       "zh": "这有点像气候变化：哪怕损害已经",
       "note": "count 在这里指有意义、有作用，不是数数。",
@@ -1625,9 +1640,9 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 526160,
-      "endMs": 527160,
+      "id": 110,
+      "startMs": 526200,
+      "endMs": 526500,
       "en": "done.",
       "zh": "发生，每一点改变仍然有意义。",
       "note": "承接上一条 has already been done；do damage 指造成损害。",
@@ -1640,9 +1655,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 527160,
-      "endMs": 530920,
+      "id": 111,
+      "startMs": 527260,
+      "endMs": 530420,
       "en": "We're not the morality or health police, you do you.",
       "zh": "我们又不是道德警察或健康警察。怎么做由你自己。",
       "note": "非正式口语，表示尊重对方选择；不是说风险并不存在。",
@@ -1655,9 +1670,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 530920,
-      "endMs": 535320,
+      "id": 112,
+      "startMs": 530880,
+      "endMs": 534760,
       "en": "But at least be aware what exactly you're doing and why you're doing it.",
       "zh": "但至少要清楚，你究竟在做什么，又为什么这样做。",
       "note": "aware 后可接间接问句；这里要求先弄清自己在做什么。",
@@ -1670,9 +1685,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 535320,
-      "endMs": 539859,
+      "id": 113,
+      "startMs": 535080,
+      "endMs": 539260,
       "en": "Most of you watching this don't smoke, so, well, just maybe never try it.",
       "zh": "看到这里的大多数观众并不吸烟。那就，呃，最好从来别试。",
       "note": "it 回指吸烟；just maybe 缓和表达方式，不是说尝试没有风险。",
@@ -1685,9 +1700,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 539859,
-      "endMs": 545680,
+      "id": 114,
+      "startMs": 539540,
+      "endMs": 544540,
       "en": "Smoking only really solves a temporary problem, but it creates loads of permanent ones.",
       "zh": "吸烟顶多暂时解决一个问题，反倒留下许多长期问题。",
       "note": "temporary 和后面的 permanent 对照；“永久”是旁白强化长期后果的说法。",
@@ -1700,9 +1715,9 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 546560,
-      "endMs": 549480,
+      "id": 115,
+      "startMs": 545220,
+      "endMs": 548740,
       "en": "Hmm, good thing I never started.",
       "zh": "嗯，幸好我从来没开始。",
       "note": "good thing 是 It's a good thing 的口语省略；承接上文吸烟话题。",
@@ -1715,9 +1730,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 549480,
-      "endMs": 552600,
+      "id": 116,
+      "startMs": 549400,
+      "endMs": 552340,
       "en": "But it's not like I never do things I know I shouldn't.",
       "zh": "但也不是说，我就从来不做明知不该做的事。",
       "note": "口语中常用来纠正对方可能得出的推断。",
@@ -1730,10 +1745,10 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 552600,
-      "endMs": 560120,
-      "en": "Like using sketchy free Wi-Fi or downloading files without double checking the source.",
+      "id": 117,
+      "startMs": 552340,
+      "endMs": 557980,
+      "en": "Like using sketchy free Wi-Fis or downloading files without double checking the source.",
       "zh": "比如连来路不明的免费 Wi-Fi，或没复核来源就下载文件。",
       "note": "double-check 作动词时常见连字符；本句是引出赞助例子的风险描述。",
       "vocabs": [
@@ -1745,9 +1760,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 560120,
-      "endMs": 564840,
+      "id": 118,
+      "startMs": 560040,
+      "endMs": 564120,
       "en": "We tried out NordVPN to relieve some of our existential dread.",
       "zh": "为了缓解一点这种焦虑，创作者说他们试用了 NordVPN。",
       "note": "此处是夸张转场，引出 2024 年原片的赞助口播。",
@@ -1760,10 +1775,10 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 564840,
-      "endMs": 570320,
-      "en": "Go to NordVPN.com/Kurzgesagt to make sure malicious websites are blocked, web",
+      "id": 119,
+      "startMs": 564320,
+      "endMs": 570340,
+      "en": "Go to NordVPN.com slash Kurzgesagt to make sure malicious websites are blocked, web",
       "zh": "原片当时给出了赞助页面，宣传可以拦截恶意网站，",
       "note": "malicious 指具有恶意目的；仅转述彼时的广告，不意味着可以拦住所有威胁。",
       "vocabs": [
@@ -1775,9 +1790,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 570320,
-      "endMs": 574120,
+      "id": 120,
+      "startMs": 570340,
+      "endMs": 573240,
       "en": "trackers stopped and pesky ads are hidden.",
       "zh": "阻止网页追踪器，并隐藏烦人的广告。",
       "note": "pesky 是轻松口语，形容让人烦；这里仍是广告功能说法。",
@@ -1790,24 +1805,24 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 574120,
-      "endMs": 579840,
-      "en": "NordVPN's threat protection scans files during downloads and removes malware and trackers",
+      "id": 121,
+      "startMs": 574160,
+      "endMs": 579860,
+      "en": "NordVPN's threat protection scan files during downloads and remove malware and trackers",
       "zh": "按当时的宣传，NordVPN 的威胁防护会在文件下载时扫描，并移除恶意软件和追踪器，",
       "note": "during 引出动作发生阶段；这是原片宣传，不作实际防护保证。",
       "vocabs": [
         {
-          "word": "scans files during downloads",
+          "word": "scan files during downloads",
           "meaning": "下载时扫描文件",
-          "example": "The historical advertisement claims the tool scans files during downloads."
+          "example": "The historical advertisement says the tools scan files during downloads."
         }
       ]
     },
     {
-      "id": 121,
-      "startMs": 579840,
-      "endMs": 584000,
+      "id": 122,
+      "startMs": 579860,
+      "endMs": 583640,
       "en": "automatically and they warn you of any apps that seem risky.",
       "zh": "据说这些步骤会自动完成，遇到看起来有风险的应用也会提醒你。",
       "note": "seem 表疑似，并非已经确认；属于片中当时的产品宣传。",
@@ -1820,9 +1835,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 584000,
-      "endMs": 586100,
+      "id": 123,
+      "startMs": 584060,
+      "endMs": 585080,
       "en": "I'm looking at you there.",
       "zh": "说的就是你。",
       "note": "带调侃地指向刚提到的对象，并非字面命令对方看过来。",
@@ -1835,9 +1850,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 586100,
-      "endMs": 589520,
+      "id": 124,
+      "startMs": 585080,
+      "endMs": 588920,
       "en": "On top, NordVPN offers many more features.",
       "zh": "而按当时的广告，NordVPN 还有很多其他功能。",
       "note": "many 加强比较级 more；不把这句话当作现行功能清单。",
@@ -1850,8 +1865,8 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 589520,
+      "id": 125,
+      "startMs": 589640,
       "endMs": 594080,
       "en": "Summer is travel season and NordVPN encrypts your connection when you connect to unknown",
       "zh": "夏天是旅行旺季。原片称，当你连上不熟悉的",
@@ -1865,9 +1880,9 @@
       ]
     },
     {
-      "id": 125,
+      "id": 126,
       "startMs": 594080,
-      "endMs": 597879,
+      "endMs": 597240,
       "en": "Wi-Fi stations in hotels, airports or cafes.",
       "zh": "酒店、机场或咖啡馆的 Wi-Fi 时，NordVPN 会给连接加密。",
       "note": "列举情境；本条只转述广告声称的场景及功能，不补充使用方法。",
@@ -1880,9 +1895,9 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 597879,
-      "endMs": 603560,
+      "id": 127,
+      "startMs": 597800,
+      "endMs": 603060,
       "en": "You can choose from over 6,000 fast servers in 111 countries around the world.",
       "zh": "广告当时宣传，服务有六千多台高速服务器可选，覆盖全球 111 个国家。",
       "note": "from 引出可选的一组事物；服务器数量和地区均属当时口径。",
@@ -1895,9 +1910,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 603560,
-      "endMs": 606520,
+      "id": 128,
+      "startMs": 603500,
+      "endMs": 606000,
       "en": "So you can also access your home content from abroad.",
       "zh": "原片还称，人在国外也可以访问家乡的内容。",
       "note": "abroad 作副词，不加冠词；这里不验证可用性，也不展开做法。",
@@ -1910,9 +1925,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 606520,
-      "endMs": 611120,
+      "id": 129,
+      "startMs": 606460,
+      "endMs": 611140,
       "en": "You can also book flights, hotels or rental cars more cheaply thanks to the price difference",
       "zh": "广告又说，利用不同国家的价格差异，机票、酒店或租车可能更便宜。",
       "note": "thanks to 引出原因；降低费用是原片广告主张，不是保证。",
@@ -1925,9 +1940,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 611120,
-      "endMs": 615479,
+      "id": 130,
+      "startMs": 611140,
+      "endMs": 615520,
       "en": "in different countries, regardless of whether you're surfing with a computer, tablet or",
       "zh": "原片称，这和你是用电脑还是平板，或是用",
       "note": "whether 从句列选项；设备清单延续到下一条。",
@@ -1940,9 +1955,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 615479,
-      "endMs": 616479,
+      "id": 131,
+      "startMs": 615520,
+      "endMs": 616080,
       "en": "smartphone.",
       "zh": "手机上网无关。",
       "note": "这里是上一条设备列举的最后一项。",
@@ -1955,9 +1970,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 616479,
-      "endMs": 623400,
+      "id": 132,
+      "startMs": 617020,
+      "endMs": 622380,
       "en": "NordVPN is compatible with all major platforms and can be used on 10 devices simultaneously.",
       "zh": "广告还称 NordVPN 兼容主要平台，当时可供十台设备同时使用。",
       "note": "simultaneously 指同一时间；规格是原片当时的宣传。",
@@ -1970,9 +1985,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 623400,
-      "endMs": 628659,
+      "id": 133,
+      "startMs": 622860,
+      "endMs": 628740,
       "en": "If you want to discover all the services NordVPN offers, go to NordVPN.com slash",
       "zh": "节目当时介绍，想了解 NordVPN 的各项服务，可以通过原片给出的活动页面，",
       "note": "all 强调范围；这条仅复述历史口播，不提供入口。",
@@ -1985,9 +2000,9 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 628659,
-      "endMs": 632879,
+      "id": 134,
+      "startMs": 628740,
+      "endMs": 632160,
       "en": "Kurzgesagt to get four months extra on a two-year plan.",
       "zh": "该广告宣传两年期方案额外送四个月。",
       "note": "extra 放在时间量词后，表示多出的时长；仅指当时宣传。",
@@ -2000,9 +2015,9 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 632879,
-      "endMs": 636719,
+      "id": 135,
+      "startMs": 632440,
+      "endMs": 636560,
       "en": "All risk-free with NordVPN's 30-day money-back guarantee.",
       "zh": "广告还以三十天退款保证作为卖点，并称无需担心风险。",
       "note": "复合定语里的 day 用单数；历史广告中的“无风险”和退款条件不作现行保证。",
@@ -2015,9 +2030,9 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 637058,
-      "endMs": 640058,
+      "id": 136,
+      "startMs": 637240,
+      "endMs": 639940,
       "en": "Habits can influence your life in a major way.",
       "zh": "习惯会深刻影响你的生活。",
       "note": "in a … way 表示事情发生的方式或程度；major 表示影响很大。",
@@ -2030,9 +2045,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 640058,
-      "endMs": 646058,
+      "id": 137,
+      "startMs": 640140,
+      "endMs": 646020,
       "en": "They're basically hardwired shortcuts your brain uses to save energy and make decisions faster.",
       "zh": "说白了，习惯就像大脑里默认走的捷径，既省精力，又能更快做决定。",
       "note": "hardwired 本指线路预先接好，这里比喻熟练后近乎自动的反应，不是说习惯永远改不了。",
@@ -2045,9 +2060,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 646058,
-      "endMs": 652058,
+      "id": 138,
+      "startMs": 646640,
+      "endMs": 651780,
       "en": "So why not use this shortcut method to influence your life in a positive way?",
       "zh": "那何不用这条捷径，给生活带来一点好的改变呢？",
       "note": "why not 加动词原形，常用来提出建议或引导思考。",
@@ -2060,9 +2075,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 652058,
-      "endMs": 656058,
+      "id": 139,
+      "startMs": 652280,
+      "endMs": 655740,
       "en": "We created this habit journal to help you do exactly that.",
       "zh": "我们做了这本《习惯手账》，就是为了帮你做到这一点。",
       "note": "exactly 强调完全对应，that 回指上文的积极改变。",
@@ -2075,9 +2090,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 656058,
-      "endMs": 663058,
+      "id": 140,
+      "startMs": 656320,
+      "endMs": 663060,
       "en": "It contains scientific explanations, tutorials and colorful illustrations to help you build the habits you want in your life.",
       "zh": "其中有科学解释、使用教程和彩色插图，帮助你培养想要养成的习惯。",
       "note": "build 与 habit 搭配，形象地表达习惯是一点一点建立起来的。",
@@ -2090,9 +2105,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 663058,
-      "endMs": 668058,
+      "id": 141,
+      "startMs": 663680,
+      "endMs": 667680,
       "en": "To be honest, we created it as much for ourselves as we did for you.",
       "zh": "说实话，这本手账既是做给你们的，也是做给我们自己的。",
       "note": "as much A as B 比较两个用意，意思是两边都同样重要。",
@@ -2105,9 +2120,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 668058,
-      "endMs": 673058,
+      "id": 142,
+      "startMs": 668320,
+      "endMs": 673380,
       "en": "We used it in our lives to help us implement habits like working out regularly, eating healthily,",
       "zh": "我们自己也用它培养一些习惯，比如定期锻炼、吃得更健康，",
       "note": "work out 这里指锻炼而不是解出答案；regularly 指有规律地做。",
@@ -2120,9 +2135,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 673058,
-      "endMs": 679058,
+      "id": 143,
+      "startMs": 673740,
+      "endMs": 679340,
       "en": "learning a language, reading more or simply actually doing our hobbies instead of browsing Reddit.",
       "zh": "学习一门语言、多读点书，或者干脆真的去做喜欢的事，不再只是刷 Reddit。",
       "note": "instead of 后接动名词。actually 强调不是光想着爱好，而是付诸行动。",
@@ -2135,9 +2150,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 679058,
-      "endMs": 685058,
+      "id": 144,
+      "startMs": 679820,
+      "endMs": 685220,
       "en": "And we also included a few tips on how to reroute habits you want to get rid of, like smoking.",
       "zh": "书里也有一些小提示，讲怎么改变你想摆脱的习惯，比如吸烟。",
       "note": "get rid of 可接不想保留的事物或习惯；reroute 将改变习惯比作改道。",
@@ -2150,9 +2165,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 685058,
-      "endMs": 687058,
+      "id": 145,
+      "startMs": 685580,
+      "endMs": 686940,
       "en": "Get it now from our shop.",
       "zh": "在我们的商店里就能买到。",
       "note": "from 引出来源。这是原片对产品的宣传，不是现在的购买建议。",
@@ -2165,9 +2180,9 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 687058,
-      "endMs": 692058,
+      "id": 146,
+      "startMs": 687280,
+      "endMs": 692020,
       "en": "Improve your life in a science-backed way and support everything we do on this channel.",
       "zh": "用有科学依据的方法改善自己的生活，同时支持我们制作这个频道的内容。",
       "note": "复合形容词由 science 和过去分词 backed 组成；在这里是原片对自家产品的介绍。",
@@ -2176,21 +2191,6 @@
           "word": "science-backed",
           "meaning": "有科学依据的",
           "example": "The article discusses science-backed ways to improve sleep."
-        }
-      ]
-    },
-    {
-      "id": 146,
-      "startMs": 693058,
-      "endMs": 694058,
-      "en": "Quack.",
-      "zh": "嘎。",
-      "note": "这是模仿鸭叫的拟声词，用来给结尾添一点幽默。",
-      "vocabs": [
-        {
-          "word": "Quack",
-          "meaning": "嘎；鸭叫",
-          "example": "The duck answered with a loud quack."
         }
       ]
     }
