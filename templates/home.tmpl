@@ -6,7 +6,26 @@
   <!-- SEO -->
   <meta name="google-site-verification" content="32TyHyUj8wxiSCUj2w7XBF0LM36RsXBBn2qRkP7Cib0" />
   <link rel="stylesheet" href="./journal.css?v=3">
+  <script>
+    if (location.hash.startsWith('#study=')) document.documentElement.classList.add('opening-study');
+  </script>
   <style>
+    .opening-study #homeView, .opening-study body > header {display:none!important}
+    #studyLoading, #mobilePlayback {display:none}
+    .opening-study #studyLoading {display:block;margin:auto;color:var(--muted)}
+    @media (max-width:800px) and (pointer:coarse) {
+      #studyView.active #mobilePlayback {
+        position:fixed;right:calc(20px + env(safe-area-inset-right));
+        bottom:calc(36px + env(safe-area-inset-bottom));z-index:30;
+        display:grid;place-items:center;width:56px;height:56px;border-radius:50%;
+        background:var(--primary);color:white;box-shadow:0 3px 12px #36201438;
+        touch-action:manipulation;
+      }
+      #mobilePlayback:disabled {opacity:.55}
+      #mobilePlayback:active {transform:scale(.95)}
+      #studyView .panel-body {padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+    }
+
     #stage.expanded {
       position:fixed; inset:0; z-index:9999; background:black; color:white;
       display:flex; flex-direction:column; --sub-base:clamp(20px,2vw,38px);
@@ -47,6 +66,7 @@
   </style>
 </head>
 <body>
+  <div id="studyLoading" role="status">正在加载精听课程…</div>
 
   <header>
     <button class="brand" onclick="if(studying)goHome();navigate('home')" aria-label="EVL 首页"><svg width="34" height="32" viewBox="0 0 34 32" fill="currentColor" aria-hidden="true"><path d="M1 3h7v26H1zM12 3l21 13-21 13v-8l9-5-9-5z"/></svg>EVL</button>
@@ -105,6 +125,11 @@
 
   <!-- 精学页 -->
   <div id="studyView" class="view">
+    <button id="mobilePlayback" type="button" disabled aria-label="播放视频">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M7 4v16l13-8z"/>
+      </svg>
+    </button>
     <div class="study-subbar">
       <strong>双语精学</strong>
       <select id="chapter" aria-label="练习单元"></select>
@@ -175,7 +200,7 @@
 
   <script type="application/json" id="courseInfo"><!-- INFO --></script>
   <script src="./learning.js?v=1"></script>
-  <script src="./courses.js?v=7"></script><script src="./import.js?v=6"></script>
+  <script src="./courses.js?v=7"></script><script src="./import.js?v=7"></script>
   <script>
     const el=id=>document.getElementById(id);
     let ytPlayer = null;
@@ -309,6 +334,18 @@
       syncAt(now);
     }
 
+    const playback = el('mobilePlayback');
+    function syncPlayback(state) {
+      const playing = state === 1;
+      playback.setAttribute('aria-label', playing ? '暂停视频' : '播放视频');
+      playback.querySelector('path').setAttribute('d', playing ? 'M5 4h5v16H5zM14 4h5v16h-5z' : 'M7 4v16l13-8z');
+    }
+    playback.onclick = () => {
+      if (!ready || !studying) return;
+      if (ytPlayer.getPlayerState() === 1) ytPlayer.pauseVideo();
+      else ytPlayer.playVideo();
+    };
+
     window.onYouTubeIframeAPIReady = function() {
       ytPlayer = new YT.Player('ytPlayer', {
         playerVars: {
@@ -318,11 +355,14 @@
         },
         events: {
           onStateChange: ({data}) => {
+            if (data !== 3) syncPlayback(data);
             if (data !== 1 && data !== 2) suspendCaptions();
           },
           onError: suspendCaptions,
           onReady: () => {
             ready = true;
+            playback.disabled = false;
+            syncPlayback(ytPlayer.getPlayerState());
             sendLatestSeek();
             setInterval(followPlayer, 80);
           }
@@ -379,7 +419,8 @@
       el('back').hidden = el('byline').hidden = !study;
     }
     function goHome() {
-      if (location.hash.startsWith('#study=')) history.replaceState(null,'',location.pathname+location.search);
+      const direct = location.hash.startsWith('#study=');
+      if (direct) history.replaceState(null,'',location.pathname+location.search);
       if(!studying){navigate('home');return}
       setHeader(false);
       suspendCaptions();
@@ -393,7 +434,8 @@
       window.speechSynthesis?.cancel();
       document.getElementById("studyView").classList.remove("active");
       document.getElementById("homeView").classList.add("active");
-      paintLibrary();
+      if (direct) navigate("library");
+      else paintLibrary();
     }
 
     function togglePanel(name, show) {
@@ -559,7 +601,8 @@ let activeId = 1, showZh = true, rightTab = 'explain';
     };
 
     if(memory.zh===false) el('toggleZhBtn').click();
-    renderStudy();initCourses();
+    renderStudy();
+    initCourses().finally(() => document.documentElement.classList.remove('opening-study'));
   </script>
 <script async src="https://www.youtube.com/iframe_api"></script></body>
 </html>

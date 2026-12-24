@@ -45,8 +45,16 @@ async function initCourses(){
  const ready=loadCatalog();
  try{for(const p of await records())addCourse(p)}catch(e){el('notice').textContent='本地课程库读取失败'}
  await ready;
- navigate(location.hash==="#library"?"library":"home");
  const params=new URLSearchParams(location.hash.slice(1));
+ const id=params.get('study');
+ if(id){
+   if(catalog.has(id)){
+     await studyCourse(catalog.get(id));
+     if(studying)return;
+   }else if(!el('notice').textContent) el('notice').textContent='未找到这门课程';
+   history.replaceState(null,'',location.pathname+location.search);
+ }
+ navigate(location.hash==="#library" || id ? "library":"home");
  const related=catalog.get(params.get('subject'));
  if(related?.subject){
    navigate('library');
@@ -55,6 +63,4 @@ async function initCourses(){
    el('subject').value=related.subject;
    renderHomeGrid(1);
  }
- const id=params.get('study');
- if(id && catalog.has(id)) studyCourse(catalog.get(id));
 }
