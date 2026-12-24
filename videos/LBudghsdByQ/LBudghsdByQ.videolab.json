@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 4000,
+      "endMs": 3680,
       "en": "Every two years, one million Japanese disappear.",
       "zh": "按影片当时的说法，日本人口平均每两年净减约 100 万。",
       "note": "every two years 表示间隔或统计周期；disappear 是旁白的夸张说法，指人口净减少，并非有人失踪。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 4000,
-      "endMs": 8000,
+      "startMs": 4400,
+      "endMs": 7380,
       "en": "China's population will halve by the end of the century.",
       "zh": "按片中采用的预测，到本世纪末，中国人口将减少一半。",
       "note": "by 指不迟于某个时点；will 在这里转述基于假设的人口预测，不是确定结果。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 8000,
-      "endMs": 11000,
+      "startMs": 8120,
+      "endMs": 10660,
       "en": "The median age in Italy has reached 48.",
       "zh": "在影片当时的统计口径下，意大利人口的年龄中位数已达到 48 岁。",
       "note": "median 指排序后处在中间位置的值，有别于算术平均数 mean。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 11000,
-      "endMs": 14000,
+      "startMs": 11220,
+      "endMs": 13680,
       "en": "All around the world, birth rates are crashing.",
       "zh": "放眼全球，出生率正在大幅下滑。",
       "note": "crash 在数据语境中可指骤降，语气比 fall 强；全球趋势不代表每个国家的变化相同。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 14000,
-      "endMs": 16000,
+      "startMs": 14300,
+      "endMs": 15880,
       "en": "Is humanity dying out?",
       "zh": "难道人类正在走向消亡？",
       "note": "die out 指某个群体、物种或习俗逐步消失；此处是设问，不是事实判断。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 16000,
-      "endMs": 19000,
+      "startMs": 16520,
+      "endMs": 18880,
       "en": "What's going on? And how bad is it?",
       "zh": "究竟是怎么回事？情况有多严重？",
       "note": "go on 在这个口语问句里指正在发生的事情，不是“继续往前走”。",
@@ -96,11 +96,11 @@
     },
     {
       "id": 7,
-      "startMs": 19000,
-      "endMs": 31000,
-      "en": "For hundreds of thousands of years, the human population barely grew at all,",
-      "zh": "几十万年间，人类总人口几乎没有增长，",
-      "note": "barely 已有“几乎没有”的意思，at all 进一步强调幅度很小。",
+      "startMs": 27220,
+      "endMs": 35360,
+      "en": "For hundreds of thousands of years, the human population barely grew at all, haunted by disease, famine and war, until the Industrial Revolution.",
+      "zh": "几十万年间，人类总人口几乎没有增长，疾病、饥荒和战争一直困扰着人类，直到工业革命。",
+      "note": "barely 已有“几乎没有”的意思，at all 进一步强调幅度很小。 until 标出叙述转折的时间边界，不是说之后这些问题全部消失。",
       "vocabs": [
         {
           "word": "barely grew at all",
@@ -111,26 +111,11 @@
     },
     {
       "id": 8,
-      "startMs": 31000,
-      "endMs": 35000,
-      "en": "haunted by disease, famine and war, until the Industrial Revolution.",
-      "zh": "疾病、饥荒和战争一直困扰着人类，直到工业革命。",
-      "note": "until 标出叙述转折的时间边界，不是说之后这些问题全部消失。",
-      "vocabs": [
-        {
-          "word": "until the Industrial Revolution",
-          "meaning": "直到工业革命",
-          "example": "The village remained small until the Industrial Revolution."
-        }
-      ]
-    },
-    {
-      "id": 9,
-      "startMs": 35000,
-      "endMs": 38000,
-      "en": "Exponential progress led to exponential growth,",
-      "zh": "旁白把随后的变化概括为：进步呈指数式加快，人口也随之呈指数式增长，",
-      "note": "lead to 后接结果；exponential 在严格数学中有特定意义，这里是对历史大趋势的简化。",
+      "startMs": 35940,
+      "endMs": 43840,
+      "en": "Exponential progress led to exponential growth, pushing our numbers to 6 billion in the year 1999, and 8 billion just 24 years later.",
+      "zh": "旁白把随后的变化概括为：进步呈指数式加快，人口也随之呈指数式增长，推动全球人口在 1999 年达到 60 亿，仅 24 年后，人口就达到了 80 亿。",
+      "note": "lead to 后接结果；exponential 在严格数学中有特定意义，这里是对历史大趋势的简化。 pushing 是分词，补充前一条增长的结果；our numbers 指世界人口。 just 加强时间之短；此处按原片 2023 年的叙述，并非当下人口统计。",
       "vocabs": [
         {
           "word": "led to exponential growth",
@@ -140,39 +125,9 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 38000,
-      "endMs": 41000,
-      "en": "pushing our numbers to 6 billion in the year 1999,",
-      "zh": "推动全球人口在 1999 年达到 60 亿，",
-      "note": "pushing 是分词，补充前一条增长的结果；our numbers 指世界人口。",
-      "vocabs": [
-        {
-          "word": "pushing our numbers to",
-          "meaning": "把我们的人数推到……",
-          "example": "The new members joined in June, pushing our numbers to two hundred."
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "startMs": 41000,
-      "endMs": 44000,
-      "en": "and 8 billion just 24 years later.",
-      "zh": "仅 24 年后，人口就达到了 80 亿。",
-      "note": "just 加强时间之短；此处按原片 2023 年的叙述，并非当下人口统计。",
-      "vocabs": [
-        {
-          "word": "just 24 years later",
-          "meaning": "仅仅 24 年后",
-          "example": "The building was still in use just 24 years later."
-        }
-      ]
-    },
-    {
-      "id": 12,
-      "startMs": 44000,
-      "endMs": 48000,
+      "id": 9,
+      "startMs": 44700,
+      "endMs": 48100,
       "en": "And our numbers will continue to rise for at least another 60 years.",
       "zh": "按影片当时采用的预测，全球人口还会继续增长至少 60 年。",
       "note": "at least 给出下限，another 从影片当时起算；人口见顶时间取决于预测情景。",
@@ -185,9 +140,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 48000,
-      "endMs": 50000,
+      "id": 10,
+      "startMs": 48500,
+      "endMs": 50180,
       "en": "But this growth obscures something.",
       "zh": "但这种总体增长，掩盖了另一个现象。",
       "note": "obscure 作动词意为让人难以看清；总量增长与一些地区出生变少可以同时存在。",
@@ -200,9 +155,9 @@
       ]
     },
     {
-      "id": 14,
-      "startMs": 50000,
-      "endMs": 53000,
+      "id": 11,
+      "startMs": 50820,
+      "endMs": 52760,
       "en": "People kind of stopped having babies.",
       "zh": "人们没以前那么爱生孩子了。",
       "note": "kind of 是口语缓和语，stopped 的说法刻意夸张；并非真的没人再生育。",
@@ -215,9 +170,9 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 53000,
-      "endMs": 57000,
+      "id": 12,
+      "startMs": 53620,
+      "endMs": 57260,
       "en": "For a stable population, every couple needs to have two children on average.",
       "zh": "简化来说，要让人口长期稳定，每对伴侣平均得有两个孩子。",
       "note": "on average 表平均，不是给每对伴侣的要求；低死亡率环境下，更替水平生育率通常约为每名女性 2.1 个孩子。",
@@ -230,9 +185,9 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 57000,
-      "endMs": 59000,
+      "id": 13,
+      "startMs": 57260,
+      "endMs": 59540,
       "en": "If the number is higher, it grows.",
       "zh": "生育水平高于这个数，人口就会增长。",
       "note": "higher 省略比较基准，回指前条的简化更替水平；按模型是长期趋势。",
@@ -245,9 +200,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 59000,
-      "endMs": 61000,
+      "id": 14,
+      "startMs": 59920,
+      "endMs": 61360,
       "en": "If lower, it shrinks.",
       "zh": "低于这个数，人口就会减少。",
       "note": "前面的 If lower 省去了 the number is；it 指人口，不是说生育率本身还会下降。",
@@ -260,9 +215,9 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 61000,
-      "endMs": 65000,
+      "id": 15,
+      "startMs": 61800,
+      "endMs": 64900,
       "en": "If it's well below, it shrinks a lot and quickly.",
       "zh": "如果远低于这个数，人口就会又快又多地减少。",
       "note": "well 在这里修饰 below，表示远低于某个基准；实际人口变化速度还受年龄结构、移民等影响。",
@@ -275,9 +230,9 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 65000,
-      "endMs": 69000,
+      "id": 16,
+      "startMs": 65660,
+      "endMs": 68780,
       "en": "Like in South Korea, one of the hottest exporters of pop culture.",
       "zh": "比如韩国，这个流行文化输出大国。",
       "note": "hottest 口语表示人气旺；exporter 这里说文化输出，不是只指实体货物出口。",
@@ -290,9 +245,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 69000,
-      "endMs": 74000,
+      "id": 17,
+      "startMs": 69360,
+      "endMs": 74480,
       "en": "Its fertility rate lay at 0.8 children per woman in 2022, the lowest in the world.",
       "zh": "2022 年，韩国总和生育率约为每名女性 0.8 个孩子，按影片当时的说法是全球最低。",
       "note": "per 表“每”；0.8 是 2022 年数值的四舍五入，群体指标并不是对个人情况的描述。",
@@ -305,9 +260,9 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 75000,
-      "endMs": 79000,
+      "id": 18,
+      "startMs": 75020,
+      "endMs": 79260,
       "en": "This means 100 South Koreans of childbearing age today will have 40 kids.",
       "zh": "按旁白的简化例子，当时每 100 名育龄韩国人，对应下一代约 40 个孩子。",
       "note": "of + 年龄或阶段描述可作后置定语；100 到 40 是模型示意，不是追踪 100 位实际个人得出的结果。",
@@ -320,9 +275,9 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 79000,
-      "endMs": 83000,
+      "id": 19,
+      "startMs": 79580,
+      "endMs": 82700,
       "en": "Who then will have 16 kids? Who then will have 6?",
       "zh": "再往下算，这 40 个孩子的一代只生 16 个；再下一代呢？只剩约 6 个。",
       "note": "who 承接上一代孩子；这是把同一比例反复套用的设问示例，不能当作逐代预测。",
@@ -335,12 +290,12 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 83000,
-      "endMs": 88000,
-      "en": "If nothing changes, then within 100 years, there will be 94% fewer young people,",
-      "zh": "如果现状不变，按视频的情景推算，一百年内，年轻人口将减少 94%，",
-      "note": "if 明确给出维持现状的假设；94% 比较的是片中年轻人口口径，不是总人口。",
+      "id": 20,
+      "startMs": 83120,
+      "endMs": 91440,
+      "en": "If nothing changes, then within 100 years, there will be 94% fewer young people, and South Korea will see a population implosion.",
+      "zh": "如果现状不变，按视频的情景推算，一百年内，年轻人口将减少 94%，韩国将出现人口急剧收缩。",
+      "note": "if 明确给出维持现状的假设；94% 比较的是片中年轻人口口径，不是总人口。 implosion 本指向内塌缩；这里与 population explosion 的快速增长相对。",
       "vocabs": [
         {
           "word": "If nothing changes",
@@ -350,24 +305,9 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 88000,
-      "endMs": 92000,
-      "en": "and South Korea will see a population implosion.",
-      "zh": "韩国将出现人口急剧收缩。",
-      "note": "implosion 本指向内塌缩；这里与 population explosion 的快速增长相对。",
-      "vocabs": [
-        {
-          "word": "a population implosion",
-          "meaning": "人口急剧萎缩",
-          "example": "The novel imagines a population implosion in the mountain towns."
-        }
-      ]
-    },
-    {
-      "id": 25,
-      "startMs": 92000,
-      "endMs": 94000,
+      "id": 21,
+      "startMs": 92180,
+      "endMs": 93940,
       "en": "That is, if things stay the same.",
       "zh": "前提是，情况保持不变。",
       "note": "重复 if 是再次强调模型前提，不是断言政策、行为和人口趋势都不会变。",
@@ -380,9 +320,9 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 94000,
-      "endMs": 97000,
+      "id": 22,
+      "startMs": 94620,
+      "endMs": 97180,
       "en": "We have yet to see if there's a bottom to fertility rates.",
       "zh": "生育率究竟会不会触底，现在还说不准。",
       "note": "have yet to 加动词表示尚未发生或尚不知道，给未来留出不确定性。",
@@ -395,12 +335,12 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 97000,
-      "endMs": 101000,
-      "en": "Although looking at the bigger picture and absolute numbers,",
-      "zh": "不过，如果把尺度放大、只看人口总量，",
-      "note": "bigger picture 指更广的比较背景；此处从年轻人口比例转到总体人数。",
+      "id": 23,
+      "startMs": 97920,
+      "endMs": 103280,
+      "en": "Although looking at the bigger picture and absolute numbers, this population will not shrink that much.",
+      "zh": "不过，如果把尺度放大、只看人口总量，按这套推算，人口总数不会缩得那么厉害。",
+      "note": "bigger picture 指更广的比较背景；此处从年轻人口比例转到总体人数。 that much 表示前文所暗示的幅度；这里区分人口总量与某个年龄段。",
       "vocabs": [
         {
           "word": "looking at the bigger picture",
@@ -410,24 +350,9 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 101000,
-      "endMs": 103000,
-      "en": "this population will not shrink that much.",
-      "zh": "按这套推算，人口总数不会缩得那么厉害。",
-      "note": "that much 表示前文所暗示的幅度；这里区分人口总量与某个年龄段。",
-      "vocabs": [
-        {
-          "word": "will not shrink that much",
-          "meaning": "不会缩减那么多",
-          "example": "The cloth will not shrink that much if it dries in the shade."
-        }
-      ]
-    },
-    {
-      "id": 29,
-      "startMs": 103000,
-      "endMs": 106000,
+      "id": 24,
+      "startMs": 103660,
+      "endMs": 105740,
       "en": "It simply returns to the level it once was.",
       "zh": "总人数只是回到过去曾有过的水平。",
       "note": "once 指曾经；相近的总人数不等于年龄结构也恢复成过去的样子。",
@@ -440,9 +365,9 @@
       ]
     },
     {
-      "id": 30,
-      "startMs": 106000,
-      "endMs": 109000,
+      "id": 25,
+      "startMs": 106380,
+      "endMs": 109100,
       "en": "In 1950, there were 20 million South Koreans.",
       "zh": "1950 年，韩国约有两千万人。",
       "note": "是影片引用的历史时点，不能和下句的 2100 年预测混为一谈。",
@@ -455,9 +380,9 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 109000,
-      "endMs": 115000,
+      "id": 26,
+      "startMs": 109540,
+      "endMs": 115080,
       "en": "In 2023, there are 52 million, and by 2100, there will be 24 million again.",
       "zh": "视频里引用的 2023 年人口是五千二百万；按照这套推算，到 2100 年则会回落到两千四百万。",
       "note": "by 表截至未来时点；2023 年是历史截面，2100 年是情景数字。",
@@ -470,9 +395,9 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 115000,
-      "endMs": 118000,
+      "id": 27,
+      "startMs": 115420,
+      "endMs": 118400,
       "en": "But the issue is not that there will be fewer South Koreans.",
       "zh": "但问题不在于韩国人会变少。",
       "note": "fewer 修饰可数的人口个体；句子将关注点转向人口结构。",
@@ -485,9 +410,9 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 118000,
-      "endMs": 121000,
+      "id": 28,
+      "startMs": 118880,
+      "endMs": 120980,
       "en": "The issue is the composition of the population.",
       "zh": "关键在于人口结构。",
       "note": "composition 指各部分构成；这里主要是不同年龄群体的分布。",
@@ -500,9 +425,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 121000,
-      "endMs": 124000,
+      "id": 29,
+      "startMs": 121760,
+      "endMs": 124380,
       "en": "In 1950, the median age was 18.",
       "zh": "1950 年，年龄中位数是 18 岁。",
       "note": "按年龄排序后中间位置对应的年龄，不是把每个人的年龄加总后求平均。",
@@ -515,9 +440,9 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 124000,
-      "endMs": 127000,
+      "id": 30,
+      "startMs": 124860,
+      "endMs": 126780,
       "en": "In 2023, it's 45.",
       "zh": "按 2023 年的视频所引数据，当时已是 45 岁。",
       "note": "这是影片的当年数据时点，不等同最新年龄中位数。",
@@ -530,9 +455,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 127000,
-      "endMs": 130000,
+      "id": 31,
+      "startMs": 127400,
+      "endMs": 129820,
       "en": "In 2100, it will be 59.",
       "zh": "按片中的 2100 年情景，这个数字将达到 59 岁。",
       "note": "it 回指年龄中位数；will 的肯定语气在这里仍受模型假设限制。",
@@ -545,9 +470,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 130000,
-      "endMs": 132000,
+      "id": 32,
+      "startMs": 130460,
+      "endMs": 131760,
       "en": "A country of seniors.",
       "zh": "用旁白强调的说法，那将是一个高度老龄化的国家。",
       "note": "是压缩式短句和修辞，不能按字面理解为全体都是老年人。",
@@ -560,9 +485,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 132000,
-      "endMs": 135000,
+      "id": 33,
+      "startMs": 132700,
+      "endMs": 134880,
       "en": "And South Korea is far from alone.",
       "zh": "而韩国远非唯一一个。",
       "note": "far from 加强否定；alone 在这里是唯一处在这类情境中，不是地理上孤立。",
@@ -575,12 +500,12 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 135000,
-      "endMs": 138000,
-      "en": "China may be seeing the steepest population reversal in history,",
-      "zh": "旁白说，中国可能正面临历史上幅度最为剧烈的人口趋势逆转。",
-      "note": "steepest 形容变化的斜率和速度；may 和影片的判断不能当成已定的历史排名。",
+      "id": 34,
+      "startMs": 135560,
+      "endMs": 140120,
+      "en": "China may be seeing the steepest population reversal in history, unstoppable at this point.",
+      "zh": "旁白说，中国可能正面临历史上幅度最为剧烈的人口趋势逆转。旁白用很强的措辞说，这个势头「到了这一步已难以阻止」。",
+      "note": "steepest 形容变化的斜率和速度；may 和影片的判断不能当成已定的历史排名。 unstoppable 是旁白的强调，并非确定预言；趋势仍会受未来行为与政策等因素影响。",
       "vocabs": [
         {
           "word": "the steepest population reversal",
@@ -590,27 +515,12 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 138000,
-      "endMs": 140000,
-      "en": "unstoppable at this point.",
-      "zh": "旁白用很强的措辞说，这个势头「到了这一步已难以阻止」。",
-      "note": "unstoppable 是旁白的强调，并非确定预言；趋势仍会受未来行为与政策等因素影响。",
-      "vocabs": [
-        {
-          "word": "unstoppable at this point",
-          "meaning": "到这一阶段已无法阻止",
-          "example": "The narrator described the fictional storm as unstoppable at this point."
-        }
-      ]
-    },
-    {
-      "id": 41,
-      "startMs": 140000,
-      "endMs": 143000,
-      "en": "Rapid industrialization, urbanization, and rising incomes",
-      "zh": "在旁白的概括里，快速工业化、城市化和收入上升，",
-      "note": "rapid 指变化快；本条名词列举在下一条作 meant 的主语。",
+      "id": 35,
+      "startMs": 140800,
+      "endMs": 146600,
+      "en": "Rapid industrialization, urbanization, and rising incomes meant that the Chinese started to prefer smaller families.",
+      "zh": "在旁白的概括里，快速工业化、城市化和收入上升，与中国人逐渐偏向较小的家庭相关。",
+      "note": "rapid 指变化快；本条名词列举在下一条作 meant 的主语。 prefer 表群体趋势，不代表人人的偏好相同；因果是视频的概括。",
       "vocabs": [
         {
           "word": "Rapid industrialization",
@@ -620,27 +530,12 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 143000,
-      "endMs": 146000,
-      "en": "meant that the Chinese started to prefer smaller families.",
-      "zh": "与中国人逐渐偏向较小的家庭相关。",
-      "note": "prefer 表群体趋势，不代表人人的偏好相同；因果是视频的概括。",
-      "vocabs": [
-        {
-          "word": "prefer smaller families",
-          "meaning": "更喜欢规模较小的家庭",
-          "example": "The survey asked whether residents prefer smaller families."
-        }
-      ]
-    },
-    {
-      "id": 43,
-      "startMs": 146000,
-      "endMs": 149000,
-      "en": "That, plus the introduction of the one-child policy,",
-      "zh": "旁白又把这一变化与独生子女政策的实施放在一起，",
-      "note": "introduction 表开始实施，而不是给人介绍；这里在回顾历史。",
+      "id": 36,
+      "startMs": 147260,
+      "endMs": 155280,
+      "en": "That, plus the introduction of the one-child policy, which aimed to slow population growth, means that China has had a low fertility rate for decades.",
+      "zh": "旁白又把这一变化与独生子女政策的实施放在一起，这项政策本来旨在减缓人口增长；按影片的说法，这些因素叠加，让中国生育率长期处于较低水平。",
+      "note": "introduction 表开始实施，而不是给人介绍；这里在回顾历史。 aimed to 说的是政策目的，并不等于凭这一项就能完整解释结果。 fertility rate 在这里指人口统计指标，不是医学上的个体生育能力；说法以 2023 年视频的论述为准。",
       "vocabs": [
         {
           "word": "the introduction of the one-child policy",
@@ -650,39 +545,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 149000,
-      "endMs": 152000,
-      "en": "which aimed to slow population growth,",
-      "zh": "这项政策本来旨在减缓人口增长；按影片的说法，这些因素叠加，",
-      "note": "aimed to 说的是政策目的，并不等于凭这一项就能完整解释结果。",
-      "vocabs": [
-        {
-          "word": "aimed to slow population growth",
-          "meaning": "旨在放缓人口增长",
-          "example": "The historical program aimed to slow population growth."
-        }
-      ]
-    },
-    {
-      "id": 45,
-      "startMs": 152000,
-      "endMs": 155000,
-      "en": "means that China has had a low fertility rate for decades.",
-      "zh": "让中国生育率长期处于较低水平。",
-      "note": "fertility rate 在这里指人口统计指标，不是医学上的个体生育能力；说法以 2023 年视频的论述为准。",
-      "vocabs": [
-        {
-          "word": "a low fertility rate",
-          "meaning": "较低的生育率",
-          "example": "The report distinguishes a low fertility rate from a declining total population."
-        }
-      ]
-    },
-    {
-      "id": 46,
-      "startMs": 155000,
-      "endMs": 164000,
+      "id": 37,
+      "startMs": 155960,
+      "endMs": 163640,
       "en": "With a fertility rate of 1.16 births per woman, within four generations, 100 young Chinese will turn into 20.",
       "zh": "按影片用每名女性平均生育一点一六个孩子作的简化推算，四代之后，一百名中国年轻人对应的后代规模会缩到约二十人。",
       "note": "这是原片固定生育水平的情景，不是中国人口的最新预测。",
@@ -695,9 +560,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 164000,
-      "endMs": 170000,
+      "id": 38,
+      "startMs": 164260,
+      "endMs": 169600,
       "en": "China's fertility rates are now one of the lowest in East Asia, lower than even Japan's.",
       "zh": "按视频当时的数据，中国的生育率在东亚已处在最低的一档，甚至比日本还低。",
       "note": "Japan's 省略重复的 fertility rate；even 加强对比。",
@@ -710,9 +575,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 170000,
-      "endMs": 178000,
+      "id": 39,
+      "startMs": 170040,
+      "endMs": 178220,
       "en": "In comparison, Europe's depopulation is much slower, despite low fertility, since unlike Asia, most states have had a steady flow of immigrants.",
       "zh": "相比之下，影片认为，欧洲虽然生育率较低，人口下降却较慢，因为和亚洲相比，欧洲多数国家一直有移民迁入。",
       "note": "flow 比喻流动；属于影片的地区概括，不适用于每个国家。",
@@ -725,9 +590,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 178000,
-      "endMs": 183000,
+      "id": 40,
+      "startMs": 178620,
+      "endMs": 183600,
       "en": "The impact is complex, as a good chunk of immigrants come from other low-fertility-rate areas.",
       "zh": "影响并不简单，因为相当一部分移民也来自生育率较低的地区。",
       "note": "chunk 原指一大块；口语里也指一群人中的较大部分。",
@@ -740,9 +605,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 183000,
-      "endMs": 188000,
+      "id": 41,
+      "startMs": 183940,
+      "endMs": 188440,
       "en": "The number of immigrant women who do have a lot of children is not yet high enough to make a big dent,",
       "zh": "按影片当时的说法，子女较多的移民女性人数尚未多到能明显改变整体趋势。",
       "note": "dent 原指凹痕，在此指足以影响整体数字。",
@@ -755,9 +620,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 188000,
-      "endMs": 194000,
+      "id": 42,
+      "startMs": 188820,
+      "endMs": 193880,
       "en": "and fertility rates of immigrants tend to adjust to the native population within two to three generations.",
       "zh": "影片还指出，一些移民群体的生育水平往往在两三代内逐渐接近当地人口的水平。",
       "note": "tend to 表趋势，不能当成所有家庭或移民群体的共同轨迹。",
@@ -770,12 +635,12 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 194000,
-      "endMs": 200000,
-      "en": "In Eastern Europe, the decline has sped up even more because many young people have emigrated to stronger economies like Germany,",
-      "zh": "在东欧，影片认为下降加快的一个原因是，不少年轻人移居到了德国等经济实力较强的国家。",
-      "note": "sped up 是 speed up 的过去分词，与 has 一起表示变化到叙述时仍有影响。",
+      "id": 43,
+      "startMs": 194620,
+      "endMs": 203580,
+      "en": "In Eastern Europe, the decline has sped up even more because many young people have emigrated to stronger economies like Germany, whose median age is one of the highest in the world at 46.",
+      "zh": "在东欧，影片认为下降加快的一个原因是，不少年轻人移居到了德国等经济实力较强的国家。按片中的数据，德国的年龄中位数为四十六岁，属于世界上较高的一档。",
+      "note": "sped up 是 speed up 的过去分词，与 has 一起表示变化到叙述时仍有影响。 中位数把人群按年龄分成两半，与平均年龄不同；此处数字按影片口径。",
       "vocabs": [
         {
           "word": "has sped up",
@@ -785,24 +650,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 200000,
-      "endMs": 204000,
-      "en": "whose median age is one of the highest in the world at 46.",
-      "zh": "按片中的数据，德国的年龄中位数为四十六岁，属于世界上较高的一档。",
-      "note": "中位数把人群按年龄分成两半，与平均年龄不同；此处数字按影片口径。",
-      "vocabs": [
-        {
-          "word": "median age",
-          "meaning": "年龄中位数",
-          "example": "The report compares the median age of residents in four towns."
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "startMs": 204000,
-      "endMs": 207000,
+      "id": 44,
+      "startMs": 204440,
+      "endMs": 207420,
       "en": "Latin America fell below replacement in 2015.",
       "zh": "拉美在二〇一五年跌破了更替水平。",
       "note": "replacement 在人口学语境指代际更替，不表示当年总人口立即减少。",
@@ -815,9 +665,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 207000,
-      "endMs": 212000,
+      "id": 45,
+      "startMs": 208120,
+      "endMs": 212360,
       "en": "In the US, immigration is the only thing keeping the population growing substantially.",
       "zh": "原片将移民视为当时美国人口仍能明显增长的关键因素。",
       "note": "substantially 强调幅度；原片的 only 是其归因，不是说其他因素在任何时期都无关。",
@@ -830,9 +680,9 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 212000,
-      "endMs": 216000,
+      "id": 46,
+      "startMs": 213040,
+      "endMs": 216720,
       "en": "There are still places where fertility rates have not fallen below replacement yet.",
       "zh": "也还有一些地方，生育率尚未跌破更替水平。",
       "note": "现在完成时结合 yet，以原片叙述时点为参照。",
@@ -845,9 +695,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 216000,
-      "endMs": 221000,
+      "id": 47,
+      "startMs": 217380,
+      "endMs": 221740,
       "en": "In much of the Middle East, North and Sub-Saharan Africa, fertility is still high,",
       "zh": "按影片所用的资料，中东、北非和撒哈拉以南非洲的很多地方，生育率仍相对较高。",
       "note": "still 表所述状态延续到影片叙述时；不能泛化成所有地区相同。",
@@ -860,9 +710,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 221000,
-      "endMs": 229000,
+      "id": 48,
+      "startMs": 222100,
+      "endMs": 228880,
       "en": "which creates the same concerns about overpopulation as when Asia grew very quickly in the 1950s, but that turned out to be unfounded.",
       "zh": "这让人想到二十世纪五十年代亚洲人口迅速增长时，也曾引发人口过多的担忧；影片认为，那些担忧后来没有按当初设想的方式应验。",
       "note": "turn out 回顾后来的结果，unfounded 指没有充分依据；这里属于影片评价。",
@@ -875,9 +725,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 229000,
-      "endMs": 233000,
+      "id": 49,
+      "startMs": 229320,
+      "endMs": 233560,
       "en": "But recently, the UN has reduced its forecast for Africa's population drastically.",
       "zh": "不过，影片指出，当时联合国已大幅下调非洲人口预测。",
       "note": "forecast 指在一定假设下的预测；此处不是最新发布的数值。",
@@ -890,9 +740,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 233000,
-      "endMs": 241000,
+      "id": 50,
+      "startMs": 233560,
+      "endMs": 241140,
       "en": "For Nigeria, estimates were lowered from 733 million to 546 million by 2100.",
       "zh": "以尼日利亚为例，影片引用的二一〇〇年人口预测，从七亿三千三百万下调至五亿四千六百万。",
       "note": "被动语态突出数值变动；两组都是原片当时引用的有条件预测。",
@@ -905,9 +755,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 241000,
-      "endMs": 244000,
+      "id": 51,
+      "startMs": 241780,
+      "endMs": 244400,
       "en": "Similar trends are being noted across the continent.",
       "zh": "影片表示，非洲其他地区也出现了类似趋势。",
       "note": "across 是地域范围，similar 不表示各地速度和原因完全相同。",
@@ -920,9 +770,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 244000,
-      "endMs": 249000,
+      "id": 52,
+      "startMs": 245080,
+      "endMs": 248920,
       "en": "As Africa develops, fertility rates are shrinking much faster than anticipated.",
       "zh": "按影片的叙述，随着非洲一些地区发展，生育率下降得比早先估计更快。",
       "note": "much 加强比较级，than anticipated 相当于比较此前的预期。",
@@ -935,9 +785,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 249000,
-      "endMs": 252000,
+      "id": 53,
+      "startMs": 249520,
+      "endMs": 252780,
       "en": "It's becoming more likely that East Asia's story will repeat itself.",
       "zh": "因此，影片认为，东亚经历的一些变化也许会在别处重现。",
       "note": "repeat itself 是说模式重复；前面 more likely 保留不确定性。",
@@ -950,9 +800,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 252000,
-      "endMs": 257000,
+      "id": 54,
+      "startMs": 253240,
+      "endMs": 257300,
       "en": "By the end of the century, most places in Africa may be below replacement too.",
       "zh": "到本世纪末，非洲多数地方的生育率或许也会低于更替水平。",
       "note": "by 标时间界限；这是原片的人口情景，不是确定结果。",
@@ -965,9 +815,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 257000,
-      "endMs": 263000,
+      "id": 55,
+      "startMs": 257780,
+      "endMs": 262980,
       "en": "So, declining birth rates and aging populations have become a general trend all over the world.",
       "zh": "所以，影片把出生率下降和人口老龄化概括为世界上许多地方的共同趋势。",
       "note": "并列两种关联变化；共同趋势不表示每个国家同时、同速变化。",
@@ -980,8 +830,8 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 263000,
+      "id": 56,
+      "startMs": 262980,
       "endMs": 265000,
       "en": "Why is all of this a big deal?",
       "zh": "为什么这些变化如此值得关注？",
@@ -995,9 +845,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 265000,
-      "endMs": 268000,
+      "id": 57,
+      "startMs": 266200,
+      "endMs": 267600,
       "en": "Demographics and poverty",
       "zh": "人口结构与贫困。",
       "note": "demographics 在此指人口年龄等结构特征；小标题本身不建立因果。",
@@ -1010,9 +860,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 268000,
-      "endMs": 272000,
+      "id": 58,
+      "startMs": 268640,
+      "endMs": 272080,
       "en": "For a functioning society, you need enough people in the prime of their lives.",
       "zh": "影片认为，一个社会要正常运转，需要有足够多处于主要工作年龄的人。",
       "note": "prime 是影片用的强调，不能理解成其他年龄段没有价值或贡献。",
@@ -1025,9 +875,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 272000,
-      "endMs": 275000,
+      "id": 59,
+      "startMs": 272560,
+      "endMs": 274540,
       "en": "Young and middle-aged people do most of the work.",
       "zh": "按影片的概括，大量日常工作由青年和中年人承担。",
       "note": "most 强调较大比例；并未统计所有有偿和无偿劳动。",
@@ -1040,9 +890,9 @@
       ]
     },
     {
-      "id": 70,
+      "id": 60,
       "startMs": 275000,
-      "endMs": 279000,
+      "endMs": 278560,
       "en": "In any economic system, working-age people create a society's wealth.",
       "zh": "影片将工作年龄人口视作社会经济产出的重要来源。",
       "note": "working-age 是复合形容词，不表示这一年龄段每个人都在职。",
@@ -1055,9 +905,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 279000,
-      "endMs": 282000,
+      "id": 61,
+      "startMs": 279140,
+      "endMs": 281740,
       "en": "In retirement, you stop contributing as much to the economy.",
       "zh": "退休后，有偿工作带来的经济贡献往往会减少。",
       "note": "as much 表相对于原来减少，并不等于不再作任何经济或社会贡献。",
@@ -1070,9 +920,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 282000,
-      "endMs": 286000,
+      "id": 62,
+      "startMs": 282300,
+      "endMs": 285340,
       "en": "But the majority of healthcare costs are generated by seniors.",
       "zh": "不过，影片指出，老年人占了医疗开支中较大的一部分。",
       "note": "原片作总体概括；不同地区和制度的年龄支出分布有差别。",
@@ -1085,9 +935,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 286000,
-      "endMs": 291000,
+      "id": 63,
+      "startMs": 286040,
+      "endMs": 290700,
       "en": "The way the world worked in the past was that a lot of younger people took care of a few older people.",
       "zh": "影片把过去的情况概括为：相对多的年轻人照料相对少的老年人。",
       "note": "过去式讲历史上的一种常见结构，不代表各家庭或社会都是如此。",
@@ -1100,9 +950,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 291000,
-      "endMs": 295000,
+      "id": 64,
+      "startMs": 291220,
+      "endMs": 294640,
       "en": "Imagine a society where most people are older than 60.",
       "zh": "试想一下，一个大多数人都超过六十岁的社会。",
       "note": "这是用于推演的假想年龄结构，不在这里说某国已经如此。",
@@ -1115,9 +965,9 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 295000,
-      "endMs": 301000,
+      "id": 65,
+      "startMs": 295020,
+      "endMs": 300400,
       "en": "The financial burden for the young will be immense, unsustainable, even for the richest countries.",
       "zh": "影片推测，即使很富有的国家，在这种情景下，年轻人承担的经济压力也可能大得难以维持。",
       "note": "financial 指资金与收入方面；强烈措辞来自片中假设，不是命定结果。",
@@ -1130,12 +980,12 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 301000,
-      "endMs": 305000,
-      "en": "Even in the best case, this will mean people having to work way longer,",
-      "zh": "按原片的看法，就算情况较好，也可能意味着人们的工作年限大幅延长，",
-      "note": "even 加强让步，best case 只是影片用于比较的情景。",
+      "id": 66,
+      "startMs": 300940,
+      "endMs": 306820,
+      "en": "Even in the best case, this will mean people having to work way longer, exploding healthcare costs and poverty,",
+      "zh": "按原片的看法，就算情况较好，也可能意味着人们的工作年限大幅延长，医疗开支急升，贫困问题也可能加重，",
+      "note": "even 加强让步，best case 只是影片用于比较的情景。 exploding 是增长很快的比喻，不是实际爆炸；属于影片的情景判断。",
       "vocabs": [
         {
           "word": "Even in the best case",
@@ -1145,26 +995,11 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 305000,
-      "endMs": 307000,
-      "en": "exploding healthcare costs and poverty,",
-      "zh": "医疗开支急升，贫困问题也可能加重，",
-      "note": "exploding 是增长很快的比喻，不是实际爆炸；属于影片的情景判断。",
-      "vocabs": [
-        {
-          "word": "exploding healthcare costs",
-          "meaning": "快速攀升的医疗开支",
-          "example": "The article uses exploding healthcare costs as a shorthand for rapid inflation."
-        }
-      ]
-    },
-    {
-      "id": 78,
-      "startMs": 307000,
-      "endMs": 310000,
-      "en": "while states with shrinking incomes struggle to keep up with rising poverty.",
-      "zh": "而财政收入减少的政府则可能难以应对贫困问题的加重。",
+      "id": 67,
+      "startMs": 307320,
+      "endMs": 310800,
+      "en": "while states with shrinking income struggle to keep up with rising costs.",
+      "zh": "而财政收入减少的政府则难以应对成本上涨。",
       "note": "keep up with 指应对速度追得上变化；结果仍取决于政策、经济等条件。",
       "vocabs": [
         {
@@ -1175,11 +1010,11 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 310000,
-      "endMs": 315839,
-      "en": "rising costs. Technology might soften the blow, but can't compensate entirely.",
-      "zh": "成本上涨。技术也许能缓冲冲击，却无法完全抵消。",
+      "id": 68,
+      "startMs": 311380,
+      "endMs": 314980,
+      "en": "Technology might soften the blow, but can't compensate entirely.",
+      "zh": "技术也许能缓冲冲击，却无法完全抵消。",
       "note": "blow 本指打击，这个习语常用于缓和坏消息或不利变化的影响，不表示彻底解决。",
       "vocabs": [
         {
@@ -1190,9 +1025,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 315839,
-      "endMs": 321240,
+      "id": 69,
+      "startMs": 315760,
+      "endMs": 321160,
       "en": "We can see this happening already. 11 out of 31 provinces in China are running deficits",
       "zh": "按片中引用的当时数据，中国 31 个省级地区中已有 11 个出现",
       "note": "run a deficit 是收入低于支出；影片引用的是当时数据，不代表现时情况。",
@@ -1205,9 +1040,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 321240,
-      "endMs": 326039,
+      "id": 70,
+      "startMs": 321160,
+      "endMs": 326060,
       "en": "for their pension funds. They got old before they got rich, and now they can't really",
       "zh": "养老金基金赤字。按旁白的说法，这些地方未富先老，现在已很难",
       "note": "got old before they got rich 是把地区人口老龄化和经济发展压成一句对照，并非字面说每个人都先变老。",
@@ -1220,9 +1055,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 326039,
-      "endMs": 332320,
+      "id": 71,
+      "startMs": 326060,
+      "endMs": 332280,
       "en": "catch up anymore. China's working age population is predicted to fall by 20% or 200 million",
       "zh": "迎头赶上。按片中引用的预测，到 2050 年，中国劳动年龄人口或减少 20%，即两亿",
       "note": "working age 按年龄划统计范围，不等于实际就业；is predicted to 表示预测而非既定结果。",
@@ -1235,9 +1070,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 332320,
-      "endMs": 338879,
+      "id": 72,
+      "startMs": 332280,
+      "endMs": 337400,
       "en": "people by 2050, as much as today's entire working age population of the US.",
       "zh": "人，相当于影片制作时美国全部的劳动年龄人口。",
       "note": "as much as 这里将两个总量相比；today's 指影片叙述当时，不宜按观看日期更新。",
@@ -1250,10 +1085,10 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 338879,
-      "endMs": 343719,
-      "en": "The collapse is an almost universal constant of population decline, because infrastructure",
+      "id": 73,
+      "startMs": 338220,
+      "endMs": 343620,
+      "en": "Infrastructure collapse is an almost universal constant of population decline, because infrastructure",
       "zh": "旁白认为，人口减少几乎总会使基础设施难以维持，因为这类系统",
       "note": "constant 此处比喻经常出现的现象；almost 留有余地，这也是旁白的概括。",
       "vocabs": [
@@ -1265,8 +1100,8 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 343719,
+      "id": 74,
+      "startMs": 343620,
       "endMs": 348600,
       "en": "works at scale and doesn't get cheaper to operate if it's used by fewer people. If",
       "zh": "靠规模运转，使用者少了，运营并不会因此变便宜。如果",
@@ -1280,9 +1115,9 @@
       ]
     },
     {
-      "id": 86,
+      "id": 75,
       "startMs": 348600,
-      "endMs": 353560,
+      "endMs": 353080,
       "en": "a population declines, be it because of urbanization or the loss of industry and employment,",
       "zh": "人口减少，无论是因为城镇化，还是因为产业和就业机会流失，",
       "note": "be it 是较正式的让步结构，可写作 whether it is；此处与 or 连接两个原因。",
@@ -1295,9 +1130,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 353560,
-      "endMs": 358079,
+      "id": 76,
+      "startMs": 353460,
+      "endMs": 357940,
       "en": "once people and their income disappear, the resources necessary to sustain infrastructure",
       "zh": "一旦居民离去、收入随之流失，维持基础设施必需的资源",
       "note": "necessary to 加动词原形修饰 resources；sustain 在这里强调长期维持。",
@@ -1310,9 +1145,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 358079,
-      "endMs": 363000,
+      "id": 77,
+      "startMs": 357940,
+      "endMs": 362840,
       "en": "disappear too. You can see it in many depopulated towns and cities in East Germany",
       "zh": "也会流失。德国东部许多人口流失的城镇都能看到这种现象，",
       "note": "depopulated 也可指人口减少很多，不一定意味着完全无人居住。",
@@ -1325,9 +1160,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 363000,
-      "endMs": 368439,
+      "id": 78,
+      "startMs": 362840,
+      "endMs": 367800,
       "en": "that suffered sharp population decline after German reunification. Or look at Japan.",
       "zh": "它们在德国统一后经历了剧烈的人口减少。再看看日本。",
       "note": "sharp 与 decline 搭配，修饰变化的幅度和速度；这里是影片用作说明的历史例子。",
@@ -1340,10 +1175,10 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 368439,
-      "endMs": 374399,
-      "en": "You can tour the countryside to see dying towns. Wait, if there are few people, won't",
+      "id": 79,
+      "startMs": 368380,
+      "endMs": 374300,
+      "en": "You can tour the countryside to see dying towns. Wait, if there are fewer people, won't",
       "zh": "去日本乡间转一圈，就能看到一些日渐衰落的城镇。等等，人少了，难道",
       "note": "dying 用在城镇上比喻经济活动或人口衰退，并不是说城镇已经消失。",
       "vocabs": [
@@ -1355,9 +1190,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 374399,
-      "endMs": 379759,
+      "id": 80,
+      "startMs": 374300,
+      "endMs": 378820,
       "en": "life get cheaper and better, and there'll be more resources to go around? Well, no.",
       "zh": "生活不会更便宜、更好吗？资源分给每个人，不也会更充足吗？其实不然。",
       "note": "enough to go around 常用于询问某物是否够一个群体分用，不指绕路。",
@@ -1370,9 +1205,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 379759,
-      "endMs": 383959,
+      "id": 81,
+      "startMs": 379280,
+      "endMs": 383960,
       "en": "Population decline doesn't lead to prosperity. It's people's ideas and work that create",
       "zh": "人口减少并不会自动带来繁荣。创造繁荣的是人的想法和劳动，",
       "note": "It’s X that... 是强调句，突出作者认定的因素。",
@@ -1385,9 +1220,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 383959,
-      "endMs": 389479,
+      "id": 82,
+      "startMs": 383960,
+      "endMs": 389260,
       "en": "our prosperity, not the mere availability of resources. Another danger for aging societies",
       "zh": "而不只是有资源可用。人口老龄化的社会，在旁白看来还有另一项风险：",
       "note": "mere 带“仅仅”的限定语气，表示前面说的结果不能只用这一因素解释。",
@@ -1400,12 +1235,12 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 389479,
-      "endMs": 393519,
-      "en": "is that elected governments could decide to mostly represent the interests and fears",
-      "zh": "民选政府可能决定主要代表",
-      "note": "elected 是过去分词作定语，说明产生方式；could 提出一种可能性，而非必然走向。",
+      "id": 83,
+      "startMs": 389260,
+      "endMs": 397820,
+      "en": "is that elected governments could decide to mostly represent the interests and fears of their elderly populations, potentially leading to short-term thinking and a preference",
+      "zh": "民选政府可能决定主要代表老年群体的利益、反映他们的忧虑，可能因此出现短期思维，并倾向于",
+      "note": "elected 是过去分词作定语，说明产生方式；could 提出一种可能性，而非必然走向。 short-term 带连字符作前置定语；potentially leading to 是旁白假设的可能后果。",
       "vocabs": [
         {
           "word": "elected governments",
@@ -1415,24 +1250,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 393519,
-      "endMs": 397840,
-      "en": "of their elderly populations, potentially leading to short-term thinking and a preference",
-      "zh": "老年群体的利益、反映他们的忧虑，可能因此出现短期思维，并倾向于",
-      "note": "short-term 带连字符作前置定语；potentially leading to 是旁白假设的可能后果。",
-      "vocabs": [
-        {
-          "word": "short-term thinking",
-          "meaning": "短期思维",
-          "example": "Short-term thinking saved some money this month but created a larger repair bill."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 397840,
-      "endMs": 402640,
+      "id": 84,
+      "startMs": 397820,
+      "endMs": 402660,
       "en": "for conserving wealth over innovation. That's not a society that can handle issues like",
       "zh": "保全财富，而非推动创新。在旁白看来，这样的社会难以应对",
       "note": "preference for A over B 指将 A 放在 B 之前；此处是作者对两种取向的对照，不是年龄必然决定的偏好。",
@@ -1445,9 +1265,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 402640,
-      "endMs": 407159,
+      "id": 85,
+      "startMs": 402660,
+      "endMs": 407240,
       "en": "climate change, which need massive investment and fresh ideas, something the world is",
       "zh": "气候变化之类的问题。这些问题需要大量投资和新思路，而全世界已经",
       "note": "massive 描述所需投入的规模；fresh ideas 指不同于既有做法的新想法。",
@@ -1460,9 +1280,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 407159,
-      "endMs": 412200,
+      "id": 86,
+      "startMs": 407240,
+      "endMs": 412260,
       "en": "already having a hard time with. Many people think that having fewer humans on earth is",
       "zh": "为此颇为吃力。许多人认为，地球上人口少一些",
       "note": "have a hard time with 后接令人费力的事情；这里的 with 回指上一条的任务。",
@@ -1475,12 +1295,12 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 412200,
-      "endMs": 416300,
-      "en": "actually a good thing because our societies are too unsustainable, we're using up",
-      "zh": "其实是好事，因为社会的发展方式太不可持续，我们正在消耗",
-      "note": "use up 比 use 更侧重消耗直至用尽；这里宾语接在下一条。",
+      "id": 87,
+      "startMs": 412260,
+      "endMs": 420900,
+      "en": "actually a good thing because our societies are too unsustainable, we're using up too many resources, and because of climate change. The problem is that even if",
+      "zh": "其实是好事，因为社会的发展方式太不可持续，我们正在消耗过多资源，还要面对气候变化。问题在于，即便",
+      "note": "use up 比 use 更侧重消耗直至用尽；这里宾语接在下一条。 even if 引导让步假设，表示后面的判断并不依赖于读者是否赞同这个假设。",
       "vocabs": [
         {
           "word": "using up",
@@ -1490,24 +1310,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 416300,
-      "endMs": 420800,
-      "en": "too many resources, and because of climate change. The problem is that even if",
-      "zh": "过多资源，还要面对气候变化。问题在于，即便",
-      "note": "even if 引导让步假设，表示后面的判断并不依赖于读者是否赞同这个假设。",
-      "vocabs": [
-        {
-          "word": "even if",
-          "meaning": "即使；即便",
-          "example": "Even if the weather clears, the trail will still be muddy."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 420800,
-      "endMs": 425439,
+      "id": 88,
+      "startMs": 420900,
+      "endMs": 425440,
       "en": "you want fewer humans, this process is very likely too slow to have a positive",
       "zh": "你希望人口减少，这一过程很可能也太慢，难以对环境产生",
       "note": "too + 形容词 + to 表示程度过高以至于难以做到某事；positive 修饰下一条的 impact。",
@@ -1520,9 +1325,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 425480,
-      "endMs": 430759,
+      "id": 89,
+      "startMs": 425440,
+      "endMs": 430720,
       "en": "impact on the environment. The world population is going to grow for at least 60 more",
       "zh": "正面影响。按片中当时的预测，全球人口还会增长至少 60",
       "note": "at least 给出时长下限；末尾的 more 和下一条 years 连读，数字是原片预测。",
@@ -1535,9 +1340,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 430759,
-      "endMs": 436239,
+      "id": 90,
+      "startMs": 430720,
+      "endMs": 435980,
       "en": "years before it may shrink again. By then, we have to solve climate change. Likewise,",
       "zh": "年，之后才可能转为减少。到那时，我们得已经解决气候问题。同样，",
       "note": "by 表示“不迟于”所指时间；这里表达旁白的紧迫判断。",
@@ -1550,9 +1355,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 436239,
-      "endMs": 440639,
+      "id": 91,
+      "startMs": 436460,
+      "endMs": 440660,
       "en": "any other upsides a lower population might have will most likely not materialize",
       "zh": "人口减少可能带来的其他好处，也很可能不会",
       "note": "population 在此指人口规模，lower 表示数量较低；upsides 是较口语的“好处”。",
@@ -1565,10 +1370,10 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 440639,
-      "endMs": 447680,
-      "en": "themselves this century. So, just like import people, the easiest solution seems",
+      "id": 92,
+      "startMs": 440660,
+      "endMs": 447620,
+      "en": "themselves this century. So, just like import people? The easiest solution seems",
       "zh": "在本世纪显现。那就像“把人引进来”一样，看上去最简单的办法是",
       "note": "seems 暗示“看上去”而不是“已经证实”；旁白用 import people 作有意生硬的口语比喻。",
       "vocabs": [
@@ -1580,12 +1385,12 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 447680,
-      "endMs": 451840,
-      "en": "to be immigration, but the fertility of immigrants adjusts to local levels within",
-      "zh": "依靠移民。但按旁白的概括，移民群体的生育水平会在",
-      "note": "adjust to 在这里形容统计水平随时间趋近，不是个人故意调整，实际轨迹也可能不同。",
+      "id": 93,
+      "startMs": 447620,
+      "endMs": 456580,
+      "en": "to be immigration, but the fertility of immigrants adjusts to local levels within three generations. So, you need a constant influx of new migrants, which is not",
+      "zh": "依靠移民。但按旁白的概括，移民群体的生育水平会在三代之内向当地水平靠拢。所以，照这个思路，就得有新移民持续流入，但这并不",
+      "note": "adjust to 在这里形容统计水平随时间趋近，不是个人故意调整，实际轨迹也可能不同。 influx 常与 of 搭配表示人或事物的流入；这里是旁白从自身前提推导出的观点。",
       "vocabs": [
         {
           "word": "adjusts to local levels",
@@ -1595,27 +1400,12 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 451840,
-      "endMs": 456640,
-      "en": "three generations. So, you need a constant influx of new migrants, which is not",
-      "zh": "三代之内向当地水平靠拢。所以，照这个思路，就得有新移民持续流入，但这并不",
-      "note": "influx 常与 of 搭配表示人或事物的流入；这里是旁白从自身前提推导出的观点。",
-      "vocabs": [
-        {
-          "word": "a constant influx of new migrants",
-          "meaning": "新移民的持续流入",
-          "example": "The language center expanded its classes after a constant influx of new migrants increased demand."
-        }
-      ]
-    },
-    {
-      "id": 108,
-      "startMs": 456640,
-      "endMs": 461159,
-      "en": "sustainable long-term as birth rates are dropping everywhere. The only way would",
-      "zh": "能长久维持，因为按旁白的说法，各地出生率都在下降。沿着这个假设，唯一办法岂不是要",
-      "note": "long-term 在这里作非正式的时长修饰；句末 would 引出下一条带批判意味的假设，并非政策结论。",
+      "id": 94,
+      "startMs": 456580,
+      "endMs": 464820,
+      "en": "sustainable long-term as birth rates are dropping everywhere. The only way would be to keep poor countries poor so that the young and motivated migrate",
+      "zh": "能长久维持，因为按旁白的说法，各地出生率都在下降。沿着这个假设，唯一办法岂不是要让较贫穷的国家继续贫穷，好让有干劲的年轻人移居别处？",
+      "note": "long-term 在这里作非正式的时长修饰；句末 would 引出下一条带批判意味的假设，并非政策结论。 the 加形容词可泛指一类人；这是旁白用来揭示假设荒谬性的说法，不是行动建议。",
       "vocabs": [
         {
           "word": "sustainable long-term",
@@ -1625,24 +1415,9 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 461159,
-      "endMs": 464879,
-      "en": "be to keep poor countries poor so that the young and motivated migrate",
-      "zh": "让较贫穷的国家继续贫穷，好让有干劲的年轻人移居别处？",
-      "note": "the 加形容词可泛指一类人；这是旁白用来揭示假设荒谬性的说法，不是行动建议。",
-      "vocabs": [
-        {
-          "word": "the young and motivated",
-          "meaning": "年轻而有干劲的人",
-          "example": "The workshop gives the young and motivated room to try out their ideas."
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "startMs": 465000,
-      "endMs": 468960,
+      "id": 95,
+      "startMs": 464820,
+      "endMs": 468340,
       "en": "to developed countries looking for opportunity and a better life.",
       "zh": "迁往发达国家，寻找机会，争取过得更好。",
       "note": "现在分词短语说明迁移的目的；这里接续上一条假设，并非旁白希望它发生。",
@@ -1655,9 +1430,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 468960,
-      "endMs": 470900,
+      "id": 96,
+      "startMs": 468780,
+      "endMs": 470280,
       "en": "Kind of an immoral thing to wish for.",
       "zh": "盼着这种事发生，多少有些不道德。",
       "note": "wish for 是希望某事发生；旁白在此明确批评前面的假设，并非批评迁移本身。",
@@ -1670,12 +1445,12 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 470900,
-      "endMs": 474480,
-      "en": "By the end of the century, Africa will have the highest number of young people in the",
-      "zh": "旁白预计，到本世纪末，非洲的年轻人口将是全世界",
-      "note": "by 给出时间界限；人口趋势是影片的预测，并非当前统计。",
+      "id": 97,
+      "startMs": 470880,
+      "endMs": 478560,
+      "en": "By the end of the century, Africa will have the highest number of young people in the world and so African migrants might become the world's most sought after immigrants",
+      "zh": "旁白预计，到本世纪末，非洲的年轻人口将是全世界最多的，因此非洲移民或许会成为各国最想吸引的移民群体，",
+      "note": "by 给出时间界限；人口趋势是影片的预测，并非当前统计。 sought 是 seek 的过去分词；might 表示可能，不是确定结果。",
       "vocabs": [
         {
           "word": "By the end of the century",
@@ -1685,24 +1460,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 474480,
-      "endMs": 478720,
-      "en": "world and so African migrants might become the world's most sought after immigrants",
-      "zh": "最多的，因此非洲移民或许会成为各国最想吸引的移民群体，",
-      "note": "sought 是 seek 的过去分词；might 表示可能，不是确定结果。",
-      "vocabs": [
-        {
-          "word": "most sought after",
-          "meaning": "最受青睐；最抢手的",
-          "example": "Those seats were the most sought after at the old theater."
-        }
-      ]
-    },
-    {
-      "id": 114,
-      "startMs": 478720,
-      "endMs": 483800,
+      "id": 98,
+      "startMs": 478560,
+      "endMs": 482460,
       "en": "with elderly nations fighting hard for every person willing to make the move.",
       "zh": "人口老龄化的国家会努力争取每一个愿意迁居的人。",
       "note": "make the move 在此指真正迁居；这是延续上一句的情景预测。",
@@ -1715,9 +1475,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 483800,
-      "endMs": 488219,
+      "id": 99,
+      "startMs": 483240,
+      "endMs": 488200,
       "en": "Immigration can also create societal or cultural tensions, which is a universal phenomenon",
       "zh": "旁白还说，移民有时可能伴随社会或文化摩擦，这种现象可能在各种",
       "note": "tensions 表示群体之间的摩擦；普遍性是旁白的概括。",
@@ -1730,12 +1490,12 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 488219,
-      "endMs": 492920,
-      "en": "in all cultures, especially when cultures with very different sets of values meet, often",
-      "zh": "文化中出现，尤其是价值观差异明显的人群相遇时，其结果有时",
-      "note": "sets 表示成组的信念；后面的分词短语跨到下一条。",
+      "id": 100,
+      "startMs": 488200,
+      "endMs": 495760,
+      "en": "in all cultures, especially when cultures with very different sets of values meet, often leading to a backlash that slows immigration down again.",
+      "zh": "文化中出现，尤其是价值观差异明显的人群相遇时，其结果有时会引发强烈反弹，让移民流动再次放缓。",
+      "note": "sets 表示成组的信念；后面的分词短语跨到下一条。 backlash 指较强的反对反应；这是旁白提出的一种可能过程。",
       "vocabs": [
         {
           "word": "very different sets of values",
@@ -1745,27 +1505,12 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 493000,
-      "endMs": 496360,
-      "en": "leading to a backlash that slows immigration down again.",
-      "zh": "会引发强烈反弹，让移民流动再次放缓。",
-      "note": "backlash 指较强的反对反应；这是旁白提出的一种可能过程。",
-      "vocabs": [
-        {
-          "word": "leading to a backlash",
-          "meaning": "进而引发反弹",
-          "example": "The abrupt decision risked leading to a backlash."
-        }
-      ]
-    },
-    {
-      "id": 118,
-      "startMs": 496360,
-      "endMs": 500880,
-      "en": "It's easy to be frustrated at this, but ignoring this will only divide societies,",
-      "zh": "对此感到挫败并不难理解，但旁白认为，回避这些摩擦只会加剧社会分裂，",
-      "note": "divide 在这里比喻使群体相互对立，不是划分地理边界。",
+      "id": 101,
+      "startMs": 496420,
+      "endMs": 503580,
+      "en": "It's easy to be frustrated at this, but ignoring this will only divide societies, empower demagogues, and increase xenophobia.",
+      "zh": "对此感到挫败并不难理解，但旁白认为，回避这些摩擦只会加剧社会分裂，让煽动者得势，也加剧排外情绪。",
+      "note": "divide 在这里比喻使群体相互对立，不是划分地理边界。 xenophobia 指对外国人或外来者的排斥；此处是旁白对后果的看法。",
       "vocabs": [
         {
           "word": "divide societies",
@@ -1775,27 +1520,12 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 500880,
-      "endMs": 504439,
-      "en": "empower demagogues, and increase xenophobia.",
-      "zh": "让煽动者得势，也加剧排外情绪。",
-      "note": "xenophobia 指对外国人或外来者的排斥；此处是旁白对后果的看法。",
-      "vocabs": [
-        {
-          "word": "increase xenophobia",
-          "meaning": "加剧排外情绪",
-          "example": "The historian examined how rumors can increase xenophobia."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 504439,
-      "endMs": 508880,
-      "en": "Economically, immigration is largely beneficial for societies, even if this seems",
-      "zh": "从经济角度看，旁白认为移民总体上对社会有益，即便很多人觉得",
-      "note": "largely 表示总体判断，不意味着无例外或所有群体受益相同。",
+      "id": 102,
+      "startMs": 504460,
+      "endMs": 510400,
+      "en": "Economically, immigration is largely beneficial for societies, even if this seems counterintuitive to many people.",
+      "zh": "从经济角度看，旁白认为移民总体上对社会有益，即便很多人觉得这有些反直觉。",
+      "note": "largely 表示总体判断，不意味着无例外或所有群体受益相同。 用来形容和第一反应或通常预期不一致的事。",
       "vocabs": [
         {
           "word": "largely beneficial",
@@ -1805,27 +1535,12 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 508880,
-      "endMs": 511079,
-      "en": "counterintuitive to many people.",
-      "zh": "这有些反直觉。",
-      "note": "用来形容和第一反应或通常预期不一致的事。",
-      "vocabs": [
-        {
-          "word": "counterintuitive",
-          "meaning": "有悖直觉的；反直觉的",
-          "example": "The shortcut looked counterintuitive on the map."
-        }
-      ]
-    },
-    {
-      "id": 122,
-      "startMs": 511079,
-      "endMs": 514960,
-      "en": "Especially countries like the U.S., an immigrant nation built on the idea of",
-      "zh": "旁白尤其看好美国这样的国家：一个移民国家，其立国理念强调",
-      "note": "built on 是比喻，指思想基础；具体理念见下一条。",
+      "id": 103,
+      "startMs": 511100,
+      "endMs": 518580,
+      "en": "Especially countries like the U.S., an immigrant nation built on the idea of personal freedom and opportunity through hard work, will benefit the most.",
+      "zh": "旁白尤其看好美国这样的国家：一个移民国家，其立国理念强调个人自由，以及通过努力获得机会。旁白认为，这样的国家获益最大。",
+      "note": "built on 是比喻，指思想基础；具体理念见下一条。 through 引出方式；关于国家获益的判断是影片观点。",
       "vocabs": [
         {
           "word": "built on the idea of",
@@ -1835,27 +1550,12 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 514960,
-      "endMs": 519160,
-      "en": "personal freedom and opportunity through hard work, will benefit the most.",
-      "zh": "个人自由，以及通过努力获得机会。旁白认为，这样的国家获益最大。",
-      "note": "through 引出方式；关于国家获益的判断是影片观点。",
-      "vocabs": [
-        {
-          "word": "through hard work",
-          "meaning": "通过辛勤努力",
-          "example": "She developed her craft through hard work."
-        }
-      ]
-    },
-    {
-      "id": 124,
-      "startMs": 519160,
-      "endMs": 522680,
-      "en": "Countries like this will have a clear advantage this century, especially if",
-      "zh": "此类国家本世纪会有明显优势，尤其是如果",
-      "note": "advantage 指相对有利的条件；if 在下一句补足前提。",
+      "id": 104,
+      "startMs": 518980,
+      "endMs": 525320,
+      "en": "Countries like this will have a clear advantage this century, especially if they can attract the world's brightest and most ambitious.",
+      "zh": "此类国家本世纪会有明显优势，尤其是如果它们能吸引世界各地聪明又有抱负的人。",
+      "note": "advantage 指相对有利的条件；if 在下一句补足前提。 the 加最高级在此代指人；整段属于旁白对未来的判断。",
       "vocabs": [
         {
           "word": "a clear advantage",
@@ -1865,24 +1565,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 522679,
-      "endMs": 526359,
-      "en": "they can attract the world's brightest and most ambitious.",
-      "zh": "它们能吸引世界各地聪明又有抱负的人。",
-      "note": "the 加最高级在此代指人；整段属于旁白对未来的判断。",
-      "vocabs": [
-        {
-          "word": "the world's brightest and most ambitious",
-          "meaning": "世界各地才智出众且最有抱负的人",
-          "example": "The fictional academy claimed to attract the world's brightest and most ambitious."
-        }
-      ]
-    },
-    {
-      "id": 126,
-      "startMs": 526359,
-      "endMs": 529040,
+      "id": 105,
+      "startMs": 526440,
+      "endMs": 528240,
       "en": "Conclusion and our opinion.",
       "zh": "结论，以及我们自己的看法。",
       "note": "opinion 提醒听众，接下来是创作者的判断。",
@@ -1895,9 +1580,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 529040,
-      "endMs": 534840,
+      "id": 106,
+      "startMs": 529160,
+      "endMs": 534320,
       "en": "This topic is way too big, affects societies as diverse as literally all of humanity.",
       "zh": "这个话题太大了，涉及的社会极其多样，几乎囊括整个人类。",
       "note": "literally 加强范围；此处同时强调各社会的差异。",
@@ -1910,9 +1595,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 534840,
-      "endMs": 538239,
+      "id": 107,
+      "startMs": 534960,
+      "endMs": 537880,
       "en": "So please take this part with a gigantic grain of salt.",
       "zh": "所以请务必对这一段保留相当大的余地。",
       "note": "take something with a grain of salt 指不要全盘接受；gigantic 是故意夸张。",
@@ -1925,9 +1610,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 538239,
-      "endMs": 542000,
+      "id": 108,
+      "startMs": 538340,
+      "endMs": 541200,
       "en": "Obviously, we're looking at this from our central European perspective.",
       "zh": "显然，我们是从中欧的视角看这个问题。",
       "note": "perspective 说明观察者的出发点；旁白承认视角并不普遍。",
@@ -1940,12 +1625,12 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 542000,
-      "endMs": 545760,
-      "en": "One way to look at falling birthrates is as a side effect of the world being",
-      "zh": "理解生育率下降的一种方式，是把它看成世界",
-      "note": "side effect 不只用于药物，也指并非主要目标的后果；这里只是一种解释。",
+      "id": 109,
+      "startMs": 542020,
+      "endMs": 547180,
+      "en": "One way to look at falling birthrates is as a side effect of the world being less bad than it was.",
+      "zh": "理解生育率下降的一种方式，是把它看成世界没过去那么糟之后，出现的一个附带结果。",
+      "note": "side effect 不只用于药物，也指并非主要目标的后果；这里只是一种解释。 than it was 省略重复的 bad；语气比“世界变好了”更克制。",
       "vocabs": [
         {
           "word": "a side effect",
@@ -1955,24 +1640,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 545760,
-      "endMs": 547799,
-      "en": "less bad than it was.",
-      "zh": "没过去那么糟之后，出现的一个附带结果。",
-      "note": "than it was 省略重复的 bad；语气比“世界变好了”更克制。",
-      "vocabs": [
-        {
-          "word": "less bad than it was",
-          "meaning": "没以前那么糟",
-          "example": "The leak was less bad than it was last week."
-        }
-      ]
-    },
-    {
-      "id": 132,
-      "startMs": 547799,
-      "endMs": 552640,
+      "id": 110,
+      "startMs": 547660,
+      "endMs": 551880,
       "en": "Especially women are freer, more educated, and wealthier than in the past.",
       "zh": "尤其是女性，比过去更自由、受教育程度更高，也更富裕。",
       "note": "和 freer、wealthier 并列；这是旁白对长期趋势的概括，不代表所有地区或个体。",
@@ -1985,12 +1655,12 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 552640,
-      "endMs": 556560,
-      "en": "But it turns out that if societies are better off, individuals often decide to",
-      "zh": "但旁白指出，社会条件越好，个人往往反而会选择……",
-      "note": "be better off 可指经济或整体处境改善；often 说明这不是每个人都如此。",
+      "id": 111,
+      "startMs": 551880,
+      "endMs": 557420,
+      "en": "But it turns out that if societies are better off, individuals often decide to have fewer kids.",
+      "zh": "但旁白指出，社会条件越好，个人往往反而会选择…………少生几个孩子。",
+      "note": "be better off 可指经济或整体处境改善；often 说明这不是每个人都如此。 fewer 修饰可数名词的复数；kids 是较口语的说法。",
       "vocabs": [
         {
           "word": "better off",
@@ -2000,27 +1670,12 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 556560,
-      "endMs": 558239,
-      "en": "have fewer kids.",
-      "zh": "……少生几个孩子。",
-      "note": "fewer 修饰可数名词的复数；kids 是较口语的说法。",
-      "vocabs": [
-        {
-          "word": "have fewer kids",
-          "meaning": "少生孩子",
-          "example": "Some families decide to have fewer kids than their parents did."
-        }
-      ]
-    },
-    {
-      "id": 135,
-      "startMs": 558239,
-      "endMs": 561960,
-      "en": "Interestingly, there's a gap between how many kids people want and how many",
-      "zh": "有意思的是，人们想要几个孩子，和实际……",
-      "note": "between 连接两个 how many 引出的间接疑问；第二项跨到下一条。",
+      "id": 112,
+      "startMs": 558240,
+      "endMs": 562500,
+      "en": "Interestingly, there's a gap between how many kids people want and how many they're having.",
+      "zh": "有意思的是，人们想要几个孩子，和实际…………生几个，往往并不一致。",
+      "note": "between 连接两个 how many 引出的间接疑问；第二项跨到下一条。 having 承接前一条的 kids；这里指实际生育，不是此刻正在生产。",
       "vocabs": [
         {
           "word": "there's a gap between",
@@ -2030,27 +1685,12 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 561960,
-      "endMs": 563079,
-      "en": "they're having.",
-      "zh": "……生几个，往往并不一致。",
-      "note": "having 承接前一条的 kids；这里指实际生育，不是此刻正在生产。",
-      "vocabs": [
-        {
-          "word": "they're having",
-          "meaning": "他们实际生的",
-          "example": "The brochure is about the choices families make when they're having a baby."
-        }
-      ]
-    },
-    {
-      "id": 137,
-      "startMs": 563079,
-      "endMs": 567480,
-      "en": "The mean number of kids women in Europe want is around 2.3, much more",
-      "zh": "按片中引用的数据，欧洲女性平均想要约 2.3 个孩子，远多于……",
-      "note": "mean 在统计语境指平均值，不是“意思”；2.3 是群体平均数，不是个体可生育的数量。",
+      "id": 113,
+      "startMs": 562780,
+      "endMs": 568740,
+      "en": "The mean number of kids women in Europe want is around 2.3, much more than they're actually having.",
+      "zh": "按片中引用的数据，欧洲女性平均想要约 2.3 个孩子，远多于…………她们实际生育的数量。",
+      "note": "mean 在统计语境指平均值，不是“意思”；2.3 是群体平均数，不是个体可生育的数量。 actually 强调与意愿的对照；比较限于片中所引用的资料，不代表各地或当下都相同。",
       "vocabs": [
         {
           "word": "the mean number",
@@ -2060,27 +1700,12 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 567480,
-      "endMs": 569400,
-      "en": "than they're actually having.",
-      "zh": "……她们实际生育的数量。",
-      "note": "actually 强调与意愿的对照；比较限于片中所引用的资料，不代表各地或当下都相同。",
-      "vocabs": [
-        {
-          "word": "they're actually having",
-          "meaning": "她们实际生育的",
-          "example": "The budget assumes two meetings, but they're actually having three."
-        }
-      ]
-    },
-    {
-      "id": 139,
-      "startMs": 569400,
-      "endMs": 572879,
-      "en": "While we gained a lot of freedoms in the last century across continents and",
-      "zh": "过去一个世纪，不同大陆、不同经济制度下的人都获得了不少自由，不过……",
-      "note": "across 说明范围横跨多个地方；while 在这里引出让步。",
+      "id": 114,
+      "startMs": 569240,
+      "endMs": 575280,
+      "en": "While we gained a lot of freedoms in the last century across continents and economic systems, that came at a cost.",
+      "zh": "过去一个世纪，不同大陆、不同经济制度下的人都获得了不少自由，不过…………用旁白的话说，这也有代价。",
+      "note": "across 说明范围横跨多个地方；while 在这里引出让步。 cost 可以是非金钱损失；这里承接前条所说的社会变化。",
       "vocabs": [
         {
           "word": "across continents",
@@ -2090,27 +1715,12 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 572879,
-      "endMs": 575879,
-      "en": "economic systems, that came at a cost.",
-      "zh": "……用旁白的话说，这也有代价。",
-      "note": "cost 可以是非金钱损失；这里承接前条所说的社会变化。",
-      "vocabs": [
-        {
-          "word": "came at a cost",
-          "meaning": "付出了代价、并非没有代价",
-          "example": "The faster delivery came at a cost: fewer choices for customers."
-        }
-      ]
-    },
-    {
-      "id": 141,
-      "startMs": 575879,
-      "endMs": 579560,
-      "en": "The tight-knit communities and family structures that were part of our nature",
-      "zh": "过去，那些紧密相连的社区和家庭结构曾是生活里很自然的一部分，",
-      "note": "tight-knit 把人与人的联系比作织得很紧；后文把社区描绘为共同育儿的环境。",
+      "id": 115,
+      "startMs": 575520,
+      "endMs": 581320,
+      "en": "The tight-knit communities and family structures that were part of our nature where kids could be brought up by a village.",
+      "zh": "过去，那些紧密相连的社区和家庭结构曾是生活里很自然的一部分，……孩子可以由整个社区一起带大。",
+      "note": "tight-knit 把人与人的联系比作织得很紧；后文把社区描绘为共同育儿的环境。 bring up 在这里指养育，不是提起话题；village 借指共同承担照料的人。",
       "vocabs": [
         {
           "word": "tight-knit communities",
@@ -2120,27 +1730,12 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 579560,
-      "endMs": 581920,
-      "en": "where kids could be brought up by a village.",
-      "zh": "……孩子可以由整个社区一起带大。",
-      "note": "bring up 在这里指养育，不是提起话题；village 借指共同承担照料的人。",
-      "vocabs": [
-        {
-          "word": "brought up",
-          "meaning": "被养育长大",
-          "example": "He was brought up by his grandparents near the coast."
-        }
-      ]
-    },
-    {
-      "id": 143,
-      "startMs": 581960,
-      "endMs": 585359,
-      "en": "Today, young parents have to deal with different challenges and societal",
-      "zh": "如今，年轻的父母要应对不同的难题和社会……",
-      "note": "deal with 后接需要面对的问题；expectations 跨到下一条。",
+      "id": 116,
+      "startMs": 581880,
+      "endMs": 586120,
+      "en": "Today, young parents have to deal with different challenges and societal expectations.",
+      "zh": "如今，年轻的父母要应对不同的难题和社会…………期待。",
+      "note": "deal with 后接需要面对的问题；expectations 跨到下一条。 与上一条 societal 合起来指社会对个人行为的期待，而不只是个人希望。",
       "vocabs": [
         {
           "word": "deal with",
@@ -2150,27 +1745,12 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 585359,
-      "endMs": 586599,
-      "en": "expectations.",
-      "zh": "……期待。",
-      "note": "与上一条 societal 合起来指社会对个人行为的期待，而不只是个人希望。",
-      "vocabs": [
-        {
-          "word": "expectations",
-          "meaning": "期待、预期要求",
-          "example": "The new coach explained her expectations before practice."
-        }
-      ]
-    },
-    {
-      "id": 145,
-      "startMs": 586599,
-      "endMs": 590000,
-      "en": "Women are kind of ground down between the wish and expectation to have a",
-      "zh": "按旁白的概括，女性夹在个人愿望和外界期待之间，既要有……",
-      "note": "ground 是 grind 的过去分词；短语把压力比作持续磨损。",
+      "id": 117,
+      "startMs": 586660,
+      "endMs": 594520,
+      "en": "Women are kind of ground down between the wish and expectation to have a family and a career, being pressured to do both, but not compromise either.",
+      "zh": "按旁白的概括，女性夹在个人愿望和外界期待之间，既要有…………家庭，又要有事业：两边都被要求做好，哪一边都不能牺牲。",
+      "note": "ground 是 grind 的过去分词；短语把压力比作持续磨损。 being pressured 是被动结构；both 和 either 都指家庭与事业。",
       "vocabs": [
         {
           "word": "ground down",
@@ -2180,27 +1760,12 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 590000,
-      "endMs": 595039,
-      "en": "family and a career, being pressured to do both, but not compromise either.",
-      "zh": "……家庭，又要有事业：两边都被要求做好，哪一边都不能牺牲。",
-      "note": "being pressured 是被动结构；both 和 either 都指家庭与事业。",
-      "vocabs": [
-        {
-          "word": "being pressured to do both",
-          "meaning": "被施压去兼顾两件事",
-          "example": "The student felt she was being pressured to do both jobs during exam week."
-        }
-      ]
-    },
-    {
-      "id": 147,
-      "startMs": 595039,
-      "endMs": 598680,
-      "en": "Men are sharing parental duties more equally than they used to, but are",
-      "zh": "父亲承担的育儿责任比过去更均衡了，不过……",
-      "note": "parental duties 指父母育儿责任；than they used to 省略此前同一个动作。",
+      "id": 118,
+      "startMs": 595080,
+      "endMs": 600360,
+      "en": "Men are sharing parental duties more equally than they used to, but are often still expected to be the provider.",
+      "zh": "父亲承担的育儿责任比过去更均衡了，不过…………人们往往仍期待他们扛起养家的责任。",
+      "note": "parental duties 指父母育儿责任；than they used to 省略此前同一个动作。 provider 在此指主要提供经济支持的人；这是旁白对社会期待的概括。",
       "vocabs": [
         {
           "word": "sharing parental duties",
@@ -2210,27 +1775,12 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 598680,
-      "endMs": 600879,
-      "en": "often still expected to be the provider.",
-      "zh": "……人们往往仍期待他们扛起养家的责任。",
-      "note": "provider 在此指主要提供经济支持的人；这是旁白对社会期待的概括。",
-      "vocabs": [
-        {
-          "word": "be the provider",
-          "meaning": "成为家庭经济支柱",
-          "example": "The character assumes he must be the provider even when his partner earns more."
-        }
-      ]
-    },
-    {
-      "id": 149,
-      "startMs": 600879,
-      "endMs": 604680,
-      "en": "And it's sadly true that usually at least one parent's career is held",
-      "zh": "遗憾的是，通常至少有一位家长的事业发展会受到……",
-      "note": "at least 给出下限；parent's 的所有格修饰 career，被动短语在下一条说完。",
+      "id": 119,
+      "startMs": 600920,
+      "endMs": 605000,
+      "en": "And it's sadly true that usually at least one parent's career is held back.",
+      "zh": "遗憾的是，通常至少有一位家长的事业发展会受到…………阻碍。",
+      "note": "at least 给出下限；parent's 的所有格修饰 career，被动短语在下一条说完。 与上一条 held 连起来才构成 held back，指发展受到拖累，并非字面往后移动。",
       "vocabs": [
         {
           "word": "at least one parent",
@@ -2240,27 +1790,12 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 604680,
-      "endMs": 605560,
-      "en": "back.",
-      "zh": "……阻碍。",
-      "note": "与上一条 held 连起来才构成 held back，指发展受到拖累，并非字面往后移动。",
-      "vocabs": [
-        {
-          "word": "back",
-          "meaning": "向后；在 held back 中表示受到阻碍",
-          "example": "The project was held back by a shortage of materials."
-        }
-      ]
-    },
-    {
-      "id": 151,
-      "startMs": 605560,
-      "endMs": 609080,
-      "en": "In many developed countries, the gender pay gap is chiefly a pay gap",
-      "zh": "按旁白对当时资料的概括，在不少发达国家，性别薪酬差距主要表现为……",
-      "note": "gap 指统计上的收入差异；chiefly 意为主要，不排除其他来源或因素。",
+      "id": 120,
+      "startMs": 605200,
+      "endMs": 610920,
+      "en": "In many developed countries, the gender pay gap is chiefly a pay gap between mothers and everyone else.",
+      "zh": "按旁白对当时资料的概括，在不少发达国家，性别薪酬差距主要表现为…………母亲与其他人之间的薪酬差距。",
+      "note": "gap 指统计上的收入差异；chiefly 意为主要，不排除其他来源或因素。 everyone else 是排除前面已指明群体后的其余人；这是片中的总体概括，不同于对每个家庭的判断。",
       "vocabs": [
         {
           "word": "the gender pay gap",
@@ -2270,24 +1805,9 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 609080,
-      "endMs": 611599,
-      "en": "between mothers and everyone else.",
-      "zh": "……母亲与其他人之间的薪酬差距。",
-      "note": "everyone else 是排除前面已指明群体后的其余人；这是片中的总体概括，不同于对每个家庭的判断。",
-      "vocabs": [
-        {
-          "word": "between mothers and everyone else",
-          "meaning": "母亲与其他人之间",
-          "example": "The report compares average working hours between mothers and everyone else in its sample."
-        }
-      ]
-    },
-    {
-      "id": 153,
-      "startMs": 611599,
-      "endMs": 613680,
+      "id": 121,
+      "startMs": 611660,
+      "endMs": 613160,
       "en": "But it's not just outside pressure.",
       "zh": "但原因并不只有外界的压力。",
       "note": "outside 修饰 pressure，表示压力的来源；not just 并未否定这个因素。",
@@ -2300,9 +1820,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 613680,
-      "endMs": 617199,
+      "id": 122,
+      "startMs": 613780,
+      "endMs": 616540,
       "en": "Our culture of individualism probably plays a role too.",
       "zh": "我们重视个人选择的文化，也可能起了一定作用。",
       "note": "play a role 在这里表示影响结果；probably 和 too 都说明这不是唯一或已确定的原因。",
@@ -2315,9 +1835,9 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 617199,
-      "endMs": 620039,
+      "id": 123,
+      "startMs": 617180,
+      "endMs": 620040,
       "en": "We have only one life to explore, be free, travel...",
       "zh": "人只有这一辈子，想去探索、自由生活、四处旅行……",
       "note": "三个并列动词列出可能想做的事；句末留着省略号，不补原片还没说的话。",
@@ -2330,9 +1850,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 620000,
-      "endMs": 623359,
+      "id": 124,
+      "startMs": 620340,
+      "endMs": 622740,
       "en": "have fun, accomplish something and try to be happy.",
       "zh": "享受生活，做出点成绩，也努力过得开心。",
       "note": "并列的几个动词承接前句，不必另加主语；accomplish 强调做成，而不只是尝试。",
@@ -2345,12 +1865,12 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 623359,
-      "endMs": 627440,
-      "en": "So people commit to partners later in life and often decide against big families or any",
-      "zh": "所以，人们在人生更晚些时候才与伴侣建立长期关系，也常决定不养育一大家子，甚至干脆不",
-      "note": "commit to 在这里表示作出长期承诺；decide against 表示权衡后决定不做，any 接到下一条。",
+      "id": 125,
+      "startMs": 623340,
+      "endMs": 627980,
+      "en": "So people commit to partners later in life and often decide against big families or any at all.",
+      "zh": "所以，人们在人生更晚些时候才与伴侣建立长期关系，也常决定不养育一大家子，甚至干脆不要孩子。",
+      "note": "commit to 在这里表示作出长期承诺；decide against 表示权衡后决定不做，any 接到下一条。 和上一条的 any 连起来是 any at all，强调数量为零；这里补全“不养育任何孩子”的意思。",
       "vocabs": [
         {
           "word": "commit to partners",
@@ -2360,24 +1880,9 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 627440,
-      "endMs": 628439,
-      "en": "at all.",
-      "zh": "要孩子。",
-      "note": "和上一条的 any 连起来是 any at all，强调数量为零；这里补全“不养育任何孩子”的意思。",
-      "vocabs": [
-        {
-          "word": "at all.",
-          "meaning": "根本；完全",
-          "example": "I don't need a receipt at all."
-        }
-      ]
-    },
-    {
-      "id": 159,
-      "startMs": 628439,
-      "endMs": 631900,
+      "id": 126,
+      "startMs": 628420,
+      "endMs": 631040,
       "en": "And that's fair, nobody owes their country babies.",
       "zh": "这也无可厚非：谁都没义务为国家生孩子。",
       "note": "owe 可接“对象＋所欠事物”，也可用来谈义务；这是旁白表达的立场。",
@@ -2390,12 +1895,12 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 631900,
-      "endMs": 636120,
-      "en": "So far no country has successfully managed to increase birth rates significantly, so",
-      "zh": "按旁白当时的判断，还没有哪个国家成功让出生率显著回升，所以",
-      "note": "manage to 强调克服困难后做成某事；so far 限于影片发布时，不能当成永远适用的政策结论。",
+      "id": 127,
+      "startMs": 631580,
+      "endMs": 638480,
+      "en": "So far no country has successfully managed to increase birth rate significantly, so as of now we don't really know what works.",
+      "zh": "按旁白当时的判断，还没有哪个国家成功让出生率显著回升，所以到那时为止，我们还说不准什么办法真正管用。",
+      "note": "manage to 强调克服困难后做成某事；so far 限于影片发布时，不能当成永远适用的政策结论。 what works 作 know 的宾语，work 表示产生想要的效果；此处谈显著提高出生率，不是说各项政策都无效。",
       "vocabs": [
         {
           "word": "has successfully managed to increase",
@@ -2405,24 +1910,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 636120,
-      "endMs": 639199,
-      "en": "as of now we don't really know what works.",
-      "zh": "到那时为止，我们还说不准什么办法真正管用。",
-      "note": "what works 作 know 的宾语，work 表示产生想要的效果；此处谈显著提高出生率，不是说各项政策都无效。",
-      "vocabs": [
-        {
-          "word": "what works",
-          "meaning": "什么办法管用",
-          "example": "Let's try two different formats and see what works."
-        }
-      ]
-    },
-    {
-      "id": 162,
-      "startMs": 639199,
-      "endMs": 643400,
+      "id": 128,
+      "startMs": 638680,
+      "endMs": 642780,
       "en": "But here are a few options to at least make the lives of parents much easier.",
       "zh": "不过，至少有几种办法可以让做父母的轻松许多。",
       "note": "make + 宾语 + 形容词表示使之变得如何；much 修饰比较级，强调程度。",
@@ -2435,12 +1925,12 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 643400,
-      "endMs": 647760,
-      "en": "Free and abundant access to childcare, financial benefits for parents, more and",
-      "zh": "比如免费且充足的托育服务、给父母的经济补助，以及更多",
-      "note": "benefits 在政策语境可指福利或补助；more 后面的名词到下一条才出现。",
+      "id": 129,
+      "startMs": 643280,
+      "endMs": 648540,
+      "en": "Free and abundant access to childcare, financial benefits for parents, more and cheaper housing.",
+      "zh": "比如免费且充足的托育服务、给父母的经济补助，以及更多且更负担得起的住房。",
+      "note": "benefits 在政策语境可指福利或补助；more 后面的名词到下一条才出现。 cheaper 和上一条的 more 同修饰 housing，分别表示可负担性和供应量；这里是在列政策建议。",
       "vocabs": [
         {
           "word": "financial benefits for parents",
@@ -2450,27 +1940,12 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 647760,
-      "endMs": 649640,
-      "en": "cheaper housing.",
-      "zh": "且更负担得起的住房。",
-      "note": "cheaper 和上一条的 more 同修饰 housing，分别表示可负担性和供应量；这里是在列政策建议。",
-      "vocabs": [
-        {
-          "word": "cheaper housing",
-          "meaning": "更便宜的住房",
-          "example": "The new bus line connects the campus with areas that have cheaper housing."
-        }
-      ]
-    },
-    {
-      "id": 165,
-      "startMs": 649640,
-      "endMs": 653759,
-      "en": "Parenthood has to stop being a career obstacle, and our culture needs to become more positive",
-      "zh": "养育孩子不该再成为职业发展的障碍，社会文化也该以更积极的态度",
-      "note": "obstacle 常用来指妨碍进展的因素；has to 在这里表达旁白的主张，不是预测政策效果。",
+      "id": 130,
+      "startMs": 649220,
+      "endMs": 654700,
+      "en": "Parenthood has to stop being a career obstacle, and our culture needs to become more positive towards families.",
+      "zh": "养育孩子不该再成为职业发展的障碍，社会文化也该以更积极的态度看待有孩子的家庭。",
+      "note": "obstacle 常用来指妨碍进展的因素；has to 在这里表达旁白的主张，不是预测政策效果。 towards 接上句 become more positive，说明积极态度的对象。",
       "vocabs": [
         {
           "word": "a career obstacle",
@@ -2480,24 +1955,9 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 653759,
-      "endMs": 655240,
-      "en": "towards families.",
-      "zh": "看待有孩子的家庭。",
-      "note": "towards 接上句 become more positive，说明积极态度的对象。",
-      "vocabs": [
-        {
-          "word": "towards families.",
-          "meaning": "对待家庭；面向家庭",
-          "example": "The venue announced that it would be more welcoming towards families."
-        }
-      ]
-    },
-    {
-      "id": 167,
-      "startMs": 655240,
-      "endMs": 657200,
+      "id": 131,
+      "startMs": 655200,
+      "endMs": 656740,
       "en": "And that's something we can all work on.",
       "zh": "这一点，我们每个人都能出一份力。",
       "note": "work on 指持续处理或改善某事；something 后省略了关系代词 that。",
@@ -2510,9 +1970,9 @@
       ]
     },
     {
-      "id": 168,
-      "startMs": 657200,
-      "endMs": 660799,
+      "id": 132,
+      "startMs": 657220,
+      "endMs": 660400,
       "en": "The next time you sit next to a crying baby, don't be a jerk about it.",
       "zh": "下回你坐在哭闹的宝宝旁边，对人家客气点。",
       "note": "jerk 是非正式的贬义称呼；about it 把批评限定在这件事上的态度。",
@@ -2525,9 +1985,9 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 660799,
-      "endMs": 662420,
+      "id": 133,
+      "startMs": 660840,
+      "endMs": 661580,
       "en": "Kids are hard.",
       "zh": "带孩子可不容易。",
       "note": "hard 此处省略了养育语境，并非说孩子本身有什么问题；短句为上文补出同理心。",
@@ -2540,9 +2000,9 @@
       ]
     },
     {
-      "id": 170,
-      "startMs": 662420,
-      "endMs": 666359,
+      "id": 134,
+      "startMs": 662360,
+      "endMs": 665760,
       "en": "In the end, humanity will not die out because we're having fewer babies.",
       "zh": "说到底，按旁白的判断，人类不会因为孩子生得少了就走向消亡。",
       "note": "die out 用于群体、物种或习俗的消失；这里表达旁白对未来的判断。",
@@ -2555,12 +2015,12 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 666359,
-      "endMs": 670159,
-      "en": "The age and composition of our societies changes quickly, and we need to deal with",
-      "zh": "社会的年龄构成和人口组成正在迅速变化，我们得",
-      "note": "composition 指组成方式；deal with 的宾语 that 续到下一条，回指这些变化。",
+      "id": 135,
+      "startMs": 666240,
+      "endMs": 671860,
+      "en": "The age and composition of our societies changes quickly, and we need to deal with that sooner rather than later.",
+      "zh": "社会的年龄构成和人口组成正在迅速变化，我们得尽早应对，而不是拖到以后。",
+      "note": "composition 指组成方式；deal with 的宾语 that 续到下一条，回指这些变化。 固定搭配，表达不宜把处理拖到以后，一般不指定准确期限。",
       "vocabs": [
         {
           "word": "The age and composition",
@@ -2570,27 +2030,12 @@
       ]
     },
     {
-      "id": 172,
-      "startMs": 670159,
-      "endMs": 672600,
-      "en": "that sooner rather than later.",
-      "zh": "尽早应对，而不是拖到以后。",
-      "note": "固定搭配，表达不宜把处理拖到以后，一般不指定准确期限。",
-      "vocabs": [
-        {
-          "word": "sooner rather than later",
-          "meaning": "越早越好；宜早不宜迟",
-          "example": "Let's check the room booking sooner rather than later."
-        }
-      ]
-    },
-    {
-      "id": 173,
-      "startMs": 672600,
-      "endMs": 676579,
-      "en": "But in the end, of all the incredibly hard challenges we've faced before, why",
-      "zh": "不过说到底，我们以前面对过那么多难得不可思议的挑战，为什么",
-      "note": "of all 引出比较范围；why 所开启的反问到下一条才完整。",
+      "id": 136,
+      "startMs": 672560,
+      "endMs": 678780,
+      "en": "But in the end, of all the incredibly hard challenges we've faced before, why would this be the one we can't solve?",
+      "zh": "不过说到底，我们以前面对过那么多难得不可思议的挑战，为什么偏偏这个就解决不了呢？",
+      "note": "of all 引出比较范围；why 所开启的反问到下一条才完整。 the one 代替 a challenge；we can't solve 是省略关系词的定语从句。",
       "vocabs": [
         {
           "word": "of all the incredibly hard challenges",
@@ -2600,27 +2045,12 @@
       ]
     },
     {
-      "id": 174,
-      "startMs": 676579,
-      "endMs": 678799,
-      "en": "would this be the one we can't solve?",
-      "zh": "偏偏这个就解决不了呢？",
-      "note": "the one 代替 a challenge；we can't solve 是省略关系词的定语从句。",
-      "vocabs": [
-        {
-          "word": "the one we can't solve",
-          "meaning": "那个我们解决不了的难题",
-          "example": "After twenty minutes, this is still the one we can't solve."
-        }
-      ]
-    },
-    {
-      "id": 175,
-      "startMs": 680640,
-      "endMs": 685040,
-      "en": "Getting to the bottom of the population crash starts with analyzing and interpreting massive",
-      "zh": "要弄清人口骤减的底细，得从分析、解读海量",
-      "note": "get to the bottom of 是习语，不指实际深度；massive 的中心词在下一条。",
+      "id": 137,
+      "startMs": 680700,
+      "endMs": 685800,
+      "en": "Getting to the bottom of the population crash starts with analyzing and interpreting massive amounts of data.",
+      "zh": "要弄清人口骤减的底细，得从分析、解读海量数据开始。",
+      "note": "get to the bottom of 是习语，不指实际深度；massive 的中心词在下一条。 与上一条 massive 合成 massive amounts of data；amount 常修饰作为整体计量的事物。",
       "vocabs": [
         {
           "word": "Getting to the bottom of",
@@ -2630,27 +2060,12 @@
       ]
     },
     {
-      "id": 176,
-      "startMs": 685040,
-      "endMs": 686359,
-      "en": "amounts of data.",
-      "zh": "数据开始。",
-      "note": "与上一条 massive 合成 massive amounts of data；amount 常修饰作为整体计量的事物。",
-      "vocabs": [
-        {
-          "word": "amounts of data",
-          "meaning": "大量数据",
-          "example": "The archive contains vast amounts of data about local weather."
-        }
-      ]
-    },
-    {
-      "id": 177,
-      "startMs": 686359,
-      "endMs": 689319,
-      "en": "And if you're looking for a free way to start building your data skills, which are",
-      "zh": "如果你在找一个免费的途径，想开始培养自己的数据能力，而这些能力……",
-      "note": "building 指逐步培养；which are 引导关系从句，这一条在未说完时切到后文。",
+      "id": 138,
+      "startMs": 685920,
+      "endMs": 692700,
+      "en": "And if you're looking for a free way to start building your data skills, which are more essential than ever these days, we recommend brilliant.org.",
+      "zh": "如果你在找一个免费的途径，想开始培养自己的数据能力，而这些能力……如今，这项能力比以往更重要。节目在这里推荐了 Brilliant。",
+      "note": "building 指逐步培养；which are 引导关系从句，这一条在未说完时切到后文。 than ever 与以往不定期的经历比较；这是原片转入赞助的口吻。",
       "vocabs": [
         {
           "word": "start building your data skills",
@@ -2660,27 +2075,12 @@
       ]
     },
     {
-      "id": 178,
-      "startMs": 689319,
-      "endMs": 693480,
-      "en": "more essential than ever these days, we recommend brilliant.org.",
-      "zh": "如今，这项能力比以往更重要。节目在这里推荐了 Brilliant。",
-      "note": "than ever 与以往不定期的经历比较；这是原片转入赞助的口吻。",
-      "vocabs": [
-        {
-          "word": "more essential than ever",
-          "meaning": "比以往任何时候都更重要",
-          "example": "Accurate maps are more essential than ever during road repairs."
-        }
-      ]
-    },
-    {
-      "id": 179,
-      "startMs": 693480,
-      "endMs": 696640,
-      "en": "Brilliant's latest course, Predicting with Probability, will teach you everything",
-      "zh": "据当时广告介绍，Brilliant 的新课《用概率做预测》会讲解……",
-      "note": "with 表所用的方法；斜体或首字母大写常标课程名。",
+      "id": 139,
+      "startMs": 693140,
+      "endMs": 699720,
+      "en": "Brilliant's latest course, Predicting with Probability, will teach you everything you need to get started in data science, no coding required.",
+      "zh": "据当时广告介绍，Brilliant 的新课《用概率做预测》会讲解……入门数据科学所需的知识，而且不要求会编程。",
+      "note": "with 表所用的方法；斜体或首字母大写常标课程名。 省略 is 的宣传式短句，说明该课程所声称的先修条件。",
       "vocabs": [
         {
           "word": "Predicting with Probability",
@@ -2690,27 +2090,12 @@
       ]
     },
     {
-      "id": 180,
-      "startMs": 696640,
-      "endMs": 700359,
-      "en": "you need to get started in data science, no coding required.",
-      "zh": "入门数据科学所需的知识，而且不要求会编程。",
-      "note": "省略 is 的宣传式短句，说明该课程所声称的先修条件。",
-      "vocabs": [
-        {
-          "word": "no coding required",
-          "meaning": "不要求编程；无需编程",
-          "example": "The workshop poster says “no coding required.”"
-        }
-      ]
-    },
-    {
-      "id": 181,
-      "startMs": 700359,
-      "endMs": 705519,
-      "en": "You'll analyze vast data sets, compare distributions, and master fundamental concepts",
-      "zh": "广告称，课程会让你分析大型数据集、比较分布，并掌握一些基础概念，",
-      "note": "distribution 在统计语境中指数据或概率的分布，而不是商品配送。",
+      "id": 140,
+      "startMs": 700320,
+      "endMs": 708920,
+      "en": "You'll analyze vast data sets, compare distributions, and master fundamental concepts that are key to some of the most in-demand careers in today's world.",
+      "zh": "广告称，课程会让你分析大型数据集、比较分布，并掌握一些基础概念，这些概念对当时一些热门职业很重要。",
+      "note": "distribution 在统计语境中指数据或概率的分布，而不是商品配送。 in-demand 作前置形容词带连字符；热门程度按广告当时的表述。",
       "vocabs": [
         {
           "word": "compare distributions",
@@ -2720,27 +2105,12 @@
       ]
     },
     {
-      "id": 182,
-      "startMs": 705519,
-      "endMs": 709500,
-      "en": "that are key to some of the most in-demand careers in today's world.",
-      "zh": "这些概念对当时一些热门职业很重要。",
-      "note": "in-demand 作前置形容词带连字符；热门程度按广告当时的表述。",
-      "vocabs": [
-        {
-          "word": "in-demand careers",
-          "meaning": "市场需求旺盛的职业",
-          "example": "The report lists several in-demand careers in the region."
-        }
-      ]
-    },
-    {
-      "id": 183,
-      "startMs": 709500,
-      "endMs": 713700,
-      "en": "Beyond data, brilliant is the best way to master key concepts in everything from maths",
-      "zh": "节目还推荐用 Brilliant 学数据以外的核心概念，从数学……",
-      "note": "beyond 在这里引出更广的选题；the best way 属营销评价。",
+      "id": 141,
+      "startMs": 709440,
+      "endMs": 715800,
+      "en": "Beyond data, brilliant is the best way to master key concepts in everything from maths and science to computer science and programming.",
+      "zh": "节目还推荐用 Brilliant 学数据以外的核心概念，从数学……和自然科学，到计算机科学和编程。",
+      "note": "beyond 在这里引出更广的选题；the best way 属营销评价。 二者并列但不等同：programming 更偏写程序的实践。",
       "vocabs": [
         {
           "word": "Beyond data",
@@ -2750,27 +2120,12 @@
       ]
     },
     {
-      "id": 184,
-      "startMs": 713700,
-      "endMs": 716379,
-      "en": "and science to computer science and programming.",
-      "zh": "和自然科学，到计算机科学和编程。",
-      "note": "二者并列但不等同：programming 更偏写程序的实践。",
-      "vocabs": [
-        {
-          "word": "computer science and programming",
-          "meaning": "计算机科学和编程",
-          "example": "The college offers evening classes in computer science and programming."
-        }
-      ]
-    },
-    {
-      "id": 185,
-      "startMs": 716379,
-      "endMs": 720180,
-      "en": "Just set your goal and brilliant designs the perfect path, and equips you with the",
-      "zh": "按广告描述，选定目标后，平台会规划一条学习路线，并为你配备……",
-      "note": "equip 人 with 物；perfect 是赞助词的宣传语气，并非适合所有人。",
+      "id": 142,
+      "startMs": 716280,
+      "endMs": 721220,
+      "en": "Just set your goal and brilliant designs the perfect path, and equips you with the right tools to reach it.",
+      "zh": "按广告描述，选定目标后，平台会规划一条学习路线，并为你配备……达到目标所需的工具。",
+      "note": "equip 人 with 物；perfect 是赞助词的宣传语气，并非适合所有人。 it 回指前条的学习目标；to reach 说明工具的用途。",
       "vocabs": [
         {
           "word": "equips you with",
@@ -2780,27 +2135,12 @@
       ]
     },
     {
-      "id": 186,
-      "startMs": 720180,
-      "endMs": 721700,
-      "en": "right tools to reach it.",
-      "zh": "达到目标所需的工具。",
-      "note": "it 回指前条的学习目标；to reach 说明工具的用途。",
-      "vocabs": [
-        {
-          "word": "right tools to reach it",
-          "meaning": "实现目标所需的合适工具",
-          "example": "The kit gives learners the right tools to reach it safely in the simulation."
-        }
-      ]
-    },
-    {
-      "id": 187,
-      "startMs": 721700,
-      "endMs": 725980,
-      "en": "They have thousands of lessons to explore, and each one is interactive like a one-on-one",
-      "zh": "节目说，平台上有成千上万节课可探索，而且每一节都是互动式的，像一份一对一的……",
-      "note": "one-on-one 表一对一；此处只是形容学习体验，不保证真人辅导。",
+      "id": 143,
+      "startMs": 721640,
+      "endMs": 727440,
+      "en": "They have thousands of lessons to explore, and each one is interactive like a one-on-one version of a Kurzgesagt video.",
+      "zh": "节目说，平台上有成千上万节课可探索，而且每一节都是互动式的，像一份一对一的……Kurzgesagt 视频。",
+      "note": "one-on-one 表一对一；此处只是形容学习体验，不保证真人辅导。 承接前句型容类比，而不是说现有视频都转成课程。",
       "vocabs": [
         {
           "word": "interactive like a one-on-one",
@@ -2810,27 +2150,12 @@
       ]
     },
     {
-      "id": 188,
-      "startMs": 725980,
-      "endMs": 728299,
-      "en": "version of a Kurzgesagt video.",
-      "zh": "Kurzgesagt 视频。",
-      "note": "承接前句型容类比，而不是说现有视频都转成课程。",
-      "vocabs": [
-        {
-          "word": "version of a Kurzgesagt video",
-          "meaning": "一个版本的 Kurzgesagt 视频",
-          "example": "The class imagined a paper version of a Kurzgesagt video."
-        }
-      ]
-    },
-    {
-      "id": 189,
-      "startMs": 728299,
-      "endMs": 731659,
-      "en": "We've actually designed a whole series of lessons in collaboration with our friends",
-      "zh": "我们还和 Brilliant 的伙伴合作，做了整整一系列课程，",
-      "note": "in collaboration with 引出合作对象，接在 designed a series 后。",
+      "id": 144,
+      "startMs": 727880,
+      "endMs": 735920,
+      "en": "We've actually designed a whole series of lessons in collaboration with our friends at brilliant that cover the topics from our most popular videos, from rabies and",
+      "zh": "我们还和 Brilliant 的伙伴合作，做了整整一系列课程，讲的是我们那些很受欢迎的视频主题，从狂犬病……",
+      "note": "in collaboration with 引出合作对象，接在 designed a series 后。 popular 指受众欢迎，from 在此开启主题列举；这里只是课程名称或主题。",
       "vocabs": [
         {
           "word": "in collaboration with",
@@ -2840,24 +2165,9 @@
       ]
     },
     {
-      "id": 190,
-      "startMs": 731659,
-      "endMs": 735980,
-      "en": "at brilliant that cover the topics from our most popular videos, from rabies and",
-      "zh": "讲的是我们那些很受欢迎的视频主题，从狂犬病……",
-      "note": "popular 指受众欢迎，from 在此开启主题列举；这里只是课程名称或主题。",
-      "vocabs": [
-        {
-          "word": "our most popular videos",
-          "meaning": "我们最受欢迎的视频",
-          "example": "We made a booklet based on our most popular videos."
-        }
-      ]
-    },
-    {
-      "id": 191,
-      "startMs": 735980,
-      "endMs": 739420,
+      "id": 145,
+      "startMs": 735920,
+      "endMs": 738920,
       "en": "mammalian metabolism to climate science and supernovas.",
       "zh": "和哺乳动物代谢，到气候科学和超新星。",
       "note": "与上一条 from…to 连读，说明主题跨度，不说这些学科是一类。",
@@ -2870,10 +2180,10 @@
       ]
     },
     {
-      "id": 192,
-      "startMs": 739420,
-      "endMs": 742659,
-      "en": "You can try them and many more for free today.",
+      "id": 146,
+      "startMs": 739260,
+      "endMs": 741920,
+      "en": "And you can try them and many more for free today.",
       "zh": "广告当时说，这些课和许多其他课程都可以免费试用。",
       "note": "today 以视频发布时点为参照，不代表现在仍有同一优惠。",
       "vocabs": [
@@ -2885,12 +2195,12 @@
       ]
     },
     {
-      "id": 193,
-      "startMs": 742659,
-      "endMs": 746379,
-      "en": "To get hands-on with Kurzgesagt lessons and explore everything brilliant has to offer,",
-      "zh": "按当时的广告，要亲自体验 Kurzgesagt 的课程，看看 Brilliant 还有什么内容，",
-      "note": "hands-on 强调参与练习；不是外部活动指示，仅是历史口播内容。",
+      "id": 147,
+      "startMs": 742160,
+      "endMs": 750620,
+      "en": "To get hands-on with Kurzgesagt lessons and explore everything brilliant has to offer, you can start your free 30-day trial by signing up at brilliant.org/nutshell.",
+      "zh": "按当时的广告，要亲自体验 Kurzgesagt 的课程，看看 Brilliant 还有什么内容，当时可通过节目提到的注册入口开始为期三十天的免费试用。",
+      "note": "hands-on 强调参与练习；不是外部活动指示，仅是历史口播内容。 30-day 作定语用单数 day；不说明优惠当前有效。",
       "vocabs": [
         {
           "word": "get hands-on with",
@@ -2900,24 +2210,9 @@
       ]
     },
     {
-      "id": 194,
-      "startMs": 746379,
-      "endMs": 751099,
-      "en": "you can start your free 30-day trial by signing up at brilliant.org/nutshell.",
-      "zh": "当时可通过节目提到的注册入口开始为期三十天的免费试用。",
-      "note": "30-day 作定语用单数 day；不说明优惠当前有效。",
-      "vocabs": [
-        {
-          "word": "your free 30-day trial",
-          "meaning": "你的三十天免费试用",
-          "example": "The archived flyer explains when your free 30-day trial would end."
-        }
-      ]
-    },
-    {
-      "id": 195,
-      "startMs": 751099,
-      "endMs": 753319,
+      "id": 148,
+      "startMs": 750760,
+      "endMs": 752960,
       "en": "There's even an extra perk for Kurzgesagt viewers.",
       "zh": "节目还说，Kurzgesagt 的观众当时另有一项福利：",
       "note": "perk 常指附带待遇或优惠，语气较口语。",
@@ -2930,32 +2225,17 @@
       ]
     },
     {
-      "id": 196,
-      "startMs": 753319,
-      "endMs": 757379,
-      "en": "The first 200 people to use the link get 20% off an annual membership once their",
-      "zh": "最先使用该链接的二百人可以在试用……",
-      "note": "off 表从原价扣除；人数、条件和资格均属历史广告。",
+      "id": 149,
+      "startMs": 753300,
+      "endMs": 758100,
+      "en": "The first 200 people to use the link get 20% off an annual membership once their trial ends.",
+      "zh": "最先使用该链接的二百人可以在试用……结束后，享受年度会员费八折。",
+      "note": "off 表从原价扣除；人数、条件和资格均属历史广告。 ends 指一个时段结束；这条补足上一句的 once 条件。",
       "vocabs": [
         {
           "word": "20% off an annual membership",
           "meaning": "年度会员费减免 20%",
           "example": "The flyer advertised 20% off an annual membership."
-        }
-      ]
-    },
-    {
-      "id": 197,
-      "startMs": 757379,
-      "endMs": 758219,
-      "en": "trial ends.",
-      "zh": "结束后，享受年度会员费八折。",
-      "note": "ends 指一个时段结束；这条补足上一句的 once 条件。",
-      "vocabs": [
-        {
-          "word": "trial ends",
-          "meaning": "试用结束",
-          "example": "The reminder arrives before the trial ends."
         }
       ]
     }
