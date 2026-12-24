@@ -6,1861 +6,1816 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 6000,
+      "startMs": 1440,
+      "endMs": 6040,
       "en": "How long do you think it will take before machines do your job better than you do?",
-      "zh": "你觉得，还要多久，机器就能比你更擅长做你的工作？",
-      "note": "do you think 插在疑问词后；嵌入部分用 it will take 的陈述语序。",
+      "zh": "你认为还要多久，机器就能把你的工作做得比你更好？",
+      "note": "how long 与 it will take 询问所需时间；这是2017年原片提出的思考题。",
       "vocabs": [
         {
-          "word": "How long do you think it will take",
-          "meaning": "你觉得要花多久",
-          "example": "How long do you think it will take to walk to the station?"
+          "word": "better than you do",
+          "meaning": "比你做得更好",
+          "example": "She can solve the puzzle better than you do."
         }
       ]
     },
     {
       "id": 2,
-      "startMs": 6000,
-      "endMs": 12000,
+      "startMs": 7120,
+      "endMs": 11340,
       "en": "Automation used to mean big, stupid machines doing repetitive work in factories.",
-      "zh": "以前一说到自动化，人们想到的是大块头的笨机器，在厂里重复干同样的活。",
-      "note": "repetitive 指动作或任务不断重复，并不表示其价值很低。",
+      "zh": "过去自动化意味着工厂里那些又大又笨的机器做着重复性工作。",
+      "note": "used to 表过去常见的情况，暗示后来改变。",
       "vocabs": [
         {
-          "word": "doing repetitive work",
-          "meaning": "做重复性的工作",
-          "example": "The team was spending hours doing repetitive work."
+          "word": "repetitive work",
+          "meaning": "重复性工作",
+          "example": "The tool helps with repetitive work."
         }
       ]
     },
     {
       "id": 3,
-      "startMs": 12000,
-      "endMs": 16000,
-      "en": "By 2017, software was already assisting with flight operations, medical analysis and financial trades.",
-      "zh": "到 2017 年，软件已经在辅助飞行运行、医学分析和金融交易。",
-      "note": "by 加日期给出「不晚于」的时间界限；不是说三类应用都在那一年首次出现。",
+      "startMs": 12100,
+      "endMs": 15760,
+      "en": "Today they can land aircraft, diagnose cancer and trade stocks.",
+      "zh": "如今它们能够让飞机降落、诊断癌症和交易股票。",
+      "note": "today 指2017年原片的时代；这些能力涉及辅助系统和具体应用条件。",
       "vocabs": [
         {
-          "word": "By 2017",
-          "meaning": "到 2017 年时",
-          "example": "By 2017, the library had moved into its new building."
+          "word": "land aircraft",
+          "meaning": "使飞机降落",
+          "example": "The simulator teaches pilots to land aircraft."
         }
       ]
     },
     {
       "id": 4,
-      "startMs": 16000,
-      "endMs": 21000,
-      "en": "The video asks whether newer kinds of automation differ from earlier waves.",
-      "zh": "本片要问的是，新一类自动化与过去几波自动化浪潮相比，有没有不同。",
-      "note": "differ from 引出比较对象；waves 在这里比喻接连发生的几轮技术变化。",
+      "startMs": 16640,
+      "endMs": 20720,
+      "en": "We are entering a new age of automation unlike anything that's come before.",
+      "zh": "我们正进入一个不同于以往任何时期的自动化新时代。",
+      "note": "unlike 表不同于；原片对未来的判断。",
       "vocabs": [
         {
-          "word": "differ from earlier waves",
-          "meaning": "与前几次浪潮有所不同",
-          "example": "The latest proposals differ from earlier waves of reform."
+          "word": "a new age",
+          "meaning": "一个新时代",
+          "example": "The discovery opened a new age of research."
         }
       ]
     },
     {
       "id": 5,
-      "startMs": 21000,
-      "endMs": 28000,
-      "en": "[Evidence note] A 2013 study classified nearly half of U.S. employment as potentially exposed to computerization. It did not measure jobs actually lost.",
-      "zh": "【证据说明】2013 年的一项研究把美国近半数就业岗位归为可能受计算机化影响的岗位。它没有测量实际流失了多少岗位。",
-      "note": "potentially 将结论限定为可能受影响；exposed 不等于岗位已经消失或必然消失。 本条为带证据注释的英语学习版，并非逐字字幕。原 2013 年研究：https://www.oxfordmartin.ox.ac.uk/downloads/academic/The_Future_of_Employment.pdf",
+      "startMs": 21480,
+      "endMs": 27860,
+      "en": "According to a 2013 study, almost half of all jobs in the US could potentially be automated in the next two decades.",
+      "zh": "根据2013年的一项研究，美国近一半工作在接下来的二十年中可能被自动化。",
+      "note": "potentially 表潜在可能；这项研究估计职业的自动化暴露或可行性，并非实际失业预测。",
       "vocabs": [
         {
-          "word": "potentially exposed to computerization",
-          "meaning": "可能受到计算机化影响",
-          "example": "The survey identifies roles potentially exposed to computerization without counting actual layoffs."
+          "word": "could potentially",
+          "meaning": "有可能",
+          "example": "The change could potentially save time."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 28000,
-      "endMs": 33000,
+      "startMs": 27860,
+      "endMs": 33360,
       "en": "But wait, hasn't automation been around for decades? What's different this time?",
-      "zh": "等等，自动化不是已经有几十年了吗？这次到底有什么不同？",
-      "note": "be around 常指某事物早已存在；for decades 表示持续的时间。",
+      "zh": "但等等，自动化不是已经存在几十年了吗？这一次有什么不同？",
+      "note": "be around 表存在；反问引出主题。",
       "vocabs": [
         {
-          "word": "been around for decades",
-          "meaning": "已经存在几十年",
-          "example": "The old ferry service has been around for decades."
+          "word": "been around",
+          "meaning": "已经存在",
+          "example": "The tradition has been around for years."
         }
       ]
     },
     {
       "id": 7,
-      "startMs": 47000,
-      "endMs": 52000,
-      "en": "Past innovations often raised productivity and changed how work was done.",
-      "zh": "过去的创新往往提高了生产率，也改变了工作的方式。",
-      "note": "how 引导宾语从句，work was done 是被动形式，重点在工作怎么完成。",
+      "startMs": 46380,
+      "endMs": 52280,
+      "en": "Things used to be simple. Innovation made human work easier and productivity rose.",
+      "zh": "过去事情比较简单。创新让人的工作更容易，生产率也提高了。",
+      "note": "rose 是 rise 的过去式；这是原片概括。",
       "vocabs": [
         {
-          "word": "changed how work was done",
-          "meaning": "改变了工作的方式",
-          "example": "The shared calendar changed how work was done across the team."
+          "word": "productivity rose",
+          "meaning": "生产率提高了",
+          "example": "Productivity rose after the change."
         }
       ]
     },
     {
       "id": 8,
-      "startMs": 52000,
-      "endMs": 58000,
-      "en": "That can mean producing more goods or services per hour of work.",
-      "zh": "这可能意味着每工作一小时，就能提供更多商品或服务。",
-      "note": "per 给出计量基准；这里是单位工时，而不是总产出。",
+      "startMs": 52600,
+      "endMs": 57740,
+      "en": "Which means that more staff or services could be produced per hour using the same amount of human workers.",
+      "zh": "也就是说，用同样多的工人，每小时可以生产更多产品或提供更多服务。",
+      "note": "per hour 表每小时；生产率衡量投入与产出的关系。 作者英文字幕及两路识别、慢速复识别均作 staff（员工）；根据上下文很可能原意为 stuff（物品、产品），译文按语境表达。注意两个单词的区别，不把语义校订冒充原音。",
       "vocabs": [
         {
-          "word": "per hour of work",
-          "meaning": "每工作一小时",
-          "example": "The team processed more requests per hour of work."
+          "word": "per hour",
+          "meaning": "每小时",
+          "example": "The machine can pack fifty boxes per hour."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 58000,
-      "endMs": 66000,
-      "en": "Some jobs disappeared, and other types of work expanded. Workers did not all benefit equally.",
-      "zh": "有些岗位消失了，其他类型的工作却扩大了规模。劳动者并没有同等受益。",
-      "note": "not all 是否定「全都」；equally 强调收益分布，不是在说大家都没受益。",
+      "startMs": 58460,
+      "endMs": 62780,
+      "en": "This eliminated many jobs, but also created other jobs that were better,",
+      "zh": "这淘汰了许多工作，却也创造了其他更好的工作，",
+      "note": "eliminate 表消除；better 是原片整体评价，转型的收益并不平均。",
       "vocabs": [
         {
-          "word": "did not all benefit equally",
-          "meaning": "并非都同等受益",
-          "example": "The departments did not all benefit equally from the extra funding."
+          "word": "eliminated",
+          "meaning": "消除了；淘汰了",
+          "example": "The update eliminated several unnecessary steps."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 66000,
-      "endMs": 74000,
-      "en": "Higher productivity and new job categories can coexist with disruption and job loss.",
-      "zh": "生产率提高、新岗位类型出现，可以和就业冲击、岗位流失同时发生。",
-      "note": "coexist with 表示二者并存，提醒读者不能因为一个出现就排除另一个。",
+      "startMs": 63200,
+      "endMs": 66220,
+      "en": "which was important because the growing population needed work.",
+      "zh": "这很重要，因为不断增长的人口需要工作。",
+      "note": "which 承接上一句的新增就业。",
       "vocabs": [
         {
-          "word": "can coexist with",
-          "meaning": "可以和……同时存在",
-          "example": "A busy cultural scene can coexist with quiet residential streets."
+          "word": "the growing population",
+          "meaning": "增长的人口",
+          "example": "The city built schools for the growing population."
         }
       ]
     },
     {
       "id": 11,
-      "startMs": 74000,
-      "endMs": 80000,
-      "en": "Living standards rose in many places over the long run, for several reasons.",
-      "zh": "从长期看，许多地方的生活水平提高了，背后有多个原因。",
-      "note": "强调拉长时间后的趋势；in many places 限定范围，for several reasons 排除单一归因。",
+      "startMs": 67020,
+      "endMs": 74380,
+      "en": "So in a nutshell, innovation, higher productivity, fewer old jobs, and many new and often better jobs.",
+      "zh": "简言之，创新、生产率提高、旧岗位减少，以及许多新岗位，且往往更好。",
+      "note": "in a nutshell 是简洁概括的习语。",
       "vocabs": [
         {
-          "word": "over the long run",
-          "meaning": "从长期来看",
-          "example": "Over the long run, the new ticket system saved time."
+          "word": "in a nutshell",
+          "meaning": "简而言之",
+          "example": "In a nutshell, the plan is simpler."
         }
       ]
     },
     {
       "id": 12,
-      "startMs": 81000,
-      "endMs": 85000,
-      "en": "The mix of jobs has changed over time.",
-      "zh": "随着时间推移，就业结构也发生了变化。",
-      "note": "mix 作名词强调不同成分的组合，不是岗位总数。",
+      "startMs": 75260,
+      "endMs": 79840,
+      "en": "Overall, this worked well for a majority of people and living standards improved.",
+      "zh": "总体而言，这对大多数人效果不错，生活水平也提高了。",
+      "note": "overall 表总体上；原片历史概括，影响因群体而异。",
       "vocabs": [
         {
-          "word": "The mix of jobs",
-          "meaning": "就业结构；各类岗位的组合",
-          "example": "The mix of jobs downtown changed after the station opened."
+          "word": "living standards",
+          "meaning": "生活水平",
+          "example": "The survey compares living standards."
         }
       ]
     },
     {
       "id": 13,
-      "startMs": 85000,
-      "endMs": 91000,
-      "en": "In many economies, employment moved from agriculture toward industry as production changed.",
-      "zh": "许多经济体的生产方式发生变化，就业也从农业向工业转移。",
-      "note": "from A toward B 标明起点和方向；toward 不意味着农业岗位全部消失。",
+      "startMs": 81080,
+      "endMs": 84320,
+      "en": "There's a clear progression in terms of what humans did for a living.",
+      "zh": "人类谋生方式有着清晰的演变过程。",
+      "note": "in terms of 表就某方面而言。",
       "vocabs": [
         {
-          "word": "moved from agriculture toward industry",
-          "meaning": "从农业向工业转移",
-          "example": "In the documentary, local employment moved from agriculture toward industry."
+          "word": "for a living",
+          "meaning": "为了谋生",
+          "example": "She teaches music for a living."
         }
       ]
     },
     {
       "id": 14,
-      "startMs": 91000,
-      "endMs": 97000,
-      "en": "Service employment grew over time in many of those economies.",
-      "zh": "其中许多经济体的服务业就业也逐渐增长。",
-      "note": "service employment 指服务行业的就业；后面的 many of those economies 不包含所有经济体。",
+      "startMs": 84760,
+      "endMs": 86860,
+      "en": "For the longest time, we worked in agriculture.",
+      "zh": "在很长一段时间里，我们从事农业。",
+      "note": "for the longest time 表非常长的一段时期。",
       "vocabs": [
         {
-          "word": "Service employment grew",
-          "meaning": "服务业就业增长",
-          "example": "Service employment grew as more shops opened."
+          "word": "in agriculture",
+          "meaning": "从事农业",
+          "example": "Many people once worked in agriculture."
         }
       ]
     },
     {
       "id": 15,
-      "startMs": 97000,
-      "endMs": 102000,
-      "en": "Later came the growth of digital technology.",
-      "zh": "再后来，数字技术发展起来。",
-      "note": "Later came … 是把时间副词置于句首的倒装，主语放在 came 后。",
+      "startMs": 86860,
+      "endMs": 90760,
+      "en": "With the Industrial Revolution, this shifted to production jobs,",
+      "zh": "工业革命到来后，人们转向生产制造岗位，",
+      "note": "shift to 表转向；原片概括主要产业变化。",
       "vocabs": [
         {
-          "word": "the growth of digital technology",
-          "meaning": "数字技术的发展",
-          "example": "The exhibit traces the growth of digital technology in publishing."
+          "word": "production jobs",
+          "meaning": "生产制造岗位",
+          "example": "The region attracted many production jobs."
         }
       ]
     },
     {
       "id": 16,
-      "startMs": 102000,
-      "endMs": 109000,
-      "en": "The video asks whether it could change some parts of work more quickly than previous technologies.",
-      "zh": "本片问的是，与过往技术相比，数字技术会不会更快改变工作中的某些环节。",
-      "note": "比较的是变化速度；some parts 只限定在部分工作环节。",
+      "startMs": 91540,
+      "endMs": 96020,
+      "en": "and as automation became more widespread, humans shifted into service jobs.",
+      "zh": "随着自动化更加普及，人们转向服务业岗位。",
+      "note": "as 引出同步变化；widespread 指广泛存在。",
       "vocabs": [
         {
-          "word": "more quickly than previous technologies",
-          "meaning": "比以往技术更快",
-          "example": "The new platform spread more quickly than previous technologies."
+          "word": "more widespread",
+          "meaning": "更广泛",
+          "example": "The practice became more widespread."
         }
       ]
     },
     {
       "id": 17,
-      "startMs": 109000,
-      "endMs": 114000,
-      "en": "Can new kinds of work offset the losses?",
-      "zh": "新工作能弥补流失的岗位吗？",
-      "note": "offset 指用一项增加来抵消另一项减少；本句仍在提问，不是预报结果。",
+      "startMs": 97200,
+      "endMs": 101120,
+      "en": "And then only a few moments ago in human history, the Information Age happened.",
+      "zh": "而后就在相对于人类历史的短短一瞬间，信息时代来临。",
+      "note": "a few moments 是形容相对短暂的时间。",
       "vocabs": [
         {
-          "word": "offset the losses",
-          "meaning": "抵消损失；弥补流失",
-          "example": "The added bookings helped offset the losses from cancellations."
+          "word": "the Information Age",
+          "meaning": "信息时代",
+          "example": "The book explores the Information Age."
         }
       ]
     },
     {
       "id": 18,
-      "startMs": 114000,
-      "endMs": 120000,
-      "en": "Some digital businesses can reach many customers without employing as many people as a large manufacturer.",
-      "zh": "有些数字企业能接触大量客户，员工人数却不必和大型制造商一样多。",
-      "note": "without 后用动名词 employing；as many people as 比较人数，some 限定企业范围。",
+      "startMs": 101980,
+      "endMs": 108600,
+      "en": "Suddenly, the rules were different. Our jobs are now being taken over by machines much faster than they were in the past.",
+      "zh": "突然，规则变了。如今机器接管我们的工作，速度比过去快得多。",
+      "note": "be taken over 是被动语态；这属于2017年原片对变化速度的观点。",
       "vocabs": [
         {
-          "word": "without employing as many people",
-          "meaning": "不用雇用同样多的人",
-          "example": "A small bookshop can run online orders without employing as many people as a large retailer."
+          "word": "taken over by",
+          "meaning": "被……接管",
+          "example": "The service was taken over by a new team."
         }
       ]
     },
     {
       "id": 19,
-      "startMs": 120000,
-      "endMs": 128000,
-      "en": "The video contrasts a major U.S. automaker in 1979",
-      "zh": "片中拿 1979 年的一家美国大型汽车制造商，",
-      "note": "automaker 是汽车制造企业，不是制造汽车的单个工人；比较对象接在下一条。",
+      "startMs": 109080,
+      "endMs": 113200,
+      "en": "That's worrying, of course, but innovation will clearly save us, right?",
+      "zh": "当然让人担忧，不过创新显然会拯救我们，对吧？",
+      "note": "反问带有质疑意味。",
       "vocabs": [
         {
-          "word": "a major U.S. automaker",
-          "meaning": "一家美国大型汽车制造商",
-          "example": "The exhibition includes early brochures from a major U.S. automaker."
+          "word": "that's worrying",
+          "meaning": "这令人担忧",
+          "example": "That's worrying if the deadline is near."
         }
       ]
     },
     {
       "id": 20,
-      "startMs": 128000,
-      "endMs": 135000,
-      "en": "with a major technology company in 2012.",
-      "zh": "和 2012 年的一家大型科技公司作对比。",
-      "note": "major 在这里指有相当规模或地位；with 承接上句 contrasts A with B。",
+      "startMs": 114040,
+      "endMs": 119820,
+      "en": "While new Information Age industries are booming, they are creating fewer and fewer new jobs.",
+      "zh": "信息时代的新行业虽然蓬勃发展，却创造越来越少的新岗位。",
+      "note": "while 表对比；原片论点，不能由个别企业比较证明整体就业趋势。",
       "vocabs": [
         {
-          "word": "a major technology company",
-          "meaning": "一家大型科技公司",
-          "example": "She once helped design a community event for a major technology company."
+          "word": "fewer and fewer",
+          "meaning": "越来越少的",
+          "example": "There are fewer and fewer empty seats."
         }
       ]
     },
     {
       "id": 21,
-      "startMs": 135000,
-      "endMs": 140000,
-      "en": "This is an illustration, not a measure of how many jobs either sector creates across the economy.",
-      "zh": "这只是个例子，并不是在统计这两个行业各自在整个经济中创造了多少岗位。",
-      "note": "not a measure 明确个别案例不能代表统计口径或整个行业。",
+      "startMs": 120860,
+      "endMs": 127360,
+      "en": "In 1979, General Motors employed more than 800,000 workers and made about 11 billion US dollars.",
+      "zh": "1979年，通用汽车雇佣超过八十万工人，赚取约110亿美元。",
+      "note": "原片历史企业数据；made 未明确会计口径，不能当作可直接比较的现时财务指标。",
       "vocabs": [
         {
-          "word": "an illustration, not a measure",
-          "meaning": "一个例子，并不是一项衡量",
-          "example": "The photo is an illustration, not a measure of attendance."
+          "word": "employed",
+          "meaning": "雇佣",
+          "example": "The company employed hundreds of people."
         }
       ]
     },
     {
       "id": 22,
-      "startMs": 140000,
-      "endMs": 143000,
-      "en": "Indirect work, supply chains and contractors can change the comparison.",
-      "zh": "把间接就业、供应链和承包商纳入考虑，比较结果可能会变。",
-      "note": "can 表示可能；comparison 描述把两个对象放在一起对照之后的结果。",
+      "startMs": 127780,
+      "endMs": 134020,
+      "en": "In 2012, Google made about 14 billion US dollars while employing 58,000 people.",
+      "zh": "2012年，谷歌赚取约140亿美元，同时雇佣五万八千人。",
+      "note": "while 表伴随对比；原片历史数据，收入、利润和供应链口径均需区分。",
       "vocabs": [
         {
-          "word": "can change the comparison",
-          "meaning": "可能改变比较结果",
-          "example": "Including travel time can change the comparison between the routes."
+          "word": "while employing",
+          "meaning": "同时雇佣",
+          "example": "The factory expanded while employing local workers."
         }
       ]
     },
     {
       "id": 23,
-      "startMs": 143000,
-      "endMs": 147000,
-      "en": "Automation also affects established industries such as cars.",
-      "zh": "自动化也影响着汽车这样的成熟行业。",
-      "note": "established 指已有一定历史和规模，而不是政府正式设立。",
+      "startMs": 135220,
+      "endMs": 140040,
+      "en": "You may not like this comparison, but Google is an example of what created new jobs in the past:",
+      "zh": "你可能不喜欢这个比较，但谷歌代表了过去创造新岗位的一类事物：",
+      "note": "comparison 是比较；此处仅是企业实例。",
       "vocabs": [
         {
-          "word": "established industries",
-          "meaning": "成熟行业；早已形成的产业",
-          "example": "The conference brought together startups and established industries."
+          "word": "an example of",
+          "meaning": "……的例子",
+          "example": "This is an example of effective teamwork."
         }
       ]
     },
     {
       "id": 24,
-      "startMs": 147000,
-      "endMs": 152000,
-      "en": "The expansion of car production created new jobs and businesses.",
-      "zh": "汽车产量的增长带来了新岗位和新企业。",
-      "note": "created 描述过去的结果；本句没有声称这些岗位就足以抵消所有损失。",
+      "startMs": 140600,
+      "endMs": 142060,
+      "en": "Innovative new industries.",
+      "zh": "富有创新性的新产业。",
+      "note": "innovative 表具有创新性。",
       "vocabs": [
         {
-          "word": "created new jobs and businesses",
-          "meaning": "创造了新岗位和新企业",
-          "example": "The redevelopment created new jobs and businesses near the harbor."
+          "word": "innovative",
+          "meaning": "创新的",
+          "example": "They developed an innovative design."
         }
       ]
     },
     {
       "id": 25,
-      "startMs": 152000,
-      "endMs": 155000,
-      "en": "Cars transformed our way of life.",
-      "zh": "汽车改变了我们的生活方式。",
-      "note": "transform 表示很大的改变；way of life 是「生活方式」的固定搭配。",
+      "startMs": 142780,
+      "endMs": 146840,
+      "en": "Old innovative industries are running out of steam. Just look at cars.",
+      "zh": "过去具有创新性的产业正在失去动力。看看汽车就知道。",
+      "note": "run out of steam 是习语，表示势头减弱。",
       "vocabs": [
         {
-          "word": "transformed our way of life",
-          "meaning": "改变了我们的生活方式",
-          "example": "Reliable public transport transformed our way of life."
+          "word": "running out of steam",
+          "meaning": "逐渐失去动力",
+          "example": "The campaign was running out of steam."
         }
       ]
     },
     {
       "id": 26,
-      "startMs": 155000,
-      "endMs": 161080,
-      "en": "They also reshaped cities and supported work directly and through other industries.",
-      "zh": "汽车还改变了城市形态，既直接带来就业，也通过其他行业带动工作机会。",
-      "note": "两个部分区分直接就业与在别的行业带动的就业，不代表所有影响的净总和。",
+      "startMs": 146860,
+      "endMs": 151800,
+      "en": "When they became a thing 100 years ago, they created huge industries.",
+      "zh": "一百年前汽车开始流行时，创造了庞大的产业。",
+      "note": "became a thing 表某事物出现并流行；100年相对于2017年。",
       "vocabs": [
         {
-          "word": "directly and through other industries",
-          "meaning": "直接地，也通过其他行业",
-          "example": "The port supports jobs directly and through other industries."
+          "word": "became a thing",
+          "meaning": "开始流行或出现",
+          "example": "Online meetings became a thing."
         }
       ]
     },
     {
       "id": 27,
-      "startMs": 161080,
-      "endMs": 166480,
-      "en": "Decades of investment helped expand this industry.",
-      "zh": "几十年的投资，帮助这个行业逐渐扩大。",
-      "note": "decades of 表示长期积累；helped 不表示投资是唯一原因。",
+      "startMs": 152640,
+      "endMs": 156600,
+      "en": "Cars transformed our way of life, our infrastructure, and our cities.",
+      "zh": "汽车改变了我们的生活方式、基础设施和城市。",
+      "note": "transform 表深刻改变。",
       "vocabs": [
         {
-          "word": "Decades of investment",
-          "meaning": "几十年的投资",
-          "example": "Decades of investment helped the library build its collection."
+          "word": "our way of life",
+          "meaning": "我们的生活方式",
+          "example": "Technology changed our way of life."
         }
       ]
     },
     {
       "id": 28,
-      "startMs": 166480,
-      "endMs": 171160,
-      "en": "New waves of car technology can shift employment among types of work.",
-      "zh": "新一波汽车技术可能使就业从某些工种转向其他工种。",
-      "note": "shift 在这里说的是就业分布变化，不能由此判断总岗位数一定增减。",
+      "startMs": 157420,
+      "endMs": 160780,
+      "en": "Millions of people found jobs either directly or indirectly.",
+      "zh": "数百万人直接或间接获得了工作。",
+      "note": "either...or... 表两种可能。",
       "vocabs": [
         {
-          "word": "shift employment",
-          "meaning": "让就业发生转移",
-          "example": "A new service can shift employment between departments."
+          "word": "directly or indirectly",
+          "meaning": "直接或间接地",
+          "example": "The project affected us directly or indirectly."
         }
       ]
     },
     {
       "id": 29,
-      "startMs": 171160,
-      "endMs": 176039,
-      "en": "Their net effect depends on production, demand, supply chains and policy.",
-      "zh": "净效应要看生产、需求、供应链和政策。",
-      "note": "net 指合计各方面增减后的结果；their 回指汽车技术的变化。",
+      "startMs": 161520,
+      "endMs": 164100,
+      "en": "Decades of investment kept this momentum going.",
+      "zh": "数十年的投资让这一势头持续下去。",
+      "note": "keep...going 表使……持续。",
       "vocabs": [
         {
-          "word": "Their net effect",
-          "meaning": "它们的净效应",
-          "example": "Their net effect is difficult to estimate from one quarter of data."
+          "word": "kept this momentum going",
+          "meaning": "保持了这一势头",
+          "example": "Regular practice kept this momentum going."
         }
       ]
     },
     {
       "id": 30,
-      "startMs": 176039,
-      "endMs": 181839,
-      "en": "What about the internet?",
-      "zh": "那互联网呢？",
-      "note": "What about…? 常用来切换到一个新的比较对象。",
+      "startMs": 164940,
+      "endMs": 171400,
+      "en": "Today, this process is largely complete. Innovation in the car industry does not create as many jobs as it used to.",
+      "zh": "如今这一过程基本完成。汽车产业的创新不像过去那样创造那么多岗位。",
+      "note": "today 指2017年；就业净影响还取决于产业链和需求。",
       "vocabs": [
         {
-          "word": "What about the internet?",
-          "meaning": "那互联网又怎么样？",
-          "example": "We've discussed phone access. What about the internet?"
+          "word": "largely complete",
+          "meaning": "基本完成",
+          "example": "The renovation is largely complete."
         }
       ]
     },
     {
       "id": 31,
-      "startMs": 181839,
-      "endMs": 187240,
-      "en": "Some commentators have compared it to electrification.",
-      "zh": "有些评论者把互联网的兴起和电气化作对比。",
-      "note": "compare A to B 可以突出相似处；it 指互联网，不表示两次变化有相同结果。",
+      "startMs": 171900,
+      "endMs": 176440,
+      "en": "While electric cars are great and all, they won't create millions of new jobs.",
+      "zh": "虽然电动汽车很棒，但它们不会创造数百万新岗位。",
+      "note": "and all 是口语补充；此为原片预测，不是已核实事实。",
       "vocabs": [
         {
-          "word": "compared it to electrification",
-          "meaning": "把它与电气化相比",
-          "example": "The article compared it to electrification without claiming the effects were identical."
+          "word": "electric cars",
+          "meaning": "电动汽车",
+          "example": "Electric cars are common in the city."
         }
       ]
     },
     {
       "id": 32,
-      "startMs": 187240,
-      "endMs": 190679,
-      "en": "The video uses that analogy to ask how digital innovation differs.",
-      "zh": "影片借这个比喻来问：数字创新又有什么不同？",
-      "note": "how 引导间接疑问，保留主语在动词前的陈述语序。",
+      "startMs": 177300,
+      "endMs": 179300,
+      "en": "But wait, what about the Internet?",
+      "zh": "但等等，互联网呢？",
+      "note": "what about 引出另一对象。",
       "vocabs": [
         {
-          "word": "how digital innovation differs",
-          "meaning": "数字创新有何不同",
-          "example": "The course examines how digital innovation differs across sectors."
+          "word": "what about",
+          "meaning": "……又如何",
+          "example": "What about the other route?"
         }
       ]
     },
     {
       "id": 33,
-      "startMs": 190679,
-      "endMs": 195480,
-      "en": "The internet created industries and changed existing ones.",
-      "zh": "互联网催生了新的行业，也改变了原有行业。",
-      "note": "ones 代替复数名词 industries；existing 指变化前已经存在的。",
+      "startMs": 180200,
+      "endMs": 185760,
+      "en": "Some technologists argue that the Internet is an innovation on a par with the introduction of electricity.",
+      "zh": "有技术专家认为，互联网是与电力普及同等重要的创新。",
+      "note": "on a par with 表与……处于同一水平。",
       "vocabs": [
         {
-          "word": "changed existing ones",
-          "meaning": "改变了原有的那些",
-          "example": "The new system introduced new roles and changed existing ones."
+          "word": "on a par with",
+          "meaning": "与……相当",
+          "example": "The result was on a par with last year's."
         }
       ]
     },
     {
       "id": 34,
-      "startMs": 195480,
-      "endMs": 199159,
-      "en": "Employment gains and losses were uneven across industries and locations.",
-      "zh": "不同产业和地区，增加和失去的就业机会并不均衡。",
-      "note": "gain 和 loss 并列，说明比较需要把两边都考虑进去。",
+      "startMs": 186320,
+      "endMs": 190960,
+      "en": "If we go with this comparison, we see how our modern innovation differs from the old one.",
+      "zh": "如果采用这个比较，我们就会看到现代创新与过去有何不同。",
+      "note": "go with 表选择或接受；differ from 表不同。",
       "vocabs": [
         {
-          "word": "Employment gains and losses",
-          "meaning": "新增与减少的就业机会",
-          "example": "Employment gains and losses varied across the region."
+          "word": "differs from",
+          "meaning": "与……不同",
+          "example": "The second design differs from the first."
         }
       ]
     },
     {
       "id": 35,
-      "startMs": 199159,
-      "endMs": 204920,
-      "en": "The video contrasts Blockbuster near its peak with Netflix in 2016.",
-      "zh": "影片把接近鼎盛期的百视达，与2016年的 Netflix 作了对照。",
-      "note": "peak 在这里指事业最兴盛的阶段；这一比较用的是不同时点的历史样本。",
+      "startMs": 191640,
+      "endMs": 196960,
+      "en": "The Internet created new industries, but they're not creating enough jobs to keep up with population growth",
+      "zh": "互联网创造了新产业，却没有创造足够岗位来跟上人口增长，",
+      "note": "keep up with 指跟上速度；这是2017年的论点，不能直接当成当下统计。",
       "vocabs": [
         {
-          "word": "near its peak",
-          "meaning": "接近鼎盛时期",
-          "example": "The chart shows the old network near its peak."
+          "word": "keep up with",
+          "meaning": "跟上",
+          "example": "It's hard to keep up with every change."
         }
       ]
     },
     {
       "id": 36,
-      "startMs": 204920,
-      "endMs": 211560,
-      "en": "Their business models and workforces differed,",
-      "zh": "这两家的商业模式和员工队伍并不一样，",
-      "note": "workforce 是工作人员的总体；不同模式下的人数不能脱离背景直接对照。",
+      "startMs": 196960,
+      "endMs": 200060,
+      "en": "or to compensate for the industries the Internet is killing.",
+      "zh": "或弥补互联网正在淘汰的产业。",
+      "note": "compensate for 表弥补；产业变迁不等同于等量岗位损失。",
       "vocabs": [
         {
-          "word": "business models and workforces",
-          "meaning": "商业模式和员工队伍",
-          "example": "The report compares their business models and workforces."
+          "word": "compensate for",
+          "meaning": "弥补",
+          "example": "We changed the schedule to compensate for the delay."
         }
       ]
     },
     {
       "id": 37,
-      "startMs": 211560,
-      "endMs": 216800,
-      "en": "so their headcounts alone do not show the overall job effect of streaming.",
-      "zh": "所以，光看两家公司的员工人数，不能说明流媒体对整体就业有什么影响。",
-      "note": "headcount 指人数，alone 表示只用这一项；公司直接雇员不等于产业净就业。",
+      "startMs": 200520,
+      "endMs": 207460,
+      "en": "At its peak in 2004, Blockbuster had 84,000 employees and made 6 billion US dollars in revenue.",
+      "zh": "2004年处于鼎盛时期的百视达有八万四千名员工，营收60亿美元。",
+      "note": "at its peak 指高峰期；原片历史数据，不测量整个经济的岗位变化。",
       "vocabs": [
         {
-          "word": "headcounts alone",
-          "meaning": "单看员工人数",
-          "example": "Headcounts alone do not capture the work done by contractors."
+          "word": "at its peak",
+          "meaning": "在其鼎盛时期",
+          "example": "The festival attracted thousands at its peak."
         }
       ]
     },
     {
       "id": 38,
-      "startMs": 216800,
-      "endMs": 221320,
-      "en": "The original production team also cited its own small 2017 staff as an example of online reach.",
-      "zh": "制作团队也举了自身2017年的例子：人不多，却能通过网络触达很多观众。",
-      "note": "reach 此处作名词，强调能触达多少人；它不是普遍的用工比例。",
+      "startMs": 208280,
+      "endMs": 214100,
+      "en": "In 2016, Netflix had 4,500 employees and made $9 billion in revenue.",
+      "zh": "2016年，奈飞有四千五百名员工，营收90亿美元。",
+      "note": "revenue 是营收，不等同于利润；公司和时代规模口径不同。",
       "vocabs": [
         {
-          "word": "an example of online reach",
-          "meaning": "网络传播范围的一个例子",
-          "example": "The speaker cited the campaign as an example of online reach."
+          "word": "in revenue",
+          "meaning": "营收为……",
+          "example": "The report lists total sales in revenue."
         }
       ]
     },
     {
       "id": 39,
-      "startMs": 221320,
-      "endMs": 225960,
-      "en": "Reaching the same number of viewers does not require the same production and distribution model.",
-      "zh": "触达同样多的观众，不一定要用同样的制作和分发模式。",
-      "note": "动名词短语作主语；相同的受众规模并不表示工作流程相同。",
+      "startMs": 215020,
+      "endMs": 221300,
+      "en": "Or take us, for example. With a full-time team of just 12 people, Kurzgesagt reaches millions of people.",
+      "zh": "或者以我们为例。Kurzgesagt仅有十二人的全职团队，却能触及数百万人。",
+      "note": "just 强调数量少；这是2017年当时的团队规模。",
       "vocabs": [
         {
-          "word": "Reaching the same number of viewers",
-          "meaning": "触达同样多的观众",
-          "example": "Reaching the same number of viewers took less time on the second platform."
+          "word": "a full-time team",
+          "meaning": "一支全职团队",
+          "example": "The studio has a full-time team."
         }
       ]
     },
     {
       "id": 40,
-      "startMs": 225960,
-      "endMs": 229680,
-      "en": "Digital companies can sometimes scale without hiring proportionately.",
-      "zh": "数字企业有时能够扩大规模，却不需要按同样比例增加员工。",
-      "note": "scale 在此作动词，指扩张运营范围；sometimes 表明并非每家企业都一样。",
+      "startMs": 221780,
+      "endMs": 225260,
+      "en": "A TV station with the same amount of viewers needs way more employees.",
+      "zh": "拥有同样多观众的电视台则需要多得多的员工。",
+      "note": "way 是程度副词，表示远远；工作范围可能不同。",
       "vocabs": [
         {
-          "word": "scale without hiring proportionately",
-          "meaning": "扩大规模却不按比例增员",
-          "example": "The platform was built to scale without hiring proportionately."
+          "word": "way more",
+          "meaning": "多得多",
+          "example": "The second box holds way more."
         }
       ]
     },
     {
       "id": 41,
-      "startMs": 229680,
-      "endMs": 233680,
-      "en": "That raises a separate question about the kinds of jobs new technology creates.",
-      "zh": "这又带来了一个不同的问题：新技术创造的是哪一类工作？",
-      "note": "raise a question 意为提出问题；separate 表示与前面“有多少”的问题不同。",
+      "startMs": 226320,
+      "endMs": 230600,
+      "en": "Innovation in the Information Age doesn't equate to the creation of enough new jobs,",
+      "zh": "信息时代的创新并不等于创造足够的新岗位，",
+      "note": "equate to 表等同于；属于原片的论点。",
       "vocabs": [
         {
-          "word": "raises a separate question",
-          "meaning": "引出了另一个问题",
-          "example": "The second result raises a separate question."
+          "word": "equate to",
+          "meaning": "等同于",
+          "example": "Speed does not always equate to accuracy."
         }
       ]
     },
     {
       "id": 42,
-      "startMs": 233680,
-      "endMs": 237719,
-      "en": "A new wave of automation can also affect existing tasks.",
-      "zh": "新一波自动化也可能影响原本就有的工作任务。",
-      "note": "task 指工作中的具体事项；影响部分任务，不等于直接替代整份工作。",
+      "startMs": 230920,
+      "endMs": 238860,
+      "en": "which would be bad enough on its own, but now a new wave of automation and a new generation of machines is slowly taking over.",
+      "zh": "这本身已够糟糕了，但如今新一波自动化和新一代机器正在逐渐接管工作。",
+      "note": "on its own 表单独而言。",
       "vocabs": [
         {
-          "word": "affect existing tasks",
-          "meaning": "影响现有任务",
-          "example": "The change can affect existing tasks in unexpected ways."
+          "word": "on its own",
+          "meaning": "本身；独自",
+          "example": "The result is impressive on its own."
         }
       ]
     },
     {
       "id": 43,
-      "startMs": 237719,
-      "endMs": 248239,
-      "en": "To understand that, consider how we divide human work.",
-      "zh": "要理解这一点，可以想想人类是怎样分工的。",
-      "note": "how 引出所考虑的内容；divide 在这里是把工作分成不同职责。",
+      "startMs": 243080,
+      "endMs": 247160,
+      "en": "To understand this, we need to understand ourselves first.",
+      "zh": "要理解这一点，我们首先要理解自己。",
+      "note": "to understand 表目的。",
       "vocabs": [
         {
-          "word": "how we divide human work",
-          "meaning": "人类怎样进行工作分工",
-          "example": "The author asks how we divide human work."
+          "word": "understand ourselves",
+          "meaning": "理解我们自己",
+          "example": "Travel can help us understand ourselves."
         }
       ]
     },
     {
       "id": 44,
-      "startMs": 248239,
-      "endMs": 252319,
-      "en": "progress is based on the division of labor. As we advanced over thousands of",
-      "zh": "进步有赖于劳动分工。随着社会在数千年间发展，",
-      "note": "division of labor 是固定概念，指不同的人承担不同任务。",
+      "startMs": 248020,
+      "endMs": 250180,
+      "en": "Human progress is based on the division of labor.",
+      "zh": "人类进步建立在劳动分工之上。",
+      "note": "division of labor 是劳动分工。",
       "vocabs": [
         {
           "word": "the division of labor",
           "meaning": "劳动分工",
-          "example": "The book traces the division of labor in early workshops."
+          "example": "The workshop demonstrates the division of labor."
         }
       ]
     },
     {
       "id": 45,
-      "startMs": 252319,
-      "endMs": 257920,
-      "en": "years, our jobs became more and more specialized. While even our smartest",
-      "zh": "我们的工作变得越来越专业化。即使是最聪明的机器，",
-      "note": "more and more 表示持续加强；有关机器的对照接下一条。",
+      "startMs": 250860,
+      "endMs": 255220,
+      "en": "As we advanced over thousands of years, our jobs became more and more specialized.",
+      "zh": "随着数千年的进步，我们的工作变得越来越专业化。",
+      "note": "specialized 表专业化或专门化。",
       "vocabs": [
         {
           "word": "more and more specialized",
           "meaning": "越来越专业化",
-          "example": "The jobs became more and more specialized over time."
+          "example": "The roles became more and more specialized."
         }
       ]
     },
     {
       "id": 46,
-      "startMs": 257920,
-      "endMs": 262239,
-      "en": "Machines can perform some narrowly specified tasks well.",
-      "zh": "也能做好一些范围明确、较为有限的任务。",
-      "note": "narrowly 限定任务边界；some 不代表同一台机器能做成所有这类任务。",
+      "startMs": 256040,
+      "endMs": 260040,
+      "en": "While even our smartest machines are bad at doing complicated jobs,",
+      "zh": "即便最聪明的机器也不擅长完成复杂工作，",
+      "note": "while 用来做让步和对比。",
       "vocabs": [
         {
-          "word": "some narrowly specified tasks",
-          "meaning": "一些范围明确、较为有限的任务",
-          "example": "The device can handle some narrowly specified tasks."
+          "word": "bad at",
+          "meaning": "不擅长",
+          "example": "I'm bad at remembering names."
         }
       ]
     },
     {
       "id": 47,
-      "startMs": 262240,
-      "endMs": 267520,
-      "en": "That has changed parts of industrial work.",
-      "zh": "这已经改变了工业工作的一部分。",
-      "note": "parts of 明确不是整个行业都以同样方式发生变化。",
+      "startMs": 260400,
+      "endMs": 264780,
+      "en": "they are extremely good at doing narrowly defined and predictable tasks.",
+      "zh": "它们却极其擅长处理定义狭窄且可预测的任务。",
+      "note": "narrowly defined 指范围和要求明确。",
       "vocabs": [
         {
-          "word": "parts of industrial work",
-          "meaning": "工业工作的一部分",
-          "example": "The exhibit shows how new tools changed parts of industrial work."
+          "word": "predictable tasks",
+          "meaning": "可预测的任务",
+          "example": "The routine consists of predictable tasks."
         }
       ]
     },
     {
       "id": 48,
-      "startMs": 267520,
-      "endMs": 272000,
-      "en": "Many jobs involve a bundle of tasks,",
-      "zh": "许多岗位是由一组不同的任务组成的，",
-      "note": "bundle 在这里是比喻，强调一个岗位包含多个组成部分。",
+      "startMs": 264780,
+      "endMs": 267540,
+      "en": "This is what destroyed factory jobs.",
+      "zh": "这就是过去许多工厂岗位消失的原因。",
+      "note": "what 引导表语从句；原片对自动化的归因，不排除其他因素。",
       "vocabs": [
         {
-          "word": "a bundle of tasks",
-          "meaning": "一组任务",
-          "example": "A single job often includes a bundle of tasks."
+          "word": "factory jobs",
+          "meaning": "工厂岗位",
+          "example": "The town relied on factory jobs."
         }
       ]
     },
     {
       "id": 49,
-      "startMs": 272000,
-      "endMs": 276920,
-      "en": "but not every component is predictable or easy to automate.",
-      "zh": "但不是每个组成部分都可预测，或容易自动化。",
-      "note": "not every 是部分否定；component 承接组成岗位的任务。",
+      "startMs": 268460,
+      "endMs": 270620,
+      "en": "But look at a complex job long and hard enough,",
+      "zh": "不过如果足够长久、仔细地观察一项复杂工作，",
+      "note": "long and hard enough 表有足够时间和力度。",
       "vocabs": [
         {
-          "word": "not every component",
-          "meaning": "并非每个组成部分",
-          "example": "Not every component needs to be replaced."
+          "word": "long and hard",
+          "meaning": "长时间且仔细地",
+          "example": "She thought long and hard about the decision."
         }
       ]
     },
     {
       "id": 50,
-      "startMs": 276920,
-      "endMs": 281280,
-      "en": "New systems can help automate or support parts of complex jobs.",
-      "zh": "新系统可以帮忙把复杂工作中的一部分自动化，或为这部分工作提供支持。",
-      "note": "两个并列动词说明系统可能代做，也可能只是辅助，并不等于替代整份工作。",
+      "startMs": 270620,
+      "endMs": 276460,
+      "en": "and you'll find that it's really just many narrowly defined and predictable tasks one after another.",
+      "zh": "你就会发现它实际上是许多明确、可预测的任务接连组成的。",
+      "note": "one after another 表依次；不是所有复杂岗位都能完整拆解并预测。",
       "vocabs": [
         {
-          "word": "automate or support",
-          "meaning": "使……自动化或提供支持",
-          "example": "The tool can automate or support routine checks."
+          "word": "one after another",
+          "meaning": "一个接一个",
+          "example": "The visitors arrived one after another."
         }
       ]
     },
     {
       "id": 51,
-      "startMs": 281280,
-      "endMs": 284740,
-      "en": "Whether that substitutes for a whole job depends on the remaining tasks",
-      "zh": "这会不会替代整份工作，要看剩下的任务，",
-      "note": "substitute for 表示代替；whole 强调必须把整个岗位作为判断单位。",
+      "startMs": 277460,
+      "endMs": 282560,
+      "en": "Machines are on the brink of becoming so good at breaking down complex jobs into many predictable ones,",
+      "zh": "机器即将变得非常擅长把复杂工作拆解成许多可预测的任务，",
+      "note": "on the brink of 表即将进入某种状态。",
       "vocabs": [
         {
-          "word": "substitutes for a whole job",
-          "meaning": "替代整份工作",
-          "example": "The article asks whether one tool substitutes for a whole job."
+          "word": "breaking down",
+          "meaning": "分解；拆解",
+          "example": "The lesson focuses on breaking down a problem."
         }
       ]
     },
     {
       "id": 52,
-      "startMs": 284740,
-      "endMs": 290719,
-      "en": "and on how employers and workers reorganize the work.",
-      "zh": "还要看雇主和员工怎样重新安排这些工作。",
-      "note": "re- 表示再一次；重新组织不等于已有岗位必然消失。",
+      "startMs": 282560,
+      "endMs": 286020,
+      "en": "that for a lot of people, there will be no further room to specialize.",
+      "zh": "以至于对许多人来说，进一步专业化的空间将不复存在。",
+      "note": "no further room 表没有进一步空间；原片预测。",
       "vocabs": [
         {
-          "word": "reorganize the work",
-          "meaning": "重新组织工作",
-          "example": "The team met to reorganize the work."
+          "word": "room to specialize",
+          "meaning": "专业化的空间",
+          "example": "A growing team gives people room to specialize."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 290719,
-      "endMs": 294919,
-      "en": "One set of tools is machine learning, which finds patterns in data.",
-      "zh": "其中一类工具是机器学习，它可以从数据中寻找模式。",
-      "note": "pattern 指反复出现的规律；找到模式本身不保证对新情况有效。",
+      "startMs": 286580,
+      "endMs": 289640,
+      "en": "We are on the verge of being outcompeted.",
+      "zh": "我们正处于被竞争淘汰的边缘。",
+      "note": "on the verge of 表即将；outcompete 指在竞争中胜过。",
       "vocabs": [
         {
-          "word": "finds patterns in data",
-          "meaning": "在数据中发现模式",
-          "example": "The example shows how the system finds patterns in data."
+          "word": "on the verge of",
+          "meaning": "处于……边缘",
+          "example": "The team is on the verge of a breakthrough."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 294919,
-      "endMs": 299759,
-      "en": "It can improve performance on a particular task",
-      "zh": "它可以改善某项特定任务的表现，",
-      "note": "on 指被评估的任务；particular 限定效果范围，不是全面能力提升。",
+      "startMs": 290960,
+      "endMs": 297420,
+      "en": "Digital machines do this via machine learning, which enables them to acquire information and skills by analyzing data.",
+      "zh": "数字机器通过机器学习做到这一点，它让机器通过分析数据获得信息和技能。",
+      "note": "via 表通过，enable A to do B 表使A能够；这里是通俗机理。",
       "vocabs": [
         {
-          "word": "improve performance on a particular task",
-          "meaning": "提升一项特定任务上的表现",
-          "example": "The practice session can improve performance on a particular task."
+          "word": "machine learning",
+          "meaning": "机器学习",
+          "example": "The course introduces machine learning."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 299759,
-      "endMs": 302919,
-      "en": "when the data and method fit that task.",
-      "zh": "前提是数据和方法都适合那项任务。",
-      "note": "fit 在这里表示适配；when 引出预期效果成立的条件。",
+      "startMs": 298040,
+      "endMs": 303620,
+      "en": "This makes them become better at something through the relationships they discover. Machines teach themselves.",
+      "zh": "这让机器通过发现的关系变得更擅长某件事。机器仿佛在自学。",
+      "note": "teach themselves 是简化拟人，训练仍需目标、数据和验证。",
       "vocabs": [
         {
-          "word": "the data and method fit that task",
-          "meaning": "数据和方法适合那项任务",
-          "example": "The team checks whether the data and method fit that task."
+          "word": "become better at",
+          "meaning": "变得更擅长",
+          "example": "With practice, we become better at explaining."
         }
       ]
     },
     {
       "id": 56,
-      "startMs": 302919,
-      "endMs": 307680,
-      "en": "People still choose data, objectives and how performance is evaluated.",
-      "zh": "数据怎么选、目标怎么定、如何评价表现，还是由人决定。",
-      "note": "被动语态把重点放在评价方式；how 从句采用陈述语序。",
+      "startMs": 304160,
+      "endMs": 309500,
+      "en": "We make this possible by giving a computer a lot of data about the thing we want it to become better at.",
+      "zh": "我们通过提供大量关于目标任务的数据，使这成为可能。",
+      "note": "by doing 表手段；数据并非提升性能的唯一条件。",
       "vocabs": [
         {
-          "word": "how performance is evaluated",
-          "meaning": "如何评价表现",
-          "example": "The handbook explains how performance is evaluated."
+          "word": "make this possible",
+          "meaning": "使这成为可能",
+          "example": "Careful planning helped make this possible."
         }
       ]
     },
     {
       "id": 57,
-      "startMs": 307680,
-      "endMs": 310000,
-      "en": "The resulting performance need not generalize to new situations.",
-      "zh": "由此得到的表现，不一定能推广到新的情境。",
-      "note": "need not 的意思是未必，而不是必须不能；这里说模型在新情境下不保证同样有效。",
+      "startMs": 309900,
+      "endMs": 317140,
+      "en": "Show a machine all the things you bought online, and it will slowly learn what to recommend to you, so you buy more things.",
+      "zh": "把你网上购买的所有东西展示给机器，它会逐渐学会向你推荐什么，让你买更多东西。",
+      "note": "祈使句加 and 表条件与结果；原片用推荐系统作简化例子。",
       "vocabs": [
         {
-          "word": "generalize to new situations",
-          "meaning": "推广到新情境；在新情境中也适用",
-          "example": "Patterns from one survey do not always generalize to new situations."
+          "word": "recommend to you",
+          "meaning": "向你推荐",
+          "example": "The guide has a few books to recommend to you."
         }
       ]
     },
     {
       "id": 58,
-      "startMs": 310000,
-      "endMs": 317000,
-      "en": "Recommendation systems can use past activity to suggest items a person may want to see.",
-      "zh": "推荐系统可以利用过往活动，推荐一个人可能想看到的内容。",
-      "note": "can 表示一种可能做法；past activity 泛指已有行为记录，may want 也不表示系统能确知个人偏好。",
+      "startMs": 317980,
+      "endMs": 325080,
+      "en": "Machine learning is now meeting more of its potential because in recent years, humans have started to gather data about everything.",
+      "zh": "机器学习如今正发挥更多潜力，因为近些年来，人们开始收集各方面的数据。",
+      "note": "potential 指潜力；about everything 是夸张，数据质量和权限仍重要。",
       "vocabs": [
         {
-          "word": "can use past activity",
-          "meaning": "可以利用过往活动",
-          "example": "The library can use past activity to suggest popular events."
+          "word": "gather data",
+          "meaning": "收集数据",
+          "example": "Researchers gather data from surveys."
         }
       ]
     },
     {
       "id": 59,
-      "startMs": 318080,
-      "endMs": 325019,
-      "en": "The amount of data used to train models grew as more activities moved online.",
-      "zh": "随着更多活动转移到线上，用来训练模型的数据量也增加了。",
-      "note": "as 在这里交代伴随变化而非明确的因果证明；moved online 指原有活动逐渐在网上开展。",
+      "startMs": 326640,
+      "endMs": 332620,
+      "en": "Behavior, weather patterns, medical records, communication systems, travel data,",
+      "zh": "行为、天气规律、医疗记录、通信系统、旅行数据，",
+      "note": "列举各类数据；医疗和通信记录需遵守隐私和使用授权。",
       "vocabs": [
         {
-          "word": "as more activities moved online",
-          "meaning": "随着更多活动转移到线上",
-          "example": "The archive grew as more activities moved online."
+          "word": "weather patterns",
+          "meaning": "天气规律",
+          "example": "The class studies weather patterns."
         }
       ]
     },
     {
       "id": 60,
-      "startMs": 326800,
-      "endMs": 329839,
-      "en": "Examples include records about weather, travel and work,",
-      "zh": "比如，天气、出行和工作方面的记录，",
-      "note": "records about 后接记录的主题；include 说明这些只是例子，不是来源的完整清单。",
+      "startMs": 333280,
+      "endMs": 335700,
+      "en": "and of course, data about what we do at work.",
+      "zh": "当然还有我们在工作中做什么的数据。",
+      "note": "what we do 是宾语从句。",
       "vocabs": [
         {
-          "word": "records about weather, travel and work",
-          "meaning": "关于天气、出行和工作的记录",
-          "example": "The exhibit includes records about weather, travel and work."
+          "word": "at work",
+          "meaning": "在工作中",
+          "example": "We discussed the issue at work."
         }
       ]
     },
     {
       "id": 61,
-      "startMs": 330519,
-      "endMs": 335519,
-      "en": "where access, privacy and data quality vary considerably.",
-      "zh": "但这些记录的获取条件、隐私和数据质量差异很大。",
-      "note": "vary 强调不一致，considerably 加强差异幅度；where 承接上一条列举的数据情境。",
+      "startMs": 336560,
+      "endMs": 342760,
+      "en": "What we've created by accident is a huge library machines can use to learn how humans do things",
+      "zh": "我们无意中创造出一个巨大的资料库，让机器可以学习人类怎样做事，",
+      "note": "by accident 表无意间；library 比喻数据集合。",
       "vocabs": [
         {
-          "word": "vary considerably",
-          "meaning": "差别相当大",
-          "example": "The sizes of the rooms vary considerably."
+          "word": "by accident",
+          "meaning": "无意中",
+          "example": "I found the document by accident."
         }
       ]
     },
     {
       "id": 62,
-      "startMs": 336519,
-      "endMs": 343519,
-      "en": "Such data can support models that estimate patterns in particular activities.",
-      "zh": "这些数据可以用来支持模型，估计特定活动中的一些规律。",
-      "note": "estimate 不是精确知道；particular 把描述限定在具体任务，而不是概括所有活动。",
+      "startMs": 342760,
+      "endMs": 344280,
+      "en": "and learn to do them better.",
+      "zh": "并学着做得更好。",
+      "note": "learn to 表学会；是否优于人取决具体任务。",
       "vocabs": [
         {
-          "word": "estimate patterns in particular activities",
-          "meaning": "估计特定活动中的规律",
-          "example": "The survey tries to estimate patterns in particular activities."
+          "word": "do them better",
+          "meaning": "把它们做得更好",
+          "example": "We can do them better with practice."
         }
       ]
     },
     {
       "id": 63,
-      "startMs": 344519,
-      "endMs": 347519,
-      "en": "Software automation can change labor demand.",
-      "zh": "软件自动化可能改变对劳动力的需求。",
-      "note": "labor demand 指组织需要哪些劳动或岗位；change 没有先规定需求只能上升或下降。",
+      "startMs": 344940,
+      "endMs": 348180,
+      "en": "These digital machines might be the biggest job killer of all.",
+      "zh": "这些数字机器可能是最强大的岗位杀手。",
+      "note": "might 表推测；job killer 是夸张比喻。",
       "vocabs": [
         {
-          "word": "change labor demand",
-          "meaning": "改变劳动力需求",
-          "example": "New machinery may change labor demand."
+          "word": "job killer",
+          "meaning": "淘汰岗位的事物",
+          "example": "The headline calls the technology a job killer."
         }
       ]
     },
     {
       "id": 64,
-      "startMs": 348519,
-      "endMs": 350519,
-      "en": "Additional copies of software can often cost less than additional hardware.",
-      "zh": "增加一份软件副本的成本，往往低于再添置一件硬件。",
-      "note": "additional 指在已有基础上再增加；本句比较的是多一份的成本，不是说所有软件成本都比硬件低。",
+      "startMs": 348560,
+      "endMs": 351280,
+      "en": "They can be replicated instantly and for free.",
+      "zh": "它们可以瞬间免费复制。",
+      "note": "replicate 指复制；原片简化，实际部署、运行、维护仍有成本。",
       "vocabs": [
         {
-          "word": "Additional copies of software",
-          "meaning": "额外的软件副本",
-          "example": "Additional copies of software were not included in the price."
+          "word": "for free",
+          "meaning": "免费地",
+          "example": "The library lends books for free."
         }
       ]
     },
     {
       "id": 65,
-      "startMs": 351519,
-      "endMs": 356519,
-      "en": "But deploying and maintaining software still requires resources and work.",
-      "zh": "不过，部署和维护软件依然需要投入资源和人力。",
-      "note": "两个动名词并列，可作为句子主语；deploying 指投入使用，maintaining 指持续维护。",
+      "startMs": 351280,
+      "endMs": 357420,
+      "en": "When they improve, you don't need to invest in big metal things; you can just use the new code.",
+      "zh": "当它们改进时，不用投资大型金属设备，只需采用新代码。",
+      "note": "invest in 指投入资源；软件仍有运维及硬件成本。",
       "vocabs": [
         {
-          "word": "deploying and maintaining software",
-          "meaning": "部署和维护软件",
-          "example": "The team budgeted for deploying and maintaining software."
+          "word": "invest in",
+          "meaning": "投资；投入",
+          "example": "The school plans to invest in new equipment."
         }
       ]
     },
     {
       "id": 66,
-      "startMs": 357519,
-      "endMs": 359519,
-      "en": "How quickly a tool improves and how widely it is adopted both matter.",
-      "zh": "工具改进得有多快、普及得有多广，两者都很重要。",
-      "note": "how widely 说覆盖广度，不是采用速度；is adopted 用被动突出工具被采用。",
+      "startMs": 357860,
+      "endMs": 362080,
+      "en": "And they have the ability to get better fast. How fast?",
+      "zh": "而且它们能够迅速变得更好。多快呢？",
+      "note": "have the ability to 表能够。",
       "vocabs": [
         {
-          "word": "how widely it is adopted",
-          "meaning": "它被采用得有多广",
-          "example": "The report measures how widely it is adopted."
+          "word": "the ability to",
+          "meaning": "……的能力",
+          "example": "She has the ability to learn quickly."
         }
       ]
     },
     {
       "id": 67,
-      "startMs": 360519,
-      "endMs": 361519,
-      "en": "How fast?",
-      "zh": "会有多快呢？",
-      "note": "这是承接前文的省略问句，完整要说的对象是自动化工具的进展或采用。",
+      "startMs": 362780,
+      "endMs": 370520,
+      "en": "If your work involves complex work on a computer today, you might be out of work even sooner than the people who still have jobs in factories.",
+      "zh": "如果如今你的工作涉及在电脑上完成复杂任务，你可能比那些仍在工厂工作的人更早失业。",
+      "note": "out of work 指失业；此为原片2017年的可能性判断，并非对个人的预测。",
       "vocabs": [
         {
-          "word": "How fast",
-          "meaning": "有多快；速度如何",
-          "example": "How fast can the staff read the new layout?"
+          "word": "out of work",
+          "meaning": "失业",
+          "example": "He was out of work for a month."
         }
       ]
     },
     {
       "id": 68,
-      "startMs": 361520,
-      "endMs": 368520,
-      "en": "Some computer-based tasks are exposed to automation, as are some physical tasks.",
-      "zh": "有些基于计算机的任务会受到自动化影响，部分体力任务也是如此。",
-      "note": "exposed to 在这里表示存在被技术影响的可能，不能直接解读为任务已被自动化或人员已失业。",
+      "startMs": 371140,
+      "endMs": 375940,
+      "en": "There are actual real-world examples of how this transition might be happening.",
+      "zh": "现实中已有一些例子，显示这种转变可能正在如何发生。",
+      "note": "real-world 指现实世界；might 仍表可能。",
       "vocabs": [
         {
-          "word": "are exposed to automation",
-          "meaning": "可能受到自动化影响",
-          "example": "The article asks which tasks are exposed to automation."
+          "word": "real-world examples",
+          "meaning": "现实案例",
+          "example": "The lesson gives real-world examples."
         }
       ]
     },
     {
       "id": 69,
-      "startMs": 369520,
-      "endMs": 374520,
-      "en": "The original video gives a 2017 example involving software for managing projects.",
-      "zh": "原视频举了一个 2017 年的例子，谈到用于管理项目的软件。",
-      "note": "for 后接动名词说明用途；2017 年限定了案例的历史时点，不代表现在同类工具的表现。",
+      "startMs": 376560,
+      "endMs": 380880,
+      "en": "A San Francisco company offers a project management software for big corporations,",
+      "zh": "旧金山一家企业为大型公司提供一种项目管理软件，",
+      "note": "原片举2017年的企业案例，不是当前产品推荐。",
       "vocabs": [
         {
-          "word": "software for managing projects",
-          "meaning": "用于管理项目的软件",
-          "example": "The team tested several kinds of software for managing projects."
+          "word": "project management software",
+          "meaning": "项目管理软件",
+          "example": "The team uses project management software."
         }
       ]
     },
     {
       "id": 70,
-      "startMs": 375520,
-      "endMs": 382520,
-      "en": "A company marketed its product as a way to automate parts of project coordination.",
-      "zh": "有家公司推介其产品，称它能把项目协调中的一部分工作自动化。",
-      "note": "market A as B 表示把 A 定位成 B 来宣传；这是公司作出的能力表述，不等于独立验证。",
+      "startMs": 381180,
+      "endMs": 383700,
+      "en": "which is supposed to eliminate middle management positions.",
+      "zh": "它据称旨在消除中层管理岗位。",
+      "note": "is supposed to 表预期目的，不代表已证实结果。",
       "vocabs": [
         {
-          "word": "marketed its product as",
-          "meaning": "把产品作为……来推介",
-          "example": "The company marketed its product as a tool for keeping schedules."
+          "word": "middle management",
+          "meaning": "中层管理",
+          "example": "She worked in middle management."
         }
       ]
     },
     {
       "id": 71,
-      "startMs": 383519,
-      "endMs": 392519,
-      "en": "It used software to organize work and identify where people were needed.",
-      "zh": "这个例子里，软件用于组织工作，并标出哪些地方需要安排人手。",
-      "note": "where 引出间接疑问，people were 按陈述语序；were needed 是被动。",
+      "startMs": 385320,
+      "endMs": 389720,
+      "en": "When it's hired for a new project, the software first decides which jobs can be automated",
+      "zh": "当该软件被用于新项目时，它首先判断哪些工作可以被自动化，",
+      "note": "when 引出条件；这是原片所举的产品功能。",
       "vocabs": [
         {
-          "word": "where people were needed",
-          "meaning": "哪里需要安排人手",
-          "example": "The list showed where people were needed during the festival."
+          "word": "can be automated",
+          "meaning": "可以被自动化",
+          "example": "Some repetitive steps can be automated."
         }
       ]
     },
     {
       "id": 72,
-      "startMs": 393519,
-      "endMs": 396519,
-      "en": "It could also support teams that included freelancers.",
-      "zh": "它也可以为包含自由职业者的团队提供支持。",
-      "note": "that 引导定语从句修饰 teams；freelancer 指按项目或委托独立接活的人。",
+      "startMs": 389720,
+      "endMs": 393400,
+      "en": "and precisely where it needs actual professional humans.",
+      "zh": "以及究竟在哪些地方需要真正的专业人员。",
+      "note": "precisely 强调准确判断；实际仍取决于工具能力。",
       "vocabs": [
         {
-          "word": "teams that included freelancers",
-          "meaning": "有自由职业者参与的团队",
-          "example": "The studio often worked with teams that included freelancers."
+          "word": "precisely",
+          "meaning": "准确地；确切地",
+          "example": "We need to know precisely where to meet."
         }
       ]
     },
     {
       "id": 73,
-      "startMs": 397519,
-      "endMs": 405519,
-      "en": "Tools of this kind can coordinate tasks and record performance.",
-      "zh": "这类工具可以协调任务，并记录工作表现。",
-      "note": "coordinate 和 record 是并列动词；performance 在这里指工作表现而非舞台演出。",
+      "startMs": 394260,
+      "endMs": 397300,
+      "en": "It then helps assemble a team of freelancers over the Internet.",
+      "zh": "随后，它协助通过互联网组织一支自由职业者团队。",
+      "note": "assemble 指召集或组建。",
       "vocabs": [
         {
-          "word": "coordinate tasks and record performance",
-          "meaning": "协调任务并记录表现",
-          "example": "The review asks whether the platform can coordinate tasks and record performance."
+          "word": "a team of freelancers",
+          "meaning": "自由职业者团队",
+          "example": "They hired a team of freelancers."
         }
       ]
     },
     {
       "id": 74,
-      "startMs": 406519,
-      "endMs": 408519,
-      "en": "Ok, this doesn't sound too bad.",
-      "zh": "好吧，这样听起来倒不算太糟。",
-      "note": "sound 加形容词表示听起来如何；too bad 表示“太糟”，否定后是程度温和的评价。",
+      "startMs": 398080,
+      "endMs": 402520,
+      "en": "The software then distributes tasks to the humans and controls the quality of the work,",
+      "zh": "接下来软件将任务分配给人员，并控制工作质量，",
+      "note": "distribute 表分配；这里是原片案例。",
       "vocabs": [
         {
-          "word": "this doesn't sound too bad",
-          "meaning": "这听起来还不算太糟",
-          "example": "A shorter rehearsal doesn't sound too bad."
+          "word": "distributes tasks",
+          "meaning": "分配任务",
+          "example": "The manager distributes tasks every morning."
         }
       ]
     },
     {
       "id": 75,
-      "startMs": 409519,
-      "endMs": 412519,
-      "en": "A tool can change managerial work while also changing opportunities for freelancers.",
-      "zh": "一种工具可能改变管理工作，同时也可能改变自由职业者能获得的机会。",
-      "note": "while also 表示两种影响并存；changing 未规定机会一定增加还是减少。",
+      "startMs": 402780,
+      "endMs": 405780,
+      "en": "tracking individual performance until the project is complete.",
+      "zh": "跟踪个人工作表现，直到项目完成。",
+      "note": "tracking 是伴随动作；实际绩效数据的收集需要合法和恰当授权。",
       "vocabs": [
         {
-          "word": "changing opportunities for freelancers",
-          "meaning": "改变自由职业者获得的机会",
-          "example": "The article considers changing opportunities for freelancers."
+          "word": "individual performance",
+          "meaning": "个人表现",
+          "example": "The coach reviews individual performance."
         }
       ]
     },
     {
       "id": 76,
-      "startMs": 413519,
-      "endMs": 421519,
-      "en": "Records from completed projects can be used to study which tasks the tool handles well.",
-      "zh": "已完成项目的记录可以用来研究，这种工具擅长处理哪些任务。",
-      "note": "completed 作前置定语；be used to study 表示这些记录能作为研究材料，不是部署效果保证。",
+      "startMs": 406400,
+      "endMs": 412960,
+      "en": "Okay, this doesn't sound too bad. While this machine is killing one job, it creates jobs for freelancers, right?",
+      "zh": "好吧，这听起来不太糟。虽然它淘汰一种岗位，却创造了自由职业机会，对吗？",
+      "note": "while 对比；right 是反问，引出后续。",
       "vocabs": [
         {
-          "word": "Records from completed projects",
-          "meaning": "已完成项目的记录",
-          "example": "Records from completed projects helped the team plan the next event."
+          "word": "doesn't sound too bad",
+          "meaning": "听起来不算太糟",
+          "example": "The proposed schedule doesn't sound too bad."
         }
       ]
     },
     {
       "id": 77,
-      "startMs": 422519,
-      "endMs": 427519,
-      "en": "This can change how jobs are organized; it does not prove that staff will be replaced.",
-      "zh": "这可能改变岗位的组织方式，却不能证明员工会被替换。",
-      "note": "how 从句是 change 的宾语；岗位任务重组和全体员工被取代是不同层次的结论。",
+      "startMs": 414180,
+      "endMs": 418720,
+      "en": "Well, as the freelancers complete their tasks, learning algorithms track them,",
+      "zh": "然而，自由职业者完成任务时，学习算法会追踪他们，",
+      "note": "as 表同步进行；这是2017年原片描述的产品案例。",
       "vocabs": [
         {
-          "word": "how jobs are organized",
-          "meaning": "岗位或工作是怎样组织的",
-          "example": "The report compares how jobs are organized in each office."
+          "word": "learning algorithms",
+          "meaning": "学习算法",
+          "example": "The class introduces learning algorithms."
         }
       ]
     },
     {
       "id": 78,
-      "startMs": 428519,
-      "endMs": 434519,
-      "en": "Costs depend on the project and on what is counted.",
-      "zh": "成本要看项目自身，也要看哪些费用被算了进去。",
-      "note": "depend on 引出使数值不同的条件；what is counted 再说明成本核算口径。",
+      "startMs": 419240,
+      "endMs": 422540,
+      "en": "and gather data about their work and which tasks it consists of.",
+      "zh": "并收集他们的工作数据，以及工作由哪些任务构成。",
+      "note": "consist of 指由……构成；数据收集须遵守权限与隐私。",
       "vocabs": [
         {
-          "word": "depend on the project",
-          "meaning": "取决于具体项目",
-          "example": "The materials depend on the project."
+          "word": "consists of",
+          "meaning": "由……组成",
+          "example": "The package consists of three parts."
         }
       ]
     },
     {
       "id": 79,
-      "startMs": 435519,
-      "endMs": 438519,
-      "en": "It is an illustration rather than a general estimate.",
-      "zh": "这个例子只是用来说明，并不是一个通用的估算。",
-      "note": "rather than 明确两个类别的区别；案例能帮助理解，并不能直接代表其他任务的成本。",
+      "startMs": 422900,
+      "endMs": 427700,
+      "en": "So what's actually happening is that the freelancers are teaching a machine how to replace them.",
+      "zh": "因此原片认为，实际正在发生的是自由职业者在教机器如何取代自己。",
+      "note": "replace 是替代；这是解释和推测，不代表收集数据必然导致岗位消失。",
       "vocabs": [
         {
-          "word": "an illustration rather than a general estimate",
-          "meaning": "一个说明例子，而不是普遍估算",
-          "example": "The chart is an illustration rather than a general estimate."
+          "word": "replace them",
+          "meaning": "取代他们",
+          "example": "The broken pieces are difficult to replace."
         }
       ]
     },
     {
       "id": 80,
-      "startMs": 439519,
-      "endMs": 444519,
-      "en": "Automation and decision-support tools can help with tasks in many fields.",
-      "zh": "自动化工具和决策支持工具，可以在许多领域协助完成一些任务。",
-      "note": "decision-support 作复合定语；support 表示提供辅助，不等于独自决定或取代使用者。",
+      "startMs": 428320,
+      "endMs": 435420,
+      "en": "On average, this software reduces costs by about 50% in the first year and by another 25% in the second year.",
+      "zh": "原片称，该软件平均在第一年降低约50%的成本，第二年再降低25%。",
+      "note": "历史产品案例估算，不能推广到所有项目或保证收益。",
       "vocabs": [
         {
-          "word": "decision-support tools",
-          "meaning": "决策支持工具",
-          "example": "The course compares several decision-support tools."
+          "word": "on average",
+          "meaning": "平均而言",
+          "example": "On average, the class lasts an hour."
         }
       ]
     },
     {
       "id": 81,
-      "startMs": 445519,
-      "endMs": 452519,
-      "en": "Examples include parts of retail, banking, reporting and medical workflows.",
-      "zh": "例如零售、银行、报道及医疗工作流程中的某些环节。",
-      "note": "parts of 限定的是具体环节，而不是整类职业；examples include 也表明不是一份完整清单。",
+      "startMs": 435420,
+      "endMs": 438840,
+      "en": "This is only one example of many.",
+      "zh": "这仅仅是众多例子中的一个。",
+      "note": "one of many 表许多事物之一。",
       "vocabs": [
         {
-          "word": "parts of retail, banking, reporting and medical workflows",
-          "meaning": "零售、银行、报道和医疗流程中的部分环节",
-          "example": "The report covers parts of retail, banking, reporting and medical workflows."
+          "word": "one example of many",
+          "meaning": "众多例子之一",
+          "example": "This case is one example of many."
         }
       ]
     },
     {
       "id": 82,
-      "startMs": 453519,
-      "endMs": 458519,
-      "en": "[Evidence update] Research from the ILO distinguishes exposure of job tasks to generative AI from replacing entire occupations.",
-      "zh": "【证据更新】国际劳工组织的研究区分了岗位任务可能接触生成式人工智能，和整个职业被取代这两种情况。",
-      "note": "distinguish X from Y 表示区分；ILO 指国际劳工组织，任务受到技术影响并不等于职业消失。 ILO/NASK 2025 年原始研究：https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure",
+      "startMs": 439320,
+      "endMs": 444860,
+      "en": "There are machines and programs getting as good or better than humans in all kinds of fields.",
+      "zh": "各种领域的机器和程序正变得与人类一样优秀，甚至更好。",
+      "note": "原片概述，对比需要具体任务、标准及条件。",
       "vocabs": [
         {
-          "word": "replacing entire occupations",
-          "meaning": "取代整个职业",
-          "example": "The authors distinguish changing one task from replacing entire occupations."
+          "word": "all kinds of fields",
+          "meaning": "各个领域",
+          "example": "The conference attracts people from all kinds of fields."
         }
       ]
     },
     {
       "id": 83,
-      "startMs": 459519,
-      "endMs": 461519,
-      "en": "Task changes are typically more plausible than full replacement in that analysis.",
-      "zh": "在那项分析中，岗位任务发生变化，通常比整个职业被取代更为可能。",
-      "note": "plausible 指在所用分析前提下更说得通；than … 比较的是两类结果，并不是针对某个岗位下定论。",
+      "startMs": 445380,
+      "endMs": 450660,
+      "en": "From pharmacists to analysts, journalists to radiologists, cashiers, bank tellers,",
+      "zh": "从药剂师到分析师，从记者到放射科医生，还有收银员、银行柜员，",
+      "note": "from...to... 列举跨度；职业独立于其中的单项任务。",
       "vocabs": [
         {
-          "word": "more plausible than full replacement",
-          "meaning": "比完全取代更有可能",
-          "example": "A small revision is more plausible than full replacement."
+          "word": "bank tellers",
+          "meaning": "银行柜员",
+          "example": "Bank tellers help customers with transactions."
         }
       ]
     },
     {
       "id": 84,
-      "startMs": 461520,
-      "endMs": 464520,
-      "en": "Job losses are one concern, but they are not the only possible outcome.",
-      "zh": "岗位流失确实是一个值得关注的问题，但它并不是唯一可能的结果。",
-      "note": "only 限定排他性；前面的 not 否定只会有一种结局，不是在否认存在岗位流失风险。",
+      "startMs": 451080,
+      "endMs": 452960,
+      "en": "or the unskilled worker flipping burgers.",
+      "zh": "甚至还有做汉堡的非技术工人。",
+      "note": "unskilled 是原片用语，不等于实际工作不需要技能。",
       "vocabs": [
         {
-          "word": "the only possible outcome",
-          "meaning": "唯一可能的结果",
-          "example": "Delay is not the only possible outcome."
+          "word": "flipping burgers",
+          "meaning": "翻煎汉堡肉饼",
+          "example": "He spent the summer flipping burgers."
         }
       ]
     },
     {
       "id": 85,
-      "startMs": 465000,
-      "endMs": 472000,
-      "en": "We also need to look at jobs created, hours worked and how people move between roles.",
-      "zh": "我们还要看新增了多少岗位、人们工作了多少小时，以及他们怎样转到其他岗位。",
-      "note": "created 和 worked 是后置分词；岗位数与总工时是不同指标，不能互相代替。",
+      "startMs": 453560,
+      "endMs": 459100,
+      "en": "All of these jobs won't disappear overnight, but fewer and fewer humans will be doing them.",
+      "zh": "这些工作并不会一夜之间消失，但从事这些工作的人会越来越少。",
+      "note": "overnight 指突然、短时间内；这是原片预测。",
       "vocabs": [
         {
-          "word": "jobs created, hours worked",
-          "meaning": "新增岗位与实际工作时数",
-          "example": "The review compares jobs created, hours worked and training costs."
+          "word": "disappear overnight",
+          "meaning": "一夜之间消失",
+          "example": "Good habits don't disappear overnight."
         }
       ]
     },
     {
       "id": 86,
-      "startMs": 472000,
-      "endMs": 475000,
-      "en": "A replacement job may be in a different place or require different skills.",
-      "zh": "替代原岗位的新工作，可能在别的地方，也可能要求不同的技能。",
-      "note": "require 表示把某事作为必要条件；may 说明地点和技能的变化不是必然。",
+      "startMs": 459560,
+      "endMs": 462340,
+      "en": "We'll discuss a few cases in a follow-up video.",
+      "zh": "我们会在后续视频中讨论一些案例。",
+      "note": "follow-up 表后续。",
       "vocabs": [
         {
-          "word": "require different skills",
-          "meaning": "要求不同的技能",
-          "example": "The two assignments require different skills."
+          "word": "a follow-up video",
+          "meaning": "后续视频",
+          "example": "The teacher posted a follow-up video."
         }
       ]
     },
     {
       "id": 87,
-      "startMs": 475000,
-      "endMs": 480000,
-      "en": "Labor force growth also changes how many jobs an economy needs.",
-      "zh": "劳动力人口的增长，也会改变一个经济体需要多少岗位。",
-      "note": "labor force 指劳动力人口；growth 是这一群体数量的变化，不等于就业人数本身的增长。",
+      "startMs": 462340,
+      "endMs": 466560,
+      "en": "But while jobs disappearing is bad, it's only half of the story.",
+      "zh": "不过，岗位消失虽然糟糕，却只说明了一半情况。",
+      "note": "half of the story 表问题的一部分。",
       "vocabs": [
         {
-          "word": "Labor force growth",
-          "meaning": "劳动力人口的增长",
-          "example": "The projection accounts for labor force growth."
+          "word": "half of the story",
+          "meaning": "事情的一半",
+          "example": "That explanation is only half of the story."
         }
       ]
     },
     {
       "id": 88,
-      "startMs": 480000,
-      "endMs": 483000,
-      "en": "Past innovations created new roles, but transitions could take years.",
-      "zh": "过去的创新创造过新岗位，但转型可能需要多年。",
-      "note": "take years 表示所需时长；could 指历史上有这种可能，未给出适用于所有人的时间表。",
+      "startMs": 471960,
+      "endMs": 475100,
+      "en": "It's not enough to substitute old jobs with new ones.",
+      "zh": "仅用新岗位替代旧岗位还不够。",
+      "note": "substitute A with B 表用B替代A。",
       "vocabs": [
         {
-          "word": "transitions could take years",
-          "meaning": "转型可能需要多年",
-          "example": "The study noted that transitions could take years."
+          "word": "substitute",
+          "meaning": "替代",
+          "example": "You can substitute a different example."
         }
       ]
     },
     {
       "id": 89,
-      "startMs": 483000,
-      "endMs": 489000,
-      "en": "The video raises concerns about shifts in U.S. employment growth over earlier decades.",
-      "zh": "影片对美国早些年就业增长的变化提出了担忧。",
-      "note": "shift 指变化或转变；这里是原片对较早时期的回顾，不是当前就业报告。",
+      "startMs": 475620,
+      "endMs": 479700,
+      "en": "We need to be generating new jobs constantly because the world population is growing.",
+      "zh": "因为世界人口在增长，我们需要不断创造新的岗位。",
+      "note": "constantly 表持续；劳动参与率、人口结构也影响所需岗位数。",
       "vocabs": [
         {
-          "word": "shifts in U.S. employment growth",
-          "meaning": "美国就业增长的变化",
-          "example": "The chapter discusses shifts in U.S. employment growth."
+          "word": "generating new jobs",
+          "meaning": "创造新岗位",
+          "example": "New industries may help with generating new jobs."
         }
       ]
     },
     {
       "id": 90,
-      "startMs": 489000,
-      "endMs": 492000,
-      "en": "The early 2000s included two recessions,",
-      "zh": "在 2000 年代初期所涉的时段内，有过两次经济衰退，",
-      "note": "include 表示所讨论的时段涵盖这些事件；下一条说明比较时点会影响结果。",
+      "startMs": 480480,
+      "endMs": 482940,
+      "en": "In the past, we have solved this through innovation.",
+      "zh": "过去，我们通过创新解决了这一问题。",
+      "note": "through 表通过；历史概括，不代表创新单独决定就业。",
       "vocabs": [
         {
-          "word": "included two recessions",
-          "meaning": "包含两次经济衰退",
-          "example": "The period covered by the old chart included two recessions."
+          "word": "through innovation",
+          "meaning": "通过创新",
+          "example": "The team solved the problem through innovation."
         }
       ]
     },
     {
       "id": 91,
-      "startMs": 492000,
-      "endMs": 497000,
-      "en": "so the net jobs change depends on which dates and which data series are compared.",
-      "zh": "所以净就业变化取决于比较的是哪些日期，以及用的是哪一组数据。",
-      "note": "series 单复数同形；are compared 是被动，说明研究采用的比较口径。",
+      "startMs": 483620,
+      "endMs": 488340,
+      "en": "But since 1973, the generation of new jobs in the US has begun to shrink.",
+      "zh": "但自1973年以来，美国新增岗位的增势开始放缓。",
+      "note": "since 引出起始年份；历史趋势须区分统计口径、时间段和经济周期。",
       "vocabs": [
         {
-          "word": "which data series are compared",
-          "meaning": "比较的是哪些数据序列",
-          "example": "The answer depends on which data series are compared."
+          "word": "begun to shrink",
+          "meaning": "开始缩减",
+          "example": "Demand has begun to shrink."
         }
       ]
     },
     {
       "id": 92,
-      "startMs": 497000,
-      "endMs": 502000,
-      "en": "The number of monthly jobs needed to keep pace with the workforce is not a fixed threshold.",
-      "zh": "要跟上劳动力人口的增长，每月所需新增岗位数不是固定门槛。",
-      "note": "keep pace with 表示不落后于某一速度；此处没有给定普适的岗位门槛。",
+      "startMs": 488800,
+      "endMs": 496560,
+      "en": "And the first decade of the 21st century was the first one where the total amount of jobs in the US did not grow for the first time.",
+      "zh": "21世纪头十年，是美国岗位总量首次没有增长的十年。",
+      "note": "原片历史叙述；这一时期包含经济衰退，结果取决统计起止日期与口径。",
       "vocabs": [
         {
-          "word": "keep pace with the workforce",
-          "meaning": "跟上劳动力人口的变化速度",
-          "example": "The training program has to keep pace with the workforce."
+          "word": "the first decade",
+          "meaning": "头十年",
+          "example": "The first decade brought many changes."
         }
       ]
     },
     {
       "id": 93,
-      "startMs": 502000,
-      "endMs": 506000,
-      "en": "It changes with population growth, participation and other factors.",
-      "zh": "人口增长、劳动参与率及其他因素变化，这个数字也会变。",
-      "note": "participation 在此指参与劳动力市场；与人口总量增长是不同因素。",
+      "startMs": 496980,
+      "endMs": 505800,
+      "en": "In a country that needs to create up to 150,000 new jobs per month just to keep up with population growth, this is bad news.",
+      "zh": "对一个每月需新增多达十五万个岗位才能跟上人口增长的国家来说，这是坏消息。",
+      "note": "up to 指上限；月度所需岗位并非固定，随人口、参与率等改变。",
       "vocabs": [
         {
-          "word": "population growth, participation and other factors",
-          "meaning": "人口增长、劳动参与率和其他因素",
-          "example": "The projection considers population growth, participation and other factors."
+          "word": "bad news",
+          "meaning": "坏消息",
+          "example": "The delay was bad news for the team."
         }
       ]
     },
     {
       "id": 94,
-      "startMs": 506000,
-      "endMs": 510000,
-      "en": "Employment, productivity and living standards are related but distinct measures.",
-      "zh": "就业、生产率和生活水平彼此相关，但衡量的是不同方面。",
-      "note": "distinct 强调可区分；生产率不是就业、工资或生活水平本身。",
+      "startMs": 506540,
+      "endMs": 509540,
+      "en": "This is also starting to affect standards of living.",
+      "zh": "这也开始影响生活水平。",
+      "note": "standards of living 是生活水平的表达。",
       "vocabs": [
         {
-          "word": "related but distinct measures",
-          "meaning": "相关但彼此不同的指标",
-          "example": "The two scores are related but distinct measures."
+          "word": "standards of living",
+          "meaning": "生活水平",
+          "example": "The report compares standards of living."
         }
       ]
     },
     {
       "id": 95,
       "startMs": 510000,
-      "endMs": 513000,
-      "en": "Rising productivity can create room for higher wages",
-      "zh": "生产率上升可以为提高工资创造空间，",
-      "note": "create room for 比喻创造可能性；can 并不保证工资实际会上涨。",
+      "endMs": 516060,
+      "en": "In the past, it was seen as obvious that with rising productivity, more and better jobs would be created.",
+      "zh": "过去，人们理所当然地认为生产率提升会创造更多、更好的岗位。",
+      "note": "it was seen as 表被视为；并非普遍经济定律。",
       "vocabs": [
         {
-          "word": "create room for higher wages",
-          "meaning": "为提高工资创造空间",
-          "example": "The proposal asks whether lower costs could create room for higher wages."
+          "word": "rising productivity",
+          "meaning": "不断提高的生产率",
+          "example": "Rising productivity can increase output."
         }
       ]
     },
     {
       "id": 96,
-      "startMs": 513000,
-      "endMs": 516000,
-      "en": "or more output, but benefits need not reach every worker.",
-      "zh": "也可能带来更多产出，但收益未必会惠及每一位劳动者。",
-      "note": "need not 表示并非必然；总体产出和个体所得应分开理解。",
+      "startMs": 516640,
+      "endMs": 518320,
+      "en": "But the numbers tell a different story.",
+      "zh": "但数字说明了另一种情况。",
+      "note": "tell a different story 是常见比喻，表示证据与观点不同。",
       "vocabs": [
         {
-          "word": "benefits need not reach every worker",
-          "meaning": "收益未必惠及每位劳动者",
-          "example": "The paper warns that benefits need not reach every worker."
+          "word": "tell a different story",
+          "meaning": "说明不同的情况",
+          "example": "The records tell a different story."
         }
       ]
     },
     {
       "id": 97,
-      "startMs": 516000,
-      "endMs": 519000,
-      "en": "The video compares total output and hours worked in the United States.",
-      "zh": "影片比较了美国的总产出和实际工作时数。",
-      "note": "total output 是总量，hours worked 是工时；下一段才讨论两者之比。",
+      "startMs": 518840,
+      "endMs": 524580,
+      "en": "In 1998, US workers worked a total of 194 billion hours.",
+      "zh": "1998年，美国工人共工作了一千九百四十亿小时。",
+      "note": "a total of 指总计；原片历史引用数据。",
       "vocabs": [
         {
-          "word": "total output and hours worked",
-          "meaning": "总产出和实际工作时数",
-          "example": "The table tracks total output and hours worked."
+          "word": "a total of",
+          "meaning": "总计",
+          "example": "A total of twenty people attended."
         }
       ]
     },
     {
       "id": 98,
-      "startMs": 519000,
-      "endMs": 525000,
-      "en": "It uses historical figures from 1998",
-      "zh": "所用的是 1998 年的历史数据，",
-      "note": "figures 在这里指数字或统计资料；比较范围继续到下一条。",
+      "startMs": 525380,
+      "endMs": 530080,
+      "en": "Over the course of the next 15 years, their output increased by 42%.",
+      "zh": "在接下来的十五年中，他们的产出增长了42%。",
+      "note": "increase by 指增长幅度；原片历史引用，非当前数据。",
       "vocabs": [
         {
-          "word": "historical figures from 1998",
-          "meaning": "来自 1998 年的历史数据",
-          "example": "The exhibit includes historical figures from 1998."
+          "word": "over the course of",
+          "meaning": "在……期间",
+          "example": "We completed the work over the course of a year."
         }
       ]
     },
     {
       "id": 99,
-      "startMs": 525000,
-      "endMs": 530000,
-      "en": "and the following fifteen years.",
-      "zh": "以及随后十五年的数据。",
-      "note": "following 指在明确起点之后；这里从上条所说的 1998 年往后算。",
+      "startMs": 530080,
+      "endMs": 537200,
+      "en": "But in 2013, the amount of hours worked by US workers was still 194 billion hours.",
+      "zh": "然而到2013年，美国工人的总工作时数仍是一千九百四十亿小时。",
+      "note": "原片用两个年份对比，不意味着中间每年均未增长。",
       "vocabs": [
         {
-          "word": "the following fifteen years",
-          "meaning": "随后的十五年",
-          "example": "The archive tracks changes over the following fifteen years."
+          "word": "the amount of hours",
+          "meaning": "总时数",
+          "example": "The amount of hours varied by week."
         }
       ]
     },
     {
       "id": 100,
-      "startMs": 530000,
-      "endMs": 538000,
-      "en": "The point of the comparison is that output can rise faster than hours.",
-      "zh": "这个比较想说明，产出的增速可以超过工时的增速。",
-      "note": "faster than 比较增长速度；can 说明两者不必同步，而非所有时期都如此。",
+      "startMs": 537620,
+      "endMs": 544180,
+      "en": "What this means is that despite productivity growing drastically, thousands of new businesses opening up,",
+      "zh": "这意味着，尽管生产率大幅提高，成千上万的新企业开业，",
+      "note": "despite 后接名词或动名词，表让步。",
       "vocabs": [
         {
-          "word": "output can rise faster than hours",
-          "meaning": "产出可以比工时增长得更快",
-          "example": "The example shows that output can rise faster than hours."
+          "word": "despite",
+          "meaning": "尽管",
+          "example": "Despite the rain, the event went ahead."
         }
       ]
     },
     {
       "id": 101,
-      "startMs": 538000,
-      "endMs": 542000,
-      "en": "Productivity measures output per hour,",
-      "zh": "这里的生产率衡量的是每小时产出，",
-      "note": "per 表示按某个单位计算；单位工时产出不同于总产出或每人的工资。",
+      "startMs": 544180,
+      "endMs": 551720,
+      "en": "and the US population growing by over 40 million, there was no growth at all in the number of hours worked in 15 years.",
+      "zh": "美国人口也增长了四千多万，但这十五年总工作时数却没有任何净增长。",
+      "note": "这是一段原片所引历史区间的总时数比较。",
       "vocabs": [
         {
-          "word": "output per hour",
-          "meaning": "每小时产出",
-          "example": "The chart reports output per hour alongside total output."
+          "word": "no growth at all",
+          "meaning": "完全没有增长",
+          "example": "The study reported no growth at all."
         }
       ]
     },
     {
       "id": 102,
-      "startMs": 542000,
-      "endMs": 547000,
-      "en": "so more production does not require a proportional increase in hours.",
-      "zh": "所以产出增加，并不要求工时按相同比例增加。",
-      "note": "proportional 表示两个变化量保持相同或给定比例；does not require 不等于工时不能增长。",
+      "startMs": 552380,
+      "endMs": 558040,
+      "en": "At the same time, wages for new university graduates in the US have been declining for the past decade,",
+      "zh": "与此同时，原片称美国新大学毕业生的工资在此前十年持续下降，",
+      "note": "现在完成进行时描述截至2017年原片所指时段，不是现时工资数据。",
       "vocabs": [
         {
-          "word": "a proportional increase in hours",
-          "meaning": "工时按相同比例增长",
-          "example": "More visitors did not require a proportional increase in hours."
+          "word": "have been declining",
+          "meaning": "一直在下降",
+          "example": "Sales have been declining this month."
         }
       ]
     },
     {
       "id": 103,
-      "startMs": 547000,
-      "endMs": 552000,
-      "en": "This does not mean that employment or working hours never grew over shorter periods.",
-      "zh": "这并不意味着就业人数或工时在更短的时期内从未增长。",
-      "note": "over 指在某一时间跨度内；长期比较不能代替每一个较短时段的观察。",
+      "startMs": 558360,
+      "endMs": 563900,
+      "en": "while up to 40% of new graduates are forced to take on jobs that don't require a degree.",
+      "zh": "同时多达40%的新毕业生不得不从事不需要学位的工作。",
+      "note": "up to 表上限；这类就业不足的比例取决人群、定义和统计时期。",
       "vocabs": [
         {
-          "word": "over shorter periods",
-          "meaning": "在更短的时期内",
-          "example": "The same pattern is less clear over shorter periods."
+          "word": "take on jobs",
+          "meaning": "承担工作",
+          "example": "Some students take on jobs during holidays."
         }
       ]
     },
     {
       "id": 104,
-      "startMs": 552000,
-      "endMs": 558000,
-      "en": "The video also raises concerns about pay and job matches for recent U.S. graduates.",
-      "zh": "影片也担心，当时美国应届毕业生的薪酬和工作匹配情况。",
-      "note": "pay 指薪酬；job matches 关乎岗位是否和劳动者相合，不能从本句推出当前趋势。",
+      "startMs": 569940,
+      "endMs": 572520,
+      "en": "Productivity is separating from human labor.",
+      "zh": "生产率正在与人类劳动脱钩。",
+      "note": "separating from 指脱离；原片观点，不表示人类劳动已不重要。",
       "vocabs": [
         {
-          "word": "pay and job matches",
-          "meaning": "薪酬与岗位匹配情况",
-          "example": "The survey asks graduates about pay and job matches."
+          "word": "separating from",
+          "meaning": "与……分离",
+          "example": "The layers are separating from each other."
         }
       ]
     },
     {
       "id": 105,
-      "startMs": 558000,
-      "endMs": 564000,
-      "en": "A job not requiring a degree is one definition of underemployment; estimates depend on the age group and method.",
-      "zh": "把从事不要求学位的工作算作就业不足，是其中一种定义；估计结果取决于年龄组和统计方法。",
-      "note": "one definition of 表明这只是其中一种口径，不能把它当作唯一标准。",
+      "startMs": 573200,
+      "endMs": 578080,
+      "en": "The nature of innovation in the Information Age is different from everything we encountered before.",
+      "zh": "信息时代创新的性质与我们此前经历的一切都不同。",
+      "note": "the nature of 表……的性质；这是原片主题观点。",
       "vocabs": [
         {
-          "word": "one definition of underemployment",
-          "meaning": "就业不足的一种定义",
-          "example": "Working fewer hours than one wants is one definition of underemployment."
+          "word": "the nature of",
+          "meaning": "……的性质",
+          "example": "The article explores the nature of change."
         }
       ]
     },
     {
       "id": 106,
-      "startMs": 569000,
-      "endMs": 573000,
-      "en": "Productivity, jobs and pay can move differently.",
-      "zh": "生产率、就业和薪酬的走势不一定一致。",
-      "note": "move 在这里形容指标的变动；can 表示可能性，而非断言一定分化。",
+      "startMs": 578740,
+      "endMs": 582720,
+      "en": "This process started years ago and is already well underway.",
+      "zh": "这个过程多年前便已开始，而且如今已深入展开。",
+      "note": "well underway 表进展充分、已在进行。",
       "vocabs": [
         {
-          "word": "can move differently",
-          "meaning": "可能呈现不同走势",
-          "example": "Sales and costs can move differently from month to month."
+          "word": "well underway",
+          "meaning": "已充分展开",
+          "example": "The preparations are well underway."
         }
       ]
     },
     {
       "id": 107,
-      "startMs": 573000,
-      "endMs": 578000,
-      "en": "It remains an open question how much today's changes differ from earlier periods.",
-      "zh": "今天的变化和以往究竟有多大不同，仍然没有定论。",
-      "note": "open question 指未有定论的问题；后面的 how much 引出尚未确定的具体内容。",
+      "startMs": 583560,
+      "endMs": 588300,
+      "en": "Even without new disruptions like self-driving cars or robot accountants.",
+      "zh": "即便还没有自动驾驶汽车或机器人会计这样的新一轮颠覆。",
+      "note": "even without 表即便没有；举2017年设想的应用。",
       "vocabs": [
         {
-          "word": "remains an open question",
-          "meaning": "仍然是个没有定论的问题",
-          "example": "Whether the new path will stay open in winter remains an open question."
+          "word": "self-driving cars",
+          "meaning": "自动驾驶汽车",
+          "example": "Researchers study self-driving cars."
         }
       ]
     },
     {
       "id": 108,
-      "startMs": 578000,
-      "endMs": 583000,
-      "en": "Many kinds of automation were already in use before this video.",
-      "zh": "在这部视频发布前，多种自动化技术就已投入使用。",
-      "note": "be in use 指正在使用；过去式 were 将参照时间放在过去。",
+      "startMs": 589160,
+      "endMs": 591660,
+      "en": "It looks like automation is different this time.",
+      "zh": "看起来，这次的自动化有所不同。",
+      "note": "it looks like 表看起来，观点而非确定结论。",
       "vocabs": [
         {
-          "word": "were already in use",
-          "meaning": "当时已经在使用",
-          "example": "Several classrooms were already in use before the main building opened."
+          "word": "this time",
+          "meaning": "这一次",
+          "example": "This time the result was different."
         }
       ]
     },
     {
       "id": 109,
-      "startMs": 583000,
-      "endMs": 589000,
-      "en": "Other applications were proposed or still developing in 2017.",
-      "zh": "还有一些应用在 2017 年仍处于提案或开发阶段。",
-      "note": "were 同时连接被动形式 proposed 和进行形式 still developing，表述两种不同进度。",
+      "startMs": 592140,
+      "endMs": 595360,
+      "en": "This time, the machines might really take our jobs.",
+      "zh": "这一次，机器或许真的会夺走我们的工作。",
+      "note": "might 保留不确定性。",
       "vocabs": [
         {
-          "word": "were proposed or still developing",
-          "meaning": "已被提出，或仍在开发",
-          "example": "Several features were proposed or still developing when the prototype went on display."
+          "word": "take our jobs",
+          "meaning": "夺走我们的工作",
+          "example": "The film asks whether machines could take our jobs."
         }
       ]
     },
     {
       "id": 110,
-      "startMs": 589000,
-      "endMs": 592000,
-      "en": "The original video argues that this wave may be different.",
-      "zh": "原片提出，这一波自动化浪潮可能不同以往。",
-      "note": "wave 比喻一波相继出现的变化；may 表明这是原片提出的可能性。",
+      "startMs": 596200,
+      "endMs": 598900,
+      "en": "Our economies are based on the premise that people consume.",
+      "zh": "我们的经济建立在人们进行消费这一前提之上。",
+      "note": "premise 指论证前提；经济还有投资、公共支出等因素。",
       "vocabs": [
         {
-          "word": "this wave may be different",
-          "meaning": "这一波浪潮可能有所不同",
-          "example": "Earlier bus changes were minor, but this wave may be different."
+          "word": "based on the premise",
+          "meaning": "基于……这一前提",
+          "example": "The argument is based on the premise that all answers are known."
         }
       ]
     },
     {
       "id": 111,
-      "startMs": 592000,
-      "endMs": 596000,
-      "en": "Which jobs change and how many disappear depend on adoption, institutions and demand.",
-      "zh": "哪些岗位会改变、会消失多少，取决于技术采用情况、制度和需求。",
-      "note": "depend on 引出影响因素；adoption 在此指采用技术，不是收养。",
+      "startMs": 599500,
+      "endMs": 603340,
+      "en": "But if fewer and fewer people have decent work, who will be doing all the consuming?",
+      "zh": "但如果拥有体面工作的人越来越少，谁还会来消费呢？",
+      "note": "decent 指合宜、体面的；反问强调收入与需求。",
       "vocabs": [
         {
-          "word": "depend on adoption",
-          "meaning": "取决于采用情况",
-          "example": "The benefits of the new timetable depend on adoption by all nearby schools."
+          "word": "decent work",
+          "meaning": "体面的工作",
+          "example": "The policy aims to support decent work."
         }
       ]
     },
     {
       "id": 112,
-      "startMs": 596000,
-      "endMs": 599000,
-      "en": "Consumer spending is an important part of many economies.",
-      "zh": "在许多经济体中，消费支出都是重要的一环。",
-      "note": "consumer 在这里作定语，说明 spending 指消费者的支出，而不是政府等机构的支出。",
+      "startMs": 604220,
+      "endMs": 610960,
+      "en": "Are we producing ever more cheaply only to arrive at a point where too few people can actually buy all our staff and services?",
+      "zh": "我们是否越生产越便宜，最终却发现几乎没有足够的人买得起这些产品与服务？",
+      "note": "only to 表结果与原目的相反。 此句两路及慢速复识别均作 staff；作者字幕作 stuff。按语境意指产品或物品，译文保留该理解。staff 是人员，stuff 是物品，不要混淆。",
       "vocabs": [
         {
-          "word": "Consumer spending",
-          "meaning": "消费支出",
-          "example": "Consumer spending often changes during school holidays."
+          "word": "arrive at a point",
+          "meaning": "达到某种境地",
+          "example": "We may arrive at a point where a decision is necessary."
         }
       ]
     },
     {
       "id": 113,
-      "startMs": 599000,
-      "endMs": 604000,
-      "en": "If fewer people have secure earnings, that may affect their ability to spend.",
-      "zh": "如果拥有稳定收入的人少了，他们的消费能力可能会受影响。",
-      "note": "secure 这里形容收入较稳定；if 和 may 保留因果推断的条件和不确定性。",
+      "startMs": 612100,
+      "endMs": 618360,
+      "en": "Or will the future see a tiny minority of the super rich who own the machines dominating the rest of us?",
+      "zh": "或者未来会不会由掌握机器的一小群超级富豪支配其他人？",
+      "note": "tiny minority 表极少数；这是情景设问，不是必然预测。",
       "vocabs": [
         {
-          "word": "secure earnings",
-          "meaning": "稳定、有保障的收入",
-          "example": "Some musicians combine freelance work with a regular job for more secure earnings."
+          "word": "a tiny minority",
+          "meaning": "极少数",
+          "example": "Only a tiny minority chose that option."
         }
       ]
     },
     {
       "id": 114,
-      "startMs": 604000,
-      "endMs": 612000,
-      "en": "Cheaper products do not automatically solve a loss of household income.",
-      "zh": "商品便宜了，并不会自动弥补家庭收入的损失。",
-      "note": "household income 是一个家庭单位的收入；a loss of 指这一收入的减少或损失。",
+      "startMs": 619040,
+      "endMs": 621340,
+      "en": "And does our future really have to be that grim?",
+      "zh": "我们的未来真的非得如此黯淡吗？",
+      "note": "grim 表严峻、黯淡。",
       "vocabs": [
         {
-          "word": "a loss of household income",
-          "meaning": "家庭收入的损失",
-          "example": "The survey asked how families coped with a loss of household income."
+          "word": "that grim",
+          "meaning": "那么黯淡",
+          "example": "The outlook did not seem that grim."
         }
       ]
     },
     {
       "id": 115,
-      "startMs": 612000,
-      "endMs": 619000,
-      "en": "The video also asks how gains might be distributed between owners and workers.",
-      "zh": "影片还问，自动化带来的收益可能如何在业主与劳动者之间分配。",
-      "note": "might be distributed 是带有不确定性的被动表达；between 点出参与分配的双方。",
+      "startMs": 622080,
+      "endMs": 626900,
+      "en": "While we were fairly dark in this video, it's far from certain that things will turn out negatively.",
+      "zh": "虽然我们这部视频的基调颇为悲观，但事情未必会朝负面方向发展。",
+      "note": "far from certain 指远未确定。",
       "vocabs": [
         {
-          "word": "might be distributed between",
-          "meaning": "可能在……之间分配",
-          "example": "The organizer asked how ticket revenue might be distributed between the two clubs."
+          "word": "far from certain",
+          "meaning": "远未确定",
+          "example": "The result is far from certain."
         }
       ]
     },
     {
       "id": 116,
-      "startMs": 619000,
-      "endMs": 622000,
-      "en": "A more unequal outcome is possible, but not inevitable.",
-      "zh": "更不平等的结果有可能出现，但并非必然。",
-      "note": "but 将“可能发生”和“必然发生”明确区分开来。",
+      "startMs": 627780,
+      "endMs": 632780,
+      "en": "The Information Age and modern automation could be a huge opportunity to change human society",
+      "zh": "信息时代和现代自动化也可能是改变人类社会的一次巨大机会，",
+      "note": "could 表可能；原片愿景。",
       "vocabs": [
         {
-          "word": "possible, but not inevitable",
-          "meaning": "有可能，但并非不可避免",
-          "example": "A delay is possible, but not inevitable."
+          "word": "a huge opportunity",
+          "meaning": "巨大机会",
+          "example": "The exchange is a huge opportunity to learn."
         }
       ]
     },
     {
       "id": 117,
-      "startMs": 622000,
-      "endMs": 627000,
-      "en": "The original video emphasizes that the future is uncertain.",
-      "zh": "原片强调，未来并不确定。",
-      "note": "uncertain 表示无法确定结果，不等于结果一定不利。",
+      "startMs": 632780,
+      "endMs": 635520,
+      "en": "and reduce poverty and inequality drastically.",
+      "zh": "并大幅减少贫困和不平等。",
+      "note": "drastically 指大幅度；这些结果取决制度与选择。",
       "vocabs": [
         {
-          "word": "the future is uncertain",
-          "meaning": "未来并不确定",
-          "example": "We made two plans because the future is uncertain."
+          "word": "poverty and inequality",
+          "meaning": "贫困和不平等",
+          "example": "The study examines poverty and inequality."
         }
       ]
     },
     {
       "id": 118,
-      "startMs": 627000,
-      "endMs": 633000,
-      "en": "Automation can also reduce some burdens and create opportunities.",
-      "zh": "自动化也可能减轻一些负担，带来新的机会。",
-      "note": "burden 可指实际负重，也可比喻任务或责任带来的负担。",
+      "startMs": 635940,
+      "endMs": 638740,
+      "en": "It could be a seminal moment in human history.",
+      "zh": "这可能是人类历史上的一个开创性时刻。",
+      "note": "seminal 指具有开创性、深远影响。",
       "vocabs": [
         {
-          "word": "reduce some burdens",
-          "meaning": "减轻一些负担",
-          "example": "A shared calendar can reduce some burdens for the organizers."
+          "word": "a seminal moment",
+          "meaning": "开创性时刻",
+          "example": "The discovery was a seminal moment."
         }
       ]
     },
     {
       "id": 119,
-      "startMs": 633000,
-      "endMs": 636000,
-      "en": "Whether that reduces poverty and inequality depends on choices and circumstances.",
-      "zh": "这是否会减少贫困和不平等，要看人们的选择和具体情况。",
-      "note": "choices 指可作出的决定，circumstances 指做决定时所处的条件；二者并列。",
+      "startMs": 639640,
+      "endMs": 645760,
+      "en": "We'll talk about this potential and possible solutions like a universal basic income in part two of this video series.",
+      "zh": "我们将在本系列第二部分讨论这种潜力及全民基本收入等可能方案。",
+      "note": "universal basic income 是一种政策提案，并非已经公认的唯一解决方案。",
       "vocabs": [
         {
-          "word": "depends on choices and circumstances",
-          "meaning": "取决于选择和具体情况",
-          "example": "The best route depends on choices and circumstances, including how much time we have."
+          "word": "a universal basic income",
+          "meaning": "全民基本收入",
+          "example": "The seminar discusses a universal basic income."
         }
       ]
     },
     {
       "id": 120,
-      "startMs": 636000,
-      "endMs": 639000,
-      "en": "This is a time to consider alternative policies and ways to organize work.",
-      "zh": "原片认为，这时可以考虑不同的政策选择和组织工作的方式。",
-      "note": "alternative 作定语时意为“可替代的、不同的”，并不自动表示更好。",
+      "startMs": 646380,
+      "endMs": 649020,
+      "en": "We need to think big and fast.",
+      "zh": "我们需要快速而有远见地思考。",
+      "note": "think big 指大胆设想，不局限于眼前。",
       "vocabs": [
         {
-          "word": "alternative policies",
-          "meaning": "其他可供选择的政策",
-          "example": "The council compared alternative policies for managing its parks."
+          "word": "think big",
+          "meaning": "大胆思考",
+          "example": "The director encouraged us to think big."
         }
       ]
     },
     {
       "id": 121,
-      "startMs": 639000,
-      "endMs": 646000,
-      "en": "A companion video discusses universal basic income as one proposal, not an established solution.",
-      "zh": "另一部配套视频讨论了全民基本收入，把它作为一项提案，而不是已经确立的解决办法。",
-      "note": "established 指已经得到确立或认可；not 引出的对照强调提案不等于解决方案。",
+      "startMs": 649620,
+      "endMs": 654980,
+      "en": "Because one thing's for sure, the machines are not coming; they are already here.",
+      "zh": "因为有一件事可以肯定：机器不是即将到来，它们已经在这里了。",
+      "note": "for sure 表肯定；原片结尾强调自动化在2017年已存在。",
       "vocabs": [
         {
-          "word": "one proposal, not an established solution",
-          "meaning": "是一项提案，并非已经确立的解决办法",
-          "example": "A shorter school week is one proposal, not an established solution."
-        }
-      ]
-    },
-    {
-      "id": 122,
-      "startMs": 646000,
-      "endMs": 649000,
-      "en": "The narrator calls for thinking ahead.",
-      "zh": "旁白呼吁为将来多作考虑。",
-      "note": "think ahead 指在事情发生之前考虑后续；call for 在此表示倡议，不是打电话。",
-      "vocabs": [
-        {
-          "word": "thinking ahead",
-          "meaning": "提前为将来考虑",
-          "example": "Thinking ahead helps when you have several deadlines in the same week."
-        }
-      ]
-    },
-    {
-      "id": 123,
-      "startMs": 649000,
-      "endMs": 653000,
-      "en": "The technologies are not only a future prospect.",
-      "zh": "这些技术不只是未来才有的东西。",
-      "note": "prospect 在这里指一种未来可能性；not only 强调它也不只停留在设想中。",
-      "vocabs": [
-        {
-          "word": "a future prospect",
-          "meaning": "对未来的一种展望；未来才可能出现的事物",
-          "example": "For this village, reliable winter transport was once only a future prospect."
-        }
-      ]
-    },
-    {
-      "id": 124,
-      "startMs": 653000,
-      "endMs": 656000,
-      "en": "Many forms of automation were already here when this video was released.",
-      "zh": "视频发布时，许多形式的自动化就已经存在了。",
-      "note": "here 不必理解为物理位置，这里表示技术当时就已出现；were 与发布时点相呼应。",
-      "vocabs": [
-        {
-          "word": "were already here",
-          "meaning": "当时就已经存在",
-          "example": "Online booking systems were already here when the theater added its second screen."
+          "word": "for sure",
+          "meaning": "肯定地",
+          "example": "One thing is for sure: we learned a lot."
         }
       ]
     }
