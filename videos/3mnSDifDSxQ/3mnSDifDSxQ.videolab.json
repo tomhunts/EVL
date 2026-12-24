@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 8000,
+      "startMs": 880,
+      "endMs": 7340,
       "en": "What is the largest star in the universe, and why is it that large, and what are stars anyway?",
       "zh": "宇宙里最大的恒星是哪一颗？它为什么那么大？说到底，恒星到底是什么？",
       "note": "anyway 放在追问句末，表示把话题拉回一个更根本的问题。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 8000,
-      "endMs": 11000,
+      "startMs": 8720,
+      "endMs": 10860,
       "en": "Things that would like to be stars.",
       "zh": "先看看那些“想成为恒星”的天体。",
       "note": "would like to 是“想做”；在这里是拟人化的段落标题，不表示天体有意愿。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 11000,
-      "endMs": 17000,
+      "startMs": 11820,
+      "endMs": 16980,
       "en": "We begin our journey with Earth, not to learn anything, just to get a vague sense of scale.",
       "zh": "我们的旅程从地球开始，不是为了学地球知识，只是想先对尺度有个大致印象。",
       "note": "a sense of 指直观认识；vague 表示尚未精确。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 17000,
-      "endMs": 24000,
+      "startMs": 17900,
+      "endMs": 23700,
       "en": "The smallest things that have some star-like properties are large gas giants or sub-brown dwarfs,",
       "zh": "体型较小却带有某些类恒星特征的天体，包括大型气态巨行星和亚褐矮星。",
       "note": "star-like 作带连字符的复合定语；具备一些相似特征，不等于达到恒星的物理条件。",
@@ -66,23 +66,23 @@
     },
     {
       "id": 5,
-      "startMs": 24000,
-      "endMs": 32000,
-      "en": "like Jupiter, the most massive planet in the solar system, about 11 times the diameter of Earth and around 318 times its mass,",
-      "zh": "比如木星，太阳系里质量最大的行星。它的直径约为地球的 11 倍，质量约为地球的 318 倍，",
-      "note": "massive 指质量大，不等于直径大；两个倍率分别比较直径和质量，不能混用。",
+      "startMs": 24300,
+      "endMs": 32060,
+      "en": "like Jupiter, the most massive planet in the solar system, 11 times larger and 317 times more massive than Earth,",
+      "zh": "比如木星，太阳系质量最大的行星，比地球的直径大约11倍，质量大约317倍，",
+      "note": "larger 这里比较直径量级，more massive 比较质量；数字保留原片近似说法。",
       "vocabs": [
         {
-          "word": "the most massive planet in the solar system",
-          "meaning": "太阳系中质量最大的行星",
-          "example": "Jupiter is the most massive planet in the solar system."
+          "word": "more massive than Earth",
+          "meaning": "质量比地球更大",
+          "example": "The illustration compares an object more massive than Earth."
         }
       ]
     },
     {
       "id": 6,
-      "startMs": 32000,
-      "endMs": 38000,
+      "startMs": 32520,
+      "endMs": 37240,
       "en": "and more or less made of the same stuff as our Sun, just much, much less of it.",
       "zh": "而且成分大体和太阳类似，只是物质总量少得多。",
       "note": "more or less 表大致而言；stuff 是随意说法，这里泛指以氢、氦为主的成分。",
@@ -96,8 +96,8 @@
     },
     {
       "id": 7,
-      "startMs": 38000,
-      "endMs": 45000,
+      "startMs": 37920,
+      "endMs": 44640,
       "en": "The transition towards stars begins with brown dwarfs, failed stars that are a huge disappointment to their mums.",
       "zh": "再往恒星那头走，就是褐矮星。旁白把它们打趣为没能成为恒星、让妈妈失望的孩子。",
       "note": "towards 指趋向某个类别；failed stars 是“不能持续进行普通氢聚变”的非正式比喻，不是天体真的尝试过。",
@@ -111,38 +111,38 @@
     },
     {
       "id": 8,
-      "startMs": 45000,
-      "endMs": 49000,
-      "en": "The conventional range is roughly 13 to 80 times the mass of Jupiter, with boundaries depending on composition and definition.",
-      "zh": "按惯用划分，褐矮星的质量约为木星的 13 到 80 倍，实际分界随成分和定义而变。",
-      "note": "the mass of Jupiter 可作质量单位；点燃氘的惯例参考值约为 13 个木星质量，持续氢聚变的下限常在约 75 到 80 个木星质量，非绝对边界。",
+      "startMs": 45480,
+      "endMs": 49240,
+      "en": "They have between 13 and 90 times the mass of Jupiter,",
+      "zh": "它们的质量是木星的13到90倍，",
+      "note": "between…and… 表区间；这是原片说法。NASA 一般把褐矮星质量描述为约13至80倍木星质量，实际界限依质量、成分与定义。参考 https://science.nasa.gov/photojournal/what-is-a-brown-dwarf/",
       "vocabs": [
         {
-          "word": "the mass of Jupiter",
-          "meaning": "木星的质量",
-          "example": "The model measures these objects against the mass of Jupiter."
+          "word": "between 13 and 90 times",
+          "meaning": "介于13至90倍之间",
+          "example": "The estimate was between 13 and 90 times the starting value."
         }
       ]
     },
     {
       "id": 9,
-      "startMs": 49000,
-      "endMs": 57000,
-      "en": "Ninety times Jupiter’s mass can in principle be enough to create a star, although a collision does not guarantee it.",
-      "zh": "影片借许多颗木星相撞来想象质量累加。这个量级原则上可能形成低质量恒星，但相撞并不保证结果就是一颗恒星。",
-      "note": "enough to 指条件或数量足够；是否形成恒星还取决于成分和最终是否形成稳定天体，不能由假想碰撞直接推出。",
+      "startMs": 49900,
+      "endMs": 56900,
+      "en": "so even if we took 90 Jupiters and threw them at each other, although fun to watch, it wouldn't be enough to create a star.",
+      "zh": "所以即使拿90颗木星让它们相互碰撞，虽然看起来会很有趣，也还不足以创造一颗恒星。",
+      "note": "even if 引出假设，wouldn’t 是虚拟结果。数值是原片的简化想象，恒星点燃取决于核心条件；并非物理上规定九十倍木星质量不足。参考 https://science.nasa.gov/photojournal/what-is-a-brown-dwarf/",
       "vocabs": [
         {
-          "word": "enough to create a star",
-          "meaning": "足以形成一颗恒星",
-          "example": "The question asks whether the resulting mass would be enough to create a star."
+          "word": "wouldn't be enough to",
+          "meaning": "还不足以……",
+          "example": "One example wouldn't be enough to prove the theory."
         }
       ]
     },
     {
       "id": 10,
-      "startMs": 57000,
-      "endMs": 65000,
+      "startMs": 57980,
+      "endMs": 64800,
       "en": "Interestingly, adding lots of mass to a brown dwarf doesn't make it much bigger, just its insides denser.",
       "zh": "有趣的是，给褐矮星增加大量质量，并不会让它大多少，主要会使其内部更密实。",
       "note": "denser 是 dense 的比较级；more massive 与 bigger 不等同，影片借此突出质量与半径不是简单同倍增长。",
@@ -156,8 +156,8 @@
     },
     {
       "id": 11,
-      "startMs": 65000,
-      "endMs": 73000,
+      "startMs": 65460,
+      "endMs": 73140,
       "en": "This increases the pressure in the core enough to make certain nuclear fusion reactions happen slowly and the object glow a little.",
       "zh": "核心的压力会因此升高，某些聚变反应得以缓慢发生，天体也会发出微弱的光。",
       "note": "in the core 指发生位置；褐矮星可以保有形成余热并在一定条件下发生有限聚变，不是持续的主序氢聚变。",
@@ -171,8 +171,8 @@
     },
     {
       "id": 12,
-      "startMs": 74000,
-      "endMs": 80000,
+      "startMs": 73720,
+      "endMs": 79780,
       "en": "So brown dwarfs are a sort of glowy gas giant that don't fit into any category very well.",
       "zh": "所以，褐矮星看起来像会微微发光的气态巨行星，却难以套进这两个常见类别。",
       "note": "fit into 可引申为符合类别；褐矮星本身已有天文学分类，旁白指它不能简单算作典型行星或恒星。",
@@ -186,8 +186,8 @@
     },
     {
       "id": 13,
-      "startMs": 80000,
-      "endMs": 86000,
+      "startMs": 80140,
+      "endMs": 85240,
       "en": "But we want to talk about stars, not failed wannabe stars, so let's move on.",
       "zh": "不过，我们想聊的是真正的恒星，不是这些被调侃为“没当成恒星”的天体，继续往下看吧。",
       "note": "move on 可指进入下一个话题；wannabe 在这里是带玩笑的非正式说法。",
@@ -201,8 +201,23 @@
     },
     {
       "id": 14,
-      "startMs": 89000,
-      "endMs": 96000,
+      "startMs": 86180,
+      "endMs": 88280,
+      "en": "Main sequence stars.",
+      "zh": "主序星。",
+      "note": "章节标题，主序阶段通过核心氢聚变提供能量。",
+      "vocabs": [
+        {
+          "word": "Main sequence stars",
+          "meaning": "主序星",
+          "example": "Main sequence stars fuse hydrogen in their cores."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "startMs": 89200,
+      "endMs": 95540,
       "en": "Once large gas balls pass a certain mass threshold, their cores become hot and dense enough to ignite.",
       "zh": "当这类大型气体天体的质量越过一定门槛，核心就可能变得足够热、足够密实，点燃持续的氢聚变。",
       "note": "threshold 比喻一项条件达到分界值；这里门槛随成分而变，不是一个对每颗天体都固定的数。",
@@ -215,9 +230,9 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 96000,
-      "endMs": 102000,
+      "id": 16,
+      "startMs": 96600,
+      "endMs": 102240,
       "en": "Hydrogen is fused to helium in their cores, releasing tremendous amounts of energy.",
       "zh": "核心里的氢聚变成氦，释放出大量能量。",
       "note": "releasing 是分词，说明聚变的结果；这里讲天然恒星中的能量来源。",
@@ -230,9 +245,9 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 102000,
-      "endMs": 106000,
+      "id": 17,
+      "startMs": 102840,
+      "endMs": 105820,
       "en": "Stars that do that are called main sequence stars.",
       "zh": "处在这一稳定阶段、靠核心氢聚变供能的恒星，叫主序星。",
       "note": "be called 用于命名；main sequence 指恒星演化中的一类阶段，不是所有发光天体的统称。",
@@ -245,9 +260,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 106000,
-      "endMs": 112000,
+      "id": 18,
+      "startMs": 106540,
+      "endMs": 111880,
       "en": "The more massive a main sequence star is, the hotter and brighter it burns and the shorter its life is.",
       "zh": "总体来说，主序星质量越大，温度越高、亮度越强，寿命也越短。",
       "note": "the more ..., the shorter ... 是随同变化结构；这是主序阶段的一般趋势，不是每颗恒星都有同一精确关系。",
@@ -260,24 +275,24 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 112000,
-      "endMs": 120000,
-      "en": "Once the hydrogen burning phase is over, some stars grow dramatically. A change in volume can be much greater than a change in radius.",
-      "zh": "在核心的氢燃烧阶段结束后，有些恒星会显著膨胀；体积的增长可以远大于半径的增长。",
-      "note": "这里的 burning 指核聚变，不是化学燃烧；“大几十万倍”必须注明是体积还是线性尺寸，不同质量恒星的结局也不同。",
+      "id": 19,
+      "startMs": 112460,
+      "endMs": 120380,
+      "en": "Once the hydrogen-burning phase is over, stars grow up to hundreds of thousands of times their original size.",
+      "zh": "一旦氢燃烧阶段结束，恒星就会膨胀到原来尺寸的几十万倍。",
+      "note": "up to 表上限；size 未明确是半径还是体积，巨星的一般膨胀范围随质量和演化阶段而变。参考 https://science.nasa.gov/universe/stars/types/",
       "vocabs": [
         {
-          "word": "the hydrogen burning phase",
-          "meaning": "氢燃烧阶段",
-          "example": "The diagram distinguishes the hydrogen burning phase from later stages."
+          "word": "their original size",
+          "meaning": "它们原来的大小",
+          "example": "The balloons returned to their original size."
         }
       ]
     },
     {
-      "id": 19,
-      "startMs": 120000,
-      "endMs": 125000,
+      "id": 20,
+      "startMs": 121380,
+      "endMs": 125280,
       "en": "But these giant phases only last for a fraction of their lifespan.",
       "zh": "但这些巨星阶段只占恒星寿命的一小部分。",
       "note": "a fraction of 常用来凸显整体中较少的一部分；并不是每种质量的恒星都有相同比例。",
@@ -290,9 +305,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 125000,
-      "endMs": 130000,
+      "id": 21,
+      "startMs": 125820,
+      "endMs": 130460,
       "en": "So we'll be comparing stars at drastically different stages in their lives.",
       "zh": "所以，我们会比较处在人生阶段截然不同的恒星。",
       "note": "drastically 强调差距明显；at a stage 表处于某个发展时期。",
@@ -305,9 +320,9 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 130000,
-      "endMs": 137000,
+      "id": 22,
+      "startMs": 131020,
+      "endMs": 137460,
       "en": "This doesn't make them less impressive, but maybe it's good to keep in mind that we'll be comparing babies to adults.",
       "zh": "这无损它们的壮观，只是别忘了，我们是在拿“婴儿”和“成年人”作比较。",
       "note": "compare A to B 在这里用来类比恒星年龄；baby 与 adult 都不是正式的天体分类。",
@@ -320,9 +335,9 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 137000,
-      "endMs": 139000,
+      "id": 23,
+      "startMs": 138500,
+      "endMs": 139380,
       "en": "Now back to the beginning.",
       "zh": "现在，回到起点。",
       "note": "省略动词的简短过渡语，常用来把讲述拉回前段的主题。",
@@ -335,24 +350,39 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 139000,
-      "endMs": 148000,
-      "en": "The smallest real stars are red dwarfs, just above the mass needed to sustain the fusion of hydrogen into helium.",
-      "zh": "最小的真正恒星是红矮星；质量最低的一批，刚超过能持续将氢聚变成氦的门槛。",
-      "note": "这里的“小”与质量及半径都相关；持续氢聚变门槛随成分而异，不是固定为一百个木星质量。",
+      "id": 24,
+      "startMs": 139380,
+      "endMs": 142920,
+      "en": "The smallest real stars are red dwarfs,",
+      "zh": "最小的真正恒星是红矮星，",
+      "note": "red dwarf 指红矮星。",
       "vocabs": [
         {
-          "word": "The smallest real stars",
-          "meaning": "最小的真正恒星",
-          "example": "The outer row in the diagram shows the smallest real stars."
+          "word": "red dwarfs",
+          "meaning": "红矮星",
+          "example": "Red dwarfs are common stars."
         }
       ]
     },
     {
-      "id": 24,
-      "startMs": 148000,
-      "endMs": 154000,
+      "id": 25,
+      "startMs": 142920,
+      "endMs": 148980,
+      "en": "about 100 times the mass of Jupiter, barely massive enough to fuse hydrogen to helium.",
+      "zh": "质量大约是木星的一百倍，勉强足够将氢聚变成氦。",
+      "note": "barely 表勉强达到；100倍为片中近似，发生氢聚变的质量下限取决于成分等。参考 https://science.nasa.gov/photojournal/what-is-a-brown-dwarf/",
+      "vocabs": [
+        {
+          "word": "barely massive enough",
+          "meaning": "质量勉强足够",
+          "example": "The object is barely massive enough to hold a thin atmosphere."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "startMs": 149620,
+      "endMs": 154640,
       "en": "Because they are not very massive, they are small, not very hot and shine pretty dimly.",
       "zh": "由于质量不大，它们体型较小、温度较低，看起来也比较暗。",
       "note": "pretty 是口语程度副词“比较”；dimly 修饰 shine，指发光较弱，不是离我们更远所造成的唯一效果。",
@@ -365,24 +395,24 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 155000,
-      "endMs": 162000,
-      "en": "Models suggest the very lightest red dwarfs could avoid a giant phase and sort of fizzle out.",
-      "zh": "在模型中，质量最低的一批红矮星内部可以充分对流，耗尽燃料后不一定膨胀，而可能渐渐暗下去。",
-      "note": "fizzle out 描述逐渐失去活力；影片把最小质量红矮星的模型结局说得太宽，不能推广到所有红矮星。",
+      "id": 27,
+      "startMs": 155280,
+      "endMs": 161680,
+      "en": "They are the only stars in the main sequence that don't grow once they die, but sort of fizzle out.",
+      "zh": "它们是主序星中唯一在死亡时不膨胀、而是慢慢熄灭的一类。",
+      "note": "fizzle out 指逐渐失去能量；低质量红矮星的终态属于模型预期，宇宙现今还不够老，未直接观察这一演化终点。",
       "vocabs": [
         {
-          "word": "sort of fizzle out",
-          "meaning": "有点像是慢慢熄灭",
-          "example": "The conversation seemed to sort of fizzle out after dinner."
+          "word": "fizzle out",
+          "meaning": "逐渐熄灭；不了了之",
+          "example": "The fire began to fizzle out."
         }
       ]
     },
     {
-      "id": 26,
-      "startMs": 162000,
-      "endMs": 166000,
+      "id": 28,
+      "startMs": 162220,
+      "endMs": 166180,
       "en": "Red dwarfs are by far the most abundant type in the universe.",
       "zh": "红矮星是宇宙中数量最多的一类恒星，遥遥领先。",
       "note": "by far 强调最高级领先幅度很大；abundant 表示数量多，不表示亮。",
@@ -395,9 +425,9 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 166000,
-      "endMs": 172000,
+      "id": 29,
+      "startMs": 166540,
+      "endMs": 171980,
       "en": "Because they burn their fuel very slowly, it lasts them up to 10 trillion years,",
       "zh": "因为它们消耗燃料很慢，模型推算其寿命可长达数万亿年，甚至接近十万亿年。",
       "note": "burn 指聚变消耗核燃料，不是普通化学燃烧；这里的极长寿命来自模型外推，不是直接观测。",
@@ -410,24 +440,24 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 172000,
-      "endMs": 175000,
-      "en": "hundreds of times the current age of the universe.",
-      "zh": "也就是如今宇宙年龄的数百倍量级。",
-      "note": "current 指以观察者当下为基准；这里的倍数是量级比较，不是精确换算或实测。",
+      "id": 30,
+      "startMs": 171980,
+      "endMs": 174660,
+      "en": "a thousand times the current age of the universe.",
+      "zh": "约为当前宇宙年龄的一千倍。",
+      "note": "原片取整为量级类比；10万亿年除以约138亿年为约724倍，不是精确1000。",
       "vocabs": [
         {
           "word": "the current age of the universe",
-          "meaning": "如今的宇宙年龄",
-          "example": "The timeline marks the current age of the universe."
+          "meaning": "宇宙目前的年龄",
+          "example": "The chart compares the current age of the universe with stellar lifetimes."
         }
       ]
     },
     {
-      "id": 29,
-      "startMs": 175000,
-      "endMs": 181000,
+      "id": 31,
+      "startMs": 175820,
+      "endMs": 180960,
       "en": "For example, one of the closest stars to Earth is a red dwarf star, Barnard's star,",
       "zh": "例如，离地球较近的一颗恒星就是红矮星：巴纳德星。",
       "note": "one of 后接复数；closest 在此比较距离，而不是亮度。",
@@ -440,9 +470,9 @@
       ]
     },
     {
-      "id": 30,
-      "startMs": 181000,
-      "endMs": 184000,
+      "id": 32,
+      "startMs": 181340,
+      "endMs": 183780,
       "en": "but it shines too dimly to be seen without a telescope.",
       "zh": "但它太暗了，不借助望远镜看不到。",
       "note": "too 加副词再接不定式，表示程度造成的限制；这里说的是从地球看的亮度。",
@@ -455,9 +485,9 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 184000,
-      "endMs": 187000,
+      "id": 33,
+      "startMs": 183920,
+      "endMs": 187160,
       "en": "We made a whole video on red dwarfs if you want to learn more.",
       "zh": "如果想知道更多，我们还专门做过一期关于红矮星的影片。",
       "note": "if 引出条件；learn more 指获取更多信息，并没有发出必须采取的指令。",
@@ -470,9 +500,9 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 188000,
-      "endMs": 191000,
+      "id": 34,
+      "startMs": 187880,
+      "endMs": 190800,
       "en": "The next stage are stars like our Sun.",
       "zh": "再往上一个量级，就是像太阳这样的恒星。",
       "note": "like 引出相似的例子；stage 在这里是按尺度比较的下一档，而非同一颗星的演化阶段。",
@@ -485,9 +515,9 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 191000,
-      "endMs": 195000,
+      "id": 35,
+      "startMs": 191020,
+      "endMs": 194860,
       "en": "To say the Sun dominates the solar system is not doing it justice,",
       "zh": "光说太阳主宰太阳系，还不足以形容它的分量，",
       "note": "do something justice 表示充分展示某事的价值、特点或规模。",
@@ -500,9 +530,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 195000,
-      "endMs": 199000,
+      "id": 36,
+      "startMs": 194860,
+      "endMs": 199080,
       "en": "since it makes up 99.86% of all its mass.",
       "zh": "因为太阳约占太阳系总质量的99.86%。",
       "note": "make up 可表示占整体中的比例；its 指整个太阳系，而不是太阳自身。",
@@ -515,9 +545,9 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 200000,
-      "endMs": 203000,
+      "id": 37,
+      "startMs": 199080,
+      "endMs": 203100,
       "en": "It burns far hotter and brighter than red dwarfs,",
       "zh": "它比红矮星热得多，也亮得多，",
       "note": "far 加强后面的比较级；温度和光度是不同属性。",
@@ -530,9 +560,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 203000,
-      "endMs": 206000,
+      "id": 38,
+      "startMs": 203380,
+      "endMs": 206320,
       "en": "which reduces its lifetime to about 10 billion years.",
       "zh": "相应地，太阳的主序阶段约持续一百亿年。",
       "note": "原片这里的约100亿年通常指太阳的主序阶段，而不是它从形成到最终遗迹的全部时间。",
@@ -545,9 +575,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 207000,
-      "endMs": 210000,
+      "id": 39,
+      "startMs": 206580,
+      "endMs": 209920,
       "en": "The Sun is seven times more massive than Barnard's star,",
       "zh": "太阳的质量大约是巴纳德星的七倍，",
       "note": "massive 在天文学里直接比较质量，不等同于半径更大；这里的倍数是近似。",
@@ -560,9 +590,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 210000,
-      "endMs": 215000,
+      "id": 40,
+      "startMs": 210340,
+      "endMs": 214840,
       "en": "but that makes it nearly 300 times brighter with twice its surface temperature.",
       "zh": "但按影片的估算，太阳的光度几乎是它的300倍，表面温度约为它的两倍。",
       "note": "surface 在此指用于比较的恒星有效温度；光度或视觉亮度的比值也会随波段和估计方法变化。",
@@ -575,9 +605,9 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 216000,
-      "endMs": 217000,
+      "id": 41,
+      "startMs": 215940,
+      "endMs": 217180,
       "en": "Let's go bigger.",
       "zh": "再看更大的。",
       "note": "let's 是提出共同下一步的口语句式；这里是转到更高质量的例子。",
@@ -590,9 +620,9 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 218000,
-      "endMs": 223000,
+      "id": 42,
+      "startMs": 218180,
+      "endMs": 222880,
       "en": "Small changes in mass produce enormous changes in a main sequence star's brightness.",
       "zh": "主序星的质量只差一点，光度却可能差很多。",
       "note": "produce 作动词可表示导致变化，不限于生产实物；这里讲的是主序星中的大致关系。",
@@ -605,9 +635,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 224000,
-      "endMs": 231000,
+      "id": 43,
+      "startMs": 223440,
+      "endMs": 231120,
       "en": "The brightest star in the night sky, Sirius, is two solar masses with a radius 1.7 times that of the Sun,",
       "zh": "夜空中看起来最亮的是天狼星。这里说的主星天狼星A，质量约为两个太阳，半径约为太阳的1.7倍，",
       "note": "这里的 brightest 指从地球看到的视亮度，并非内在光度排名；数值指天狼星A，不是白矮星伴星天狼星B。",
@@ -620,9 +650,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 231000,
-      "endMs": 237000,
+      "id": 44,
+      "startMs": 231240,
+      "endMs": 237440,
       "en": "but its surface is nearly 10,000 degrees Celsius, making it shine 25 times brighter.",
       "zh": "表面温度接近一万摄氏度，光度约为太阳的25倍。",
       "note": "making 引出结果；恒星光度还和表面积有关，数字是影片采用的估值。",
@@ -635,24 +665,24 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 237000,
-      "endMs": 244000,
-      "en": "Its total lifespan is shorter than that of the Sun, but the exact value depends on the model.",
-      "zh": "它消耗燃料更快，因此寿命比太阳短；确切的总寿命仍取决于恒星演化模型。",
-      "note": "total 表示各阶段合计；不要把不确定的总寿命与确定的主序寿命估值混为一谈。",
+      "id": 45,
+      "startMs": 238240,
+      "endMs": 244580,
+      "en": "Burning that hot reduces its total lifespan by 4 times to 2.5 billion years.",
+      "zh": "如此高温地燃烧，让它的总寿命缩短到四分之一，也就是25亿年。",
+      "note": "by 4 times 在这里意指约为四分之一；是原片估算，不是精确恒星模型结果。",
       "vocabs": [
         {
-          "word": "total lifespan",
-          "meaning": "总寿命",
-          "example": "The study distinguishes the total lifespan from the active phase."
+          "word": "its total lifespan",
+          "meaning": "它的总寿命",
+          "example": "The model estimates its total lifespan."
         }
       ]
     },
     {
-      "id": 44,
-      "startMs": 245000,
-      "endMs": 251000,
+      "id": 46,
+      "startMs": 245200,
+      "endMs": 251680,
       "en": "Stars close to 10 times the mass of our Sun have surface temperatures near 25,000 degrees Celsius.",
       "zh": "质量约为太阳十倍的恒星，表面温度可接近两万五千摄氏度。",
       "note": "close to 加数值表示大约；同类恒星也会因年龄和性质不同而有不同温度。",
@@ -665,9 +695,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 252000,
-      "endMs": 259000,
+      "id": 47,
+      "startMs": 252620,
+      "endMs": 259420,
       "en": "Beta Centauri contains two of these massive stars, each shining with about 20,000 times the power of the Sun.",
       "zh": "半人马座β星系统里就有两颗这类大质量恒星。按影片采用的估算，每颗光度约为太阳的两万倍。",
       "note": "these 回指前述高质量恒星；此处是半人马座β的两颗主要成分及影片估算，并不是所有此类恒星的定值。",
@@ -680,9 +710,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 259000,
-      "endMs": 264000,
+      "id": 48,
+      "startMs": 260000,
+      "endMs": 263920,
       "en": "That's a lot of power coming from something only 13 times larger,",
       "zh": "相对于影片示意中约为太阳13倍的半径，这样的光度相当惊人。",
       "note": "power 在这里指单位时间辐射的能量；13倍是示例中采用的模型半径。",
@@ -695,9 +725,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 264000,
-      "endMs": 266000,
+      "id": 49,
+      "startMs": 264360,
+      "endMs": 266860,
       "en": "but they'll only burn for about 20 million years.",
       "zh": "不过，按影片所用模型，这类恒星的发光寿命也许只有约两千万年。",
       "note": "burn 借指恒星靠聚变发光，only 强调和太阳相比短；寿命仍是模型估计。",
@@ -710,9 +740,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 267000,
-      "endMs": 273000,
+      "id": 50,
+      "startMs": 267600,
+      "endMs": 273540,
       "en": "Entire generations of these blue stars die in the time it takes the Sun to orbit the galaxy once.",
       "zh": "太阳绕银河系转一圈的时间里，这样的蓝色恒星已足够更迭好几代。",
       "note": "it takes 加主体和不定式说做某事所需的时间；这里只是在比较两个很不相同的时间尺度。",
@@ -725,9 +755,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 274000,
-      "endMs": 279000,
+      "id": 51,
+      "startMs": 274480,
+      "endMs": 279080,
       "en": "So is this the formula? The more massive, the larger the star.",
       "zh": "所以规律就是这样吗？恒星的质量越大，个头就越大？",
       "note": "是省略式“越……越……”结构；影片用反问给下一例铺垫，不是在建立无例外定律。",
@@ -740,84 +770,84 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 280000,
-      "endMs": 283000,
-      "en": "R136a1 is among the most massive stars we know.",
-      "zh": "R136a1 是已知质量最大的恒星之一。",
-      "note": "影片原先用了绝对最高级；考虑到观测误差及模型更新，中文采用“质量最大的之一”。",
-      "vocabs": [
-        {
-          "word": "most massive star",
-          "meaning": "质量最大的恒星",
-          "example": "The article asks which candidate might be the most massive star."
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "startMs": 284000,
-      "endMs": 289000,
-      "en": "A later study suggests a mass around 170–230 times the Sun’s. It is still millions of times brighter than the Sun.",
-      "zh": "早期研究给出过高达315倍太阳质量的估值；2022年的后续模型约为170到230倍。它的光度比太阳高数百万倍。",
-      "note": "天文比较这里讲内在光度，不是地球上看到的视亮度；质量和光度数值都依赖模型。",
-      "vocabs": [
-        {
-          "word": "brighter than the Sun",
-          "meaning": "比太阳更亮",
-          "example": "The model shows a young star brighter than the Sun."
-        }
-      ]
-    },
-    {
       "id": 52,
-      "startMs": 289000,
-      "endMs": 296000,
-      "en": "And yet, despite its tremendous mass and power, it has a radius of only a few dozen Suns.",
-      "zh": "但尽管质量和光度都惊人，按片中的量级对照，它的半径也不过在太阳的数十倍左右。",
-      "note": "despite 后接名词短语；这里的 size 用半径来比较，估值取决于模型。",
+      "startMs": 279600,
+      "endMs": 283700,
+      "en": "The most massive star that we know is R136a1.",
+      "zh": "我们所知质量最大的恒星是 R136a1。",
+      "note": "此为原片发布时的排名说法；后来估计可能调整，不宜把它当作实时排名。参考 https://www.nsf.gov/news/sharpest-image-date-universes-most-massive-known-star",
       "vocabs": [
         {
-          "word": "despite its tremendous mass and power",
-          "meaning": "尽管它的质量和功率都极大",
-          "example": "The star gives few visual clues despite its tremendous mass and power."
+          "word": "the most massive star",
+          "meaning": "质量最大的恒星",
+          "example": "The survey studies the most massive star in the cluster."
         }
       ]
     },
     {
       "id": 53,
-      "startMs": 296000,
-      "endMs": 300000,
-      "en": "The star is held together by gravity, but its intense radiation drives a strong outflow,",
-      "zh": "这颗恒星十分极端。在强烈的辐射作用下，它很难留住外围物质，",
-      "note": "held together 是被动表述；影片的说法概括了引力与向外作用的竞争，并非引力已将失效。",
+      "startMs": 284080,
+      "endMs": 289960,
+      "en": "It has 315 solar masses and is nearly 9 million times brighter than the Sun.",
+      "zh": "它有315倍太阳质量，亮度接近太阳的900万倍。",
+      "note": "这是原片旧估算；2022年更清晰观测给出的质量估计约170至230倍太阳质量。参考 https://www.nsf.gov/news/sharpest-image-date-universes-most-massive-known-star",
       "vocabs": [
         {
-          "word": "held together by gravity",
-          "meaning": "靠引力维持在一起",
-          "example": "The particles form a cloud held together by gravity."
+          "word": "solar masses",
+          "meaning": "太阳质量（单位）",
+          "example": "The star has a mass of several solar masses."
         }
       ]
     },
     {
       "id": 54,
-      "startMs": 300000,
-      "endMs": 308000,
-      "en": "and it loses a great deal of material through its stellar wind.",
-      "zh": "物质不断随着强劲的恒星风流失。",
-      "note": "stellar wind 指恒星向外抛出的物质流；实际损失率取决于观测和建模，原片逐秒数字不宜当定值。",
+      "startMs": 290780,
+      "endMs": 296660,
+      "en": "And yet, despite its tremendous mass and power, it's barely 30 times the size of the Sun.",
+      "zh": "但即便它有如此惊人的质量和能量，尺寸也才勉强达到太阳的30倍。",
+      "note": "despite 表让步；size 这里比较恒星半径的量级，数据保留原片旧估算。",
       "vocabs": [
         {
-          "word": "through its stellar wind",
-          "meaning": "通过它的恒星风",
-          "example": "The diagram shows matter leaving the star through its stellar wind."
+          "word": "despite its tremendous mass",
+          "meaning": "尽管它的质量巨大",
+          "example": "Despite its tremendous mass, the object appears small in the image."
         }
       ]
     },
     {
       "id": 55,
-      "startMs": 310000,
-      "endMs": 314799,
+      "startMs": 297120,
+      "endMs": 301700,
+      "en": "The star is so extreme and barely held together by gravity that it loses",
+      "zh": "这颗恒星如此极端，勉强由引力维系，以至于它不断损失",
+      "note": "so…that 是因果结构；原片夸张地描绘恒星风与重力、辐射的竞争。",
+      "vocabs": [
+        {
+          "word": "barely held together by gravity",
+          "meaning": "勉强由引力维系",
+          "example": "The animation describes a system barely held together by gravity."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "startMs": 302160,
+      "endMs": 308600,
+      "en": "321,000 billion tons of material through its stellar wind every single second.",
+      "zh": "每秒通过恒星风损失约3.21×10¹⁴吨的物质。",
+      "note": "原片数字为321,000×10⁹吨每秒，保留其历史估算；质量损失率依模型而异，不能当成当前直接测量。",
+      "vocabs": [
+        {
+          "word": "through its stellar wind",
+          "meaning": "通过它的恒星风",
+          "example": "The star sheds material through its stellar wind."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "startMs": 309740,
+      "endMs": 314880,
       "en": "Stars of this sort are extremely rare because they break the rules of star formation a tiny",
       "zh": "这样的恒星极其罕见，因为它们似乎有一点打破了常见的恒星形成",
       "note": "of this sort 是“属于这一类”的较正式说法；rules 在此指模型里常见的形成限制，不是被真正推翻的物理定律。",
@@ -830,9 +860,9 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 314799,
-      "endMs": 316080,
+      "id": 58,
+      "startMs": 314880,
+      "endMs": 315140,
       "en": "bit.",
       "zh": "规律。",
       "note": "这个词和上一条的 a tiny 连用成 a tiny bit，给 break the rules 的夸张说法降了一点语气。",
@@ -845,9 +875,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 316080,
-      "endMs": 321000,
+      "id": 59,
+      "startMs": 315140,
+      "endMs": 321040,
       "en": "When supermassive stars are born, they burn extremely hot and bright, and this blows",
       "zh": "质量极大的恒星形成时，温度极高，也非常明亮，因此会吹",
       "note": "extremely 同时加强 hot 与 bright；this 回指这类恒星强烈的辐射等影响，下一条补充吹走什么。",
@@ -860,9 +890,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 321000,
-      "endMs": 324740,
+      "id": 60,
+      "startMs": 321040,
+      "endMs": 323780,
       "en": "away any extra gas that could make them more massive.",
       "zh": "散那些本可让它们变得更重的额外气体。",
       "note": "massive 在天文语境多指质量大，不只是外形庞大；could 表示额外气体原本可能带来的增长。",
@@ -875,39 +905,39 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 324740,
-      "endMs": 330140,
-      "en": "The mass limit was once estimated at about 150 times the Sun, but this is not a universal ceiling.",
-      "zh": "因此，过去有人提出，这类恒星的质量上限约为太阳的 150 倍。",
-      "note": "limit 是可能的上限；150 个太阳质量是历史上曾提出的估计，会随环境和模型而变，并非普遍硬上限。",
+      "id": 61,
+      "startMs": 324200,
+      "endMs": 328820,
+      "en": "So the mass limit for such a star is around 150 times the Sun.",
+      "zh": "所以这类恒星的质量上限大约是太阳的150倍。",
+      "note": "around 表近似；这是影片讨论的形成上限，不是普遍固定值，观测到的高质量恒星估算会随模型改变。参考 https://www.nsf.gov/news/sharpest-image-date-universes-most-massive-known-star",
       "vocabs": [
         {
           "word": "the mass limit",
           "meaning": "质量上限",
-          "example": "The instructions list the mass limit for each shelf."
+          "example": "Scientists are investigating the mass limit of this class."
         }
       ]
     },
     {
-      "id": 60,
-      "startMs": 330140,
+      "id": 62,
+      "startMs": 329720,
       "endMs": 335080,
-      "en": "One hypothesis is that R136a1 and similar stars form through the merger of several high-mass stars",
-      "zh": "像 R136a1 这样的恒星，可能是在",
-      "note": "merger 在天文里是星体并合，不是商业合并；这是所提的可能形成途径之一，并非已确定起源。",
+      "en": "Stars like R136a1 are probably formed through the merger of several high-mass stars",
+      "zh": "像 R136a1 这样的恒星可能通过数颗大质量恒星合并形成，",
+      "note": "probably 表推测，不是确定的形成史；merger 指天体合并。",
       "vocabs": [
         {
-          "word": "the merger of several high-mass stars",
-          "meaning": "数颗大质量恒星的并合",
-          "example": "The simulation illustrates the merger of several high-mass stars."
+          "word": "through the merger of",
+          "meaning": "通过……的合并",
+          "example": "The system formed through the merger of smaller structures."
         }
       ]
     },
     {
-      "id": 61,
-      "startMs": 335080,
-      "endMs": 341460,
+      "id": 63,
+      "startMs": 335120,
+      "endMs": 340720,
       "en": "in dense star-forming regions and burn their core hydrogen in only a few million years.",
       "zh": "密集的恒星形成区由多颗大质量恒星并合形成的。它们可能短短数百万年就耗尽核心的氢。",
       "note": "only 修饰时长；几百万年在此作为非常大质量恒星演化更快的粗略时间尺度。",
@@ -920,9 +950,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 341460,
-      "endMs": 345160,
+      "id": 64,
+      "startMs": 340880,
+      "endMs": 344160,
       "en": "So this means they are rare and short-lived.",
       "zh": "也就是说，它们既罕见，寿命也短。",
       "note": "short-lived 指存续时间短；恒星寿命虽可能按百万年计，但与多数恒星相比依然短。",
@@ -935,9 +965,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 345160,
-      "endMs": 348960,
+      "id": 65,
+      "startMs": 345140,
+      "endMs": 348360,
       "en": "From here, the trick to going bigger isn't adding more mass.",
       "zh": "再往下看，要变得更大，诀窍并不在于增加质量。",
       "note": "trick to 里的 to 是介词，可接 going；这里比较的是尺寸，和上一段谈的质量并不相同。",
@@ -950,9 +980,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 348960,
-      "endMs": 355560,
+      "id": 66,
+      "startMs": 348900,
+      "endMs": 352220,
       "en": "To make the biggest stars, we have to kill them.",
       "zh": "要说到尺寸最大的恒星，得看看它们如何走向生命末期。",
       "note": "kill 是旁白戏剧化的说法，指恒星自然进入演化晚期，并非人为行动。",
@@ -965,24 +995,39 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 355560,
-      "endMs": 360320,
-      "en": "When main sequence stars begin to exhaust the hydrogen in their cores, the cores contract,",
-      "zh": "主序星核心里的氢开始耗尽时，核心会收缩，",
-      "note": "exhaust 在此表示用尽，不是“让某人筋疲力尽”；it 指恒星的核心。",
+      "id": 67,
+      "startMs": 353520,
+      "endMs": 354240,
+      "en": "Red giants.",
+      "zh": "红巨星。",
+      "note": "章节标题，指主序阶段结束后膨胀的巨星。",
       "vocabs": [
         {
-          "word": "begin to exhaust the hydrogen",
-          "meaning": "开始耗尽氢",
-          "example": "The animation shows a star begin to exhaust the hydrogen in its core."
+          "word": "Red giants",
+          "meaning": "红巨星",
+          "example": "Astronomers study red giants."
         }
       ]
     },
     {
-      "id": 66,
-      "startMs": 360320,
-      "endMs": 362680,
+      "id": 68,
+      "startMs": 355460,
+      "endMs": 359900,
+      "en": "When main sequence stars begin to exhaust the hydrogen in their core, it contracts,",
+      "zh": "当主序星开始耗尽核心的氢时，核心收缩，",
+      "note": "exhaust 表耗尽；it 回指 core。",
+      "vocabs": [
+        {
+          "word": "exhaust the hydrogen",
+          "meaning": "耗尽氢",
+          "example": "The model follows when stars exhaust the hydrogen in their cores."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "startMs": 360260,
+      "endMs": 361880,
       "en": "making it hotter and denser.",
       "zh": "变得更热、更密。",
       "note": "两个比较级并列，承接核心收缩的结果；核心变化和后面外层变得更大是不同部位的过程。",
@@ -995,24 +1040,24 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 362680,
-      "endMs": 367719,
-      "en": "Changes including fusion in shells can alter the balance that pushes back against gravity, making the",
-      "zh": "随演化进行，核心周围的燃烧等变化会与引力相抗，并使",
-      "note": "push back against 是形象的对抗说法；核心收缩、壳层燃烧和外包层膨胀有关，不能简化为某个单一加热机制。",
+      "id": 70,
+      "startMs": 362560,
+      "endMs": 367520,
+      "en": "This leads to hotter and faster fusion, which pushes back against gravity and makes the",
+      "zh": "这导致更热、更快的聚变，抵抗引力，并使得……",
+      "note": "push back against 表抵抗；恒星巨星阶段的膨胀涉及核心收缩、壳层聚变、结构调整等，不仅是单一作用。参考 https://science.nasa.gov/universe/stars/types/",
       "vocabs": [
         {
           "word": "pushes back against gravity",
-          "meaning": "抵抗引力；与引力相抗",
-          "example": "The animation uses arrows to show what pushes back against gravity."
+          "meaning": "抵抗引力",
+          "example": "The diagram shows pressure that pushes back against gravity."
         }
       ]
     },
     {
-      "id": 68,
-      "startMs": 367719,
-      "endMs": 371280,
+      "id": 71,
+      "startMs": 367700,
+      "endMs": 370180,
       "en": "outer layers swell in a giant phase.",
       "zh": "恒星外层膨胀，进入巨星阶段。",
       "note": "swell 用于体积变大；外层膨胀不等于核心也在膨胀，巨星阶段的具体过程依恒星类型而异。",
@@ -1025,9 +1070,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 371280,
-      "endMs": 375079,
+      "id": 72,
+      "startMs": 370970,
+      "endMs": 373900,
       "en": "And these stars become truly giant indeed.",
       "zh": "到了这时，它们的确大得惊人。",
       "note": "truly 和 indeed 都加强语气；这里的 giant 着重尺寸，不能用来直接推断质量或光度的排序。",
@@ -1040,9 +1085,9 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 375079,
-      "endMs": 377560,
+      "id": 73,
+      "startMs": 374980,
+      "endMs": 376540,
       "en": "For example, Gacrux.",
       "zh": "比如十字架三，也就是南十字座 γ 星。",
       "note": "短语用于引入具体实例；这里的星是 Gacrux（Gamma Crucis，十字架三）。",
@@ -1055,9 +1100,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 377560,
-      "endMs": 383640,
+      "id": 74,
+      "startMs": 377380,
+      "endMs": 383200,
       "en": "Only 30% more massive than the Sun, it has swollen to about 84 times its radius.",
       "zh": "它的质量只比太阳高约三成，半径却膨胀到太阳的约 84 倍。",
       "note": "its 在这个比较里指太阳，times 比较的是半径，而不是体积或质量；数值按原片近似表达。",
@@ -1070,9 +1115,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 383640,
-      "endMs": 388420,
+      "id": 75,
+      "startMs": 383920,
+      "endMs": 388300,
       "en": "Still, when the Sun enters the last stage of its life, it will swell and become",
       "zh": "不过，太阳进入生命末期时，也会膨胀，变得",
       "note": "enter 可直接接阶段，不用再加 into；“生命”是恒星演化的常见拟人说法。",
@@ -1085,9 +1130,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 388420,
-      "endMs": 389680,
+      "id": 76,
+      "startMs": 388300,
+      "endMs": 389140,
       "en": "even bigger.",
       "zh": "比这还大。",
       "note": "even 加强比较级 bigger；这里比较的是演化到后期的太阳半径与刚举的天体。",
@@ -1100,9 +1145,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 389680,
-      "endMs": 392680,
+      "id": 77,
+      "startMs": 389760,
+      "endMs": 391880,
       "en": "200 times its current radius.",
       "zh": "按影片的估算，半径会达到现在的约 200 倍。",
       "note": "倍数前接数字；约 200 倍是说明太阳红巨星阶段尺寸的模型估计，不是精确上限。",
@@ -1115,24 +1160,24 @@
       ]
     },
     {
-      "id": 75,
+      "id": 78,
       "startMs": 392680,
-      "endMs": 397280,
-      "en": "In this final phase, it is expected to swallow Mercury and Venus, and it may swallow Earth as well.",
-      "zh": "在这个阶段，水星和金星预计会被膨胀的太阳吞没；地球的命运则取决于模型。",
-      "note": "phase 是一个阶段；原片的 inner planets 概括过宽，水星和金星通常预期被吞没，地球结果依细节假设而异。",
+      "endMs": 396260,
+      "en": "In this final phase of its life, it will swallow the inner planets.",
+      "zh": "在生命的最后阶段，它会吞没内行星。",
+      "note": "原片预言较简略；太阳预期吞没水星、金星，地球是否也被吞没存在不确定性。参考 https://science.nasa.gov/sun/facts/",
       "vocabs": [
         {
-          "word": "this final phase",
-          "meaning": "这个最后阶段",
-          "example": "The painters add the small details in this final phase."
+          "word": "swallow the inner planets",
+          "meaning": "吞没内行星",
+          "example": "The model predicts that the star may swallow the inner planets."
         }
       ]
     },
     {
-      "id": 76,
-      "startMs": 397280,
-      "endMs": 401200,
+      "id": 79,
+      "startMs": 397160,
+      "endMs": 401220,
       "en": "And if you think that's impressive, let's finally introduce the largest stars in the",
       "zh": "如果你觉得这已经够壮观了，接下来介绍宇宙中尺寸最大的几类恒星之一：",
       "note": "if 引入观众可能的反应，为更夸张的例子铺垫，不是在检验事实。",
@@ -1145,9 +1190,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 401200,
-      "endMs": 405360,
+      "id": 80,
+      "startMs": 401220,
+      "endMs": 401640,
       "en": "universe, hypergiants.",
       "zh": "特超巨星。",
       "note": "hyper- 表示超越常见程度；这里指特别明亮、演化特征异常的一类恒星。",
@@ -1160,24 +1205,24 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 405360,
-      "endMs": 409680,
-      "en": "Some of the most massive stars go through highly luminous, strongly mass-losing phases. Hypergiants are exceptional examples.",
-      "zh": "特超巨星是极为明亮的演化恒星，常会显著流失物质，并不是所有大质量恒星都会经历的一般阶段。",
-      "note": "most massive 按质量比较，与 largest 按尺寸比较不同；原片的巨星阶段说法需限定，不能当成所有大质量恒星的必经站。",
+      "id": 81,
+      "startMs": 404700,
+      "endMs": 408600,
+      "en": "Hypergiants are the giant phase of the most massive stars in the universe.",
+      "zh": "超巨星是宇宙中质量最大的恒星的巨星演化阶段。",
+      "note": "这是原片概括。超巨星指高光度并具有强质量损失等特征的恒星类别，并不表示每颗最重的恒星必定经历相同阶段。参考 https://science.nasa.gov/universe/stars/types/",
       "vocabs": [
         {
-          "word": "the most massive stars",
-          "meaning": "质量最大的恒星",
-          "example": "The book places the most massive stars on a separate scale."
+          "word": "the giant phase",
+          "meaning": "巨星阶段",
+          "example": "The model follows the star through the giant phase."
         }
       ]
     },
     {
-      "id": 79,
-      "startMs": 409680,
-      "endMs": 415719,
+      "id": 82,
+      "startMs": 409040,
+      "endMs": 414460,
       "en": "They have an enormous surface area that can radiate an insane amount of light.",
       "zh": "它们的表面积极大，可以辐射出惊人的光。",
       "note": "surface area 是外表总面积，区别于体积；这里的 insane 是口语夸张，且光度不单由面积决定。",
@@ -1190,9 +1235,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 415719,
-      "endMs": 421000,
+      "id": 83,
+      "startMs": 415340,
+      "endMs": 420720,
       "en": "Being so large, they're basically blowing themselves apart, as gravity at the surface",
       "zh": "那副巨大的样子，仿佛它们在自行瓦解，因为外部的引力",
       "note": "这是形象比喻，强调物质的显著流失，并不是说这些恒星立即炸开。",
@@ -1205,9 +1250,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 421000,
-      "endMs": 427480,
+      "id": 84,
+      "startMs": 420720,
+      "endMs": 426220,
       "en": "is too weak to hold on to the hot mass, which is lifted away in powerful stellar winds.",
       "zh": "不足以留住高温物质，强烈的恒星风便把它们带走。",
       "note": "stellar 是 star 的形容词；恒星风是从恒星向外流出的物质，这里不是行星地表空气刮起的风。",
@@ -1220,9 +1265,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 427480,
-      "endMs": 434000,
+      "id": 85,
+      "startMs": 426720,
+      "endMs": 433760,
       "en": "Pistol star is 25 solar masses, but 300 times the radius of the Sun, a blue hypergiant",
       "zh": "按影片给出的估计，手枪星约有 25 个太阳质量，半径约为太阳的 300 倍，是一颗明亮的蓝色大质量恒星。",
       "note": "times the radius of 引出半径倍数；质量、半径和阶段是基于模型的量级说法，随假设和资料而变。",
@@ -1235,23 +1280,23 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 434000,
-      "endMs": 437480,
-      "en": "whose blue starlight is not the source of its name: that comes from the shape of the surrounding nebula.",
-      "zh": "它发出的星光呈蓝色，但名字来自周围形似手枪的星云。",
-      "note": "starlight 是不可数名词；名称来自手枪星云的形状，并不是“明亮的蓝色星光”本身有手枪形。",
+      "id": 86,
+      "startMs": 433760,
+      "endMs": 436380,
+      "en": "aptly named for its energetic blue starlight.",
+      "zh": "它因充满能量的蓝色星光而得名，名字很贴切。",
+      "note": "这里照录原片说法；NASA 资料表明 Pistol Star 的名称来自其周围的手枪形星云，而非星光。参考 https://science.nasa.gov/missions/hubble/hubble-identifies-what-may-be-the-most-luminous-star-known/",
       "vocabs": [
         {
-          "word": "starlight",
-          "meaning": "星光；恒星发出的光",
-          "example": "Starlight reflected in the lake after the clouds cleared."
+          "word": "aptly named for",
+          "meaning": "因……而得名，十分贴切",
+          "example": "The café was aptly named for the tree outside."
         }
       ]
     },
     {
-      "id": 84,
-      "startMs": 437480,
+      "id": 87,
+      "startMs": 436940,
       "endMs": 441960,
       "en": "It's hard to say exactly how long Pistol Star will live, but probably just a few",
       "zh": "手枪星究竟会存续多久，很难准确判断，估计也就",
@@ -1265,9 +1310,9 @@
       ]
     },
     {
-      "id": 85,
+      "id": 88,
       "startMs": 441960,
-      "endMs": 443900,
+      "endMs": 442760,
       "en": "million years.",
       "zh": "数百万年。",
       "note": "million 与上一条的 a few 连读成 a few million years，即几百万年；这里是模型量级，并非精确剩余寿命。",
@@ -1280,39 +1325,39 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 443900,
-      "endMs": 447700,
-      "en": "Some of the yellow hypergiants are even larger than these blue examples.",
-      "zh": "一些黄色特超巨星的体形甚至比蓝色特超巨星更大。",
-      "note": "yellow 是按观测颜色或温度描述的类别；两类半径可重叠，不能理解为每颗黄色的都大过每颗蓝色的。",
+      "id": 89,
+      "startMs": 443360,
+      "endMs": 446980,
+      "en": "Even larger than the blue hypergiants are the yellow hypergiants.",
+      "zh": "比蓝色特超巨星还要大的，是黄色特超巨星。",
+      "note": "even larger 为比较级；这里是片中的类型尺度比较，个体尺寸存在范围重叠。",
       "vocabs": [
         {
-          "word": "the yellow hypergiants",
-          "meaning": "黄色特超巨星",
-          "example": "The exhibit compares the yellow hypergiants with several blue stars."
+          "word": "even larger than",
+          "meaning": "比……还要大",
+          "example": "The next example is even larger than the first."
         }
       ]
     },
     {
-      "id": 87,
-      "startMs": 447700,
+      "id": 90,
+      "startMs": 447540,
       "endMs": 452340,
-      "en": "Among the most well-studied is Rho Cassiopeiae, a star so bright it can be seen with the",
-      "zh": "研究最充分的例子之一是仙后座 ρ 星，它十分明亮，甚至可以用",
-      "note": "well-studied 用来形容已长期仔细研究的对象，并不表示尺寸、质量等参数已精确确定。",
+      "en": "The most well-studied is Rho Cassiopeiae, a star so bright it can be seen with the",
+      "zh": "其中研究得最充分的是仙后座ρ星，它亮到可以用……看到，",
+      "note": "Rho Cassiopeiae 是仙后座ρ星的名称；so…可接结果从句。",
       "vocabs": [
         {
-          "word": "The most well-studied",
-          "meaning": "研究最充分的",
-          "example": "The most well-studied example appears in the first panel."
+          "word": "the most well-studied",
+          "meaning": "研究得最充分的",
+          "example": "This is one of the most well-studied examples."
         }
       ]
     },
     {
-      "id": 88,
-      "startMs": 452340,
-      "endMs": 456500,
+      "id": 91,
+      "startMs": 452400,
+      "endMs": 455400,
       "en": "naked eye, although it's thousands of light-years from Earth.",
       "zh": "肉眼看到，尽管它离地球有数千光年。",
       "note": "with the naked eye 指不用望远镜等设备直接看；可见性还受视亮度、天空条件等影响。",
@@ -1325,9 +1370,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 456500,
-      "endMs": 463640,
+      "id": 92,
+      "startMs": 455960,
+      "endMs": 463540,
       "en": "At 40 solar masses, this star is around 500 times the radius of the Sun and 500,000",
       "zh": "按影片估计，这颗星约有 40 个太阳质量，半径约是太阳的 500 倍，光度约为太阳的",
       "note": "around 表明是近似值；恒星可能变亮变暗、膨胀收缩，模型给出的半径和光度并非固定。",
@@ -1340,9 +1385,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 463640,
-      "endMs": 465000,
+      "id": 93,
+      "startMs": 463540,
+      "endMs": 464400,
       "en": "times brighter.",
       "zh": "50 万倍。",
       "note": "times 与上一条的 500,000 合读；这里说的是本征光度的估计，并非在地球上肉眼看到它比太阳亮 50 万倍。",
@@ -1355,39 +1400,39 @@
       ]
     },
     {
-      "id": 91,
+      "id": 94,
       "startMs": 465000,
-      "endMs": 472200,
-      "en": "If the Earth were as close to Rho Cassiopeiae as it is to the Sun, it would be inside the stellar radius estimated here.",
-      "zh": "如果把地球放在离仙后座 ρ 星一个日地距离的位置，按片中采用的半径，地球将落在恒星内部，根本无法生存。",
-      "note": "would 用来表达假设结果；这里的结果取决于影片所采用的恒星半径估算。",
+      "endMs": 472000,
+      "en": "If the Earth were as close to Rho Cassiopeiae as it is to the Sun, it'd be inside it and you would be very dead.",
+      "zh": "如果地球距离仙后座ρ星和现在距离太阳一样近，就会处于这颗恒星的内部，而你肯定活不了。",
+      "note": "if…were 和 would 为虚拟语气；very dead 是黑色幽默，强调不可能生存的假设情境。",
       "vocabs": [
         {
-          "word": "it would be inside",
-          "meaning": "它就会处在内部",
-          "example": "If the window were one meter wider, it would be inside the marked zone."
+          "word": "as close to",
+          "meaning": "距离……一样近",
+          "example": "The second lamp is as close to the wall as the first."
         }
       ]
     },
     {
-      "id": 92,
+      "id": 95,
       "startMs": 473300,
-      "endMs": 477200,
-      "en": "Yellow hypergiants are very rare; the film counted roughly 15, depending on classification.",
-      "zh": "不过，黄特超巨星很罕见；按影片当时的粗略统计，已知的只有约 15 颗。",
-      "note": "rare 强调少见；15 是影片当时的粗略数，具体目录会随定义和观测更新。",
+      "endMs": 477060,
+      "en": "Yellow hypergiants are very rare though, only 15 are known.",
+      "zh": "不过黄色特超巨星非常罕见，已知只有15颗。",
+      "note": "though 表转折；数量按原片当时的分类计数，不是实时普查。",
       "vocabs": [
         {
-          "word": "Yellow hypergiants are very rare",
-          "meaning": "黄特超巨星很罕见",
-          "example": "Yellow hypergiants are very rare in the sample discussed here."
+          "word": "very rare",
+          "meaning": "非常罕见",
+          "example": "This kind of occurrence is very rare."
         }
       ]
     },
     {
-      "id": 93,
-      "startMs": 478000,
-      "endMs": 486300,
+      "id": 96,
+      "startMs": 477660,
+      "endMs": 486080,
       "en": "This means they're likely just a short-lived intermediate state, as a star grows or shrinks between other phases of hypergiant-ness.",
       "zh": "这表明，恒星在其他特超巨星阶段之间膨胀或收缩时，可能只会短暂经过这种状态。",
       "note": "short-lived 带连字符作定语；intermediate 表示位于不同阶段之间，likely 表示推断。",
@@ -1400,9 +1445,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 487199,
-      "endMs": 494100,
+      "id": 97,
+      "startMs": 486820,
+      "endMs": 493920,
       "en": "With red hypergiants, we reach the largest stars known to us, probably the largest stars even possible.",
       "zh": "再看红特超巨星，我们就到了已知半径最大的恒星之列。按旁白猜想，它们也许接近恒星能达到的最大尺寸。",
       "note": "known to us 限定为已观测或已估算的天体；largest 此处比较半径，不等于质量最大，也不证明尺寸上限。",
@@ -1415,9 +1460,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 494600,
-      "endMs": 497800,
+      "id": 98,
+      "startMs": 494820,
+      "endMs": 497700,
       "en": "So, who's the winner of this insane contest?",
       "zh": "那么，这场离谱的比赛究竟谁赢了？",
       "note": "contest 是旁白拟人化比较恒星半径的说法；insane 在这里夸张表示尺度惊人。",
@@ -1430,9 +1475,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 498700,
-      "endMs": 500899,
+      "id": 99,
+      "startMs": 498340,
+      "endMs": 501000,
       "en": "Well, the truth is, we don't know.",
       "zh": "其实，我们并不知道。",
       "note": "the truth is 常引出坦承或打破观众预期的回答。",
@@ -1445,9 +1490,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 502100,
-      "endMs": 511900,
+      "id": 100,
+      "startMs": 502240,
+      "endMs": 511820,
       "en": "Red hypergiants are extremely bright and far away, which means that even tiny uncertainties in our measurements can give us a huge margin of error for their size.",
       "zh": "红特超巨星极亮，却离我们很远，测量中很小的不确定性都可能让尺寸估计产生很大的误差。",
       "note": "margin of error 表示估计可能偏离的幅度；这里解释为什么不能只看半径估算就给出确定排名。",
@@ -1460,9 +1505,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 512600,
-      "endMs": 520200,
+      "id": 101,
+      "startMs": 512740,
+      "endMs": 520100,
       "en": "Worse still, red hypergiants are solar system-sized behemoths that are blowing themselves apart, which makes them harder to measure.",
       "zh": "更难的是，这些太阳系尺度的庞然大物本身就在不断流失物质，测量起来更加不易。",
       "note": "harder 是比较级；blowing themselves apart 是旁白对恒星外层不稳定和物质流失的形象说法。",
@@ -1475,9 +1520,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 521200,
-      "endMs": 527000,
+      "id": 102,
+      "startMs": 520100,
+      "endMs": 526940,
       "en": "As we do more science and our instruments improve, whatever the largest star is will change.",
       "zh": "随着观测研究增多、仪器改进，究竟哪颗恒星最大，答案仍可能改变。",
       "note": "as 在这里表示随着情况逐步变化；变的是基于新观测的排名，不一定是恒星突然改变大小。",
@@ -1490,9 +1535,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 527800,
-      "endMs": 532799,
+      "id": 103,
+      "startMs": 527560,
+      "endMs": 532580,
       "en": "The star that is currently thought to be among the largest we've found is Stephenson 2-18.",
       "zh": "目前被认为可能位列已发现的最大恒星之列的，有史蒂芬森 2-18。",
       "note": "among 表示其中之一，不是唯一第一；此处以半径估算比较，Stephenson 2-18 的实际半径并未确定到可宣布纪录。",
@@ -1505,39 +1550,69 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 533400,
-      "endMs": 540600,
-      "en": "It may have formed as a main-sequence star several tens of times the Sun’s mass, then lost a large but uncertain amount of its mass.",
-      "zh": "它可能诞生为一颗主序星，质量是太阳的几十倍；现在也许已流失约一半的质量。",
-      "note": "main-sequence 修饰 star；质量演化用 probably 和 likely 限定，是推测而非直接连续观测。",
+      "id": 104,
+      "startMs": 533000,
+      "endMs": 540680,
+      "en": "It was probably born as a main sequence star a few tens of times the mass of the Sun and has likely lost about half its mass by now.",
+      "zh": "它可能最初是一颗质量为太阳几十倍的主序星，现在大概已损失约一半质量。",
+      "note": "probably 与 likely 表推测，数值依模型而变，保留原片说明。",
       "vocabs": [
         {
-          "word": "a main-sequence star",
-          "meaning": "一颗主序星",
-          "example": "The chart begins with a main-sequence star."
+          "word": "lost about half its mass",
+          "meaning": "损失约一半质量",
+          "example": "The model describes an object that lost about half its mass."
         }
       ]
     },
     {
-      "id": 102,
-      "startMs": 541400,
-      "endMs": 557700,
-      "en": "Some red hypergiants reach roughly 1,500 solar radii. One high estimate for Stephenson 2-18 gives 2,150 solar radii and nearly half a million solar luminosities.",
-      "zh": "原片用约 1,500 个太阳半径来说明这类恒星的尺度；有一项较大的粗略估算认为，史蒂芬森 2-18 的半径约相当于 2,150 个太阳，光度近太阳的五十万倍。",
-      "note": "solar radius 是半径单位，光度倍数另算；2,150 取决于距离、温度等估计和模型，不是公认的精确纪录。",
+      "id": 105,
+      "startMs": 541180,
+      "endMs": 546400,
+      "en": "While typical red hypergiants are 1,500 times the size of the Sun,",
+      "zh": "典型的红色特超巨星尺寸约为太阳的1500倍，",
+      "note": "while 引出比较；这些尺度是原片的量级描述。",
       "vocabs": [
         {
-          "word": "2,150 solar radii",
-          "meaning": "2,150 个太阳半径",
-          "example": "The illustration assumes 2,150 solar radii for its comparison."
+          "word": "1,500 times the size of the Sun",
+          "meaning": "太阳尺寸的1500倍",
+          "example": "The illustration compares a star about 1,500 times the size of the Sun."
         }
       ]
     },
     {
-      "id": 103,
-      "startMs": 558700,
-      "endMs": 561800,
+      "id": 106,
+      "startMs": 546400,
+      "endMs": 553400,
+      "en": "the largest rough estimate places Stephenson 2-18 at 2,150 solar radii",
+      "zh": "而对史蒂文森2-18的较高粗略估算给出2150倍太阳半径，",
+      "note": "rough estimate 是粗略估计；半径依亮度、温度和距离推算而变，这不是确定的实时最大值。",
+      "vocabs": [
+        {
+          "word": "the largest rough estimate",
+          "meaning": "最高的粗略估算值",
+          "example": "The largest rough estimate was revised after new observations."
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "startMs": 553400,
+      "endMs": 557680,
+      "en": "and shining with almost half a million times the power of the Sun.",
+      "zh": "辐射功率接近太阳的50万倍。",
+      "note": "almost 表近似，power 指恒星辐射功率。",
+      "vocabs": [
+        {
+          "word": "almost half a million times",
+          "meaning": "接近五十万倍",
+          "example": "The estimate is almost half a million times larger than the baseline."
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "startMs": 558260,
+      "endMs": 561780,
       "en": "By comparison, the Sun seems like a grain of dust.",
       "zh": "相比之下，太阳就像一粒尘埃。",
       "note": "grain of 把极小颗粒单独数出来；这里是表示反差的比喻，不是按尘粒尺寸精确等比。",
@@ -1550,9 +1625,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 562800,
-      "endMs": 566300,
+      "id": 109,
+      "startMs": 562460,
+      "endMs": 566280,
       "en": "Our brains don't really have a way of grasping this kind of scale.",
       "zh": "我们的头脑很难直观理解这样的尺度。",
       "note": "grasp 本指抓住，引申为真正理解；尺度过大时，原片用类比帮助建立直觉。",
@@ -1565,8 +1640,8 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 567000,
+      "id": 110,
+      "startMs": 566640,
       "endMs": 571700,
       "en": "Even at light speed, it would take you 8.7 hours to travel around it once.",
       "zh": "按这个估算半径，就算以光速绕一圈，也要约 8.7 小时。",
@@ -1580,24 +1655,24 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 572200,
-      "endMs": 575899,
-      "en": "A plane traveling around 2,100 kilometers per hour would take around 500 years.",
-      "zh": "若按每小时约 2100 公里的飞行速度作类比，绕一圈约要 500 年。",
-      "note": "would 表示虚拟条件下的结果；around 留出近似性，这不表示飞机真的能飞这段路。",
+      "id": 111,
+      "startMs": 571740,
+      "endMs": 575820,
+      "en": "The fastest plane on Earth would take around 500 years.",
+      "zh": "地球上最快的飞机大约需要飞行500年。",
+      "note": "would 表假设的环绕时间；片中是用于想象尺度的粗略类比，不是现实可行的飞行计划。",
       "vocabs": [
         {
-          "word": "would take around 500 years",
-          "meaning": "大约需要 500 年",
-          "example": "At that fictional pace, the tour would take around 500 years."
+          "word": "the fastest plane on Earth",
+          "meaning": "地球上最快的飞机",
+          "example": "The illustration imagines the fastest plane on Earth."
         }
       ]
     },
     {
-      "id": 107,
-      "startMs": 576799,
-      "endMs": 580299,
+      "id": 112,
+      "startMs": 576400,
+      "endMs": 580300,
       "en": "Dropped on the Sun, it would fill Saturn's orbit.",
       "zh": "如果把它的中心放到太阳的位置，按这个半径估算，它的表面会延展到土星轨道附近。",
       "note": "fill… 用圆形尺度作直观类比；实际轨道半径有变化，此处约略指出恒星半径可达土星轨道附近。",
@@ -1610,24 +1685,39 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 581099,
-      "endMs": 594300,
-      "en": "As it evolves, it could shed even more mass. One possible outcome for a star like this is a core-collapse supernova,",
-      "zh": "随着演化继续，它可能还会失去更多物质。这类恒星一种可能的结局是核心坍缩型超新星爆发，",
-      "note": "shed 可指脱落或流失；这颗恒星的未来路径取决于初始质量、内部结构与质量流失，并非确定结局。",
+      "id": 113,
+      "startMs": 581200,
+      "endMs": 587840,
+      "en": "As it evolves, it will probably shed even more mass and shrink down into another hotter hypergiant phase,",
+      "zh": "随着演化，它可能会失去更多质量，收缩进入另一个温度更高的特超巨星阶段，",
+      "note": "probably 是视频预测，恒星结局依模型而异。",
       "vocabs": [
         {
           "word": "shed even more mass",
-          "meaning": "流失更多质量",
-          "example": "The model tracks whether the star could shed even more mass."
+          "meaning": "损失更多质量",
+          "example": "The star may shed even more mass as it evolves."
         }
       ]
     },
     {
-      "id": 109,
-      "startMs": 594300,
-      "endMs": 596300,
+      "id": 114,
+      "startMs": 588200,
+      "endMs": 594280,
+      "en": "accumulate heavy elements in its core, before finally exploding in a core-collapse supernova,",
+      "zh": "核心积累重元素，最终在核心坍缩型超新星中爆发，",
+      "note": "probably 引出影片的演化预测；实际恒星结局取决于质量、组成、质量损失等因素。参考 https://science.nasa.gov/universe/stars/types/",
+      "vocabs": [
+        {
+          "word": "a core-collapse supernova",
+          "meaning": "核心坍缩型超新星",
+          "example": "The simulation illustrates a core-collapse supernova."
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "startMs": 594720,
+      "endMs": 596660,
       "en": "giving its gas back to the galaxy.",
       "zh": "把气体送回所在的星系。",
       "note": "give back 原指归还；这里形象描述若发生爆发，物质可回到星际介质。",
@@ -1640,9 +1730,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 597300,
-      "endMs": 607300,
+      "id": 116,
+      "startMs": 597260,
+      "endMs": 607720,
       "en": "This gas will then go on to form another generation of stars of all sizes, starting the cycle of birth and death again to light up our universe.",
       "zh": "这些归还的物质可能参与形成下一代大小不一的恒星，再启一轮诞生与消亡，为宇宙增添新的星光。",
       "note": "generation 既可指世代，也可指一批在随后阶段形成的天体；并非所有抛出去的气体都会立刻形成恒星。",
@@ -1655,9 +1745,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 608300,
-      "endMs": 612300,
+      "id": 117,
+      "startMs": 608640,
+      "endMs": 612480,
       "en": "Let's make this journey again, but this time without the talking.",
       "zh": "我们再走一遍这趟旅程，这次不配旁白。",
       "note": "without 后接名词或动名词，表示少了某项内容；the talking 回指前面的配音解说。",
@@ -1670,9 +1760,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 613300,
-      "endMs": 617300,
+      "id": 118,
+      "startMs": 613200,
+      "endMs": 617080,
       "en": "The universe is big. There are many large things in it.",
       "zh": "宇宙很大，里面有许多庞大的事物。",
       "note": "用简短的主系表句收束比较。many large things 强调里头有许多体量很大的事物。",
@@ -1685,9 +1775,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 637020,
-      "endMs": 640940,
+      "id": 119,
+      "startMs": 636940,
+      "endMs": 640860,
       "en": "If you want to play a bit more with size stuff, we have good news.",
       "zh": "如果还想玩一玩尺度比较，我们有个好消息。",
       "note": "play 在这里指轻松探索，不一定特指游戏。",
@@ -1700,9 +1790,9 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 641600,
-      "endMs": 646039,
+      "id": 120,
+      "startMs": 641380,
+      "endMs": 646040,
       "en": "We've created our first app, Universe, in a nutshell, together with Tim Urban, the",
       "zh": "我们和蒂姆·厄本一起制作了首款应用《Universe in a Nutshell》。他是",
       "note": "first 表示推出的先后；这里是创作者在 2020 年原片中的介绍。",
@@ -1715,9 +1805,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 646039,
-      "endMs": 648519,
+      "id": 121,
+      "startMs": 646040,
+      "endMs": 647520,
       "en": "brain behind Wait But Why.",
       "zh": "《Wait But Why》背后的创作者。",
       "note": "brain 借指策划和创作的人，不是字面上的大脑。",
@@ -1730,9 +1820,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 648519,
-      "endMs": 652920,
+      "id": 122,
+      "startMs": 648320,
+      "endMs": 652440,
       "en": "You can seamlessly travel from the smallest things in existence, past the coronavirus,",
       "zh": "按原片介绍，你可以从极微小的事物一路平滑放大，经过冠状病毒、",
       "note": "travel 指在不同大小之间移动观察视角；冠状病毒只用作尺度参照。",
@@ -1745,9 +1835,9 @@
       ]
     },
     {
-      "id": 117,
+      "id": 123,
       "startMs": 652920,
-      "endMs": 658320,
+      "endMs": 658180,
       "en": "human cells and dinosaurs, all the way to the largest stars and galaxies, and marvel",
       "zh": "人体细胞和恐龙，一直看到最大的恒星与星系，惊叹于",
       "note": "all the way to 加强跨度，这里从微小物体跨到巨大天体。",
@@ -1760,9 +1850,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 658320,
-      "endMs": 661200,
+      "id": 124,
+      "startMs": 658180,
+      "endMs": 660300,
       "en": "at the whole observable universe.",
       "zh": "整个可观测宇宙。",
       "note": "observable 指原则上可以观测到；不是说宇宙本身只有这么大。",
@@ -1775,9 +1865,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 661200,
-      "endMs": 666659,
+      "id": 125,
+      "startMs": 660720,
+      "endMs": 665800,
       "en": "You can learn more about each object, or simply enjoy the sheer scale of it all.",
       "zh": "你可以逐个了解这些对象，也可以单纯欣赏其中惊人的尺度差异。",
       "note": "sheer 用来加强程度，突出跨度本身。",
@@ -1790,9 +1880,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 666659,
-      "endMs": 670739,
+      "id": 126,
+      "startMs": 665820,
+      "endMs": 670760,
       "en": "The app is inspired by the scale of the Universe website by the Huang Twins that",
       "zh": "这款应用的灵感来自黄氏双胞胎创作的网站《Scale of the Universe》。",
       "note": "be inspired by 用被动形式交代创作灵感的来源。",
@@ -1805,9 +1895,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 670739,
-      "endMs": 674579,
+      "id": 127,
+      "startMs": 670760,
+      "endMs": 674580,
       "en": "we spent a lot of time with when it came out years ago, and felt that it was finally",
       "zh": "那网站多年前上线时，我们在上面花了很多时间，后来觉得终于",
       "note": "come out 在作品语境指发布、面世。",
@@ -1820,9 +1910,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 674579,
-      "endMs": 678320,
+      "id": 128,
+      "startMs": 674580,
+      "endMs": 677680,
       "en": "time to create a Wait But Why and Kurzgesagt version.",
       "zh": "该做一个《Wait But Why》和 Kurzgesagt 合作的版本了。",
       "note": "接上条 finally；it is time to do 表示时机到了。",
@@ -1835,9 +1925,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 678320,
-      "endMs": 682600,
+      "id": 129,
+      "startMs": 678180,
+      "endMs": 682040,
       "en": "You can get it in your app store, there are no in-app purchases and no ads.",
       "zh": "据 2020 年原片介绍，当时可在应用商店找到它，且没有应用内购买，也没有广告。",
       "note": "in-app 作定语，说明交易发生在应用内部；原片说法不代表当前状态。",
@@ -1850,9 +1940,9 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 682600,
-      "endMs": 685159,
+      "id": 130,
+      "startMs": 682540,
+      "endMs": 684360,
       "en": "All future updates are included.",
       "zh": "当时还称，后续更新全都包含在内。",
       "note": "are included 为被动；future 指从原片时点看未来。",
@@ -1865,9 +1955,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 685159,
-      "endMs": 689159,
+      "id": 131,
+      "startMs": 685080,
+      "endMs": 689180,
       "en": "And since this is our first app, we'd love to hear your feedback so we can improve",
       "zh": "这是我们的首款应用，所以当时很想听听大家的反馈，以便",
       "note": "feedback 一般不可数；hear 在这里不仅是听到声音，还指收到意见。",
@@ -1880,9 +1970,9 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 689159,
-      "endMs": 690480,
+      "id": 132,
+      "startMs": 689180,
+      "endMs": 689780,
       "en": "it over time.",
       "zh": "日后继续改进。",
       "note": "强调变化逐渐发生，而不是立刻完成。",
@@ -1895,9 +1985,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 690480,
-      "endMs": 694599,
+      "id": 133,
+      "startMs": 690360,
+      "endMs": 694640,
       "en": "If this sounds good to you, download the Universe in a nutshell app now and leave",
       "zh": "原片当时邀请感兴趣的观众下载《Universe in a Nutshell》，并提到",
       "note": "sound 后接形容词表示给人的印象；这里仅转述原片宣传。",
@@ -1910,9 +2000,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 694599,
-      "endMs": 697519,
+      "id": 134,
+      "startMs": 694640,
+      "endMs": 697420,
       "en": "us a five-star review if you want to support it.",
       "zh": "想支持应用的人也可以给他们留个五星评价。",
       "note": "five-star 作复合定语，star 不加复数；这是当时的口播。",
@@ -1925,9 +2015,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 697519,
-      "endMs": 703359,
+      "id": 135,
+      "startMs": 697540,
+      "endMs": 702660,
       "en": "Kurzgesagt and all the projects we do are mostly funded by viewers like you.",
       "zh": "按频道当时的说法，Kurzgesagt 和团队的各项项目主要由像你一样的观众出资支持。",
       "note": "过去分词和 are 构成被动；mostly 表示主要但并非全部。",
@@ -1940,9 +2030,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 703359,
-      "endMs": 707359,
+      "id": 136,
+      "startMs": 703340,
+      "endMs": 706940,
       "en": "So if you like the app, we'll make more digital things in future.",
       "zh": "所以，团队当时说，如果大家喜欢这款应用，以后还会制作更多数字作品。",
       "note": "things 是口语宽泛称呼；这里是当时有条件的计划，不是现在的保证。",
@@ -1955,9 +2045,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 707359,
-      "endMs": 708200,
+      "id": 137,
+      "startMs": 707460,
+      "endMs": 708180,
       "en": "Thank you for watching.",
       "zh": "感谢观看。",
       "note": "for 后接动名词，交代感谢的原因。",
