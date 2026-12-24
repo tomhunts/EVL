@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 4679,
+      "startMs": 720,
+      "endMs": 4320,
       "en": "You're going forward through time, one second every second.",
       "zh": "你正在穿越时间向前走，每秒走过一秒。",
       "note": "故意用同一单位做开场笑点，不是在引入日常意义上的另一种速率。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 4679,
-      "endMs": 7440,
+      "startMs": 4740,
+      "endMs": 6780,
       "en": "Congratulations, you're a time traveller.",
       "zh": "恭喜，你是个时间旅行者。",
       "note": "traveller 是英式拼写；这里把日常时间推移戏称为时间旅行。",
@@ -36,11 +36,11 @@
     },
     {
       "id": 3,
-      "startMs": 7440,
-      "endMs": 12880,
-      "en": "A bit lame, but let's start here to get to the fun of real time travel to ride on dinosaurs",
-      "zh": "有点无聊，不过先从这儿讲起，再去聊真正有趣的时间旅行：骑恐龙……",
-      "note": "lame 在此是口语「乏味」，不是描述身体状况；恐龙骑行是虚构玩笑。",
+      "startMs": 7580,
+      "endMs": 14020,
+      "en": "A bit lame, but let's start here to get to the fun of real time travel to ride on dinosaurs and high-five Einstein.",
+      "zh": "有点无聊，不过先从这儿讲起，再去聊真正有趣的时间旅行：骑恐龙……再和爱因斯坦击个掌。",
+      "note": "lame 在此是口语「乏味」，不是描述身体状况；恐龙骑行是虚构玩笑。 high-five 在这里作动词，是并列的假想场景，不是说能实际回到过去。",
       "vocabs": [
         {
           "word": "A bit lame",
@@ -51,26 +51,11 @@
     },
     {
       "id": 4,
-      "startMs": 12880,
-      "endMs": 14919,
-      "en": "and high-five Einstein.",
-      "zh": "再和爱因斯坦击个掌。",
-      "note": "high-five 在这里作动词，是并列的假想场景，不是说能实际回到过去。",
-      "vocabs": [
-        {
-          "word": "high-five Einstein",
-          "meaning": "和爱因斯坦击掌",
-          "example": "In the comic, the student gets to high-five Einstein."
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "startMs": 14919,
-      "endMs": 18879,
-      "en": "Time isn't really a thing that passes, but a dimension, a direction you can move",
-      "zh": "时间不一定要理解成某种流逝的东西，也可以把它看作一个维度，一个你可以沿着移动的……",
-      "note": "维度是描述事件的坐标框架；把它称作移动方向是影片的直观类比。",
+      "startMs": 14760,
+      "endMs": 19120,
+      "en": "Time isn't really a thing that passes, but a dimension, a direction you can move in.",
+      "zh": "时间不一定要理解成某种流逝的东西，也可以把它看作一个维度，一个你可以沿着移动的……方向。",
+      "note": "维度是描述事件的坐标框架；把它称作移动方向是影片的直观类比。 接上条 move，构成 a direction you can move in；口语常把介词留在关系从句末尾。",
       "vocabs": [
         {
           "word": "a dimension",
@@ -80,27 +65,12 @@
       ]
     },
     {
-      "id": 6,
-      "startMs": 18879,
-      "endMs": 20199,
-      "en": "in.",
-      "zh": "方向。",
-      "note": "接上条 move，构成 a direction you can move in；口语常把介词留在关系从句末尾。",
-      "vocabs": [
-        {
-          "word": "in",
-          "meaning": "在其中；沿其方向",
-          "example": "Pick a direction you can move in without crossing the road."
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "startMs": 20199,
-      "endMs": 25039,
-      "en": "We think our universe is four-dimensional, with three spatial and one time dimensions",
-      "zh": "我们认为，宇宙可以用四维时空来描述：三个是空间维度，一个是时间维度……",
-      "note": "three spatial and one time dimensions 是旁白并列说法；严格说是三个空间维度和一个时间维度。",
+      "id": 5,
+      "startMs": 20060,
+      "endMs": 28400,
+      "en": "We think our universe is four-dimensional, with three spatial and one time dimensions smooshed together into a fancy thing we call space-time.",
+      "zh": "我们认为，宇宙可以用四维时空来描述：三个是空间维度，一个是时间维度……它们合在一起，构成了我们所说的「时空」。",
+      "note": "three spatial and one time dimensions 是旁白并列说法；严格说是三个空间维度和一个时间维度。 smoosh 是口语拟声感很强的动词；这里只是形容一体化描述，不是把物质压成团。",
       "vocabs": [
         {
           "word": "four-dimensional",
@@ -110,27 +80,12 @@
       ]
     },
     {
-      "id": 8,
-      "startMs": 25039,
-      "endMs": 29320,
-      "en": "smooshed together into a fancy thing we call space-time.",
-      "zh": "它们合在一起，构成了我们所说的「时空」。",
-      "note": "smoosh 是口语拟声感很强的动词；这里只是形容一体化描述，不是把物质压成团。",
-      "vocabs": [
-        {
-          "word": "smooshed together",
-          "meaning": "挤在一起；揉在一起",
-          "example": "The clay colors were smooshed together."
-        }
-      ]
-    },
-    {
-      "id": 9,
-      "startMs": 29320,
-      "endMs": 34679,
-      "en": "What you experience as time passing and your life happening is actually you moving through",
-      "zh": "你感受到的时间流逝，以及生活中事情的发生，影片把它理解成你正穿过……",
-      "note": "what 从句作主语；下面的「移动」是时空表述，不等于存在第二个外部时间用来计速。",
+      "id": 6,
+      "startMs": 28400,
+      "endMs": 35540,
+      "en": "What you experience as time passing and your life happening is actually you moving through the time dimension.",
+      "zh": "你感受到的时间流逝，以及生活中事情的发生，影片把它理解成你正穿过……时间维度。",
+      "note": "what 从句作主语；下面的「移动」是时空表述，不等于存在第二个外部时间用来计速。 接上条 moving through；它与空间维度同在时空描述里，却不具有完全相同的几何角色。",
       "vocabs": [
         {
           "word": "What you experience",
@@ -140,24 +95,9 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 34679,
-      "endMs": 36200,
-      "en": "the time dimension.",
-      "zh": "时间维度。",
-      "note": "接上条 moving through；它与空间维度同在时空描述里，却不具有完全相同的几何角色。",
-      "vocabs": [
-        {
-          "word": "the time dimension",
-          "meaning": "时间维度",
-          "example": "The instructor marks the time dimension on the diagram."
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "startMs": 36200,
-      "endMs": 38679,
+      "id": 7,
+      "startMs": 36060,
+      "endMs": 38640,
       "en": "And this dimension is a bummer.",
       "zh": "可这个维度有点让人不爽。",
       "note": "很口语；用情绪评价准备引出时间不能随意往返的反差。",
@@ -170,12 +110,12 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 38679,
-      "endMs": 44000,
-      "en": "While you can go forward-backward, left and right, up and down in the space dimensions,",
-      "zh": "在空间里，你可以前进或后退、向左或向右、向上或向下……",
-      "note": "几个方向并列，while 引出下一条空间与时间行为的对照。",
+      "id": 8,
+      "startMs": 38700,
+      "endMs": 46300,
+      "en": "While you can go forward-backward, left and right, up and down in the space dimensions, in time you can only go forward.",
+      "zh": "在空间里，你可以前进或后退、向左或向右、向上或向下……可在时间里，你只能向前。",
+      "note": "几个方向并列，while 引出下一条空间与时间行为的对照。 only 限定方向；这是对日常体验的描述，后文讨论的是时间经过多少，而非调头。",
       "vocabs": [
         {
           "word": "up and down",
@@ -185,24 +125,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 44000,
-      "endMs": 47039,
-      "en": "in time you can only go forward.",
-      "zh": "可在时间里，你只能向前。",
-      "note": "only 限定方向；这是对日常体验的描述，后文讨论的是时间经过多少，而非调头。",
-      "vocabs": [
-        {
-          "word": "you can only go forward",
-          "meaning": "你只能向前",
-          "example": "You can only go forward once the one-way gate closes."
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "startMs": 47039,
-      "endMs": 49659,
+      "id": 9,
+      "startMs": 46500,
+      "endMs": 49060,
       "en": "You only get older, never younger.",
       "zh": "你只会变老，不会变年轻。",
       "note": "省略与前半句重复的成分；这里区分现实老化方向与相对计时。",
@@ -215,9 +140,9 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 49659,
-      "endMs": 51159,
+      "id": 10,
+      "startMs": 49560,
+      "endMs": 50900,
       "en": "You can't make detours.",
       "zh": "也没法绕个道。",
       "note": "将时间与道路相比；绕路的比喻接下来会被相对论的时钟差异重新解释。",
@@ -230,9 +155,9 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 51159,
-      "endMs": 53359,
+      "id": 11,
+      "startMs": 51300,
+      "endMs": 52800,
       "en": "But this is an illusion.",
       "zh": "不过，这个「没有别的选择」的印象有点误导。",
       "note": "this 指不能改变自身与另一只钟相比经历多少时间的直觉，不是说衰老或时间本身虚假。",
@@ -245,9 +170,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 53359,
-      "endMs": 56700,
+      "id": 12,
+      "startMs": 53260,
+      "endMs": 55800,
       "en": "You have far more control over how you move through time.",
       "zh": "两条路径之间经过的时间，其实比你想象的更有变化余地。",
       "note": "far 强化比较；在这里理解为改变运动条件会影响时钟比较，不等于随心控制时间。",
@@ -260,9 +185,9 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 56700,
-      "endMs": 60940,
+      "id": 13,
+      "startMs": 55800,
+      "endMs": 60980,
       "en": "To explain how this actually works, without making a maths video, we have to make a lot",
       "zh": "为了说明这到底怎么回事，又不把它讲成一道数学题，我们恐怕得让不少……",
       "note": "without 后接动名词；maths 是英式拼写。",
@@ -275,9 +200,9 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 60940,
-      "endMs": 66379,
+      "id": 14,
+      "startMs": 60980,
+      "endMs": 65600,
       "en": "of physicists grumpy, so please keep in mind that we're simplifying and lying a bit.",
       "zh": "物理学家皱眉。请记住，我们会大量简化，甚至会故意讲得不那么严格。",
       "note": "lying a bit 是自嘲，提醒近似类比不可当成严格公式。",
@@ -290,9 +215,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 66379,
-      "endMs": 69620,
+      "id": 15,
+      "startMs": 66000,
+      "endMs": 68780,
       "en": "OK, so there's a very strange rule.",
       "zh": "好，接下来有条非常古怪的说法。",
       "note": "rule 是旁白的教学比喻入口；要连同前条简化声明听。",
@@ -305,12 +230,12 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 69620,
-      "endMs": 72980,
-      "en": "Everything in our universe moves at the speed of light through four-dimensional",
-      "zh": "按影片的类比，宇宙里的一切仿佛都以光速穿过四维……",
-      "note": "此处指影片用来建立直觉的时空表述，不是说所有物体在空间中都以光速飞行。",
+      "id": 16,
+      "startMs": 69340,
+      "endMs": 73660,
+      "en": "Everything in our universe moves at the speed of light through four-dimensional space-time.",
+      "zh": "按影片的类比，宇宙里的一切以光速穿过四维时空。",
+      "note": "此处指影片用来建立直觉的时空表述，不是说所有物体在空间中都以光速飞行。 这里是四维速度或时空几何的直觉类比，不能把它当作日常速度相加公式。",
       "vocabs": [
         {
           "word": "at the speed of light",
@@ -320,27 +245,12 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 72980,
-      "endMs": 74460,
-      "en": "space-time.",
-      "zh": "时空。",
-      "note": "这一条是上一句的结尾；不能把时空量与日常三维空间速度混为一谈。",
-      "vocabs": [
-        {
-          "word": "space-time",
-          "meaning": "时空",
-          "example": "The lecture begins with a sketch of space-time."
-        }
-      ]
-    },
-    {
-      "id": 23,
-      "startMs": 74460,
-      "endMs": 78300,
-      "en": "Your speed through space-time is the sum of your separate speeds through time",
-      "zh": "影片把这种「时空中的速度」，说成你在时间方向上的变化和……",
-      "note": "这是便于理解的类比，不是普通速度相加公式；时间与空间分量也不是同一种日常速率。",
+      "id": 17,
+      "startMs": 73960,
+      "endMs": 78880,
+      "en": "Your speed through space-time is the sum of your separate speeds through time and space.",
+      "zh": "影片把这种「时空中的速度」，说成你在时间方向上的变化和……空间方向上的变化合起来看。",
+      "note": "这是便于理解的类比，不是普通速度相加公式；时间与空间分量也不是同一种日常速率。 接上条 through time，组成并列对象；中文不用「普通速度加法」去理解。",
       "vocabs": [
         {
           "word": "the sum of",
@@ -350,24 +260,9 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 78300,
-      "endMs": 80140,
-      "en": "and space.",
-      "zh": "空间方向上的变化合起来看。",
-      "note": "接上条 through time，组成并列对象；中文不用「普通速度加法」去理解。",
-      "vocabs": [
-        {
-          "word": "and space",
-          "meaning": "以及空间",
-          "example": "The exhibit uses diagrams of time and space."
-        }
-      ]
-    },
-    {
-      "id": 25,
-      "startMs": 80140,
-      "endMs": 82579,
+      "id": 18,
+      "startMs": 79640,
+      "endMs": 81680,
       "en": "It's impossible for you to stay still.",
       "zh": "也就是说，在这种表述里，你不可能完全不动。",
       "note": "still 在此作补语；空间里静止与沿时空路径经过自身固有时间不矛盾。",
@@ -380,12 +275,12 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 82579,
-      "endMs": 85420,
-      "en": "Even if you're not moving through space dimensions, you're moving through the",
-      "zh": "即便你相对所选参照系在空间里不动，你仍在经过……",
-      "note": "引出让步情形；空间静止应说明是相对于某个参照系。",
+      "id": 19,
+      "startMs": 82180,
+      "endMs": 88620,
+      "en": "Even if you're not moving through space dimensions, you're moving through the time dimension, blasting face-first into the future.",
+      "zh": "即便你相对所选参照系在空间里不动，你仍在经过……时间维度，仿佛一头扎进未来。",
+      "note": "引出让步情形；空间静止应说明是相对于某个参照系。 face-first 原指脸朝前；旁白把时间推移写成冲刺，不是提出实际推进方式。",
       "vocabs": [
         {
           "word": "Even if",
@@ -395,27 +290,12 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 85420,
-      "endMs": 89480,
-      "en": "time dimension, blasting face-first into the future.",
-      "zh": "时间维度，仿佛一头扎进未来。",
-      "note": "face-first 原指脸朝前；旁白把时间推移写成冲刺，不是提出实际推进方式。",
-      "vocabs": [
-        {
-          "word": "face-first into the future",
-          "meaning": "一头扎向未来",
-          "example": "The comic sends its hero face-first into the future."
-        }
-      ]
-    },
-    {
-      "id": 28,
-      "startMs": 89480,
-      "endMs": 93900,
-      "en": "You can slow down in the time dimension by moving faster through the space dimensions,",
-      "zh": "如果相对于另一个参照系运动得更快，两只钟比较时，运动的钟走过的时间可能更少。",
-      "note": "片中说「沿时间减速」是相对计时类比；自身感受不变慢，「谁在动」需要说明参照系。",
+      "id": 20,
+      "startMs": 89400,
+      "endMs": 97600,
+      "en": "You can slow down in the time dimension by moving faster through the space dimensions, but in total you will always move at the speed of light through space-time.",
+      "zh": "如果相对于另一个参照系运动得更快，两只钟比较时，运动的钟走过的时间可能更少。在影片的教学类比里，合起来仍说成是「以光速穿过时空」。",
+      "note": "片中说「沿时间减速」是相对计时类比；自身感受不变慢，「谁在动」需要说明参照系。 不是把空间速度和时间速度作普通加法，也不应用同一类比给无质量光子定义静止参考系。",
       "vocabs": [
         {
           "word": "by moving faster",
@@ -425,27 +305,12 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 93900,
-      "endMs": 98180,
-      "en": "but in total you will always move at the speed of light through space-time.",
-      "zh": "在影片的教学类比里，合起来仍说成是「以光速穿过时空」。",
-      "note": "不是把空间速度和时间速度作普通加法，也不应用同一类比给无质量光子定义静止参考系。",
-      "vocabs": [
-        {
-          "word": "through space-time",
-          "meaning": "穿过时空；沿时空运动",
-          "example": "The illustration traces a path through space-time."
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "startMs": 98180,
-      "endMs": 102260,
-      "en": "If you could somehow truly stand still in space, you'd still move through time at",
-      "zh": "按这个设想，若你相对于某个参照系在空间里静止，你自己的钟也仍会走；影片说你仍沿时间方向前进……",
-      "note": "truly stand still 是旁白的说法，相对论里不需要一个绝对静止的参照系。",
+      "id": 21,
+      "startMs": 97700,
+      "endMs": 104640,
+      "en": "If you could somehow truly stand still in space, you'd still move through time at the speed of light, and the other way round.",
+      "zh": "按这个设想，若你相对于某个参照系在空间里静止，你自己的钟也仍会走；影片说你仍沿时间方向前进……他们把这个方向上的变化也类比为光速，反过来也类似。",
+      "note": "truly stand still 是旁白的说法，相对论里不需要一个绝对静止的参照系。 英式常用表达；这里延续类比，不能解释为物体能把两种普通速度自由互换。",
       "vocabs": [
         {
           "word": "stand still in space",
@@ -455,24 +320,9 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 102260,
-      "endMs": 106140,
-      "en": "the speed of light, and the other way round.",
-      "zh": "他们把这个方向上的变化也类比为光速，反过来也类似。",
-      "note": "英式常用表达；这里延续类比，不能解释为物体能把两种普通速度自由互换。",
-      "vocabs": [
-        {
-          "word": "the other way round",
-          "meaning": "反过来也是这样",
-          "example": "I thought the library faced the park, but it was the other way round."
-        }
-      ]
-    },
-    {
-      "id": 32,
-      "startMs": 106140,
-      "endMs": 109700,
+      "id": 22,
+      "startMs": 105680,
+      "endMs": 109060,
       "en": "Photons, light particles, move at the speed of light through space.",
       "zh": "光子，也就是光的量子，在真空中的传播速度是光速。",
       "note": "这是对光子的通俗说明；真空中测得光速是相对论的标准表述。",
@@ -485,12 +335,12 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 109700,
-      "endMs": 113700,
-      "en": "They don't experience any time passing, because their speed in that time dimension",
-      "zh": "影片把光路上的固有时间为零，通俗地说成光子「没有感到时间流逝」……",
-      "note": "experience 是拟人；光子没有可定义的静止参考系，这并不是它携带的钟读数。",
+      "id": 23,
+      "startMs": 109260,
+      "endMs": 114260,
+      "en": "They don't experience any time passing, because their speed in that time dimension is zero.",
+      "zh": "影片把光路上的固有时间为零，通俗地说成光子「没有感到时间流逝」……并用「时间方向速度为零」来打比方。",
+      "note": "experience 是拟人；光子没有可定义的静止参考系，这并不是它携带的钟读数。 严格说零的是沿光路的固有时间间隔，不是另一项可与空间速度相加的普通速率。",
       "vocabs": [
         {
           "word": "experience any time passing",
@@ -500,24 +350,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 113700,
-      "endMs": 115140,
-      "en": "is zero.",
-      "zh": "并用「时间方向速度为零」来打比方。",
-      "note": "严格说零的是沿光路的固有时间间隔，不是另一项可与空间速度相加的普通速率。",
-      "vocabs": [
-        {
-          "word": "is zero",
-          "meaning": "等于零",
-          "example": "The balance is zero after the final payment."
-        }
-      ]
-    },
-    {
-      "id": 35,
-      "startMs": 115140,
-      "endMs": 118219,
+      "id": 24,
+      "startMs": 114480,
+      "endMs": 117400,
       "en": "In the time dimension, they're frozen in place.",
       "zh": "所以旁白说，它们仿佛在时间里凝住了。",
       "note": "这是零固有时间的图像化说法，光在外部参照系里并非停在原地。",
@@ -530,12 +365,12 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 118219,
-      "endMs": 122099,
-      "en": "If you see light on Earth, from the photon's perspective, it was just on the",
-      "zh": "比如你在地球上看见阳光，影片借用了一个并不严格的说法，仿佛从光子的「视角」看，它刚刚还在……",
-      "note": "物理上没有光子的静止参考系；这种视角只能当作叙事手法来读。",
+      "id": 25,
+      "startMs": 118180,
+      "endMs": 126580,
+      "en": "If you see light on Earth, from the photon's perspective, it was just on the surface of the Sun and then suddenly crashed into your eye with nothing happening in between.",
+      "zh": "比如你在地球上看见阳光，影片借用了一个并不严格的说法，仿佛从光子的「视角」看，它刚刚还在……太阳表面，转眼就到达了你的眼睛……中间仿佛没有任何时间流逝。",
+      "note": "物理上没有光子的静止参考系；这种视角只能当作叙事手法来读。 crashed into 描写到达；若用日常参照系计时，太阳到地球的光程并非瞬间。 补完整条光路比喻；零固有时间并不表示其他观察者不记录传播时间。",
       "vocabs": [
         {
           "word": "the photon's perspective",
@@ -545,39 +380,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 122099,
-      "endMs": 125620,
-      "en": "surface of the Sun and then suddenly crashed into your eye with nothing",
-      "zh": "太阳表面，转眼就到达了你的眼睛……",
-      "note": "crashed into 描写到达；若用日常参照系计时，太阳到地球的光程并非瞬间。",
-      "vocabs": [
-        {
-          "word": "surface of the Sun",
-          "meaning": "太阳表面",
-          "example": "The telescope recorded a large feature on the surface of the Sun."
-        }
-      ]
-    },
-    {
-      "id": 38,
-      "startMs": 125620,
-      "endMs": 128180,
-      "en": "happening in between.",
-      "zh": "中间仿佛没有任何时间流逝。",
-      "note": "补完整条光路比喻；零固有时间并不表示其他观察者不记录传播时间。",
-      "vocabs": [
-        {
-          "word": "happening in between",
-          "meaning": "在其中发生的事",
-          "example": "The two lights flashed with nothing else happening in between."
-        }
-      ]
-    },
-    {
-      "id": 39,
-      "startMs": 128325,
-      "endMs": 133084,
+      "id": 26,
+      "startMs": 130120,
+      "endMs": 132700,
       "en": "Remember, we're telling a science story here.",
       "zh": "记住，我们这里是在讲一个便于理解的科学故事。",
       "note": "story 指科普叙述；接下来旁白会指出这个说法经过简化。",
@@ -590,9 +395,9 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 133084,
-      "endMs": 135405,
+      "id": 27,
+      "startMs": 133080,
+      "endMs": 134680,
       "en": "In real life, things are more complicated.",
       "zh": "现实中的情况要复杂一些。",
       "note": "与简化叙事对照，不是否认前面想说明的物理效应。",
@@ -605,9 +410,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 135405,
-      "endMs": 139545,
+      "id": 28,
+      "startMs": 135320,
+      "endMs": 139060,
       "en": "For one, it's impossible to truly stand still relative to space itself.",
       "zh": "首先，你不可能相对空间本身真正保持静止。",
       "note": "relative to 明确比较参照；没有一个供所有观测者共同使用的绝对静止状态。",
@@ -620,9 +425,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 139545,
-      "endMs": 143344,
+      "id": 29,
+      "startMs": 139260,
+      "endMs": 142540,
       "en": "You can only be standing still relative to other things in space.",
       "zh": "你只能相对于空间中的某个其他物体保持静止。",
       "note": "这里的 space 是广义空间，不限于地球外；参照物可以由观察者选定。",
@@ -635,9 +440,9 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 143344,
-      "endMs": 146965,
+      "id": 30,
+      "startMs": 142840,
+      "endMs": 146620,
       "en": "And you can't really define a reference frame for photons as we just did.",
       "zh": "也不能像刚才的比方那样，真的为光子建立一个静止参考系。",
       "note": "旁白纠正先前拟人说法；不能采用与光子共动的惯性参考系。",
@@ -650,9 +455,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 146965,
-      "endMs": 149065,
+      "id": 31,
+      "startMs": 146920,
+      "endMs": 148500,
       "en": "For details, check out our sources.",
       "zh": "具体细节可以参看我们列出的资料。",
       "note": "放在句首说明后面给的是了解更多的途径；这里只转述影片指引。",
@@ -665,9 +470,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 149065,
-      "endMs": 151405,
+      "id": 32,
+      "startMs": 149060,
+      "endMs": 150820,
       "en": "But now, back to our story.",
       "zh": "不过现在，回到刚才的故事。",
       "note": "省略了 let's go，作为从补充说明切回主线的口语过渡。",
@@ -680,9 +485,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 151405,
-      "endMs": 156245,
+      "id": 33,
+      "startMs": 151680,
+      "endMs": 156280,
       "en": "Okay, so everything in the universe moves at the same breathtaking speed, but this",
       "zh": "好，按这个比方，宇宙里万物都在以同样惊人的速度运动，不过这份……",
       "note": "breathtaking 强调程度；这段在打比方，并非说万物在普通空间里拥有相同速度。",
@@ -695,12 +500,12 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 156245,
-      "endMs": 162725,
-      "en": "speed is split between space and time, which leads to all sorts of wacky things",
-      "zh": "「速度」分配在空间与时间之间，于是会有各种古怪的现象，",
-      "note": "split 是时空科普类比，不是把普通空间速度拆成可以直接相加的两项。",
+      "id": 34,
+      "startMs": 156280,
+      "endMs": 164980,
+      "en": "speed is split between space and time, which leads to all sorts of wacky things and where we can see time travel happen.",
+      "zh": "「速度」分配在空间与时间之间，于是会有各种古怪的现象，也让我们有机会看到所谓的时间旅行。",
+      "note": "split 是时空科普类比，不是把普通空间速度拆成可以直接相加的两项。 see 后接宾语和动词原形，表示观察整个过程；话题是时间经过量不同。",
       "vocabs": [
         {
           "word": "split between space and time",
@@ -710,24 +515,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 162725,
-      "endMs": 166125,
-      "en": "and where we can see time travel happen.",
-      "zh": "也让我们有机会看到所谓的时间旅行。",
-      "note": "see 后接宾语和动词原形，表示观察整个过程；话题是时间经过量不同。",
-      "vocabs": [
-        {
-          "word": "see time travel happen",
-          "meaning": "看到时间旅行发生",
-          "example": "The film lets the audience see time travel happen on screen."
-        }
-      ]
-    },
-    {
-      "id": 49,
-      "startMs": 166125,
-      "endMs": 168605,
+      "id": 35,
+      "startMs": 166120,
+      "endMs": 167680,
       "en": "Real and easy time travel.",
       "zh": "真实而简单的时间旅行。",
       "note": "章标题带宣传式语气；实际引出日常也存在但非常小的时间膨胀。",
@@ -740,9 +530,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 168605,
-      "endMs": 172885,
+      "id": 36,
+      "startMs": 168120,
+      "endMs": 172440,
       "en": "When a bus drives past you, it's moving a little bit faster through space than you are.",
       "zh": "公交车从你身边驶过时，在你的参照下，它在空间里比你移动得快一点。",
       "note": "past 表经过；接下来的时间比较以此选定的观察者为参照。",
@@ -755,9 +545,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 172885,
-      "endMs": 175485,
+      "id": 37,
+      "startMs": 172820,
+      "endMs": 175040,
       "en": "So, it moves slower through time than you.",
       "zh": "所以在这个参照下，车上的钟比你的钟走得慢。",
       "note": "旁白靠 move through 表达时间变化；要把「更慢」理解为相对测量。",
@@ -770,9 +560,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 175485,
-      "endMs": 181525,
+      "id": 38,
+      "startMs": 175640,
+      "endMs": 180520,
       "en": "Or how it's usually worded, the bus is moving slower through time relative to you.",
       "zh": "或者，用更常见的说法：相对于你，公交车上的钟走得更慢。",
       "note": "这句补出参照对象，避免把某只钟称作绝对更慢。",
@@ -785,9 +575,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 181525,
-      "endMs": 185485,
+      "id": 39,
+      "startMs": 181520,
+      "endMs": 185060,
       "en": "While this makes things feel like weird physics magic, it's very simple.",
       "zh": "虽然听起来像古怪的物理魔法，但这个说法其实很简单。",
       "note": "feel like 表给人的印象；让步从句并不意味着实际是魔法。",
@@ -800,12 +590,12 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 185485,
-      "endMs": 190765,
-      "en": "You move faster through space, go slower in time, move slower through space, go faster",
-      "zh": "按这个比方，在所选参照下，空间里运动得越快，时间就越慢；空间里运动得越慢，时间就越……",
-      "note": "这是相对于参照系的通俗对照，并不涉及绝对的空间速度。",
+      "id": 40,
+      "startMs": 185560,
+      "endMs": 191140,
+      "en": "Move faster through space, go slower in time, move slower through space, go faster in time.",
+      "zh": "按这个比方，在所选参照下，空间里运动得越快，时间就越慢；空间里运动得越慢，时间就越……快。",
+      "note": "这是相对于参照系的通俗对照，并不涉及绝对的空间速度。 接前条 go faster；这里不是习语 arrive in time 的「及时」。",
       "vocabs": [
         {
           "word": "move faster through space",
@@ -815,27 +605,12 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 190765,
-      "endMs": 191765,
-      "en": "in time.",
-      "zh": "快。",
-      "note": "接前条 go faster；这里不是习语 arrive in time 的「及时」。",
-      "vocabs": [
-        {
-          "word": "in time",
-          "meaning": "在时间中；这里指时间流逝方面",
-          "example": "The story's characters are separated in time."
-        }
-      ]
-    },
-    {
-      "id": 56,
-      "startMs": 191765,
-      "endMs": 196845,
-      "en": "And if you add another person moving way faster or slower than you, both end up traveling",
-      "zh": "再加上一个比你快很多或慢很多的人，双方最后会沿着时间维度……",
-      "note": "end up 后接动名词，引出最终结果；「行进」沿用片中的时空比方。",
+      "id": 41,
+      "startMs": 191620,
+      "endMs": 198920,
+      "en": "And if you add another person moving way faster or slower than you, both end up traveling different distances in the time dimension.",
+      "zh": "再加上一个比你快很多或慢很多的人，双方最后会沿着时间维度……经历不一样长的时间。",
+      "note": "end up 后接动名词，引出最终结果；「行进」沿用片中的时空比方。 这里的时间距离是经过的时长，不是把时间当作普通空间里的米数。",
       "vocabs": [
         {
           "word": "end up traveling",
@@ -845,27 +620,12 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 196845,
-      "endMs": 199645,
-      "en": "different distances in the time dimension.",
-      "zh": "经历不一样长的时间。",
-      "note": "这里的时间距离是经过的时长，不是把时间当作普通空间里的米数。",
-      "vocabs": [
-        {
-          "word": "different distances",
-          "meaning": "不同的距离",
-          "example": "The two paths cover different distances to reach the same lake."
-        }
-      ]
-    },
-    {
-      "id": 58,
-      "startMs": 199645,
-      "endMs": 203565,
-      "en": "The story that's usually told to demonstrate this is to get twins, force one of them",
-      "zh": "讲这个现象时，常有一个双胞胎的故事：把其中一个……",
-      "note": "demonstrate 表展示现象；下文是夸张虚构桥段，不是行动建议。",
+      "id": 42,
+      "startMs": 199420,
+      "endMs": 207060,
+      "en": "The story that's usually told to demonstrate this is to get twins, force one of them into a rocket against their will, shoot them through space super fast while the",
+      "zh": "讲这个现象时，常有一个双胞胎的故事：把其中一个……不由分说地塞进火箭，让火箭飞快穿过太空，另一个……",
+      "note": "demonstrate 表展示现象；下文是夸张虚构桥段，不是行动建议。 their 可回指一位未注明性别的人；情节是旁白的黑色幽默。",
       "vocabs": [
         {
           "word": "to demonstrate this",
@@ -875,24 +635,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 203565,
-      "endMs": 207044,
-      "en": "into a rocket against their will, shoot them through space super fast while the",
-      "zh": "不由分说地塞进火箭，让火箭飞快穿过太空，另一个……",
-      "note": "their 可回指一位未注明性别的人；情节是旁白的黑色幽默。",
-      "vocabs": [
-        {
-          "word": "against their will",
-          "meaning": "违背他们本人的意愿",
-          "example": "No one should be signed up against their will."
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "startMs": 207044,
-      "endMs": 209245,
+      "id": 43,
+      "startMs": 207060,
+      "endMs": 208280,
       "en": "other twin chills on Earth.",
       "zh": "双胞胎则留在地球上悠闲地过日子。",
       "note": "chill 是很口语的「休闲放松」，与火箭旅行的夸张形成对比。",
@@ -905,12 +650,12 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 209245,
-      "endMs": 213044,
-      "en": "And because one twin moves very fast through space, while the other moves slowly",
-      "zh": "由于其中一人以很高的速度在太空中旅行，另一人在所选参照下则相对较慢，",
-      "note": "设定了不同的运动经历；关键是两人团聚时可直接比较经历时长。",
+      "id": 44,
+      "startMs": 209080,
+      "endMs": 215760,
+      "en": "And because one twin moves very fast through space, while the other moves slowly on Earth, they move at different speeds through time.",
+      "zh": "由于其中一人以很高的速度在太空中旅行，另一人在地球上则移动得很慢，两人最终各自经历的时间便不同。",
+      "note": "设定了不同的运动经历；关键是两人团聚时可直接比较经历时长。 是对固有时间累计差异的通俗说法，不是每个人在自己看来钟会忽快忽慢。",
       "vocabs": [
         {
           "word": "one twin moves very fast",
@@ -920,27 +665,12 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 213805,
-      "endMs": 216325,
-      "en": "they move at different speeds through time.",
-      "zh": "两人最终各自经历的时间便不同。",
-      "note": "是对固有时间累计差异的通俗说法，不是每个人在自己看来钟会忽快忽慢。",
-      "vocabs": [
-        {
-          "word": "at different speeds through time",
-          "meaning": "以不同的速率经历时间",
-          "example": "The film imagines two clocks moving at different speeds through time."
-        }
-      ]
-    },
-    {
-      "id": 63,
-      "startMs": 216325,
-      "endMs": 219684,
-      "en": "When the rocket finally gets home, they're no longer the same age, and the younger",
-      "zh": "火箭终于返航时，两人已经不再同岁，年轻的那一位……",
-      "note": "no longer 表原来的相同状态已经结束；比较在两人重聚时进行。",
+      "id": 45,
+      "startMs": 216040,
+      "endMs": 223780,
+      "en": "When the rocket finally gets home, they're no longer the same age, and the younger space twin is ready to start years of therapy for being abducted by theoretical physicists.",
+      "zh": "火箭终于返航时，两人已经不再同岁，年轻的那一位……就是去了太空的那位。旁白还打趣说，被理论物理学家「绑去做实验」，他怕是得做很多年心理咨询。",
+      "note": "no longer 表原来的相同状态已经结束；比较在两人重聚时进行。 是虚构段子的结尾，不是医学结论或真实事件。",
       "vocabs": [
         {
           "word": "no longer the same age",
@@ -950,24 +680,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 219684,
-      "endMs": 224605,
-      "en": "space twin is ready to start years of therapy for being abducted by theoretical physicists.",
-      "zh": "就是去了太空的那位。旁白还打趣说，被理论物理学家「绑去做实验」，他怕是得做很多年心理咨询。",
-      "note": "是虚构段子的结尾，不是医学结论或真实事件。",
-      "vocabs": [
-        {
-          "word": "years of therapy",
-          "meaning": "数年的心理咨询或治疗",
-          "example": "The memoir describes years of therapy in brief chapters."
-        }
-      ]
-    },
-    {
-      "id": 65,
-      "startMs": 224605,
-      "endMs": 229364,
+      "id": 46,
+      "startMs": 224240,
+      "endMs": 228560,
       "en": "This is the twin paradox, and it makes perfect sense within the rules of the universe.",
       "zh": "这就是双生子佯谬，在物理规律下是解释得通的。",
       "note": "paradox 指看似矛盾；旁白要说的是在完整考虑两人的不同经历后，不会逻辑冲突。",
@@ -980,9 +695,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 229364,
-      "endMs": 233084,
+      "id": 47,
+      "startMs": 229020,
+      "endMs": 232560,
       "en": "If you want to learn more about the paradoxes of time, we made a video about it.",
       "zh": "如果你还想了解时间相关的佯谬，节目团队曾专门做过介绍。",
       "note": "if you want 引出资源提示；此处只转述，不另添访问操作。",
@@ -995,9 +710,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 233084,
-      "endMs": 235924,
+      "id": 48,
+      "startMs": 232580,
+      "endMs": 235580,
       "en": "But in a nutshell, you're using time dilation.",
       "zh": "简而言之，这里利用的是时间膨胀。",
       "note": "是概括的信号；time dilation 是比较时钟累计时长时讨论的效应。",
@@ -1010,9 +725,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 235924,
-      "endMs": 240885,
+      "id": 49,
+      "startMs": 236000,
+      "endMs": 240060,
       "en": "The fact that your position in time is subjective and only true for yourself.",
       "zh": "也就是，按旁白的通俗说法，时间的测量和你自身的运动经历有关。",
       "note": "subjective 在片中强调依赖观察者或路径，不是由个人感觉任意决定。",
@@ -1025,9 +740,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 240885,
-      "endMs": 244885,
+      "id": 50,
+      "startMs": 240880,
+      "endMs": 244500,
       "en": "With sufficiently fast rockets, you could get as far as you want into the future.",
       "zh": "在这种理想化想象里，如果火箭足够快，你就可以到相对于原来出发环境很遥远的未来。",
       "note": "sufficiently 指足以满足假设条件；并非现实火箭能力的承诺。",
@@ -1040,12 +755,12 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 244885,
-      "endMs": 248844,
-      "en": "Technically, this way you can witness the end of the universe or look at the final",
-      "zh": "照旁白把设想推到极端的说法，甚至可能见证宇宙走向终点，或者看到最后……",
-      "note": "technically 表对模型的推演；终点是否存在等前提另当别论。",
+      "id": 51,
+      "startMs": 245180,
+      "endMs": 250040,
+      "en": "Technically, this way you can witness the end of the universe or look at the final thing that will ever happen.",
+      "zh": "照旁白把设想推到极端的说法，甚至可能见证宇宙走向终点，或者看到最后……还会发生的事情。",
+      "note": "technically 表对模型的推演；终点是否存在等前提另当别论。 ever 强调所能想到的整个未来范围；这是影片中的极端假设。",
       "vocabs": [
         {
           "word": "witness the end of the universe",
@@ -1055,24 +770,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 248844,
-      "endMs": 250725,
-      "en": "thing that will ever happen.",
-      "zh": "还会发生的事情。",
-      "note": "ever 强调所能想到的整个未来范围；这是影片中的极端假设。",
-      "vocabs": [
-        {
-          "word": "will ever happen",
-          "meaning": "将来究竟还会发生",
-          "example": "No schedule can list everything that will ever happen."
-        }
-      ]
-    },
-    {
-      "id": 72,
-      "startMs": 250725,
-      "endMs": 253285,
+      "id": 52,
+      "startMs": 250560,
+      "endMs": 252220,
       "en": "We also made videos about that.",
       "zh": "这方面我们也曾做过视频。",
       "note": "also 补充另一项节目内容，把话题暂时收束。",
@@ -1085,9 +785,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 253285,
-      "endMs": 257084,
+      "id": 53,
+      "startMs": 252840,
+      "endMs": 256020,
       "en": "We should mention that there's another way to jump forward in time.",
       "zh": "还要提一句，前往未来还有另一种方式。",
       "note": "jump 是比方，指自己经历较短时长时别处经过更久，不是跳过自己的连续时间。",
@@ -1100,9 +800,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 257084,
-      "endMs": 261644,
+      "id": 54,
+      "startMs": 256800,
+      "endMs": 260960,
       "en": "Massive objects bend space-time, causing time to go slower near them.",
       "zh": "质量很大的物体会弯曲时空，使附近的时钟相对于较远处走得更慢。",
       "note": "bend 是几何比喻；在这个例子中需说明相对远处的钟速。",
@@ -1115,9 +815,9 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 261644,
-      "endMs": 263565,
+      "id": 55,
+      "startMs": 260960,
+      "endMs": 263160,
       "en": "On Earth, the effect is tiny.",
       "zh": "在地球上，这种效应很小。",
       "note": "tiny 修饰效应大小，不表示完全没有，也不表示精密仪器测不到。",
@@ -1130,9 +830,9 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 263565,
-      "endMs": 272405,
+      "id": 56,
+      "startMs": 263540,
+      "endMs": 272380,
       "en": "The gravity of our planet makes time pass 0.00000007% slower than in deep space, far",
       "zh": "按片中的粗略比较，相比远离强引力影响的深空，地球引力使这里的时间约慢 0.00000007%，",
       "note": "make 后接宾语 time 和动词原形 pass；数字依赖观测位置和所选参考情境。",
@@ -1145,9 +845,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 272405,
-      "endMs": 274365,
+      "id": 57,
+      "startMs": 272380,
+      "endMs": 273840,
       "en": "from any gravitational fields.",
       "zh": "也就是拿远离各处引力源的理想深空来比较。",
       "note": "far from 在这里是简化参照，不表示现实中能找到与所有天体引力完全隔绝的位置。",
@@ -1160,9 +860,9 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 274365,
-      "endMs": 277525,
+      "id": 58,
+      "startMs": 274420,
+      "endMs": 276940,
       "en": "Hardly useful for time travel, but it's a start.",
       "zh": "靠这点差异几乎做不了时间旅行，但至少有了个开头。",
       "note": "hardly 含近似否定，不是 hard「困难地」的替换。",
@@ -1175,12 +875,12 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 277525,
-      "endMs": 281764,
-      "en": "If you move into a really strong gravitational field, like around a black hole, the",
-      "zh": "要是到了引力很强的地方，比如黑洞周围，",
-      "note": "if 引出假设；后两条是 the closer …, the slower … 的比较结构。",
+      "id": 59,
+      "startMs": 277420,
+      "endMs": 283400,
+      "en": "If you move into a really strong gravitational field, like around a black hole, the closer you get to the event horizon,",
+      "zh": "要是到了引力很强的地方，比如黑洞周围，离事件视界越近，",
+      "note": "if 引出假设；后两条是 the closer …, the slower … 的比较结构。 事件视界是黑洞的边界；其内的信号无法传到远处的外界。",
       "vocabs": [
         {
           "word": "a really strong gravitational field",
@@ -1190,24 +890,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 281764,
-      "endMs": 283325,
-      "en": "closer you get to the event horizon,",
-      "zh": "离事件视界越近，",
-      "note": "事件视界是黑洞的边界；其内的信号无法传到远处的外界。",
-      "vocabs": [
-        {
-          "word": "event horizon",
-          "meaning": "事件视界",
-          "example": "The classroom animation labels the event horizon."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 283325,
-      "endMs": 288605,
+      "id": 60,
+      "startMs": 283620,
+      "endMs": 288420,
       "en": "the slower time passes for you. If we kidnap our twin again, they won't notice it at all.",
       "zh": "远处的观察者看来，你的时间就过得越慢。再把故事里的双胞胎带来一次，他本人却完全感觉不到。",
       "note": "at all 加强否定；it 指本地钟与远处时钟相比走得不一样。",
@@ -1220,9 +905,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 288605,
-      "endMs": 294045,
+      "id": 61,
+      "startMs": 288420,
+      "endMs": 294120,
       "en": "Their watch ticks as fast as it always does. But from the outside, they seem to almost stand still.",
       "zh": "他的表照常走。但从外面看，他仿佛几乎静止了。",
       "note": "as ... as 表同等比较；does 代替 ticks，强调本地测时仍正常。",
@@ -1235,9 +920,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 294684,
-      "endMs": 298605,
+      "id": 62,
+      "startMs": 294820,
+      "endMs": 298680,
       "en": "Only when the twin leaves the gravitational field and comes back to Earth do they realize",
       "zh": "只有当双胞胎离开这个引力场、回到地球时，他才发现",
       "note": "Only when 放在句首，主句用 do they realize 倒装来强调条件。",
@@ -1250,10 +935,10 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 298605,
-      "endMs": 304125,
-      "en": "they've time traveled. Okay, so you can time travel to the future by going fast or near a",
+      "id": 63,
+      "startMs": 298680,
+      "endMs": 304220,
+      "en": "they time traveled. Okay, so you can time travel to the future by going fast or near a",
       "zh": "自己像是穿越了时间。换句话说，高速运动，或停留在强引力天体附近，可以让你相对别人来到更远的未来，比如靠近",
       "note": "这里指时间膨胀造成的两地耗时差，而不是现实中已有任意穿越未来的设备。",
       "vocabs": [
@@ -1265,9 +950,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 304125,
-      "endMs": 309485,
+      "id": 64,
+      "startMs": 304220,
+      "endMs": 309560,
       "en": "black hole. But this is pretty lame and has literally only downsides except for people who",
       "zh": "黑洞。不过作者觉得这不怎么好玩：除了想",
       "note": "lame 在这里是口语评价，并非正式的物理术语。",
@@ -1280,9 +965,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 309485,
-      "endMs": 314684,
+      "id": 65,
+      "startMs": 309560,
+      "endMs": 314640,
       "en": "want to sort of teleport into the future. And it makes building a gigantic human space empire",
       "zh": "像瞬移一样到未来的人，这几乎只有坏处；还会让建立庞大星际文明的设想",
       "note": "teleport 属科幻类比；这里不是空间传送。",
@@ -1295,9 +980,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 314684,
-      "endMs": 319484,
+      "id": 66,
+      "startMs": 314640,
+      "endMs": 319240,
       "en": "super hard because even if we develop the technology to go really super fast between stars,",
       "zh": "难上加难，因为哪怕我们有了在恒星之间超高速航行的技术，",
       "note": "between 指航行的区间；super fast 不表示已能超越光速。",
@@ -1310,9 +995,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 319484,
-      "endMs": 323805,
+      "id": 67,
+      "startMs": 319620,
+      "endMs": 323780,
       "en": "going on a faraway journey will always mean leaving your home as you knew it forever.",
       "zh": "远行也意味着，熟悉的那个家可能再也回不去了。",
       "note": "as you knew it 描述家原来的状态；影片强调返回时家乡可能已经大变。",
@@ -1325,9 +1010,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 324364,
-      "endMs": 328364,
+      "id": 68,
+      "startMs": 324180,
+      "endMs": 328460,
       "en": "But now that we know all of this, there's actually a way we could use the rules of",
       "zh": "不过，知道了这些之后，影片要问：能不能借用宇宙的规则，设想一种",
       "note": "此处是思想实验的转场，并非宣布已找到可行装置。",
@@ -1340,9 +1025,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 328364,
-      "endMs": 334364,
+      "id": 69,
+      "startMs": 328460,
+      "endMs": 334440,
       "en": "our universe to travel backwards through time. The past is a faraway land. Let's go there.",
       "zh": "倒着穿越时间的方式？就把过去想成一片遥远的土地，去看看吧。",
       "note": "过去被比成可到达的空间，是虚构设问，不是已经实现的能力。",
@@ -1355,9 +1040,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 335325,
-      "endMs": 340444,
+      "id": 70,
+      "startMs": 335140,
+      "endMs": 340540,
       "en": "So you always move through space time at the speed of light. If you go fast through the space",
       "zh": "影片用一种直观比喻说：你以光速穿行于时空。如果你在空间维度",
       "note": "这是原片的教学图像，不能理解成有质量的物体在普通空间中已经以光速运动。",
@@ -1370,9 +1055,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 340444,
-      "endMs": 345885,
+      "id": 71,
+      "startMs": 340540,
+      "endMs": 345900,
       "en": "dimension, you slow down in the time dimension. And here we find an actual opening for backwards",
       "zh": "走得越快，在时间维度走得就越慢。影片接着用这个图像引出一种倒着",
       "note": "指比较不同运动状态的钟；自己的本地钟仍正常。",
@@ -1385,9 +1070,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 345885,
-      "endMs": 351005,
+      "id": 72,
+      "startMs": 345900,
+      "endMs": 350740,
       "en": "time travel. The theory of relativity, which may be the most solid scientific theory we know,",
       "zh": "穿越时间的可能。相对论可能是我们最牢固的科学理论之一。",
       "note": "solid 在此指有扎实证据或基础；may be 表作者评价。",
@@ -1400,12 +1085,12 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 351005,
-      "endMs": 355885,
-      "en": "does not forbid faster than light motion through space. If you move through the space",
-      "zh": "影片接下来讨论的是：如果数学描述中容许设想超光速运动，会怎样？",
-      "note": "不可据此推断有质量物体能加速越过光速，或已有能超光速传递的信息。",
+      "id": 73,
+      "startMs": 351340,
+      "endMs": 360100,
+      "en": "does not forbid faster than light motion through space. If you move through the space dimension faster than the speed of light, superluminal, you need to move through the",
+      "zh": "影片接下来讨论的是：如果数学描述中容许设想超光速运动，会怎样？假设某种东西能在空间中超过光速，也就是进行超光速运动，那么影片把它",
+      "note": "不可据此推断有质量物体能加速越过光速，或已有能超光速传递的信息。 superluminal 即超光速；前面的 if 是未经证实的假定。",
       "vocabs": [
         {
           "word": "faster than light motion",
@@ -1415,24 +1100,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 355885,
-      "endMs": 360044,
-      "en": "dimension faster than the speed of light, superluminal, you need to move through the",
-      "zh": "假设某种东西能在空间中超过光速，也就是进行超光速运动，那么影片把它",
-      "note": "superluminal 即超光速；前面的 if 是未经证实的假定。",
-      "vocabs": [
-        {
-          "word": "faster than the speed of light",
-          "meaning": "比光速更快",
-          "example": "The fictional signal is described as faster than the speed of light."
-        }
-      ]
-    },
-    {
-      "id": 96,
-      "startMs": 360124,
-      "endMs": 365325,
+      "id": 74,
+      "startMs": 360100,
+      "endMs": 365400,
       "en": "time dimension with negative speed. That means you go backwards through time relative to the",
       "zh": "在时间维度中的行为形容成「负速度」，也就是相对于",
       "note": "是片中形象化用语，不是说已测得某种物体时间在倒走。",
@@ -1445,9 +1115,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 365325,
-      "endMs": 370525,
+      "id": 75,
+      "startMs": 365400,
+      "endMs": 370520,
       "en": "rest of the universe into the past. Actually, scientists have been looking for superluminal",
       "zh": "某些参照系，事件顺序可能像是倒了过来。科学家确实讨论过某些假想的",
       "note": "rest of 表除此之外的其余部分；事件的时间顺序取决于所设参照系，不是全宇宙共有一只钟。",
@@ -1460,9 +1130,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 370525,
-      "endMs": 376445,
+      "id": 76,
+      "startMs": 370520,
+      "endMs": 376320,
       "en": "particles and given them a name, tachyons. They could exist and would have wild properties",
       "zh": "超光速粒子，叫作快子。它们如果存在，按设想会有很奇特的性质，",
       "note": "tachyon 单数；是假想粒子，不表示已发现或验证。",
@@ -1475,9 +1145,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 376445,
-      "endMs": 380684,
+      "id": 77,
+      "startMs": 376320,
+      "endMs": 380700,
       "en": "like getting faster when they lose energy and of course, traveling backwards in time.",
       "zh": "比如失去能量时反而变快，以及影片所设想的逆时间顺序运动。",
       "note": "是该假想模型的性质，不是已知粒子的常规行为或实验结论。",
@@ -1490,9 +1160,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 381725,
-      "endMs": 387245,
+      "id": 78,
+      "startMs": 381880,
+      "endMs": 387260,
       "en": "Finally, real time travel. Just like with photons, it isn't really possible to clearly",
       "zh": "「这下终于真能穿越了！」影片在开科幻式的玩笑。不过，像讨论光子一样，要清楚",
       "note": "用来举类比；不应理解为光子本身具有某个普通观察者可共用的静止视角。",
@@ -1505,9 +1175,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 387245,
-      "endMs": 392204,
+      "id": 79,
+      "startMs": 387260,
+      "endMs": 392260,
       "en": "define how time passes for tachyons themselves. It depends on how you move through space time",
       "zh": "定义快子自身的时间如何流逝，并不容易。在影片的设想里，这取决于观察者怎样在时空中运动，",
       "note": "how 引出要定义的量；快子是假想粒子，自身时间不是直接可测的说法。",
@@ -1520,9 +1190,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 392204,
-      "endMs": 397245,
+      "id": 80,
+      "startMs": 392260,
+      "endMs": 397200,
       "en": "relative to them. But now, for the first time, some observers could actually see tachyons literally",
       "zh": "也就是观察者与快子的相对运动。于是按这套设想，某些观察者看见的快子事件顺序，甚至可能像是",
       "note": "强调并非所有参照系里的观察者都得出相同的时间顺序。",
@@ -1535,9 +1205,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 397245,
-      "endMs": 401645,
+      "id": 81,
+      "startMs": 397200,
+      "endMs": 401660,
       "en": "traveling backwards in time, which means they could be used to directly interact with the",
       "zh": "倒了过来。影片借此设想，假如这种粒子能用来传讯，也许就能和",
       "note": "只是思想实验；未经证实能用超光速信号影响已发生的事。",
@@ -1550,9 +1220,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 401645,
-      "endMs": 407645,
+      "id": 82,
+      "startMs": 401660,
+      "endMs": 407760,
       "en": "past. In theory, you could use them to send messages to your past self and change all sorts",
       "zh": "过去互动。按这个假设，你可能给过去的自己发消息、改变种种",
       "note": "your past self 指故事里处于较早时刻的同一个人，不是已有的通讯对象。",
@@ -1565,9 +1235,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 407645,
-      "endMs": 412445,
+      "id": 83,
+      "startMs": 407760,
+      "endMs": 412320,
       "en": "of things that have already happened. Maybe with some tachyon powered sci-fi future tech,",
       "zh": "已经发生的事。比如借助某种由快子驱动的未来科幻技术，",
       "note": "that 修饰 things；这里靠虚构设定讨论因果悖论。",
@@ -1580,9 +1250,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 412445,
-      "endMs": 417565,
+      "id": 84,
+      "startMs": 412660,
+      "endMs": 417620,
       "en": "you could see a star die before it was born, meet your great grandparents, prevent your past",
       "zh": "在恒星诞生前先见证它的死亡，见到曾祖辈，或者阻止过去的",
       "note": "it 回指恒星；把死亡排在诞生前，故意表现科幻中的因果颠倒。",
@@ -1595,9 +1265,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 417565,
-      "endMs": 423165,
+      "id": 85,
+      "startMs": 417620,
+      "endMs": 422600,
       "en": "self from making that one dumb mistake, win the lottery or get eaten by dinosaurs,",
       "zh": "自己犯那个傻错；甚至还能中彩票，或遇上恐龙。",
       "note": "上条 prevent 与本条 from 合成 prevent someone from doing；dumb 是自嘲口语。",
@@ -1610,9 +1280,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 423165,
-      "endMs": 427644,
+      "id": 86,
+      "startMs": 423340,
+      "endMs": 427700,
       "en": "and create juicy time paradoxes that also kind of break the universe.",
       "zh": "然后制造各种耐人寻味的时间悖论，好像连宇宙的规则都要乱了。",
       "note": "paradox 指表面上或逻辑上相互冲突的情形；break the universe 是调侃。",
@@ -1625,12 +1295,12 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 429805,
-      "endMs": 437885,
-      "en": "Oh, what's that? Right. It seems there are things in our universe that are impossible to",
-      "zh": "咦，怎么了？对了，宇宙里有些东西似乎根本不能",
-      "note": "there are 引出存在判断；后面 that 从句说明是哪一类东西。",
+      "id": 87,
+      "startMs": 429560,
+      "endMs": 438260,
+      "en": "Oh, what's that? Right. Hmm. It seems there are things in our universe that are impossible to mix.",
+      "zh": "咦，怎么了？对了。嗯，宇宙里有些东西似乎根本不能混在一起。",
+      "note": "there are 引出存在判断；后面 that 从句说明是哪一类东西。 接上一条的 impossible to；这里是抽象的「不能兼容」，不是化学混合。",
       "vocabs": [
         {
           "word": "there are things",
@@ -1640,27 +1310,12 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 437885,
-      "endMs": 438325,
-      "en": "mix.",
-      "zh": "混在一起。",
-      "note": "接上一条的 impossible to；这里是抽象的「不能兼容」，不是化学混合。",
-      "vocabs": [
-        {
-          "word": "mix",
-          "meaning": "混合；兼容",
-          "example": "Those two styles don't mix very well."
-        }
-      ]
-    },
-    {
-      "id": 111,
-      "startMs": 438325,
-      "endMs": 443845,
-      "en": "Unfortunately, the theory of relativity specifically forbids anything that starts out traveling",
-      "zh": "遗憾的是，相对论明确指出，一个起初以",
-      "note": "start out 表初始状态，具体速度接下一条。",
+      "id": 88,
+      "startMs": 439160,
+      "endMs": 446480,
+      "en": "Unfortunately, the theory of relativity specifically forbids anything that starts out traveling slower than the speed of light to reach the speed of light.",
+      "zh": "遗憾的是，相对论明确指出，一个起初以低于光速运动的有质量物体，不能加速到光速。",
+      "note": "start out 表初始状态，具体速度接下一条。 这里讨论从低于光速加速的物体，不包括本来便以光速传播的光。",
       "vocabs": [
         {
           "word": "starts out traveling",
@@ -1670,27 +1325,12 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 443845,
-      "endMs": 447285,
-      "en": "slower than the speed of light to reach the speed of light.",
-      "zh": "低于光速运动的有质量物体，不能加速到光速。",
-      "note": "这里讨论从低于光速加速的物体，不包括本来便以光速传播的光。",
-      "vocabs": [
-        {
-          "word": "reach the speed of light",
-          "meaning": "达到光速",
-          "example": "In the story, the crew hopes to reach the speed of light."
-        }
-      ]
-    },
-    {
-      "id": 113,
-      "startMs": 447285,
-      "endMs": 451225,
-      "en": "Because moving faster through space requires energy, and the energy required to reach the",
-      "zh": "因为在空间里跑得更快需要能量，而要达到",
-      "note": "moving 开头的短语是 requires 的主语；原因延伸到下条。",
+      "id": 89,
+      "startMs": 446840,
+      "endMs": 453700,
+      "en": "Because moving faster through space requires energy, and the energy required to reach the speed of light is literally infinite.",
+      "zh": "因为在空间里跑得更快需要能量，而要达到光速，所需能量在理论上会趋于无穷。",
+      "note": "moving 开头的短语是 requires 的主语；原因延伸到下条。 literally 强调并非“非常大”的夸张，用来描写趋向光速时理论所需能量的极限。",
       "vocabs": [
         {
           "word": "moving faster through space",
@@ -1700,27 +1340,12 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 451225,
-      "endMs": 454765,
-      "en": "speed of light is literally infinite.",
-      "zh": "光速，所需能量在理论上会趋于无穷。",
-      "note": "literally 强调并非“非常大”的夸张，用来描写趋向光速时理论所需能量的极限。",
-      "vocabs": [
-        {
-          "word": "literally infinite",
-          "meaning": "严格说是无穷的",
-          "example": "The set of integers is literally infinite."
-        }
-      ]
-    },
-    {
-      "id": 115,
-      "startMs": 454765,
-      "endMs": 458004,
-      "en": "Even if you could gather all the energy of the universe, you couldn't accelerate a",
-      "zh": "就算能把全宇宙的能量都集中起来，你也无法把",
-      "note": "引出极端假设，主句仍然否定结果。",
+      "id": 90,
+      "startMs": 454260,
+      "endMs": 459520,
+      "en": "Even if you could gather all the energy of the universe, you couldn't accelerate a grain of sand to the speed of light.",
+      "zh": "就算能把全宇宙的能量都集中起来，你也无法把一粒沙子加速到光速。",
+      "note": "引出极端假设，主句仍然否定结果。 sand 是不可数名词；grain 用来数单独的一粒。",
       "vocabs": [
         {
           "word": "even if",
@@ -1730,24 +1355,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 458004,
-      "endMs": 460285,
-      "en": "grain of sand to the speed of light.",
-      "zh": "一粒沙子加速到光速。",
-      "note": "sand 是不可数名词；grain 用来数单独的一粒。",
-      "vocabs": [
-        {
-          "word": "grain of sand",
-          "meaning": "一粒沙子",
-          "example": "A grain of sand was stuck to the lens."
-        }
-      ]
-    },
-    {
-      "id": 117,
-      "startMs": 460285,
-      "endMs": 463684,
+      "id": 91,
+      "startMs": 459520,
+      "endMs": 462980,
       "en": "You can get as close as you like, but you can never reach it.",
       "zh": "你可以不断逼近，却始终达不到。",
       "note": "as … as 表程度；此处对照逼近和真正达到。",
@@ -1760,12 +1370,12 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 463684,
-      "endMs": 467925,
-      "en": "It is possible to move at the speed of light as photons do, but they always move",
-      "zh": "以光速运动并非不可能，光子就是例子；不过它们总是",
-      "note": "do 代替前面的 move at the speed of light；此处指真空中的光传播。",
+      "id": 92,
+      "startMs": 463600,
+      "endMs": 468720,
+      "en": "It is possible to move at the speed of light as photons do, but they always move at the speed of light.",
+      "zh": "以光速运动并非不可能，光子就是例子；不过它们总是以光速传播。",
+      "note": "do 代替前面的 move at the speed of light；此处指真空中的光传播。 at 后接速度；不是加速到这一速度的过程。",
       "vocabs": [
         {
           "word": "as photons do",
@@ -1775,24 +1385,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 467925,
-      "endMs": 469805,
-      "en": "at the speed of light.",
-      "zh": "以光速传播。",
-      "note": "at 后接速度；不是加速到这一速度的过程。",
-      "vocabs": [
-        {
-          "word": "at the speed of light",
-          "meaning": "以光速",
-          "example": "Light travels through a vacuum at the speed of light."
-        }
-      ]
-    },
-    {
-      "id": 120,
-      "startMs": 469805,
-      "endMs": 474205,
+      "id": 93,
+      "startMs": 469520,
+      "endMs": 473360,
       "en": "If you move superluminally, you will always move superluminally.",
       "zh": "而在这个假设里，如果某个东西以超光速运动，它就会始终以超光速运动。",
       "note": "superluminally 是对应 superluminal 的副词；说的是假设中的物体，不是观测结果。",
@@ -1805,9 +1400,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 474205,
-      "endMs": 478965,
+      "id": 94,
+      "startMs": 474000,
+      "endMs": 478260,
       "en": "And sadly, so far, we don't have the tiniest bit of evidence that tachyons exist.",
       "zh": "可惜，到现在我们也没有哪怕一点证据表明快子真的存在。",
       "note": "最高级加强否定；tachyons 是假设的超光速粒子。",
@@ -1820,9 +1415,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 478965,
-      "endMs": 482805,
+      "id": 95,
+      "startMs": 478860,
+      "endMs": 482060,
       "en": "While they work on paper, most scientists think they're not real.",
       "zh": "这种设想在纸面上可以写出来，但多数科学家并不认为它们真实存在。",
       "note": "理论表达可写出来，不表示这种粒子已获实验确认。",
@@ -1835,12 +1430,12 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 482805,
-      "endMs": 487205,
-      "en": "So for now, it seems that time travel into the past is strictly impossible, no",
-      "zh": "因此，就目前所知，向过去穿越似乎没有可行办法，",
-      "note": "for now 和 it seems 限定结论：没有已知可行方法，不是对未知理论的最终裁决。",
+      "id": 96,
+      "startMs": 482480,
+      "endMs": 488320,
+      "en": "So for now, it seems that time travel into the past is strictly impossible, no matter how hard we try.",
+      "zh": "因此，就目前所知，向过去穿越似乎没有可行办法，不管我们怎么努力。",
+      "note": "for now 和 it seems 限定结论：没有已知可行方法，不是对未知理论的最终裁决。 与上条末尾的 no 连成 no matter how，表示程度再高也不改变主句。",
       "vocabs": [
         {
           "word": "time travel into the past",
@@ -1850,27 +1445,12 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 487205,
-      "endMs": 489124,
-      "en": "matter how hard we try.",
-      "zh": "不管我们怎么努力。",
-      "note": "与上条末尾的 no 连成 no matter how，表示程度再高也不改变主句。",
-      "vocabs": [
-        {
-          "word": "matter how hard we try",
-          "meaning": "不论我们多努力",
-          "example": "No matter how hard we try, the missing page may never turn up."
-        }
-      ]
-    },
-    {
-      "id": 125,
-      "startMs": 489124,
-      "endMs": 493245,
-      "en": "The past is a faraway land, and while we can look at it in pictures and movies",
-      "zh": "过去像是一片遥远的土地。我们还能从照片、电影",
-      "note": "faraway 常作前置形容词；土地是时间距离的比喻。",
+      "id": 97,
+      "startMs": 488320,
+      "endMs": 495300,
+      "en": "The past is a faraway land, and while we can look at it in pictures and movies and our memories, it's locked away.",
+      "zh": "过去像是一片遥远的土地。我们还能从照片、电影和记忆里看见它，但它已被封存。",
+      "note": "faraway 常作前置形容词；土地是时间距离的比喻。 locked away 在此是比喻：能看到记录，不意味着能回到现场。",
       "vocabs": [
         {
           "word": "a faraway land",
@@ -1880,24 +1460,9 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 493245,
-      "endMs": 496124,
-      "en": "and our memories, it's locked away.",
-      "zh": "和记忆里看见它，但它已被封存。",
-      "note": "locked away 在此是比喻：能看到记录，不意味着能回到现场。",
-      "vocabs": [
-        {
-          "word": "it's locked away",
-          "meaning": "它被锁起来；被封存了",
-          "example": "The original manuscript is safe; it's locked away in the archive."
-        }
-      ]
-    },
-    {
-      "id": 127,
-      "startMs": 496125,
-      "endMs": 498805,
+      "id": 98,
+      "startMs": 496020,
+      "endMs": 497620,
       "en": "Forever outside of our reach.",
       "zh": "永远不在我们触手可及的范围内。",
       "note": "reach 可指物理触及，也可比喻无法重新抵达的时间。",
@@ -1910,9 +1475,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 498805,
-      "endMs": 503005,
+      "id": 99,
+      "startMs": 498640,
+      "endMs": 502460,
       "en": "While this is sad, it leaves you with the most important time there is.",
       "zh": "虽然这有些伤感，却也留给我们最重要的时间。",
       "note": "with 引出还在手中、仍可把握的东西；it 回指前面谈到的限制。",
@@ -1925,9 +1490,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 503005,
-      "endMs": 504005,
+      "id": 100,
+      "startMs": 502820,
+      "endMs": 503360,
       "en": "Right now.",
       "zh": "就是此刻。",
       "note": "right 加强时间的即时性；短句突出上文的总结。",
@@ -1940,9 +1505,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 504005,
-      "endMs": 508805,
+      "id": 101,
+      "startMs": 503800,
+      "endMs": 508360,
       "en": "The moment where you actually exist, and a future that's yours to forge.",
       "zh": "这是你真实存在的时刻，未来还等着你亲手塑造。",
       "note": "forge 原指锻造，用来比喻主动塑造；是鼓励性表达。",
@@ -1955,9 +1520,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 508805,
-      "endMs": 513085,
+      "id": 102,
+      "startMs": 508740,
+      "endMs": 511180,
       "en": "If you want, you could even time travel to it.",
       "zh": "要是愿意，你甚至可以把通往未来想象成一次时间旅行。",
       "note": "it 指未来；这里承接前文未来方向的讨论，不表示有可用机器。",
@@ -1970,9 +1535,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 515085,
-      "endMs": 520285,
+      "id": 103,
+      "startMs": 514940,
+      "endMs": 519680,
       "en": "Luckily, shaping the future is much easier than trying to change the past.",
       "zh": "幸运的是，塑造未来比想办法改变过去容易得多。",
       "note": "动名词短语作主语；与试图改变过去形成对比，同时过渡到赞助段。",
@@ -1985,12 +1550,12 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 520285,
-      "endMs": 523805,
-      "en": "With the right knowledge and problem-solving skills, you'll be ready for whatever",
-      "zh": "有了合适的知识和解决问题的能力，你就能更好地准备应对",
-      "note": "right 在此表示适用或切合需求，不是正确答案的反义对照。",
+      "id": 104,
+      "startMs": 520260,
+      "endMs": 528040,
+      "en": "With the right knowledge and problem-solving skills, you'll be ready for whatever obstacles or opportunities lie ahead, which is where our friends at Brilliant come in.",
+      "zh": "有了合适的知识和解决问题的能力，你就能更好地准备应对前方的阻碍或机遇。这就引出了原片的赞助商 Brilliant。",
+      "note": "right 在此表示适用或切合需求，不是正确答案的反义对照。 lie 在这里表示存在或位于，常比喻将来可能发生。",
       "vocabs": [
         {
           "word": "the right knowledge",
@@ -2000,27 +1565,12 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 523845,
-      "endMs": 528725,
-      "en": "obstacles or opportunities lie ahead, which is where our friends at Brilliant come in.",
-      "zh": "前方的阻碍或机遇。这就引出了原片的赞助商 Brilliant。",
-      "note": "lie 在这里表示存在或位于，常比喻将来可能发生。",
-      "vocabs": [
-        {
-          "word": "lie ahead",
-          "meaning": "在前方等待着",
-          "example": "Several choices still lie ahead."
-        }
-      ]
-    },
-    {
-      "id": 135,
-      "startMs": 528725,
-      "endMs": 531965,
-      "en": "Brilliant will make you a better thinker and problem solver with thousands of",
-      "zh": "原片称，Brilliant 提供数千节课程，能让你更善于思考和解决问题。",
-      "note": "better 修饰两类能力；这是原片广告对学习效果的表述。",
+      "id": 105,
+      "startMs": 528520,
+      "endMs": 535820,
+      "en": "Brilliant will make you a better thinker and problem solver with thousands of interactive, bite-sized lessons on just about anything you may be curious about,",
+      "zh": "原片称，Brilliant 提供数千节课程，能让你更善于思考和解决问题。这些互动课程短小精悍，几乎涵盖你可能好奇的任何内容，",
+      "note": "better 修饰两类能力；这是原片广告对学习效果的表述。 bite-sized 本指一口大小；课程范围是原片宣传口径。",
       "vocabs": [
         {
           "word": "a better thinker and problem solver",
@@ -2030,24 +1580,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 531965,
-      "endMs": 536085,
-      "en": "interactive, bite-sized lessons on just about anything you may be curious about,",
-      "zh": "这些互动课程短小精悍，几乎涵盖你可能好奇的任何内容，",
-      "note": "bite-sized 本指一口大小；课程范围是原片宣传口径。",
-      "vocabs": [
-        {
-          "word": "interactive, bite-sized lessons",
-          "meaning": "短小的互动课程",
-          "example": "The museum designed interactive, bite-sized lessons for visitors."
-        }
-      ]
-    },
-    {
-      "id": 137,
-      "startMs": 536085,
-      "endMs": 539885,
+      "id": 106,
+      "startMs": 536140,
+      "endMs": 539300,
       "en": "from physics and maths to technology, data analysis and beyond.",
       "zh": "从物理和数学，到科技、数据分析等等。",
       "note": "用于列举后说明范围并未说完。",
@@ -2060,9 +1595,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 539885,
-      "endMs": 542484,
+      "id": 107,
+      "startMs": 539800,
+      "endMs": 542220,
       "en": "You can build real knowledge in just minutes a day.",
       "zh": "按原片广告，每天花几分钟，就能逐步学到扎实的知识。",
       "note": "just 强调时长不多；成效和用时是广告说法，不是保证。",
@@ -2075,9 +1610,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 542484,
-      "endMs": 545925,
+      "id": 108,
+      "startMs": 542580,
+      "endMs": 545380,
       "en": "A terrific use of your precious present moments.",
       "zh": "原片把这称作利用当下宝贵时光的好办法。",
       "note": "precious 强调珍贵；present 在这里是眼下，不是礼物。",
@@ -2090,9 +1625,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 545925,
-      "endMs": 550525,
+      "id": 109,
+      "startMs": 545940,
+      "endMs": 549900,
       "en": "On Brilliant, you'll learn through discovery by trying things yourself.",
       "zh": "广告称，在 Brilliant 上，可以通过自己动手探索来学习。",
       "note": "by 给出方法，yourself 强调亲自参与；此处复述口播。",
@@ -2105,12 +1640,12 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 550565,
-      "endMs": 554124,
-      "en": "Their course on scientific thinking, for example, gets you hands-on with",
-      "zh": "比如广告所说的科学思维课，会让你亲手探索",
-      "note": "hands-on 表实际参与，而不只是听讲；with 的对象在下条。",
+      "id": 110,
+      "startMs": 550600,
+      "endMs": 556420,
+      "en": "Their course on scientific thinking, for example, gets you hands-on with fascinating questions like the ones in this video.",
+      "zh": "比如广告所说的科学思维课，会让你亲手探索和这支视频里类似的有趣问题。",
+      "note": "hands-on 表实际参与，而不只是听讲；with 的对象在下条。 fascinating 比 interesting 语气更强；是原片对课程体验的描述。",
       "vocabs": [
         {
           "word": "gets you hands-on",
@@ -2120,27 +1655,12 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 554124,
-      "endMs": 556925,
-      "en": "fascinating questions like the ones in this video.",
-      "zh": "和这支视频里类似的有趣问题。",
-      "note": "fascinating 比 interesting 语气更强；是原片对课程体验的描述。",
-      "vocabs": [
-        {
-          "word": "fascinating questions",
-          "meaning": "引人入胜的问题",
-          "example": "The letters raise fascinating questions about the journey."
-        }
-      ]
-    },
-    {
-      "id": 143,
-      "startMs": 556925,
-      "endMs": 560605,
-      "en": "And since each course is like an immersive workshop, you'll gain knowledge",
-      "zh": "它还把每节课比作沉浸式工作坊，让你能够掌握",
-      "note": "immersive 强调投入感；is like 提示这是课程设计上的类比。",
+      "id": 111,
+      "startMs": 556980,
+      "endMs": 565840,
+      "en": "And since each course is like an immersive workshop, you'll gain knowledge of key concepts while building your intuition, helping you learn to think like a scientist.",
+      "zh": "它还把每节课比作沉浸式工作坊，让你能够掌握关键概念，同时培养直觉，学着像科学家那样思考。",
+      "note": "immersive 强调投入感；is like 提示这是课程设计上的类比。 build 比喻逐渐积累判断力；与 gain knowledge 并列，属于广告描述。 承接上条的 think；这里指推理方式，不是说上完课就取得专业资质。",
       "vocabs": [
         {
           "word": "an immersive workshop",
@@ -2150,42 +1670,12 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 560605,
-      "endMs": 565005,
-      "en": "of key concepts while building your intuition, helping you learn to think",
-      "zh": "关键概念，同时培养直觉，学着像",
-      "note": "build 比喻逐渐积累判断力；与 gain knowledge 并列，属于广告描述。",
-      "vocabs": [
-        {
-          "word": "building your intuition",
-          "meaning": "培养直觉",
-          "example": "Comparing examples helps with building your intuition."
-        }
-      ]
-    },
-    {
-      "id": 145,
-      "startMs": 565005,
-      "endMs": 566245,
-      "en": "like a scientist.",
-      "zh": "科学家那样思考。",
-      "note": "承接上条的 think；这里指推理方式，不是说上完课就取得专业资质。",
-      "vocabs": [
-        {
-          "word": "like a scientist",
-          "meaning": "像科学家一样",
-          "example": "The teacher asked us to test the idea like a scientist."
-        }
-      ]
-    },
-    {
-      "id": 146,
-      "startMs": 566245,
-      "endMs": 569845,
-      "en": "Kurzgesagt has also partnered with Brilliant to create a series of lessons",
-      "zh": "原片还提到，Kurzgesagt 和 Brilliant 合作推出了一系列课程，",
-      "note": "现在完成时是片中对当时合作的介绍，不意味着合作现状已经核实。",
+      "id": 112,
+      "startMs": 566260,
+      "endMs": 572080,
+      "en": "Kurzgesagt has also partnered with Brilliant to create a series of lessons to take your scientific knowledge to the next level.",
+      "zh": "原片还提到，Kurzgesagt 和 Brilliant 合作推出了一系列课程，帮助你把科学知识提升到一个新的层次。",
+      "note": "现在完成时是片中对当时合作的介绍，不意味着合作现状已经核实。 level 比喻水平；是赞助口播声称的目标，不是效果保证。",
       "vocabs": [
         {
           "word": "has also partnered with",
@@ -2195,27 +1685,12 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 569845,
-      "endMs": 572764,
-      "en": "to take your scientific knowledge to the next level.",
-      "zh": "帮助你把科学知识提升到一个新的层次。",
-      "note": "level 比喻水平；是赞助口播声称的目标，不是效果保证。",
-      "vocabs": [
-        {
-          "word": "to the next level",
-          "meaning": "提升到下一个层次",
-          "example": "The new rehearsal space helped take the performance to the next level."
-        }
-      ]
-    },
-    {
-      "id": 148,
-      "startMs": 572764,
-      "endMs": 575845,
-      "en": "Each one is like a one-on-one version of a Kurzgesagt video,",
-      "zh": "按片中的说法，每节课就像一支一对一讲给你听的 Kurzgesagt 视频，",
-      "note": "one-on-one 表一对一；like 在此说明是体验类比，不一定有真人一对一教学。",
+      "id": 113,
+      "startMs": 572760,
+      "endMs": 578840,
+      "en": "Each one is like a one-on-one version of a Kurzgesagt video, letting you further explore the topics of popular videos like rabies,",
+      "zh": "按片中的说法，每节课就像一支一对一讲给你听的 Kurzgesagt 视频，让你进一步探索热门视频里的主题，比如狂犬病、",
+      "note": "one-on-one 表一对一；like 在此说明是体验类比，不一定有真人一对一教学。 further 作副词表示在已有学习上继续深入；狂犬病这里只是主题名称。",
       "vocabs": [
         {
           "word": "a one-on-one version",
@@ -2225,24 +1700,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 575845,
-      "endMs": 579125,
-      "en": "letting you further explore the topics of popular videos like rabies,",
-      "zh": "让你进一步探索热门视频里的主题，比如狂犬病、",
-      "note": "further 作副词表示在已有学习上继续深入；狂犬病这里只是主题名称。",
-      "vocabs": [
-        {
-          "word": "further explore",
-          "meaning": "进一步探究",
-          "example": "The workshop gives students time to further explore the question."
-        }
-      ]
-    },
-    {
-      "id": 150,
-      "startMs": 579125,
-      "endMs": 582805,
+      "id": 114,
+      "startMs": 579160,
+      "endMs": 582240,
       "en": "mammalian metabolism, or climate science and supernovae.",
       "zh": "哺乳动物的代谢，或气候科学和超新星。",
       "note": "mammalian 是 mammal 的形容词，metabolism 指体内物质与能量转化。",
@@ -2255,12 +1715,12 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 582805,
-      "endMs": 586285,
-      "en": "And you can get started whenever, wherever, right from whatever device",
-      "zh": "原片还称，你可以随时随地，从你想用的",
-      "note": "两个词并列，表示不限定时间和地点；这里是当期产品介绍。",
+      "id": 115,
+      "startMs": 582380,
+      "endMs": 586700,
+      "en": "And you can get started whenever, wherever, right from whatever device you'd like.",
+      "zh": "原片还称，你可以随时随地，从你想用的设备开始。",
+      "note": "两个词并列，表示不限定时间和地点；这里是当期产品介绍。 you'd 是 you would；承接上条 whatever device，表示自由选择。",
       "vocabs": [
         {
           "word": "whenever, wherever",
@@ -2270,27 +1730,12 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 586285,
-      "endMs": 587365,
-      "en": "you'd like.",
-      "zh": "设备开始。",
-      "note": "you'd 是 you would；承接上条 whatever device，表示自由选择。",
-      "vocabs": [
-        {
-          "word": "you'd like",
-          "meaning": "你想要的；你喜欢的",
-          "example": "You can sit wherever you'd like."
-        }
-      ]
-    },
-    {
-      "id": 153,
-      "startMs": 587365,
-      "endMs": 590445,
-      "en": "To get hands-on with Kurzgesagt lessons and explore everything Brilliant",
-      "zh": "为了体验 Kurzgesagt 的动手课程，并了解 Brilliant",
-      "note": "hands-on 强调参与实际内容；此处仅转述活动介绍。",
+      "id": 116,
+      "startMs": 587320,
+      "endMs": 593840,
+      "en": "To get hands-on with Kurzgesagt lessons and explore everything Brilliant has to offer, from AI and programming to maths, science and beyond,",
+      "zh": "为了体验 Kurzgesagt 的动手课程，并了解 Brilliant当时提供的 AI、编程、数学、科学等内容，",
+      "note": "hands-on 强调参与实际内容；此处仅转述活动介绍。 与上一条 everything 连读；这是原片服务范围的陈述。",
       "vocabs": [
         {
           "word": "get hands-on with",
@@ -2300,24 +1745,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 590445,
-      "endMs": 594125,
-      "en": "has to offer, from AI and programming to maths, science and beyond,",
-      "zh": "当时提供的 AI、编程、数学、科学等内容，",
-      "note": "与上一条 everything 连读；这是原片服务范围的陈述。",
-      "vocabs": [
-        {
-          "word": "has to offer",
-          "meaning": "能够提供的内容",
-          "example": "We spent a day seeing what the town has to offer."
-        }
-      ]
-    },
-    {
-      "id": 155,
-      "startMs": 594125,
-      "endMs": 598965,
+      "id": 117,
+      "startMs": 594180,
+      "endMs": 598300,
       "en": "start your free 30-day trial by signing up at brilliant.org slash nutshell.",
       "zh": "原片介绍了通过当时的活动页面注册 30 天免费试用的方式。",
       "note": "30-day 是复合定语，day 用单数；这是 2024 年的历史口播，不确认现状。",
@@ -2330,9 +1760,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 598965,
-      "endMs": 601485,
+      "id": 118,
+      "startMs": 598800,
+      "endMs": 601180,
       "en": "There's even an extra perk for Kurzgesagt viewers.",
       "zh": "他们还为 Kurzgesagt 的观众宣传了一项额外优惠。",
       "note": "perk 是口语，指附带优惠或好处；这里只是原片当时的说法。",
@@ -2345,12 +1775,12 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 601485,
-      "endMs": 605125,
-      "en": "Anyone signing up through our link will get 20% off an annual membership",
-      "zh": "按当时的广告，通过他们的链接注册的人，在试用结束后续订年度会员，",
-      "note": "off 表从原价中减掉；时点在下条，这里不核验新活动或提供入口。",
+      "id": 119,
+      "startMs": 601500,
+      "endMs": 606160,
+      "en": "Anyone signing up through our link will get 20% off an annual membership once their trial ends.",
+      "zh": "按当时的广告，通过他们的链接注册的人，在试用结束后续订年度会员，就能享八折。",
+      "note": "off 表从原价中减掉；时点在下条，这里不核验新活动或提供入口。 once 作连词引出条件发生的时间；这里是 2024 年的历史优惠条款。",
       "vocabs": [
         {
           "word": "20% off",
@@ -2360,27 +1790,12 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 605125,
-      "endMs": 606834,
-      "en": "once their trial ends.",
-      "zh": "就能享八折。",
-      "note": "once 作连词引出条件发生的时间；这里是 2024 年的历史优惠条款。",
-      "vocabs": [
-        {
-          "word": "once their trial ends",
-          "meaning": "一旦试用期结束",
-          "example": "The pilot users can share their feedback once their trial ends."
-        }
-      ]
-    },
-    {
-      "id": 159,
-      "startMs": 606834,
-      "endMs": 611713,
-      "en": "We found a way to evade the laws of the universe and go on a truly breathtaking time travel",
-      "zh": "我们找到了一个绕过宇宙法则的办法，可以来一场真正精彩的时间旅行",
-      "note": "这是片尾通向时间线海报宣传的玩笑，不是有了真的时间机器。",
+      "id": 120,
+      "startMs": 606660,
+      "endMs": 612140,
+      "en": "We found a way to evade the laws of the universe and go on a truly breathtaking time travel adventure.",
+      "zh": "我们找到了一个绕过宇宙法则的办法，可以来一场真正精彩的时间旅行大冒险。",
+      "note": "这是片尾通向时间线海报宣传的玩笑，不是有了真的时间机器。 它和上句的 time travel 合成 time travel adventure，是一个完整的名词短语。",
       "vocabs": [
         {
           "word": "evade the laws of the universe",
@@ -2390,24 +1805,9 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 611713,
-      "endMs": 612713,
-      "en": "adventure.",
-      "zh": "大冒险。",
-      "note": "它和上句的 time travel 合成 time travel adventure，是一个完整的名词短语。",
-      "vocabs": [
-        {
-          "word": "adventure",
-          "meaning": "冒险；一段不寻常的经历",
-          "example": "The book turns a simple walk into an adventure."
-        }
-      ]
-    },
-    {
-      "id": 161,
-      "startMs": 612713,
-      "endMs": 613713,
+      "id": 121,
+      "startMs": 612520,
+      "endMs": 613220,
       "en": "Are you ready?",
       "zh": "准备好了吗？",
       "note": "这是转场对白，用问题把观众带入接下来的画面。",
@@ -2420,9 +1820,9 @@
       ]
     },
     {
-      "id": 162,
-      "startMs": 613713,
-      "endMs": 616394,
+      "id": 122,
+      "startMs": 614200,
+      "endMs": 615160,
       "en": "Well, too bad.",
       "zh": "哎呀，没准备好也来不及了。",
       "note": "这里的 too bad 是开玩笑地说“那也得开始”，不是在批评观众。",
@@ -2435,9 +1835,9 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 616394,
-      "endMs": 617874,
+      "id": 123,
+      "startMs": 616200,
+      "endMs": 616900,
       "en": "Here we go!",
       "zh": "我们出发！",
       "note": "开始行动或活动时常说 Here we go，不需要真的去某个地方。",
@@ -2450,9 +1850,9 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 617874,
-      "endMs": 621513,
+      "id": 124,
+      "startMs": 618560,
+      "endMs": 620500,
       "en": "Look, it's the human era.",
       "zh": "看，这是人类纪元。",
       "note": "这是片中时间线采用的表达，不是所有学科共用的年代划分。",
@@ -2465,9 +1865,9 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 621513,
-      "endMs": 626074,
+      "id": 125,
+      "startMs": 621740,
+      "endMs": 625020,
       "en": "12,000 years of human innovation brought to life.",
       "zh": "一万两千年的人类创新，就这样跃然眼前。",
       "note": "bring to life 在这里指用图像把过去呈现得鲜活。",
@@ -2480,9 +1880,9 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 626074,
-      "endMs": 631353,
+      "id": 126,
+      "startMs": 626020,
+      "endMs": 630440,
       "en": "Absolutely incredible how our ancestors laid the foundation for the life we lead today.",
       "zh": "祖先如何为我们今天的生活打下基础，实在令人惊叹。",
       "note": "lay the foundation 原指打地基，这里形容早期创新为后来的变化创造条件。",
@@ -2495,9 +1895,9 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 631353,
-      "endMs": 634634,
+      "id": 127,
+      "startMs": 630780,
+      "endMs": 634120,
       "en": "Let's go back even further and take a look at the timeline of life.",
       "zh": "再往更早的时候走，看看生命的时间线。",
       "note": "even 强调比刚看的时期还早；这里不是实际穿越。",
@@ -2510,9 +1910,9 @@
       ]
     },
     {
-      "id": 168,
-      "startMs": 634634,
-      "endMs": 638553,
+      "id": 128,
+      "startMs": 634780,
+      "endMs": 637080,
       "en": "Wow, humans are only a tiny blip at this scale.",
       "zh": "哇，在这个尺度上，人类只是一闪而过的小点。",
       "note": "blip 原指屏幕上短暂的信号点，可比喻很短的一段时间。",
@@ -2525,9 +1925,9 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 638553,
-      "endMs": 640513,
+      "id": 129,
+      "startMs": 638280,
+      "endMs": 639760,
       "en": "Mammals haven't been around for long either.",
       "zh": "哺乳动物出现的时间也不算长。",
       "note": "around 在 be around 里是“存在”，不表示“在附近”。",
@@ -2540,9 +1940,9 @@
       ]
     },
     {
-      "id": 170,
-      "startMs": 640513,
-      "endMs": 643233,
+      "id": 130,
+      "startMs": 640340,
+      "endMs": 641760,
       "en": "Here's the age of the dinosaurs.",
       "zh": "这里是恐龙时代。",
       "note": "age 在这里指时期，不是某个个体的年龄。",
@@ -2555,9 +1955,9 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 643233,
-      "endMs": 647233,
+      "id": 131,
+      "startMs": 643180,
+      "endMs": 646340,
       "en": "And going further back, we can see where it all began.",
       "zh": "再往前追溯，就能看到故事始于何处。",
       "note": "where 可以是时间线或故事中的起点，不一定是实际地址。",
@@ -2570,12 +1970,12 @@
       ]
     },
     {
-      "id": 172,
-      "startMs": 647233,
-      "endMs": 651654,
-      "en": "You can now go on your very own time travel adventure with our timeline of human history",
-      "zh": "用原片推出的《人类历史时间线》，你也能来一场只属于自己的时间旅行，",
-      "note": "very 强化 own；这一句继续到下一条，接着列出第二张海报。",
+      "id": 132,
+      "startMs": 647060,
+      "endMs": 653620,
+      "en": "You can now go on your very own time travel adventure with our timeline of human history and timeline of complex life posters.",
+      "zh": "用原片推出的《人类历史时间线》，你也能来一场只属于自己的时间旅行，还有一张是《复杂生命时间线》海报。",
+      "note": "very 强化 own；这一句继续到下一条，接着列出第二张海报。 timeline 指按时间先后安排事件的图；complex life 是标题中的术语。",
       "vocabs": [
         {
           "word": "your very own",
@@ -2585,24 +1985,9 @@
       ]
     },
     {
-      "id": 173,
-      "startMs": 651654,
-      "endMs": 654474,
-      "en": "and timeline of complex life posters.",
-      "zh": "还有一张是《复杂生命时间线》海报。",
-      "note": "timeline 指按时间先后安排事件的图；complex life 是标题中的术语。",
-      "vocabs": [
-        {
-          "word": "timeline of complex life",
-          "meaning": "复杂生命时间线",
-          "example": "The museum painted a timeline of complex life along the wall."
-        }
-      ]
-    },
-    {
-      "id": 174,
-      "startMs": 654474,
-      "endMs": 658474,
+      "id": 133,
+      "startMs": 654140,
+      "endMs": 657300,
       "en": "They're expert approved and designed with great love and care.",
       "zh": "原片称，这些海报经过专家认可，也经过用心设计。",
       "note": "在名词前充当形容词时可加连字符；这是原片对自家产品的说明。",
@@ -2615,47 +2000,17 @@
       ]
     },
     {
-      "id": 175,
-      "startMs": 658474,
-      "endMs": 662633,
-      "en": "Get them both to get the full time travel effect and to support everything we do",
-      "zh": "原片广告推荐把两张一起看，体验完整的“时间穿越”，也能支持我们",
-      "note": "两个 to 短语并列说明广告中的两个目的；不是穿越真的发生。",
+      "id": 134,
+      "startMs": 658260,
+      "endMs": 663320,
+      "en": "Get them both to get the full time travel effect and to support everything we do on this channel.",
+      "zh": "原片广告推荐把两张一起看，体验完整的“时间穿越”，也能支持我们在这个频道做的内容。",
+      "note": "两个 to 短语并列说明广告中的两个目的；不是穿越真的发生。 承接上一句 everything we do，限定所说的创作范围。",
       "vocabs": [
         {
           "word": "to support everything we do",
           "meaning": "支持我们做的一切",
           "example": "The fundraiser was created to support everything we do at the center."
-        }
-      ]
-    },
-    {
-      "id": 176,
-      "startMs": 662633,
-      "endMs": 663394,
-      "en": "on this channel.",
-      "zh": "在这个频道做的内容。",
-      "note": "承接上一句 everything we do，限定所说的创作范围。",
-      "vocabs": [
-        {
-          "word": "on this channel",
-          "meaning": "在这个频道里",
-          "example": "New tutorials are posted on this channel every week."
-        }
-      ]
-    },
-    {
-      "id": 177,
-      "startMs": 664634,
-      "endMs": 666634,
-      "en": "Quack.",
-      "zh": "嘎。",
-      "note": "这里是鸭类角色的拟声结尾，不是用于形容冒牌医生的 quack。",
-      "vocabs": [
-        {
-          "word": "Quack",
-          "meaning": "嘎；鸭子的叫声",
-          "example": "The duck answered with a loud quack."
         }
       ]
     }
