@@ -6,8 +6,8 @@
   "cues": [
     {
       "id": 1,
-      "startMs": 0,
-      "endMs": 8000,
+      "startMs": 780,
+      "endMs": 7260,
       "en": "A ruthless murder was committed. Someone killed the dinosaurs and we have the murderer.",
       "zh": "一桩「冷酷谋杀案」发生了：恐龙被害，而我们找到了「凶手」。",
       "note": "借真实犯罪节目开场；整段讲自然灭绝，并非人类暴力案件。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 8000,
-      "endMs": 14000,
+      "startMs": 8080,
+      "endMs": 13700,
       "en": "Witnesses say that an Everest-sized asteroid hit Earth, devastated the planet and caused a mass extinction.",
       "zh": "据这些「证人」说，一颗珠峰大小的小行星撞上地球，带来遍及全球的破坏，并引发一次大灭绝。",
       "note": "Everest-sized 用珠峰比量级；witnesses 拟指地质证据，不是现场目击者。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 14000,
-      "endMs": 21000,
+      "startMs": 14360,
+      "endMs": 20040,
       "en": "A simple, fascinating and convincing explanation. Or is it?",
       "zh": "一个简单、有意思、又令人信服的解释。真是这样吗？",
       "note": "省略与上一句重复的内容；短促反问为重新审视证据留出空间。",
@@ -51,8 +51,8 @@
     },
     {
       "id": 4,
-      "startMs": 21000,
-      "endMs": 27000,
+      "startMs": 21040,
+      "endMs": 26760,
       "en": "In the last few years, new evidence has reinvigorated an older theory pointing at a second suspect.",
       "zh": "在影片制作前的几年，新证据让一个较早的理论重新受到关注，它指向第二个「嫌疑对象」。",
       "note": "reinvigorate 表重新注入活力；新证据促使讨论，不等于已证实替代解释。",
@@ -66,8 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 27000,
-      "endMs": 34000,
+      "startMs": 26760,
+      "endMs": 33880,
       "en": "A very slow and liquid asteroid, 1,000 times bigger, hitting Earth on the opposite side of the planet.",
       "zh": "这是个慢得多的、液态的「小行星」，规模按影片的比法大一千倍，还从地球另一侧「撞来」。",
       "note": "这是把后文的大规模火山活动拟作另一场撞击，不是真有第二颗液态小行星；倍数是叙事对比。",
@@ -81,8 +81,8 @@
     },
     {
       "id": 6,
-      "startMs": 34000,
-      "endMs": 42000,
+      "startMs": 34780,
+      "endMs": 42300,
       "en": "Like the True Crime Channel we are, let's look at the new evidence and tell a different story that could change everything we thought we knew.",
       "zh": "既然今天客串真实犯罪频道，就来看看新证据，讲讲另一个可能改写旧认识的故事。",
       "note": "这里将证据的不同解读比作故事；could 表可能，不是断言先前解释尽数推翻。",
@@ -96,8 +96,23 @@
     },
     {
       "id": 7,
-      "startMs": 47000,
-      "endMs": 51000,
+      "startMs": 43460,
+      "endMs": 45520,
+      "en": "The Last Days of a Kingdom.",
+      "zh": "一个王国的最后时光。",
+      "note": "章节标题；kingdom 隐喻恐龙长期占据陆地生态系统的时代。",
+      "vocabs": [
+        {
+          "word": "the last days of",
+          "meaning": "……的最后时光",
+          "example": "The diary describes the last days of the old city."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "startMs": 46660,
+      "endMs": 50540,
       "en": "66 million years ago, Earth was barely recognizable.",
       "zh": "六千六百万年前的地球，和今天大不一样，几乎认不出来。",
       "note": "barely 接近「几乎不」；所比的是地表及生态景象，并非行星换了一个。",
@@ -110,9 +125,9 @@
       ]
     },
     {
-      "id": 8,
-      "startMs": 51000,
-      "endMs": 57000,
+      "id": 9,
+      "startMs": 51220,
+      "endMs": 56740,
       "en": "It was the last days of the Cretaceous, one of the hottest periods in Earth's history, and much more humid.",
       "zh": "那是白垩纪的最后时光。按片中概述，那段地球历史格外炎热，也比今天湿润得多。",
       "note": "days 是地质时间的叙事压缩，不是字面几天；更热更湿是大范围概括。",
@@ -125,9 +140,9 @@
       ]
     },
     {
-      "id": 9,
-      "startMs": 57000,
-      "endMs": 65000,
+      "id": 10,
+      "startMs": 57440,
+      "endMs": 65760,
       "en": "Lush jungles and woodlands covered much of the planet. Even the polar regions were home to forests of prehistoric pines and ferns.",
       "zh": "茂密的丛林和林地覆盖了地球的大面积区域。就连两极，也有由史前松类和蕨类组成的森林。",
       "note": "home to 表为某种生物提供栖居环境；描述的是影片勾勒的古气候背景。",
@@ -140,9 +155,9 @@
       ]
     },
     {
-      "id": 10,
-      "startMs": 65000,
-      "endMs": 72000,
+      "id": 11,
+      "startMs": 66460,
+      "endMs": 72200,
       "en": "Amazing ecosystems that were robust enough to survive the many months of darkness during the polar night.",
       "zh": "这些生态系统令人惊叹，足以熬过极夜里连续几个月的黑暗。",
       "note": "enough 放在形容词后；polar night 指高纬冬季长时间不见日出。",
@@ -155,9 +170,9 @@
       ]
     },
     {
-      "id": 11,
-      "startMs": 72000,
-      "endMs": 77000,
+      "id": 12,
+      "startMs": 73060,
+      "endMs": 77580,
       "en": "Oversized animals were everywhere. Pterosaurs filled the skies.",
       "zh": "巨型动物随处可见，翼龙遍布天空。",
       "note": "fill 强调数量和画面；翼龙是飞行爬行动物，不是恐龙本身。",
@@ -170,9 +185,9 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 77000,
-      "endMs": 82000,
+      "id": 13,
+      "startMs": 78060,
+      "endMs": 82300,
       "en": "Marine lizards and long-necked monsters up to 15 meters swam in the oceans.",
       "zh": "海里有海生蜥蜴和身长可达十五米的长颈巨兽游动。",
       "note": "up to 表上限，不是普遍体长；monsters 是对巨型史前动物的口语形容。",
@@ -185,9 +200,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 82000,
-      "endMs": 87000,
+      "id": 14,
+      "startMs": 83040,
+      "endMs": 86740,
       "en": "And on land, basically everything larger than one meter was a dinosaur.",
       "zh": "而在陆上，旁白夸张地说，凡是大过一米的，基本都是恐龙。",
       "note": "basically 是极简概括；陆地也有其他大型动物，不能按此给所有化石分类。",
@@ -200,9 +215,9 @@
       ]
     },
     {
-      "id": 14,
-      "startMs": 87000,
-      "endMs": 94000,
+      "id": 15,
+      "startMs": 86740,
+      "endMs": 94220,
       "en": "One of the most successful animals ever to walk Earth, dominating the world for more than 150 million years.",
       "zh": "恐龙是曾在地球上行走的最成功的动物类群之一，在陆地上占优势超过一亿五千万年。",
       "note": "ever 扩大比较范围；「成功」是影视概括，不是正式生物学排名。",
@@ -215,9 +230,9 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 94000,
-      "endMs": 97000,
+      "id": 16,
+      "startMs": 95200,
+      "endMs": 97100,
       "en": "And then they were murdered.",
       "zh": "然后，用这期节目的探案口吻说，它们被「谋杀」了。",
       "note": "被动短句营造反转；指非鸟类恐龙灭绝的比喻，不是蓄意杀戮。",
@@ -230,9 +245,9 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 97000,
-      "endMs": 103000,
+      "id": 17,
+      "startMs": 97880,
+      "endMs": 103500,
       "en": "All these majestic creatures vanished in a split second of geological time. Why?",
       "zh": "这些壮观的动物，在地质史上仿佛一眨眼就消失了。为什么？",
       "note": "split second 是以地质尺度作比，并非说灭绝过程真的只花了不到一秒。",
@@ -245,9 +260,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 103000,
-      "endMs": 108000,
+      "id": 18,
+      "startMs": 104440,
+      "endMs": 108440,
       "en": "Yes, it is true that around that time a big asteroid hit Earth.",
       "zh": "没错，那段时期确实有一颗巨大的小行星撞击了地球。",
       "note": "around 给时间留出范围；撞击本身和它在灭绝中的作用是后文分别讨论的两件事。",
@@ -260,9 +275,9 @@
       ]
     },
     {
-      "id": 18,
-      "startMs": 108000,
-      "endMs": 115000,
+      "id": 19,
+      "startMs": 109120,
+      "endMs": 115720,
       "en": "But was this actually what killed the dinosaurs? Or did it arrive just in time to get all the blame?",
       "zh": "可非鸟类恐龙是因此灭绝的吗？还是说，它偏偏赶在那时出现，把所有罪名都背了？",
       "note": "拟人化的反问，用来引出成因讨论；不是在否认撞击及其严重后果。",
@@ -275,9 +290,9 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 115000,
-      "endMs": 125000,
+      "id": 20,
+      "startMs": 115720,
+      "endMs": 125300,
       "en": "Because, according to some recent science, just before the asteroid struck, an ancient nightmare older than even the dinosaurs decided to destroy the world.",
       "zh": "因为按影片提到的一些近期研究，撞击之前，一个比恐龙还古老的地质威胁就出现了。旁白把它描绘成要毁掉世界的噩梦。",
       "note": "some 限定范围；decided 是对自然过程的拟人，并不是说已有唯一替代原因。",
@@ -290,9 +305,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 125000,
-      "endMs": 128000,
+      "id": 21,
+      "startMs": 125660,
+      "endMs": 127600,
       "en": "Let's look at how it might have done it.",
       "zh": "来看看它可能是怎么造成影响的。",
       "note": "might have 表对已过去事件的机制推测；it 指片中第二个假想「嫌疑对象」。",
@@ -305,9 +320,9 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 128000,
-      "endMs": 131000,
+      "id": 22,
+      "startMs": 128200,
+      "endMs": 130660,
       "en": "The beast slowly awakens.",
       "zh": "巨兽慢慢苏醒。",
       "note": "章节标题把火山过程比作巨兽，slowly 提示地质时间尺度。",
@@ -320,9 +335,9 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 131000,
-      "endMs": 136000,
+      "id": 23,
+      "startMs": 131380,
+      "endMs": 136420,
       "en": "The ancient continents almost resembled the world of today, but not quite.",
       "zh": "古代大陆已和今天的世界有些相似，但还不完全一样。",
       "note": "resemble 直接接宾语，不加 with；almost 与 not quite 保留差异。",
@@ -335,9 +350,9 @@
       ]
     },
     {
-      "id": 23,
-      "startMs": 136000,
-      "endMs": 144000,
+      "id": 24,
+      "startMs": 137160,
+      "endMs": 143920,
       "en": "India was still a continent-sized tropical island full of lush rainforests and exotic life on its way to smash into Asia.",
       "zh": "印度当时还像一座大陆大小的热带岛，遍布繁茂雨林和奇异生物，正慢慢漂向亚洲，最终会与它碰撞。",
       "note": "continent-sized 是复合形容词；smash into 是板块长期运动的戏剧化说法。",
@@ -350,9 +365,9 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 144000,
-      "endMs": 147000,
+      "id": 25,
+      "startMs": 143920,
+      "endMs": 147160,
       "en": "But this paradise also hosted something else.",
       "zh": "可这片乐土还藏着别的东西。",
       "note": "host 不只指主持节目，也可说某地区拥有某种地貌或现象。",
@@ -365,9 +380,9 @@
       ]
     },
     {
-      "id": 25,
-      "startMs": 147000,
-      "endMs": 155000,
+      "id": 26,
+      "startMs": 147820,
+      "endMs": 155180,
       "en": "The Deccan Traps, a volcanic region a thousand kilometers wide and about to come to life in a dramatic fashion.",
       "zh": "那就是德干暗色岩所在的广大火山区，按片中的量级有一千公里宽，即将进入一段剧烈活动期。",
       "note": "Traps 在地质名中指层层玄武岩地貌，并非字面上的陷阱；范围为影片概述。",
@@ -380,9 +395,9 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 155000,
-      "endMs": 159000,
+      "id": 27,
+      "startMs": 155760,
+      "endMs": 159320,
       "en": "The apocalypse began quietly and silently.",
       "zh": "这场末日般的灾难，悄无声息地开始了。",
       "note": "两个近义副词叠加，突出早期变化不显眼；末日是旁白的叙事措辞。",
@@ -395,9 +410,9 @@
       ]
     },
     {
-      "id": 27,
-      "startMs": 159000,
-      "endMs": 168000,
+      "id": 28,
+      "startMs": 160040,
+      "endMs": 168540,
       "en": "About 800,000 years before the impact, the Deccan traps began to exhale about 10 million tons of CO2 and sulfur dioxide each year,",
       "zh": "按影片的估算，撞击前约八十万年，德干暗色岩地区的火山活动开始每年释放约一千万吨二氧化碳和二氧化硫。",
       "note": "about 表数量估计；exhale 拿呼气比喻天然火山排放。",
@@ -410,9 +425,9 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 168000,
-      "endMs": 174000,
+      "id": 29,
+      "startMs": 168980,
+      "endMs": 173780,
       "en": "which in the grand scheme of things was not that much, so for a long time no one noticed.",
       "zh": "放在整个地球的尺度上，这起初并不算多，所以很久没有显露出明显的影响。",
       "note": "scheme 在这个短语里指整体格局；「没人注意」是旁白对远古的拟人说法。",
@@ -425,9 +440,9 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 174000,
-      "endMs": 178000,
+      "id": 30,
+      "startMs": 173920,
+      "endMs": 177720,
       "en": "The problem was, these emissions wouldn't stop.",
       "zh": "问题在于，这些排放迟迟没有停。",
       "note": "wouldn't 在这里描述迟迟不停止的状态，不是排放物有意不肯停止。",
@@ -440,9 +455,9 @@
       ]
     },
     {
-      "id": 30,
-      "startMs": 178000,
-      "endMs": 183000,
+      "id": 31,
+      "startMs": 178320,
+      "endMs": 182760,
       "en": "For half a million years, they started to dangerously pile up in the atmosphere.",
       "zh": "按旁白的叙述，在五十万年的时间里，它们逐渐在大气中积累到令人担忧的程度。",
       "note": "本来可指实物堆起来，这里形容排放物在漫长时段中的累积。",
@@ -455,9 +470,9 @@
       ]
     },
     {
-      "id": 31,
-      "startMs": 183000,
-      "endMs": 189000,
+      "id": 32,
+      "startMs": 183360,
+      "endMs": 188480,
       "en": "About 300,000 years before the asteroid, the Deccan traps started to vomit lava.",
       "zh": "据片中时间线，小行星撞击前三十万年左右，德干暗色岩地区开始大量涌出熔岩。",
       "note": "vomit 把火山喷发拟人化；这里是自然地质事件。",
@@ -470,9 +485,9 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 189000,
-      "endMs": 193000,
+      "id": 33,
+      "startMs": 188820,
+      "endMs": 192640,
       "en": "This was nothing like a normal eruption. It was a lava flood.",
       "zh": "这和一般的喷发完全不同，简直是一场熔岩洪流。",
       "note": "nothing like 强调两者差别极大；flood 比喻熔岩大量涌流。",
@@ -485,9 +500,9 @@
       ]
     },
     {
-      "id": 33,
-      "startMs": 193000,
-      "endMs": 197000,
+      "id": 34,
+      "startMs": 193160,
+      "endMs": 196760,
       "en": "Imagine a landscape with volcanoes stretching beyond the horizon.",
       "zh": "想象一下，火山一路延伸到地平线之外。",
       "note": "现在分词修饰 volcanoes；imagine 提示这是对远古景观的重现。",
@@ -500,9 +515,9 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 197000,
-      "endMs": 206000,
+      "id": 35,
+      "startMs": 197320,
+      "endMs": 205660,
       "en": "They were constantly active, releasing a steady flow of massive amounts of poison and lava, interrupted by much more violent and deadly eruptions.",
       "zh": "在影片描绘中，它们持续活动，释放大量有害气体和熔岩，其间还夹杂着更猛烈、更致命的喷发。",
       "note": "steady 指延续性；后面 interrupted by 表长过程中还夹杂突发峰值。",
@@ -515,9 +530,9 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 206000,
-      "endMs": 214000,
+      "id": 36,
+      "startMs": 206360,
+      "endMs": 213600,
       "en": "The lush paradise of India was the first victim, as gigantic clouds spread toxic fumes and poisoned the coastal regions.",
       "zh": "按影片的叙事，首先受影响的是当时植被茂密的印度：巨大的云团散播有害气体，沿海地区也受到波及。",
       "note": "first victim 拟人化描写区域最先受到冲击，而非把古地理等同于现今边界。",
@@ -530,9 +545,9 @@
       ]
     },
     {
-      "id": 36,
-      "startMs": 214000,
-      "endMs": 224000,
+      "id": 37,
+      "startMs": 214380,
+      "endMs": 224080,
       "en": "Clouds of ash darkened the sky as rivers of magma started massive wildfires, eradicating many local ecosystems and paving the continent with dead dinosaurs.",
       "zh": "火山灰让天空变暗，熔岩流引发大规模野火。旁白描绘，多处当地生态系统遭到摧毁，恐龙大量死亡。",
       "note": "darkened 是使役意义；「铺满大陆」是灾难场景的夸张描写，不是死亡统计。",
@@ -545,9 +560,9 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 224000,
-      "endMs": 231000,
+      "id": 38,
+      "startMs": 224680,
+      "endMs": 230920,
       "en": "Still at this point, it all looked like a local catastrophe, one of many that have hit our planet over its billions of years of history.",
       "zh": "即便到了这一步，它看上去仍是一场局部灾难。地球几十亿年的历史中，这样的灾难并不少见。",
       "note": "local 限定影响范围，与下条及后文的全球变化作对照。",
@@ -560,9 +575,9 @@
       ]
     },
     {
-      "id": 38,
-      "startMs": 231000,
-      "endMs": 235000,
+      "id": 39,
+      "startMs": 231620,
+      "endMs": 234500,
       "en": "Had it stopped here, there might still be dinosaurs today.",
       "zh": "如果一切到这里就停了，今天也许还会有片中指的那些恐龙。",
       "note": "省略 if 后用 had 倒装，构成对过去的反事实假设；这里主要指非鸟类恐龙。",
@@ -575,9 +590,9 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 235000,
-      "endMs": 238000,
+      "id": 40,
+      "startMs": 235300,
+      "endMs": 237720,
       "en": "But the nightmare hadn't even begun yet.",
       "zh": "可照影片的说法，真正的噩梦甚至还没开始。",
       "note": "过去完成时回到叙述中的早期时点；nightmare 是灾难的比喻。",
@@ -590,9 +605,9 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 238000,
-      "endMs": 241000,
+      "id": 41,
+      "startMs": 238700,
+      "endMs": 240520,
       "en": "The beast turns furious.",
       "zh": "「巨兽」变得狂暴。",
       "note": "章节标题将德干火山作用拟成一头巨兽，不指真实动物。",
@@ -605,9 +620,9 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 241000,
-      "endMs": 245000,
+      "id": 42,
+      "startMs": 241360,
+      "endMs": 244540,
       "en": "The Deccan traps would just not stop spewing lava.",
       "zh": "德干暗色岩地区的火山活动始终没有停止涌出熔岩。",
       "note": "just 加强持续的印象；后接 spewing lava 表没有停下的动作。",
@@ -620,9 +635,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 245000,
-      "endMs": 252000,
+      "id": 43,
+      "startMs": 245280,
+      "endMs": 251600,
       "en": "And so, after hundreds of thousands of years of never-ending volcanic emissions, the catastrophe became global.",
       "zh": "就这样，在数十万年的持续火山排放之后，按影片的重建，这场灾难扩展到了全球。",
       "note": "became 描写范围变化；地点偏局部不意味着环境影响只停留在当地。",
@@ -635,8 +650,8 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 252000,
+      "id": 44,
+      "startMs": 252200,
       "endMs": 259000,
       "en": "First, the planet experienced a wave of heating, with oceans getting at least 2 degrees Celsius hotter in just 100,000 years.",
       "zh": "先是一轮升温。按片中的估计，海洋在短短十万年内至少升温了两摄氏度。",
@@ -650,9 +665,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 259000,
-      "endMs": 265000,
+      "id": 45,
+      "startMs": 259300,
+      "endMs": 264360,
       "en": "Which is bad, but just about the time frame that leaves ecosystems a chance to adapt.",
       "zh": "这已经很不妙，但在旁白的模型里，这个时间尺度还给了生态系统一点适应机会。",
       "note": "a chance 不等于必然能够适应；片中比较的是不同速率的环境变化。",
@@ -665,9 +680,9 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 265000,
-      "endMs": 268000,
+      "id": 46,
+      "startMs": 265280,
+      "endMs": 267580,
       "en": "But then, nature would pull a cruel prank.",
       "zh": "可接下来，大自然仿佛开了一个残酷的玩笑。",
       "note": "pull a prank 是固定搭配；把自然变化拟人化，不表示它有意为之。",
@@ -680,9 +695,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 268000,
-      "endMs": 273000,
+      "id": 47,
+      "startMs": 268220,
+      "endMs": 272600,
       "en": "Some of the gases of the Deccan traps heated the planet up, while others cooled it down.",
       "zh": "根据影片的通俗解释，德干火山活动排放的一些气体会带来升温效应，另一些则会促成降温。",
       "note": "while 在此对照两类影响；it 指地球，实际气候响应要看气体成分、过程和时尺度。",
@@ -695,9 +710,9 @@
       ]
     },
     {
-      "id": 47,
-      "startMs": 273000,
-      "endMs": 283000,
+      "id": 48,
+      "startMs": 273060,
+      "endMs": 282180,
       "en": "But the mix was uneven, so after the initial warming, a period of cooling followed, massively stressing the ecosystems that barely managed to adapt to the hotter temperatures.",
       "zh": "可两种影响并不均衡。按片中情境，先升温，接着又进入一段冷却期，给刚勉强适应高温的生态系统带来沉重压力。",
       "note": "initial 指最早阶段；这一先后关系是影片采用的古气候重建叙事。",
@@ -710,9 +725,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 283000,
-      "endMs": 290000,
+      "id": 49,
+      "startMs": 283080,
+      "endMs": 290480,
       "en": "At the same time, the sulfur in the atmosphere came back down as acid rain, while the CO2 was acidifying the oceans and killing the plankton.",
       "zh": "同时，含硫物质随酸雨回到地面，二氧化碳使海洋酸化。影片也把浮游生物受损纳入这幅图景。",
       "note": "come back down 描写物质从大气回到地表；是天然火山影响的简化说明。",
@@ -725,9 +740,9 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 290000,
-      "endMs": 294000,
+      "id": 50,
+      "startMs": 290820,
+      "endMs": 294420,
       "en": "Which was, and still is today, the basis of the food web in the oceans.",
       "zh": "而浮游生物在当时是海洋食物网的基础，今天仍然如此。",
       "note": "food web 指多条捕食关系组成的网络；which 回指浮游生物。",
@@ -740,9 +755,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 294000,
-      "endMs": 300000,
+      "id": 51,
+      "startMs": 295160,
+      "endMs": 299660,
       "en": "And if plankton disappears, a massive extinction is all but guaranteed.",
       "zh": "旁白说，如果浮游生物消失，大规模灭绝就几乎不可避免。",
       "note": "all but 意为几乎，并非「全都除了」；if 保留前提，不是说浮游生物现实中已全部消失。",
@@ -755,9 +770,9 @@
       ]
     },
     {
-      "id": 51,
-      "startMs": 300000,
-      "endMs": 303000,
+      "id": 52,
+      "startMs": 300300,
+      "endMs": 302940,
       "en": "But now, the grand finale was about to begin.",
       "zh": "不过，这出灾难的大结局才要开始。",
       "note": "借表演术语加强悬念；这里是自然历史叙事，不是庆祝灾难。",
@@ -770,9 +785,9 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 303000,
-      "endMs": 307000,
+      "id": 53,
+      "startMs": 303480,
+      "endMs": 307120,
       "en": "About 50,000 years before impact, the true apocalypse came.",
       "zh": "按影片时间线，撞击前大约五万年，真正末日般的景象到来了。",
       "note": "about 标明时点是近似值；apocalypse 是描述灾难规模的修辞。",
@@ -785,9 +800,9 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 307000,
-      "endMs": 310000,
+      "id": 54,
+      "startMs": 307620,
+      "endMs": 309700,
       "en": "Like a cosmic horror breaking out of its prison.",
       "zh": "就像有什么宇宙怪物挣脱了囚牢。",
       "note": "分词修饰 cosmic horror；这里纯属营造气氛的比喻，不是出现真实生物。",
@@ -800,9 +815,9 @@
       ]
     },
     {
-      "id": 54,
-      "startMs": 310000,
-      "endMs": 315759,
+      "id": 55,
+      "startMs": 310180,
+      "endMs": 315820,
       "en": "The Deccan traps roared and screamed and began to spew out tens of trillions of tons of magma",
       "zh": "德干暗色岩地区的火山开始剧烈喷发。按影片的估算，喷出的岩浆达数十万亿吨，",
       "note": "spew out 强调喷涌；德干暗色岩指大规模火山喷发留下的地质体。",
@@ -815,9 +830,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 315759,
-      "endMs": 320720,
+      "id": 56,
+      "startMs": 315820,
+      "endMs": 320820,
       "en": "and even more deadly gases in an onslaught that lasted for several thousand years,",
       "zh": "还伴随大量有害气体。这场猛烈的地质活动延续了数千年，",
       "note": "last 表持续，for 接时间段；数值沿用影片对古地质过程的概括。",
@@ -830,9 +845,9 @@
       ]
     },
     {
-      "id": 56,
-      "startMs": 321359,
-      "endMs": 325120,
+      "id": 57,
+      "startMs": 320820,
+      "endMs": 325180,
       "en": "rolling over ecosystems, devastating everything they reached.",
       "zh": "波及多个生态系统，让所到之处遭受严重破坏。",
       "note": "rolling over 借滚动形容影响在地理上扩展，不是生态系统真的被滚动。",
@@ -845,9 +860,9 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 326000,
-      "endMs": 331760,
+      "id": 58,
+      "startMs": 326180,
+      "endMs": 331900,
       "en": "For a time as long as all of human civilization, this lava armageddon brought massive wildfires.",
       "zh": "影片把这段时间比作整个人类文明史那么长：这场熔岩灾变引发了大规模野火。",
       "note": "as long as 在这里比较时长，不是「只要」；此处是时间尺度类比。",
@@ -860,8 +875,8 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 332400,
+      "id": 59,
+      "startMs": 332580,
       "endMs": 335280,
       "en": "Earthquakes and tsunamis smashed and shook the continent.",
       "zh": "地震震动了这片大陆，海啸也带来严重冲击。",
@@ -875,9 +890,9 @@
       ]
     },
     {
-      "id": 59,
-      "startMs": 335920,
-      "endMs": 339440,
+      "id": 60,
+      "startMs": 336100,
+      "endMs": 339240,
       "en": "So much heat was released from the roaring hot interior of our planet",
       "zh": "按影片的描述，灼热的地球内部释放了巨量热量，",
       "note": "被动结构强调热量的出现；so much 引出下条的可能结果。",
@@ -890,9 +905,9 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 339440,
-      "endMs": 343679,
+      "id": 61,
+      "startMs": 339240,
+      "endMs": 343580,
       "en": "that it might have created hypercanes, cyclones tens of kilometers wide,",
       "zh": "这也许会形成所谓「超级飓风」：直径可达几十公里的旋风。",
       "note": "might have 加过去分词用于过去的推测；超级飓风是模型设想，不是经证实的历史记录。",
@@ -905,9 +920,9 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 343679,
-      "endMs": 347120,
+      "id": 62,
+      "startMs": 343940,
+      "endMs": 346720,
       "en": "with winds reaching almost one thousand kilometers an hour,",
       "zh": "在片中引用的假设里，风速接近每小时一千公里，",
       "note": "reaching 是修饰 winds 的分词；数值依赖推演，不能当作历史实测。",
@@ -920,9 +935,9 @@
       ]
     },
     {
-      "id": 62,
-      "startMs": 347120,
-      "endMs": 351039,
+      "id": 63,
+      "startMs": 346720,
+      "endMs": 351040,
       "en": "three times more than the deadliest hurricane ever recorded by humanity.",
       "zh": "影片拿它和有观测记录的极端飓风相比，估计前者风速是后者的约三倍。",
       "note": "过去分词短语修饰飓风；deadliest 在原片不是一个可换用的风速测量术语。",
@@ -935,9 +950,9 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 351920,
-      "endMs": 356320,
+      "id": 64,
+      "startMs": 351880,
+      "endMs": 356280,
       "en": "These storms were so massive and intense that they could reach tens of kilometers",
       "zh": "按这套推演，风暴会强到向上冲到几十公里高处，",
       "note": "could 保留模型的条件性；reach 指可触及的高度。",
@@ -950,9 +965,9 @@
       ]
     },
     {
-      "id": 64,
-      "startMs": 356320,
-      "endMs": 361120,
+      "id": 65,
+      "startMs": 356280,
+      "endMs": 361060,
       "en": "into the stratosphere and rip holes into the ozone layer with devastating consequences",
       "zh": "进入平流层，并可能扰动臭氧层，造成严重后果，",
       "note": "into 强调进入；rip holes 是通俗而戏剧化的说法，不能当成已验证的古代臭氧层记录。",
@@ -965,9 +980,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 361120,
-      "endMs": 364400,
+      "id": 66,
+      "startMs": 361060,
+      "endMs": 364420,
       "en": "for all life now without protection from the sun's radiation.",
       "zh": "因为生物可能失去臭氧层对太阳辐射的部分保护。",
       "note": "protection from 表免受某种影响；影片把后果说得很重，不等于保护会在全球完全归零。",
@@ -980,9 +995,9 @@
       ]
     },
     {
-      "id": 66,
-      "startMs": 365039,
-      "endMs": 369439,
+      "id": 67,
+      "startMs": 365240,
+      "endMs": 369440,
       "en": "And of course, where the hyperstorms occurred, devastation and death would follow.",
       "zh": "在这类超级风暴出现的设想区域，影片预想会有严重破坏和生物死亡。",
       "note": "would 指在假想条件成立时的结果，并不表示事件已经被观测。",
@@ -995,9 +1010,9 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 370320,
-      "endMs": 375439,
+      "id": 68,
+      "startMs": 370140,
+      "endMs": 375480,
       "en": "And as if all this wasn't enough, out of the guts of the earth came colossal amounts of venom.",
       "zh": "仿佛还不够，大地深处又喷出了大量有害物质。",
       "note": "常用来叠加一项坏消息；venom 是影片对有害排放物的比喻。",
@@ -1010,9 +1025,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 376319,
-      "endMs": 381039,
+      "id": 69,
+      "startMs": 376120,
+      "endMs": 380900,
       "en": "Giant clouds loaded with mercury and hydrochloric acid rolled over the planet,",
       "zh": "按影片描绘，带有汞和盐酸的巨大云团扩散开来，",
       "note": "roll over 写云团移动的画面；具体范围是影片重建，不是直接观测。",
@@ -1025,9 +1040,9 @@
       ]
     },
     {
-      "id": 69,
-      "startMs": 381039,
-      "endMs": 385680,
+      "id": 70,
+      "startMs": 381180,
+      "endMs": 385820,
       "en": "delivering the final blow to the remnants of a once magnificent and fertile world.",
       "zh": "给这个曾丰饶壮丽、已存量不多的生态世界带来又一记重击。",
       "note": "remnants 指某物遭到破坏后留下的部分。",
@@ -1040,9 +1055,9 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 386400,
-      "endMs": 389840,
+      "id": 71,
+      "startMs": 386320,
+      "endMs": 389500,
       "en": "As food chains crumbled and the whole world around them collapsed,",
       "zh": "食物链逐渐崩溃，周边生态也日益瓦解。",
       "note": "crumble 从材料碎裂引申为系统崩溃；这里说自然生态变化。",
@@ -1055,9 +1070,9 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 389840,
-      "endMs": 394799,
+      "id": 72,
+      "startMs": 390020,
+      "endMs": 394640,
       "en": "some of the last dinosaurs to ever walk the earth may have died vomiting toxic foam",
       "zh": "影片设想，地球上最后一批恐龙中，某些个体可能在剧烈不适中死去，",
       "note": "原片是想象特定个体可能的结局，不是化石直接记录；这也不是对鸟类谱系的判断。",
@@ -1070,9 +1085,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 394799,
-      "endMs": 397200,
+      "id": 73,
+      "startMs": 394640,
+      "endMs": 396860,
       "en": "while being bathed in acid rain.",
       "zh": "甚至还遭遇酸雨。",
       "note": "bathed 是被大量雨水淋到的描绘；此处仍属影片对古灾变的推测。",
@@ -1085,9 +1100,9 @@
       ]
     },
     {
-      "id": 73,
-      "startMs": 397200,
-      "endMs": 402320,
+      "id": 74,
+      "startMs": 397100,
+      "endMs": 402440,
       "en": "A cruel end for the members of a noble family that had ruled the world for so long.",
       "zh": "对这个曾在地球上兴盛许久的类群来说，这是极残酷的终局。",
       "note": "so 加强时长；noble family 是把一个生物类群写成家族的比喻。",
@@ -1100,9 +1115,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 403120,
-      "endMs": 404880,
+      "id": 75,
+      "startMs": 402440,
+      "endMs": 404860,
       "en": "Then it just ended.",
       "zh": "后来，这一切突然停了下来。",
       "note": "just 突出叙事中的骤停，不是说所有地质活动都在同一刻停止。",
@@ -1115,9 +1130,9 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 405520,
-      "endMs": 410560,
+      "id": 76,
+      "startMs": 405680,
+      "endMs": 410600,
       "en": "The frenetic eruptions slowed down and the endless natural disasters began to fade away.",
       "zh": "剧烈的喷发放缓，接连发生的自然灾害也开始消退。",
       "note": "fade away 强调一点点变弱，与上一条 dramatic 的骤停叙述互补。",
@@ -1130,9 +1145,9 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 411200,
-      "endMs": 413439,
+      "id": 77,
+      "startMs": 411100,
+      "endMs": 413400,
       "en": "But the world was changed forever.",
       "zh": "可世界已经永远变样了。",
       "note": "forever 强调影响长久，这是对生态和地质转折的总体叙述。",
@@ -1145,9 +1160,9 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 414240,
-      "endMs": 418719,
+      "id": 78,
+      "startMs": 413960,
+      "endMs": 418760,
       "en": "The monster had left unfathomable devastation and corpses in its wake.",
       "zh": "影片把火山活动比成怪兽：它所经之处留下了难以想象的破坏，许多生物死亡。",
       "note": "wake 本指船驶过留下的尾流，引申为事件造成的后果。",
@@ -1160,8 +1175,8 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 419280,
+      "id": 79,
+      "startMs": 419460,
       "endMs": 422560,
       "en": "Even the planet's ecosystems far away were severely wounded.",
       "zh": "就连远离喷发地的生态系统，也受到了严重冲击。",
@@ -1175,9 +1190,9 @@
       ]
     },
     {
-      "id": 79,
-      "startMs": 423200,
-      "endMs": 425920,
+      "id": 80,
+      "startMs": 423020,
+      "endMs": 425620,
       "en": "It was the end of a whole geological era,",
       "zh": "这标志着一整个地质时代的结束。",
       "note": "whole 加强范围；原片用语通俗，未在这一句界定专业年代单位。",
@@ -1190,9 +1205,9 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 425920,
-      "endMs": 430079,
+      "id": 81,
+      "startMs": 426100,
+      "endMs": 430080,
       "en": "a murder that started slowly and then turned loud and violent.",
       "zh": "影片把这场灾变形容为一开始无声无息，随后变得格外猛烈。",
       "note": "与 turned loud and violent 对照，把自然演变写得戏剧化，不是人为攻击。",
@@ -1205,9 +1220,9 @@
       ]
     },
     {
-      "id": 81,
-      "startMs": 431120,
-      "endMs": 432560,
+      "id": 82,
+      "startMs": 430660,
+      "endMs": 432040,
       "en": "And then it happened.",
       "zh": "接着，那件事发生了。",
       "note": "简短承接句制造悬念；it 指随后出现的撞击事件。",
@@ -1220,9 +1235,9 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 432560,
-      "endMs": 435359,
+      "id": 83,
+      "startMs": 432440,
+      "endMs": 435200,
       "en": "Like a cosmic joke, on the other side of the world,",
       "zh": "仿佛宇宙开的一个玩笑：在地球另一边，",
       "note": "cosmic joke 是作者写突如其来的反差，不表示自然现象有意图。",
@@ -1235,9 +1250,9 @@
       ]
     },
     {
-      "id": 83,
-      "startMs": 435359,
-      "endMs": 437359,
+      "id": 84,
+      "startMs": 435600,
+      "endMs": 437400,
       "en": "a bright dot of light appeared in the sky.",
       "zh": "天空出现了一个明亮的光点。",
       "note": "appear 指突然进入观察画面；描述来自影片重建。",
@@ -1250,9 +1265,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 437920,
-      "endMs": 441520,
+      "id": 85,
+      "startMs": 438100,
+      "endMs": 441280,
       "en": "And an instant later, an asteroid 10 kilometers across",
       "zh": "转眼间，一颗直径约十公里的小行星",
       "note": "across 放在数值后说明横向尺度，不是它飞过的距离。",
@@ -1265,9 +1280,9 @@
       ]
     },
     {
-      "id": 85,
-      "startMs": 441520,
-      "endMs": 445120,
+      "id": 86,
+      "startMs": 441680,
+      "endMs": 445160,
       "en": "smashed into earth with the power of 4 billion atomic bombs.",
       "zh": "撞上地球。影片用爆炸能量作夸张类比，强调撞击的规模之大。",
       "note": "smash into 强调剧烈碰撞；原片的爆炸比喻仅用于表达自然撞击能量，不提供任何武器细节。",
@@ -1280,9 +1295,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 445759,
-      "endMs": 448960,
+      "id": 87,
+      "startMs": 445500,
+      "endMs": 449040,
       "en": "If you want to see what this was like, we made a whole video about it.",
       "zh": "如果想了解这一撞击会是什么样，我们另外做过一整期视频。",
       "note": "what 引导间接疑问；是邀请了解影片重建，不表示真实影像存世。",
@@ -1295,9 +1310,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 449599,
-      "endMs": 453120,
+      "id": 88,
+      "startMs": 449680,
+      "endMs": 452800,
       "en": "If life on earth was like a murder victim barely holding on,",
       "zh": "如果把当时的地球生命比作已经勉强支撑的幸存者，",
       "note": "barely 强调程度很低；前面的受害者是对大规模生态损失的比喻。",
@@ -1310,9 +1325,9 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 453120,
-      "endMs": 454719,
+      "id": 89,
+      "startMs": 453220,
+      "endMs": 454820,
       "en": "this was the final blow.",
       "zh": "那么这次撞击就是最后的一记重击。",
       "note": "blow 可比喻让原有系统彻底难以维持的打击。",
@@ -1325,9 +1340,9 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 455439,
-      "endMs": 456480,
+      "id": 90,
+      "startMs": 455300,
+      "endMs": 456660,
       "en": "Just too much.",
       "zh": "这一切终究无法承受。",
       "note": "省略主语和系动词，靠短句强调累积冲击。",
@@ -1340,9 +1355,9 @@
       ]
     },
     {
-      "id": 90,
-      "startMs": 457439,
-      "endMs": 459920,
+      "id": 91,
+      "startMs": 457300,
+      "endMs": 459700,
       "en": "After the massacre on the other side of the world,",
       "zh": "地球另一边遭到那场毁灭性的自然撞击之后，",
       "note": "原片 massacre 在这里是自然灾变的修辞，不是对人类蓄意暴力的描述。",
@@ -1355,9 +1370,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 459920,
-      "endMs": 464319,
+      "id": 92,
+      "startMs": 460140,
+      "endMs": 464120,
       "en": "the Deccan Traps went on expelling tens of trillions of tons of deadly gases",
       "zh": "德干暗色岩地区的火山仍在排出巨量有害气体。按影片估算，数量达到数十万亿吨，",
       "note": "go on doing 指继续同一件事，不是 go on to do 转去做另一件事。",
@@ -1370,9 +1385,9 @@
       ]
     },
     {
-      "id": 92,
-      "startMs": 464319,
-      "endMs": 464960,
+      "id": 93,
+      "startMs": 464120,
+      "endMs": 464860,
       "en": "for another",
       "zh": "又持续了……",
       "note": "for 引出额外的持续时长，数值及单位由下一条接出。",
@@ -1385,9 +1400,9 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 465000,
-      "endMs": 470660,
+      "id": 94,
+      "startMs": 464860,
+      "endMs": 469700,
       "en": "800,000 years, making sure the devastated planet stayed covered in poison.",
       "zh": "八十万年，使这个遭受重创的星球长期被有毒物质笼罩。",
       "note": "devastated 意为受严重破坏；八十万年承接上一句，是片中的时间重建。",
@@ -1400,9 +1415,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 470660,
-      "endMs": 475980,
+      "id": 95,
+      "startMs": 470240,
+      "endMs": 476020,
       "en": "When they eventually finished and truly went back to sleep, 75% of all species on Earth",
       "zh": "等喷发最终结束、火山真正沉寂下来时，按片中估算，地球上 75% 的物种",
       "note": "把火山活动写成会醒来也会入睡；比例是片中的化石记录估计。",
@@ -1415,9 +1430,9 @@
       ]
     },
     {
-      "id": 95,
-      "startMs": 475980,
-      "endMs": 477620,
+      "id": 96,
+      "startMs": 476020,
+      "endMs": 476700,
       "en": "had perished.",
       "zh": "已经灭绝。",
       "note": "过去完成时，说明到上条所说的时间点，这个结果已经发生。",
@@ -1430,9 +1445,9 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 477620,
-      "endMs": 480740,
+      "id": 97,
+      "startMs": 477160,
+      "endMs": 479700,
       "en": "Most famously, almost all dinosaurs.",
       "zh": "最著名的，莫过于几乎所有恐龙。",
       "note": "almost 留出例外；下条说明现存鸟类属于恐龙谱系。",
@@ -1445,9 +1460,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 480740,
-      "endMs": 485219,
+      "id": 98,
+      "startMs": 480360,
+      "endMs": 484340,
       "en": "Except birds, the only dinos that are still with us today.",
       "zh": "鸟类除外，它们是至今仍与我们同在的恐龙。",
       "note": "with us 在这里说仍然存活，不是指都和人类住在一起。",
@@ -1460,9 +1475,9 @@
       ]
     },
     {
-      "id": 98,
-      "startMs": 485219,
-      "endMs": 490019,
+      "id": 99,
+      "startMs": 485100,
+      "endMs": 489860,
       "en": "Their stunning beauty and diversity are a shy reminder of how majestic and wonderful",
       "zh": "鸟类惊人的美和多样性，让我们略微想见，那些更大的亲戚曾有多么",
       "note": "shy 把提醒写得含蓄，表示只看到过去的些许影子。",
@@ -1475,9 +1490,9 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 490019,
-      "endMs": 492420,
+      "id": 100,
+      "startMs": 489860,
+      "endMs": 491640,
       "en": "their larger cousins must have been.",
       "zh": "壮观、多么奇妙。",
       "note": "cousins 在此比喻演化上的近亲；must have been 表旁白对过去的推想。",
@@ -1490,9 +1505,9 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 492420,
-      "endMs": 494960,
+      "id": 101,
+      "startMs": 492440,
+      "endMs": 493980,
       "en": "So who was the murderer?",
       "zh": "那么，谁是“凶手”？",
       "note": "把自然过程拟作悬疑案件，不是说真实的人为袭击。",
@@ -1505,9 +1520,9 @@
       ]
     },
     {
-      "id": 101,
-      "startMs": 494960,
-      "endMs": 500320,
+      "id": 102,
+      "startMs": 494880,
+      "endMs": 499580,
       "en": "Were the dinosaurs doomed by the traps, or would they have survived without the asteroid?",
       "zh": "是德干暗色岩火山活动使恐龙注定灭绝，还是说，若没有小行星撞击，它们本来能活下来？",
       "note": "would have 加过去分词，提问与过去事实不同的假设结果。",
@@ -1520,9 +1535,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 500320,
-      "endMs": 501320,
+      "id": 103,
+      "startMs": 500220,
+      "endMs": 500980,
       "en": "Was it teamwork?",
       "zh": "还是两者“合伙”的结果？",
       "note": "teamwork 在这里是拟人幽默，问两种自然因素是否共同作用。",
@@ -1535,9 +1550,9 @@
       ]
     },
     {
-      "id": 103,
-      "startMs": 501320,
-      "endMs": 504400,
+      "id": 104,
+      "startMs": 501660,
+      "endMs": 502960,
       "en": "Well, we don't know.",
       "zh": "说实话，我们不知道。",
       "note": "直接说明尚无定论，不表示没有证据或可讨论的模型。",
@@ -1550,9 +1565,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 504400,
-      "endMs": 507800,
+      "id": 105,
+      "startMs": 503800,
+      "endMs": 507820,
       "en": "Scientists have been fiercely debating this question for years, but for now we have",
       "zh": "科学家已经为这个问题激烈争论了多年，但目前还",
       "note": "fiercely 强调争论程度；have been debating 表讨论持续到影片所处时点。",
@@ -1565,9 +1580,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 507800,
-      "endMs": 509700,
+      "id": 106,
+      "startMs": 507820,
+      "endMs": 508800,
       "en": "no definite answer.",
       "zh": "没有明确答案。",
       "note": "definite 强调可以确定；不是说完全没有有依据的解释。",
@@ -1580,9 +1595,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 509700,
-      "endMs": 512960,
+      "id": 107,
+      "startMs": 509620,
+      "endMs": 512940,
       "en": "The timeline of events that we've shown here is based on some of the most recent",
       "zh": "我们在片中展示的时间线，依据的是当时较新的几种",
       "note": "timeline 把事件按时间组织；recent 以影片的叙述时点为准。",
@@ -1595,9 +1610,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 512960,
-      "endMs": 516600,
+      "id": 108,
+      "startMs": 512940,
+      "endMs": 515720,
       "en": "reconstructions of the evolution of the Deccan traps.",
       "zh": "德干暗色岩演化过程的重建。",
       "note": "reconstruction 指用留下的证据推想过去，并非直接观察地质事件。",
@@ -1610,9 +1625,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 516600,
-      "endMs": 520460,
+      "id": 109,
+      "startMs": 516260,
+      "endMs": 520500,
       "en": "There are other ones that paint a different picture, but right now, scientists are still",
       "zh": "也有别的重建呈现出不同图景。直到影片所述的那时，科学家们依然",
       "note": "paint a picture 是比喻，表示同样或不同的数据给出另一种整体印象。",
@@ -1625,9 +1640,9 @@
       ]
     },
     {
-      "id": 109,
+      "id": 110,
       "startMs": 520500,
-      "endMs": 522460,
+      "endMs": 521960,
       "en": "fiercely arguing over this.",
       "zh": "为此争论得很激烈。",
       "note": "argue over 接有分歧的议题；this 指前面火山和撞击各起了什么作用。",
@@ -1640,9 +1655,9 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 522460,
-      "endMs": 524980,
+      "id": 111,
+      "startMs": 521960,
+      "endMs": 523960,
       "en": "Check our sources to learn more.",
       "zh": "原片的参考资料里有更多细节。",
       "note": "source 在这里是研究出处或资料；原片请观众查看，此处只是转述。",
@@ -1655,9 +1670,9 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 524980,
-      "endMs": 531079,
+      "id": 112,
+      "startMs": 524940,
+      "endMs": 530180,
       "en": "So like much of true crime, we can't end this story with an easy and satisfying resolution.",
       "zh": "所以，和许多真实犯罪故事一样，我们没法给这个故事一个简单又令人满意的结局。",
       "note": "resolution 不只指决心，也可指故事或疑问的收束。",
@@ -1670,9 +1685,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 531079,
-      "endMs": 536460,
+      "id": 113,
+      "startMs": 530680,
+      "endMs": 535660,
       "en": "Time has the nasty habit of erasing evidence, so maybe we'll never really know.",
       "zh": "时间总有个讨人厌的习惯：抹掉证据。也许我们永远都无法真正知道答案。",
       "note": "时间被拟人化；在地质语境指物证随长期自然过程难以保全。",
@@ -1685,9 +1700,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 536460,
-      "endMs": 541879,
+      "id": 114,
+      "startMs": 536060,
+      "endMs": 540740,
       "en": "But there is something else hidden in the dust, something truly terrifying.",
       "zh": "但尘埃下似乎还藏着别的东西，一件真正让人害怕的事。",
       "note": "dust 比喻久远地质记录里的隐约线索，也保留悬疑叙事语气。",
@@ -1700,9 +1715,9 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 541879,
-      "endMs": 546019,
+      "id": 115,
+      "startMs": 541280,
+      "endMs": 546040,
       "en": "As we learn more and more about the past, we found that at least four of the five",
       "zh": "随着对远古的了解越来越多，研究者发现，五次",
       "note": "at least 给出下限；此处谈的是影片所述的时间关联。",
@@ -1715,9 +1730,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 546019,
-      "endMs": 550819,
+      "id": 116,
+      "startMs": 546040,
+      "endMs": 550920,
       "en": "big mass extinctions happened at the same time as the Earth was furiously spewing",
       "zh": "大灭绝中，至少四次恰好与地球猛烈喷出",
       "note": "同时发生只说明年代有重合，单凭这一点不能证明因果。",
@@ -1730,9 +1745,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 550819,
-      "endMs": 553259,
+      "id": 117,
+      "startMs": 550920,
+      "endMs": 552500,
       "en": "gargantuan amounts of magma.",
       "zh": "极大量岩浆的时期重合。",
       "note": "gargantuan 是夸张地形容体积或数量巨大；magma 指岩浆。",
@@ -1745,9 +1760,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 553259,
-      "endMs": 558060,
+      "id": 118,
+      "startMs": 553260,
+      "endMs": 557100,
       "en": "The monster that might have killed the dinosaurs seems to be a serial killer.",
       "zh": "这么看来，可能导致恐龙灭绝的“怪兽”，似乎不止一次出手。",
       "note": "把反复发生的自然过程比作犯罪故事中的角色；seems 保留不确定。",
@@ -1760,9 +1775,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 558060,
-      "endMs": 563259,
+      "id": 119,
+      "startMs": 558040,
+      "endMs": 563280,
       "en": "The worst massacre ever, the Permian mass extinction 250 million years ago, was caused",
       "zh": "最大的那场灾变，是约两亿五千万年前的二叠纪大灭绝。旁白把它归因于",
       "note": "片中的 massacre 是地质灾变的犯罪隐喻，不是人类发动的杀戮；年代是旁白约数。",
@@ -1775,9 +1790,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 563259,
-      "endMs": 569019,
+      "id": 120,
+      "startMs": 563280,
+      "endMs": 568980,
       "en": "by the Siberian traps, a hellish flood of lava that killed 95% of all the species",
       "zh": "西伯利亚暗色岩的大规模火山活动。那场可怕的熔岩泛流，按影片估计，让约 95% 的",
       "note": "hellish 是渲染语气；物种比例是影片转述的历史估算，不是精确清点。",
@@ -1790,9 +1805,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 569019,
-      "endMs": 572500,
+      "id": 121,
+      "startMs": 568980,
+      "endMs": 571460,
       "en": "on Earth, almost bringing life to its knees.",
       "zh": "地球物种消失，几乎让生命遭到毁灭性的打击。",
       "note": "bring … to its knees 是比喻，把群体遭重创写成被逼跪下。",
@@ -1805,9 +1820,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 572500,
-      "endMs": 576900,
+      "id": 122,
+      "startMs": 572280,
+      "endMs": 576800,
       "en": "Until recently, many scientists thought that this was an outlier, but new evidence",
       "zh": "直到不久前，许多科学家还认为这只是一个例外，但新证据",
       "note": "outlier 常指明显偏离总体规律的值，这里泛指地质史上的个案。",
@@ -1820,9 +1835,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 576900,
-      "endMs": 579379,
+      "id": 123,
+      "startMs": 576800,
+      "endMs": 578480,
       "en": "suggests it may have been the rule.",
       "zh": "提示，这或许才是一种常见模式。",
       "note": "may 表推测；the rule 与 outlier 对照，不是说机制在每次灭绝中都完全相同。",
@@ -1835,9 +1850,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 579379,
-      "endMs": 583060,
+      "id": 124,
+      "startMs": 579100,
+      "endMs": 583120,
       "en": "Other big mass extinctions happened when the monster awoke from its sleep, and the",
       "zh": "其他几次大灭绝，也出现在这头“怪兽”醒来的时候。按片中的说法，",
       "note": "awoke 是 awake 的过去式；怪兽即大规模火山活动。",
@@ -1850,9 +1865,9 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 583060,
-      "endMs": 587659,
+      "id": 125,
+      "startMs": 583120,
+      "endMs": 587520,
       "en": "longer and more violently it rampaged, the more slaughter we can see in the fossil",
       "zh": "它越是肆虐得久、来势越猛，化石记录里看到的物种损失就越",
       "note": "与前后的比较级构成“越……越……”；描述自然过程与记录的对应关系。",
@@ -1865,9 +1880,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 587659,
-      "endMs": 589099,
+      "id": 126,
+      "startMs": 587520,
+      "endMs": 588000,
       "en": "record.",
       "zh": "严重。",
       "note": "与上条 fossil 连读为 fossil record，即化石记录；本条只承接前句。",
@@ -1880,9 +1895,9 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 589099,
-      "endMs": 593780,
+      "id": 127,
+      "startMs": 588500,
+      "endMs": 593260,
       "en": "So maybe the dinosaurs were not massacred by a casual murderer from outer space,",
       "zh": "也许造成恐龙灭绝的，不是一位偶然从外太空闯来的“凶手”，",
       "note": "此处指小行星撞击；“凶手”是整段科普的比喻，而不是定论。",
@@ -1895,9 +1910,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 593780,
-      "endMs": 598259,
+      "id": 128,
+      "startMs": 593660,
+      "endMs": 597060,
       "en": "but by a serial killer hiding beneath our feet.",
       "zh": "而是潜伏在我们脚下的“连环杀手”。",
       "note": "现在分词修饰角色；比喻地球内部的火山成因，也保留与撞击的不同解释。",
@@ -1910,9 +1925,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 598259,
-      "endMs": 600979,
+      "id": 129,
+      "startMs": 597660,
+      "endMs": 600160,
       "en": "Do you need to worry about all of this?",
       "zh": "那我们需要为这一切担心吗？",
       "note": "all of this 回指所述的大规模地质活动。",
@@ -1925,9 +1940,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 600979,
-      "endMs": 602539,
+      "id": 130,
+      "startMs": 600620,
+      "endMs": 601680,
       "en": "Definitely not.",
       "zh": "当然不需要。",
       "note": "简短强否定承接问句；这里是旁白安抚，不应读成风险保证。",
@@ -1940,9 +1955,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 602539,
-      "endMs": 607899,
+      "id": 131,
+      "startMs": 602380,
+      "endMs": 606800,
       "en": "While the monster is real, it's amazingly slow and currently very sleepy.",
       "zh": "这头“怪兽”确实存在，但旁白说，它活动得极慢，而且目前非常安静。",
       "note": "sleepy 是拟人，currently 以影片叙述时点为准。",
@@ -1955,9 +1970,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 607899,
-      "endMs": 612859,
+      "id": 132,
+      "startMs": 607300,
+      "endMs": 612880,
       "en": "If it were about to awaken again, scientists monitoring the Earth's interior would get",
       "zh": "要是它又快“醒”了，按片中的设想，监测地球内部的科学家或许能",
       "note": "were 用于假设；将自然活动写成醒来，不表示可确定预报。",
@@ -1970,9 +1985,9 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 612859,
-      "endMs": 617699,
+      "id": 133,
+      "startMs": 612880,
+      "endMs": 617060,
       "en": "a warning really early, maybe even millions of years in advance.",
       "zh": "很早察觉到迹象，甚至可能提前数百万年。",
       "note": "in advance 表在相关事件之前；maybe 是猜测，不是任何监测系统的保证。",
@@ -1985,9 +2000,9 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 617699,
-      "endMs": 620659,
+      "id": 134,
+      "startMs": 617500,
+      "endMs": 620620,
       "en": "Time enough to prepare and move out of the way.",
       "zh": "如果真能如此早发现，就有时间作准备、避开危险。",
       "note": "承接原片的假设式安抚，不是实际灾害应对方案。",
@@ -2000,9 +2015,9 @@
       ]
     },
     {
-      "id": 134,
-      "startMs": 622382,
-      "endMs": 626301,
+      "id": 135,
+      "startMs": 622240,
+      "endMs": 626020,
       "en": "Enough about mysteries of the past, and on to puzzles in the present.",
       "zh": "过去的谜团先聊到这儿，来看看眼前的新谜题。",
       "note": "enough about 表示某个话题先到这里；过去和现在的对照引出广告段。",
@@ -2015,9 +2030,9 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 626301,
-      "endMs": 629822,
+      "id": 136,
+      "startMs": 626520,
+      "endMs": 629480,
       "en": "We're testing out this project crate from our sponsor KiwiCo today.",
       "zh": "今天我们来试试赞助商 KiwiCo 的这盒动手项目。",
       "note": "test out 指实际尝试以了解效果；sponsor 表明这是赞助内容。",
@@ -2030,9 +2045,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 629822,
-      "endMs": 633662,
+      "id": 137,
+      "startMs": 630000,
+      "endMs": 633540,
       "en": "They offer fun crates for kids on topics like science, mechanics, biology,",
       "zh": "他们给孩子提供有趣的项目盒，主题有科学、机械和生物，",
       "note": "crate 字面是箱子；在产品语境里指配好了材料的活动盒。",
@@ -2045,9 +2060,9 @@
       ]
     },
     {
-      "id": 137,
-      "startMs": 633662,
-      "endMs": 637582,
+      "id": 138,
+      "startMs": 633900,
+      "endMs": 637180,
       "en": "and even things like ice cream making and, yes, dinosaurs too.",
       "zh": "甚至还有做冰淇淋，没错，也有恐龙。",
       "note": "making 接在具体物品后，也可以用来给活动起名字。",
@@ -2060,9 +2075,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 637582,
-      "endMs": 641182,
+      "id": 139,
+      "startMs": 637780,
+      "endMs": 641140,
       "en": "Each one is like a little adventure in a box that lands on your doorstep,",
       "zh": "每一盒都像一场装在盒子里的小冒险，直接送到你家门口，",
       "note": "land 在快递语境里是形象的“到达”，不是航空器降落。",
@@ -2075,9 +2090,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 641182,
-      "endMs": 643742,
+      "id": 140,
+      "startMs": 641400,
+      "endMs": 643400,
       "en": "either individually or as a subscription.",
       "zh": "可以单独购买，也可以订阅。",
       "note": "either A or B 表示两种选择；这里是原片对产品形式的介绍。",
@@ -2090,9 +2105,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 643742,
-      "endMs": 646222,
+      "id": 141,
+      "startMs": 644100,
+      "endMs": 646320,
       "en": "And each box comes with all of the supplies you need",
       "zh": "每盒都配齐了所需的材料，",
       "note": "you need 是修饰 supplies 的从句；supplies 在这里指做项目的材料。",
@@ -2105,9 +2120,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 646222,
-      "endMs": 649261,
+      "id": 142,
+      "startMs": 646320,
+      "endMs": 648880,
       "en": "along with kid-friendly instructions to help guide the way.",
       "zh": "还附有孩子也容易看懂的说明。",
       "note": "形容词 friendly 接在 kid 后，表示便于这个群体使用。",
@@ -2120,9 +2135,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 649341,
-      "endMs": 652141,
+      "id": 143,
+      "startMs": 649220,
+      "endMs": 652160,
       "en": "So what do we have here? A puzzle maybe?",
       "zh": "那这里是什么呢？也许是个拼图？",
       "note": "这是打开盒子、展示未知物件时常用的口语问法。",
@@ -2135,9 +2150,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 652862,
-      "endMs": 656382,
+      "id": 144,
+      "startMs": 652920,
+      "endMs": 656420,
       "en": "No, a robot crab. Well, go ahead, assemble it.",
       "zh": "不，是一只机器螃蟹。好，动手把它拼起来吧。",
       "note": "go ahead 在这里是让对方开始，并不指朝前走。",
@@ -2150,9 +2165,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 657422,
-      "endMs": 660941,
+      "id": 145,
+      "startMs": 657200,
+      "endMs": 660800,
       "en": "Good job. This is a project that lets you build a robot yourself",
       "zh": "做得不错。这个项目能让你亲手组装一个机器人，",
       "note": "yourself 强调由你本人来做，而不是别人代劳。",
@@ -2165,9 +2180,9 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 660941,
-      "endMs": 664781,
+      "id": 146,
+      "startMs": 660800,
+      "endMs": 664460,
       "en": "and gives you lots of background info on the ins and outs of how it works.",
       "zh": "还会讲不少背景知识，带你弄懂它是怎样运转的。",
       "note": "这是固定习语，指把细节摸透；不是字面上的进进出出。",
@@ -2180,9 +2195,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 664781,
-      "endMs": 668301,
+      "id": 147,
+      "startMs": 664840,
+      "endMs": 668300,
       "en": "We wanted to work with KiwiCo because they spend hundreds and hundreds of hours",
       "zh": "我们想和 KiwiCo 合作，是因为他们也会投入数百个小时，",
       "note": "重复 hundreds 用来加强语气；这是旁白对合作方工作量的表述。",
@@ -2195,9 +2210,9 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 668301,
-      "endMs": 671742,
+      "id": 148,
+      "startMs": 668300,
+      "endMs": 671840,
       "en": "on fine-tuning and testing their products just like we do on our videos.",
       "zh": "打磨和测试产品，就像我们制作视频一样。",
       "note": "fine-tune 是在已有方案上细调，不是从头设计。",
@@ -2210,9 +2225,9 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 672542,
-      "endMs": 675982,
+      "id": 149,
+      "startMs": 672380,
+      "endMs": 675700,
       "en": "There are more than 2,000 projects available for kids of all ages.",
       "zh": "按原片所述，有两千多个项目，适合不同年龄段的孩子。",
       "note": "of all ages 强调覆盖各年龄段；产品数量是原片当时的宣传信息。",
@@ -2225,9 +2240,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 675982,
-      "endMs": 678062,
+      "id": 150,
+      "startMs": 676120,
+      "endMs": 678140,
       "en": "Yeah, don't worry, you count as a kid at heart.",
       "zh": "别担心，只要童心还在，你也算孩子。",
       "note": "at heart 说的是一个人的内在特质，不是实际年龄。",
@@ -2240,9 +2255,9 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 678861,
-      "endMs": 681821,
+      "id": 151,
+      "startMs": 678720,
+      "endMs": 681660,
       "en": "If you're ready to explore and learn in a whole new way,",
       "zh": "如果你准备好换一种方式探索和学习，",
       "note": "whole 加强 new，突出与原来明显不同。",
@@ -2255,9 +2270,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 681821,
-      "endMs": 685101,
+      "id": 152,
+      "startMs": 681960,
+      "endMs": 685080,
       "en": "click on the link in the info box or use the code KURZGESAGT",
       "zh": "原片请观众点击简介栏链接，或使用优惠码 KURZGESAGT，",
       "note": "这是原视频的活动说明；不表示链接或优惠码目前仍然有效。",
@@ -2270,9 +2285,9 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 685101,
-      "endMs": 688382,
+      "id": 153,
+      "startMs": 685080,
+      "endMs": 687900,
       "en": "to get 50% off your first month of KiwiCo.",
       "zh": "当时可享 KiwiCo 首月五折。",
       "note": "off 表示从原价减掉的比例；按原片历史广告转述。",
