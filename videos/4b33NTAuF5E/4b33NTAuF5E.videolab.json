@@ -7,7 +7,7 @@
     {
       "id": 1,
       "startMs": 0,
-      "endMs": 7000,
+      "endMs": 6600,
       "en": "The desire to be free from the limits of the human experience is as old as our first stories.",
       "zh": "想摆脱人类体验的种种局限，这个愿望和我们最早讲的故事一样古老。",
       "note": "as + 形容词 + as 表程度相当；这句以故事的久远突出愿望，并非可考证的起源日期。",
@@ -21,8 +21,8 @@
     },
     {
       "id": 2,
-      "startMs": 7000,
-      "endMs": 12000,
+      "startMs": 6860,
+      "endMs": 11700,
       "en": "We exist in an endless universe, only bound by the laws of physics,",
       "zh": "按这个想象，我们活在一个仿佛无边无际的宇宙里，只受物理规律约束，",
       "note": "bound by 是过去分词短语，表示受到某种条件限制；endless 是影片开篇的想象式概括。",
@@ -36,8 +36,8 @@
     },
     {
       "id": 3,
-      "startMs": 12000,
-      "endMs": 18000,
+      "startMs": 12360,
+      "endMs": 17320,
       "en": "and yet our consciousness is trapped in mortal machines made of meat.",
       "zh": "可我们的意识，却被困在注定会衰亡的血肉机器里。",
       "note": "mortal 强调生命有限；“血肉机器”是旁白的比喻，不证明意识可以脱离身体复制。",
@@ -51,11 +51,11 @@
     },
     {
       "id": 4,
-      "startMs": 18000,
-      "endMs": 21000,
-      "en": "With the breathtaking explosion of innovation and progress,",
-      "zh": "随着创新和技术进步以惊人的速度涌现，",
-      "note": "explosion 在这里比喻迅速、大量出现；breathtaking 是“令人惊叹的”。",
+      "startMs": 17580,
+      "endMs": 25380,
+      "en": "With the breathtaking explosion of innovation and progress, for the first time the concept of leaving our flesh piles behind",
+      "zh": "随着创新和技术进步以惊人的速度涌现，抛下这身血肉",
+      "note": "explosion 在这里比喻迅速、大量出现；breathtaking 是“令人惊叹的”。 leave A behind 可说把某物留在身后；flesh piles 是旁白故意粗犷、带点自嘲的表达。",
       "vocabs": [
         {
           "word": "the breathtaking explosion of innovation and progress",
@@ -66,23 +66,8 @@
     },
     {
       "id": 5,
-      "startMs": 21000,
-      "endMs": 25000,
-      "en": "for the first time the concept of leaving our flesh piles behind",
-      "zh": "抛下这身血肉",
-      "note": "leave A behind 可说把某物留在身后；flesh piles 是旁白故意粗犷、带点自嘲的表达。",
-      "vocabs": [
-        {
-          "word": "leaving our flesh piles behind",
-          "meaning": "抛下这身血肉",
-          "example": "The science-fiction story imagines leaving our flesh piles behind."
-        }
-      ]
-    },
-    {
-      "id": 6,
-      "startMs": 25000,
-      "endMs": 30000,
+      "startMs": 25380,
+      "endMs": 30560,
       "en": "and uploading our minds into a digital utopia seems possible,",
       "zh": "把心智上传到数字乌托邦的想法，似乎第一次有了实现的可能，",
       "note": "upload 借用数据传输术语；seems possible 只是想象中的可能性，尚未实现意识复制。",
@@ -95,9 +80,9 @@
       ]
     },
     {
-      "id": 7,
-      "startMs": 30000,
-      "endMs": 34000,
+      "id": 6,
+      "startMs": 31340,
+      "endMs": 34540,
       "en": "even like the logical next step on our evolutionary ladder.",
       "zh": "甚至像是我们演化阶梯上顺理成章的下一步。",
       "note": "logical 表在某种叙述里看来合乎逻辑；演化“阶梯”是比喻，不代表演化有预定方向。",
@@ -110,9 +95,24 @@
       ]
     },
     {
+      "id": 7,
+      "startMs": 43280,
+      "endMs": 44640,
+      "en": "Upload what exactly?",
+      "zh": "究竟要上传什么？",
+      "note": "what exactly 加强疑问，追问具体对象。",
+      "vocabs": [
+        {
+          "word": "what exactly",
+          "meaning": "究竟是什么",
+          "example": "What exactly do you want to learn?"
+        }
+      ]
+    },
+    {
       "id": 8,
-      "startMs": 46000,
-      "endMs": 49000,
+      "startMs": 46140,
+      "endMs": 49220,
       "en": "Mind is one of those words that are really hard to define.",
       "zh": "“心智”是那种很难定义的词。",
       "note": "hard to 加动词原形，说明做某事困难；one of those words 的复数范围决定后面用 are。",
@@ -126,11 +126,11 @@
     },
     {
       "id": 9,
-      "startMs": 49000,
-      "endMs": 53000,
-      "en": "It's thought to be the collective abilities of your consciousness and intelligence,",
-      "zh": "一种看法认为，心智是你的意识和智力所具备的各种能力的总和，",
-      "note": "collective 强调整体而非某个单独功能；It's thought to ... 表转述一种概括，不是唯一正式定义。",
+      "startMs": 49560,
+      "endMs": 57260,
+      "en": "It's thought to be the collective abilities of your consciousness and intelligence, the thing that lets you imagine, recognize and dream.",
+      "zh": "一种看法认为，心智是你的意识和智力所具备的各种能力的总和，也就是让你想象、辨认和做梦的东西。",
+      "note": "collective 强调整体而非某个单独功能；It's thought to ... 表转述一种概括，不是唯一正式定义。 let 后接宾语和不带 to 的动词原形，三个动词在这里并列。",
       "vocabs": [
         {
           "word": "the collective abilities",
@@ -141,23 +141,8 @@
     },
     {
       "id": 10,
-      "startMs": 53000,
-      "endMs": 57000,
-      "en": "the thing that lets you imagine, recognize and dream.",
-      "zh": "也就是让你想象、辨认和做梦的东西。",
-      "note": "let 后接宾语和不带 to 的动词原形，三个动词在这里并列。",
-      "vocabs": [
-        {
-          "word": "lets you imagine, recognize and dream",
-          "meaning": "让你想象、辨认和做梦",
-          "example": "The picture book lets you imagine, recognize and dream in turn."
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "startMs": 57000,
-      "endMs": 62000,
+      "startMs": 57260,
+      "endMs": 62380,
       "en": "Mind uploading is the hypothetical concept of making a copy of this inner world",
       "zh": "所谓心智上传，是一个设想：复制你的内在世界，",
       "note": "hypothetical 明确表示尚属假设；of making 进一步说明设想的内容。",
@@ -170,9 +155,9 @@
       ]
     },
     {
-      "id": 12,
-      "startMs": 62000,
-      "endMs": 67000,
+      "id": 11,
+      "startMs": 62380,
+      "endMs": 66820,
       "en": "and transferring it into a computer to run a simulation of your consciousness.",
       "zh": "再把它转移到计算机里，运行对你意识的模拟。",
       "note": "run 在这里不是奔跑，而是让程序开始并运转；模拟是否等于意识本身是另一个问题。",
@@ -185,9 +170,9 @@
       ]
     },
     {
-      "id": 13,
-      "startMs": 67000,
-      "endMs": 71000,
+      "id": 12,
+      "startMs": 67520,
+      "endMs": 71380,
       "en": "But even defining the premise gets really hard really fast.",
       "zh": "但光是要把这个前提定义清楚，事情立刻就变得很难。",
       "note": "even 强调出乎意料的起点；premise 是论证或设想所依赖的前提。",
@@ -200,9 +185,9 @@
       ]
     },
     {
-      "id": 14,
-      "startMs": 71000,
-      "endMs": 75000,
+      "id": 13,
+      "startMs": 72180,
+      "endMs": 75620,
       "en": "The possibility of mind uploading is based on three assumptions.",
       "zh": "心智上传的可能性，依赖三个假设。",
       "note": "be based on 用于交代推理的依据；assumptions 不是已经验证的结论。",
@@ -215,9 +200,9 @@
       ]
     },
     {
-      "id": 15,
-      "startMs": 76000,
-      "endMs": 83000,
+      "id": 14,
+      "startMs": 76620,
+      "endMs": 82880,
       "en": "Assumption 1. Your mind is in your brain's structure, arrangement and biochemistry.",
       "zh": "假设一：心智取决于大脑的结构、组织方式和生化活动。",
       "note": "三个名词并列；旁白的 in 用日常语言说心智依托大脑，并不是确定有一个具体存放位置。",
@@ -230,12 +215,12 @@
       ]
     },
     {
-      "id": 16,
-      "startMs": 83000,
-      "endMs": 88000,
-      "en": "The idea that everything about the mind can be found in the brain is called physicalism",
-      "zh": "片中把“有关心智的一切都可以从大脑中找到”称为物理主义，",
-      "note": "这是片中对哲学立场的简化；广义上说，心智现象依托物理过程，并不表示某张大脑连接图就足够。",
+      "id": 15,
+      "startMs": 83300,
+      "endMs": 92020,
+      "en": "The idea that everything about the mind can be found in the brain is called physicalism and it keeps our discussion within the domain of natural law.",
+      "zh": "片中把“有关心智的一切都可以从大脑中找到”称为物理主义，这样，我们就把讨论限在自然规律的范畴之内。",
+      "note": "这是片中对哲学立场的简化；广义上说，心智现象依托物理过程，并不表示某张大脑连接图就足够。 domain 指适用的领域；keeps ... within 表维持某个边界。",
       "vocabs": [
         {
           "word": "is called physicalism",
@@ -245,24 +230,9 @@
       ]
     },
     {
-      "id": 17,
-      "startMs": 88000,
-      "endMs": 92000,
-      "en": "and it keeps our discussion within the domain of natural law.",
-      "zh": "这样，我们就把讨论限在自然规律的范畴之内。",
-      "note": "domain 指适用的领域；keeps ... within 表维持某个边界。",
-      "vocabs": [
-        {
-          "word": "within the domain of natural law",
-          "meaning": "在自然规律的范畴内",
-          "example": "The philosopher wanted to keep the discussion within the domain of natural law."
-        }
-      ]
-    },
-    {
-      "id": 18,
-      "startMs": 92000,
-      "endMs": 97000,
+      "id": 16,
+      "startMs": 92640,
+      "endMs": 97480,
       "en": "Assumption 2. At some point we will understand the brain well enough",
       "zh": "假设二：未来某个时候，我们将能充分理解大脑，",
       "note": "这个时间短语常用于未指定的未来或过去时点；本句用 will，仍处在假设中。",
@@ -275,9 +245,9 @@
       ]
     },
     {
-      "id": 19,
-      "startMs": 97000,
-      "endMs": 103000,
+      "id": 17,
+      "startMs": 97480,
+      "endMs": 102880,
       "en": "and possess the technology to simulate all of its aspects to make a digital mind copy.",
       "zh": "并拥有能模拟它各个方面的技术，从而制造一份数字心智副本。",
       "note": "to 加动词原形说明目的；具备模拟大脑的能力与实现心智复制，都属于片中的假设。",
@@ -290,9 +260,9 @@
       ]
     },
     {
-      "id": 20,
-      "startMs": 104000,
-      "endMs": 111000,
+      "id": 18,
+      "startMs": 103680,
+      "endMs": 110840,
       "en": "Assumption 3. Computer software can host your mind, which means the mind is computable.",
       "zh": "假设三：计算机软件能承载你的心智，也就是说，心智是可计算的。",
       "note": "computable 指原则上可通过计算过程实现；在这里是待讨论的哲学和科学前提，并不是已验证的定理。",
@@ -305,12 +275,12 @@
       ]
     },
     {
-      "id": 21,
-      "startMs": 111000,
-      "endMs": 115000,
-      "en": "There is no physical property in the brain including consciousness",
-      "zh": "也就是，大脑的任何物理属性，包括意识在内，",
-      "note": "including 引出特别强调的成员；句意在下一条的 that cannot 从句才完整。",
+      "id": 19,
+      "startMs": 111420,
+      "endMs": 119280,
+      "en": "There is no physical property in the brain including consciousness that cannot be simulated accurately even if it requires a lot of code.",
+      "zh": "也就是，大脑的任何物理属性，包括意识在内，都不存在无法准确模拟的情形，即便这需要大量代码。",
+      "note": "including 引出特别强调的成员；句意在下一条的 that cannot 从句才完整。 cannot be 加过去分词是情态动词被动；与前面的 no 连成双重否定，表达该假设认为都能模拟。",
       "vocabs": [
         {
           "word": "including consciousness",
@@ -320,27 +290,12 @@
       ]
     },
     {
-      "id": 22,
-      "startMs": 115000,
-      "endMs": 120000,
-      "en": "that cannot be simulated accurately even if it requires a lot of code.",
-      "zh": "都不存在无法准确模拟的情形，即便这需要大量代码。",
-      "note": "cannot be 加过去分词是情态动词被动；与前面的 no 连成双重否定，表达该假设认为都能模拟。",
-      "vocabs": [
-        {
-          "word": "cannot be simulated accurately",
-          "meaning": "无法被准确模拟",
-          "example": "Some details cannot be simulated accurately with this model."
-        }
-      ]
-    },
-    {
-      "id": 23,
-      "startMs": 120000,
-      "endMs": 125000,
-      "en": "All of these assumptions have been proposed and challenged by scientists and philosophers",
-      "zh": "这三个假设都曾由科学家和哲学家提出，也都遭到过质疑，",
-      "note": "现在完成时被动表达此前发生并关系到现在的讨论；两个过去分词共享 have been。",
+      "id": 20,
+      "startMs": 120160,
+      "endMs": 127280,
+      "en": "All of these assumptions have been proposed and challenged by scientists and philosophers and they remain the subject of passionate debate.",
+      "zh": "这三个假设都曾由科学家和哲学家提出，也都遭到过质疑，时至今日，它们仍是激烈争论的话题。",
+      "note": "现在完成时被动表达此前发生并关系到现在的讨论；两个过去分词共享 have been。 the subject of 指被讨论的对象；passionate 强调观点和情绪投入很强。",
       "vocabs": [
         {
           "word": "have been proposed and challenged",
@@ -350,27 +305,12 @@
       ]
     },
     {
-      "id": 24,
-      "startMs": 125000,
-      "endMs": 128000,
-      "en": "and they remain the subject of passionate debate.",
-      "zh": "时至今日，它们仍是激烈争论的话题。",
-      "note": "the subject of 指被讨论的对象；passionate 强调观点和情绪投入很强。",
-      "vocabs": [
-        {
-          "word": "the subject of passionate debate",
-          "meaning": "激烈争论的话题",
-          "example": "The new design remains the subject of passionate debate."
-        }
-      ]
-    },
-    {
-      "id": 25,
-      "startMs": 128000,
-      "endMs": 131000,
-      "en": "With so many fundamental questions still unanswered,",
-      "zh": "由于还有这么多根本问题没有答案，",
-      "note": "with + 名词 + 过去分词或形容词交代伴随背景；still 强调未决状态仍持续。",
+      "id": 21,
+      "startMs": 127600,
+      "endMs": 133740,
+      "en": "With so many fundamental questions still unanswered, it's hard to discuss the topic without annoying someone.",
+      "zh": "由于还有这么多根本问题没有答案，聊这个话题，很难不惹恼某些人。",
+      "note": "with + 名词 + 过去分词或形容词交代伴随背景；still 强调未决状态仍持续。 without 后接 -ing 表没发生的伴随结果；有人不赞同的语气带一点自嘲。",
       "vocabs": [
         {
           "word": "fundamental questions still unanswered",
@@ -380,24 +320,9 @@
       ]
     },
     {
-      "id": 26,
-      "startMs": 131000,
-      "endMs": 134000,
-      "en": "it's hard to discuss the topic without annoying someone.",
-      "zh": "聊这个话题，很难不惹恼某些人。",
-      "note": "without 后接 -ing 表没发生的伴随结果；有人不赞同的语气带一点自嘲。",
-      "vocabs": [
-        {
-          "word": "without annoying someone",
-          "meaning": "而不惹恼某人",
-          "example": "It's hard to rearrange the shared shelves without annoying someone."
-        }
-      ]
-    },
-    {
-      "id": 27,
-      "startMs": 134000,
-      "endMs": 140000,
+      "id": 22,
+      "startMs": 134360,
+      "endMs": 139600,
       "en": "Whatever your position, every discussion of mind upload has to begin with the brain.",
       "zh": "但不管你站在哪一边，任何关于心智上传的讨论，都得从大脑说起。",
       "note": "Whatever + 名词短语可表示让步，相当于 no matter what your position is。",
@@ -410,9 +335,9 @@
       ]
     },
     {
-      "id": 28,
-      "startMs": 140000,
-      "endMs": 142000,
+      "id": 23,
+      "startMs": 140480,
+      "endMs": 142040,
       "en": "The brain in a nutshell.",
       "zh": "简单说说大脑。",
       "note": "in a nutshell 是“简而言之”的习语；这里单独作小标题，提醒接下来是概览。",
@@ -425,12 +350,12 @@
       ]
     },
     {
-      "id": 29,
-      "startMs": 142338,
-      "endMs": 149658,
-      "en": "The brain is the most complex biological structure known and deserves its own entire video, so",
-      "zh": "大脑是我们已知最复杂的生物结构，完全值得单独做一期影片，所以",
-      "note": "deserve 后接值得获得的事物；its own 强调专门为它做。",
+      "id": 24,
+      "startMs": 143080,
+      "endMs": 151960,
+      "en": "The brain is the most complex biological structure known and deserves its own entire video, so let's just take a brief look at it.",
+      "zh": "大脑是我们已知最复杂的生物结构，完全值得单独做一期影片，所以这里我们只简单看一下。",
+      "note": "deserve 后接值得获得的事物；its own 强调专门为它做。 take a look at 是常见搭配，brief 表示看得不久或只作概述。",
       "vocabs": [
         {
           "word": "deserves its own entire video",
@@ -440,27 +365,12 @@
       ]
     },
     {
-      "id": 30,
-      "startMs": 149658,
-      "endMs": 153097,
-      "en": "let's just take a brief look at it.",
-      "zh": "这里我们只简单看一下。",
-      "note": "take a look at 是常见搭配，brief 表示看得不久或只作概述。",
-      "vocabs": [
-        {
-          "word": "take a brief look at it",
-          "meaning": "简要看一下它",
-          "example": "Before the meeting, let's take a brief look at it."
-        }
-      ]
-    },
-    {
-      "id": 31,
-      "startMs": 153097,
-      "endMs": 158257,
-      "en": "[Science clarification] Roughly 86 billion neurons are communicating via a vast network of connections.",
-      "zh": "【科学说明】大脑约有 860 亿个神经元，通过庞大的连接网络彼此通信。",
-      "note": "via 引出途径；神经元数和连接数是影片为了说明尺度采用的粗略估计。",
+      "id": 25,
+      "startMs": 152400,
+      "endMs": 161280,
+      "en": "Around 100 billion neurons are communicating via one million billion connections that are sending signals up to 1,000 times each second,",
+      "zh": "大约一千亿个神经元通过一百万个十亿（即10的15次方）个连接相互通信，这些连接传递信号的频率据片中说法每秒最高达一千次，",
+      "note": "via 引出途径；神经元数和连接数是影片为了说明尺度采用的粗略估计。 原文的1000亿是常见历史约数；Azevedo等2009年测量估计成人男性大脑平均约861亿神经元，而非精确1000亿。https://pubmed.ncbi.nlm.nih.gov/19226510/ send signals 是发出信号，不表示每个神经元总以同样速率发放；原片数字不是实测的连续速率。",
       "vocabs": [
         {
           "word": "are communicating via",
@@ -470,27 +380,12 @@
       ]
     },
     {
-      "id": 32,
-      "startMs": 158257,
-      "endMs": 164377,
-      "en": "They are sending signals at widely different rates, changing with cell type and activity.",
-      "zh": "神经元发送信号的速率差异很大，随细胞类型和活动状态而变化。",
-      "note": "send signals 是发出信号，不表示每个神经元总以同样速率发放；原片数字不是实测的连续速率。",
-      "vocabs": [
-        {
-          "word": "sending signals",
-          "meaning": "发送信号",
-          "example": "The devices are sending signals to the same receiver."
-        }
-      ]
-    },
-    {
-      "id": 33,
-      "startMs": 164377,
-      "endMs": 166398,
-      "en": "There is no single event rate for every second of your waking life.",
-      "zh": "清醒时的神经活动速率也不是一个固定数字。",
-      "note": "waking 在这里指没有睡着的时段；不表示全脑每一秒都有固定的事件数。",
+      "id": 26,
+      "startMs": 161940,
+      "endMs": 165440,
+      "en": "which is one quadrillion events every second of your waking life.",
+      "zh": "按原片说法，就是你清醒时每秒有一千万亿次事件。",
+      "note": "waking 在这里指没有睡着的时段；不表示全脑每一秒都有固定的事件数。 one quadrillion 为10的15次方；前面连接数量及最高频率并不能直接作为全脑统一连续事件数来相乘。这是影片的粗略类比，不是实测。",
       "vocabs": [
         {
           "word": "of your waking life",
@@ -500,12 +395,12 @@
       ]
     },
     {
-      "id": 34,
-      "startMs": 166398,
-      "endMs": 171618,
-      "en": "And it's not just neurons, there are billions of supporting and immune cells of various",
-      "zh": "大脑里也不只有神经元，还有数以十亿计的支持细胞和免疫细胞，",
-      "note": "not just 引出“还有更多”，并不否定前面说的神经元。",
+      "id": 27,
+      "startMs": 165860,
+      "endMs": 173300,
+      "en": "And it's not just neurons, there are billions of supporting and immune cells of various types performing different jobs.",
+      "zh": "大脑里也不只有神经元，还有数以十亿计的支持细胞和免疫细胞，种类各异，分担不同工作。",
+      "note": "not just 引出“还有更多”，并不否定前面说的神经元。 分词短语承接上一条，说明不同细胞在做什么。",
       "vocabs": [
         {
           "word": "it's not just neurons",
@@ -515,27 +410,12 @@
       ]
     },
     {
-      "id": 35,
-      "startMs": 171618,
-      "endMs": 174098,
-      "en": "types performing different jobs.",
-      "zh": "种类各异，分担不同工作。",
-      "note": "分词短语承接上一条，说明不同细胞在做什么。",
-      "vocabs": [
-        {
-          "word": "performing different jobs",
-          "meaning": "承担不同工作",
-          "example": "The photo shows two volunteers performing different jobs."
-        }
-      ]
-    },
-    {
-      "id": 36,
-      "startMs": 174098,
-      "endMs": 178338,
-      "en": "On a macro level, many brain structures take on different roles, from",
-      "zh": "从宏观来看，大脑内许多结构发挥着不同作用，从",
-      "note": "macro level 指整体层次；所谓两个部分是影片的示意，并不是大脑只能分成两个功能区。",
+      "id": 28,
+      "startMs": 174100,
+      "endMs": 183040,
+      "en": "On a macro level, the brain can be divided in two sections with different roles, from breathing and heart rate to coordinating movement and involuntary reflexes.",
+      "zh": "从宏观层面说，大脑可以划分为两个承担不同作用的部分，呼吸、心率调节，乃至协调动作和不自主的反射。",
+      "note": "macro level 指整体层次；所谓两个部分是影片的示意，并不是大脑只能分成两个功能区。 involuntary 表示不是自主控制的；这里列出功能，不表示每项功能只由单一区域负责。",
       "vocabs": [
         {
           "word": "On a macro level",
@@ -545,26 +425,11 @@
       ]
     },
     {
-      "id": 37,
-      "startMs": 178338,
-      "endMs": 183938,
-      "en": "breathing and heart rate to coordinating movement and involuntary reflexes.",
-      "zh": "呼吸、心率调节，乃至协调动作和不自主的反射。",
-      "note": "involuntary 表示不是自主控制的；这里列出功能，不表示每项功能只由单一区域负责。",
-      "vocabs": [
-        {
-          "word": "involuntary reflexes",
-          "meaning": "不自主的反射",
-          "example": "The lesson distinguishes deliberate movements from involuntary reflexes."
-        }
-      ]
-    },
-    {
-      "id": 38,
-      "startMs": 183938,
-      "endMs": 189618,
-      "en": "The neocortex, part of the cerebral cortex, contributes to memory and",
-      "zh": "新皮层是大脑皮层的一部分，参与记忆以及",
+      "id": 29,
+      "startMs": 183320,
+      "endMs": 188160,
+      "en": "The most developed parts, the neocortex or the outermost layer of the brain,",
+      "zh": "其中最发达的部分，新皮层，也就是大脑最外层的一部分，",
       "note": "新皮层属于大脑皮层，与多种认知功能有关；记忆依赖多处脑区，并非单一区域存放。",
       "vocabs": [
         {
@@ -575,11 +440,11 @@
       ]
     },
     {
-      "id": 39,
-      "startMs": 189618,
-      "endMs": 194658,
-      "en": "our ability to plan, think and imagine, hope and dream.",
-      "zh": "计划、思考、想象，以及形成希望和梦想。",
+      "id": 30,
+      "startMs": 188480,
+      "endMs": 193260,
+      "en": "hold memories, our ability to plan, think and imagine, hope and dream.",
+      "zh": "掌管记忆，以及计划、思考、想象、希望和梦想的能力。",
       "note": "ability to 后接动词原形；后面并列列出影片讨论的其他认知活动。",
       "vocabs": [
         {
@@ -590,9 +455,9 @@
       ]
     },
     {
-      "id": 40,
-      "startMs": 194658,
-      "endMs": 199777,
+      "id": 31,
+      "startMs": 194040,
+      "endMs": 198740,
       "en": "Where exactly the you part of the brain is situated is not entirely clear.",
       "zh": "至于大脑里哪里最能代表那个“你”，这还没有明确答案。",
       "note": "entirely 修饰 clear，让否定保留余地，表示知道一些但并没有完整答案。",
@@ -605,12 +470,12 @@
       ]
     },
     {
-      "id": 41,
-      "startMs": 199777,
-      "endMs": 204537,
-      "en": "Areas like the precuneus cortex are part of wider networks associated with aspects of consciousness,",
-      "zh": "楔前叶等区域属于与意识某些方面有关的更广泛脑网络，",
-      "note": "precuneus 是脑区名称；它是相关网络的一部分，不是已确定最重要或唯一的意识所在。",
+      "id": 32,
+      "startMs": 199120,
+      "endMs": 204080,
+      "en": "We know that areas like the precuneus cortex have the greatest influence on our consciousness,",
+      "zh": "我们知道，楔前叶等脑区对我们的意识有很大的影响，",
+      "note": "precuneus 是脑区名称；它是相关网络的一部分，不是已确定最重要或唯一的意识所在。 “greatest”是影片概括，不代表科学界已达成对唯一或最大影响区域的共识。",
       "vocabs": [
         {
           "word": "the precuneus cortex",
@@ -620,9 +485,9 @@
       ]
     },
     {
-      "id": 42,
-      "startMs": 204537,
-      "endMs": 210297,
+      "id": 33,
+      "startMs": 204500,
+      "endMs": 209380,
       "en": "but also that several areas can network together to share tasks none of them can do alone.",
       "zh": "也知道许多脑区能组成网络，分担单独一个脑区无法完成的任务。",
       "note": "network 在这里作动词，说的是多个区域通过联系共同发挥作用。",
@@ -635,9 +500,9 @@
       ]
     },
     {
-      "id": 43,
-      "startMs": 210297,
-      "endMs": 214517,
+      "id": 34,
+      "startMs": 210300,
+      "endMs": 213280,
       "en": "The brain's building blocks are not exactly simple either.",
       "zh": "大脑的基础单元也一点不简单。",
       "note": "原义是积木；这里比喻构成复杂系统的基础单位。",
@@ -650,9 +515,9 @@
       ]
     },
     {
-      "id": 44,
-      "startMs": 214517,
-      "endMs": 218657,
+      "id": 35,
+      "startMs": 214100,
+      "endMs": 218060,
       "en": "Neurons are not just wires, they alter and process information.",
       "zh": "神经元不只是导线，它们还会改变和处理信息。",
       "note": "两个动词共用 information 作宾语，分别强调改变信息及对其加工。",
@@ -665,12 +530,12 @@
       ]
     },
     {
-      "id": 45,
-      "startMs": 218657,
-      "endMs": 223738,
-      "en": "Synapses, where signals are handed over from one neuron to the next, contain receptors",
-      "zh": "信号从一个神经元传到下一个神经元时，要经过叫作突触的地方，那里有受体，",
-      "note": "现在时被动强调传递过程；hand over 原可说把物件或责任交给别人。",
+      "id": 36,
+      "startMs": 218920,
+      "endMs": 227580,
+      "en": "Synapses, where signals are handed over from one neuron to the next, contain receptors for hundreds of chemical signals, opening them up to outside influence.",
+      "zh": "信号从一个神经元传到下一个神经元时，要经过叫作突触的地方，那里有受体，接收各种化学信号，所以突触也会受到其他信号的影响。",
+      "note": "现在时被动强调传递过程；hand over 原可说把物件或责任交给别人。 chemical 在这里说明传递信息的媒介，opening up 是让原先的状态受到更多影响。",
       "vocabs": [
         {
           "word": "are handed over",
@@ -680,24 +545,9 @@
       ]
     },
     {
-      "id": 46,
-      "startMs": 223738,
-      "endMs": 228577,
-      "en": "for hundreds of chemical signals, opening them up to outside influence.",
-      "zh": "接收各种化学信号，所以突触也会受到其他信号的影响。",
-      "note": "chemical 在这里说明传递信息的媒介，opening up 是让原先的状态受到更多影响。",
-      "vocabs": [
-        {
-          "word": "chemical signals",
-          "meaning": "化学信号",
-          "example": "The textbook uses a diagram to introduce chemical signals."
-        }
-      ]
-    },
-    {
-      "id": 47,
-      "startMs": 228577,
-      "endMs": 232657,
+      "id": 37,
+      "startMs": 227580,
+      "endMs": 232700,
       "en": "We have a basic understanding of how these work, and we can accurately predict their",
       "zh": "我们对这些机制已有基本认识，也能在小尺度上相当准确地预测",
       "note": "understanding of 引出理解的对象；basic 说明只达到基础层次。",
@@ -710,9 +560,9 @@
       ]
     },
     {
-      "id": 48,
-      "startMs": 232657,
-      "endMs": 238697,
+      "id": 38,
+      "startMs": 232700,
+      "endMs": 237280,
       "en": "behaviour at small scales, but there's a lot more to the brain than just nerve signals.",
       "zh": "其表现。但大脑的运作远不只有神经信号。",
       "note": "限定可预测的范围；局部行为可预测，不等于能预测整个系统的行为。",
@@ -725,12 +575,12 @@
       ]
     },
     {
-      "id": 49,
-      "startMs": 238697,
-      "endMs": 243457,
-      "en": "Neuromodulators also play important roles, like serotonin which affects our mood, or histamine which",
-      "zh": "神经调质也发挥重要作用，例如血清素与情绪有关，组胺",
-      "note": "血清素在这里是神经递质或调节信号，不能只归为激素；影响不等于单独决定情绪。",
+      "id": 39,
+      "startMs": 238120,
+      "endMs": 244340,
+      "en": "Hormones play a huge role, like serotonin which affects our mood, or histamine which helps us learn.",
+      "zh": "激素等信号分子也起着很大作用，比如影响情绪的血清素，或组胺，也参与一些与学习有关的活动。",
+      "note": "血清素在这里是神经递质或调节信号，不能只归为激素；影响不等于单独决定情绪。 字幕原样保留 hormones，科学上这些分子在脑内也作为神经递质和神经调质。 help 加人再接动词原形；组胺在大脑中也充当神经递质或调节信号，作用广泛，不固定等同于促进学习。",
       "vocabs": [
         {
           "word": "affects our mood",
@@ -740,24 +590,9 @@
       ]
     },
     {
-      "id": 50,
-      "startMs": 243457,
-      "endMs": 245537,
-      "en": "helps us learn.",
-      "zh": "也参与一些与学习有关的活动。",
-      "note": "help 加人再接动词原形；组胺在大脑中也充当神经递质或调节信号，作用广泛，不固定等同于促进学习。",
-      "vocabs": [
-        {
-          "word": "helps us learn",
-          "meaning": "有助于我们学习",
-          "example": "Good feedback often helps us learn."
-        }
-      ]
-    },
-    {
-      "id": 51,
-      "startMs": 245537,
-      "endMs": 250817,
+      "id": 40,
+      "startMs": 245020,
+      "endMs": 249780,
       "en": "The brain is influenced by our other parts too, from heart nerves to gut bacteria.",
       "zh": "身体其他部分也会影响大脑，从心脏相关的神经信号到肠道细菌都是例子。",
       "note": "gut 是肠道的常见说法；影片列举身体与大脑的联系，不表示一种因素能单独控制大脑。",
@@ -770,12 +605,12 @@
       ]
     },
     {
-      "id": 52,
-      "startMs": 250817,
-      "endMs": 254857,
-      "en": "What seemed like a very complicated system to begin with, gets even more complicated",
-      "zh": "原本就显得非常复杂的系统，其实还要复杂得多，",
-      "note": "这里强调最初就已经复杂；接着要说了解越多，复杂性越明显。",
+      "id": 41,
+      "startMs": 250280,
+      "endMs": 256180,
+      "en": "What seemed like a very complicated system to begin with, gets even more complicated the more we learn about it.",
+      "zh": "原本就显得非常复杂的系统，其实还要复杂得多，而且我们越了解它，就越能看见这种复杂性。",
+      "note": "这里强调最初就已经复杂；接着要说了解越多，复杂性越明显。 这是“越……越……”结构的一半，另一半用前一条的 even more complicated 表达。",
       "vocabs": [
         {
           "word": "to begin with",
@@ -785,27 +620,12 @@
       ]
     },
     {
-      "id": 53,
-      "startMs": 254857,
-      "endMs": 257017,
-      "en": "the more we learn about it.",
-      "zh": "而且我们越了解它，就越能看见这种复杂性。",
-      "note": "这是“越……越……”结构的一半，另一半用前一条的 even more complicated 表达。",
-      "vocabs": [
-        {
-          "word": "the more we learn about it",
-          "meaning": "我们对它了解越多",
-          "example": "The more we learn about it, the more questions we have."
-        }
-      ]
-    },
-    {
-      "id": 54,
-      "startMs": 257018,
-      "endMs": 262218,
-      "en": "To get this wildly interconnected mess of cells and meat and chemicals into a computer,",
-      "zh": "要把这些庞杂互联的细胞、组织和化学活动搬进电脑，",
-      "note": "wildly 在口语里强化程度；这里的“搬进电脑”指尝试建成数字表示。",
+      "id": 42,
+      "startMs": 256180,
+      "endMs": 265020,
+      "en": "To get this wildly interconnected mess of cells and meat and chemicals into a computer, we need a model that we can simulate in our digital world.",
+      "zh": "要把这些庞杂互联的细胞、组织和化学活动搬进电脑，我们得有一个能在数字环境里模拟的模型，",
+      "note": "wildly 在口语里强化程度；这里的“搬进电脑”指尝试建成数字表示。 that 引导定语从句限定 model；模拟的对象是表示系统的模型，不等于把原本的大脑完整复制。",
       "vocabs": [
         {
           "word": "wildly interconnected",
@@ -815,24 +635,9 @@
       ]
     },
     {
-      "id": 55,
-      "startMs": 262218,
-      "endMs": 265718,
-      "en": "we need a model that we can simulate in our digital world.",
-      "zh": "我们得有一个能在数字环境里模拟的模型，",
-      "note": "that 引导定语从句限定 model；模拟的对象是表示系统的模型，不等于把原本的大脑完整复制。",
-      "vocabs": [
-        {
-          "word": "a model that we can simulate",
-          "meaning": "一个我们能加以模拟的模型",
-          "example": "We need a model that we can simulate on a laptop."
-        }
-      ]
-    },
-    {
-      "id": 56,
-      "startMs": 265718,
-      "endMs": 267858,
+      "id": 43,
+      "startMs": 265580,
+      "endMs": 266640,
       "en": "Some sort of scan.",
       "zh": "也就得有某种扫描资料。",
       "note": "some sort of 表示还没有指定是哪一种；短句承接提出的模型。",
@@ -845,12 +650,12 @@
       ]
     },
     {
-      "id": 57,
-      "startMs": 267858,
-      "endMs": 272738,
-      "en": "Unfortunately, our scanning technology, like fMRI machines, is not nearly good enough",
-      "zh": "但功能性磁共振这类扫描技术，离满足这项要求还差得远。",
-      "note": "not nearly 强化“不够”的幅度；这里说扫描能力不能满足影片假设的逐一映射要求。",
+      "id": 44,
+      "startMs": 267800,
+      "endMs": 273780,
+      "en": "Unfortunately, our scanning technology, like fMRI machines, is not nearly good enough to attempt such a thing.",
+      "zh": "但功能性磁共振这类扫描技术，离满足这项要求还差得远。还不足以尝试这个设想。",
+      "note": "not nearly 强化“不够”的幅度；这里说扫描能力不能满足影片假设的逐一映射要求。 such a thing 回指刚才说的设想，不是指所有脑部研究。",
       "vocabs": [
         {
           "word": "not nearly good enough",
@@ -860,24 +665,9 @@
       ]
     },
     {
-      "id": 58,
-      "startMs": 272738,
-      "endMs": 274638,
-      "en": "to attempt such a thing.",
-      "zh": "还不足以尝试这个设想。",
-      "note": "such a thing 回指刚才说的设想，不是指所有脑部研究。",
-      "vocabs": [
-        {
-          "word": "attempt such a thing",
-          "meaning": "尝试做这样的事",
-          "example": "The editors wanted more evidence before they would attempt such a thing."
-        }
-      ]
-    },
-    {
-      "id": 59,
-      "startMs": 274638,
-      "endMs": 277818,
+      "id": 45,
+      "startMs": 274080,
+      "endMs": 276900,
       "en": "But there is a different method that seems very promising.",
       "zh": "不过，还有另一种方法，在影片看来颇有前景。",
       "note": "seems 保留判断余地；promising 表示值得继续研究，并非已经证明可大规模应用。",
@@ -890,12 +680,12 @@
       ]
     },
     {
-      "id": 60,
-      "startMs": 277818,
-      "endMs": 283018,
-      "en": "Cutting a brain into tiny slices and scanning them with a high-resolution electron microscope",
-      "zh": "研究人员在很小的脑组织样本上，借助电子显微成像观察连续薄片，",
-      "note": "with 引出观察工具；这里概述历史研究的成像方式，不是实验步骤。",
+      "id": 46,
+      "startMs": 277780,
+      "endMs": 286160,
+      "en": "Cutting a brain into tiny slices and scanning them with a high-resolution electron microscope to create an accurate map of all the cells and connections.",
+      "zh": "研究人员在很小的脑组织样本上，借助电子显微成像观察连续薄片，由此绘出样本内细胞及连接的细致图谱。",
+      "note": "with 引出观察工具；这里概述历史研究的成像方式，不是实验步骤。 map 不仅指地理地图，也可表示结构图谱；样本内的结构图不等于全脑活动模型。",
       "vocabs": [
         {
           "word": "with a high-resolution electron microscope",
@@ -905,27 +695,12 @@
       ]
     },
     {
-      "id": 61,
-      "startMs": 283138,
-      "endMs": 287418,
-      "en": "to create an accurate map of all the cells and connections.",
-      "zh": "由此绘出样本内细胞及连接的细致图谱。",
-      "note": "map 不仅指地理地图，也可表示结构图谱；样本内的结构图不等于全脑活动模型。",
-      "vocabs": [
-        {
-          "word": "an accurate map",
-          "meaning": "一幅精确的图谱",
-          "example": "The new survey produced an accurate map of the site."
-        }
-      ]
-    },
-    {
-      "id": 62,
-      "startMs": 287418,
-      "endMs": 292898,
-      "en": "In 2019, scientists successfully mapped a cubic millimetre of mouse brain, roughly",
-      "zh": "2019年，研究人员成功绘出了约一立方毫米小鼠脑组织的图谱，大约",
-      "note": "in 加年份标明历史时间；这是影片采用的案例，不代表当前研究极限。",
+      "id": 47,
+      "startMs": 286180,
+      "endMs": 294640,
+      "en": "In 2019, scientists successfully mapped a cubic millimetre of mouse brain, roughly the size of a big grain of sand.",
+      "zh": "2019年，研究人员成功绘出了约一立方毫米小鼠脑组织的图谱，大约就像一颗较大的沙粒那么大。",
+      "note": "in 加年份标明历史时间；这是影片采用的案例，不代表当前研究极限。 the size of 引出大小参照；沙粒比喻只为直观说明样本体积。",
       "vocabs": [
         {
           "word": "In 2019",
@@ -935,27 +710,12 @@
       ]
     },
     {
-      "id": 63,
-      "startMs": 292898,
-      "endMs": 295777,
-      "en": "the size of a big grain of sand.",
-      "zh": "就像一颗较大的沙粒那么大。",
-      "note": "the size of 引出大小参照；沙粒比喻只为直观说明样本体积。",
-      "vocabs": [
-        {
-          "word": "the size of a big grain of sand",
-          "meaning": "一颗大沙粒的大小",
-          "example": "The speck was the size of a big grain of sand."
-        }
-      ]
-    },
-    {
-      "id": 64,
-      "startMs": 295777,
-      "endMs": 297298,
-      "en": "It contained roughly 100,000",
-      "zh": "这块组织里有大约十万个",
-      "note": "contained 是 contain 的过去式；本条末尾被切断，十万个指什么需要接下一条。",
+      "id": 48,
+      "startMs": 295240,
+      "endMs": 301580,
+      "en": "It contained 100,000 neurons, with a billion synapses and four kilometers of nerve fibers.",
+      "zh": "这块组织里包含十万个个神经元、十亿个突触，以及总长约四千米的神经纤维。",
+      "note": "contained 是 contain 的过去式；本条末尾被切断，十万个指什么需要接下一条。 billion 在现代英语短数制中是十亿；本条承接上文的小鼠脑皮层样本，数字为当时报道的项目规模。",
       "vocabs": [
         {
           "word": "contained",
@@ -965,24 +725,9 @@
       ]
     },
     {
-      "id": 65,
-      "startMs": 297338,
-      "endMs": 303097,
-      "en": "neurons, with a billion synapses and four kilometers of nerve fibers.",
-      "zh": "个神经元、十亿个突触，以及总长约四千米的神经纤维。",
-      "note": "billion 在现代英语短数制中是十亿；本条承接上文的小鼠脑皮层样本，数字为当时报道的项目规模。",
-      "vocabs": [
-        {
-          "word": "a billion synapses",
-          "meaning": "十亿个突触",
-          "example": "The exhibit uses a diagram to help visitors imagine a billion synapses."
-        }
-      ]
-    },
-    {
-      "id": 66,
-      "startMs": 303097,
-      "endMs": 307777,
+      "id": 49,
+      "startMs": 302440,
+      "endMs": 306420,
       "en": "This grain of brain was cut into 25,000 slices.",
       "zh": "这么一小粒脑组织，被分成了 2.5 万片。",
       "note": "grain 原指一粒谷物或沙子；这里比喻样本小。This 回指前面的小鼠皮层样本。",
@@ -995,12 +740,12 @@
       ]
     },
     {
-      "id": 67,
-      "startMs": 307777,
-      "endMs": 312618,
-      "en": "Five electron microscopes ran continuously for five months, collecting more than 100",
-      "zh": "五台电子显微镜连续运行了五个月，采集了超过",
-      "note": "ran 在机器语境里是“运转”，不是“跑”；collecting 引出运行中收集的数据，数值在下一条完整。",
+      "id": 50,
+      "startMs": 307500,
+      "endMs": 313260,
+      "en": "Five electron microscopes ran continuously for five months, collecting more than 100 million images.",
+      "zh": "五台电子显微镜连续运行了五个月，采集了超过一亿张图像。",
+      "note": "ran 在机器语境里是“运转”，不是“跑”；collecting 引出运行中收集的数据，数值在下一条完整。 此处 million 与上一条的 100 连读组成 100 million，即一亿；以上是片中回顾的项目规模。",
       "vocabs": [
         {
           "word": "ran continuously",
@@ -1010,24 +755,9 @@
       ]
     },
     {
-      "id": 68,
-      "startMs": 312618,
-      "endMs": 314197,
-      "en": "million images.",
-      "zh": "一亿张图像。",
-      "note": "此处 million 与上一条的 100 连读组成 100 million，即一亿；以上是片中回顾的项目规模。",
-      "vocabs": [
-        {
-          "word": "million images",
-          "meaning": "百万张图像",
-          "example": "The archive holds nearly a million images."
-        }
-      ]
-    },
-    {
-      "id": 69,
-      "startMs": 314197,
-      "endMs": 318537,
+      "id": 51,
+      "startMs": 313260,
+      "endMs": 317340,
       "en": "It took three months to assemble the images into a 3D model.",
       "zh": "把这些图像拼成三维模型，又花了三个月。",
       "note": "assemble 可指把零件装起来，也可指把数据或图像拼成整体；It took + 时长 + to do 用来说明耗时。",
@@ -1040,9 +770,9 @@
       ]
     },
     {
-      "id": 70,
-      "startMs": 318537,
-      "endMs": 323818,
+      "id": 52,
+      "startMs": 318520,
+      "endMs": 322760,
       "en": "The completed data set fills up two million gigabytes of cloud storage.",
       "zh": "完成的数据集占据了两百万 GB 的云存储空间，按十进制约为 2 PB。",
       "note": "按十进制单位，1 PB 等于一百万 GB；fills up 在这里表示占用空间，不是暗示这是目前每个类似项目固定需要的容量。这是原片的历史样本估算。2025 年 MICrONS 的小鼠视觉皮层工作已将部分神经活动与连接图谱对应起来，仍不是全脑模拟或意识上传。",
@@ -1055,12 +785,12 @@
       ]
     },
     {
-      "id": 71,
-      "startMs": 323818,
-      "endMs": 328458,
-      "en": "To scan a whole human brain, we would have to repeat this effort a million times, which",
-      "zh": "如果按同样工作量推算，要扫描整个人脑，可能得把这项工作重复上百万次。",
-      "note": "a million 是一百万；此处是影片用当时样本作的线性放大比喻，不是已证实的硬件或工作量要求。",
+      "id": 53,
+      "startMs": 323520,
+      "endMs": 330020,
+      "en": "To scan a whole human brain, we would have to repeat this effort a million times, which is much easier said than done.",
+      "zh": "如果按同样工作量推算，要扫描整个人脑，可能得把这项工作重复上百万次。这做起来远比说起来难。",
+      "note": "a million 是一百万；此处是影片用当时样本作的线性放大比喻，不是已证实的硬件或工作量要求。 固定表达，said 和 done 都是过去分词；much 放在 easier 前强调难度差距。 影片中一百万倍是数量级类比，不是固定工程需求。2017年Allen Institute曾介绍小鼠皮层体积与成像规模：https://alleninstitute.org/news/the-quest-to-unravel-the-connectome 。2025年MICrONS项目公布相应区域约20万细胞、5亿突触和4公里轴突，区别在研究及统计口径：https://alleninstitute.org/news/revealing-the-largest-wiring-diagram-and-functional-map-of-the-brain-through-microns",
       "vocabs": [
         {
           "word": "repeat this effort a million times",
@@ -1070,24 +800,9 @@
       ]
     },
     {
-      "id": 72,
-      "startMs": 328458,
-      "endMs": 331137,
-      "en": "is much easier said than done. [Science clarification: this is rough scaling, not a fixed requirement.]",
-      "zh": "这做起来远比说起来难。【科学说明】这是数量级类比，并非固定的工程要求。",
-      "note": "固定表达，said 和 done 都是过去分词；much 放在 easier 前强调难度差距。",
-      "vocabs": [
-        {
-          "word": "easier said than done",
-          "meaning": "说起来容易，做起来难",
-          "example": "Keeping the chalk lines straight is easier said than done."
-        }
-      ]
-    },
-    {
-      "id": 73,
-      "startMs": 331137,
-      "endMs": 335818,
+      "id": 54,
+      "startMs": 330960,
+      "endMs": 335840,
       "en": "Even worse, to correctly simulate a brain, we might even have to map out much smaller",
       "zh": "更棘手的是，要准确模拟大脑，我们或许还得绘制更小尺度的",
       "note": "map out 强调有条理地标明结构或过程；might 表明是否需要更精细尺度尚属推测。",
@@ -1100,9 +815,9 @@
       ]
     },
     {
-      "id": 74,
-      "startMs": 335818,
-      "endMs": 340217,
+      "id": 55,
+      "startMs": 335840,
+      "endMs": 340220,
       "en": "building blocks to include the billions of underlying proteins, or even individual",
       "zh": "构成成分，纳入数十亿个相关蛋白质，甚至单个",
       "note": "underlying 指被设想为支撑上层现象的因素；片中提出可能需要的信息层级，并非已证明每个蛋白质都必须纳入。",
@@ -1115,9 +830,9 @@
       ]
     },
     {
-      "id": 75,
-      "startMs": 340217,
-      "endMs": 345637,
+      "id": 56,
+      "startMs": 340220,
+      "endMs": 345660,
       "en": "molecules that cause all the behaviors we see at the cellular level, which might",
       "zh": "分子。影片设想，这些成分与我们在细胞层面看到的活动有关，这样做也许",
       "note": "at … level 标出讨论现象的尺度；此处在提出可能的分辨率要求，并非已建立的完整模拟标准。",
@@ -1130,9 +845,9 @@
       ]
     },
     {
-      "id": 76,
-      "startMs": 345637,
-      "endMs": 352017,
+      "id": 57,
+      "startMs": 345660,
+      "endMs": 349800,
       "en": "produce more data than the capacity of all data storage on Earth.",
       "zh": "会产生超出当时全球总存储能力的数据。",
       "note": "capacity 表示能容纳的最大量；这里是建立在需要高精度数据的设想之上的量级推断，不是已测得的数据量。",
@@ -1145,12 +860,27 @@
       ]
     },
     {
-      "id": 77,
-      "startMs": 352737,
-      "endMs": 360497,
-      "en": "While all of these issues are annoying, the real question is how we turn the static blueprint",
-      "zh": "这些困难固然棘手，但真正的问题是，我们怎样把静态的",
-      "note": "blueprint 从建筑图纸引申为结构表征；静态连接图不记录每个神经单元随时间怎样活动。",
+      "id": 58,
+      "startMs": 351360,
+      "endMs": 354040,
+      "en": "Brain water to consciousness wine.",
+      "zh": "从脑之水到意识之酒。",
+      "note": "标题用将水变成酒的比喻，说明静态脑结构怎样成为有意识的动态系统。",
+      "vocabs": [
+        {
+          "word": "consciousness",
+          "meaning": "意识",
+          "example": "Researchers debate the nature of consciousness."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "startMs": 355040,
+      "endMs": 362620,
+      "en": "While all of these issues are annoying, the real question is how we turn the static blueprint of the brain into an active thing.",
+      "zh": "这些困难固然棘手，但真正的问题是，我们怎样把静态的大脑蓝图变成一个能活动的系统。",
+      "note": "blueprint 从建筑图纸引申为结构表征；静态连接图不记录每个神经单元随时间怎样活动。 active 在这里强调动态运行，与 static 相反；让模型运行不等于已经证明它有意识。",
       "vocabs": [
         {
           "word": "the static blueprint",
@@ -1160,27 +890,12 @@
       ]
     },
     {
-      "id": 78,
-      "startMs": 360497,
-      "endMs": 363577,
-      "en": "of the brain into an active thing.",
-      "zh": "大脑蓝图变成一个能活动的系统。",
-      "note": "active 在这里强调动态运行，与 static 相反；让模型运行不等于已经证明它有意识。",
-      "vocabs": [
-        {
-          "word": "an active thing",
-          "meaning": "能够活动的事物；会运行的系统",
-          "example": "With the motor switched on, the simple model becomes an active thing."
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "startMs": 363577,
-      "endMs": 368258,
-      "en": "Even if we have a scan, down to the level of synapses, we need laws and rules that",
-      "zh": "即便有了细到突触层面的扫描，仍需要规律和规则来",
-      "note": "down to 在这里指精细到更小的层级，而非垂直往下；扫描所描述的结构不自动给出随时间变化的规律。",
+      "id": 60,
+      "startMs": 363040,
+      "endMs": 369700,
+      "en": "Even if we have a scan, down to the level of synapses, we need laws and rules that animate the wiring diagram.",
+      "zh": "即便有了细到突触层面的扫描，仍需要规律和规则来让这张连接图动起来。",
+      "note": "down to 在这里指精细到更小的层级，而非垂直往下；扫描所描述的结构不自动给出随时间变化的规律。 wiring diagram 原指线路图，这里比喻神经连接结构；animate 指使模拟随时间变化，不是赋予主观感受。",
       "vocabs": [
         {
           "word": "down to the level of synapses",
@@ -1190,27 +905,12 @@
       ]
     },
     {
-      "id": 80,
-      "startMs": 368258,
-      "endMs": 370137,
-      "en": "animate the wiring diagram.",
-      "zh": "让这张连接图动起来。",
-      "note": "wiring diagram 原指线路图，这里比喻神经连接结构；animate 指使模拟随时间变化，不是赋予主观感受。",
-      "vocabs": [
-        {
-          "word": "animate the wiring diagram",
-          "meaning": "让连接图动起来；为连接图赋予动态",
-          "example": "The film team used arrows to animate the wiring diagram."
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "startMs": 370137,
-      "endMs": 374697,
-      "en": "To endow this static structure with life, update it with the various laws of chemical",
-      "zh": "为这座静态结构赋予活力，就得用化学结合、",
-      "note": "endow X with Y 是“使 X 具备 Y”；life 在这里是影片对动态模拟的形象说法，不是判定它已成为生命。",
+      "id": 61,
+      "startMs": 370060,
+      "endMs": 378320,
+      "en": "To endow this static structure with life, update it with the various laws of chemical binding, of electrodynamics, to animate the simulation.",
+      "zh": "为这座静态结构赋予活力，就得用化学结合、电动力学等规律来更新模型，让模拟动起来。",
+      "note": "endow X with Y 是“使 X 具备 Y”；life 在这里是影片对动态模拟的形象说法，不是判定它已成为生命。 animate 在这里指计算过程按规则发展，不仅是播放一张图；影片列举可能需要的物理规律，并未给出完整方案。",
       "vocabs": [
         {
           "word": "To endow this static structure with life",
@@ -1220,27 +920,12 @@
       ]
     },
     {
-      "id": 82,
-      "startMs": 374697,
-      "endMs": 379357,
-      "en": "binding, of electrodynamics, to animate the simulation.",
-      "zh": "电动力学等规律来更新模型，让模拟动起来。",
-      "note": "animate 在这里指计算过程按规则发展，不仅是播放一张图；影片列举可能需要的物理规律，并未给出完整方案。",
-      "vocabs": [
-        {
-          "word": "to animate the simulation",
-          "meaning": "让模拟动起来",
-          "example": "The designer added a time slider to animate the simulation."
-        }
-      ]
-    },
-    {
-      "id": 83,
-      "startMs": 379357,
-      "endMs": 384118,
-      "en": "So it becomes a dynamic active thing like a brain that exists from one microsecond",
-      "zh": "这样，它才可能成为像大脑那样不断活动和变化的系统，从一个微秒延续到",
-      "note": "from one … to the next 表示一刻接一刻持续，to the next 在下一条；不是每一套模拟都必须用这个固定步长。",
+      "id": 62,
+      "startMs": 379280,
+      "endMs": 388200,
+      "en": "So it becomes a dynamic active thing like a brain that exists from one microsecond to the next, that could evolve in time, think, see and act.",
+      "zh": "这样，它才可能成为像大脑那样不断活动和变化的系统，从一个微秒延续到下一个微秒，也许能随时间演变，思考、看见和行动。",
+      "note": "from one … to the next 表示一刻接一刻持续，to the next 在下一条；不是每一套模拟都必须用这个固定步长。 evolve 在这里是动态变化，不一定指生物进化；could 列举设想中的能力，不是已成功演示。",
       "vocabs": [
         {
           "word": "from one microsecond",
@@ -1250,24 +935,9 @@
       ]
     },
     {
-      "id": 84,
-      "startMs": 384118,
-      "endMs": 389197,
-      "en": "to the next, that could evolve in time, think, see and act.",
-      "zh": "下一个微秒，也许能随时间演变，思考、看见和行动。",
-      "note": "evolve 在这里是动态变化，不一定指生物进化；could 列举设想中的能力，不是已成功演示。",
-      "vocabs": [
-        {
-          "word": "evolve in time",
-          "meaning": "随时间演变",
-          "example": "We watched the shape evolve in time as the demonstration ran."
-        }
-      ]
-    },
-    {
-      "id": 85,
-      "startMs": 389197,
-      "endMs": 393997,
+      "id": 63,
+      "startMs": 388980,
+      "endMs": 392840,
       "en": "The reality is that we just don't know if this is possible to achieve.",
       "zh": "现实是，我们根本不知道能不能做到。",
       "note": "possible 在这里描述目标是否可实现；感知、行动或逼真输出是否代表产生了心智，仍是另一个问题。",
@@ -1280,9 +950,9 @@
       ]
     },
     {
-      "id": 86,
-      "startMs": 393997,
-      "endMs": 398597,
+      "id": 64,
+      "startMs": 393460,
+      "endMs": 397360,
       "en": "If our technology can give rise to real minds.",
       "zh": "也不知道我们的技术能不能产生真正的心智。",
       "note": "give rise to 表示导致某种结果或使它出现；此处的 If 接上条的不确定性，不是确认模拟已经有真正的心智。2024 年成年果蝇全脑连接图谱和人类皮层局部重建都属于结构测绘；并不能证明已复制意识。",
@@ -1295,9 +965,9 @@
       ]
     },
     {
-      "id": 87,
-      "startMs": 398597,
-      "endMs": 402118,
+      "id": 65,
+      "startMs": 398020,
+      "endMs": 400840,
       "en": "It all hinges on the nature of the problem.",
       "zh": "这全取决于问题本身的性质。",
       "note": "hinge on 字面像由铰链支撑，引申为结果系于某条件；后面接名词或从句。",
@@ -1310,12 +980,12 @@
       ]
     },
     {
-      "id": 88,
-      "startMs": 402118,
-      "endMs": 406997,
-      "en": "Are the brain and mind just complicated and a lot of work to figure out, or",
-      "zh": "大脑和心智只是非常繁复，需要花大量时间弄清楚，还是",
-      "note": "figure out 是“想明白、弄清”；这里的 complicated 指费功夫，但可能仍可逐项解决。",
+      "id": 66,
+      "startMs": 402020,
+      "endMs": 409640,
+      "en": "Are the brain and mind just complicated and a lot of work to figure out, or are they complex in a way that we can't solve?",
+      "zh": "大脑和心智只是非常繁复，需要花大量时间弄清楚，还是复杂到我们用这种思路也无法解决？",
+      "note": "figure out 是“想明白、弄清”；这里的 complicated 指费功夫，但可能仍可逐项解决。 in a way 后接 that 从句具体说明“怎么复杂”；这是作者区分费工夫与方法可能不够用的提问。",
       "vocabs": [
         {
           "word": "a lot of work to figure out",
@@ -1325,27 +995,12 @@
       ]
     },
     {
-      "id": 89,
-      "startMs": 407038,
-      "endMs": 410678,
-      "en": "are they complex in a way that we can't solve?",
-      "zh": "复杂到我们用这种思路也无法解决？",
-      "note": "in a way 后接 that 从句具体说明“怎么复杂”；这是作者区分费工夫与方法可能不够用的提问。",
-      "vocabs": [
-        {
-          "word": "complex in a way",
-          "meaning": "以某种方式复杂；复杂之处在于……",
-          "example": "The story is complex in a way that rewards rereading."
-        }
-      ]
-    },
-    {
-      "id": 90,
-      "startMs": 410678,
-      "endMs": 415077,
-      "en": "In the worst case, consciousness is more than the sum of the parts of the brain in",
-      "zh": "最不乐观的情况是，意识以某种",
-      "note": "more than the sum of its parts 常表示整体表现不能只靠逐项相加来解释；这里提出意识可能是这样，而不是已证实。",
+      "id": 67,
+      "startMs": 410360,
+      "endMs": 416620,
+      "en": "In the worst case, consciousness is more than the sum of the parts of the brain in a way that we don't realize yet.",
+      "zh": "最不乐观的情况是，意识以某种我们还没意识到的方式，超出了大脑各部分的总和。",
+      "note": "more than the sum of its parts 常表示整体表现不能只靠逐项相加来解释；这里提出意识可能是这样，而不是已证实。 否定结构中的 yet 表示到目前还没有；这是说明对意识问题的认识仍有限。",
       "vocabs": [
         {
           "word": "the sum of the parts",
@@ -1355,24 +1010,9 @@
       ]
     },
     {
-      "id": 91,
-      "startMs": 415077,
-      "endMs": 418118,
-      "en": "a way that we don't realize yet.",
-      "zh": "我们还没意识到的方式，超出了大脑各部分的总和。",
-      "note": "否定结构中的 yet 表示到目前还没有；这是说明对意识问题的认识仍有限。",
-      "vocabs": [
-        {
-          "word": "we don't realize yet",
-          "meaning": "我们现在还没意识到",
-          "example": "There may be a better arrangement that we don't realize yet."
-        }
-      ]
-    },
-    {
-      "id": 92,
-      "startMs": 418118,
-      "endMs": 422357,
+      "id": 68,
+      "startMs": 417620,
+      "endMs": 420920,
       "en": "Complex in a way that we can't solve by getting better scans.",
       "zh": "如果复杂之处在这里，单靠更好的扫描就解决不了。",
       "note": "by 加动名词表示手段；这里强调扫描分辨率提升与理解或复现意识不是同一个问题。",
@@ -1385,12 +1025,12 @@
       ]
     },
     {
-      "id": 93,
-      "startMs": 422357,
-      "endMs": 426877,
-      "en": "Just having a list of the ingredients might not be enough to get a good consciousness",
-      "zh": "只有一份配料清单，可能还做不出合格的“意识",
-      "note": "ingredients 是食谱成分；这里比喻即使知道系统由什么组成，也未必掌握整体如何运作。",
+      "id": 69,
+      "startMs": 422120,
+      "endMs": 427080,
+      "en": "Just having a list of the ingredients might not be enough to get a good consciousness cake.",
+      "zh": "只有一份配料清单，可能还做不出合格的“意识蛋糕”。",
+      "note": "ingredients 是食谱成分；这里比喻即使知道系统由什么组成，也未必掌握整体如何运作。 承接上一条的配料类比；蛋糕指组合后产生的整体，影片不是在说意识可以像食谱一样制作。",
       "vocabs": [
         {
           "word": "a list of the ingredients",
@@ -1400,24 +1040,9 @@
       ]
     },
     {
-      "id": 94,
-      "startMs": 426877,
-      "endMs": 428757,
-      "en": "cake.",
-      "zh": "蛋糕”。",
-      "note": "承接上一条的配料类比；蛋糕指组合后产生的整体，影片不是在说意识可以像食谱一样制作。",
-      "vocabs": [
-        {
-          "word": "cake",
-          "meaning": "蛋糕",
-          "example": "The cake looked simple, but the recipe had many steps."
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "startMs": 428757,
-      "endMs": 432518,
+      "id": 70,
+      "startMs": 428240,
+      "endMs": 432580,
       "en": "Right now we have a great starting point with tangible scientific results and an",
       "zh": "就影片当时而言，已有实在的科研成果作为良好起点，并且有一个",
       "note": "tangible 字面是“摸得着”，此处表示有具体可报告的结果；起点主要是可测绘的结构，并不等于实现了心智。",
@@ -1430,12 +1055,12 @@
       ]
     },
     {
-      "id": 96,
-      "startMs": 433478,
-      "endMs": 437838,
-      "en": "end goal, but the road to true simulation is unclear and requires a lot of",
-      "zh": "明确的终点，但通往真正脑模拟的路还不清晰，需要大量",
-      "note": "road to 用路来比喻达到目标所需的过程；真实复现动态、行为与证实意识仍是不同的评估问题。",
+      "id": 71,
+      "startMs": 432580,
+      "endMs": 439280,
+      "en": "end goal, but the road to true simulation is unclear and requires a lot of innovation and research.",
+      "zh": "明确的终点，但通往真正脑模拟的路还不清晰，需要大量创新与研究。",
+      "note": "road to 用路来比喻达到目标所需的过程；真实复现动态、行为与证实意识仍是不同的评估问题。 innovation 偏重提出并应用新方法，research 偏重系统探究；本条承接前一句所说的大量工作。",
       "vocabs": [
         {
           "word": "the road to true simulation",
@@ -1445,24 +1070,9 @@
       ]
     },
     {
-      "id": 97,
-      "startMs": 437838,
-      "endMs": 440638,
-      "en": "innovation and research.",
-      "zh": "创新与研究。",
-      "note": "innovation 偏重提出并应用新方法，research 偏重系统探究；本条承接前一句所说的大量工作。",
-      "vocabs": [
-        {
-          "word": "innovation and research",
-          "meaning": "创新与研究",
-          "example": "The museum's new wing is dedicated to innovation and research."
-        }
-      ]
-    },
-    {
-      "id": 98,
-      "startMs": 440638,
-      "endMs": 446437,
+      "id": 72,
+      "startMs": 440500,
+      "endMs": 445300,
       "en": "Humans have historically been horrible at predicting the pace of progress.",
       "zh": "从历史上看，人类一直很不擅长预测进步的速度。",
       "note": "pace 指推进节奏；historically 与现在完成时合用，是从历史经验作概括，不意味着每次预测都错。",
@@ -1475,12 +1085,12 @@
       ]
     },
     {
-      "id": 99,
-      "startMs": 446437,
-      "endMs": 449878,
-      "en": "In the best case, it's just a matter of doing the work and finding the right",
-      "zh": "往好的方向想，或许只是要踏实做下去，再找到合适的",
-      "note": "a matter of 后接名词或动名词，强调关键所在；这是作者列出的乐观情境。",
+      "id": 73,
+      "startMs": 446480,
+      "endMs": 450440,
+      "en": "In the best case, it's just a matter of doing the work and finding the right solutions.",
+      "zh": "往好的方向想，或许只是要踏实做下去，再找到合适的解决办法。",
+      "note": "a matter of 后接名词或动名词，强调关键所在；这是作者列出的乐观情境。 solutions 和上一条的 the right 连读；这里不是指已经找到的方案，而是猜想努力后可能找到。",
       "vocabs": [
         {
           "word": "a matter of doing the work",
@@ -1490,27 +1100,12 @@
       ]
     },
     {
-      "id": 100,
-      "startMs": 449878,
-      "endMs": 451198,
-      "en": "solutions.",
-      "zh": "解决办法。",
-      "note": "solutions 和上一条的 the right 连读；这里不是指已经找到的方案，而是猜想努力后可能找到。",
-      "vocabs": [
-        {
-          "word": "solutions",
-          "meaning": "解决办法；方案",
-          "example": "The team drew three possible solutions on the board."
-        }
-      ]
-    },
-    {
-      "id": 101,
-      "startMs": 451198,
-      "endMs": 452198,
-      "en": "It might not be necessary",
-      "zh": "也许并不需要",
-      "note": "might not 表示可能并非必要，不等于确定无须做；that 回指前面讨论的工作路线。",
+      "id": 74,
+      "startMs": 451220,
+      "endMs": 458420,
+      "en": "It might not be necessary to simulate every last cell down to the last atom. Instead it may be possible to simplify elements",
+      "zh": "也许并不需要……把每一个细胞都模拟到原子层面。另一种设想是把部分要素简化，",
+      "note": "might not 表示可能并非必要，不等于确定无须做；that 回指前面讨论的工作路线。 down to the last… 强调涵盖最细微的层级；这里是模型粒度的假设比较。",
       "vocabs": [
         {
           "word": "might not be necessary",
@@ -1520,24 +1115,9 @@
       ]
     },
     {
-      "id": 102,
-      "startMs": 452338,
-      "endMs": 458498,
-      "en": "to simulate every last cell down to the last atom. Instead it may be possible to simplify elements",
-      "zh": "……把每一个细胞都模拟到原子层面。另一种设想是把部分要素简化，",
-      "note": "down to the last… 强调涵盖最细微的层级；这里是模型粒度的假设比较。",
-      "vocabs": [
-        {
-          "word": "down to the last atom",
-          "meaning": "细致到每一个原子",
-          "example": "The illustration shows the imagined machine down to the last atom."
-        }
-      ]
-    },
-    {
-      "id": 103,
-      "startMs": 458498,
-      "endMs": 463937,
+      "id": 75,
+      "startMs": 458420,
+      "endMs": 463940,
       "en": "into probabilistic models that could match the behavior of the brain using a more manageable",
       "zh": "纳入概率模型，用数量更容易处理的",
       "note": "could 表示可能；match 在此指让模型的可观测行为与对象相近，不必意味着复制其每个构成要素。",
@@ -1550,9 +1130,9 @@
       ]
     },
     {
-      "id": 104,
-      "startMs": 463937,
-      "endMs": 469778,
+      "id": 76,
+      "startMs": 463940,
+      "endMs": 469860,
       "en": "number of simpler systems. So we really don't know if we will ever understand our brain and",
       "zh": "简单系统复现大脑的行为。我们不知道自己能否有一天对大脑和",
       "note": "if 引出间接的是非疑问，相当于 whether，后面要接陈述语序。",
@@ -1565,9 +1145,9 @@
       ]
     },
     {
-      "id": 105,
-      "startMs": 469778,
-      "endMs": 476418,
+      "id": 77,
+      "startMs": 469860,
+      "endMs": 476020,
       "en": "consciousness well enough to upload human minds. But the science is real and worth pursuing.",
       "zh": "意识理解得足够深入，进而上传人的心智。但相关科学研究确实存在，也值得探索。",
       "note": "well enough to 表示达到某个能力门槛；句中说的是未知门槛，不表示心智上传已可实现。",
@@ -1580,9 +1160,9 @@
       ]
     },
     {
-      "id": 106,
-      "startMs": 476418,
-      "endMs": 480658,
+      "id": 78,
+      "startMs": 476640,
+      "endMs": 480760,
       "en": "At the very least we will just learn a lot about ourselves and develop a bunch of new",
       "zh": "至少，我们会更了解自己，也会发展出一系列新的",
       "note": "very 加强 least；这里引出作者认为即使目标没达到，也可能获得的最低收益。",
@@ -1595,9 +1175,9 @@
       ]
     },
     {
-      "id": 107,
-      "startMs": 480737,
-      "endMs": 486178,
+      "id": 79,
+      "startMs": 480760,
+      "endMs": 486060,
       "en": "technologies. If we succeed this might put mind uploading well within the capabilities",
       "zh": "技术。如果成功，快速进步的计算机技术或许就足以实现",
       "note": "within the capabilities of 表示能力可以做到；if 和 might 一起明确这是带前提的设想。",
@@ -1610,9 +1190,9 @@
       ]
     },
     {
-      "id": 108,
-      "startMs": 486178,
-      "endMs": 492417,
+      "id": 80,
+      "startMs": 486060,
+      "endMs": 492300,
       "en": "of our rapidly progressing computer technology. The consequences for humanity and our future",
       "zh": "心智上传。至于它对人类和我们在这个宇宙中的未来意味着什么，",
       "note": "progressing 在这里作定语，说明持续发展；原片预测仍有赖于前文的未知突破。",
@@ -1625,12 +1205,12 @@
       ]
     },
     {
-      "id": 109,
-      "startMs": 492417,
-      "endMs": 502738,
-      "en": "in this universe are vast, creepy and amazing. The copy. In this scenario, successful mind uploading could give a copy functional",
-      "zh": "影响深远，既令人不安，也令人惊叹。按这个设想，成功上传可以让副本获得功能上的",
-      "note": "三个并列形容词表达旁白的复杂感受；functional immortality 跨到下一条，特指假设中的复制体持续存在。",
+      "id": 81,
+      "startMs": 492300,
+      "endMs": 496680,
+      "en": "in this universe are vast, creepy and amazing.",
+      "zh": "影响深远，既令人不安，也令人惊叹。",
+      "note": "三个并列形容词表达作者对假想未来的复杂感受。",
       "vocabs": [
         {
           "word": "vast, creepy and amazing",
@@ -1640,12 +1220,42 @@
       ]
     },
     {
-      "id": 110,
-      "startMs": 502738,
-      "endMs": 508818,
-      "en": "immortality. Unless damaged or deleted, your digital likeness could persist as long as a copy is stored",
-      "zh": "“永生”：只要副本仍被保存、没有损坏或被删，数字版的你就可能继续存在。",
-      "note": "as long as 提出条件；施用该条件的是假设中的数字副本，并不证明原来的主体或身份得到延续。",
+      "id": 82,
+      "startMs": 498200,
+      "endMs": 498720,
+      "en": "The copy.",
+      "zh": "副本。",
+      "note": "copy 在此指假设中的数字复制体。",
+      "vocabs": [
+        {
+          "word": "the copy",
+          "meaning": "副本",
+          "example": "The copy remains in the archive."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "startMs": 500120,
+      "endMs": 503520,
+      "en": "Successful mind uploading is functional immortality.",
+      "zh": "成功的心智上传就是功能上的永生。",
+      "note": "functional immortality 在这里是假设中的复制体持续存在，不代表技术已经实现，也不能证明原意识会延续。",
+      "vocabs": [
+        {
+          "word": "functional immortality",
+          "meaning": "功能上的永生；假想的持续存在",
+          "example": "The novel uses functional immortality as a fictional premise."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "startMs": 504220,
+      "endMs": 509260,
+      "en": "Unless damaged or deleted, you will continue to exist as long as a copy is stored somewhere.",
+      "zh": "除非遭到损坏或删除，只要某处还存有副本，你就会继续存在。",
+      "note": "as long as 提出条件；施用该条件的是假设中的数字副本，并不证明原来的主体或身份得到延续。 保留原作者的第二人称，你是否会与数字副本具备连续的主观意识是尚未解决的哲学和科学问题。",
       "vocabs": [
         {
           "word": "as long as a copy is stored",
@@ -1655,10 +1265,10 @@
       ]
     },
     {
-      "id": 111,
-      "startMs": 508818,
-      "endMs": 514978,
-      "en": "somewhere. Of course if the scan is corrupted in any of a myriad of ways your mind might get",
+      "id": 85,
+      "startMs": 509900,
+      "endMs": 514960,
+      "en": "Of course if the scan is corrupted in any of a myriad of ways your mind might get",
       "zh": "当然，如果扫描记录以许多可能的方式之一损坏，数字心智也可能",
       "note": "a myriad of 表示许许多多；corrupted 在这里用作数据损坏的假想说法，而不是诊断。",
       "vocabs": [
@@ -1670,9 +1280,9 @@
       ]
     },
     {
-      "id": 112,
-      "startMs": 514978,
-      "endMs": 521538,
+      "id": 86,
+      "startMs": 514960,
+      "endMs": 521600,
       "en": "corrupted too. You might be in an eternity of pain or paranoia or having an endless psychotic",
       "zh": "出错。作者设想，你也许会陷入没有尽头的痛苦、疑惧，或精神崩溃。",
       "note": "an eternity of 是“好像永无止境”的夸张；这里是科幻中对副本故障的想象，不是现实病程预测。",
@@ -1685,9 +1295,9 @@
       ]
     },
     {
-      "id": 113,
-      "startMs": 521538,
-      "endMs": 528338,
+      "id": 87,
+      "startMs": 521600,
+      "endMs": 528360,
       "en": "breakdown. The question if this digital mind is you opens another whole can of worms. For now",
       "zh": "而这个数字心智到底是不是你，又牵出一大堆难题。这里先",
       "note": "open a can of worms 是习语，表示一探究就引发很多麻烦；这里指身份是否延续的哲学难题。",
@@ -1700,9 +1310,9 @@
       ]
     },
     {
-      "id": 114,
-      "startMs": 528338,
-      "endMs": 534418,
+      "id": 88,
+      "startMs": 528360,
+      "endMs": 534460,
       "en": "we'll just assume that your digital mind at least feels like it's you. How would mind",
       "zh": "假设它至少自我感觉还是你。那么，心智",
       "note": "feel like 在这里表示主观体验，不等于观察者证明二者身份相同；we'll assume 表明这是临时前提。",
@@ -1715,9 +1325,9 @@
       ]
     },
     {
-      "id": 115,
-      "startMs": 534418,
-      "endMs": 540497,
+      "id": 89,
+      "startMs": 534460,
+      "endMs": 540380,
       "en": "uploading change your outlook on life? Will you feel safer knowing that death is not necessarily",
       "zh": "上传会怎样改变你看待人生的方式？知道死亡未必是",
       "note": "outlook on 指看待某主题的总体态度；这两句以问题探索可能反应，而非断定答案。",
@@ -1730,9 +1340,9 @@
       ]
     },
     {
-      "id": 116,
-      "startMs": 540497,
-      "endMs": 546097,
+      "id": 90,
+      "startMs": 540380,
+      "endMs": 545880,
       "en": "the end? Or would you try to be super safe to avoid dying before your mind is uploaded?",
       "zh": "终点，你会更安心吗？还是会格外小心，免得在心智上传前死去？",
       "note": "before 引导时间从句；is uploaded 是被动。旁白在设想心理反应，不是在解释现有技术。",
@@ -1745,9 +1355,9 @@
       ]
     },
     {
-      "id": 117,
-      "startMs": 547458,
-      "endMs": 553458,
+      "id": 91,
+      "startMs": 547020,
+      "endMs": 553200,
       "en": "If scanning technology does become advanced enough your biological and digital versions",
       "zh": "如果有一天扫描技术真能成熟到那个程度，你的生物版本和数字版本",
       "note": "does 加动词原形表示强调，但仍在 if 条件之内，并不保证会发生。",
@@ -1760,9 +1370,9 @@
       ]
     },
     {
-      "id": 118,
-      "startMs": 553458,
-      "endMs": 559937,
+      "id": 92,
+      "startMs": 553200,
+      "endMs": 559560,
       "en": "could coexist. You could help each other out by making your biological lifespan more enjoyable",
       "zh": "也许能同时存在。两个版本可以互相帮忙，让生物版本的人生更愉快，",
       "note": "help out 较口语，常指在对方需要时帮忙；each other 表示相互。",
@@ -1775,9 +1385,9 @@
       ]
     },
     {
-      "id": 119,
-      "startMs": 560018,
-      "endMs": 566658,
+      "id": 93,
+      "startMs": 559560,
+      "endMs": 566520,
       "en": "and the future of the copy more secure. Whatever happens your mind copy will begin a completely",
       "zh": "也让副本的未来更安稳。不管怎样，按这个设想，你的心智副本会开启一段全新的",
       "note": "of 引出所属对象；more secure 意为更稳妥，并不是安全或继续存在的保证。",
@@ -1790,9 +1400,9 @@
       ]
     },
     {
-      "id": 120,
-      "startMs": 566658,
-      "endMs": 572258,
+      "id": 94,
+      "startMs": 566520,
+      "endMs": 572180,
       "en": "new life once it opens their digital eyes for the first time. Having a functional body is",
       "zh": "生活，从它第一次睁开虚拟的眼睛开始。拥有一具能活动的身体，",
       "note": "digital eyes 用来想象副本第一次感知模拟环境，并非说它必然有与人眼类似的器官。",
@@ -1805,9 +1415,9 @@
       ]
     },
     {
-      "id": 121,
-      "startMs": 572258,
-      "endMs": 578658,
+      "id": 95,
+      "startMs": 572180,
+      "endMs": 578720,
       "en": "actually quite nice and you're pretty used to it. Food, love, pain and exhaustion all of",
       "zh": "确实挺好，你也早已习惯。食物、爱、痛苦和疲惫，这",
       "note": "be used to 表示习惯，后接名词或动名词；不同于 used to do 指过去常做的事。",
@@ -1820,9 +1430,9 @@
       ]
     },
     {
-      "id": 122,
-      "startMs": 578658,
-      "endMs": 583538,
+      "id": 96,
+      "startMs": 578720,
+      "endMs": 583520,
       "en": "these things are parts of us that we must live with. But in the end they are the result",
       "zh": "些都伴随我们一起生活。不过，按影片的简化说法，它们最终都和",
       "note": "live with 不只指同住，也可指接受并与某种处境共存；原片随后切入对体验的简化描述。",
@@ -1835,9 +1445,9 @@
       ]
     },
     {
-      "id": 123,
-      "startMs": 583538,
-      "endMs": 589378,
+      "id": 97,
+      "startMs": 583520,
+      "endMs": 589140,
       "en": "of neurons firing in your brain. So while you could decide to live in a simulated body",
       "zh": "大脑里的神经元活动有关。所以，你可以选择生活在模拟身体里，",
       "note": "simulated 说明身体仅存在于虚拟环境；将复杂体验归为神经元放电是影片的简化，不足以解决主观体验问题。",
@@ -1850,9 +1460,9 @@
       ]
     },
     {
-      "id": 124,
-      "startMs": 589378,
-      "endMs": 595377,
+      "id": 98,
+      "startMs": 589620,
+      "endMs": 595460,
       "en": "it might be optional for a digital mind. Falling in love might lose meaning if you can have it at",
       "zh": "但对数字心智而言，这也许不是必需的。如果按一下按钮就能体验坠入爱河，",
       "note": "optional 指不是必需的；might 保留假设性，it 指使用模拟身体。",
@@ -1865,9 +1475,9 @@
       ]
     },
     {
-      "id": 125,
-      "startMs": 595377,
-      "endMs": 601458,
+      "id": 99,
+      "startMs": 595460,
+      "endMs": 601480,
       "en": "the press of a button. Instead you might end up searching for new extraordinary experiences.",
       "zh": "那种体验可能就失去意义。也许你反而会去寻找非比寻常的新体验。",
       "note": "at the press of a button 表示几乎立即、轻易触发；片中是虚拟体验的夸张表达，并非现实体验可如此复制。",
@@ -1880,9 +1490,9 @@
       ]
     },
     {
-      "id": 126,
-      "startMs": 602338,
-      "endMs": 607297,
+      "id": 100,
+      "startMs": 602180,
+      "endMs": 607500,
       "en": "Walk on the surface of the sun. Speed up time to skip past a few boring months.",
       "zh": "在模拟世界里走上太阳表面，或者加快时间，跳过无聊的几个月。",
       "note": "skip past 表示跳过一段内容或时间；本句的漫步和加速都发生在假想的虚拟环境里。",
@@ -1895,9 +1505,9 @@
       ]
     },
     {
-      "id": 127,
-      "startMs": 607338,
-      "endMs": 615458,
+      "id": 101,
+      "startMs": 609300,
+      "endMs": 615900,
       "en": "experience a simulation of the past. Your perspectives and priorities will change as",
       "zh": "体验一段模拟出来的过去。当你继续以这种",
       "note": "simulation 强调是重现或模拟，而不是回到真实的过去。",
@@ -1910,9 +1520,9 @@
       ]
     },
     {
-      "id": 128,
-      "startMs": 615458,
-      "endMs": 622658,
+      "id": 102,
+      "startMs": 615900,
+      "endMs": 622680,
       "en": "you continue to exist in this liberated form. The longer digital minds exist, eventually they",
       "zh": "不再受原本身体限制的形式存在时，你的视角与优先事项都会改变。数字心智存在得越久，",
       "note": "liberated 指片中假想的限制解除，不表示现实中能上传意识。",
@@ -1925,9 +1535,9 @@
       ]
     },
     {
-      "id": 129,
-      "startMs": 622658,
-      "endMs": 627498,
+      "id": 103,
+      "startMs": 622680,
+      "endMs": 627540,
       "en": "will likely gain greater knowledge of themselves and an ability to change their own contents.",
       "zh": "或许就会越了解自己，也更能改变自身的内容。",
       "note": "gain 表示逐步获得；likely 保留了未来推测。",
@@ -1940,9 +1550,9 @@
       ]
     },
     {
-      "id": 130,
-      "startMs": 627498,
-      "endMs": 633298,
+      "id": 104,
+      "startMs": 628040,
+      "endMs": 633340,
       "en": "This can be as simple as deleting a memory that bugs you. You might change aspects of",
       "zh": "可能只是删掉一段让你心烦的记忆这么简单。你也许还会改变",
       "note": "bug 作动词是口语，指让人心烦；删记忆是虚构设定。",
@@ -1955,9 +1565,9 @@
       ]
     },
     {
-      "id": 131,
-      "startMs": 633298,
-      "endMs": 639417,
+      "id": 105,
+      "startMs": 633340,
+      "endMs": 639440,
       "en": "your personality like grudges, addictions, or laziness. Without the constraints of biology,",
       "zh": "性格里的某些部分，比如怨恨、成瘾或懒散。要是不受生理条件限制，",
       "note": "constraint 指不能轻易突破的条件；本段并不是治疗或自我改造指南。",
@@ -1970,12 +1580,12 @@
       ]
     },
     {
-      "id": 132,
-      "startMs": 639417,
-      "endMs": 644578,
-      "en": "your abilities might move up as technology progresses while your priorities or goals",
-      "zh": "你的能力也许会随着技术进步而提升，但你的优先事项或目标",
-      "note": "as 在这里表示两个变化伴随发生。",
+      "id": 106,
+      "startMs": 639980,
+      "endMs": 648940,
+      "en": "your abilities might move up as technology progresses while your priorities or goals might become more and more foreign to your original brain if it's still alive.",
+      "zh": "你的能力也许会随着技术进步而提升，但你的优先事项或目标可能和原本的你差得越来越远，假如原来的大脑还活着的话。",
+      "note": "as 在这里表示两个变化伴随发生。 foreign to 表示与原先经验或想法不相符，不指国籍。",
       "vocabs": [
         {
           "word": "as technology progresses",
@@ -1985,24 +1595,9 @@
       ]
     },
     {
-      "id": 133,
-      "startMs": 644578,
-      "endMs": 648737,
-      "en": "might become more and more foreign to your original brain if it's still alive.",
-      "zh": "可能和原本的你差得越来越远，假如原来的大脑还活着的话。",
-      "note": "foreign to 表示与原先经验或想法不相符，不指国籍。",
-      "vocabs": [
-        {
-          "word": "more and more foreign",
-          "meaning": "越来越陌生；越来越疏远",
-          "example": "The old routine felt more and more foreign after the move."
-        }
-      ]
-    },
-    {
-      "id": 134,
-      "startMs": 648737,
-      "endMs": 655458,
+      "id": 107,
+      "startMs": 649900,
+      "endMs": 655460,
       "en": "Waking up to the true potential of digital immortality will be gradual. You can start",
       "zh": "在这个设想里，人们会逐渐意识到数字永生究竟意味着什么。你可以着手做些",
       "note": "potential 是可能达到的能力；digital immortality 在片中是思想实验。",
@@ -2015,12 +1610,12 @@
       ]
     },
     {
-      "id": 135,
-      "startMs": 655458,
-      "endMs": 659898,
-      "en": "projects that would take more than a lifetime to complete. Scientists could",
-      "zh": "一辈子都不够做完的项目。科学家或许可以",
-      "note": "more than 说明超过比较界限；这里说的是完成项目的时长。",
+      "id": 108,
+      "startMs": 655460,
+      "endMs": 664280,
+      "en": "projects that would take more than a lifetime to complete. Scientists could accumulate an incredible amount of knowledge leading to discoveries that could revolutionize",
+      "zh": "一辈子都不够做完的项目。科学家或许可以积累大量知识，继而取得可能彻底改变",
+      "note": "more than 说明超过比较界限；这里说的是完成项目的时长。 leading to 是分词短语，用于衔接可能出现的结果。",
       "vocabs": [
         {
           "word": "more than a lifetime",
@@ -2030,24 +1625,9 @@
       ]
     },
     {
-      "id": 136,
-      "startMs": 659938,
-      "endMs": 664218,
-      "en": "accumulate an incredible amount of knowledge leading to discoveries that could revolutionize",
-      "zh": "积累大量知识，继而取得可能彻底改变",
-      "note": "leading to 是分词短语，用于衔接可能出现的结果。",
-      "vocabs": [
-        {
-          "word": "leading to discoveries",
-          "meaning": "进而带来发现",
-          "example": "The archive preserves notebooks leading to discoveries in astronomy."
-        }
-      ]
-    },
-    {
-      "id": 137,
-      "startMs": 664218,
-      "endMs": 669898,
+      "id": 109,
+      "startMs": 664280,
+      "endMs": 669840,
       "en": "the world. Adventurers could upload themselves onto small spaceships and embark on journeys",
       "zh": "世界的发现。冒险家或许还能把自己上传到小飞船上，踏上",
       "note": "embark on 指开始旅程或一项长期事业；飞船上传只是虚构情节。",
@@ -2060,9 +1640,9 @@
       ]
     },
     {
-      "id": 138,
-      "startMs": 669898,
-      "endMs": 674618,
+      "id": 110,
+      "startMs": 669840,
+      "endMs": 674720,
       "en": "to the stars, just putting themselves on pause for thousands of years at a time.",
       "zh": "星际旅程，一暂停就是数千年。",
       "note": "放在时长之后表示每次连续这么久。",
@@ -2075,9 +1655,9 @@
       ]
     },
     {
-      "id": 139,
-      "startMs": 674618,
-      "endMs": 680697,
+      "id": 111,
+      "startMs": 675900,
+      "endMs": 680640,
       "en": "Although it's unlikely that every digital mind will work for the benefit of humanity,",
       "zh": "不过，不太可能每个数字心智都会为了人类的福祉而工作，",
       "note": "for the benefit of 说明谁从某行动中获益。",
@@ -2090,9 +1670,9 @@
       ]
     },
     {
-      "id": 140,
-      "startMs": 680697,
-      "endMs": 687538,
+      "id": 112,
+      "startMs": 681140,
+      "endMs": 687720,
       "en": "since our current meat versions don't do that either. Some will seek power and influence and",
       "zh": "毕竟，有血有肉的我们现在也不是人人都这么做。有些会追逐权力和影响力，",
       "note": "seek 是主动追求；这里只在列举虚构角色的动机。",
@@ -2105,9 +1685,9 @@
       ]
     },
     {
-      "id": 141,
-      "startMs": 687697,
-      "endMs": 692738,
+      "id": 113,
+      "startMs": 687720,
+      "endMs": 692780,
       "en": "will have a literal eternity of trying to create empires. Others will begin hoarding",
       "zh": "用无尽的时间去建立自己的帝国。还有些会囤积",
       "note": "literal 强调按字面理解；无尽时间本身仍是设想。",
@@ -2120,9 +1700,9 @@
       ]
     },
     {
-      "id": 142,
-      "startMs": 692738,
-      "endMs": 697178,
+      "id": 114,
+      "startMs": 692780,
+      "endMs": 697160,
       "en": "as many resources for themselves as possible as they compete with other minds trying",
       "zh": "尽可能多的资源，与同样想这么做的其他心智",
       "note": "与后面的 as possible 连用；many 用于可数复数。",
@@ -2135,9 +1715,9 @@
       ]
     },
     {
-      "id": 143,
-      "startMs": 697178,
-      "endMs": 702497,
+      "id": 115,
+      "startMs": 697160,
+      "endMs": 702400,
       "en": "to do the same. The longer they live, the less sympathy they may feel for simple",
       "zh": "竞争。它们活得越久，对那些",
       "note": "与后面的 the less 搭配，构成“越……越……”；实际结果并不确定。",
@@ -2150,9 +1730,9 @@
       ]
     },
     {
-      "id": 144,
-      "startMs": 702497,
-      "endMs": 709497,
+      "id": 116,
+      "startMs": 702760,
+      "endMs": 708740,
       "en": "meat beings. Or imagine immortal cult leaders who propagate lies and invent religions,",
       "zh": "有血有肉的生命也许就越缺少同情。再想象一下，有永生的教派领袖传播谎言、创立宗教，",
       "note": "immortal 形容不会死亡；本句中是科幻设想，不是现实人物。",
@@ -2165,9 +1745,9 @@
       ]
     },
     {
-      "id": 145,
-      "startMs": 709497,
-      "endMs": 714298,
+      "id": 117,
+      "startMs": 709280,
+      "endMs": 714320,
       "en": "fine-tuning and perfecting their dogma over hundreds of years. Or perhaps none",
       "zh": "用几百年来一点点调整、完善教条。也可能",
       "note": "over 说明事情在多长一段时间里发生或发展。",
@@ -2180,9 +1760,9 @@
       ]
     },
     {
-      "id": 146,
-      "startMs": 714298,
-      "endMs": 721058,
+      "id": 118,
+      "startMs": 714320,
+      "endMs": 721020,
       "en": "of all that. Maybe our minds are not made for immortality, and digital minds will just",
       "zh": "这一切都不会发生。也许心智根本不适合永生，数字心智最后只是",
       "note": "not made for 在此表示不具备适应某种条件的特点。",
@@ -2195,9 +1775,9 @@
       ]
     },
     {
-      "id": 147,
-      "startMs": 721058,
-      "endMs": 726458,
+      "id": 119,
+      "startMs": 721020,
+      "endMs": 726420,
       "en": "become rigid and unproductive and retire after a very long life, having experienced",
       "zh": "变得僵化、再也做不出什么，活了很久之后就退下来，那时已经",
       "note": "两个形容词并列，描述作者想象的另一种结局。",
@@ -2210,9 +1790,9 @@
       ]
     },
     {
-      "id": 148,
-      "startMs": 726458,
-      "endMs": 731498,
+      "id": 120,
+      "startMs": 726420,
+      "endMs": 731360,
       "en": "everything they could ever want to. It's hard to predict how much good or bad",
       "zh": "把想体验的都体验过了。很难预测，一个",
       "note": "hard to 加动词原形表示某事做起来不容易，保留不确定性。",
@@ -2225,9 +1805,9 @@
       ]
     },
     {
-      "id": 149,
-      "startMs": 731498,
-      "endMs": 737497,
+      "id": 121,
+      "startMs": 731360,
+      "endMs": 737680,
       "en": "a self-improving mind could do with hundreds or thousands of years of free time.",
       "zh": "能自我改进的心智，如果有数百年甚至数千年的时间，能做出多少好事或坏事。",
       "note": "两种规模并列，强调想象中的跨度，不是已经实现的能力。",
@@ -2240,9 +1820,9 @@
       ]
     },
     {
-      "id": 150,
-      "startMs": 737497,
-      "endMs": 746097,
+      "id": 122,
+      "startMs": 739740,
+      "endMs": 746060,
       "en": "And now we'd like to tell you a story about a Kurzgesagt video that took us over 1,000 hours",
       "zh": "接下来，我们想讲一个 Kurzgesagt 视频的故事。做它花了我们一千多个小时，",
       "note": "take 加人和时长表示耗时；数字来自创作者自己的叙述。",
@@ -2255,9 +1835,9 @@
       ]
     },
     {
-      "id": 151,
-      "startMs": 746097,
-      "endMs": 751977,
+      "id": 123,
+      "startMs": 746060,
+      "endMs": 751960,
       "en": "to create. It all started with a simple idea. We stumbled upon something truly awe-inspiring,",
       "zh": "一切都从一个简单的点子开始。我们偶然发现了一件真正令人惊叹的事，",
       "note": "stumble upon 不表示有计划地寻找。",
@@ -2270,9 +1850,9 @@
       ]
     },
     {
-      "id": 152,
-      "startMs": 751977,
-      "endMs": 756138,
+      "id": 124,
+      "startMs": 752340,
+      "endMs": 756440,
       "en": "a piece of knowledge so important we wanted to share it with as many people as possible.",
       "zh": "这个知识点太重要了，我们想把它分享给尽可能多的人。",
       "note": "as many as possible 用于尽量扩大可数对象的数量。",
@@ -2285,9 +1865,9 @@
       ]
     },
     {
-      "id": 153,
-      "startMs": 756138,
-      "endMs": 761618,
+      "id": 125,
+      "startMs": 756940,
+      "endMs": 761600,
       "en": "So we got to work. It took many days and nights, but finally we managed to",
       "zh": "于是开始动工。忙了许多个白天和夜晚，总算",
       "note": "manage to 表示经过努力成功做某事；动作跨到下一条。",
@@ -2300,9 +1880,9 @@
       ]
     },
     {
-      "id": 154,
-      "startMs": 761618,
-      "endMs": 766377,
+      "id": 126,
+      "startMs": 761600,
+      "endMs": 766400,
       "en": "craft a perfect script. Then the illustration and animation birbs took over and the",
       "zh": "打磨出一份满意的脚本。接着，负责插画和动画的“小鸟们”接手，",
       "note": "此处表示工作进入下一环节；“小鸟们”是频道对团队的俏皮称呼。",
@@ -2315,9 +1895,9 @@
       ]
     },
     {
-      "id": 155,
-      "startMs": 766377,
-      "endMs": 772577,
+      "id": 127,
+      "startMs": 766400,
+      "endMs": 772560,
       "en": "visual magic began. And at last, after over 1,000 hours of hard work, this video was ready to be",
       "zh": "让画面有了魔力。终于，在一千多个小时的辛苦工作后，这支视频已经准备好",
       "note": "after 引出下一事件之前的投入；时长是频道的制作叙述。",
@@ -2330,9 +1910,9 @@
       ]
     },
     {
-      "id": 156,
-      "startMs": 772577,
-      "endMs": 778057,
+      "id": 128,
+      "startMs": 772560,
+      "endMs": 778100,
       "en": "released to the world, bringing joy and inspiration to so many people. So what was",
       "zh": "发布，给许多人带去欢乐和灵感。那么，究竟是",
       "note": "to the world 表示面向公众，并不意味着每个人都看到了。",
@@ -2345,9 +1925,9 @@
       ]
     },
     {
-      "id": 157,
-      "startMs": 778057,
-      "endMs": 784377,
+      "id": 129,
+      "startMs": 778100,
+      "endMs": 784460,
       "en": "this very special video that took so much time, so much love and so much effort to create?",
       "zh": "哪支特别的视频，值得我们投入这么多时间、热爱和心力呢？",
       "note": "effort 在此为不可数名词；反复用 so much 营造悬念。",
@@ -2360,9 +1940,9 @@
       ]
     },
     {
-      "id": 158,
-      "startMs": 784677,
-      "endMs": 789177,
+      "id": 130,
+      "startMs": 785040,
+      "endMs": 789060,
       "en": "In reality, every single video we create takes this much effort.",
       "zh": "其实，我们做的每一条视频都要花这么多心力。",
       "note": "take 可表示需要投入；this much 回指前面展示的工作量。",
@@ -2375,9 +1955,9 @@
       ]
     },
     {
-      "id": 159,
-      "startMs": 789177,
-      "endMs": 793677,
+      "id": 131,
+      "startMs": 789440,
+      "endMs": 793520,
       "en": "It might seem excessive for a YouTube video, but for us, it's the only way.",
       "zh": "对于一条 YouTube 视频，这可能显得用力过头，但对我们来说，这是唯一的做法。",
       "note": "might 保留判断余地；excessive 指超过通常认为合适的程度。",
@@ -2390,9 +1970,9 @@
       ]
     },
     {
-      "id": 160,
-      "startMs": 793677,
-      "endMs": 799677,
+      "id": 132,
+      "startMs": 793980,
+      "endMs": 799240,
       "en": "Making each video to the best of our abilities, be it in research, writing, or visuals.",
       "zh": "无论是研究、写稿，还是视觉呈现，我们都尽力把每一条视频做好。",
       "note": "be it A, B, or C 是“无论是 A、B 还是 C”的列举结构。",
@@ -2405,9 +1985,9 @@
       ]
     },
     {
-      "id": 161,
-      "startMs": 799677,
-      "endMs": 803177,
+      "id": 133,
+      "startMs": 799780,
+      "endMs": 802660,
       "en": "Always challenging ourselves. No compromises.",
       "zh": "一直挑战自己，绝不将就。",
       "note": "短语单独成句加强语气；这里指不在制作质量上让步。",
@@ -2420,9 +2000,9 @@
       ]
     },
     {
-      "id": 162,
-      "startMs": 803177,
-      "endMs": 807177,
+      "id": 134,
+      "startMs": 802880,
+      "endMs": 807100,
       "en": "But there's one special group of people that make this exciting endeavor possible.",
       "zh": "不过，有一群特别的人，让这件令人兴奋的事得以做下去。",
       "note": "make 加宾语和形容词说明使某事达成；endeavor 指需要持续努力的事业或尝试。",
@@ -2435,9 +2015,9 @@
       ]
     },
     {
-      "id": 163,
-      "startMs": 807177,
-      "endMs": 808677,
+      "id": 135,
+      "startMs": 807860,
+      "endMs": 808340,
       "en": "Our patrons.",
       "zh": "那就是赞助我们的朋友。",
       "note": "patron 在创作语境指提供资金支持的人，不是来店顾客。",
@@ -2450,9 +2030,9 @@
       ]
     },
     {
-      "id": 164,
-      "startMs": 808677,
-      "endMs": 814177,
+      "id": 136,
+      "startMs": 809060,
+      "endMs": 814480,
       "en": "They are by our side during every part of the process, lifting us up and supporting us.",
       "zh": "制作的每个环节，他们都陪在我们身边，鼓励我们、支持我们。",
       "note": "可指实际在身旁，也常比喻持续提供支持；lifting us up 在此是精神上的鼓励。",
@@ -2465,9 +2045,9 @@
       ]
     },
     {
-      "id": 165,
-      "startMs": 814677,
-      "endMs": 819177,
+      "id": 137,
+      "startMs": 814880,
+      "endMs": 819140,
       "en": "Spending this much time on a single video is a really bad business decision.",
       "zh": "在一条视频上花这么多时间，从做生意的角度看，实在不划算。",
       "note": "business decision 指从经营角度作的决定；这里是创作者的自嘲。",
@@ -2480,9 +2060,9 @@
       ]
     },
     {
-      "id": 166,
-      "startMs": 819177,
-      "endMs": 821677,
+      "id": 138,
+      "startMs": 819600,
+      "endMs": 821460,
       "en": "But our patrons make it possible.",
       "zh": "但有了赞助者，这种做法才行得通。",
       "note": "it 指花相当多时间精做一条视频这件事；possible 是宾语补足语。",
@@ -2495,9 +2075,9 @@
       ]
     },
     {
-      "id": 167,
-      "startMs": 821677,
-      "endMs": 824677,
+      "id": 139,
+      "startMs": 821960,
+      "endMs": 824520,
       "en": "They are a vital part of the Kurzgesagt team.",
       "zh": "他们是 Kurzgesagt 团队不可或缺的一部分。",
       "note": "vital 表示极为重要；of 引出其所属的整体。",
@@ -2510,12 +2090,12 @@
       ]
     },
     {
-      "id": 168,
-      "startMs": 824677,
-      "endMs": 828677,
-      "en": "If you would also like to be part of our team and help us create inspiring stories,",
-      "zh": "如果你也想成为团队的一分子，帮我们创作鼓舞人心的故事，",
-      "note": "inspiring 形容能够激励别人的内容；if 引出的条件跨到下一条。",
+      "id": 140,
+      "startMs": 824880,
+      "endMs": 830240,
+      "en": "If you would also like to be part of our team and help us create inspiring stories, support us on Patreon.",
+      "zh": "如果你也想成为团队的一分子，帮我们创作鼓舞人心的故事，……当时片中邀请观众在 Patreon 上支持团队。",
+      "note": "inspiring 形容能够激励别人的内容；if 引出的条件跨到下一条。 on 引出所用的平台；此处只是转述 2020 年原片的邀请。",
       "vocabs": [
         {
           "word": "create inspiring stories",
@@ -2525,27 +2105,12 @@
       ]
     },
     {
-      "id": 169,
-      "startMs": 828677,
-      "endMs": 830177,
-      "en": "support us on Patreon.",
-      "zh": "……当时片中邀请观众在 Patreon 上支持团队。",
-      "note": "on 引出所用的平台；此处只是转述 2020 年原片的邀请。",
-      "vocabs": [
-        {
-          "word": "support us on Patreon",
-          "meaning": "在 Patreon 上支持我们",
-          "example": "The archived announcement used the phrase “support us on Patreon.”"
-        }
-      ]
-    },
-    {
-      "id": 170,
-      "startMs": 830177,
-      "endMs": 835677,
-      "en": "This way, you're supporting and contributing to our mission of making science and humanism appealing",
-      "zh": "按当时的说法，这能支持团队的使命：让科学和人文主义更有吸引力，",
-      "note": "supporting 和 contributing 并列；contribute to 的 to 是介词。",
+      "id": 141,
+      "startMs": 830660,
+      "endMs": 837200,
+      "en": "This way, you're supporting and contributing to our mission of making science and humanism appealing to as many people as possible,",
+      "zh": "按当时的说法，这能支持团队的使命：让科学和人文主义更有吸引力，……让尽可能多的人愿意了解它们，",
+      "note": "supporting 和 contributing 并列；contribute to 的 to 是介词。 as many as possible 用于可数名词，表示数量达到可行的上限。",
       "vocabs": [
         {
           "word": "supporting and contributing to",
@@ -2555,27 +2120,12 @@
       ]
     },
     {
-      "id": 171,
-      "startMs": 835677,
-      "endMs": 837177,
-      "en": "to as many people as possible,",
-      "zh": "……让尽可能多的人愿意了解它们，",
-      "note": "as many as possible 用于可数名词，表示数量达到可行的上限。",
-      "vocabs": [
-        {
-          "word": "as many people as possible",
-          "meaning": "尽可能多的人",
-          "example": "We shared the notice with as many people as possible."
-        }
-      ]
-    },
-    {
-      "id": 172,
-      "startMs": 837177,
-      "endMs": 840677,
-      "en": "while getting some exciting exclusive perks and insights in return",
-      "zh": "……而作为回馈，当时宣传中还提到一些专属福利和幕后见闻，",
-      "note": "while 引出同时得到的回馈；perks 指额外福利，并非今天仍有效的承诺。",
+      "id": 142,
+      "startMs": 837200,
+      "endMs": 846040,
+      "en": "while getting some exciting exclusive perks and insights in return like a sneak peek into our next video, monthly behind-the-scenes updates on what's happening at the treehouse",
+      "zh": "……而作为回馈，当时宣传中还提到一些专属福利和幕后见闻，比如抢先看看我们下一条视频，……每月了解“树屋”里发生了什么、",
+      "note": "while 引出同时得到的回馈；perks 指额外福利，并非今天仍有效的承诺。 sneak peek 通常指正式推出前先看一点；注意 peek 不是 peak。 behind-the-scenes 作名词前的复合定语；treehouse 是团队的俏皮叫法。",
       "vocabs": [
         {
           "word": "in return",
@@ -2585,42 +2135,12 @@
       ]
     },
     {
-      "id": 173,
-      "startMs": 840677,
-      "endMs": 842677,
-      "en": "like a sneak peek into our next video,",
-      "zh": "比如抢先看看我们下一条视频，",
-      "note": "sneak peek 通常指正式推出前先看一点；注意 peek 不是 peak。",
-      "vocabs": [
-        {
-          "word": "a sneak peek into",
-          "meaning": "抢先看一眼……",
-          "example": "The costume sketch gave us a sneak peek into the new play."
-        }
-      ]
-    },
-    {
-      "id": 174,
-      "startMs": 843177,
-      "endMs": 846177,
-      "en": "monthly behind-the-scenes updates on what's happening at the treehouse",
-      "zh": "……每月了解“树屋”里发生了什么、",
-      "note": "behind-the-scenes 作名词前的复合定语；treehouse 是团队的俏皮叫法。",
-      "vocabs": [
-        {
-          "word": "monthly behind-the-scenes updates",
-          "meaning": "每月的幕后动态",
-          "example": "The theater sent monthly behind-the-scenes updates to its volunteers."
-        }
-      ]
-    },
-    {
-      "id": 175,
-      "startMs": 846177,
-      "endMs": 847177,
-      "en": "and what we're working on,",
-      "zh": "……也知道我们正在做些什么，",
-      "note": "what 引出间接疑问，用陈述语序；work on 指正在处理一个项目。",
+      "id": 143,
+      "startMs": 846040,
+      "endMs": 854800,
+      "en": "and what we're working on, as well as exclusive wallpapers or even your own unique Kurzgesagt birb created especially for you by one of our illustrators.",
+      "zh": "……也知道我们正在做些什么，……以及专属壁纸，甚至还有一只独一无二、属于你的 Kurzgesagt 小鸟仔，……由我们的一位插画师专门为你画。",
+      "note": "what 引出间接疑问，用陈述语序；work on 指正在处理一个项目。 as well as 用来补充列举；小鸟仔是频道的卡通角色。 created 引出的过去分词短语修饰上一条的小鸟仔；这是原片当时所述福利。",
       "vocabs": [
         {
           "word": "what we're working on",
@@ -2630,39 +2150,9 @@
       ]
     },
     {
-      "id": 176,
-      "startMs": 847177,
-      "endMs": 851677,
-      "en": "as well as exclusive wallpapers or even your own unique Kurzgesagt birb",
-      "zh": "……以及专属壁纸，甚至还有一只独一无二、属于你的 Kurzgesagt 小鸟仔，",
-      "note": "as well as 用来补充列举；小鸟仔是频道的卡通角色。",
-      "vocabs": [
-        {
-          "word": "as well as exclusive wallpapers",
-          "meaning": "还有专属壁纸",
-          "example": "The design pack included printable cards as well as exclusive wallpapers."
-        }
-      ]
-    },
-    {
-      "id": 177,
-      "startMs": 851677,
-      "endMs": 855177,
-      "en": "created especially for you by one of our illustrators.",
-      "zh": "……由我们的一位插画师专门为你画。",
-      "note": "created 引出的过去分词短语修饰上一条的小鸟仔；这是原片当时所述福利。",
-      "vocabs": [
-        {
-          "word": "created especially for you",
-          "meaning": "特地为你创作的",
-          "example": "The booklet includes a map created especially for you."
-        }
-      ]
-    },
-    {
-      "id": 178,
-      "startMs": 855177,
-      "endMs": 856177,
+      "id": 144,
+      "startMs": 854980,
+      "endMs": 855960,
       "en": "Become a patron.",
       "zh": "片中邀请你成为赞助者，",
       "note": "become 强调取得新的身份；两个简短的 Become 句构成片尾排比。",
@@ -2675,9 +2165,9 @@
       ]
     },
     {
-      "id": 179,
-      "startMs": 856177,
-      "endMs": 858177,
+      "id": 145,
+      "startMs": 856360,
+      "endMs": 858220,
       "en": "Become a part of Kurzgesagt.",
       "zh": "……成为 Kurzgesagt 的一分子。",
       "note": "part of 可指加入社群或共同事业；这里承接对赞助者的称呼。",
