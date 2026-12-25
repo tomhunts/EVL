@@ -1343,14 +1343,14 @@
       "id": 90,
       "startMs": 295839,
       "endMs": 300079,
-      "en": "Small-scale duels fought by wealthy nobles [military details omitted] who cared more",
-      "zh": "由富裕贵族参与的小规模对决，他们更在意……",
-      "note": "保留历史叙述的非操作性部分；具体武备细节省略。",
+      "en": "Small-scale duels fought by wealthy nobles riding fancy bronze chariots who cared more",
+      "zh": "过去是富有贵族之间的小规模对决，他们乘坐华丽的青铜战车，更在意……",
+      "note": "描述古代贵族的社会地位及战争背景，句子延续到下一条。",
       "vocabs": [
         {
-          "word": "Small-scale duels",
-          "meaning": "小规模对决",
-          "example": "The dispute began with small-scale duels."
+          "word": "wealthy nobles",
+          "meaning": "富裕的贵族",
+          "example": "Wealthy nobles often commissioned elaborate works of art."
         }
       ]
     },
@@ -1418,9 +1418,9 @@
       "id": 95,
       "startMs": 314120,
       "endMs": 318160,
-      "en": "They were armed with game-changing new technology, [military details omitted]",
-      "zh": "军队使用了改变战争格局的新技术。[具体武备细节省略]",
-      "note": "game-changing 可描述重大创新；具体武器内容未复刻。",
+      "en": "They were armed with game-changing new technology, mass-produced iron swords that",
+      "zh": "他们装备着改变战争格局的新技术，包括批量生产的铁剑，",
+      "note": "作者概括古代冶金与军事技术演变，并将其与先前时代对照。",
       "vocabs": [
         {
           "word": "game-changing",
@@ -1433,14 +1433,14 @@
       "id": 96,
       "startMs": 318160,
       "endMs": 322360,
-      "en": "[Military details omitted]",
-      "zh": "[具体武备细节省略]",
-      "note": "本段仅保留时间轴提示，不将军事细节重述。",
+      "en": "were stronger than old bronze, and the state-of-the-art crossbow, which featured",
+      "zh": "这种铁剑比过去的青铜武器坚固，还有当时先进的弩，其特点是……",
+      "note": "常作前置定语描述时代中的先进技术。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "The summary marks some details omitted."
+          "word": "state-of-the-art",
+          "meaning": "最先进的；代表当前技术水平的",
+          "example": "The museum displays state-of-the-art equipment."
         }
       ]
     },
@@ -1448,14 +1448,14 @@
       "id": 97,
       "startMs": 322360,
       "endMs": 326960,
-      "en": "[Military details omitted]",
-      "zh": "[具体武备细节省略]",
-      "note": "本段仅保留时间轴提示。",
+      "en": "an advanced bronze trigger mechanism that allowed a random untrained farmer to pierce",
+      "zh": "有先进的青铜扳机装置，使没有受过训练的普通农民也能……",
+      "note": "allow someone to do 表示使某人能够做某事；作者介绍古代技术发展。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "The note says details omitted."
+          "word": "untrained",
+          "meaning": "未受过训练的",
+          "example": "The course is designed for untrained beginners."
         }
       ]
     },
@@ -1463,14 +1463,14 @@
       "id": 98,
       "startMs": 326960,
       "endMs": 329319,
-      "en": "[Military details omitted]",
-      "zh": "[具体武备细节省略]",
-      "note": "本段仅保留时间轴提示。",
+      "en": "a noble's armor from a distance.",
+      "zh": "从远处刺穿贵族的护甲。",
+      "note": "固定搭配，描述距离。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "Some details were omitted from the summary."
+          "word": "from a distance",
+          "meaning": "从远处；隔着一定距离",
+          "example": "The mountains were visible from a distance."
         }
       ]
     },
@@ -1553,14 +1553,14 @@
       "id": 104,
       "startMs": 343960,
       "endMs": 347879,
-      "en": "Seven equally matched kingdoms locked in a bloody deadlock [details omitted]",
-      "zh": "七个实力相近的国家陷入持续而残酷的僵局，",
-      "note": "equally matched 形容双方或多方能力相当；省略后半攻击描述。",
+      "en": "Seven equally matched kingdoms locked in a bloody deadlock where armies slaughtered",
+      "zh": "七个实力相当的王国陷入血腥僵局，军队造成了……",
+      "note": "形容双方或多方实力接近，句子跨至下一条。",
       "vocabs": [
         {
           "word": "equally matched",
-          "meaning": "实力相近；势均力敌",
-          "example": "The teams were equally matched."
+          "meaning": "势均力敌的；实力相近的",
+          "example": "The chess players were equally matched."
         }
       ]
     },
@@ -1568,13 +1568,13 @@
       "id": 105,
       "startMs": 347879,
       "endMs": 350840,
-      "en": "but the borders barely budged.",
-      "zh": "但边界几乎没有改变。",
-      "note": "budge 指挪动，barely 表示几乎不。",
+      "en": "thousands but the borders barely budged.",
+      "zh": "数以千计的伤亡，但国界几乎没有变化。",
+      "note": "barely 强调变化程度很小。",
       "vocabs": [
         {
           "word": "barely budged",
-          "meaning": "几乎没有变化；几乎没有挪动",
+          "meaning": "几乎没有移动或变化",
           "example": "The price barely budged."
         }
       ]
@@ -1583,14 +1583,14 @@
       "id": 106,
       "startMs": 350840,
       "endMs": 355960,
-      "en": "Qin finally broke the game [historical campaign details omitted]",
-      "zh": "秦国最终打破了僵局。[具体征伐细节省略]",
-      "note": "作者用游戏隐喻叙述秦国的崛起，保留历史概述。",
+      "en": "Qin finally broke the game in 316 BC by conquering Ba and Chu, weaponizing their",
+      "zh": "公元前316年，秦国最终打破局面，征服巴国和楚国，并利用它们……",
+      "note": "作者借游戏比喻政治历史；ASR 记录为 Chu，结合上下文巴蜀也可能是 Shu，暂不冒称原音已确认。",
       "vocabs": [
         {
           "word": "broke the game",
-          "meaning": "打破原有格局",
-          "example": "A new idea broke the game for its competitors."
+          "meaning": "打破原有局面",
+          "example": "A new competitor broke the game."
         }
       ]
     },
@@ -1598,14 +1598,14 @@
       "id": 107,
       "startMs": 355960,
       "endMs": 361120,
-      "en": "fertile valleys into an endless grain supply [military details omitted]",
-      "zh": "肥沃的河谷带来了大量粮食供应。[具体军事细节省略]",
-      "note": "fertile 形容有利于植物生长或农业发展；省略军事利用细节。",
+      "en": "isolated, fertile valleys into an endless grain supply to fuel their ruthless, automated",
+      "zh": "偏远而肥沃的河谷作为持续的粮食来源，支持其残酷而高度组织化的……",
+      "note": "fuel 在此比喻给某一系统提供资源。",
       "vocabs": [
         {
           "word": "fertile valleys",
           "meaning": "肥沃的河谷",
-          "example": "The fertile valleys helped sustain the population."
+          "example": "The fertile valleys provided abundant crops."
         }
       ]
     },
@@ -1613,14 +1613,14 @@
       "id": 108,
       "startMs": 361120,
       "endMs": 362120,
-      "en": "[Military details omitted]",
-      "zh": "[具体军事细节省略]",
-      "note": "本段只保留时间轴，未复刻具体军事叙述。",
+      "en": "war machine.",
+      "zh": "战争机器。",
+      "note": "比喻一种用于维持战争的庞大组织和制度。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "The report marked some details omitted."
+          "word": "war machine",
+          "meaning": "战争机器；战争体制",
+          "example": "The historian analyzed the state's war machine."
         }
       ]
     },
@@ -1628,14 +1628,14 @@
       "id": 109,
       "startMs": 362160,
       "endMs": 368000,
-      "en": "Qin grew so terrifyingly strong that [historical campaign details omitted]",
-      "zh": "秦国变得极其强大，[具体征伐细节省略]",
-      "note": "so 加形容词表达程度，原作者用夸张语气描述崛起。",
+      "en": "Qin grew so terrifyingly strong that in 256 BC, they decided to finally clean up",
+      "zh": "秦国变得强大得令人畏惧，公元前256年，它决定最终清理……",
+      "note": "so... that 表示达到某种程度并产生结果；年代涉及周王朝政治终结。",
       "vocabs": [
         {
           "word": "grew so terrifyingly strong",
           "meaning": "变得极其强大",
-          "example": "The rival organization grew so strong that it dominated the market."
+          "example": "The organization grew so strong that it dominated the market."
         }
       ]
     },
@@ -1643,14 +1643,14 @@
       "id": 110,
       "startMs": 368000,
       "endMs": 369000,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "只保留时间轴提示。",
+      "en": "the map.",
+      "zh": "版图。",
+      "note": "承接上一条作者的游戏比喻，并非地图实际清理。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "The note indicated that details were omitted."
+          "word": "the map",
+          "meaning": "地图；版图",
+          "example": "The exercise asked us to study the map."
         }
       ]
     },
@@ -1658,14 +1658,14 @@
       "id": 111,
       "startMs": 369000,
       "endMs": 372560,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "本段未复刻具体历史攻击内容。",
+      "en": "They marched right into the royal capital, kicked the helpless Zhou king off the throne",
+      "zh": "他们进入王都，把无助的周王赶下王位，",
+      "note": "throne 比喻王权；ASR 的 Zhao 和 of 按上下文校订为 Zhou 与 off（如未校订的文本，注记疑点）。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "Details were omitted from the summary."
+          "word": "off the throne",
+          "meaning": "赶下王位；失去王位",
+          "example": "The ruler was forced off the throne."
         }
       ]
     },
@@ -1673,14 +1673,14 @@
       "id": 112,
       "startMs": 372560,
       "endMs": 377800,
-      "en": "the sacred bronze cauldrons that symbolize the mandate of heaven, [details omitted]",
-      "zh": "象征天命的神圣青铜鼎，[部分细节省略]",
-      "note": "symbolize 表示作为象征而代表。青铜鼎在此为政治象征。",
+      "en": "and stole the sacred bronze cauldrons that symbolize the mandate of heaven, officially",
+      "zh": "并夺取象征天命的神圣青铜鼎，正式……",
+      "note": "symbolize 表示象征，mandate of heaven 指天命。",
       "vocabs": [
         {
           "word": "symbolize the mandate of heaven",
           "meaning": "象征天命",
-          "example": "The ritual objects symbolize the mandate of heaven."
+          "example": "The ceremonial objects symbolize the mandate of heaven."
         }
       ]
     },
@@ -1703,14 +1703,14 @@
       "id": 114,
       "startMs": 379439,
       "endMs": 383840,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "不重述具体的历史攻击时间或方法。",
+      "en": "By 230 BC, Qin unleashed a lightning-fast map wipe.",
+      "zh": "到公元前230年，秦国展开极快的统一进程。",
+      "note": "原文使用 map wipe 游戏隐喻形容诸国被兼并。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "The notes clearly marked details omitted."
+          "word": "lightning-fast",
+          "meaning": "快如闪电的；极为迅速的",
+          "example": "The update was lightning-fast."
         }
       ]
     },
@@ -1718,14 +1718,14 @@
       "id": 115,
       "startMs": 383840,
       "endMs": 388280,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "仅保留字幕时间位置。",
+      "en": "They instantly crushed Han right next door, bribed the corrupt Zhao court into executing",
+      "zh": "他们迅速击败邻近的韩国，并收买腐败的赵国朝廷，使其处决……",
+      "note": "next door 除指相邻房屋外，也可泛指相邻地域；承接下一条。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "The timeline shows that details were omitted."
+          "word": "right next door",
+          "meaning": "就在隔壁；紧邻",
+          "example": "A new bookstore opened right next door."
         }
       ]
     },
@@ -1733,14 +1733,14 @@
       "id": 116,
       "startMs": 388280,
       "endMs": 393840,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "本段未复刻相关攻击手段。",
+      "en": "their own best general and [historical attack details omitted] Wei into a [details omitted]",
+      "zh": "自己的最优秀将领，并对魏国采取行动，促使其……",
+      "note": "延续前一条政治事件叙述；具体攻击方式省略。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "The historian marked the details omitted."
+          "word": "their own best general",
+          "meaning": "他们自己最优秀的将领",
+          "example": "They relied on their own best general."
         }
       ]
     },
@@ -1748,14 +1748,14 @@
       "id": 117,
       "startMs": 393840,
       "endMs": 394840,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "本段只保留时间轴提示。",
+      "en": "surrender.",
+      "zh": "投降。",
+      "note": "承接前一条，保留政权投降的历史结果。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "This section marks details omitted."
+          "word": "surrender",
+          "meaning": "投降；屈服",
+          "example": "The group eventually agreed to surrender."
         }
       ]
     },
@@ -1763,14 +1763,14 @@
       "id": 118,
       "startMs": 394840,
       "endMs": 400800,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "仅保留字幕时间位置。",
+      "en": "Then they mobilized a massive 600,000-men army to tear apart the sovereign giant Chu",
+      "zh": "随后他们动员一支六十万人大军，击败强大的楚国，",
+      "note": "mobilize 可用于人员和社会资源的组织；数字指军队规模。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "Details were omitted from the public summary."
+          "word": "mobilized",
+          "meaning": "动员；调动组织力量",
+          "example": "The volunteers mobilized resources for the project."
         }
       ]
     },
@@ -1778,14 +1778,14 @@
       "id": 119,
       "startMs": 400800,
       "endMs": 403640,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "只保留时间轴提示。",
+      "en": "before sweeping north to easily steamroll Yan.",
+      "zh": "接着向北推进，轻易击败燕国。",
+      "note": "作者压缩叙述秦统一各国的历史进程。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "The text states that some details were omitted."
+          "word": "sweeping north",
+          "meaning": "向北迅速推进",
+          "example": "A cold front was sweeping north."
         }
       ]
     },
@@ -1793,14 +1793,14 @@
       "id": 120,
       "startMs": 403640,
       "endMs": 410400,
-      "en": "the very last state standing, Qi, [details omitted]",
-      "zh": "最后剩下的国家齐国，[具体细节省略]",
-      "note": "last one standing 表示竞争中最后剩下的人或组织。",
+      "en": "By 221 BC, the very last state standing, Qi, was so utterly terrified by the nation-wide",
+      "zh": "到公元前221年，最后一个仍存在的国家齐国，被全国范围内的……",
+      "note": "last one standing 表示竞争后最终剩余者；此年是统一进程终点。",
       "vocabs": [
         {
           "word": "the very last state standing",
           "meaning": "最后仍存在的国家",
-          "example": "The company was the last one standing."
+          "example": "The smaller company was the last one standing."
         }
       ]
     },
@@ -1808,9 +1808,9 @@
       "id": 121,
       "startMs": 410400,
       "endMs": 414800,
-      "en": "[Details omitted] surrendered [details omitted]",
-      "zh": "最终投降了。[具体细节省略]",
-      "note": "surrender 作动词，表示屈服或放弃抵抗。",
+      "en": "body count that they just opened their front gates and surrendered without firing",
+      "zh": "严重伤亡吓坏，直接打开城门投降，没有发射……",
+      "note": "此处描述政权投降的历史结果，句子延续下一条。",
       "vocabs": [
         {
           "word": "surrendered",
@@ -1823,14 +1823,14 @@
       "id": 122,
       "startMs": 414800,
       "endMs": 416360,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "本段仅保留时间轴。",
+      "en": "a single arrow.",
+      "zh": "一支箭。",
+      "note": "在 without 结构中，强调没有发生进一步战斗；承接上一句。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "This part is marked as details omitted."
+          "word": "a single arrow",
+          "meaning": "一支箭",
+          "example": "The archer held a single arrow."
         }
       ]
     },
@@ -2228,13 +2228,13 @@
       "id": 149,
       "startMs": 514320,
       "endMs": 519039,
-      "en": "A random illiterate village sheriff named Liu Bang ended up leading the charge, [historical campaign details omitted]",
-      "zh": "一个名叫刘邦、不识字的乡间小吏最终成为领导者。[具体细节省略]",
-      "note": "end up doing 强调最终结果；此处为历史叙述。",
+      "en": "A random illiterate village sheriff named Liu Bang ended up leading the charge, marching",
+      "zh": "一个名叫刘邦、不识字的乡间小吏最终领导起义，并开始进军……",
+      "note": "end up doing 表示最终结果；此为宏观历史背景。",
       "vocabs": [
         {
           "word": "ended up leading the charge",
-          "meaning": "最终率先带领；成为领导者",
+          "meaning": "最终成为领导者；最终率先行动",
           "example": "She ended up leading the charge for reform."
         }
       ]
@@ -2243,14 +2243,14 @@
       "id": 150,
       "startMs": 519039,
       "endMs": 523360,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "只保留时间轴。",
+      "en": "[Historical attack details omitted] the imperial capital and [details omitted] Qin Shi Huang's glorious palace",
+      "zh": "行动涉及帝国都城以及秦始皇的宫殿。[具体袭击细节省略]",
+      "note": "capital 在此指都城；保留历史地点，不复述具体破坏方式。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "The summary notes details omitted."
+          "word": "imperial capital",
+          "meaning": "帝国都城",
+          "example": "The imperial capital hosted many officials."
         }
       ]
     },
@@ -2258,14 +2258,14 @@
       "id": 151,
       "startMs": 523360,
       "endMs": 525799,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐细节省略]",
-      "note": "本段不复刻具体攻击时间与行为。",
+      "en": "[Historical attack details omitted]",
+      "zh": "[具体破坏方式及时间省略]",
+      "note": "保留时间轴，具体袭击细节不复刻。",
       "vocabs": [
         {
           "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非口述",
-          "example": "This part is marked as details omitted."
+          "meaning": "细节已省略；不是原音",
+          "example": "The summary marks details omitted."
         }
       ]
     },
@@ -2648,13 +2648,13 @@
       "id": 177,
       "startMs": 619759,
       "endMs": 624600,
-      "en": "[Historical campaign details omitted] the Battle of Gaixia.",
-      "zh": "刘邦与项羽最终发生了决定性的垓下之战。[具体细节省略]",
-      "note": "保留战役名称的语境提示，具体攻击时间和细节未复刻。",
+      "en": "[Attack timing and tactics omitted] Liu Bang [details omitted] Xiang Yu at the Battle of Gaixia.",
+      "zh": "刘邦与项羽在垓下之战中交锋。[具体战术与时间省略]",
+      "note": "对应历史事件名；ASR 音似 Geisha，按语境校订为 Gaixia。",
       "vocabs": [
         {
           "word": "Battle of Gaixia",
-          "meaning": "垓下之战；音似识别，待复核",
+          "meaning": "垓下之战",
           "example": "The class discussed the Battle of Gaixia."
         }
       ]
@@ -2663,13 +2663,13 @@
       "id": 178,
       "startMs": 624600,
       "endMs": 629639,
-      "en": "[Details omitted] the great general took his own life, letting Liu",
-      "zh": "这位杰出的将领最终自尽，刘邦得以……",
-      "note": "历史叙事中较委婉的表达，不包含自伤方法。",
+      "en": "Out of options and surrounded, the great general took his own life, letting Liu",
+      "zh": "走投无路又受到包围后，这位伟大的将领结束了自己的生命，让刘……",
+      "note": "历史叙述中的委婉表达，无具体自伤方式。",
       "vocabs": [
         {
           "word": "took his own life",
-          "meaning": "结束自己的生命；自尽",
+          "meaning": "自尽；结束自己的生命",
           "example": "The biography records that the historical figure took his own life."
         }
       ]
@@ -2783,13 +2783,13 @@
       "id": 186,
       "startMs": 656720,
       "endMs": 660480,
-      "en": "He first expanded the empire westward [details omitted].",
-      "zh": "他首先将帝国向西扩张，[具体征伐细节省略]",
-      "note": "westward 表示向西的方向，保留历史非操作性背景。",
+      "en": "He first expanded the empire westward and a couple of years later, through a",
+      "zh": "他首先将帝国向西扩张，几年后又派出……",
+      "note": "westward 表示向西方向；承接下一条宏观历史扩张叙述。",
       "vocabs": [
         {
           "word": "expanded the empire westward",
-          "meaning": "向西扩张帝国",
+          "meaning": "将帝国向西扩张",
           "example": "The empire expanded westward over generations."
         }
       ]
@@ -2798,13 +2798,13 @@
       "id": 187,
       "startMs": 660480,
       "endMs": 664200,
-      "en": "[Historical campaign details omitted] absorbing and assimilating them, followed",
-      "zh": "南部一些王国也被纳入帝国并逐渐同化。[具体征伐细节省略]",
-      "note": "assimilate 常用于文化、社会或信息的融入。",
+      "en": "massive army at the southern kingdoms, absorbing and assimilating them, followed",
+      "zh": "一支庞大的军队对付南方王国，将其吸收同化，接着……",
+      "note": "assimilate 可指融入文化或社会；此处作者概括王朝扩张。",
       "vocabs": [
         {
-          "word": "assimilating",
-          "meaning": "同化；使融入",
+          "word": "absorbing and assimilating",
+          "meaning": "吸收与同化",
           "example": "Communities faced pressure to assimilate."
         }
       ]
@@ -3278,14 +3278,14 @@
       "id": 219,
       "startMs": 777560,
       "endMs": 781400,
-      "en": "The eunuchs would [details omitted] launch a [details omitted] coup",
-      "zh": "宦官会组织宫廷政变。[具体行动细节省略]",
-      "note": "coup 为历史政治词汇，此处仅保留非操作性概述。",
+      "en": "The eunuchs would use the imperial guard to launch a midnight coup",
+      "zh": "宦官会利用帝国卫队发动宫廷午夜政变，",
+      "note": "这里描写概括性的宫廷权争循环，而非某次具体袭击。",
       "vocabs": [
         {
-          "word": "coup",
-          "meaning": "政变；突然夺取政权",
-          "example": "The documentary covered the political consequences of a coup."
+          "word": "imperial guard",
+          "meaning": "帝国卫队；宫廷禁卫",
+          "example": "The imperial guard was responsible for palace security."
         }
       ]
     },
@@ -3668,9 +3668,9 @@
       "id": 245,
       "startMs": 859000,
       "endMs": 864039,
-      "en": "[Date details omitted] a charismatic doomsday cult leader named Zhang Jue",
-      "zh": "一位富有号召力的末日宗教领袖张角出现了。[具体时间细节省略]",
-      "note": "doomsday cult 是作者带评价的表述；Zhang Yue 为张角的音似识别，省略具体攻击时间。",
+      "en": "In the year 184 AD, a charismatic doomsday cult leader named Zhang Jue",
+      "zh": "公元184年，一位富有号召力的末日宗教领袖张角，",
+      "note": "doomsday cult 是作者评价性措辞；Zhang Yue 的 ASR 音似拼写在语境中指张角。",
       "vocabs": [
         {
           "word": "charismatic",
@@ -3878,13 +3878,13 @@
       "id": 259,
       "startMs": 910519,
       "endMs": 915600,
-      "en": "The warlords gain full military power, [casualty details omitted]",
-      "zh": "地方军阀获得了完整的军事权力，击败了叛军。[具体伤亡细节省略]",
-      "note": "historical power transfer 为宏观背景；不重述伤亡数字。",
+      "en": "The warlords gain full military power, successfully slaughter the rebels [casualty detail omitted],",
+      "zh": "地方军阀获得完整的军事权力，成功镇压叛军。[伤亡规模省略]",
+      "note": "概述权力转移及冲突结果，不复述伤亡规模。",
       "vocabs": [
         {
           "word": "gain full military power",
-          "meaning": "获得全部军事权力",
+          "meaning": "获得完整军事权力",
           "example": "The leaders gained full authority over the region."
         }
       ]
@@ -3893,9 +3893,9 @@
       "id": 260,
       "startMs": 915600,
       "endMs": 920120,
-      "en": "[Details omitted] while doing so, look at the helpless child emperor and say,",
-      "zh": "随后，他们望向无助的幼帝，说道……",
-      "note": "while doing so 表示在此过程之中；原句的武备意象省略。",
+      "en": "clean their swords and while doing so, look at the helpless child emperor and say,",
+      "zh": "收拾好剑，并在此过程中望向无助的幼帝，说道：",
+      "note": "while doing so 表示在此前行为过程中。",
       "vocabs": [
         {
           "word": "helpless child emperor",
@@ -3953,14 +3953,14 @@
       "id": 264,
       "startMs": 934199,
       "endMs": 937039,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐行动细节省略]",
-      "note": "只保留时间轴，不复刻攻击行动。",
+      "en": "He marches his battle-hardened army straight into the capital,",
+      "zh": "他带领久经战事的军队进入都城，",
+      "note": "描述将领军队的历史背景。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "Some details were omitted from the summary."
+          "word": "battle-hardened",
+          "meaning": "久经战事的；经验丰富的",
+          "example": "The historical account describes battle-hardened troops."
         }
       ]
     },
@@ -3968,14 +3968,14 @@
       "id": 265,
       "startMs": 937120,
       "endMs": 938279,
-      "en": "[Details omitted] the palace,",
-      "zh": "他控制了宫廷。[具体细节省略]",
-      "note": "保留政治结果，省略夺取宫廷的具体行动描述。",
+      "en": "hijacks the palace,",
+      "zh": "夺取了宫廷，",
+      "note": "hijack 在这里比喻非法控制某处或某物。",
       "vocabs": [
         {
-          "word": "palace",
-          "meaning": "宫廷；王宫",
-          "example": "The palace became a center of politics."
+          "word": "hijacks the palace",
+          "meaning": "控制宫廷；夺取王宫",
+          "example": "The fictional villain hijacks the broadcast."
         }
       ]
     },
@@ -4028,14 +4028,14 @@
       "id": 269,
       "startMs": 945480,
       "endMs": 948879,
-      "en": "[City destruction details omitted]",
-      "zh": "[具体城市毁伤细节省略]",
-      "note": "不复刻城市毁伤方式，保留时间轴。",
+      "en": "he literally [details omitted] the glorious capital city [details omitted].",
+      "zh": "都城遭到严重破坏。[具体攻击方式省略]",
+      "note": "保留历史城市事件，不复述具体城市袭击方式。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The summary marks details omitted."
+          "word": "capital city",
+          "meaning": "都城；首都",
+          "example": "The capital city was rebuilt over time."
         }
       ]
     },
@@ -4103,13 +4103,13 @@
       "id": 274,
       "startMs": 962279,
       "endMs": 966879,
-      "en": "[Military details omitted] possessed maximum combat stats.",
-      "zh": "还拥有最高等级的战斗属性。[具体武备细节省略]",
-      "note": "stats 是 statistics 的口语缩写，作者借游戏数值来形容人物。",
+      "en": "carried a massive crescent halberd and possessed maximum combat stats.",
+      "zh": "带着巨大的新月形戟，而且拥有满级战斗属性。",
+      "note": "作者以游戏数值调侃传说人物的武艺；stats 是 statistics 的口语缩写。",
       "vocabs": [
         {
           "word": "maximum combat stats",
-          "meaning": "最高战斗属性",
+          "meaning": "满级战斗属性",
           "example": "The fictional character had maximum combat stats."
         }
       ]
@@ -4238,13 +4238,13 @@
       "id": 283,
       "startMs": 992639,
       "endMs": 995759,
-      "en": "and realized they couldn't beat Lu Bu [details omitted].",
-      "zh": "他们意识到无法依靠武力打败吕布。",
-      "note": "beat 在竞争语境中指战胜对手，对信号不等同实际殴打。",
+      "en": "and realized they couldn't beat Lu Bu with swords.",
+      "zh": "并意识到无法用剑打败吕布。",
+      "note": "beat 表示竞争中战胜对手。",
       "vocabs": [
         {
           "word": "couldn't beat",
-          "meaning": "无法击败；无法战胜",
+          "meaning": "无法击败",
           "example": "They couldn't beat the top-ranked team."
         }
       ]
@@ -4343,14 +4343,14 @@
       "id": 290,
       "startMs": 1014600,
       "endMs": 1019159,
-      "en": "Lu Bu [details omitted] his stronghold city and wanted to wait to see Chao.",
-      "zh": "吕布留在自己的据点，等待曹操。[具体军事细节省略]",
-      "note": "Chao 为曹操的 ASR 音似拼写；保留叙事背景。",
+      "en": "Lu Bu barricaded himself into his stronghold city and wanted to wait to see Chao.",
+      "zh": "吕布把自己困守在据点城市，希望等到曹操出现。",
+      "note": "barricade oneself into 表示把自己隔在某处；Chao 为曹操的音似拼写。",
       "vocabs": [
         {
           "word": "stronghold city",
           "meaning": "据点城市；堡垒城镇",
-          "example": "The stronghold city was surrounded by mountains."
+          "example": "The stronghold city was famous in local history."
         }
       ]
     },
@@ -4373,14 +4373,14 @@
       "id": 292,
       "startMs": 1022080,
       "endMs": 1024400,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体攻城细节省略]",
-      "note": "不复述具体攻城方法，只保留时间轴。",
+      "en": "He [historical attack details omitted] the city,",
+      "zh": "他对这座城采取行动，[具体攻城方式省略]",
+      "note": "保留原片段的时间位置及历史地点；不复述攻城方法。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "This passage is marked details omitted."
+          "word": "the city",
+          "meaning": "这座城市",
+          "example": "The city was an important historical center."
         }
       ]
     },
@@ -4403,14 +4403,14 @@
       "id": 294,
       "startMs": 1026040,
       "endMs": 1029519,
-      "en": "[Capture details omitted]",
-      "zh": "[具体抓捕细节省略]",
-      "note": "不复述具体攻城及抓捕行动细节。",
+      "en": "And days later, Lu Bu's officials tied him to a chair",
+      "zh": "几天后，吕布的官员将他绑在椅子上，",
+      "note": "用于叙事的时间推进，此处描述历史人物被擒的经过。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The public notes mark details omitted."
+          "word": "days later",
+          "meaning": "几天后",
+          "example": "Days later, the letter arrived."
         }
       ]
     },
@@ -4463,9 +4463,9 @@
       "id": 298,
       "startMs": 1036080,
       "endMs": 1040880,
-      "en": "He ordered his guards [execution details omitted] Lu Bu [details omitted].",
-      "zh": "曹操下令处死吕布。[具体细节省略]",
-      "note": "order 表示下令，不定式引出命令内容；省略具体处决方式。",
+      "en": "He ordered his guards to strangle Lu Bu and chopped off his head just to be sure.",
+      "zh": "他命令侍卫勒死吕布，又斩首以确保其死亡。",
+      "note": "order someone to do 表示命令某人做某事；这是历史中的个人处决叙述，不是指导。",
       "vocabs": [
         {
           "word": "ordered his guards",
@@ -4778,14 +4778,14 @@
       "id": 319,
       "startMs": 1093720,
       "endMs": 1097000,
-      "en": "[Military details omitted] the legendary Battle of Red Cliffs,",
-      "zh": "其中包括著名的赤壁之战。[具体战术细节省略]",
-      "note": "保留历史事件名称，不复述交战方法。",
+      "en": "[Military details omitted] entire navies at the legendary Battle of Red Cliffs,",
+      "zh": "在著名的赤壁之战中，两军水师交锋。[具体战术省略]",
+      "note": "保留历史事件与背景，不复述具体攻击方法。",
       "vocabs": [
         {
           "word": "Battle of Red Cliffs",
           "meaning": "赤壁之战",
-          "example": "The Battle of Red Cliffs features in many works of literature."
+          "example": "The Battle of Red Cliffs appears in historical literature."
         }
       ]
     },
@@ -4808,13 +4808,13 @@
       "id": 321,
       "startMs": 1100960,
       "endMs": 1105079,
-      "en": "But no matter how [casualty details omitted],",
-      "zh": "但不管战争如何激烈，[伤亡细节省略]",
-      "note": "no matter how 引导让步结构，本段不复述伤亡规模。",
+      "en": "But no matter how many millions of soldiers they chew into the meat grinder,",
+      "zh": "但无论有多少数以百万计的士兵被卷进这场犹如绞肉机般的混战，",
+      "note": "让步表达；作者用战争绞肉机作为长期战争的比喻。",
       "vocabs": [
         {
-          "word": "No matter how",
-          "meaning": "无论如何；不管多么……",
+          "word": "no matter how",
+          "meaning": "无论如何；不管多么",
           "example": "No matter how difficult it is, we can keep learning."
         }
       ]
@@ -5003,14 +5003,14 @@
       "id": 334,
       "startMs": 1134400,
       "endMs": 1137480,
-      "en": "[Historical campaign details omitted] Shu and Wu [details omitted].",
-      "zh": "随后蜀和吴也被吞并。[具体征伐细节省略]",
-      "note": "保留政权兼并结果，不复述具体军事手段。",
+      "en": "and basically blitzkrieg Shu and Wu Ho.",
+      "zh": "并迅速击败蜀和吴。",
+      "note": "原文以 blitzkrieg 的现代军事比喻概括历史政权兼并; Xu 已按语境校订为 Shu。",
       "vocabs": [
         {
           "word": "Shu and Wu",
-          "meaning": "蜀与吴；识别拼写待复核",
-          "example": "Shu and Wu appear in accounts of the Three Kingdoms."
+          "meaning": "蜀与吴",
+          "example": "Shu and Wu were rival kingdoms."
         }
       ]
     },
@@ -5289,12 +5289,12 @@
       "startMs": 1187240,
       "endMs": 1191320,
       "en": "[Historical campaign details omitted] conquer the entire northern half of China.",
-      "zh": "征服了中国北部的整个地区。[具体行动细节省略]",
-      "note": "保留历史变化的结果，不复述具体攻击行为。",
+      "zh": "征服了中国北部整个地区。[具体行动细节省略]",
+      "note": "保留征服结果，不复述具体行军或攻击方式。",
       "vocabs": [
         {
           "word": "northern half of China",
-          "meaning": "中国北部的一半",
+          "meaning": "中国北部",
           "example": "The northern half of China has a varied climate."
         }
       ]
@@ -6188,9 +6188,9 @@
       "id": 413,
       "startMs": 1348279,
       "endMs": 1352200,
-      "en": "and taxed the locals to supply his massive army [military details omitted].",
-      "zh": "向当地人征税，以维持庞大的军队。[具体武备细节省略]",
-      "note": "tax 作动词表示征税，locals 指当地居民。",
+      "en": "and taxed the locals to supply his massive army of horseback archers.",
+      "zh": "并向百姓征税，供养庞大的骑射部队。",
+      "note": "tax 作动词表示征税；locals 指当地居民，骑射属于古代军事编制的历史背景。",
       "vocabs": [
         {
           "word": "taxed the locals",
@@ -6278,14 +6278,14 @@
       "id": 419,
       "startMs": 1364880,
       "endMs": 1367400,
-      "en": "The Grand Khan had taken [details omitted] in the mountain",
-      "zh": "大汗已经控制了北部山区。[具体军事地形细节省略]",
-      "note": "保留政权控制结果，不重述具体地形优势。",
+      "en": "The Grand Khan had taken the high grounds in the mountain",
+      "zh": "大汗占据了山区高地，",
+      "note": "这里描述历史时期的地理格局。",
       "vocabs": [
         {
-          "word": "Grand Khan",
-          "meaning": "大汗",
-          "example": "The leader assumed the title of Grand Khan."
+          "word": "the high grounds",
+          "meaning": "高地；较高的地势",
+          "example": "The village stood on the high grounds."
         }
       ]
     },
@@ -6323,9 +6323,9 @@
       "id": 422,
       "startMs": 1372880,
       "endMs": 1376120,
-      "en": "But money can't stop [military details omitted].",
-      "zh": "但财富并不能解决军事上的困境。[具体武备细节省略]",
-      "note": "作者以财富与军事困境对比，具体场景细节省略。",
+      "en": "But money can't stop these horses from approaching rapidly.",
+      "zh": "但有钱也阻止不了这些战马迅速接近。",
+      "note": "作者以财富与政治军事处境相对照。",
       "vocabs": [
         {
           "word": "money can't stop",
@@ -6533,13 +6533,13 @@
       "id": 436,
       "startMs": 1414760,
       "endMs": 1418400,
-      "en": "They signed a secret alliance, [military details omitted].",
-      "zh": "他们签署了秘密盟约。[具体作战细节省略]",
-      "note": "alliance 指为共同目标形成的同盟；仅保留政治背景。",
+      "en": "They signed a secret alliance, attacked the Liao [military details omitted].",
+      "zh": "他们签署秘密盟约，并与辽朝交战。[具体作战方式省略]",
+      "note": "保留政治、历史结果。",
       "vocabs": [
         {
           "word": "signed a secret alliance",
-          "meaning": "签署秘密盟约",
+          "meaning": "签订秘密盟约",
           "example": "The fictional kingdoms signed a secret alliance."
         }
       ]
@@ -6653,14 +6653,14 @@
       "id": 444,
       "startMs": 1442160,
       "endMs": 1445400,
-      "en": "The Jin looked at the Song, [details omitted]",
-      "zh": "金朝观察了宋朝，并意识到边境环境有所改变。[具体细节省略]",
-      "note": "look at 在此是审视局势，不一定指字面观看。",
+      "en": "The Jin looked at the Song, looked at the empty mountain borders",
+      "zh": "金朝看看宋朝，看看空荡荡的山地边界，",
+      "note": "作者通过拟人化叙述描述两政权的边境关系。",
       "vocabs": [
         {
-          "word": "looked at the Song",
-          "meaning": "观察宋朝",
-          "example": "The historian looked at the Song in a new way."
+          "word": "empty mountain borders",
+          "meaning": "空荡荡的山地边境",
+          "example": "The map shows the mountain borders."
         }
       ]
     },
@@ -6698,13 +6698,13 @@
       "id": 447,
       "startMs": 1451640,
       "endMs": 1455320,
-      "en": "Instantly, the Jin broke the alliance, [military details omitted]",
-      "zh": "金朝立即破坏了联盟。[具体作战细节省略]",
-      "note": "break the alliance 表示结束已有的合作关系。",
+      "en": "Instantly, the Jin broke the alliance, turned their horses south",
+      "zh": "金朝立即解除同盟，掉头向南。",
+      "note": "break an alliance 用于描述政治结盟关系的终止。",
       "vocabs": [
         {
           "word": "broke the alliance",
-          "meaning": "破坏同盟；解除联盟",
+          "meaning": "解除同盟；破坏同盟",
           "example": "The two kingdoms broke the alliance."
         }
       ]
@@ -6713,14 +6713,14 @@
       "id": 448,
       "startMs": 1455320,
       "endMs": 1459560,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体入侵行动细节省略]",
-      "note": "仅保留字幕时间位置，不复述具体入侵手段。",
+      "en": "and unleashed a [details omitted] invasion into the Chinese plains.",
+      "zh": "并对中国平原地区发动入侵。[具体细节省略]",
+      "note": "保留宏观历史事件，不复述具体攻击路径或方式。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The public summary marks details omitted."
+          "word": "invasion",
+          "meaning": "入侵",
+          "example": "The invasion changed the political situation."
         }
       ]
     },
@@ -6728,14 +6728,14 @@
       "id": 449,
       "startMs": 1459560,
       "endMs": 1464280,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体入侵时间和行动细节省略]",
-      "note": "仅保留时间轴，不复述攻击的确切或近似时间。",
+      "en": "[Specific attack timing and movement omitted] the glorious",
+      "zh": "[具体攻击时间和行动省略]；那座辉煌的……",
+      "note": "本句承接下一条关于都城的历史叙述。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "This passage is marked details omitted."
+          "word": "the glorious",
+          "meaning": "辉煌的；宏伟的",
+          "example": "The glorious city attracted traders."
         }
       ]
     },
@@ -6744,8 +6744,8 @@
       "startMs": 1464280,
       "endMs": 1467560,
       "en": "Song capital of Kaifeng, kidnapped the Song emperor,",
-      "zh": "宋朝都城开封受到冲击，宋朝皇帝被俘。",
-      "note": "保留历史结果；capital 在这里指首都。",
+      "zh": "宋朝都城开封，宋朝皇帝被俘，",
+      "note": "capital 指首都；这里叙述历史事件结果。",
       "vocabs": [
         {
           "word": "Song capital of Kaifeng",
@@ -6773,13 +6773,13 @@
       "id": 452,
       "startMs": 1470000,
       "endMs": 1474000,
-      "en": "stole the entire royal treasury [details omitted].",
-      "zh": "整个皇室国库被夺走。[具体细节省略]",
-      "note": "treasury 可指政府或皇室的财库。",
+      "en": "stole the entire royal treasury and dragged them all north in chains.",
+      "zh": "夺走整个皇家国库，并将他们用锁链押往北方。",
+      "note": "treasury 指国家或统治者控制的财库，叙述政权变迁的后果。",
       "vocabs": [
         {
           "word": "royal treasury",
-          "meaning": "皇室国库；皇家财库",
+          "meaning": "皇家国库；财库",
           "example": "The royal treasury held valuable objects."
         }
       ]
@@ -6863,13 +6863,13 @@
       "id": 458,
       "startMs": 1488879,
       "endMs": 1492079,
-      "en": "Genghis Khan went after the Jin first [date omitted].",
-      "zh": "成吉思汗首先将目标指向金朝。[具体时间省略]",
-      "note": "go after 可表示以某目标为对象；此处保留非操作性概述。",
+      "en": "Genghis Khan went after the Jin first in 1211.",
+      "zh": "成吉思汗在1211年首先将目标指向金朝。",
+      "note": "go after 可表示以某人或事为对象；此年是历史征伐进程的总体年份。",
       "vocabs": [
         {
           "word": "went after",
-          "meaning": "追赶；针对",
+          "meaning": "以……为目标；追赶",
           "example": "She went after her goal with determination."
         }
       ]
@@ -6923,14 +6923,14 @@
       "id": 462,
       "startMs": 1500079,
       "endMs": 1502039,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体军事行动细节省略]",
-      "note": "不复述具体历史作战路线。",
+      "en": "The Mongols [historical campaign details omitted],",
+      "zh": "蒙古人采取军事行动，[具体路线省略]",
+      "note": "保留历史主体，具体攻击路线不复刻。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The public version marks details omitted."
+          "word": "The Mongols",
+          "meaning": "蒙古人",
+          "example": "The Mongols established a vast empire."
         }
       ]
     },
@@ -6938,14 +6938,14 @@
       "id": 463,
       "startMs": 1502039,
       "endMs": 1506319,
-      "en": "[Military details omitted]",
-      "zh": "[具体武备与军事行动细节省略]",
-      "note": "不复述具体攻城武器建造描述。",
+      "en": "utilized captured Chinese engineers [military details omitted].",
+      "zh": "并利用被俘的中国工匠。[具体武备细节省略]",
+      "note": "captured 是过去分词作定语；历史战争中具体武备细节省略。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The summary marks details omitted."
+          "word": "captured Chinese engineers",
+          "meaning": "被俘的中国工匠",
+          "example": "The account mentions captured Chinese engineers."
         }
       ]
     },
@@ -6953,14 +6953,14 @@
       "id": 464,
       "startMs": 1506359,
       "endMs": 1511200,
-      "en": "[Details omitted] the Jin capital of Zhongdu,",
-      "zh": "金朝都城中都遭到战争破坏。[具体攻击时间与细节省略]",
-      "note": "Zongdu 应结合语境理解为 Zhongdu；保留非操作性历史背景。",
+      "en": "[Attack timing and damage details omitted] the Jin capital of Zhongdu,",
+      "zh": "金朝都城中都遭到攻击。[具体攻击时间和毁伤方式省略]",
+      "note": "ASR 中 Zongdu 校订为 Zhongdu；保留城市名称和背景。",
       "vocabs": [
         {
           "word": "Jin capital of Zhongdu",
-          "meaning": "金朝都城中都；ASR 音似拼写",
-          "example": "Zhongdu served as a historical capital."
+          "meaning": "金朝都城中都",
+          "example": "Zhongdu was a historical capital."
         }
       ]
     },
@@ -6983,14 +6983,14 @@
       "id": 466,
       "startMs": 1514399,
       "endMs": 1516960,
-      "en": "[City destruction details omitted]",
-      "zh": "[具体城市毁伤细节省略]",
-      "note": "不复述攻击毁伤描述；保留原时间轴。",
+      "en": "the other half just got [details omitted].",
+      "zh": "另一半地区刚刚遭到重大破坏。[具体袭击细节省略]",
+      "note": "保留前后叙述关系及历史结果。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "This section is marked details omitted."
+          "word": "the other half",
+          "meaning": "另一半；另一个部分",
+          "example": "The other half of the team arrived later."
         }
       ]
     },
@@ -7028,14 +7028,14 @@
       "id": 469,
       "startMs": 1521480,
       "endMs": 1524319,
-      "en": "Well, the Song possessed [military details omitted]",
-      "zh": "宋朝拥有相当强大的军事力量。[具体装备细节省略]",
-      "note": "possess 比 have 更正式。",
+      "en": "Well, the Song possessed a massive navy",
+      "zh": "宋朝拥有一支庞大的水军，",
+      "note": "navy 是国家的海上军事力量；此处为前现代军事力量概述。",
       "vocabs": [
         {
-          "word": "possessed",
-          "meaning": "拥有；具备",
-          "example": "The society possessed abundant resources."
+          "word": "a massive navy",
+          "meaning": "庞大的水军",
+          "example": "The historical kingdom maintained a massive navy."
         }
       ]
     },
@@ -7043,14 +7043,14 @@
       "id": 470,
       "startMs": 1524319,
       "endMs": 1528279,
-      "en": "and a landscape [military terrain details omitted]",
-      "zh": "其自然环境也影响着战争进程。[具体战场地形细节省略]",
-      "note": "可描述自然环境，也可比喻某领域的整体格局。",
+      "en": "and a landscape covered in wide rivers, muddy rice paddies",
+      "zh": "其地形遍布宽阔的河流和泥泞的稻田，",
+      "note": "paddy 指稻田，muddy 为形容词。",
       "vocabs": [
         {
-          "word": "landscape",
-          "meaning": "地形；景观；整体环境",
-          "example": "The landscape changed dramatically in spring."
+          "word": "muddy rice paddies",
+          "meaning": "泥泞的稻田",
+          "example": "Farmers worked in muddy rice paddies."
         }
       ]
     },
@@ -7058,14 +7058,14 @@
       "id": 471,
       "startMs": 1528279,
       "endMs": 1530759,
-      "en": "[Military details omitted]",
-      "zh": "[具体军事地形及防御细节省略]",
-      "note": "不复述具体防御设施及战场配置。",
+      "en": "and heavily fortified mountain castles.",
+      "zh": "以及防御坚固的山地城堡。",
+      "note": "描述历史时期的地理和建筑背景。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "This paragraph is marked details omitted."
+          "word": "mountain castles",
+          "meaning": "山地城堡",
+          "example": "The region is known for its mountain castles."
         }
       ]
     },
@@ -7073,14 +7073,14 @@
       "id": 472,
       "startMs": 1530759,
       "endMs": 1534639,
-      "en": "[Military details omitted]",
-      "zh": "[具体军事地形细节省略]",
-      "note": "仅保留时间轴提示。",
+      "en": "The absolute worst terrain imaginable for Mongol cavalry.",
+      "zh": "对蒙古骑兵来说，这是想象中最糟糕的地形。",
+      "note": "imaginable 作后置形容词，强调程度。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The notes mark details omitted."
+          "word": "worst terrain imaginable",
+          "meaning": "能想象到最糟糕的地形",
+          "example": "They explored the roughest terrain imaginable."
         }
       ]
     },
@@ -7118,14 +7118,14 @@
       "id": 475,
       "startMs": 1542360,
       "endMs": 1544960,
-      "en": "This endless [details omitted]",
-      "zh": "这场没完没了的残酷战争，",
-      "note": "作者以夸张比喻描述长期战争，具体惨烈意象省略。",
+      "en": "This endless meat grinder of bodies",
+      "zh": "这场无休止的、犹如绞肉机般的战争，",
+      "note": "原作者用比喻表达长期战争造成的痛苦。",
       "vocabs": [
         {
-          "word": "endless",
-          "meaning": "无休止的；似乎没有尽头的",
-          "example": "The paperwork seemed endless."
+          "word": "endless meat grinder",
+          "meaning": "无休止的绞肉机；比喻残酷消耗",
+          "example": "The writer used meat grinder as a metaphor."
         }
       ]
     },
@@ -7148,14 +7148,14 @@
       "id": 477,
       "startMs": 1548759,
       "endMs": 1550840,
-      "en": "[Military planning details omitted]",
-      "zh": "[具体军事策划细节省略]",
-      "note": "仅保留字幕时间位置。",
+      "en": "Realizing horses wouldn't cut it,",
+      "zh": "意识到仅依靠战马已经不够，",
+      "note": "cut it 为口语，意为达到所需标准。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "This section is marked details omitted."
+          "word": "wouldn't cut it",
+          "meaning": "不够用；无法满足要求",
+          "example": "The old solution wouldn't cut it anymore."
         }
       ]
     },
@@ -7163,14 +7163,14 @@
       "id": 478,
       "startMs": 1550840,
       "endMs": 1553320,
-      "en": "Kublai [military details omitted]",
-      "zh": "忽必烈进一步增强了己方军事力量。[具体装备细节省略]",
-      "note": "保留历史人物主体，不重述具体军事装备配置。",
+      "en": "Kublai built his own massive navy,",
+      "zh": "忽必烈建立了自己的庞大水军，",
+      "note": "历史层面的军力发展概述。",
       "vocabs": [
         {
-          "word": "Kublai",
-          "meaning": "忽必烈；历史人名",
-          "example": "Kublai Khan later established the Yuan dynasty."
+          "word": "massive navy",
+          "meaning": "庞大的水军",
+          "example": "The historical account describes a massive navy."
         }
       ]
     },
@@ -7178,14 +7178,14 @@
       "id": 479,
       "startMs": 1553320,
       "endMs": 1557440,
-      "en": "[Military details omitted]",
-      "zh": "[具体武备建造细节省略]",
-      "note": "不复述具体攻城装置建造细节。",
+      "en": "hired Middle Eastern engineers [military details omitted],",
+      "zh": "雇用了中东工匠，[具体武备细节省略]",
+      "note": "Middle Eastern 是形容词，描述地域背景；军事装备制造细节不复刻。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "Some details were omitted from the summary."
+          "word": "Middle Eastern engineers",
+          "meaning": "中东工匠；工程技术人员",
+          "example": "Middle Eastern engineers contributed to many historical projects."
         }
       ]
     },
@@ -7193,14 +7193,14 @@
       "id": 480,
       "startMs": 1557440,
       "endMs": 1559120,
-      "en": "[Military details omitted]",
+      "en": "[Military details omitted],",
       "zh": "[具体武备细节省略]",
-      "note": "仅保留时间轴。",
+      "note": "保留该字幕时间位置。",
       "vocabs": [
         {
           "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "This passage is marked details omitted."
+          "meaning": "细节已省略；不是原话",
+          "example": "Some details are omitted from the summary."
         }
       ]
     },
@@ -7208,14 +7208,14 @@
       "id": 481,
       "startMs": 1559120,
       "endMs": 1561800,
-      "en": "[Campaign details omitted]",
-      "zh": "[具体攻城时间和行动细节省略]",
-      "note": "不重述具体围攻时长与战术。",
+      "en": "and fought a grueling [attack duration omitted] siege",
+      "zh": "并经历艰苦的围城战。[具体攻击时长省略]",
+      "note": "grueling 形容艰难过程；不复述具体攻击时间。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The transcript marks details omitted."
+          "word": "grueling",
+          "meaning": "使人筋疲力尽的；艰苦的",
+          "example": "It was a grueling training session."
         }
       ]
     },
@@ -7223,13 +7223,13 @@
       "id": 482,
       "startMs": 1561799,
       "endMs": 1565879,
-      "en": "[Campaign details omitted] cities of Xiangyang and Fancheng,",
-      "zh": "最终，襄阳和樊城成为重要的历史转折点。[具体细节省略]",
-      "note": "ASR 识别地名可能有误，应结合历史语境理解；保留地名背景而非作战方式。",
+      "en": "just to capture the twin fortress cities of Xiangyang and Fancheng,",
+      "zh": "为了占领襄阳和樊城这两座城。",
+      "note": "纠正 ASR 的常见地名拼写；保留历史城市与结果。",
       "vocabs": [
         {
           "word": "Xiangyang and Fancheng",
-          "meaning": "襄阳和樊城；音似拼写待复核",
+          "meaning": "襄阳和樊城",
           "example": "The chapter introduces Xiangyang and Fancheng."
         }
       ]
@@ -7239,13 +7239,13 @@
       "startMs": 1565879,
       "endMs": 1568919,
       "en": "the ultimate gateways to the south of China.",
-      "zh": "这些地区在连接中国南部方面具有重要地位。",
-      "note": "gateway 比喻通向某地或领域的入口。",
+      "zh": "这两地是进入中国南方的重要门户。",
+      "note": "gateway 可用于地理或比喻意义描述连接地带。",
       "vocabs": [
         {
           "word": "gateways",
           "meaning": "通道；门户",
-          "example": "Libraries can be gateways to new ideas."
+          "example": "Libraries can be gateways to knowledge."
         }
       ]
     },
@@ -7253,14 +7253,14 @@
       "id": 484,
       "startMs": 1568919,
       "endMs": 1572919,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体作战路线与行动细节省略]",
-      "note": "仅保留字幕时间轴，不复述行军路线。",
+      "en": "With the gateway smashed, the Mongols [historical campaign details omitted].",
+      "zh": "门户失守后，蒙古军队继续推进。[具体作战路线省略]",
+      "note": "比喻连接不同区域的重要位置。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "This section is marked details omitted."
+          "word": "the gateway",
+          "meaning": "门户；通道",
+          "example": "The old port was the gateway to the city."
         }
       ]
     },
@@ -7268,13 +7268,13 @@
       "id": 485,
       "startMs": 1572919,
       "endMs": 1577440,
-      "en": "[Date omitted] the final showdown happened at the naval battle of Yamen.",
-      "zh": "最后的决战是崖门之战。[具体攻击时间细节省略]",
-      "note": "Yemen 是音似识别，语境指 Yamen；保留历史事件名称，不复述具体攻击时间。",
+      "en": "[Attack date omitted] the final showdown happened at the naval battle of Yamen.",
+      "zh": "最终决战发生在崖门海战。[具体袭击时间省略]",
+      "note": "Yemen 的 ASR 音似拼写按地名语境校订为 Yamen。",
       "vocabs": [
         {
-          "word": "Battle of Yamen",
-          "meaning": "崖门之战；ASR 拼写待复核",
+          "word": "naval battle of Yamen",
+          "meaning": "崖门海战",
           "example": "The book discusses the Battle of Yamen."
         }
       ]
@@ -7283,14 +7283,14 @@
       "id": 486,
       "startMs": 1577440,
       "endMs": 1581960,
-      "en": "[Military details omitted] the Song navy was annihilated.",
-      "zh": "宋朝水军最终遭到彻底击败。[部分军事细节省略]",
-      "note": "被动语态说明结果，本段保留非操作性历史概述。",
+      "en": "Outnumbered and outmaneuvered, the Song navy was annihilated.",
+      "zh": "在人数劣势且落于下风的情况下，宋朝水军遭到彻底击败。",
+      "note": "out- 可表示数量或能力超过另一方；此处描述历史战争结果。",
       "vocabs": [
         {
-          "word": "annihilated",
-          "meaning": "被彻底击溃；被消灭",
-          "example": "The old system was effectively annihilated by reform."
+          "word": "outnumbered",
+          "meaning": "人数处于劣势的",
+          "example": "The small group was outnumbered."
         }
       ]
     },
@@ -7313,9 +7313,9 @@
       "id": 488,
       "startMs": 1583799,
       "endMs": 1586919,
-      "en": "a loyal court official [details omitted] the seven-year-old boy emperor,",
-      "zh": "一名忠诚的朝廷大臣与七岁的幼帝……[具体细节省略]",
-      "note": "court 在历史语境指君主的宫廷，非现代法院。",
+      "en": "a loyal court official grabbed the seven-year-old boy emperor,",
+      "zh": "一名忠诚的宫廷大臣带着七岁的幼帝，",
+      "note": "court 在此指帝王宫廷，句子延续至后文。",
       "vocabs": [
         {
           "word": "court official",
@@ -7344,13 +7344,13 @@
       "startMs": 1589920,
       "endMs": 1592759,
       "en": "[Self-harm details omitted]",
-      "zh": "两人在这场悲剧中去世。[具体自伤细节省略]",
-      "note": "原音涉及自伤具体方式，只保留历史结果和时间轴。",
+      "zh": "两人在这场悲剧中去世。[具体自伤方式省略]",
+      "note": "保留历史悲剧的结果及时间轴，不复述具体自伤方式。",
       "vocabs": [
         {
           "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The notes mark details omitted."
+          "meaning": "细节已省略；不是原话",
+          "example": "This section is marked details omitted."
         }
       ]
     },
@@ -7673,14 +7673,14 @@
       "id": 512,
       "startMs": 1654919,
       "endMs": 1659240,
-      "en": "[Historical campaign details omitted]",
-      "zh": "[具体征伐时间和行动细节省略]",
-      "note": "不复述具体攻城行动或时间；保留字幕位置。",
+      "en": "marched straight into what we call nowadays Beijing in 1368",
+      "zh": "在1368年挺进我们如今称为北京的地方，",
+      "note": "作者以现代地名解释历史事件地点；年份对应王朝更替。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The notes mark details omitted."
+          "word": "nowadays",
+          "meaning": "如今；现在",
+          "example": "People communicate differently nowadays."
         }
       ]
     },
@@ -7688,14 +7688,14 @@
       "id": 513,
       "startMs": 1659240,
       "endMs": 1662480,
-      "en": "[Historical campaign details omitted] the Mongols [details omitted].",
-      "zh": "蒙古统治者退出了中原地区。[具体细节省略]",
-      "note": "保留历史政权更替结果；不复述具体军事行动。",
+      "en": "and kicked the Mongols right back into the northern steppes.",
+      "zh": "把蒙古统治者赶回北方草原。",
+      "note": "steppe 指辽阔草原，概述政权更替后的历史结果。",
       "vocabs": [
         {
-          "word": "Mongols",
-          "meaning": "蒙古人",
-          "example": "The Mongols established the Yuan dynasty."
+          "word": "northern steppes",
+          "meaning": "北方草原",
+          "example": "Nomadic communities lived on the northern steppes."
         }
       ]
     },
@@ -7973,14 +7973,14 @@
       "id": 532,
       "startMs": 1712600,
       "endMs": 1714200,
-      "en": "[Military details omitted]",
-      "zh": "[具体军事行动细节省略]",
-      "note": "仅保留历史时间轴。",
+      "en": "He [military details omitted] the gates of the Great Wall",
+      "zh": "他对长城关口采取行动，[具体行动细节省略]",
+      "note": "保留历史地点，不复述军事入关的具体安排。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "This section is marked details omitted."
+          "word": "the gates of the Great Wall",
+          "meaning": "长城关口",
+          "example": "The gates of the Great Wall became historical landmarks."
         }
       ]
     },
@@ -7988,9 +7988,9 @@
       "id": 533,
       "startMs": 1714200,
       "endMs": 1717519,
-      "en": "[Details omitted] from the north",
-      "zh": "他向来自北方的一支势力求援。[具体细节省略]",
-      "note": "保留历史背景，不复述具体行动安排。",
+      "en": "to invite a rugged horse-riding group of warriors from the north",
+      "zh": "邀请来自北方一支强悍的骑马武士群体，",
+      "note": "from 表示来源，此句引出下一条历史族群。",
       "vocabs": [
         {
           "word": "from the north",
@@ -8003,14 +8003,14 @@
       "id": 534,
       "startMs": 1717519,
       "endMs": 1719920,
-      "en": "called the Manchus [military details omitted].",
-      "zh": "那就是满族势力。[具体军事细节省略]",
-      "note": "历史族群名称，指清朝建立者的族群。",
+      "en": "called the Manchus to help crush the rebels.",
+      "zh": "满族人，帮助击败叛军。",
+      "note": "历史族群名称，与清朝建立有关。",
       "vocabs": [
         {
           "word": "the Manchus",
           "meaning": "满族人；满洲人",
-          "example": "The Manchus established the Qing dynasty."
+          "example": "The Manchus founded the Qing dynasty."
         }
       ]
     },
@@ -8034,13 +8034,13 @@
       "startMs": 1721160,
       "endMs": 1723560,
       "en": "The Manchus [details omitted] crushed the rebels,",
-      "zh": "满族势力击败了起义者。[具体军事行动细节省略]",
-      "note": "在此为历史冲突结果的概述，不复述具体行动路线。",
+      "zh": "满族势力击败起义者，[具体军事行动细节省略]",
+      "note": "保留历史结果，不复述具体行动路线。",
       "vocabs": [
         {
           "word": "crushed the rebels",
           "meaning": "击败起义者；镇压起义",
-          "example": "The government crushed the rebels in the historical account."
+          "example": "The historical account describes the defeat of the rebels."
         }
       ]
     },
@@ -8333,14 +8333,14 @@
       "id": 556,
       "startMs": 1769319,
       "endMs": 1771399,
-      "en": "[Military details omitted]",
-      "zh": "[具体武备细节省略]",
-      "note": "只保留字幕时间轴。",
+      "en": "the British sent [military details omitted]",
+      "zh": "英国派出了军事力量，[具体装备细节省略]",
+      "note": "send 可指派遣人员或力量，保留历史行为总体描述。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "This passage is marked details omitted."
+          "word": "the British sent",
+          "meaning": "英国方面派出",
+          "example": "The British sent diplomatic representatives."
         }
       ]
     },
@@ -8348,14 +8348,14 @@
       "id": 557,
       "startMs": 1771399,
       "endMs": 1773399,
-      "en": "[Attack details omitted]",
-      "zh": "[具体攻击细节省略]",
-      "note": "不复述真实战争的具体攻击方式。",
+      "en": "and [attack details omitted] the ancient Chinese Navy,",
+      "zh": "中国水师遭到攻击，[具体攻击方式省略]",
+      "note": "navy 指海上军事力量；保留历史冲突对象及背景。",
       "vocabs": [
         {
-          "word": "details omitted",
-          "meaning": "细节已省略；这是提示而非原话",
-          "example": "The public notes mark details omitted."
+          "word": "Chinese Navy",
+          "meaning": "中国水师；中国海军",
+          "example": "The book traces the development of the Chinese Navy."
         }
       ]
     },
@@ -8453,9 +8453,9 @@
       "id": 564,
       "startMs": 1786919,
       "endMs": 1790200,
-      "en": "with a [details omitted] devastating civil war, [details omitted]",
-      "zh": "与作者所称人类历史上破坏性极大的内战结合起来，",
-      "note": "devastating 强调灾难性；原文为带评价的最高级，不复述伤亡规模或排名。",
+      "en": "with the most devastating civil war in human history,",
+      "zh": "再加上作者所称人类历史上最具破坏性的内战，",
+      "note": "作者使用最高级表达评价；并非给出多场战争的伤亡统计或排名。",
       "vocabs": [
         {
           "word": "devastating civil war",
