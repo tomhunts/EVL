@@ -1,5 +1,7 @@
 """Check generated HTML without executing JavaScript."""
+import argparse
 import json
+import sys
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlsplit
 from xml.etree import ElementTree
@@ -30,7 +32,27 @@ class Page(HTMLParser):
         return [a for name, a in self.tags if name == tag and attrs.items() <= a.items()]
 
 
-items = list(map(load, read('videos.json')))
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--strict-course', action='append', default=[], metavar='VIDEO_ID',
+                    help='Require complete metadata and exact vocabulary expressions for new/revised courses')
+args = parser.parse_args()
+sys.path.insert(0, str(ROOT/'skills'/'videolab-course'/'scripts'))
+from validate import validate_bundle
+
+entries = read('videos.json')
+items = list(map(load, entries))
+assert set(args.strict_course) <= {v['id'] for v in items}, 'strict-course ID not found'
+errors = []
+for entry, v in zip(entries, items):
+    try:
+        overlap, vocab = validate_bundle(ROOT/'videos'/v['id'], entry, strict=v['id'] in args.strict_course)
+        if overlap or vocab:
+            print(f"警告 {v['id']}: 时间轴重叠 {overlap} 处，历史词汇非完整原词片段 {vocab} 处（未修改原文）")
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        errors.append(str(exc))
+if errors:
+    raise SystemExit('课程文件校验失败:\n'+'\n'.join(errors))
+print(f'{len(items)} 门课程双语字幕、精讲、时间轴、词汇和索引校验通过')
 courses = {f"courses/{v['id']}/": v['id'] for v in items}
 expected = {v['id']:v['info'] for v in items}
 folders = {p.name for p in (ROOT/'videos').iterdir() if p.is_dir() and not p.name.startswith('.')}

@@ -8,44 +8,13 @@
 
 ## 在 Dot 中生成逐句精讲
 
-### 首次使用
+以 [videolab-course Skill](skills/videolab-course/SKILL.md) 的 1–7 步为准。Skill 和配套脚本都保存在仓库；换环境后重新克隆最新 `main` 即可，无须依赖旧电脑。生成/校验脚本只需 Python 3.9+ 标准库；要从允许处理的原始口述音频转录，按 Skill 第 2 步在私有工作区建立虚拟环境并安装 [requirements.txt](skills/videolab-course/requirements.txt)。
 
-本仓库保存了 [videolab-course 技能原文](skills/videolab-course/SKILL.md) 和 [生成脚本](skills/videolab-course/scripts/build.py)。已有该技能可直接开始。换电脑时，下载仓库并解压，在 Dot 中打开 EVL 文件夹，确认本机有 Python 3。无需安装第三方 Python 包。
+- **仅制作：** 提供 YouTube 链接及已有英文 SRT/VTT（如果有），说“用 videolab-course 制作课程，不发布”。按第 1–5 步交付双语 SRT 和精讲 JSON，英文与毫秒级时间轴使用已确认来源。
+- **制作并发布：** 说“把这个 YouTube 链接发布到 EVL”。在允许获取音频时优先 M4A、MP3 备用；沿用 medium / CPU int8 / beam_size=5 英文 ASR；按视频 ID 记录断点并备份到获授权的私有持久存储。执行第 1–7 步，生成三份课程文件、同步索引、构建、校验、提交和上线验收。
+- **复校旧课：** 明确指定视频 ID 和复校范围；保留首次上传时间、既有分类与无关字段，不把机器识别声称为人工原音核验。
 
-如果 Dot 没有识别技能，在对话中先发送下面这句话。无法访问项目目录时，直接附上上面两个文件。
-
-> 请先阅读 skills/videolab-course/SKILL.md，使用同目录下的 scripts/build.py，按第 1 至 4 步生成课程。跳过第 5 步，EVL 的发布流程见本项目 README。
-
-### 每次制作新课
-
-1. 在 Dot 的 EVL 项目中新建对话，附上英文原版 `.srt` 或 `.vtt` 字幕。准备同一视频的 YouTube 链接和标题，无需上传视频。
-2. 复制下面的提示词，替换尖括号里的内容后发送。
-
-```text
-用 $videolab-course 为 EVL 制作逐句精讲，只执行技能第 1 至 4 步。
-视频链接 <YouTube 链接>
-标题 <视频原题>
-英文字幕见附件。请先通读全文，保留英文、顺序和毫秒时间轴。
-按雅思 5.5 到 7 分的难度逐条写自然中文翻译、句意和语法讲解，
-从原句选出重点表达，给出语境义和新例句。长视频分批完成后合并。
-用脚本生成 .videolab.json 和 .en-zh.srt，核对条数和时间轴，
-抽查开头、中间、结尾及跨句翻译，告诉我文件位置和检查结果。
-不要修改 courses.js，也先不要发布。
-```
-
-3. 检查 Dot 交付的两个文件。打开 `<视频ID>.en-zh.srt`，确认每段英文在上、中文在下。打开 `<视频ID>.videolab.json`，确认 `videoId` 对应链接，且每条 `cues` 都有译文、精讲和词汇例句。脚本负责解析字幕、校验和打包，翻译与讲解由 Dot 撰写。
-4. 需要公开时，在同一对话补充下方资料。如果只想保存课程，保留两个文件即可。
-
-```text
-请按 EVL 的 README 发布刚生成的课程。频道 <频道名>，中文标题 <译名>，
-分类 <分类>，根据课程实际内容选择 build_site.py 的 GROUPS 中的一个专题写入 subject，视频发布日期 <YYYY-MM-DD>。
-基于 tomhunts/EVL 最新 main，把两个成品和 metadata.json 放进对应的
-videos/<视频ID>/，按视频 ID 更新 videos.json，保留其他课程。
-新课用当前上传时间，旧课保留首次上传时间。执行 python3 build_site.py 和 python3 check_site.py，检查后将 index.html、courses/、sitemap.xml 与课程文件一起提交并推送到 main。
-请返回提交链接，并说明网站是否已验证。
-```
-
-**发布检查**　原技能第 5 步针对旧版 VideoLab 2。EVL 使用下方的文件目录和课程索引。若 Dot 没有仓库写入权限，可按下节手动上传。Pages 更新后，打开[网站](https://tomhunts.github.io/EVL/)，在「课程库」找到新课，点击逐字稿中的不同句子，检查「逐句精讲」和播放时间是否对应。
+发布前必须确认云端 Git HTTPS 凭据、远端 `main` 及本地改动范围。没有写入权限时先完成私有成果并报告，不声称上线。提交前运行 `python3 build_site.py`、`python3 check_site.py --strict-course <ID>`、`git diff --check`。只提交必要课程文件、索引和生成页面，再执行 `git push origin main`。用 `git ls-remote origin refs/heads/main` 核对远端，并用 `python3 skills/videolab-course/scripts/verify_online.py <ID>` 比较线上课程文件与远端主分支的 SHA-256；最后检查浏览器字幕和精讲交互。Pages 未完成明确写“待部署”，保留私有中间材料至确认上线。
 
 ## 从另一台电脑上传
 
@@ -66,11 +35,13 @@ videos/<视频ID>/，按视频 ID 更新 videos.json，保留其他课程。
   "publisher": "Kurzgesagt – In a Nutshell",
   "category": "生命科学",
   "publishedAt": "2026-11-10",
-  "uploadedAt": "2026-12-18T16:51:12+08:00"
+  "uploadedAt": "2026-12-18T16:51:12+08:00",
+  "subject": "人体与健康",
+  "cueCount": 176
 }
 ```
 
-titleEn 和 titleZh 为英文原题及中文译名。publisher 为频道名，category 为视频类型，如生命科学、科技访谈、历史文化。publishedAt 为原视频发布日期，uploadedAt 为课程首次上传时间，请填写含时区的日期时间。仓库公开，请只上传可公开的内容。
+titleEn 和 titleZh 为英文原题及中文译名。publisher 为频道名，category 为视频类型，如生命科学、科技访谈、历史文化。publishedAt 为原视频发布日期，uploadedAt 为课程首次发布提交时间，请填写含时区的日期时间；部署完成时间另记。cueCount 必须与两份课程文件实际条数一致；新课必须写有效 subject 并同步到索引。仓库公开，请只上传可公开的内容。
 
 ## 生成和检查 SEO 页面
 
@@ -78,12 +49,13 @@ titleEn 和 titleZh 为英文原题及中文译名。publisher 为频道名，ca
 
 ```sh
 python3 build_site.py
-python3 check_site.py
+python3 check_site.py --strict-course <ID>
+git diff --check
 ```
 
 编辑首页请修改 `templates/home.tmpl`，生成的 `index.html` 会被覆盖。课程可在资料对象中增加 summary、seoTitle、seoDescription。每门课以 YouTube ID 为固定地址，修改标题不会改变网址。下架时同时移除对应的 courses/<视频ID>/index.html，检查脚本会报告遗留页面。仅本地导入的课程不会公开。
 
-发布时同时包含生成文件、脚本、模板及对应的 JS、CSS。保持 .nojekyll。通过 Start.command 本地预览。线上核对 /EVL/sitemap.xml、/EVL/courses/ 及课程详情页后，在 Google Search Console 使用网址前缀 https://tomhunts.github.io/EVL/ 。模板已包含 Google 提供的 HTML 标记，发布后选择 HTML 标记完成验证，在站点地图中提交 sitemap.xml。
+发布时同时包含生成文件、脚本、模板及对应的 JS、CSS。保持 .nojekyll。在仓库根目录通过 `python3 -m http.server 8000` 本地预览。线上核对 /EVL/sitemap.xml、/EVL/courses/ 及课程详情页后，在 Google Search Console 使用网址前缀 https://tomhunts.github.io/EVL/ 。模板已包含 Google 提供的 HTML 标记，发布后选择 HTML 标记完成验证，在站点地图中提交 sitemap.xml。
 
 
 ## 公开课分类与检查

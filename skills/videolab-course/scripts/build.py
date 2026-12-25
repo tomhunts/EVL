@@ -24,6 +24,24 @@ def parse(path):
 def stamp(t):
     return '%02d:%02d:%02d,%03d'%(t//3600000,t//60000%60,t//1000%60,t%1000)
 
+def vocab_matches(word, en):
+    # Require whole-word boundaries, allowing literal phrases and punctuation.
+    return bool(re.search(r'(?<!\w)' + re.escape(word) + r'(?!\w)', en, re.IGNORECASE))
+
+
+def validate_notes(rows, data):
+    if not isinstance(data, list) or len(rows) != len(data):
+        raise ValueError('Source and notes cue counts differ')
+    for c,d in zip(rows,data):
+        if c['id'] != d.get('id') or not all(isinstance(d.get(k),str) and d[k].strip() and '\n' not in d[k] and '\r' not in d[k] for k in ('zh','note')):
+            raise ValueError(f"Invalid notes for cue {c['id']}")
+        if not isinstance(d.get('vocabs'),list) or not d['vocabs']:
+            raise ValueError(f"Missing vocabulary for cue {c['id']}")
+        for v in d['vocabs']:
+            if not all(isinstance(v.get(k),str) and v[k].strip() for k in ('word','meaning','example')) or not vocab_matches(v['word'],c['en']):
+                raise ValueError(f"Vocabulary is not a complete source expression at cue {c['id']}: {v.get('word')!r}")
+
+
 def build(url,source,notes,title,dest):
     u=urlparse(url)
     assert u.scheme in ['http','https'] and u.hostname in ['www.youtube.com','youtube.com','m.youtube.com','youtu.be','music.youtube.com']
@@ -31,12 +49,9 @@ def build(url,source,notes,title,dest):
     assert re.fullmatch('[A-Za-z0-9_-]{11}',vid) and title.strip()
     rows=parse(source)
     data=json.loads(Path(notes).read_text(encoding='utf8'))
-    assert len(rows)==len(data)
+    validate_notes(rows, data)
     blocks=[]
     for c,d in zip(rows,data):
-        assert c['id']==d['id'] and d['vocabs'] and all(isinstance(d[k],str) and d[k].strip() and '\n' not in d[k] for k in ('zh','note')),c
-        for v in d['vocabs']:
-            assert all(v[k].strip() for k in ['word','meaning','example']) and v['word'].lower() in c['en'].lower(),v
         c.update(zh=d['zh'],note=d['note'],vocabs=d['vocabs'])
         blocks.append(f"{c['id']}\n{stamp(c['startMs'])} --> {stamp(c['endMs'])}\n{c['en']}\n{c['zh']}")
     folder=Path(dest);folder.mkdir(parents=True,exist_ok=True)
